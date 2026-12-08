@@ -1,0 +1,215 @@
+# For dismech kb/disorders/Alzheimer_Disease.yaml: an `animal_models` entry generated from
+# kb/models/3xtg_ad.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: 3xTg-AD
+  species: Mouse
+  genotype: Tg(APPSwe,tauP301L)1Lfa; Psen1 M146V knock-in
+  background: mixed B6;129 (STOCK); involves 129S1/Sv * 129X1/SvJ * C57BL/6 (RRID:MMRRC_034830-JAX)
+  alleles:
+  - Tg(APPSwe,tauP301L)1Lfa (MGI:2672831)
+  - Psen1<tm1Mpm> (MGI:1930937)
+  genes:
+  - preferred_term: human amyloid beta precursor protein (APPswe)
+    term:
+      id: hgnc:620
+      label: APP
+  - preferred_term: human microtubule-associated protein tau (P301L)
+    term:
+      id: hgnc:6893
+      label: MAPT
+  - preferred_term: mouse presenilin 1
+    term:
+      id: MGI:1202717
+      label: Psen1
+  description: '3xTg-AD is a triple-transgenic Alzheimer model carrying co-integrated human APP(Swedish)
+    and tau(P301L) transgenes under a Thy1.2 element on a homozygous Psen1 M146V knock-in, and is one
+    of the few lines to develop both amyloid and tau pathology together with age-progressive synaptic
+    and cognitive deficits. Buyers should note three caveats the literature stresses: the phenotype is
+    strongly sex-dependent (females show the aggressive amyloid pathology, while the donating investigator
+    and recent work report that males may no longer reliably show the standard neuropathology yet die
+    earlier); the mixed B6;129 background is not genetically replicable and backcrossing to C57BL/6 can
+    abolish the behavioral phenotype; and despite "neurodegeneration" phenotype annotations, stereology
+    reports hippocampal atrophy without frank neuron loss.'
+  associated_phenotypes:
+  - Reduced long-term potentiation
+  - Impaired spatial learning and memory
+  - Impaired spatial working memory
+  - Amyloid beta deposits
+  - Neurofibrillary tangles
+  - Tau protein deposits
+  - Increased anxiety-related response
+  - Increased circulating corticosterone level
+  - Microgliosis
+  - Increased startle reflex
+  - Premature death
+  - Impaired glucose tolerance
+  - Abnormal circadian behavior
+  modeled_mechanisms:
+  - target: Amyloid Plaque Formation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: The model develops age-progressive extracellular amyloid-beta plaques in AD-relevant
+      regions, as in human AD.
+    evidence:
+    - reference: PMID:30488653
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We found that ~80% of the mice analyzed had Aβ plaques in the caudal hippocampus at 6 months
+        of age, while 100% of them had Aβ plaques in the hippocampus at 12 months of age.
+      explanation: Confirms development of amyloid plaques matching the human node.
+  - target: Neurofibrillary Tangle Formation
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Hyperphosphorylated, conformationally altered tau aggregates form in the hippocampus,
+      but the driving mutation (tau P301L) is a frontotemporal dementia (FTDP-17) mutation not found in
+      Alzheimer disease, and tangles appear only late.
+    limitations: Tangle pathology is driven by the human P301L mutation, which causes inherited FTDP-17
+      rather than Alzheimer disease, so the tau lesion is not a native AD mechanism; aggregation is late
+      (12-15 months).
+    evidence:
+    - reference: MMRRC:034830-JAX
+      supports: SUPPORT
+      evidence_source: OTHER
+      snippet: Between 12-15 months aggregates of conformationally altered and hyperphosphorylated tau
+        are detected in the hippocampus.
+      explanation: Confirms tangle formation but dates it late.
+    - reference: PMID:9641683
+      supports: SUPPORT
+      evidence_source: HUMAN_CLINICAL
+      snippet: We have now sequenced tau in FTDP-17 families and identified three missense mutations (G272V,
+        P301L and R406W) and three mutations in the 5' splice site of exon 10.
+      explanation: Establishes P301L as an FTDP-17 (not AD) mutation, the translational caveat.
+  - target: Synaptic Dysfunction
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: Synaptic transmission and LTP are impaired early, before plaque and tangle pathology,
+      mirroring the early synaptic failure of human AD.
+    evidence:
+    - reference: PMID:12895417
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Synaptic dysfunction, including LTP deficits, manifests in an age-related manner, but before
+        plaque and tangle pathology.
+      explanation: Confirms early synaptic dysfunction.
+  - target: Neuroinflammation
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Progressive, age-dependent microglial activation tracks plaque and tau onset, as in human
+      AD neuroinflammation.
+    evidence:
+    - reference: PMID:16192374
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We find that microglia became activated in a progressive and age-dependent manner, and
+        this activation correlated with the onset of fibrillar amyloidbeta-peptide plaque accumulation
+        and tau hyperphosphorylation.
+      explanation: Confirms neuroinflammation coupled to pathology onset.
+  - target: Oxidative Stress
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: The brain shows increased oxidative stress markers, present early and coincident with
+      mitochondrial dysfunction.
+    evidence:
+    - reference: PMID:19667196
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: 3xTg-AD mice also exhibited increased oxidative stress as manifested by increased hydrogen
+        peroxide production and lipid peroxidation.
+      explanation: Confirms oxidative stress in the model brain.
+  - target: Mitochondrial Quality-Control Failure
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: The model shows early mitochondrial respiratory and bioenergetic deficits, but these
+      abstracts demonstrate respiratory/oxidative dysfunction rather than a specific mitophagy or quality-control
+      failure.
+    limitations: Evidence in 3xTg-AD is for reduced respiration and oxidative stress; the mitophagy/quality-control
+      arm of the human node is not directly shown in this line, and mitochondrial trajectories differ
+      by sex.
+    evidence:
+    - reference: PMID:19667196
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Mitochondrial dysfunction in the 3xTg-AD brain was evidenced by decreased mitochondrial
+        respiration and decreased pyruvate dehydrogenase (PDH) protein level and activity as early as
+        3 months of age.
+      explanation: Shows mitochondrial respiratory deficit, partially aligning with the node.
+    - reference: PMID:21871538
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Classical AD genetic changes incorporated into the 3XTg-AD (APP, Tau, PS1) mouse result
+        in reduced forebrain size, life-long reduced mitochondrial respiration in 3XTg-AD males, and initially
+        elevated respiration and complex I and IV activities in 3XTg-AD females which markedly declines
+        with age.
+      explanation: Documents sex-divergent mitochondrial respiration trajectories.
+  - target: Vascular Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: Blood-brain-barrier disruption is reported, but only very late in the lifespan.
+    limitations: BBB permeability is disrupted only at 16 months, so the model captures late-stage, not
+      early, vascular/BBB dysfunction within the abstracts read.
+    evidence:
+    - reference: PMID:30816415
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: BBB was disrupted only at month 16.
+      explanation: Shows BBB disruption but only at late age.
+  - target: Cortical and Entorhinal Neuronal Loss
+    relationship: FAILS_TO_RECAPITULATE
+    fidelity: LOW
+    description: Despite hippocampal atrophy, stereology attributes CA1 pyramidal layer atrophy to reduced
+      neuronal volume and reports an absence of neuronal loss, unlike the frank neuron loss of human AD.
+    limitations: Hippocampal (CA1) atrophy is due to reduced neuronal volume, not neuron loss; the model
+      does not reproduce the neuronal loss of the human node in the abstracts read.
+    evidence:
+    - reference: PMID:27777112
+      supports: REFUTE
+      evidence_source: MODEL_ORGANISM
+      snippet: 3xTg-AD mice displayed CA1 pyramidal layer atrophy that is likely due to reduced neuronal
+        volume because of the absence of neuronal loss.
+      explanation: Stereology shows atrophy without neuron loss, so the neuronal-loss node is not recapitulated.
+  - target: Basal Forebrain Cholinergic Neuron Degeneration
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Choline acetyltransferase-positive cells decline in the nucleus basalis of Meynert and
+      projection regions, with donepezil-responsive attention deficits, consistent with a cholinergic
+      deficit.
+    limitations: The evidence is reduced ChAT immunoreactivity/cell counts rather than demonstrated death
+      of basal forebrain cholinergic projection neurons.
+    evidence:
+    - reference: PMID:25261598
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We observed significant decreases in the number of ChAT-immunoreactive cells in the Meynert
+        nucleus and of fibers in the frontal motor cortex and hippocampal CA1 area in transgenic mice
+        compared with control mice.
+      explanation: Shows loss of cholinergic markers in basal forebrain.
+  - target: Oligodendrocyte and Myelin Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: Myelin ultrastructure is abnormal with altered oligodendrocyte-lineage markers in the
+      temporal lobe.
+    limitations: Shown as abnormal myelin sheaths and oligodendrocyte-marker changes in one study; the
+      upstream-contributor role proposed for the human node is not established in this line.
+    evidence:
+    - reference: PMID:37730187
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: myelin ultrastructure demonstrated a higher percentage of loose and granulated myelin sheath
+        around axons in the temporal lobe in the AC, as compared with the NC group
+      explanation: Documents abnormal myelin in 3xTg-AD mice.
+  - target: Cortical Structural Connectivity Degeneration
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: Interhemispheric hippocampal functional connectivity is decreased and white-matter diffusion
+      metrics are altered very early, before plaque accumulation.
+    limitations: Evidence is early connectivity/white-matter change by imaging at 2 months rather than
+      the large-scale cortical network degeneration of the human node.
+    evidence:
+    - reference: PMID:30967770
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Interhemispheric hippocampal connectivity was decreased in the 3xTg-AD while connectivity
+        in the caudate putamen (CPu) was similar to controls.
+      explanation: Documents early reduced interhemispheric connectivity.
+  notes: Exported from the strainmech card "3xtg_ad" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC
+    as MMRRC:034830-JAX.

@@ -493,8 +493,8 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
                 else ""
             )
             out.append(
-                f'<div class="block"><h2>Against the human disease: {h(idx.get("name", entry))}</h2>'
-                f'<p>Each row is one mechanism node of the <a href="{h(idx.get("page", "#"))}">dismech entry for {h(idx.get("name", entry))}</a>, '
+                f'<div class="block"><h2>Against the human disease: {h(idx.get("name", entry).replace("_", " "))}</h2>'
+                f'<p>Each row is one mechanism node of the <a href="{h(idx.get("page", "#"))}">dismech entry for {h(idx.get("name", entry).replace("_", " "))}</a>, '
                 "with what the literature says the model does at that node.</p>"
                 '<div class="figure"><div class="scroll"><table><thead><tr><th>Human mechanism node</th><th>Model</th>'
                 f'<th>What the literature shows</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>{note}</div></div>'
@@ -751,7 +751,7 @@ def overview_view(ctx: Context) -> str:
             f'<span class="status"><span class="glyph {k}">{g}</span>{h(label)}</span>' for k, (label, g) in REL_LABEL.items()
         ) + '<span class="status"><span class="glyph none">·</span>Not assessed</span>'
         out.append(
-            f'<div class="block"><h2>Models against the human disease: {h(idx["name"])}</h2>'
+            f'<div class="block"><h2>Models against the human disease: {h(idx["name"].replace("_", " "))}</h2>'
             f'<p>Rows are the mechanism nodes of the <a href="{h(idx["page"])}">dismech entry</a>; columns are the models with a card. '
             "Hover a mark for the caveat. This is the view a researcher choosing between strains needs."
             + (f" {skipped} nodes that no card assesses are left out." if skipped else "")

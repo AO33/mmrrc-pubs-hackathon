@@ -1,4 +1,8 @@
 {
+  "CL:0000108": {
+    "label": "cholinergic neuron",
+    "obsolete": false
+  },
   "CL:0000127": {
     "label": "astrocyte",
     "obsolete": false
@@ -39,8 +43,16 @@
     "label": "GABAergic interneuron",
     "obsolete": false
   },
+  "CL:0011020": {
+    "label": "neural progenitor cell",
+    "obsolete": false
+  },
   "CL:0020137": {
     "label": "brainstem serotonergic neuron",
+    "obsolete": false
+  },
+  "CL:1001571": {
+    "label": "hippocampal pyramidal neuron",
     "obsolete": false
   },
   "CL:4023016": {
@@ -227,6 +239,10 @@
     "label": "reduced long-term potentiation",
     "obsolete": false
   },
+  "MP:0001488": {
+    "label": "increased startle reflex",
+    "obsolete": false
+  },
   "MP:0001513": {
     "label": "limb grasping",
     "obsolete": false
@@ -263,6 +279,10 @@
     "label": "neurofibrillary tangles",
     "obsolete": false
   },
+  "MP:0003224": {
+    "label": "neuron degeneration",
+    "obsolete": false
+  },
   "MP:0003329": {
     "label": "amyloid beta deposits",
     "obsolete": false
@@ -273,6 +293,10 @@
   },
   "MP:0004250": {
     "label": "tau protein deposits",
+    "obsolete": false
+  },
+  "MP:0005293": {
+    "label": "impaired glucose tolerance",
     "obsolete": false
   },
   "MP:0005405": {
@@ -295,6 +319,10 @@
     "label": "decreased cerebral cortex pyramidal cell number",
     "obsolete": false
   },
+  "MP:0012307": {
+    "label": "impaired spatial learning",
+    "obsolete": false
+  },
   "MP:0012349": {
     "label": "increased susceptibility to induction of seizure by inducing agent",
     "obsolete": false
@@ -305,6 +333,10 @@
   },
   "MP:0014370": {
     "label": "impaired spatial working memory",
+    "obsolete": false
+  },
+  "MP:0020467": {
+    "label": "abnormal circadian behavior",
     "obsolete": false
   },
   "MP:0020844": {
@@ -331,6 +363,14 @@
     "label": "pancreas",
     "obsolete": false
   },
+  "UBERON:0001876": {
+    "label": "amygdala",
+    "obsolete": false
+  },
+  "UBERON:0001885": {
+    "label": "dentate gyrus of hippocampal formation",
+    "obsolete": false
+  },
   "UBERON:0001903": {
     "label": "thalamic reticular nucleus",
     "obsolete": false
@@ -347,12 +387,28 @@
     "label": "hippocampal formation",
     "obsolete": false
   },
+  "UBERON:0003881": {
+    "label": "CA1 field of hippocampus",
+    "obsolete": false
+  },
+  "UBERON:0004922": {
+    "label": "postnatal subventricular zone",
+    "obsolete": false
+  },
   "UBERON:0009918": {
     "label": "retrotrapezoid nucleus",
     "obsolete": false
   },
+  "UBERON:0010010": {
+    "label": "basal nucleus of telencephalon",
+    "obsolete": false
+  },
   "hgnc:620": {
     "label": "APP",
+    "obsolete": false
+  },
+  "hgnc:6893": {
+    "label": "MAPT",
     "obsolete": false
   },
   "hgnc:9508": {

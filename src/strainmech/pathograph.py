@@ -29,6 +29,29 @@ class _View:
         self.xy = (0.0, 0.0)
 
 
+class _Route:
+    """Receives an edge's waypoints from the layout (one per layer it crosses)."""
+
+    def __init__(self) -> None:
+        self.pts: list[tuple[float, float]] = []
+
+    def setpath(self, pts) -> None:
+        self.pts = [tuple(p) for p in pts]
+
+
+def _curve(points: list[tuple[float, float]]) -> str:
+    """Smooth path through the points, leaving and entering each one horizontally."""
+    d = [f"M{points[0][0]:.1f},{points[0][1]:.1f}"]
+    for (x0, y0), (x1, y1) in zip(points, points[1:]):
+        if abs(y1 - y0) < 0.5:
+            d.append(f"L{x1:.1f},{y1:.1f}")
+            continue
+        sign = 1 if x1 >= x0 else -1
+        bend = sign * max(18.0, abs(x1 - x0) / 2)
+        d.append(f"C{x0 + bend:.1f},{y0:.1f} {x1 - bend:.1f},{y1:.1f} {x1:.1f},{y1:.1f}")
+    return " ".join(d)
+
+
 def build(card: dict, anchor_prefix: str) -> str:
     """Return the pathograph SVG for one card, or "" when it has no edges."""
     modifiers: dict[str, list[str]] = {}
@@ -46,7 +69,7 @@ def build(card: dict, anchor_prefix: str) -> str:
         (m["name"], e["target"], bool(e.get("evidence")), e.get("description", ""))
         for m in card.get("mechanisms") or []
         for e in m.get("downstream") or []
-        if e["target"] in nodes
+        if e["target"] in nodes and e["target"] != m["name"]
     ]
     if not edges:
         return ""
@@ -72,7 +95,13 @@ def build(card: dict, anchor_prefix: str) -> str:
         v.view = _View(node["h"] + 14, NODE_W + 56)
         vertices[name] = v
 
-    graph = Graph(list(vertices.values()), [Edge(vertices[a], vertices[b]) for a, b, *_ in edges])
+    routes = [_Route() for _ in edges]
+    graph_edges = []
+    for (a, b, *_), route in zip(edges, routes):
+        edge = Edge(vertices[a], vertices[b])
+        edge.view = route
+        graph_edges.append(edge)
+    graph = Graph(list(vertices.values()), graph_edges)
     for component in graph.C:
         layout = SugiyamaLayout(component)
         layout.init_all()
@@ -80,6 +109,7 @@ def build(card: dict, anchor_prefix: str) -> str:
 
     # Stack connected components vertically.
     placed: dict[str, tuple[float, float]] = {}
+    shift: dict[str, tuple[float, float]] = {}
     offset = 0.0
     for component in sorted(graph.C, key=lambda c: -len(c.sV)):
         pts = {v.data: (v.view.xy[1], v.view.xy[0]) for v in component.sV}  # transpose
@@ -87,7 +117,8 @@ def build(card: dict, anchor_prefix: str) -> str:
         min_y = min(y - nodes[n]["h"] / 2 for n, (_, y) in pts.items())
         max_y = max(y + nodes[n]["h"] / 2 for n, (_, y) in pts.items())
         for n, (x, y) in pts.items():
-            placed[n] = (x - min_x + NODE_W / 2 + 4, y - min_y + offset + 6)
+            shift[n] = (NODE_W / 2 + 4 - min_x, offset + 6 - min_y)
+            placed[n] = (x + shift[n][0], y + shift[n][1])
         offset += max_y - min_y + 26
 
     width = max(x for x, _ in placed.values()) + NODE_W / 2 + 6
@@ -102,15 +133,20 @@ def build(card: dict, anchor_prefix: str) -> str:
         f'<defs><marker id="{marker}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
         'orient="auto-start-reverse"><path class="arrowhead" d="M0,1 L9,5 L0,9 z"/></marker></defs>',
     ]
-    for a, b, has_evidence, description in edges:
+    for (a, b, has_evidence, description), route in zip(edges, routes):
         (ax, ay), (bx, by) = placed[a], placed[b]
         if bx >= ax:
             x1, x2 = ax + NODE_W / 2, bx - NODE_W / 2 - 2
         else:  # back edge
             x1, x2 = ax - NODE_W / 2, bx + NODE_W / 2 + 2
-        bend = max(18.0, abs(x2 - x1) / 2)
         sign = 1 if bx >= ax else -1
-        d = f"M{x1:.1f},{ay:.1f} C{x1 + sign * bend:.1f},{ay:.1f} {x2 - sign * bend:.1f},{by:.1f} {x2:.1f},{by:.1f}"
+        # An edge that crosses a layer runs level through it, in the lane the layout kept free.
+        dx, dy = shift[a]
+        points = [(x1, ay)]
+        for gy, gx in route.pts[1:-1]:
+            points += [(gx + dx - sign * NODE_W / 2, gy + dy), (gx + dx + sign * NODE_W / 2, gy + dy)]
+        points.append((x2, by))
+        d = _curve(points)
         tip = f"{a} → {b}" + (f": {description}" if description else "") + ("" if has_evidence else " (no edge-specific quote)")
         cls = "edge" if has_evidence else "edge weak"
         out.append(f'<path class="{cls}" d="{d}" marker-end="url(#{marker})"/>')

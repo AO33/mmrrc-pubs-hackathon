@@ -1,0 +1,1216 @@
+id: 3xtg_ad
+name: 3xTg-AD
+model_type: DISEASE_MODEL
+summary: >-
+  3xTg-AD is a triple-transgenic Alzheimer model carrying co-integrated human
+  APP(Swedish) and tau(P301L) transgenes under a Thy1.2 element on a homozygous
+  Psen1 M146V knock-in, and is one of the few lines to develop both amyloid and
+  tau pathology together with age-progressive synaptic and cognitive deficits.
+  Buyers should note three caveats the literature stresses: the phenotype is
+  strongly sex-dependent (females show the aggressive amyloid pathology, while
+  the donating investigator and recent work report that males may no longer
+  reliably show the standard neuropathology yet die earlier); the mixed B6;129
+  background is not genetically replicable and backcrossing to C57BL/6 can
+  abolish the behavioral phenotype; and despite "neurodegeneration" phenotype
+  annotations, stereology reports hippocampal atrophy without frank neuron loss.
+strains:
+  - mmrrc_id: MMRRC:034830-JAX
+    rrid: RRID:MMRRC_034830-JAX
+    strain_designation: STOCK-Tg(APPSwe,tauP301L)1LfaPsen1tm1Mpm/Mmjax
+    background: mixed B6;129 (STOCK); involves 129S1/Sv * 129X1/SvJ * C57BL/6
+    equivalent_stocks:
+      - "JAX:004807"
+    gqc_summary: >-
+      Stock strain carrying the tm1Mpm allele of the Psen1 gene and the APPSwe
+      and tauP301L1Lfa transgenes under the Thy-1 promoter on mixed background.
+      The genetic background cannot be resolved for most of the genome with
+      MiniMUGA. 129S1/SvImJ, 129S4/SvJaeJ, 129X1/SvJ, and C57BL/6J were detected
+      with diagnostic alleles. The genome of this strain is not replicable, but
+      less than 3% of the genome is segregating. This GQC report is based on the
+      MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain
+      GQC Report
+    gqc_report_url: https://www.mmrrc.org/icc/strains/repository/34830/34830_GQC_Report.pdf?access=public
+    notes: >-
+      Mixed B6;129 background; MGI alleles on the catalog page MGI:1930937
+      (Psen1<tm1Mpm>) and MGI:2672831 (Tg(APPSwe,tauP301L)1Lfa). 341 orders over
+      3 years.
+
+genetic_components:
+  - name: Tg(APPSwe,tauP301L)1Lfa
+    component_type: TRANSGENE
+    allele:
+      id: MGI:2672831
+      label: Tg(APPSwe,tauP301L)1Lfa
+    genes:
+      - preferred_term: human amyloid beta precursor protein (APPswe)
+        term:
+          id: hgnc:620
+          label: APP
+      - preferred_term: human microtubule-associated protein tau (P301L)
+        term:
+          id: hgnc:6893
+          label: MAPT
+    variants:
+      - "APP K670N/M671L (Swedish)"
+      - "tau P301L"
+    regulatory_elements: mouse Thy1 (Thy1.2) regulatory element
+    description: >-
+      Two independent mutant human transgenes, APP(Swedish) and tau(P301L),
+      co-injected into single-cell embryos and integrated at the same locus
+      under the Thy1.2 element, so both segregate together as one allele.
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Both transgenes integrated at the same locus and are under the control of the mouse Thy1.2 regulatory element."
+        explanation: Catalog states the two transgenes are co-integrated at one locus under Thy1.2.
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "we derived a triple-transgenic model (3xTg-AD) harboring PS1(M146V), APP(Swe), and tau(P301L) transgenes."
+        explanation: Primary report names the APP(Swe) and tau(P301L) transgenes carried by the model.
+  - name: Psen1 M146V knock-in
+    component_type: KNOCK_IN
+    allele:
+      id: MGI:1930937
+      label: Psen1<tm1Mpm>
+    genes:
+      - preferred_term: mouse presenilin 1
+        term:
+          id: MGI:1202717
+          label: Psen1
+    variants:
+      - "PS1 M146V"
+    description: >-
+      A targeted M146V familial-AD mutation knocked into the endogenous mouse
+      Psen1 gene and expressed at normal physiological levels; the transgenes
+      were injected into embryos homozygous for this allele.
+    evidence:
+      - reference: PMID:9883847
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We generated PS1 mutant mice (PS1M146VKI) that express the PS1 M146V targeted allele at normal physiological levels."
+        explanation: Describes the PS1 M146V knock-in allele that forms the genetic basis of the line.
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "we microinjected two transgenes into single-cell embryos from homozygous PS1(M146V) knockin mice, generating mice with the same genetic background."
+        explanation: States the transgenes were injected into homozygous PS1 M146V knock-in embryos.
+
+modeled_conditions:
+  - name: Alzheimer disease
+    disease_term:
+      preferred_term: Alzheimer disease
+      term:
+        id: MONDO:0004975
+        label: Alzheimer disease
+    dismech_entry: Alzheimer_Disease
+    relationship: MODELS
+    description: >-
+      Used to study familial Alzheimer disease; the model reproduces both the
+      amyloid-beta plaque and the neurofibrillary tangle lesions in
+      AD-relevant brain regions.
+    evidence:
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The recapitulation of salient features of AD in these mice clarifies the relationships between Abeta, synaptic dysfunction, and tangles and provides a valuable model for evaluating potential AD therapeutics as the impact on both lesions can be assessed."
+        explanation: Primary report frames the line as an AD model reproducing both signature lesions.
+
+mechanisms:
+  - name: CNS transgene overexpression
+    description: >-
+      Translation of the overexpressed APP(Swe), tau(P301L) and PS1(M146V)
+      alleles is restricted to the CNS, notably hippocampus and cortex, driving
+      the downstream pathology.
+    biological_scale: MOLECULAR
+    locations:
+      - preferred_term: hippocampal formation
+        term:
+          id: UBERON:0002421
+          label: hippocampal formation
+      - preferred_term: cerebral cortex
+        term:
+          id: UBERON:0000956
+          label: cerebral cortex
+    downstream:
+      - target: Intraneuronal amyloid-beta accumulation
+      - target: Tau hyperphosphorylation
+      - target: ER ryanodine-receptor calcium dysregulation
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Translation of the overexpressed transgenes appears to be restricted to the central nervous system, notably in Alzheimer's disease-relevant areas including the hippocampus and cerebral cortex."
+        explanation: Catalog states transgene expression is restricted to AD-relevant CNS regions.
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Transgene expression is driven by Thy1 (Thy1.2) regulatory elements."
+        explanation: Names the Thy1.2 element driving expression.
+  - name: Intraneuronal amyloid-beta accumulation
+    description: >-
+      Intracellular amyloid-beta immunoreactivity appears early, by 3-4 months,
+      in hippocampus and amygdala, and correlates with the earliest synaptic
+      and cognitive changes. One study argues the early intraneuronal material
+      shares epitopes with full-length APP rather than free Abeta.
+    biological_scale: CELLULAR
+    onset: 3-4 months
+    cell_types:
+      - preferred_term: neuron
+        term:
+          id: CL:0000540
+          label: neuron
+    locations:
+      - preferred_term: hippocampal formation
+        term:
+          id: UBERON:0002421
+          label: hippocampal formation
+      - preferred_term: amygdala
+        term:
+          id: UBERON:0001876
+          label: amygdala
+    downstream:
+      - target: Extracellular amyloid plaque deposition
+      - target: Synaptic transmission and LTP impairment
+        evidence:
+          - reference: PMID:12895417
+            supports: SUPPORT
+            evidence_source: MODEL_ORGANISM
+            snippet: "Deficits in long-term synaptic plasticity correlate with the accumulation of intraneuronal Abeta."
+            explanation: Links intraneuronal Abeta to the synaptic plasticity deficit.
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "A progressive increase in amyloid beta peptide deposition is observed, with intracellular immunoreactivity being detected in some brain regions as early as 3-4 months."
+        explanation: Catalog dates intracellular amyloid-beta immunoreactivity to 3-4 months.
+      - reference: PMID:15748844
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The earliest cognitive impairment manifests at 4 months as a deficit in long-term retention and correlates with the accumulation of intraneuronal Abeta in the hippocampus and amygdala."
+        explanation: Locates early intraneuronal Abeta to hippocampus and amygdala at 4 months.
+      - reference: PMID:21613482
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found that the intraneuronal material shared epitopes with full-length APP but not free Aβ."
+        explanation: Disputes that the early intraneuronal immunoreactivity is free Abeta rather than APP.
+  - name: Extracellular amyloid plaque deposition
+    description: >-
+      Extracellular Abeta plaques develop with age; reports place first
+      hippocampal plaques around 6 months and cortical/entorhinal plaques by
+      12 months, with plaques initiating in cortex and progressing to
+      hippocampus in the original characterization.
+    biological_scale: TISSUE
+    onset: 6 months (hippocampus)
+    locations:
+      - preferred_term: hippocampal formation
+        term:
+          id: UBERON:0002421
+          label: hippocampal formation
+      - preferred_term: cerebral cortex
+        term:
+          id: UBERON:0000956
+          label: cerebral cortex
+    downstream:
+      - target: Microglial activation and neuroinflammation
+    evidence:
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found that ~80% of the mice analyzed had Aβ plaques in the caudal hippocampus at 6 months of age, while 100% of them had Aβ plaques in the hippocampus at 12 months of age."
+        explanation: Dates hippocampal plaque onset to 6 months in female 3xTg-AD mice.
+      - reference: PMID:14643377
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We find that Abeta deposits initiate in the cortex and progress to the hippocampus with aging, whereas tau pathology is first apparent in the hippocampus and then progresses to the cortex."
+        explanation: Describes the regional progression of plaque deposition.
+  - name: Tau hyperphosphorylation
+    description: >-
+      Phosphorylated tau (Ser202/Thr205, Ser422) is present in the hippocampus
+      of all mice by 6 months, preceding frank tangle aggregation.
+    biological_scale: CELLULAR
+    onset: 6 months
+    locations:
+      - preferred_term: hippocampal formation
+        term:
+          id: UBERON:0002421
+          label: hippocampal formation
+    downstream:
+      - target: Neurofibrillary tangle formation
+    evidence:
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Phosphorylated Tau at Ser202/Thr205 and Ser422 was apparent in the hippocampus of 100% of 6-month-old mice, while only 50% of mice showed tau phosphorylation at Thr212/Ser214 at this age."
+        explanation: Dates hippocampal tau hyperphosphorylation to 6 months.
+  - name: Neurofibrillary tangle formation
+    description: >-
+      Aggregates of conformationally altered and hyperphosphorylated tau are
+      detected in the hippocampus between 12 and 15 months, the only widely
+      used AD model to show both plaques and tangles.
+    biological_scale: TISSUE
+    onset: 12-15 months
+    locations:
+      - preferred_term: hippocampal formation
+        term:
+          id: UBERON:0002421
+          label: hippocampal formation
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Between 12-15 months aggregates of conformationally altered and hyperphosphorylated tau are detected in the hippocampus."
+        explanation: Catalog dates tangle aggregation to 12-15 months in the hippocampus.
+  - name: Amyloid-dependent promotion of tau pathology
+    description: >-
+      Whether amyloid drives tau is contested in this line. The original
+      characterization reports amyloid deposition develops before tangles,
+      consistent with the amyloid cascade; a BACE-knockout cross reports tau
+      lesions form independently of Abeta peptide generation.
+    biological_scale: MOLECULAR
+    downstream:
+      - target: Neurofibrillary tangle formation
+    evidence:
+      - reference: PMID:14643377
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Despite equivalent overexpression of the human betaAPP and human tau transgenes, Abeta deposition develops prior to the tangle pathology, consistent with the amyloid cascade hypothesis."
+        explanation: Supports amyloid preceding and driving tangle pathology.
+      - reference: PMID:21613482
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "the formation of tau lesions was not different between 3xTg-AD versus 3xTg-AD/BACE(-/-) mice, thereby demonstrating that tau pathology forms independently from Aβ peptide generation in this mouse model."
+        explanation: Refutes amyloid-dependence of tau pathology using a BACE-null cross.
+  - name: ER ryanodine-receptor calcium dysregulation
+    description: >-
+      Before histopathology, young 3xTg-AD CA1 neurons show markedly increased
+      ryanodine-receptor-evoked ER calcium release, with RyR2 upregulated more
+      than fivefold, consistent with the presenilin-driven calcium defect.
+    biological_scale: MOLECULAR
+    onset: 6-8 weeks
+    cell_types:
+      - preferred_term: hippocampal pyramidal neuron
+        term:
+          id: CL:1001571
+          label: hippocampal pyramidal neuron
+    downstream:
+      - target: Synaptic transmission and LTP impairment
+    evidence:
+      - reference: PMID:19641109
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "we show a marked increase in ryanodine receptor (RyR)-evoked calcium release within synapse-dense regions of CA1 pyramidal neurons."
+        explanation: Shows exaggerated RyR-evoked ER calcium release in young 3xTg-AD CA1 neurons.
+      - reference: PMID:19641109
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the RyR2 isoform was found to be selectively increased more than fivefold in the hippocampus of 3xTg-AD mice relative to the NonTg controls."
+        explanation: Quantifies the RyR2 upregulation underlying the calcium defect.
+  - name: Synaptic transmission and LTP impairment
+    description: >-
+      Synaptic transmission and long-term potentiation are impaired by 6 months,
+      and LTP deficits manifest before plaque and tangle pathology.
+    biological_scale: CELLULAR
+    onset: 6 months
+    downstream:
+      - target: Reduced long-term potentiation
+      - target: Impaired spatial learning and memory
+    evidence:
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Synaptic dysfunction, including LTP deficits, manifests in an age-related manner, but before plaque and tangle pathology."
+        explanation: Establishes LTP deficits preceding the hallmark lesions.
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Synaptic transmission and long-term potentiation are demonstrably impaired in mice 6 months of age."
+        explanation: Catalog dates synaptic/LTP impairment to 6 months.
+  - name: Mitochondrial bioenergetic deficit and oxidative stress
+    description: >-
+      Mitochondrial respiration and pyruvate dehydrogenase decline as early as
+      3 months in females, accompanied by increased oxidative stress; male and
+      female trajectories differ, with lifelong reduced respiration in males.
+    biological_scale: CELLULAR
+    onset: 3 months
+    evidence:
+      - reference: PMID:19667196
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Mitochondrial dysfunction in the 3xTg-AD brain was evidenced by decreased mitochondrial respiration and decreased pyruvate dehydrogenase (PDH) protein level and activity as early as 3 months of age."
+        explanation: Dates mitochondrial respiratory deficit to 3 months in females.
+      - reference: PMID:19667196
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "3xTg-AD mice also exhibited increased oxidative stress as manifested by increased hydrogen peroxide production and lipid peroxidation."
+        explanation: Documents the accompanying oxidative stress.
+  - name: Microglial activation and neuroinflammation
+    description: >-
+      Microglia activate in a progressive, age-dependent manner that correlates
+      with the onset of fibrillar plaque accumulation and tau
+      hyperphosphorylation; neuroinflammation is first evident around 6 months.
+    biological_scale: CELLULAR
+    onset: 6 months
+    cell_types:
+      - preferred_term: microglial cell
+        term:
+          id: CL:0000129
+          label: microglial cell
+    evidence:
+      - reference: PMID:16192374
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We find that microglia became activated in a progressive and age-dependent manner, and this activation correlated with the onset of fibrillar amyloidbeta-peptide plaque accumulation and tau hyperphosphorylation."
+        explanation: Describes progressive microglial activation tied to plaque and tau onset.
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Neuroinflammation was first evident in 6-month-old mice and increased as a function of age."
+        explanation: Dates onset of neuroinflammation to 6 months.
+  - name: Astroglial atrophy and plaque-associated astrogliosis
+    description: >-
+      Generalised hippocampal astroglial atrophy precedes a restricted,
+      plaque-related astrogliosis, with reduced glutamine-synthetase-positive
+      astrocytes from 12 months.
+    biological_scale: CELLULAR
+    onset: 12 months
+    cell_types:
+      - preferred_term: astrocyte
+        term:
+          id: CL:0000127
+          label: astrocyte
+    locations:
+      - preferred_term: dentate gyrus of hippocampal formation
+        term:
+          id: UBERON:0001885
+          label: dentate gyrus of hippocampal formation
+    evidence:
+      - reference: PMID:21801442
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In the triple transgenic mouse model of AD (3xTg-AD) generalised hippocampal astroglia atrophy precedes a restricted and specific β-amyloid (Aβ) plaque-related astrogliosis."
+        explanation: Describes astroglial atrophy preceding plaque-related astrogliosis.
+      - reference: PMID:21801442
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found a significant reduction in Nv (number of cell/mm3) of GS immunoreactive (GS-IR) astrocytes starting from 12 months (28.59%) of age in the DG"
+        explanation: Dates and quantifies the loss of glutamine-synthetase-positive astrocytes.
+  - name: Impaired adult neurogenesis
+    description: >-
+      Adult neurogenesis is widely reduced in both hippocampal and
+      subventricular niches, with accelerated age-related decline apparent
+      before plaques or tangles.
+    biological_scale: CELLULAR
+    onset: before plaques/tangles
+    cell_types:
+      - preferred_term: neural progenitor cell
+        term:
+          id: CL:0011020
+          label: neural progenitor cell
+    locations:
+      - preferred_term: postnatal subventricular zone
+        term:
+          id: UBERON:0004922
+          label: postnatal subventricular zone
+    downstream:
+      - target: Impaired spatial learning and memory
+    evidence:
+      - reference: PMID:20726889
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "we found that 3xTg mice had decreased numbers of (i) proliferating cells, (ii) early lineage neural progenitors, and (iii) neuroblasts at middle age (11months old) and old age (18months old)."
+        explanation: Documents reduced neurogenesis across niches.
+      - reference: PMID:20726889
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "there was a marked acceleration of age-related decreases in 3xTg mice, which affected multiple stages of neurogenesis and was clearly apparent prior to the development of amyloid plaques or neurofibrillary tangles."
+        explanation: Shows the neurogenesis deficit precedes hallmark lesions.
+  - name: Cholinergic marker loss in basal forebrain
+    description: >-
+      Choline acetyltransferase immunoreactivity falls in the nucleus basalis of
+      Meynert and cortical/hippocampal fibers, consistent with a basal forebrain
+      cholinergic deficit; attention deficits are rescued by donepezil.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: cholinergic neuron
+        term:
+          id: CL:0000108
+          label: cholinergic neuron
+    locations:
+      - preferred_term: basal nucleus of telencephalon
+        term:
+          id: UBERON:0010010
+          label: basal nucleus of telencephalon
+    evidence:
+      - reference: PMID:25261598
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We observed significant decreases in the number of ChAT-immunoreactive cells in the Meynert nucleus and of fibers in the frontal motor cortex and hippocampal CA1 area in transgenic mice compared with control mice."
+        explanation: Documents loss of ChAT-positive cells in basal forebrain and projection regions.
+      - reference: PMID:21368062
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the ability to sustain attention was enhanced by the cholinesterase inhibitor donepezil (Aricept)."
+        explanation: Donepezil rescue indicates a functional cholinergic deficit.
+  - name: Hippocampal atrophy and ventricular enlargement without neuron loss
+    description: >-
+      Structural imaging shows early hippocampal volume loss and markedly
+      enlarged ventricles, but stereology attributes CA1 atrophy to reduced
+      neuronal volume rather than neuron loss.
+    biological_scale: TISSUE
+    onset: 2-4 months
+    locations:
+      - preferred_term: hippocampal formation
+        term:
+          id: UBERON:0002421
+          label: hippocampal formation
+      - preferred_term: CA1 field of hippocampus
+        term:
+          id: UBERON:0003881
+          label: CA1 field of hippocampus
+    evidence:
+      - reference: PMID:30816415
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Substantial early reduction of hippocampal volume started at month 4 and progressed over 8/12 and 16 months."
+        explanation: Dates and tracks early progressive hippocampal volume loss.
+      - reference: PMID:30967770
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "ventricular volume in the 3xTg-AD was four times larger than controls."
+        explanation: Documents marked ventricular enlargement at 2 months.
+      - reference: PMID:27777112
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "3xTg-AD mice displayed CA1 pyramidal layer atrophy that is likely due to reduced neuronal volume because of the absence of neuronal loss."
+        explanation: Attributes atrophy to reduced neuronal volume, not neuron loss.
+
+phenotypes:
+  - name: Reduced long-term potentiation
+    phenotype_term:
+      preferred_term: reduced long-term potentiation
+      term:
+        id: MP:0001473
+        label: reduced long-term potentiation
+    onset: 6 months
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Synaptic dysfunction, including LTP deficits, manifests in an age-related manner, but before plaque and tangle pathology."
+        explanation: Reports age-related LTP deficits.
+  - name: Impaired spatial learning and memory
+    phenotype_term:
+      preferred_term: impaired spatial learning
+      term:
+        id: MP:0012307
+        label: impaired spatial learning
+    onset: 4-6 months
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: PMID:25896362
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The 3xTg-AD mice had impaired learning and memory in the Barnes maze but performed better than B6129SF2 wildtype mice in the Y-Maze and in contextual fear conditioning."
+        explanation: Documents spatial learning/memory deficit (with task-dependent exceptions) at 6.5 months.
+      - reference: PMID:18045930
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In gonadally intact female 3xTg-AD mice, AD-like neuropathology was apparent by 3 months of age and progressively increased through age 12 months, a time course that was paralleled by behavioral impairment."
+        explanation: Links progressive neuropathology to behavioral impairment in females.
+  - name: Impaired spatial working memory
+    phenotype_term:
+      preferred_term: abnormal spatial working memory
+      term:
+        id: MP:0008428
+        label: abnormal spatial working memory
+    onset: 2-3 months
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: PMID:26385257
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the younger (3month old) 3xTg-AD mice were as impaired in the spatial working memory task as the older (8month old) 3xTg-AD mice when compared with age-matched NonTg control animals."
+        explanation: Shows working memory deficit as early as 3 months.
+      - reference: PMID:25446812
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "these mice show memory deficits as early as two months of age, suggesting that the genes underlying reference and working memory in these mice cause deficits from an early age."
+        explanation: Reports early (2-month) working/reference memory deficits.
+  - name: Amyloid beta deposits
+    phenotype_term:
+      preferred_term: amyloid beta deposits
+      term:
+        id: MP:0003329
+        label: amyloid beta deposits
+    onset: intracellular 3-4 months; plaques ~6 months
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found that ~80% of the mice analyzed had Aβ plaques in the caudal hippocampus at 6 months of age, while 100% of them had Aβ plaques in the hippocampus at 12 months of age."
+        explanation: Documents amyloid-beta plaque deposits and their age course.
+  - name: Neurofibrillary tangles
+    phenotype_term:
+      preferred_term: neurofibrillary tangles
+      term:
+        id: MP:0003214
+        label: neurofibrillary tangles
+    onset: 12-15 months
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Between 12-15 months aggregates of conformationally altered and hyperphosphorylated tau are detected in the hippocampus."
+        explanation: Catalog dates tangle pathology to 12-15 months.
+  - name: Tau protein deposits
+    phenotype_term:
+      preferred_term: tau protein deposits
+      term:
+        id: MP:0004250
+        label: tau protein deposits
+    onset: 6 months (hyperphosphorylated tau)
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Phosphorylated Tau at Ser202/Thr205 and Ser422 was apparent in the hippocampus of 100% of 6-month-old mice, while only 50% of mice showed tau phosphorylation at Thr212/Ser214 at this age."
+        explanation: Documents phosphorylated tau deposits in the hippocampus by 6 months.
+  - name: Increased anxiety-related response
+    phenotype_term:
+      preferred_term: increased anxiety-related response
+      term:
+        id: MP:0001363
+        label: increased anxiety-related response
+    onset: aged
+    genotype: homozygous (3xTg-AD), aged females
+    evidence:
+      - reference: PMID:20558146
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Aged 3xTg-AD females exhibited a higher level of fear and anxiety demonstrated by increased restlessness, startle responses, and freezing behaviors."
+        explanation: Reports heightened anxiety-related behavior in aged females.
+  - name: Increased circulating corticosterone level
+    phenotype_term:
+      preferred_term: increased circulating corticosterone level
+      term:
+        id: MP:0001745
+        label: increased circulating corticosterone level
+    onset: young
+    genotype: homozygous (3xTg-AD), young females
+    evidence:
+      - reference: PMID:17659878
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "young female 3xTg-AD mice show markedly heightened corticosterone response after 5 days of MWM training compared to age-matched male 3xTg-AD mice"
+        explanation: Documents a heightened corticosterone stress response in young females.
+  - name: Microgliosis
+    phenotype_term:
+      preferred_term: microgliosis
+      term:
+        id: MP:0008918
+        label: microgliosis
+    onset: 6 months
+    genotype: homozygous (3xTg-AD)
+    evidence:
+      - reference: PMID:16192374
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We find that microglia became activated in a progressive and age-dependent manner, and this activation correlated with the onset of fibrillar amyloidbeta-peptide plaque accumulation and tau hyperphosphorylation."
+        explanation: Documents progressive microglial activation.
+  - name: Increased startle reflex
+    phenotype_term:
+      preferred_term: increased startle reflex
+      term:
+        id: MP:0001488
+        label: increased startle reflex
+    onset: aged
+    genotype: homozygous (3xTg-AD), aged females
+    evidence:
+      - reference: PMID:20558146
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Aged 3xTg-AD females exhibited a higher level of fear and anxiety demonstrated by increased restlessness, startle responses, and freezing behaviors."
+        explanation: Reports increased startle responses in aged females.
+  - name: Premature death
+    phenotype_term:
+      preferred_term: premature death
+      term:
+        id: MP:0002083
+        label: premature death
+    onset: 300-600 days
+    genotype: homozygous (3xTg-AD), males most affected
+    evidence:
+      - reference: PMID:29946252
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Male 3xTg-AD mice aged 300-600 days had higher FI scores (Mean FI = 0.21 ± 0.03) than either male WT (Mean FI = 0.15 ± 0.01) or female 3xTg-AD mice (Mean FI = 0.10 ± 0.01), and the elevated frailty scores were accompanied by parallel increases in mortality."
+        explanation: Documents higher frailty and mortality in male 3xTg-AD mice.
+  - name: Impaired glucose tolerance
+    phenotype_term:
+      preferred_term: impaired glucose tolerance
+      term:
+        id: MP:0005293
+        label: impaired glucose tolerance
+    onset: 14 months
+    genotype: homozygous (3xTg-AD), females
+    evidence:
+      - reference: PMID:26108977
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "female 3xTg-AD mice displayed a significant deterioration in glucose tolerance (AUC, +118% vs. non-Tg mice at 14 mo)."
+        explanation: Documents age-dependent glucose intolerance in females.
+  - name: Abnormal circadian behavior
+    phenotype_term:
+      preferred_term: abnormal circadian behavior
+      term:
+        id: MP:0020467
+        label: abnormal circadian behavior
+    onset: before AD pathology
+    genotype: homozygous (3xTg-AD), both sexes
+    evidence:
+      - reference: PMID:20471965
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Both male and female 3xTg-AD mice demonstrated alterations to their circadian pacemaker with decreased nocturnal behavior when compared to controls."
+        explanation: Documents circadian disturbance preceding pathology in both sexes.
+
+human_alignment:
+  - dismech_entry: Alzheimer_Disease
+    target: Amyloid Plaque Formation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      The model develops age-progressive extracellular amyloid-beta plaques in
+      AD-relevant regions, as in human AD.
+    model_mechanisms:
+      - Extracellular amyloid plaque deposition
+      - Amyloid beta deposits
+    evidence:
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found that ~80% of the mice analyzed had Aβ plaques in the caudal hippocampus at 6 months of age, while 100% of them had Aβ plaques in the hippocampus at 12 months of age."
+        explanation: Confirms development of amyloid plaques matching the human node.
+  - dismech_entry: Alzheimer_Disease
+    target: Neurofibrillary Tangle Formation
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Hyperphosphorylated, conformationally altered tau aggregates form in the
+      hippocampus, but the driving mutation (tau P301L) is a frontotemporal
+      dementia (FTDP-17) mutation not found in Alzheimer disease, and tangles
+      appear only late.
+    limitations: >-
+      Tangle pathology is driven by the human P301L mutation, which causes
+      inherited FTDP-17 rather than Alzheimer disease, so the tau lesion is not
+      a native AD mechanism; aggregation is late (12-15 months).
+    model_mechanisms:
+      - Neurofibrillary tangle formation
+      - Tau hyperphosphorylation
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Between 12-15 months aggregates of conformationally altered and hyperphosphorylated tau are detected in the hippocampus."
+        explanation: Confirms tangle formation but dates it late.
+      - reference: PMID:9641683
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "We have now sequenced tau in FTDP-17 families and identified three missense mutations (G272V, P301L and R406W) and three mutations in the 5' splice site of exon 10."
+        explanation: Establishes P301L as an FTDP-17 (not AD) mutation, the translational caveat.
+  - dismech_entry: Alzheimer_Disease
+    target: Synaptic Dysfunction
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      Synaptic transmission and LTP are impaired early, before plaque and tangle
+      pathology, mirroring the early synaptic failure of human AD.
+    model_mechanisms:
+      - Synaptic transmission and LTP impairment
+      - Reduced long-term potentiation
+    evidence:
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Synaptic dysfunction, including LTP deficits, manifests in an age-related manner, but before plaque and tangle pathology."
+        explanation: Confirms early synaptic dysfunction.
+  - dismech_entry: Alzheimer_Disease
+    target: Neuroinflammation
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Progressive, age-dependent microglial activation tracks plaque and tau
+      onset, as in human AD neuroinflammation.
+    model_mechanisms:
+      - Microglial activation and neuroinflammation
+      - Microgliosis
+    evidence:
+      - reference: PMID:16192374
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We find that microglia became activated in a progressive and age-dependent manner, and this activation correlated with the onset of fibrillar amyloidbeta-peptide plaque accumulation and tau hyperphosphorylation."
+        explanation: Confirms neuroinflammation coupled to pathology onset.
+  - dismech_entry: Alzheimer_Disease
+    target: Oxidative Stress
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      The brain shows increased oxidative stress markers, present early and
+      coincident with mitochondrial dysfunction.
+    model_mechanisms:
+      - Mitochondrial bioenergetic deficit and oxidative stress
+    evidence:
+      - reference: PMID:19667196
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "3xTg-AD mice also exhibited increased oxidative stress as manifested by increased hydrogen peroxide production and lipid peroxidation."
+        explanation: Confirms oxidative stress in the model brain.
+  - dismech_entry: Alzheimer_Disease
+    target: Mitochondrial Quality-Control Failure
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      The model shows early mitochondrial respiratory and bioenergetic deficits,
+      but these abstracts demonstrate respiratory/oxidative dysfunction rather
+      than a specific mitophagy or quality-control failure.
+    limitations: >-
+      Evidence in 3xTg-AD is for reduced respiration and oxidative stress; the
+      mitophagy/quality-control arm of the human node is not directly shown in
+      this line, and mitochondrial trajectories differ by sex.
+    model_mechanisms:
+      - Mitochondrial bioenergetic deficit and oxidative stress
+    evidence:
+      - reference: PMID:19667196
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Mitochondrial dysfunction in the 3xTg-AD brain was evidenced by decreased mitochondrial respiration and decreased pyruvate dehydrogenase (PDH) protein level and activity as early as 3 months of age."
+        explanation: Shows mitochondrial respiratory deficit, partially aligning with the node.
+      - reference: PMID:21871538
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Classical AD genetic changes incorporated into the 3XTg-AD (APP, Tau, PS1) mouse result in reduced forebrain size, life-long reduced mitochondrial respiration in 3XTg-AD males, and initially elevated respiration and complex I and IV activities in 3XTg-AD females which markedly declines with age."
+        explanation: Documents sex-divergent mitochondrial respiration trajectories.
+  - dismech_entry: Alzheimer_Disease
+    target: Vascular Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: >-
+      Blood-brain-barrier disruption is reported, but only very late in the
+      lifespan.
+    limitations: >-
+      BBB permeability is disrupted only at 16 months, so the model captures
+      late-stage, not early, vascular/BBB dysfunction within the abstracts read.
+    model_mechanisms:
+      - Hippocampal atrophy and ventricular enlargement without neuron loss
+    evidence:
+      - reference: PMID:30816415
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "BBB was disrupted only at month 16."
+        explanation: Shows BBB disruption but only at late age.
+  - dismech_entry: Alzheimer_Disease
+    target: Cortical and Entorhinal Neuronal Loss
+    relationship: FAILS_TO_RECAPITULATE
+    fidelity: LOW
+    description: >-
+      Despite hippocampal atrophy, stereology attributes CA1 pyramidal layer
+      atrophy to reduced neuronal volume and reports an absence of neuronal
+      loss, unlike the frank neuron loss of human AD.
+    limitations: >-
+      Hippocampal (CA1) atrophy is due to reduced neuronal volume, not neuron
+      loss; the model does not reproduce the neuronal loss of the human node in
+      the abstracts read.
+    model_mechanisms:
+      - Hippocampal atrophy and ventricular enlargement without neuron loss
+    evidence:
+      - reference: PMID:27777112
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "3xTg-AD mice displayed CA1 pyramidal layer atrophy that is likely due to reduced neuronal volume because of the absence of neuronal loss."
+        explanation: Stereology shows atrophy without neuron loss, so the neuronal-loss node is not recapitulated.
+  - dismech_entry: Alzheimer_Disease
+    target: Basal Forebrain Cholinergic Neuron Degeneration
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Choline acetyltransferase-positive cells decline in the nucleus basalis of
+      Meynert and projection regions, with donepezil-responsive attention
+      deficits, consistent with a cholinergic deficit.
+    limitations: >-
+      The evidence is reduced ChAT immunoreactivity/cell counts rather than
+      demonstrated death of basal forebrain cholinergic projection neurons.
+    model_mechanisms:
+      - Cholinergic marker loss in basal forebrain
+    evidence:
+      - reference: PMID:25261598
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We observed significant decreases in the number of ChAT-immunoreactive cells in the Meynert nucleus and of fibers in the frontal motor cortex and hippocampal CA1 area in transgenic mice compared with control mice."
+        explanation: Shows loss of cholinergic markers in basal forebrain.
+  - dismech_entry: Alzheimer_Disease
+    target: Oligodendrocyte and Myelin Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: >-
+      Myelin ultrastructure is abnormal with altered oligodendrocyte-lineage
+      markers in the temporal lobe.
+    limitations: >-
+      Shown as abnormal myelin sheaths and oligodendrocyte-marker changes in one
+      study; the upstream-contributor role proposed for the human node is not
+      established in this line.
+    model_mechanisms:
+      - Astroglial atrophy and plaque-associated astrogliosis
+    evidence:
+      - reference: PMID:37730187
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "myelin ultrastructure demonstrated a higher percentage of loose and granulated myelin sheath around axons in the temporal lobe in the AC, as compared with the NC group"
+        explanation: Documents abnormal myelin in 3xTg-AD mice.
+  - dismech_entry: Alzheimer_Disease
+    target: Cortical Structural Connectivity Degeneration
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: >-
+      Interhemispheric hippocampal functional connectivity is decreased and
+      white-matter diffusion metrics are altered very early, before plaque
+      accumulation.
+    limitations: >-
+      Evidence is early connectivity/white-matter change by imaging at 2 months
+      rather than the large-scale cortical network degeneration of the human
+      node.
+    model_mechanisms:
+      - Hippocampal atrophy and ventricular enlargement without neuron loss
+    evidence:
+      - reference: PMID:30967770
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Interhemispheric hippocampal connectivity was decreased in the 3xTg-AD while connectivity in the caudate putamen (CPu) was similar to controls."
+        explanation: Documents early reduced interhemispheric connectivity.
+
+modifiers:
+  - name: Sex (females show more aggressive amyloid pathology)
+    modifier_type: SEX
+    description: >-
+      Females develop significantly greater amyloid-beta burden and larger
+      behavioral deficits than age-matched males, while phospho-tau levels are
+      not affected by sex.
+    affects:
+      - Amyloid beta deposits
+      - Impaired spatial learning and memory
+    evidence:
+      - reference: PMID:20934413
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found that female 3xTg-AD mice exhibit significantly greater Aβ burden and larger behavioral deficits than age-matched males."
+        explanation: Females show greater amyloid and behavioral deficits.
+      - reference: PMID:18486110
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "gender did not affect the levels of phosphorylated tau in 3xTg-AD mice."
+        explanation: Shows the sex effect is specific to amyloid, not tau.
+  - name: Phenotype attenuation and higher mortality in males (drift)
+    modifier_type: TRANSGENE_INSTABILITY
+    description: >-
+      The donating investigator reported in 2014 that male carriers may not show
+      the originally described traits, and recent longitudinal work finds males
+      no longer consistently show standard neuropathology yet die earlier; the
+      line's pathology has drifted since its creation.
+    affects:
+      - Amyloid beta deposits
+      - Neurofibrillary tangles
+      - Premature death
+    strains:
+      - MMRRC:034830-JAX
+    evidence:
+      - reference: MMRRC:034830-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The donating investigator communicated in February 2014 that, in contrast to the initial observations, male transgenic mice may not exhibit the phenotypic traits originally described."
+        explanation: Catalog records loss of the male phenotype.
+      - reference: PMID:38909241
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "male 3xTg-AD mice, developed to model Alzheimer's disease, no longer consistently exhibit standard Alzheimer's neuropathology yet experience higher rates of mortality"
+        explanation: Confirms male phenotype attenuation with higher mortality.
+      - reference: PMID:35140584
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "comment on drift that has occurred in the development of pathology in this line since its development 20 years ago."
+        explanation: Documents phenotype drift over the line's history.
+  - name: Genetic background (backcross to C57BL/6 abolishes behavioral phenotype)
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      On the original mixed B6;129 hybrid background the behavioral phenotype is
+      present, but backcrossing to C57BL/6 abolishes the behavioral phenotype
+      while amyloid pathology persists; background also strongly affects
+      apathy-like behavior but not C99 or synaptic alterations.
+    affects:
+      - Impaired spatial learning and memory
+    evidence:
+      - reference: PMID:23670818
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the 3xTg mice lost the behavioral phenotype that was present in the original 3xTg mouse maintained on a hybrid background."
+        explanation: Backcrossing to C57BL/6 abolished the behavioral phenotype.
+      - reference: PMID:27040141
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We backcrossed 3xTgAD mice to C57BL/6 and found that the genetic background had no influence on either C99 accumulation or synaptic plasticity alterations, but strongly affected the apathy-like behavior."
+        explanation: Shows background selectively affects behavior.
+  - name: Zygosity / genotype load
+    modifier_type: ZYGOSITY
+    description: >-
+      Amyloid precursor protein levels and anxiety-like profiles differ by
+      transgene genetic load (homozygous vs heterozygous) even though some
+      synaptic and cholinergic markers converge; the catalog maintains the line
+      homozygous for all three alleles.
+    affects:
+      - Amyloid beta deposits
+      - Increased anxiety-related response
+    evidence:
+      - reference: PMID:34201608
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The results indicated increased amyloid precursor protein (APP) levels in a genetic-load-dependent manner but convergent synaptophysin and choline acetyltransferase brain levels."
+        explanation: Shows amyloid load and behavior vary with transgene dosage.
+  - name: Age / progressive pathology
+    modifier_type: AGE
+    description: >-
+      Pathology and cognitive decline progress with age in a consistent,
+      predictable manner in female 3xTg-AD mice, with plaques, tau, and
+      neuroinflammation increasing from 6 months.
+    affects:
+      - Amyloid beta deposits
+      - Microgliosis
+    evidence:
+      - reference: PMID:30488653
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These data indicate a consistent and predictable progression of the AD-like pathology in female 3xTg-AD mice, and will facilitate the design of future studies using these mice."
+        explanation: Documents age-progressive pathology in females.
+  - name: High-fat diet
+    modifier_type: ENVIRONMENT
+    description: >-
+      A high-fat diet with low n-3:n-6 ratio increases cortical amyloid-beta and
+      insoluble tau; in other work high-fat diet worsens and advances memory
+      deficits independently of changes in amyloid and tau.
+    affects:
+      - Amyloid beta deposits
+      - Impaired spatial learning and memory
+    evidence:
+      - reference: PMID:18926603
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Consumption of a high-fat diet with a low n-3:n-6 PUFA ratio increased amyloid-beta (Abeta) 40 and 42 concentrations in detergent-insoluble extracts of parieto-temporal cortex homogenates from 3xTg-AD mice."
+        explanation: High-fat diet raised cortical amyloid-beta.
+      - reference: PMID:24630364
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The effect of high-fat diet on memory in the 3xTgAD mice was independent of changes in AD neuropathology as no significant differences in (plaques, oligomers) or tau neuropathology were observed."
+        explanation: Shows diet can worsen memory without changing amyloid/tau.
+  - name: Cox7a2l background variant (mitochondrial supercomplexes)
+    modifier_type: PASSENGER_VARIANT
+    description: >-
+      The mixed-background 3xTg-AD line retains the full-length 129-type Cox7a2l
+      variant whereas B6129SF2/J controls carry a shortened C57BL/6-associated
+      variant, producing strain-linked differences in mitochondrial supercomplex
+      organization that can confound mitochondrial phenotypes.
+    affects:
+      - Mitochondrial bioenergetic deficit and oxidative stress
+    strains:
+      - MMRRC:034830-JAX
+    evidence:
+      - reference: PMID:42737607
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Gene sequencing showed that 3xTg-AD mice retained the full-length Cox7a2l variant similar to 129S strains, whereas controls predominantly carried a shortened C57BL/6-associated variant."
+        explanation: Identifies a background-linked Cox7a2l variant affecting mitochondria.
+
+applications:
+  - name: Combined amyloid and tau therapeutics testing
+    description: >-
+      Used to evaluate candidate AD therapeutics because the impact on both
+      plaque and tangle lesions can be assessed in one model.
+    evidence:
+      - reference: PMID:12895417
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "provides a valuable model for evaluating potential AD therapeutics as the impact on both lesions can be assessed."
+        explanation: States the dual-lesion application.
+  - name: Attention and non-mnemonic cognition
+    description: >-
+      Used to model AD-like attention deficits, which are rescued by the
+      cholinesterase inhibitor donepezil.
+    evidence:
+      - reference: PMID:21368062
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These findings demonstrate that familial AD mutations not only affect memory, but also cause significant impairments in attention, a cognitive domain supported by the prefrontal cortex and its afferents."
+        explanation: Establishes the attention-deficit application.
+
+limitations:
+  - name: No frank neuron loss
+    description: >-
+      Hippocampal atrophy reflects reduced neuronal volume with an absence of
+      neuronal loss, so the model does not reproduce the neuron loss of human AD.
+    evidence:
+      - reference: PMID:27777112
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "3xTg-AD mice displayed CA1 pyramidal layer atrophy that is likely due to reduced neuronal volume because of the absence of neuronal loss."
+        explanation: Documents the lack of neuron loss.
+  - name: Tau lesion driven by a non-AD (FTDP-17) mutation
+    description: >-
+      Tangle pathology is produced by the P301L mutation, which in humans causes
+      inherited frontotemporal dementia, not Alzheimer disease.
+    evidence:
+      - reference: PMID:9641683
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "We have now sequenced tau in FTDP-17 families and identified three missense mutations (G272V, P301L and R406W) and three mutations in the 5' splice site of exon 10."
+        explanation: P301L is an FTDP-17 mutation, limiting AD tau fidelity.
+  - name: Inconsistent and task-dependent behavioral results
+    description: >-
+      Behavioral findings are inconsistent across studies because of age, sex,
+      strain source, and test difficulty, and some tasks show 3xTg-AD mice
+      outperforming wildtype.
+    evidence:
+      - reference: PMID:31121220
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the results of behavioural testing with these mice have been inconsistent due to age- and sex-related differences, as well as differences in the difficulty of the tests used to measure cognitive function."
+        explanation: Notes the sources of behavioral inconsistency.
+
+catalog_suggestions:
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Flag strong sex-dependence and male phenotype attenuation: females show
+      the aggressive amyloid pathology and progressive neuropathology, whereas
+      males may no longer reliably show standard AD neuropathology and have
+      higher mortality. Buyers should power studies by sex and verify the
+      phenotype in their own colony.
+    rationale: >-
+      The catalog already carries the 2014 investigator note; recent work
+      confirms and quantifies male attenuation and higher mortality, which
+      directly changes what a buyer will see.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:38909241
+      - PMID:29946252
+      - PMID:20934413
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Note that the behavioral phenotype is background-sensitive: backcrossing to
+      C57BL/6 can abolish it while amyloid persists, and the mixed B6;129
+      background is not genetically replicable. Advise maintaining the original
+      hybrid background and reporting background in publications.
+    rationale: >-
+      Not currently stated on the record; background change silently removes the
+      behavioral phenotype, a major reproducibility risk.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:23670818
+      - PMID:27040141
+  - field: PHENOTYPE_TERMS
+    suggestion: >-
+      Add reduced long-term potentiation (MP:0001473), impaired spatial learning
+      (MP:0012307), and microgliosis (MP:0008918) to the phenotype annotations.
+    rationale: >-
+      These are robust, repeatedly reported features of the model not in the
+      current 24-term list, which lacks a synaptic-plasticity, spatial-learning,
+      or gliosis term.
+    terms:
+      - preferred_term: reduced long-term potentiation
+        term:
+          id: MP:0001473
+          label: reduced long-term potentiation
+      - preferred_term: impaired spatial learning
+        term:
+          id: MP:0012307
+          label: impaired spatial learning
+      - preferred_term: microgliosis
+        term:
+          id: MP:0008918
+          label: microgliosis
+    supported_by:
+      - PMID:12895417
+      - PMID:25896362
+      - PMID:16192374
+  - field: PHENOTYPE_DESCRIPTION
+    suggestion: >-
+      Clarify that despite "neurodegeneration" (MP:0002229) and "neuron
+      degeneration" (MP:0003224) annotations, stereology finds hippocampal CA1
+      atrophy without neuronal loss; the degeneration terms derive from the
+      Psen1 knock-in excitotoxicity data, not frank neuron loss in 3xTg-AD.
+    rationale: >-
+      Prevents buyers from expecting overt neuron loss, a common point of
+      confusion for this line.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:27777112
+  - field: SUGGESTED_CONTROLS
+    suggestion: >-
+      In addition to littermates of all relevant genotypes, recommend the
+      B6129SF2/J wildtype used in characterization studies and that sex be
+      treated as a biological variable.
+    rationale: >-
+      Characterization studies use B6129SF2/J controls and show large sex
+      effects; naming the control and sex requirement aids reproducibility.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:25896362
+      - PMID:25446812
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      For mitochondrial studies, note the strain-linked Cox7a2l variant: the
+      mixed-background line retains the full-length 129-type allele while common
+      controls carry the C57BL/6 short variant, which alone alters mitochondrial
+      supercomplex organization and can be mistaken for an AD effect.
+    rationale: >-
+      A concrete background/passenger-variant confound documented specifically
+      in this stock.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:42737607
+  - field: REFERENCES
+    suggestion: >-
+      Add key characterization references: Belfiore et al. 2019 (temporal and
+      regional progression) and Javonillo et al. 2021 (systematic phenotyping
+      and documented drift).
+    rationale: >-
+      The current reference list predates modern lifespan characterizations that
+      document onset ages and phenotype drift.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:30488653
+      - PMID:35140584
+  - field: DISEASE_ANNOTATION
+    suggestion: >-
+      Annotate the stock to Alzheimer disease (MONDO:0004975), noting it
+      reproduces both amyloid and tau lesions.
+    rationale: >-
+      Provides an explicit disease ontology link for the primary use of the
+      model.
+    strains:
+      - MMRRC:034830-JAX
+    supported_by:
+      - PMID:12895417
+
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-08"
+  corpus_harvested: "2026-12-08"
+  dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1
