@@ -1,0 +1,521 @@
+{
+  "model": "mrgprd_cre",
+  "label": "Mrgprd-cre",
+  "harvested": "2026-12-08",
+  "papers_total": 14,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 4,
+    "mgi_curated": 9,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 4,
+    "mgi_curated": 13,
+    "name_title_abstract": 0,
+    "name_fulltext": 1
+  },
+  "first_year": 2009,
+  "last_year": 2026,
+  "peak_year": 2020,
+  "by_year": {
+    "2009": {
+      "catalog": 1
+    },
+    "2013": {
+      "mgi_curated": 1
+    },
+    "2015": {
+      "mgi_curated": 1
+    },
+    "2018": {
+      "mgi_curated": 1
+    },
+    "2019": {
+      "mgi_curated": 1
+    },
+    "2020": {
+      "stock_cited": 1,
+      "mgi_curated": 1
+    },
+    "2021": {
+      "stock_cited": 1,
+      "mgi_curated": 1
+    },
+    "2022": {
+      "mgi_curated": 2
+    },
+    "2024": {
+      "stock_cited": 1
+    },
+    "2026": {
+      "stock_cited": 1,
+      "mgi_curated": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 9
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "36118": {
+      "label": "Mrgprd-cre",
+      "rrid": "RRID:MMRRC_036118-UNC",
+      "orders_3y": 12,
+      "papers": 4,
+      "by_kind": {
+        "repository_id": 3,
+        "rrid": 1
+      },
+      "by_year": {
+        "2020": 1,
+        "2021": 1,
+        "2024": 1,
+        "2026": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 1,
+    "citing_a_stock": 1,
+    "by_year": {
+      "2024": {
+        "named": 1,
+        "cited": 1
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 1,
+    "recent_cited": 1
+  },
+  "stock_verification": {
+    "36118": {
+      "candidates": 4,
+      "verified": 4,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Mrgprd-Cre",
+      "pmc_body_hits": 17,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "MrgprdCre",
+      "pmc_body_hits": 23,
+      "pubmed_title_abstract_hits": 2
+    },
+    {
+      "alias": "MrgD-Cre",
+      "pmc_body_hits": 2,
+      "pubmed_title_abstract_hits": 0
+    }
+  ],
+  "names_searched": [
+    "Mrgprd tm1.1(cre)And",
+    "Mrgprdtm1.1(cre)And"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3852395",
+      "references": 13
+    }
+  ],
+  "central_papers": 13,
+  "reviews": 0,
+  "preprints": 0,
+  "in_pmc": 13,
+  "mesh_top": [
+    {
+      "term": "Skin",
+      "papers": 4,
+      "share": 0.3077,
+      "share_recent": 0.2,
+      "share_earlier": 0.4286
+    },
+    {
+      "term": "Sensory Receptor Cells",
+      "papers": 4,
+      "share": 0.3077,
+      "share_recent": 0.2,
+      "share_earlier": 0.2857
+    },
+    {
+      "term": "Receptors, G-Protein-Coupled",
+      "papers": 3,
+      "share": 0.2308,
+      "share_recent": 0.0,
+      "share_earlier": 0.4286
+    },
+    {
+      "term": "Touch",
+      "papers": 3,
+      "share": 0.2308,
+      "share_recent": 0.0,
+      "share_earlier": 0.4286
+    },
+    {
+      "term": "Nociceptors",
+      "papers": 2,
+      "share": 0.1538,
+      "share_recent": 0.0,
+      "share_earlier": 0.2857
+    },
+    {
+      "term": "Neuronal Plasticity",
+      "papers": 2,
+      "share": 0.1538,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Nociception",
+      "papers": 2,
+      "share": 0.1538,
+      "share_recent": 0.0,
+      "share_earlier": 0.2857
+    },
+    {
+      "term": "Pain",
+      "papers": 2,
+      "share": 0.1538,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Mechanoreceptors",
+      "papers": 2,
+      "share": 0.1538,
+      "share_recent": 0.2,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Ganglia, Spinal",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Central Nervous System Sensitization",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Posterior Horn Cells",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Chlorides",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Optogenetics",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.2,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Hyperalgesia",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.2,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Calcium",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.2,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Spinal Cord",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Neural Pathways",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Nerve Fibers, Unmyelinated",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Neurons",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.2,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Glutamic Acid",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.2,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Mast Cells",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.2,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Presynaptic Terminals",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Receptors, GABA-A",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    },
+    {
+      "term": "Receptors, N-Methyl-D-Aspartate",
+      "papers": 1,
+      "share": 0.0769,
+      "share_recent": 0.0,
+      "share_earlier": 0.1429
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "J Neurosci",
+      "papers": 2
+    },
+    {
+      "journal": "Pain",
+      "papers": 2
+    },
+    {
+      "journal": "Nature",
+      "papers": 2
+    },
+    {
+      "journal": "Cell",
+      "papers": 2
+    },
+    {
+      "journal": "Nat Neurosci",
+      "papers": 2
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 1
+    },
+    {
+      "journal": "Cell Press Blue",
+      "papers": 1
+    },
+    {
+      "journal": "Neuron",
+      "papers": 1
+    },
+    {
+      "journal": "Sci Signal",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "33116307",
+      "title": "Parallel ascending spinal pathways for affective touch and pain.",
+      "authors": "Choi S et al.",
+      "journal": "Nature",
+      "year": "2020",
+      "cited_in_pmc": 160,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23364746",
+      "title": "Genetic identification of C fibres that detect massage-like stroking of hairy skin in vivo.",
+      "authors": "Vrontou S et al.",
+      "journal": "Nature",
+      "year": "2013",
+      "cited_in_pmc": 146,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "33765440",
+      "title": "Nonpeptidergic neurons suppress mast cells via glutamate to maintain skin homeostasis.",
+      "authors": "Zhang S et al.",
+      "journal": "Cell",
+      "year": "2021",
+      "cited_in_pmc": 113,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19571152",
+      "title": "Mrgprd enhances excitability in specific populations of cutaneous murine polymodal nociceptors.",
+      "authors": "Rau KK et al.",
+      "journal": "J Neurosci",
+      "year": "2009",
+      "cited_in_pmc": 98,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "30826183",
+      "title": "Distinct Modes of Presynaptic Inhibition of Cutaneous Afferents and Their Functions in Behavior.",
+      "authors": "Zimmerman AL et al.",
+      "journal": "Neuron",
+      "year": "2019",
+      "cited_in_pmc": 44,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32769979",
+      "title": "Differential chloride homeostasis in the spinal dorsal horn locally shapes synaptic metaplasticity and modality-specific sensitization.",
+      "authors": "Ferrini F et al.",
+      "journal": "Nat Commun",
+      "year": "2020",
+      "cited_in_pmc": 39,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "36334588",
+      "title": "Mechanoreceptor signal convergence and transformation in the dorsal horn flexibly shape a diversity of outputs to the brain.",
+      "authors": "Chirila AM et al.",
+      "journal": "Cell",
+      "year": "2022",
+      "cited_in_pmc": 39,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "34980925",
+      "title": "Mechanically evoked defensive attack is controlled by GABAergic neurons in the anterior hypothalamic nucleus.",
+      "authors": "Xie Z et al.",
+      "journal": "Nat Neurosci",
+      "year": "2022",
+      "cited_in_pmc": 37,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "34130311",
+      "title": "MrgprdCre lineage neurons mediate optogenetic allodynia through an emergent polysynaptic circuit.",
+      "authors": "Warwick C et al.",
+      "journal": "Pain",
+      "year": "2021",
+      "cited_in_pmc": 32,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "30563864",
+      "title": "5-oxoETE triggers nociception in constipation-predominant irritable bowel syndrome through MAS-related G protein-coupled receptor D.",
+      "authors": "Bautzova T et al.",
+      "journal": "Sci Signal",
+      "year": "2018",
+      "cited_in_pmc": 29,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25834056",
+      "title": "Incoherent feed-forward regulatory loops control segregation of C-mechanoreceptors, nociceptors, and pruriceptors.",
+      "authors": "Lou S et al.",
+      "journal": "J Neurosci",
+      "year": "2015",
+      "cited_in_pmc": 19,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "38112748",
+      "title": "Assessing spontaneous sensory neuron activity using in vivo calcium imaging.",
+      "authors": "Ingram S et al.",
+      "journal": "Pain",
+      "year": "2024",
+      "cited_in_pmc": 16,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "41807847",
+      "title": "Persistent interferon signaling causes sensory neuron plasticity and pain before and during arthritis.",
+      "authors": "Su J et al.",
+      "journal": "Nat Neurosci",
+      "year": "2026",
+      "cited_in_pmc": 5,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "43011974",
+      "title": "Cutaneous nonpeptidergic neurons sense extracellular ATP to augment barrier repair and C. albicans host defense.",
+      "authors": "Edwards TN et al.",
+      "journal": "Cell Press Blue",
+      "year": "2026",
+      "cited_in_pmc": 0,
+      "tier": "stock_cited"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "19571152"
+    ],
+    "mp_terms": {
+      "36118": 3
+    },
+    "research_applications": [
+      "Neurobiology"
+    ]
+  }
+}

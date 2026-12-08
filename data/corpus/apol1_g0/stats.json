@@ -1,0 +1,403 @@
+{
+  "model": "apol1_g0",
+  "label": "human APOL1 G0 transgene",
+  "harvested": "2026-12-08",
+  "papers_total": 29,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 0,
+    "name_title_abstract": 8,
+    "name_fulltext": 20
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 0,
+    "name_title_abstract": 9,
+    "name_fulltext": 20
+  },
+  "first_year": 2017,
+  "last_year": 2026,
+  "peak_year": 2021,
+  "by_year": {
+    "2017": {
+      "name_fulltext": 1
+    },
+    "2018": {
+      "name_fulltext": 1
+    },
+    "2019": {
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2020": {
+      "name_title_abstract": 1
+    },
+    "2021": {
+      "catalog": 1,
+      "name_fulltext": 6
+    },
+    "2022": {
+      "name_fulltext": 2
+    },
+    "2023": {
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2024": {
+      "name_title_abstract": 4,
+      "name_fulltext": 1
+    },
+    "2025": {
+      "name_title_abstract": 1,
+      "name_fulltext": 4
+    },
+    "2026": {
+      "name_fulltext": 3
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 20
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 8
+    },
+    {
+      "channels": [
+        "catalog",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "69638": {
+      "label": "APOL1 G0 transgene",
+      "rrid": "RRID:MMRRC_069638-UCD",
+      "orders_3y": 8,
+      "papers": 0,
+      "by_kind": {},
+      "by_year": {}
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 29,
+    "citing_a_stock": 0,
+    "by_year": {
+      "2017": {
+        "named": 1,
+        "cited": 0
+      },
+      "2018": {
+        "named": 1,
+        "cited": 0
+      },
+      "2019": {
+        "named": 2,
+        "cited": 0
+      },
+      "2020": {
+        "named": 1,
+        "cited": 0
+      },
+      "2021": {
+        "named": 7,
+        "cited": 0
+      },
+      "2022": {
+        "named": 2,
+        "cited": 0
+      },
+      "2023": {
+        "named": 2,
+        "cited": 0
+      },
+      "2024": {
+        "named": 5,
+        "cited": 0
+      },
+      "2025": {
+        "named": 5,
+        "cited": 0
+      },
+      "2026": {
+        "named": 3,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 21,
+    "recent_cited": 0
+  },
+  "stock_verification": {
+    "69638": {
+      "candidates": 0,
+      "verified": 0,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "APOL1 transgenic mice",
+      "pmc_body_hits": 71,
+      "pubmed_title_abstract_hits": 8
+    }
+  ],
+  "names_searched": [
+    "APOL1 BAC transgenic",
+    "APOL1-G0 mice",
+    "BAC-APOL1",
+    "BAC/APOL1",
+    "hAPOL1_G0"
+  ],
+  "mgi": [],
+  "central_papers": 5,
+  "reviews": 0,
+  "preprints": 3,
+  "in_pmc": 29,
+  "mesh_top": [
+    {
+      "term": "Apolipoprotein L1",
+      "papers": 5,
+      "share": 1.0,
+      "share_recent": 1.0,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "AIDS-Associated Nephropathy",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Macrophages",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Kidney",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Cholesterol",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Podocytes",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "RNA, Messenger",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Kidney Glomerulus",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Stress, Physiological",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Nephrectomy",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Inflammation",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Benzhydryl Compounds",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Lisinopril",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Glucosides",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Angiotensin-Converting Enzyme Inhibitors",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "bioRxiv",
+      "papers": 3
+    },
+    {
+      "journal": "Dis Model Mech",
+      "papers": 1
+    },
+    {
+      "journal": "PLoS One",
+      "papers": 1
+    },
+    {
+      "journal": "BMC Nephrol",
+      "papers": 1
+    },
+    {
+      "journal": "Kidney Int",
+      "papers": 1
+    },
+    {
+      "journal": "J Am Soc Nephrol",
+      "papers": 1
+    },
+    {
+      "journal": "Clin Sci (Lond)",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "34350953",
+      "title": "Recessive, gain-of-function toxicity in an APOL1 BAC transgenic mouse model mirrors human APOL1 kidney disease.",
+      "authors": "McCarthy GM et al.",
+      "journal": "Dis Model Mech",
+      "year": "2021",
+      "cited_in_pmc": 46,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "30998685",
+      "title": "APOL1 renal risk variants promote cholesterol accumulation in tissues and cultured macrophages from APOL1 transgenic mice.",
+      "authors": "Ryu JH et al.",
+      "journal": "PLoS One",
+      "year": "2019",
+      "cited_in_pmc": 46,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "32854642",
+      "title": "APOL1 renal risk variants exacerbate podocyte injury by increasing inflammatory stress.",
+      "authors": "Wakashin H et al.",
+      "journal": "BMC Nephrol",
+      "year": "2020",
+      "cited_in_pmc": 32,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "39181397",
+      "title": "Differing sensitivities to angiotensin converting enzyme inhibition of kidney disease mediated by APOL1 high-risk variants G1 and G2.",
+      "authors": "Sula Karreci E et al.",
+      "journal": "Kidney Int",
+      "year": "2024",
+      "cited_in_pmc": 8,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "39803526",
+      "title": "Apolipoprotein-L1 G1 variant contributes to hydrocephalus but not to atherosclerosis in apolipoprotein-E knock-out mice.",
+      "authors": "Yoshida T et al.",
+      "journal": "bioRxiv",
+      "year": "2024",
+      "cited_in_pmc": 5,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "38709562",
+      "title": "Single-Cell Transcriptional Signatures of Glomerular Disease in Transgenic Mice with APOL1 Variants.",
+      "authors": "Yoshida T et al.",
+      "journal": "J Am Soc Nephrol",
+      "year": "2024",
+      "cited_in_pmc": 3,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "39803524",
+      "title": "Preeclampsia in mice carrying fetuses with APOL1 risk variants.",
+      "authors": "Yoshida T et al.",
+      "journal": "bioRxiv",
+      "year": "2024",
+      "cited_in_pmc": 2,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "40459058",
+      "title": "Apolipoprotein-L1 G1 variant contributes to hydrocephalus but not to atherosclerosis in apolipoprotein-E knock-out mice.",
+      "authors": "Yoshida T et al.",
+      "journal": "Clin Sci (Lond)",
+      "year": "2025",
+      "cited_in_pmc": 1,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "37090576",
+      "title": "APOL1 kidney risk variants in glomerular diseases modeled in transgenic mice.",
+      "authors": "Yoshida T et al.",
+      "journal": "bioRxiv",
+      "year": "2023",
+      "cited_in_pmc": 0,
+      "tier": "name_title_abstract"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "34350953"
+    ],
+    "mp_terms": {
+      "69638": 0
+    },
+    "research_applications": [
+      "Immunology and Inflammation",
+      "Internal/Organ",
+      "Models for Human Disease"
+    ]
+  }
+}

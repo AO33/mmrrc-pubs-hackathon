@@ -1,0 +1,591 @@
+{
+  "model": "twist1_flox",
+  "label": "Twist1 flox (tm2Bhr)",
+  "harvested": "2026-12-08",
+  "papers_total": 62,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 10,
+    "mgi_curated": 50,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 10,
+    "mgi_curated": 61,
+    "name_title_abstract": 0,
+    "name_fulltext": 5
+  },
+  "first_year": 2006,
+  "last_year": 2025,
+  "peak_year": 2018,
+  "by_year": {
+    "2006": {
+      "catalog": 1
+    },
+    "2007": {
+      "catalog": 1
+    },
+    "2009": {
+      "mgi_curated": 1
+    },
+    "2010": {
+      "mgi_curated": 2
+    },
+    "2012": {
+      "mgi_curated": 4
+    },
+    "2013": {
+      "stock_cited": 1,
+      "mgi_curated": 5
+    },
+    "2014": {
+      "mgi_curated": 4
+    },
+    "2015": {
+      "mgi_curated": 6
+    },
+    "2016": {
+      "mgi_curated": 6
+    },
+    "2017": {
+      "mgi_curated": 5
+    },
+    "2018": {
+      "stock_cited": 2,
+      "mgi_curated": 4
+    },
+    "2019": {
+      "mgi_curated": 4
+    },
+    "2020": {
+      "mgi_curated": 2
+    },
+    "2021": {
+      "stock_cited": 1,
+      "mgi_curated": 3
+    },
+    "2022": {
+      "stock_cited": 2,
+      "mgi_curated": 3
+    },
+    "2023": {
+      "stock_cited": 3
+    },
+    "2024": {
+      "stock_cited": 1
+    },
+    "2025": {
+      "mgi_curated": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 47
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 8
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "16842": {
+      "label": "Twist1 flox",
+      "rrid": "RRID:MMRRC_016842-UNC",
+      "orders_3y": 47,
+      "papers": 10,
+      "by_kind": {
+        "vendor_number": 1,
+        "repository_id": 2,
+        "rrid": 5,
+        "unverified_strict": 2
+      },
+      "by_year": {
+        "2013": 1,
+        "2018": 2,
+        "2021": 1,
+        "2022": 2,
+        "2023": 3,
+        "2024": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 5,
+    "citing_a_stock": 2,
+    "by_year": {
+      "2013": {
+        "named": 1,
+        "cited": 0
+      },
+      "2016": {
+        "named": 1,
+        "cited": 0
+      },
+      "2022": {
+        "named": 3,
+        "cited": 2
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 3,
+    "recent_cited": 2
+  },
+  "stock_verification": {
+    "16842": {
+      "candidates": 11,
+      "verified": 8,
+      "rejected": 1,
+      "strict_unverifiable": 2,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Twist1 flox",
+      "pmc_body_hits": 10,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Twist1fl/fl",
+      "pmc_body_hits": 32,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "Twist1 floxed",
+      "pmc_body_hits": 15,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Twist1 f/f",
+      "pmc_body_hits": 0,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Twist1 conditional knockout",
+      "pmc_body_hits": 17,
+      "pubmed_title_abstract_hits": 6
+    }
+  ],
+  "names_searched": [
+    "Twist1 tm2Bhr",
+    "Twist1tm2Bhr"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3768516",
+      "references": 61
+    }
+  ],
+  "central_papers": 61,
+  "reviews": 0,
+  "preprints": 0,
+  "in_pmc": 52,
+  "mesh_top": [
+    {
+      "term": "Twist-Related Protein 1",
+      "papers": 43,
+      "share": 0.7049,
+      "share_recent": 0.4286,
+      "share_earlier": 0.7872
+    },
+    {
+      "term": "Nuclear Proteins",
+      "papers": 31,
+      "share": 0.5082,
+      "share_recent": 0.0714,
+      "share_earlier": 0.6383
+    },
+    {
+      "term": "Craniosynostoses",
+      "papers": 6,
+      "share": 0.0984,
+      "share_recent": 0.3571,
+      "share_earlier": 0.0213
+    },
+    {
+      "term": "Neural Crest",
+      "papers": 6,
+      "share": 0.0984,
+      "share_recent": 0.1429,
+      "share_earlier": 0.0851
+    },
+    {
+      "term": "Skull",
+      "papers": 6,
+      "share": 0.0984,
+      "share_recent": 0.0714,
+      "share_earlier": 0.1064
+    },
+    {
+      "term": "Basic Helix-Loop-Helix Proteins",
+      "papers": 5,
+      "share": 0.082,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0851
+    },
+    {
+      "term": "Gene Expression Regulation, Developmental",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.0,
+      "share_earlier": 0.0851
+    },
+    {
+      "term": "Kidney Diseases",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.1429,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Epithelial-Mesenchymal Transition",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.0,
+      "share_earlier": 0.0851
+    },
+    {
+      "term": "Morphogenesis",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Body Patterning",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Mesoderm",
+      "papers": 3,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Pancreatic Neoplasms",
+      "papers": 3,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Endothelium, Vascular",
+      "papers": 3,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Stem Cells",
+      "papers": 3,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Repressor Proteins",
+      "papers": 3,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Core Binding Factor Alpha 1 Subunit",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0213
+    },
+    {
+      "term": "Chondrogenesis",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Fibroblasts",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Acrocephalosyndactylia",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0213
+    },
+    {
+      "term": "Lymphatic Vessels",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.1429,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Hair Follicle",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0213
+    },
+    {
+      "term": "Kidney",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Gene Expression Regulation",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Regeneration",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.1429,
+      "share_earlier": 0.0
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Dev Biol",
+      "papers": 6
+    },
+    {
+      "journal": "Development",
+      "papers": 5
+    },
+    {
+      "journal": "Proc Natl Acad Sci U S A",
+      "papers": 3
+    },
+    {
+      "journal": "PLoS One",
+      "papers": 3
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 2
+    },
+    {
+      "journal": "Nature",
+      "papers": 2
+    },
+    {
+      "journal": "Elife",
+      "papers": 2
+    },
+    {
+      "journal": "Am J Pathol",
+      "papers": 2
+    },
+    {
+      "journal": "Am J Respir Cell Mol Biol",
+      "papers": 2
+    },
+    {
+      "journal": "Dev Cell",
+      "papers": 2
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "26560028",
+      "title": "Epithelial-to-mesenchymal transition is dispensable for metastasis but induces chemoresistance in pancreatic cancer.",
+      "authors": "Zheng X et al.",
+      "journal": "Nature",
+      "year": "2015",
+      "cited_in_pmc": 1310,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26236991",
+      "title": "Epithelial-to-mesenchymal transition induces cell cycle arrest and parenchymal damage in renal fibrosis.",
+      "authors": "Lovisa S et al.",
+      "journal": "Nat Med",
+      "year": "2015",
+      "cited_in_pmc": 577,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25575080",
+      "title": "Different levels of Twist1 regulate skin tumor initiation, stemness, and progression.",
+      "authors": "Beck B et al.",
+      "journal": "Cell Stem Cell",
+      "year": "2015",
+      "cited_in_pmc": 122,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28611395",
+      "title": "Shear stress induces endothelial-to-mesenchymal transition via the transcription factor Snail.",
+      "authors": "Mahmoud MM et al.",
+      "journal": "Sci Rep",
+      "year": "2017",
+      "cited_in_pmc": 119,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "33417861",
+      "title": "Cranial Suture Regeneration Mitigates Skull and Neurocognitive Defects in Craniosynostosis.",
+      "authors": "Yu M et al.",
+      "journal": "Cell",
+      "year": "2021",
+      "cited_in_pmc": 100,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32518142",
+      "title": "Endothelial-to-mesenchymal transition compromises vascular integrity to induce Myc-mediated metabolic reprogramming in kidney fibrosis.",
+      "authors": "Lovisa S et al.",
+      "journal": "Sci Signal",
+      "year": "2020",
+      "cited_in_pmc": 98,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27245171",
+      "title": "TWIST1 Integrates Endothelial Responses to Flow in Vascular Dysfunction and Atherosclerosis.",
+      "authors": "Mahmoud MM et al.",
+      "journal": "Circ Res",
+      "year": "2016",
+      "cited_in_pmc": 96,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "30069061",
+      "title": "A positive feedback loop bi-stably activates fibroblasts.",
+      "authors": "Yeo SY et al.",
+      "journal": "Nat Commun",
+      "year": "2018",
+      "cited_in_pmc": 81,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "17050674",
+      "title": "Runx2 inhibits chondrocyte proliferation and hypertrophy through its expression in the perichondrium.",
+      "authors": "Hinoi E et al.",
+      "journal": "Genes Dev",
+      "year": "2006",
+      "cited_in_pmc": 77,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "29073077",
+      "title": "Breast tumor cell-specific knockout of Twist1 inhibits cancer cell plasticity, dissemination, and lung metastasis in mice.",
+      "authors": "Xu Y et al.",
+      "journal": "Proc Natl Acad Sci U S A",
+      "year": "2017",
+      "cited_in_pmc": 76,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23898200",
+      "title": "Polyglutamine domain flexibility mediates the proximity between flanking sequences in huntingtin.",
+      "authors": "Caron NS et al.",
+      "journal": "Proc Natl Acad Sci U S A",
+      "year": "2013",
+      "cited_in_pmc": 73,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28915063",
+      "title": "Twist1 in Hypoxia-induced Pulmonary Hypertension through Transforming Growth Factor-β-Smad Signaling.",
+      "authors": "Mammoto T et al.",
+      "journal": "Am J Respir Cell Mol Biol",
+      "year": "2018",
+      "cited_in_pmc": 68,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19414008",
+      "title": "Requirement for Twist1 in frontonasal and skull vault development in the mouse embryo.",
+      "authors": "Bildsoe H et al.",
+      "journal": "Dev Biol",
+      "year": "2009",
+      "cited_in_pmc": 67,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "37730988",
+      "title": "A multi-stem cell basis for craniosynostosis and calvarial mineralization.",
+      "authors": "Bok S et al.",
+      "journal": "Nature",
+      "year": "2023",
+      "cited_in_pmc": 63,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "33972536",
+      "title": "Symmetry breaking of tissue mechanics in wound induced hair follicle regeneration of laboratory and spiny mice.",
+      "authors": "Harn HI et al.",
+      "journal": "Nat Commun",
+      "year": "2021",
+      "cited_in_pmc": 57,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "17050674",
+      "17868088"
+    ],
+    "mp_terms": {
+      "16842": 2
+    },
+    "research_applications": [
+      "Cancer",
+      "Developmental Biology",
+      "Models for Human Disease"
+    ]
+  }
+}

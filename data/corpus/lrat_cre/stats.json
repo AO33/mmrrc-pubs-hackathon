@@ -1,0 +1,581 @@
+{
+  "model": "lrat_cre",
+  "label": "Lrat-cre",
+  "harvested": "2026-12-08",
+  "papers_total": 169,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 5,
+    "mgi_curated": 0,
+    "name_title_abstract": 24,
+    "name_fulltext": 139
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 5,
+    "mgi_curated": 0,
+    "name_title_abstract": 24,
+    "name_fulltext": 145
+  },
+  "first_year": 2013,
+  "last_year": 2027,
+  "peak_year": 2026,
+  "by_year": {
+    "2013": {
+      "catalog": 1
+    },
+    "2014": {
+      "name_fulltext": 4
+    },
+    "2015": {
+      "name_fulltext": 5
+    },
+    "2016": {
+      "name_fulltext": 6
+    },
+    "2017": {
+      "name_fulltext": 4
+    },
+    "2018": {
+      "name_fulltext": 3
+    },
+    "2019": {
+      "name_title_abstract": 2,
+      "name_fulltext": 5
+    },
+    "2020": {
+      "name_title_abstract": 3,
+      "name_fulltext": 4
+    },
+    "2021": {
+      "name_title_abstract": 1,
+      "name_fulltext": 6
+    },
+    "2022": {
+      "name_fulltext": 15
+    },
+    "2023": {
+      "name_title_abstract": 7,
+      "name_fulltext": 15
+    },
+    "2024": {
+      "stock_cited": 3,
+      "name_title_abstract": 5,
+      "name_fulltext": 17
+    },
+    "2025": {
+      "name_title_abstract": 2,
+      "name_fulltext": 25
+    },
+    "2026": {
+      "stock_cited": 2,
+      "name_title_abstract": 3,
+      "name_fulltext": 30
+    },
+    "2027": {
+      "name_title_abstract": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 139
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 24
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 5
+    },
+    {
+      "channels": [
+        "catalog",
+        "name_fulltext"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "69595": {
+      "label": "Lrat-cre",
+      "rrid": "RRID:MMRRC_069595-JAX",
+      "orders_3y": 62,
+      "papers": 5,
+      "by_kind": {
+        "repository_id": 2,
+        "rrid": 1,
+        "vendor_number": 2
+      },
+      "by_year": {
+        "2024": 3,
+        "2026": 2
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 165,
+    "citing_a_stock": 5,
+    "by_year": {
+      "2013": {
+        "named": 1,
+        "cited": 0
+      },
+      "2014": {
+        "named": 4,
+        "cited": 0
+      },
+      "2015": {
+        "named": 5,
+        "cited": 0
+      },
+      "2016": {
+        "named": 6,
+        "cited": 0
+      },
+      "2017": {
+        "named": 4,
+        "cited": 0
+      },
+      "2018": {
+        "named": 3,
+        "cited": 0
+      },
+      "2019": {
+        "named": 7,
+        "cited": 0
+      },
+      "2020": {
+        "named": 7,
+        "cited": 0
+      },
+      "2021": {
+        "named": 7,
+        "cited": 0
+      },
+      "2022": {
+        "named": 15,
+        "cited": 0
+      },
+      "2023": {
+        "named": 21,
+        "cited": 0
+      },
+      "2024": {
+        "named": 24,
+        "cited": 3
+      },
+      "2025": {
+        "named": 27,
+        "cited": 0
+      },
+      "2026": {
+        "named": 33,
+        "cited": 2
+      },
+      "2027": {
+        "named": 1,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 94,
+    "recent_cited": 3
+  },
+  "stock_verification": {
+    "69595": {
+      "candidates": 6,
+      "verified": 5,
+      "rejected": 1,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [],
+  "names_searched": [
+    "Lrat-Cre",
+    "LratCre"
+  ],
+  "mgi": [],
+  "central_papers": 20,
+  "reviews": 0,
+  "preprints": 4,
+  "in_pmc": 166,
+  "mesh_top": [
+    {
+      "term": "Hepatic Stellate Cells",
+      "papers": 14,
+      "share": 0.7,
+      "share_recent": 0.5833,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "Liver Cirrhosis",
+      "papers": 11,
+      "share": 0.55,
+      "share_recent": 0.3333,
+      "share_earlier": 0.8
+    },
+    {
+      "term": "Liver",
+      "papers": 3,
+      "share": 0.15,
+      "share_recent": 0.1667,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Myofibroblasts",
+      "papers": 2,
+      "share": 0.1,
+      "share_recent": 0.0833,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Fatty Liver",
+      "papers": 2,
+      "share": 0.1,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Non-alcoholic Fatty Liver Disease",
+      "papers": 2,
+      "share": 0.1,
+      "share_recent": 0.1667,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Carcinoma, Hepatocellular",
+      "papers": 2,
+      "share": 0.1,
+      "share_recent": 0.0833,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Early Growth Response Transcription Factors",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Kruppel-Like Transcription Factors",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Hepatocyte Nuclear Factor 4",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Receptors, Aryl Hydrocarbon",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Ferroptosis",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Endothelial Cells",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Cicatrix",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Proto-Oncogene Protein c-ets-1",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Liver Cirrhosis, Experimental",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "GATA6 Transcription Factor",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Inflammasomes",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "NLR Family, Pyrin Domain-Containing 3 Protein",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Receptor, Platelet-Derived Growth Factor alpha",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Interleukin-10",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Hepatocytes",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Sterol Regulatory Element Binding Protein 1",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Transcription Factor AP-2",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Liver Neoplasms",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "bioRxiv",
+      "papers": 4
+    },
+    {
+      "journal": "Hepatology",
+      "papers": 3
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 2
+    },
+    {
+      "journal": "Sci Rep",
+      "papers": 2
+    },
+    {
+      "journal": "Metabolism",
+      "papers": 1
+    },
+    {
+      "journal": "Cell Rep Med",
+      "papers": 1
+    },
+    {
+      "journal": "J Cell Mol Med",
+      "papers": 1
+    },
+    {
+      "journal": "Cell Rep",
+      "papers": 1
+    },
+    {
+      "journal": "Gastroenterology",
+      "papers": 1
+    },
+    {
+      "journal": "Cells",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "24264436",
+      "title": "Fate tracing reveals hepatic stellate cells as dominant contributors to liver fibrosis independent of its aetiology.",
+      "authors": "Mederacke I et al.",
+      "journal": "Nat Commun",
+      "year": "2013",
+      "cited_in_pmc": 841,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "31982409",
+      "title": "Identification of Lineage-Specific Transcription Factors That Prevent Activation of Hepatic Stellate Cells and Promote Fibrosis Resolution.",
+      "authors": "Liu X et al.",
+      "journal": "Gastroenterology",
+      "year": "2020",
+      "cited_in_pmc": 122,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "30180270",
+      "title": "NLR Family Pyrin Domain-Containing 3 Inflammasome Activation in Hepatic Stellate Cells Induces Liver Fibrosis in Mice.",
+      "authors": "Inzaugarat ME et al.",
+      "journal": "Hepatology",
+      "year": "2019",
+      "cited_in_pmc": 83,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "34440898",
+      "title": "Heterogeneity of Hepatic Stellate Cells in Fibrogenesis of the Liver: Insights from Single-Cell Transcriptomic Analysis in Liver Injury.",
+      "authors": "Zhang W et al.",
+      "journal": "Cells",
+      "year": "2021",
+      "cited_in_pmc": 34,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "32615075",
+      "title": "Hepatic Stellate Cell-Specific Platelet-Derived Growth Factor Receptor-α Loss Reduces Fibrosis and Promotes Repair after Hepatocellular Injury.",
+      "authors": "Kikuchi A et al.",
+      "journal": "Am J Pathol",
+      "year": "2020",
+      "cited_in_pmc": 18,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "38176898",
+      "title": "Histone methyltransferase Suv39h1 regulates hepatic stellate cell activation and is targetable in liver fibrosis.",
+      "authors": "Kong M et al.",
+      "journal": "Gut",
+      "year": "2024",
+      "cited_in_pmc": 18,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "38564479",
+      "title": "Lactate transporter MCT1 in hepatic stellate cells promotes fibrotic collagen expression in nonalcoholic steatohepatitis.",
+      "authors": "Min K et al.",
+      "journal": "Elife",
+      "year": "2024",
+      "cited_in_pmc": 18,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "38582490",
+      "title": "Krüppel-like factor 10 protects against metabolic dysfunction-associated steatohepatitis by regulating HNF4α-mediated metabolic pathways.",
+      "authors": "Pan X et al.",
+      "journal": "Metabolism",
+      "year": "2024",
+      "cited_in_pmc": 17,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "40180937",
+      "title": "Deletion of Tfap2a in hepatocytes and macrophages promotes the progression of hepatocellular carcinoma by regulating SREBP1/FASN/ACC pathway and anti-inflammatory effect of IL10.",
+      "authors": "Li Z et al.",
+      "journal": "Cell Death Dis",
+      "year": "2025",
+      "cited_in_pmc": 16,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "39168268",
+      "title": "Conditional deletion of CEACAM1 in hepatic stellate cells causes their activation.",
+      "authors": "Muturi HT et al.",
+      "journal": "Mol Metab",
+      "year": "2024",
+      "cited_in_pmc": 14,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "38340725",
+      "title": "p63 controls metabolic activation of hepatic stellate cells and fibrosis via an HER2-ACC1 pathway.",
+      "authors": "Fondevila MF et al.",
+      "journal": "Cell Rep Med",
+      "year": "2024",
+      "cited_in_pmc": 11,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "39654034",
+      "title": "Aryl Hydrocarbon Receptor Alleviates Hepatic Fibrosis by Inducing Hepatic Stellate Cell Ferroptosis.",
+      "authors": "Liu S",
+      "journal": "J Cell Mol Med",
+      "year": "2024",
+      "cited_in_pmc": 11,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "32685902",
+      "title": "Liver fibrosis is driven by protease-activated receptor-1 expressed by hepatic stellate cells in experimental chronic liver injury.",
+      "authors": "Poole LG et al.",
+      "journal": "Res Pract Thromb Haemost",
+      "year": "2020",
+      "cited_in_pmc": 11,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "39138336",
+      "title": "Hepatic stellate cells in zone 1 engage in capillarization rather than myofibroblast formation in murine liver fibrosis.",
+      "authors": "Khan MA et al.",
+      "journal": "Sci Rep",
+      "year": "2024",
+      "cited_in_pmc": 11,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "30236172",
+      "title": "Elimination of Wnt Secretion From Stellate Cells Is Dispensable for Zonation and Development of Liver Fibrosis Following Hepatobiliary Injury.",
+      "authors": "Zhang R et al.",
+      "journal": "Gene Expr",
+      "year": "2019",
+      "cited_in_pmc": 10,
+      "tier": "name_title_abstract"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "24264436"
+    ],
+    "mp_terms": {
+      "69595": 0
+    },
+    "research_applications": [
+      "Research Tools"
+    ]
+  }
+}

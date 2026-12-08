@@ -1,0 +1,718 @@
+{
+  "model": "foxp3_dtr",
+  "label": "Foxp3-DTR (DEREG)",
+  "harvested": "2026-12-08",
+  "papers_total": 597,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 24,
+    "mgi_curated": 196,
+    "name_title_abstract": 49,
+    "name_fulltext": 327
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 24,
+    "mgi_curated": 213,
+    "name_title_abstract": 87,
+    "name_fulltext": 431
+  },
+  "first_year": 2007,
+  "last_year": 2026,
+  "peak_year": 2014,
+  "by_year": {
+    "2007": {
+      "catalog": 1,
+      "name_fulltext": 2
+    },
+    "2008": {
+      "mgi_curated": 1
+    },
+    "2009": {
+      "mgi_curated": 6,
+      "name_fulltext": 5
+    },
+    "2010": {
+      "mgi_curated": 4,
+      "name_title_abstract": 1,
+      "name_fulltext": 4
+    },
+    "2011": {
+      "mgi_curated": 12,
+      "name_title_abstract": 3,
+      "name_fulltext": 6
+    },
+    "2012": {
+      "mgi_curated": 17,
+      "name_title_abstract": 4,
+      "name_fulltext": 19
+    },
+    "2013": {
+      "mgi_curated": 9,
+      "name_title_abstract": 5,
+      "name_fulltext": 23
+    },
+    "2014": {
+      "mgi_curated": 13,
+      "name_title_abstract": 9,
+      "name_fulltext": 22
+    },
+    "2015": {
+      "mgi_curated": 12,
+      "name_title_abstract": 6,
+      "name_fulltext": 18
+    },
+    "2016": {
+      "mgi_curated": 15,
+      "name_title_abstract": 2,
+      "name_fulltext": 21
+    },
+    "2017": {
+      "stock_cited": 1,
+      "mgi_curated": 13,
+      "name_title_abstract": 3,
+      "name_fulltext": 21
+    },
+    "2018": {
+      "stock_cited": 1,
+      "mgi_curated": 14,
+      "name_title_abstract": 1,
+      "name_fulltext": 27
+    },
+    "2019": {
+      "stock_cited": 1,
+      "mgi_curated": 14,
+      "name_title_abstract": 1,
+      "name_fulltext": 20
+    },
+    "2020": {
+      "stock_cited": 3,
+      "mgi_curated": 14,
+      "name_title_abstract": 3,
+      "name_fulltext": 20
+    },
+    "2021": {
+      "stock_cited": 2,
+      "mgi_curated": 13,
+      "name_title_abstract": 1,
+      "name_fulltext": 23
+    },
+    "2022": {
+      "stock_cited": 5,
+      "mgi_curated": 6,
+      "name_title_abstract": 3,
+      "name_fulltext": 25
+    },
+    "2023": {
+      "stock_cited": 2,
+      "mgi_curated": 15,
+      "name_title_abstract": 2,
+      "name_fulltext": 17
+    },
+    "2024": {
+      "stock_cited": 4,
+      "mgi_curated": 5,
+      "name_fulltext": 16
+    },
+    "2025": {
+      "stock_cited": 3,
+      "mgi_curated": 9,
+      "name_title_abstract": 1,
+      "name_fulltext": 22
+    },
+    "2026": {
+      "stock_cited": 2,
+      "mgi_curated": 4,
+      "name_title_abstract": 4,
+      "name_fulltext": 16
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 327
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 83
+    },
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 76
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 49
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 37
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 15
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 6
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "32050": {
+      "label": "Foxp3-DTR (DEREG)",
+      "rrid": "RRID:MMRRC_032050-JAX",
+      "orders_3y": 17,
+      "papers": 24,
+      "by_kind": {
+        "rrid": 4,
+        "vendor_number": 12,
+        "repository_id": 7,
+        "unverified_strict": 1
+      },
+      "by_year": {
+        "2017": 1,
+        "2018": 1,
+        "2019": 1,
+        "2020": 3,
+        "2021": 2,
+        "2022": 5,
+        "2023": 2,
+        "2024": 4,
+        "2025": 3,
+        "2026": 2
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 486,
+    "citing_a_stock": 21,
+    "by_year": {
+      "2007": {
+        "named": 3,
+        "cited": 0
+      },
+      "2008": {
+        "named": 1,
+        "cited": 0
+      },
+      "2009": {
+        "named": 6,
+        "cited": 0
+      },
+      "2010": {
+        "named": 5,
+        "cited": 0
+      },
+      "2011": {
+        "named": 17,
+        "cited": 0
+      },
+      "2012": {
+        "named": 26,
+        "cited": 0
+      },
+      "2013": {
+        "named": 30,
+        "cited": 0
+      },
+      "2014": {
+        "named": 33,
+        "cited": 0
+      },
+      "2015": {
+        "named": 26,
+        "cited": 0
+      },
+      "2016": {
+        "named": 31,
+        "cited": 0
+      },
+      "2017": {
+        "named": 33,
+        "cited": 1
+      },
+      "2018": {
+        "named": 38,
+        "cited": 1
+      },
+      "2019": {
+        "named": 29,
+        "cited": 1
+      },
+      "2020": {
+        "named": 34,
+        "cited": 3
+      },
+      "2021": {
+        "named": 31,
+        "cited": 2
+      },
+      "2022": {
+        "named": 36,
+        "cited": 5
+      },
+      "2023": {
+        "named": 34,
+        "cited": 2
+      },
+      "2024": {
+        "named": 22,
+        "cited": 3
+      },
+      "2025": {
+        "named": 29,
+        "cited": 2
+      },
+      "2026": {
+        "named": 22,
+        "cited": 1
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 152,
+    "recent_cited": 14
+  },
+  "stock_verification": {
+    "32050": {
+      "candidates": 31,
+      "verified": 23,
+      "rejected": 7,
+      "strict_unverifiable": 1,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Foxp3-DTR",
+      "pmc_body_hits": 535,
+      "pubmed_title_abstract_hits": 80
+    },
+    {
+      "alias": "Foxp3DTR",
+      "pmc_body_hits": 569,
+      "pubmed_title_abstract_hits": 69
+    }
+  ],
+  "names_searched": [
+    "DEREG mice",
+    "DEREG mouse",
+    "Foxp3-DTR/EGFP"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3849080",
+      "references": 213
+    }
+  ],
+  "central_papers": 254,
+  "reviews": 1,
+  "preprints": 3,
+  "in_pmc": 503,
+  "mesh_top": [
+    {
+      "term": "T-Lymphocytes, Regulatory",
+      "papers": 169,
+      "share": 0.6654,
+      "share_recent": 0.4746,
+      "share_earlier": 0.7219
+    },
+    {
+      "term": "Forkhead Transcription Factors",
+      "papers": 45,
+      "share": 0.1772,
+      "share_recent": 0.0508,
+      "share_earlier": 0.2246
+    },
+    {
+      "term": "Immune Tolerance",
+      "papers": 18,
+      "share": 0.0709,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0909
+    },
+    {
+      "term": "CD8-Positive T-Lymphocytes",
+      "papers": 13,
+      "share": 0.0512,
+      "share_recent": 0.0339,
+      "share_earlier": 0.0588
+    },
+    {
+      "term": "Lymphocyte Depletion",
+      "papers": 11,
+      "share": 0.0433,
+      "share_recent": 0.0,
+      "share_earlier": 0.0588
+    },
+    {
+      "term": "Dendritic Cells",
+      "papers": 10,
+      "share": 0.0394,
+      "share_recent": 0.0,
+      "share_earlier": 0.0535
+    },
+    {
+      "term": "Autoimmunity",
+      "papers": 9,
+      "share": 0.0354,
+      "share_recent": 0.0508,
+      "share_earlier": 0.0321
+    },
+    {
+      "term": "Th1 Cells",
+      "papers": 9,
+      "share": 0.0354,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0428
+    },
+    {
+      "term": "CD4-Positive T-Lymphocytes",
+      "papers": 8,
+      "share": 0.0315,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0374
+    },
+    {
+      "term": "Th2 Cells",
+      "papers": 8,
+      "share": 0.0315,
+      "share_recent": 0.0,
+      "share_earlier": 0.0374
+    },
+    {
+      "term": "Interleukin-10",
+      "papers": 8,
+      "share": 0.0315,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0374
+    },
+    {
+      "term": "Inflammation",
+      "papers": 7,
+      "share": 0.0276,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0321
+    },
+    {
+      "term": "Melanoma, Experimental",
+      "papers": 7,
+      "share": 0.0276,
+      "share_recent": 0.0339,
+      "share_earlier": 0.0267
+    },
+    {
+      "term": "Macrophages",
+      "papers": 7,
+      "share": 0.0276,
+      "share_recent": 0.0,
+      "share_earlier": 0.0374
+    },
+    {
+      "term": "Encephalomyelitis, Autoimmune, Experimental",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0508,
+      "share_earlier": 0.0107
+    },
+    {
+      "term": "Interleukin-2",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0,
+      "share_earlier": 0.0321
+    },
+    {
+      "term": "Autoimmune Diseases",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0267
+    },
+    {
+      "term": "Neoplasms",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0339,
+      "share_earlier": 0.0214
+    },
+    {
+      "term": "T-Lymphocyte Subsets",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0267
+    },
+    {
+      "term": "Th17 Cells",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0,
+      "share_earlier": 0.0321
+    },
+    {
+      "term": "B-Lymphocytes",
+      "papers": 5,
+      "share": 0.0197,
+      "share_recent": 0.0339,
+      "share_earlier": 0.0107
+    },
+    {
+      "term": "T-Lymphocytes, Cytotoxic",
+      "papers": 5,
+      "share": 0.0197,
+      "share_recent": 0.0339,
+      "share_earlier": 0.016
+    },
+    {
+      "term": "Neoplasms, Experimental",
+      "papers": 5,
+      "share": 0.0197,
+      "share_recent": 0.0,
+      "share_earlier": 0.0267
+    },
+    {
+      "term": "Lung",
+      "papers": 5,
+      "share": 0.0197,
+      "share_recent": 0.0,
+      "share_earlier": 0.0214
+    },
+    {
+      "term": "Autoantigens",
+      "papers": 5,
+      "share": 0.0197,
+      "share_recent": 0.0,
+      "share_earlier": 0.0267
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "J Immunol",
+      "papers": 22
+    },
+    {
+      "journal": "PLoS One",
+      "papers": 15
+    },
+    {
+      "journal": "Eur J Immunol",
+      "papers": 14
+    },
+    {
+      "journal": "Immunity",
+      "papers": 13
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 13
+    },
+    {
+      "journal": "Proc Natl Acad Sci U S A",
+      "papers": 9
+    },
+    {
+      "journal": "Cancer Res",
+      "papers": 9
+    },
+    {
+      "journal": "Front Immunol",
+      "papers": 9
+    },
+    {
+      "journal": "Cell Rep",
+      "papers": 8
+    },
+    {
+      "journal": "PLoS Pathog",
+      "papers": 8
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "27496732",
+      "title": "The Tumor Microenvironment Represses T Cell Mitochondrial Biogenesis to Drive Intratumoral T Cell Metabolic Insufficiency and Dysfunction.",
+      "authors": "Scharping NE et al.",
+      "journal": "Immunity",
+      "year": "2016",
+      "cited_in_pmc": 606,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "17200412",
+      "title": "Selective depletion of Foxp3+ regulatory T cells induces a scurfy-like disease.",
+      "authors": "Lahl K et al.",
+      "journal": "J Exp Med",
+      "year": "2007",
+      "cited_in_pmc": 489,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "23123060",
+      "title": "T cell receptor stimulation-induced epigenetic changes and Foxp3 expression are independent and complementary events required for Treg cell development.",
+      "authors": "Ohkura N et al.",
+      "journal": "Immunity",
+      "year": "2012",
+      "cited_in_pmc": 440,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19896394",
+      "title": "Decrease of Foxp3+ Treg cell number and acquisition of effector cell phenotype during lethal infection.",
+      "authors": "Oldenhove G et al.",
+      "journal": "Immunity",
+      "year": "2009",
+      "cited_in_pmc": 377,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "30446387",
+      "title": "The Microbial Metabolite Butyrate Stimulates Bone Formation via T Regulatory Cell-Mediated Regulation of WNT10B Expression.",
+      "authors": "Tyagi AM et al.",
+      "journal": "Immunity",
+      "year": "2018",
+      "cited_in_pmc": 352,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "27411589",
+      "title": "Caloric Restriction Mimetics Enhance Anticancer Immunosurveillance.",
+      "authors": "Pietrocola F et al.",
+      "journal": "Cancer Cell",
+      "year": "2016",
+      "cited_in_pmc": 318,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21419664",
+      "title": "Essential role for retinoic acid in the promotion of CD4(+) T cell effector responses via retinoic acid receptor alpha.",
+      "authors": "Hall JA et al.",
+      "journal": "Immunity",
+      "year": "2011",
+      "cited_in_pmc": 239,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25526312",
+      "title": "Regulatory T cells control antigen-specific expansion of Tfh cell number and humoral immune responses via the coreceptor CTLA-4.",
+      "authors": "Wing JB et al.",
+      "journal": "Immunity",
+      "year": "2014",
+      "cited_in_pmc": 239,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21292811",
+      "title": "CD73-deficient mice have increased antitumor immunity and are resistant to experimental metastasis.",
+      "authors": "Stagg J et al.",
+      "journal": "Cancer Res",
+      "year": "2011",
+      "cited_in_pmc": 230,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "31235962",
+      "title": "Microbiota therapy acts via a regulatory T cell MyD88/RORγt pathway to suppress food allergy.",
+      "authors": "Abdel-Gadir A et al.",
+      "journal": "Nat Med",
+      "year": "2019",
+      "cited_in_pmc": 224,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25609381",
+      "title": "PD-L1hi B cells are critical regulators of humoral immunity.",
+      "authors": "Khan AR et al.",
+      "journal": "Nat Commun",
+      "year": "2015",
+      "cited_in_pmc": 220,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25464853",
+      "title": "Continuous T cell receptor signals maintain a functional regulatory T cell pool.",
+      "authors": "Vahl JC et al.",
+      "journal": "Immunity",
+      "year": "2014",
+      "cited_in_pmc": 215,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23426179",
+      "title": "Depletion of FOXP3+ regulatory T cells promotes hypercholesterolemia and atherosclerosis.",
+      "authors": "Klingenberg R et al.",
+      "journal": "J Clin Invest",
+      "year": "2013",
+      "cited_in_pmc": 214,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23160472",
+      "title": "Regulatory T cells are strong promoters of acute ischemic stroke in mice by inducing dysfunction of the cerebral microvasculature.",
+      "authors": "Kleinschnitz C et al.",
+      "journal": "Blood",
+      "year": "2013",
+      "cited_in_pmc": 206,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25320234",
+      "title": "Regulatory T cells suppress muscle inflammation and injury in muscular dystrophy.",
+      "authors": "Villalta SA et al.",
+      "journal": "Sci Transl Med",
+      "year": "2014",
+      "cited_in_pmc": 166,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "17200412"
+    ],
+    "mp_terms": {
+      "32050": 0
+    },
+    "research_applications": []
+  }
+}

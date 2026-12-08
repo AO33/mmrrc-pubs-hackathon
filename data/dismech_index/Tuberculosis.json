@@ -1,0 +1,147 @@
+{
+  "entry": "Tuberculosis",
+  "name": "Tuberculosis",
+  "disease_term": {
+    "id": "MONDO:0018076",
+    "label": "tuberculosis"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1/kb/disorders/Tuberculosis.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Tuberculosis.html",
+  "dismech_commit": "e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "Phagocytosis",
+      "description": "Mycobacterium tuberculosis is engulfed by alveolar macrophages but resists destruction, leading to granuloma formation.",
+      "biological_scale": "",
+      "downstream": [
+        "GBP4-Mediated Autophagy-Dependent TB Restriction",
+        "Immune Evasion",
+        "Granuloma Formation",
+        "Mononuclear Phagocyte TNF and IL-1 Production"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "GBP4-Mediated Autophagy-Dependent TB Restriction",
+      "description": "Type I interferon-inducible GBP4 (guanylate-binding protein 4) mediates autophagy-dependent restriction of Mycobacterium tuberculosis through a TRIM21-dependent autophagy pathway that prevents SORT1-mediated progranulin degradation. This activates TFEB and FOXO3a, driving lysosomal acidification and phagosome-lysosome fusion to enhance intracellular bacterial killing.",
+      "biological_scale": "CELLULAR",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Granuloma Formation",
+      "description": "Immune cells form a granuloma to contain the infection, but sometimes the bacteria can break out, causing active TB.",
+      "biological_scale": "",
+      "downstream": [
+        "Tissue Damage",
+        "Extrapulmonary Dissemination",
+        "Tuberculous Pleuritis"
+      ],
+      "evidence_items": 6
+    },
+    {
+      "name": "Neutrophil Activation and NETosis",
+      "description": "Type I interferon-linked neutrophil programs drive NET formation contributing to tissue pathology, caseating necrosis, and vascular occlusion in progressive TB.",
+      "biological_scale": "",
+      "downstream": [
+        "Tissue Damage"
+      ],
+      "evidence_items": 0
+    },
+    {
+      "name": "Tissue Damage",
+      "description": "Active TB can cause cavitation and destruction of lung tissue.",
+      "biological_scale": "",
+      "downstream": [
+        "Drug Resistance Mechanisms",
+        "Dyspnea",
+        "Hemoptysis",
+        "Chronic Cough"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "Extrapulmonary Dissemination",
+      "description": "Lymphatic and haematogenous spread of M. tuberculosis out of the lung, seeding lymph nodes, vertebrae and other extrapulmonary sites.",
+      "biological_scale": "ORGANISM",
+      "downstream": [
+        "Lymphadenopathy",
+        "Tuberculous Spondylitis"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Mononuclear Phagocyte TNF and IL-1 Production",
+      "description": "Monocytes and macrophages exposed to mycobacteria or mycobacterial proteins produce tumor necrosis factor and interleukin 1 in excess.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Systemic Inflammatory Cytokine Response"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Systemic Inflammatory Cytokine Response",
+      "description": "Raised circulating TNF in patients with active tuberculosis. TNF production is highest in patients with high-grade fever and cachexia, and TNF and leptin are linked to the weight loss of pulmonary TB.",
+      "biological_scale": "ORGANISM",
+      "downstream": [
+        "Fever",
+        "Weight Loss"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Tuberculous Pleuritis",
+      "description": "Pleural tuberculosis. Mycobacteria and their antigens reach the pleural space, usually from a ruptured subpleural caseous focus, and a delayed hypersensitivity response there produces a lymphocytic exudative effusion.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Chest Pain"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Tuberculous Spondylitis",
+      "description": "Spinal tuberculosis (Pott disease). Haematogenously seeded bacilli infect the vertebrae and discs, producing vertebral destruction, disc collapse and cold abscess. It is the commonest extrapulmonary skeletal form of TB.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Back Pain"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Drug Resistance Mechanisms",
+      "description": "Development of multidrug-resistant (MDR) and extensively drug-resistant (XDR) TB through genetic mutations that confer resistance to first-line and second-line antitubercular drugs, driven by ineffective treatment regimens and irregular antibiotic exposure.",
+      "biological_scale": "",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Rv0191 MFS-Mediated Pyrazinamide Efflux",
+      "description": "Rv0191, a putative major facilitator superfamily (MFS) transporter of Mycobacterium tuberculosis, is proposed to extrude the first-line drug pyrazinamide from the bacterial cytoplasm to the periplasm through a protonation-driven alternating-access cycle. Molecular docking and molecular dynamics simulation suggest a plausible efflux pathway; the mechanism has not been confirmed by efflux assay, MIC shift, or knockout, so it remains a proposed, non-mutational route to drug resistance rather than an established one. Efflux of this kind is parallel to the mutation-driven resistance curated above and is thought to precede it, by providing the low-level drug tolerance during which resistance mutations can be selected.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Drug Resistance Mechanisms"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Immune Evasion",
+      "description": "Mycobacterium tuberculosis employs mechanisms of bacterial pathogenesis to counteract the human defense system, contributing to drug resistance and chronic infection persistence.",
+      "biological_scale": "",
+      "downstream": [],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Chronic Cough",
+    "Fever",
+    "Night Sweats",
+    "Weight Loss",
+    "Hemoptysis",
+    "Chest Pain",
+    "Dyspnea",
+    "Fatigue",
+    "Back Pain",
+    "Lymphadenopathy"
+  ]
+}

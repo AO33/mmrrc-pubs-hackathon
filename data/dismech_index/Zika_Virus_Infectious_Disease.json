@@ -1,0 +1,70 @@
+{
+  "entry": "Zika_Virus_Infectious_Disease",
+  "name": "Zika Virus Infectious Disease",
+  "disease_term": {
+    "id": "MONDO:0018661",
+    "label": "Zika virus infectious disease"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1/kb/disorders/Zika_Virus_Infectious_Disease.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Zika_Virus_Infectious_Disease.html",
+  "dismech_commit": "e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "Cutaneous Inoculation and Local ZIKV Replication",
+      "description": "Mosquito inoculation deposits ZIKV into skin, where dermal fibroblasts, epidermal keratinocytes and skin-resident dendritic cells are permissive for entry and replication before systemic spread.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "ZIKV NS5-Mediated STAT2 Degradation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "ZIKV NS5-Mediated STAT2 Degradation",
+      "description": "ZIKV nonstructural protein NS5 binds human STAT2 and induces its proteasomal degradation, suppressing type I interferon signaling that would otherwise induce an antiviral state in infected human cells.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Bloodstream Dissemination and Systemic Tropism"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Bloodstream Dissemination and Systemic Tropism",
+      "description": "Virus leaving the inoculation site produces a short viremic phase that disseminates ZIKV to immune, neural, urogenital and placental compartments, explaining acute systemic symptoms as well as sexual and vertical transmission.",
+      "biological_scale": "ORGANISM",
+      "downstream": [
+        "Fever",
+        "Skin rash",
+        "Arthralgia",
+        "Myalgia",
+        "Headache",
+        "Conjunctivitis",
+        "Post-ZIKV Guillain-Barre Predisposition",
+        "Transplacental Seeding of the Fetal Compartment"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Post-ZIKV Guillain-Barre Predisposition",
+      "description": "ZIKV infection can precede Guillain-Barre syndrome, probably through post-infectious immune mechanisms analogous to other infection-triggered GBS routes; this entry records the acquired infection that triggers risk, while the peripheral-nerve autoimmune syndrome is curated in Guillain-Barre Syndrome.",
+      "biological_scale": "ORGANISM",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Transplacental Seeding of the Fetal Compartment",
+      "description": "Maternal infection supplies the viremic source for ZIKV to cross the maternal-fetal interface, infect placental cells and reach the fetus; the fetal neural-progenitor cytopathy that produces cortical malformation is curated in Congenital Zika Syndrome.",
+      "biological_scale": "TISSUE",
+      "downstream": [],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Fever",
+    "Skin rash",
+    "Arthralgia",
+    "Myalgia",
+    "Headache",
+    "Conjunctivitis"
+  ]
+}

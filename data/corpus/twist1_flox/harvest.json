@@ -1,0 +1,109 @@
+{
+  "model": "twist1_flox",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"twist1 tm2bhr\"[tiab:~0] OR twist1tm2bhr[tiab])",
+      "hits": 0
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Twist1 tm2Bhr\"[body] OR \"Twist1tm2Bhr\"[body])",
+      "hits": 5
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 16842,
+      "target": "MMRRC:016842-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_016842\" OR \"MMRRC_16842\" OR \"MMRRC 016842\" OR \"MMRRC 16842\" OR \"016842-UNC\" OR \"16842-UNC\" OR \"MMRRC stock 016842\" OR \"MMRRC stock 16842\" OR \"MMRRC strain 016842\" OR \"MMRRC strain 16842\")",
+      "hits": 9
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 16842,
+      "target": "MMRRC:016842-UNC",
+      "strictness": "loose",
+      "query": "(\"016842\" OR \"16842\") AND (MMRRC OR \"Mutant Mouse\") AND (\"Twist1\" OR \"Twist1 conditional knockout\" OR \"Twist1 f/f\" OR \"Twist1 flox\" OR \"Twist1 floxed\" OR \"Twist1fl/fl\")",
+      "hits": 11
+    }
+  ],
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 10,
+    "mgi_curated": 61,
+    "name_title_abstract": 0,
+    "name_fulltext": 5
+  },
+  "names_searched": [
+    "Twist1 tm2Bhr",
+    "Twist1tm2Bhr"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Twist1 flox",
+      "pmc_body_hits": 10,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Twist1fl/fl",
+      "pmc_body_hits": 32,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "Twist1 floxed",
+      "pmc_body_hits": 15,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Twist1 f/f",
+      "pmc_body_hits": 0,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Twist1 conditional knockout",
+      "pmc_body_hits": 17,
+      "pubmed_title_abstract_hits": 6
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3768516",
+      "references": 61
+    }
+  ],
+  "catalog_pmids": [
+    "17050674",
+    "17868088"
+  ],
+  "stock_verification": {
+    "16842": {
+      "candidates": 11,
+      "verified": 8,
+      "rejected": 1,
+      "strict_unverifiable": 2,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 10,
+    "mgi_curated": 50,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "papers_total": 62,
+  "name_in_pmc_body": 5
+}

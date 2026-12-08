@@ -1,0 +1,608 @@
+id: lrat_cre
+name: "Lrat-cre, Tg(Lrat-cre)1Rshw"
+model_type: TOOL_STRAIN
+
+summary: >-
+  Tg(Lrat-cre)1Rshw (MMRRC:069595-JAX, "LratCre") is a constitutive BAC-transgenic Cre driver that
+  expresses Cre recombinase under the mouse Lrat promoter to target hepatic stellate cells (HSCs). In
+  the originating line Cre marks ~99% of HSCs, and fate tracing with it established HSCs as the source
+  of 82-96% of myofibroblasts across toxic, cholestatic and fatty liver injury, making it the most
+  widely used driver for HSC lineage tracing and HSC-specific conditional gene targeting in liver
+  fibrosis research. It is not strictly HSC-specific: it also labels smooth muscle cells and shows
+  widespread, incompletely characterized extrahepatic expression (including pancreatic stellate cells),
+  so Cre-only and reporter controls are needed. Breeding must go through females, because Cre activity
+  can be altered in the male germline.
+
+strains:
+  - mmrrc_id: MMRRC:069595-JAX
+    rrid: RRID:MMRRC_069595-JAX
+    strain_designation: "B6J-Tg(Lrat-cre)1Rshw/Mmjax"
+    background: "C57BL/6J"
+    gqc_summary: >-
+      Strain carrying a cre transgene under the Lrat promoter on C57BL/6J background. C57BL/6J was
+      detected with diagnostic alleles. The genome of this strain is fully replicable. This GQC report
+      is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC
+      Report
+    gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/69595/69595_GQC_Report.pdf?access=public"
+    notes: >-
+      Also listed as LratCre and B6J.Cg-Tg(Lrat-cre)1Rshw/Mmjax. No equivalent stocks and no MGI alleles
+      listed on the catalog page. BAC was microinjected into CBA x C57BL/6J oocytes; founder line 1 was
+      selected for highest liver/HSC expression and backcrossed to C57BL/6J for at least 7 generations.
+
+genetic_components:
+  - name: "Tg(Lrat-cre)1Rshw"
+    component_type: CRE_DRIVER
+    genes:
+      - preferred_term: "mouse Lrat (lecithin retinol acyltransferase)"
+        term:
+          id: MGI:1891259
+          label: "Lrat"
+    regulatory_elements: "Mouse Lrat promoter, carried on a bacterial artificial chromosome (BAC)"
+    description: >-
+      BAC carrying the mouse Lrat gene, modified so that a cre recombinase cassette is inserted at the
+      Lrat ATG; the selection marker was removed by flippase. Drives Cre expression under Lrat
+      regulatory control, principally in hepatic stellate cells.
+    evidence:
+      - reference: MMRRC:069595-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          A bacterial artificial chromosome containing the Lrat gene was modified by recombineering to
+          insert a cre recombinase:polyA:FRT flanked neomycin cassette (with 60-bp overhangs) into the
+          ATG site of the Lrat gene sequence. The neomycin cassette was removed by arabinose-induced
+          flippase.
+        explanation: Catalog describes the BAC construct and Cre insertion at the Lrat ATG.
+
+modeled_conditions:
+  - name: "Liver fibrosis and cirrhosis (research tool)"
+    disease_term:
+      preferred_term: "cirrhosis of liver"
+      term:
+        id: MONDO:0005155
+        label: "cirrhosis of liver"
+    dismech_entry: Liver_Cirrhosis
+    relationship: TOOL_FOR
+    description: >-
+      Used to label and genetically manipulate hepatic stellate cells, the effector cell of liver
+      fibrosis, for lineage tracing and HSC-specific loss/gain-of-function studies.
+    evidence:
+      - reference: PMID:24264436
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here we employ a novel Cre-transgenic mouse that marks 99% of hepatic stellate cells (HSCs),
+          a liver-specific pericyte population, to demonstrate that HSCs give rise to 82-96% of
+          myofibroblasts in models of toxic, cholestatic and fatty liver disease.
+        explanation: The driver is used to identify HSCs as the fibrogenic cell across liver disease models.
+      - reference: PMID:41542649
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The introduction of lecithin-retinol acyltransferase (Lrat)-Cre marked a major advance,
+          offering highly specific labeling of quiescent and activated HSCs and rapidly becoming the
+          most widely used driver for HSC tracing and genetic perturbation2.
+        explanation: Establishes Lrat-Cre as the standard tool for HSC tracing and perturbation.
+
+mechanisms:
+  - name: "Cre expression under the Lrat promoter in hepatic stellate cells"
+    description: >-
+      The BAC transgene drives Cre recombinase under the mouse Lrat promoter; founder line 1 (this
+      stock) was selected for the highest expression in liver and hepatic stellate cells.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "hepatic stellate cell"
+        term:
+          id: CL:0000632
+          label: "hepatic stellate cell"
+    locations:
+      - preferred_term: "liver"
+        term:
+          id: UBERON:0002107
+          label: "liver"
+    downstream:
+      - target: "Efficient and specific recombination in hepatic stellate cells"
+        description: Lrat-promoter-driven Cre produces recombination of floxed loci in HSCs.
+    evidence:
+      - reference: MMRRC:069595-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Strain carrying a cre transgene under the Lrat promoter on C57BL/6J background."
+        explanation: Catalog states Cre is expressed from the Lrat promoter.
+      - reference: MMRRC:069595-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Founder line 1 exhibited the highest level of expression in the liver and hepatic stellate cells."
+        explanation: This stock derives from the founder with highest liver/HSC Cre expression.
+
+  - name: "Efficient and specific recombination in hepatic stellate cells"
+    description: >-
+      In the originating line Cre marks ~99% of HSCs, and a constitutive Lrat-Cre cross reduced a floxed
+      target's mRNA by >95% in isolated HSCs (stock not cited in that report), indicating near-complete
+      recombination; Lrat-Cre is described as offering highly specific labeling of quiescent and
+      activated HSCs.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "hepatic stellate cell"
+        term:
+          id: CL:0000632
+          label: "hepatic stellate cell"
+    downstream:
+      - target: "Lineage tracing identifies HSCs as the dominant source of myofibroblasts"
+        description: The marked HSC lineage is traced with Cre reporters.
+      - target: "HSC-specific gene deletion and activation with floxed and conditional alleles"
+        description: The same recombination is used to delete or activate floxed alleles in HSCs.
+    evidence:
+      - reference: PMID:24264436
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here we employ a novel Cre-transgenic mouse that marks 99% of hepatic stellate cells (HSCs),
+          a liver-specific pericyte population, to demonstrate that HSCs give rise to 82-96% of
+          myofibroblasts in models of toxic, cholestatic and fatty liver disease.
+        explanation: Reports ~99% marking of HSCs by the Cre transgene.
+      - reference: PMID:32685902
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "PAR-1 mRNA levels were reduced (>95%) in hepatic stellate cells isolated from PAR-1flox/flox/LRATCre mice."
+        explanation: A constitutive LRAT-Cre cross gave >95% recombination of a floxed target in HSCs.
+      - reference: PMID:41542649
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The introduction of lecithin-retinol acyltransferase (Lrat)-Cre marked a major advance,
+          offering highly specific labeling of quiescent and activated HSCs and rapidly becoming the
+          most widely used driver for HSC tracing and genetic perturbation2.
+        explanation: States highly specific labeling of quiescent and activated HSCs.
+
+  - name: "Lineage tracing identifies HSCs as the dominant source of myofibroblasts"
+    description: >-
+      Crossed to Cre reporters, the marked HSC lineage is fate-mapped; HSCs give rise to 82-96% of
+      myofibroblasts across toxic, cholestatic and fatty liver injury and do not act as facultative
+      epithelial progenitors.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "hepatic stellate cell"
+        term:
+          id: CL:0000632
+          label: "hepatic stellate cell"
+      - preferred_term: "myofibroblast cell"
+        term:
+          id: CL:0000186
+          label: "myofibroblast cell"
+    locations:
+      - preferred_term: "liver"
+        term:
+          id: UBERON:0002107
+          label: "liver"
+    evidence:
+      - reference: PMID:24264436
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          HSCs give rise to 82-96% of myofibroblasts in models of toxic, cholestatic and fatty liver
+          disease. Moreover, we exclude that HSCs function as facultative epithelial progenitor cells in
+          the injured liver.
+        explanation: Fate tracing with the driver quantifies HSC contribution to myofibroblasts.
+      - reference: PMID:36181700
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Finally, HSC tracing in Lrat-Cre;Rosa26mTmG mice detected GFP+FBLN2+ cells in AH."
+        explanation: Reporter cross traces the HSC lineage into a disease-specific subpopulation.
+      - reference: PMID:34440898
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          By employing LRAT-Cre:Rosa26mT/mG mice, we were able to isolate an activated GFP-positive HSC
+          lineage derived cell population by fluorescence-activated cell sorter (FACS).
+        explanation: Reporter cross marks the HSC lineage for isolation.
+
+  - name: "HSC-specific gene deletion and activation with floxed and conditional alleles"
+    description: >-
+      The driver is crossed to floxed alleles to delete, or to knock-in/lox-stop-lox alleles to
+      activate, genes selectively in HSCs; reported uses include deleting PDGFRa, Suv39h1, SOCS1,
+      CEACAM1 and PAR-1 and activating an Nlrp3 gain-of-function allele in HSCs.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "hepatic stellate cell"
+        term:
+          id: CL:0000632
+          label: "hepatic stellate cell"
+    evidence:
+      - reference: PMID:32685902
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          PAR-1flox/flox mice were crossed with mice expressing Cre recombinase controlled by the
+          lecithin retinol acyltransferase (LRAT) promoter, which induces recombination in hepatic
+          stellate cells.
+        explanation: Example of HSC-specific floxed-allele deletion with the driver.
+      - reference: PMID:30180270
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          HSC-specific Nlrp3L351P knock-in mice were generated by crossing transgenic mice expressing
+          lecithin retinol acyltransferase (Lrat)-driven Cre and maintained on standard rodent chow for
+          6 months.
+        explanation: The driver is used to activate a knock-in allele selectively in HSCs.
+      - reference: PMID:38176898
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          HSC-specific or myofibroblast-specific Suv39h1 deletion was achieved by crossbreeding the
+          Suv39h1 f/f mice to the Lrat-Cre mice or the Postn-CreERT2 mice.
+        explanation: Example of HSC-specific gene deletion with the Lrat-Cre driver.
+
+  - name: "Off-target recombination in smooth muscle cells"
+    description: >-
+      Beyond HSCs, Lrat-Cre also labels smooth muscle cells; a side-by-side comparison of three
+      mesenchymal Cre lines found all three, including Lrat-Cre, marked both HSCs and smooth muscle
+      cells.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "smooth muscle cell"
+        term:
+          id: CL:0000192
+          label: "smooth muscle cell"
+    locations:
+      - preferred_term: "liver"
+        term:
+          id: UBERON:0002107
+          label: "liver"
+    evidence:
+      - reference: PMID:39138336
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We used three Cre lines (Lrat-Cre, PDGFRβ-CreERT2 and SMMHC-CreERT2) known to label
+          mesenchymal cells including HSC in combination with a tdTomato-expressing reporter. All three
+          Cre lines labeled populations of HSC as well as smooth muscle cells (SMC).
+        explanation: Lrat-Cre labels smooth muscle cells in addition to HSCs.
+
+  - name: "Extrahepatic Cre expression and labelling of pancreatic stellate cells"
+    description: >-
+      Cre activity is not confined to the liver; a dedicated report describes widespread Lrat-Cre
+      expression beyond HSCs across multiple tissues, and Lrat-cre;reporter mice have been used to
+      fate-trace pancreatic stellate cells (with vitamin A administration).
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "pancreatic stellate cell"
+        term:
+          id: CL:0002410
+          label: "pancreatic stellate cell"
+    locations:
+      - preferred_term: "pancreas"
+        term:
+          id: UBERON:0001264
+          label: "pancreas"
+    evidence:
+      - reference: PMID:41542649
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Lrat-Cre Exhibits Widespread Expression Beyond Hepatic Stellate Cells Across Multiple Tissues."
+        explanation: Title reports widespread extrahepatic expression of the driver.
+      - reference: PMID:37378313
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here, we developed a novel fate-tracing strategy for PSCs by vitamin A administration in
+          Lrat-cre; Rosa26-tdTomato transgenic mouse.
+        explanation: The driver marks pancreatic stellate cells, an extrahepatic cell type.
+
+phenotypes:
+  - name: "Viable and fertile as hemizygote; homozygote not assessed"
+    description: >-
+      The Cre-driver strain itself has no intended phenotype. Hemizygous mice are viable and fertile;
+      homozygote viability and fertility have not been assessed.
+    genotype: "hemizygous for Tg(Lrat-cre)1Rshw"
+    evidence:
+      - reference: MMRRC:069595-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Hemizygous mice are viable and fertile. Homozygote viability/fertility has not been assessed."
+        explanation: Catalog reports the strain's baseline viability/fertility status.
+
+human_alignment:
+  - dismech_entry: Liver_Cirrhosis
+    target: "Hepatic Stellate Cell Activation"
+    relationship: MEASURES
+    fidelity: HIGH
+    description: >-
+      The tool marks ~99% of HSCs and lineage-traces their transformation into myofibroblasts, giving a
+      direct readout of stellate-cell activation in liver injury.
+    model_mechanisms:
+      - "Efficient and specific recombination in hepatic stellate cells"
+      - "Lineage tracing identifies HSCs as the dominant source of myofibroblasts"
+    evidence:
+      - reference: PMID:24264436
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here we employ a novel Cre-transgenic mouse that marks 99% of hepatic stellate cells (HSCs),
+          a liver-specific pericyte population, to demonstrate that HSCs give rise to 82-96% of
+          myofibroblasts in models of toxic, cholestatic and fatty liver disease.
+        explanation: Reads out HSC activation (to myofibroblasts) by lineage tracing.
+
+  - dismech_entry: Liver_Cirrhosis
+    target: "Excessive Hepatic ECM Deposition"
+    relationship: PERTURBS
+    description: >-
+      HSC-specific gene manipulation with the driver changes collagen/ECM output: depleting TAp63 in
+      HSCs (this stock cited) reduced diet-induced liver fibrosis, and deleting PAR-1 in HSCs reduced
+      stellate-cell collagen deposition.
+    model_mechanisms:
+      - "HSC-specific gene deletion and activation with floxed and conditional alleles"
+    evidence:
+      - reference: PMID:38340725
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In mice, genetic depletion of TAp63 in HSCs reduces the diet-induced liver fibrosis."
+        explanation: HSC-specific manipulation with the driver reduces fibrotic ECM; this paper cites stock 069595-JAX.
+      - reference: PMID:32685902
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Notably, stellate cell activation and collagen deposition were significantly reduced (>30%) in PAR-1flox/flox/LRATCre mice."
+        explanation: HSC-specific deletion with the driver reduces collagen deposition.
+
+  - dismech_entry: Liver_Cirrhosis
+    target: "TGF-beta Signaling in Fibrogenesis"
+    relationship: PERTURBS
+    description: >-
+      HSC-specific deletion with the driver modulates TGF-beta signalling: inactivation of KLF10 in
+      HSCs (this stock cited) exacerbated fibrosis by activating the TGF-beta/SMAD2/3 pathway.
+    model_mechanisms:
+      - "HSC-specific gene deletion and activation with floxed and conditional alleles"
+    evidence:
+      - reference: PMID:38582490
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In addition, the inactivation of KLF10 in hepatic stellate cells exacerbated Western
+          diet-induced liver fibrosis by activating the TGF-β/SMAD2/3 pathway.
+        explanation: HSC-specific manipulation with the driver perturbs TGF-beta/SMAD signalling; paper cites stock 069595-JAX.
+
+modifiers:
+  - name: "Transmission through the male germline alters Cre activity"
+    modifier_type: PARENTAL_ORIGIN
+    description: >-
+      Breeding must go through LratCre females; the donating investigator indicates Cre inactivation or
+      Cre activity may occur in the male germline, and breeding through the male may permanently alter
+      Cre activity.
+    affects:
+      - "Cre expression under the Lrat promoter in hepatic stellate cells"
+    strains:
+      - MMRRC:069595-JAX
+    evidence:
+      - reference: MMRRC:069595-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The donating investigator indicates that Cre inactivation or Cre activity may occur in the
+          male germline. LratCre females, but not males, must be used for breeding; breeding through the
+          male may permanently alter cre activity.
+        explanation: Catalog states male-germline transmission can alter Cre activity.
+
+  - name: "Injury model and disease context shape what is traced"
+    modifier_type: OTHER
+    description: >-
+      The fraction and subpopulation of HSC-derived cells traced depends on the injury: across toxic,
+      cholestatic and fatty injury HSCs yield 82-96% of myofibroblasts, and in alcoholic hepatitis the
+      tool traces a distinct GFP+FBLN2+ HSC subpopulation.
+    affects:
+      - "Lineage tracing identifies HSCs as the dominant source of myofibroblasts"
+    evidence:
+      - reference: PMID:24264436
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "HSCs give rise to 82-96% of myofibroblasts in models of toxic, cholestatic and fatty liver disease."
+        explanation: The traced myofibroblast fraction varies by injury model.
+      - reference: PMID:36181700
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Finally, HSC tracing in Lrat-Cre;Rosa26mTmG mice detected GFP+FBLN2+ cells in AH."
+        explanation: Disease context (alcoholic hepatitis) determines which HSC subpopulation is traced.
+
+  - name: "Cre reporter crossed in determines the labelling readout"
+    modifier_type: OTHER
+    description: >-
+      Visualisation and isolation of the HSC lineage depend on the reporter crossed in; Rosa26-mTmG
+      reporters have been used to FACS-sort the hepatic HSC lineage, and a Rosa26-tdTomato reporter
+      (with vitamin A) was used to fate-trace stellate cells.
+    affects:
+      - "Lineage tracing identifies HSCs as the dominant source of myofibroblasts"
+    evidence:
+      - reference: PMID:34440898
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          By employing LRAT-Cre:Rosa26mT/mG mice, we were able to isolate an activated GFP-positive HSC
+          lineage derived cell population by fluorescence-activated cell sorter (FACS).
+        explanation: An mTmG reporter enables FACS isolation of the marked lineage.
+      - reference: PMID:37378313
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here, we developed a novel fate-tracing strategy for PSCs by vitamin A administration in
+          Lrat-cre; Rosa26-tdTomato transgenic mouse.
+        explanation: A tdTomato reporter is used for fate tracing with this driver.
+
+applications:
+  - name: "Hepatic stellate cell lineage tracing"
+    description: >-
+      Crossed to a Cre reporter, used to fate-map HSCs and quantify their contribution to the
+      myofibroblast pool in liver injury.
+    evidence:
+      - reference: PMID:24264436
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here we employ a novel Cre-transgenic mouse that marks 99% of hepatic stellate cells (HSCs),
+          a liver-specific pericyte population, to demonstrate that HSCs give rise to 82-96% of
+          myofibroblasts in models of toxic, cholestatic and fatty liver disease.
+        explanation: The canonical lineage-tracing application of the driver.
+
+  - name: "HSC-specific conditional gene manipulation"
+    description: >-
+      Crossed to floxed or knock-in alleles to delete or activate genes selectively in HSCs for
+      loss/gain-of-function studies of fibrogenesis.
+    evidence:
+      - reference: PMID:32615075
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          To examine the role of PDGFR-α in HSCs, Lrat-Cre recombinase and Pdgfra-floxed mice were bred
+          to generate Lrat-CrePdgfra-/- (knockout) animals, which were subjected to chronic liver injury
+          through carbon tetrachloride treatment, bile duct ligation, and 0.1%
+          3,5-diethoxycarbonyl-1,4-dihydrocollidine.
+        explanation: Example of HSC-specific conditional knockout using the driver.
+      - reference: PMID:37860002
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Mice lacking SOCS1 in HSCs (Socs1ΔHSC) were generated by crossing Socs1fl/fl and LratCre mice."
+        explanation: Example of HSC-specific gene deletion using the driver.
+
+  - name: "Isolation of HSC-lineage cells for single-cell analysis"
+    description: >-
+      Reporter crosses allow FACS isolation of the marked HSC lineage for single-cell transcriptomic
+      profiling.
+    evidence:
+      - reference: PMID:34440898
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          By employing LRAT-Cre:Rosa26mT/mG mice, we were able to isolate an activated GFP-positive HSC
+          lineage derived cell population by fluorescence-activated cell sorter (FACS).
+        explanation: The driver plus reporter enables isolation of HSC-lineage cells for scRNA-seq.
+
+limitations:
+  - name: "Not strictly HSC-specific: labels smooth muscle cells"
+    description: >-
+      Lrat-Cre labels smooth muscle cells in addition to HSCs, so HSC-specific interpretations require
+      controls for smooth-muscle recombination.
+    evidence:
+      - reference: PMID:39138336
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "All three Cre lines labeled populations of HSC as well as smooth muscle cells (SMC)."
+        explanation: Documents smooth-muscle off-target labelling by Lrat-Cre.
+
+  - name: "Widespread, incompletely characterized extrahepatic expression"
+    description: >-
+      Cre activity extends beyond hepatic HSCs across multiple tissues and remains incompletely
+      characterized, and the driver also marks pancreatic stellate cells.
+    evidence:
+      - reference: PMID:41542649
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "However, the extrahepatic expression of Lrat-Cre remains incompletely understood."
+        explanation: States extrahepatic expression is a critical, under-characterized limitation.
+      - reference: PMID:37378313
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The results showed that stellate cells give rise to 65.7% of myofibroblasts in cerulein-induced pancreatic exocrine fibrosis."
+        explanation: Demonstrates functional Cre activity in pancreatic stellate cells.
+
+  - name: "Several distinct Lrat-Cre reagents exist in the literature"
+    description: >-
+      Published "Lrat-Cre" work includes this constitutive BAC transgenic line, an AAV-delivered
+      Lrat-Cre, and a tamoxifen-inducible Lrat-CreERT2; where a paper does not cite the stock it may not
+      have used this line.
+    evidence:
+      - reference: PMID:38564479
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here, we used adeno-associated virus (AAV) vectors to deliver thyroxin binding globulin
+          (TBG)-Cre or lecithin-retinol acyltransferase (Lrat)-Cre to MCT1fl/fl mice on a
+          choline-deficient, high-fat NASH diet to deplete hepatocyte or stellate cell MCT1,
+          respectively.
+        explanation: An AAV-delivered Lrat-Cre, distinct from this transgenic line.
+      - reference: PMID:43035521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Conditional deletion of Prpf19 in HSCs (Prpf19flox/flox;Lrat-CreERT2), but not in hepatocytes
+          (Prpf19flox/flox;Alb-CreERT2), attenuated HSC activation and liver fibrosis in vivo.
+        explanation: A tamoxifen-inducible Lrat-CreERT2, distinct from this constitutive line.
+
+catalog_suggestions:
+  - field: REFERENCES
+    suggestion: >-
+      Add references that characterize and apply this stock beyond the originating paper: PMID:41542649
+      (extrahepatic expression), PMID:39138336 (labels smooth muscle cells in addition to HSCs), and
+      stock-citing application papers PMID:38582490, PMID:38340725 and PMID:42560363.
+    rationale: >-
+      The record lists only the originating reference (PMID:24264436); specificity data and downstream
+      applications of the stock are not represented.
+    strains:
+      - MMRRC:069595-JAX
+    supported_by:
+      - PMID:41542649
+      - PMID:39138336
+      - PMID:38582490
+      - PMID:38340725
+      - PMID:42560363
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Note that Cre is not restricted to hepatic stellate cells: it also labels smooth muscle cells and
+      shows widespread, incompletely characterized extrahepatic expression (including pancreatic
+      stellate cells). Include Cre-only and reporter controls when interpreting HSC-specific phenotypes.
+    rationale: >-
+      Current special considerations cover only breeding/germline Cre activity, not cellular
+      specificity, which is central to correct use of the driver.
+    strains:
+      - MMRRC:069595-JAX
+    supported_by:
+      - PMID:39138336
+      - PMID:41542649
+      - PMID:37378313
+  - field: RESEARCH_APPLICATIONS
+    suggestion: >-
+      Expand "Research Tools" to specify: hepatic stellate cell lineage tracing (crossed to a Cre
+      reporter) and hepatic-stellate-cell-specific conditional gene deletion/activation in liver
+      fibrosis research.
+    rationale: >-
+      The record lists only the generic "Research Tools"; the literature establishes specific,
+      well-defined applications.
+    strains:
+      - MMRRC:069595-JAX
+    supported_by:
+      - PMID:24264436
+      - PMID:32615075
+      - PMID:34440898
+  - field: SUGGESTED_CONTROLS
+    suggestion: >-
+      In addition to littermates of all relevant genotypes, include Cre-negative floxed littermates
+      and, for lineage-tracing studies, a Cre reporter with Cre-only controls to account for
+      smooth-muscle and extrahepatic recombination.
+    rationale: >-
+      Given off-target labelling, the current "littermates of all relevant genotypes" alone does not
+      address recombination outside HSCs.
+    strains:
+      - MMRRC:069595-JAX
+    supported_by:
+      - PMID:39138336
+      - PMID:41542649
+  - field: DISEASE_ANNOTATION
+    suggestion: >-
+      Annotate the stock's disease context as a research tool for liver cirrhosis/fibrosis
+      (MONDO:0005155, cirrhosis of liver), reflecting its established use to label and manipulate
+      hepatic stellate cells.
+    rationale: >-
+      The record carries no disease annotation though the driver's established use is liver fibrosis
+      research.
+    strains:
+      - MMRRC:069595-JAX
+    terms:
+      - preferred_term: "cirrhosis of liver"
+        term:
+          id: MONDO:0005155
+          label: "cirrhosis of liver"
+    supported_by:
+      - PMID:24264436
+
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-08"
+  corpus_harvested: "2026-12-08"
+  dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1

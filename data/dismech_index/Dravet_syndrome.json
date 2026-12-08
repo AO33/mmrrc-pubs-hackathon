@@ -1,0 +1,144 @@
+{
+  "entry": "Dravet_syndrome",
+  "name": "Dravet_syndrome",
+  "disease_term": {
+    "id": "MONDO:0100135",
+    "label": "Dravet syndrome"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1/kb/disorders/Dravet_syndrome.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Dravet_syndrome.html",
+  "dismech_commit": "e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "SCN1A Gene Mutation",
+      "description": "Heterozygous loss-of-function mutations in SCN1A cause reduced Nav1.1 sodium channel function, primarily affecting GABAergic inhibitory interneurons, particularly parvalbumin-positive fast-spiking interneurons.",
+      "biological_scale": "",
+      "downstream": [
+        "Neuronal Hyperexcitability"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Neuronal Hyperexcitability",
+      "description": "Reduced inhibitory interneuron function leads to excitatory-inhibitory imbalance and network hyperexcitability across cortico-hippocampal and thalamocortical circuits.",
+      "biological_scale": "",
+      "downstream": [
+        "Seizures",
+        "Complex Febrile Seizure",
+        "Febrile Seizures",
+        "Atypical Absence Seizure",
+        "Focal Aware Seizure",
+        "Focal Impaired Awareness Seizure",
+        "Focal-onset Seizure",
+        "Focal Hemiclonic Seizure",
+        "Generalized Clonic Seizure",
+        "Generalized Myoclonic Seizure",
+        "Generalized Tonic Seizure",
+        "Photosensitive Myoclonic Seizures",
+        "Photosensitive Tonic-Clonic Seizures",
+        "Epilepsia Partialis Continua",
+        "Status Epilepticus Without Prominent Motor Symptoms",
+        "EEG with Focal Epileptiform Discharges",
+        "EEG with Generalized Epileptiform Discharges",
+        "Multifocal Epileptiform Discharges",
+        "Interictal Epileptiform Activity",
+        "Cyanotic Episode",
+        "Developmental Regression",
+        "Cognitive Impairment",
+        "Autistic Behavior",
+        "Anxiety",
+        "Impulsivity",
+        "Short Attention Span",
+        "Obsessive-Compulsive Trait",
+        "Action Tremor",
+        "Myoclonus",
+        "Progressive Gait Ataxia",
+        "Incoordination",
+        "Poor Fine Motor Coordination",
+        "Global Brain Atrophy",
+        "Postictal Serotonergic Neuron Dysfunction"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Postictal Serotonergic Neuron Dysfunction",
+      "description": "Convulsive seizures transiently impair brainstem serotonergic neuron function. Because 5-HT neurons of the medullary raphe are central CO2 chemoreceptors and drive multiple aspects of respiratory control, this transient loss of serotonergic tone is the proposed cellular link between a seizure and the postictal respiratory failure implicated in SUDEP. Supporting the causal direction, depleting serotonin with para-chlorophenylalanine reproduces the deficit and increases postictal mortality, while the 5-HT releaser fenfluramine attenuates it.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Impaired CO2 Chemoreception and Postictal Hypoventilation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Impaired CO2 Chemoreception and Postictal Hypoventilation",
+      "description": "Reduced central CO2 chemoreception blunts the hypercapnic ventilatory response, so a rising arterial CO2 after a generalized convulsive seizure fails to drive a compensatory increase in ventilation. Patients with a low interictal HCVR slope show a larger and longer postictal CO2 rise, making prolonged postictal hypoventilation the proposed terminal step toward SUDEP.",
+      "biological_scale": "ORGANISM",
+      "downstream": [
+        "Sudden Unexpected Death in Epilepsy"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Astrocyte Dysregulation",
+      "description": "Aberrant astrocyte calcium signaling and gliotransmission may exacerbate network hyperexcitability and seizure susceptibility.",
+      "biological_scale": "",
+      "downstream": [
+        "Neuronal Hyperexcitability"
+      ],
+      "evidence_items": 2
+    }
+  ],
+  "phenotypes": [
+    "Seizures",
+    "Focal-onset Seizure",
+    "Febrile Seizures",
+    "Complex Febrile Seizure",
+    "Focal Hemiclonic Seizure",
+    "Generalized Myoclonic Seizure",
+    "Photosensitive Myoclonic Seizures",
+    "Photosensitive Tonic-Clonic Seizures",
+    "Focal Aware Seizure",
+    "Focal Impaired Awareness Seizure",
+    "Atypical Absence Seizure",
+    "Generalized Clonic Seizure",
+    "Epilepsia Partialis Continua",
+    "Status Epilepticus Without Prominent Motor Symptoms",
+    "Generalized Tonic Seizure",
+    "Multifocal Epileptiform Discharges",
+    "Interictal Epileptiform Activity",
+    "EEG with Focal Epileptiform Discharges",
+    "EEG with Generalized Epileptiform Discharges",
+    "Electrographic Seizures (Scn1a+/- Mouse Model)",
+    "Developmental Regression",
+    "Cognitive Impairment",
+    "Progressive Gait Ataxia",
+    "Autistic Behavior",
+    "Anxiety",
+    "Obsessive-Compulsive Trait",
+    "Short Attention Span",
+    "Impulsivity",
+    "Myoclonus",
+    "Parkinsonism",
+    "Rigidity",
+    "Bradykinesia",
+    "Cogwheel Rigidity",
+    "Action Tremor",
+    "Facial Tics",
+    "Incoordination",
+    "Poor Fine Motor Coordination",
+    "Drooling",
+    "Floppy Infant",
+    "Global Brain Atrophy",
+    "Dysgenesis of the Hippocampus",
+    "Limited Neck Range of Motion",
+    "Pes Planus",
+    "Pes Valgus",
+    "Limited Knee Extension",
+    "Tibial Torsion",
+    "Pallor",
+    "Cyanotic Episode",
+    "Respiratory Failure",
+    "Sudden Unexpected Death in Epilepsy"
+  ]
+}

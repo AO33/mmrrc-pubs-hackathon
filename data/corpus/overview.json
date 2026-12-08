@@ -1,0 +1,1389 @@
+{
+  "models": [
+    {
+      "model": "5xfad",
+      "label": "5XFAD",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "Alzheimer's disease",
+      "strains": [
+        34848,
+        34840
+      ],
+      "orders_3y": 1703,
+      "papers_total": 10746,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 925,
+        "mgi_curated": 1067,
+        "name_title_abstract": 1253,
+        "name_fulltext": 7499
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 925,
+        "mgi_curated": 1795,
+        "name_title_abstract": 2693,
+        "name_fulltext": 7943
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 1795,
+      "named_in_pmc_body": 9923,
+      "citing_a_stock": 913,
+      "first_year": 1996,
+      "peak_year": 2026,
+      "loose_alias_counts": []
+    },
+    {
+      "model": "3xtg_ad",
+      "label": "3xTg-AD",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "Alzheimer's disease",
+      "strains": [
+        34830
+      ],
+      "orders_3y": 341,
+      "papers_total": 8100,
+      "tier_counts": {
+        "catalog": 6,
+        "stock_cited": 248,
+        "mgi_curated": 778,
+        "name_title_abstract": 1140,
+        "name_fulltext": 5928
+      },
+      "channel_counts": {
+        "catalog": 6,
+        "stock_cited": 248,
+        "mgi_curated": 979,
+        "name_title_abstract": 1871,
+        "name_fulltext": 6113
+      },
+      "catalog_pmids": 6,
+      "mgi_references": 1885,
+      "named_in_pmc_body": 7282,
+      "citing_a_stock": 238,
+      "first_year": 1998,
+      "peak_year": 2025,
+      "loose_alias_counts": [
+        {
+          "alias": "triple-transgenic Alzheimer",
+          "pmc_body_hits": 29,
+          "pubmed_title_abstract_hits": 98
+        }
+      ]
+    },
+    {
+      "model": "app_ps1",
+      "label": "APP/PS1 (APPswe/PS1dE9, line 85)",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "Alzheimer's disease",
+      "strains": [
+        34829,
+        34832
+      ],
+      "orders_3y": 444,
+      "papers_total": 5291,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 808,
+        "mgi_curated": 1110,
+        "name_title_abstract": 570,
+        "name_fulltext": 2802
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 808,
+        "mgi_curated": 1791,
+        "name_title_abstract": 879,
+        "name_fulltext": 3563
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 1791,
+      "named_in_pmc_body": 4053,
+      "citing_a_stock": 521,
+      "first_year": 2001,
+      "peak_year": 2022,
+      "loose_alias_counts": [
+        {
+          "alias": "APP/PS1",
+          "pmc_body_hits": 15321,
+          "pubmed_title_abstract_hits": 4290
+        }
+      ]
+    },
+    {
+      "model": "ifnar1_ko",
+      "label": "Ifnar1 knockout (tm1Agt)",
+      "model_type": "SUSCEPTIBILITY_MODEL",
+      "disease_area": "viral infection (Zika and others)",
+      "strains": [
+        32045
+      ],
+      "orders_3y": 114,
+      "papers_total": 1856,
+      "tier_counts": {
+        "catalog": 15,
+        "stock_cited": 141,
+        "mgi_curated": 1129,
+        "name_title_abstract": 110,
+        "name_fulltext": 461
+      },
+      "channel_counts": {
+        "catalog": 15,
+        "stock_cited": 141,
+        "mgi_curated": 1260,
+        "name_title_abstract": 119,
+        "name_fulltext": 710
+      },
+      "catalog_pmids": 15,
+      "mgi_references": 1260,
+      "named_in_pmc_body": 807,
+      "citing_a_stock": 74,
+      "first_year": 1994,
+      "peak_year": 2020,
+      "loose_alias_counts": [
+        {
+          "alias": "Ifnar1-/-",
+          "pmc_body_hits": 10622,
+          "pubmed_title_abstract_hits": 1392
+        },
+        {
+          "alias": "IFNAR-/-",
+          "pmc_body_hits": 10133,
+          "pubmed_title_abstract_hits": 1251
+        },
+        {
+          "alias": "Ifnar1 knockout",
+          "pmc_body_hits": 356,
+          "pubmed_title_abstract_hits": 57
+        },
+        {
+          "alias": "Ifnar1-deficient mice",
+          "pmc_body_hits": 282,
+          "pubmed_title_abstract_hits": 48
+        },
+        {
+          "alias": "Ifnar1 KO",
+          "pmc_body_hits": 337,
+          "pubmed_title_abstract_hits": 16
+        }
+      ]
+    },
+    {
+      "model": "tg_swdi",
+      "label": "Tg-SwDI",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "cerebral amyloid angiopathy",
+      "strains": [
+        34843
+      ],
+      "orders_3y": 90,
+      "papers_total": 584,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 30,
+        "mgi_curated": 75,
+        "name_title_abstract": 68,
+        "name_fulltext": 410
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 30,
+        "mgi_curated": 98,
+        "name_title_abstract": 127,
+        "name_fulltext": 429
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 98,
+      "named_in_pmc_body": 531,
+      "citing_a_stock": 27,
+      "first_year": 2004,
+      "peak_year": 2025,
+      "loose_alias_counts": []
+    },
+    {
+      "model": "lrat_cre",
+      "label": "Lrat-cre",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "liver fibrosis",
+      "strains": [
+        69595
+      ],
+      "orders_3y": 62,
+      "papers_total": 169,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 5,
+        "mgi_curated": 0,
+        "name_title_abstract": 24,
+        "name_fulltext": 139
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 5,
+        "mgi_curated": 0,
+        "name_title_abstract": 24,
+        "name_fulltext": 145
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 0,
+      "named_in_pmc_body": 165,
+      "citing_a_stock": 5,
+      "first_year": 2013,
+      "peak_year": 2026,
+      "loose_alias_counts": []
+    },
+    {
+      "model": "scn1a_ko",
+      "label": "Scn1a knockout (tm1Kea)",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "Dravet syndrome / epilepsy",
+      "strains": [
+        37107
+      ],
+      "orders_3y": 60,
+      "papers_total": 98,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 48,
+        "mgi_curated": 30,
+        "name_title_abstract": 1,
+        "name_fulltext": 17
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 48,
+        "mgi_curated": 63,
+        "name_title_abstract": 4,
+        "name_fulltext": 56
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 63,
+      "named_in_pmc_body": 57,
+      "citing_a_stock": 26,
+      "first_year": 2014,
+      "peak_year": 2026,
+      "loose_alias_counts": [
+        {
+          "alias": "Scn1a+/-",
+          "pmc_body_hits": 6026,
+          "pubmed_title_abstract_hits": 1873
+        },
+        {
+          "alias": "Scn1a heterozygous",
+          "pmc_body_hits": 62,
+          "pubmed_title_abstract_hits": 30
+        },
+        {
+          "alias": "Dravet syndrome mouse model",
+          "pmc_body_hits": 81,
+          "pubmed_title_abstract_hits": 20
+        },
+        {
+          "alias": "Dravet mice",
+          "pmc_body_hits": 65,
+          "pubmed_title_abstract_hits": 13
+        }
+      ]
+    },
+    {
+      "model": "twist1_flox",
+      "label": "Twist1 flox (tm2Bhr)",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "craniosynostosis",
+      "strains": [
+        16842
+      ],
+      "orders_3y": 47,
+      "papers_total": 62,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 10,
+        "mgi_curated": 50,
+        "name_title_abstract": 0,
+        "name_fulltext": 0
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 10,
+        "mgi_curated": 61,
+        "name_title_abstract": 0,
+        "name_fulltext": 5
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 61,
+      "named_in_pmc_body": 5,
+      "citing_a_stock": 2,
+      "first_year": 2006,
+      "peak_year": 2018,
+      "loose_alias_counts": [
+        {
+          "alias": "Twist1 flox",
+          "pmc_body_hits": 10,
+          "pubmed_title_abstract_hits": 3
+        },
+        {
+          "alias": "Twist1fl/fl",
+          "pmc_body_hits": 32,
+          "pubmed_title_abstract_hits": 0
+        },
+        {
+          "alias": "Twist1 floxed",
+          "pmc_body_hits": 15,
+          "pubmed_title_abstract_hits": 3
+        },
+        {
+          "alias": "Twist1 f/f",
+          "pmc_body_hits": 0,
+          "pubmed_title_abstract_hits": 1
+        },
+        {
+          "alias": "Twist1 conditional knockout",
+          "pmc_body_hits": 17,
+          "pubmed_title_abstract_hits": 6
+        }
+      ]
+    },
+    {
+      "model": "smarca4_flox",
+      "label": "Smarca4 (Brg1) flox",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "cancer (SWI/SNF)",
+      "strains": [
+        36548
+      ],
+      "orders_3y": 18,
+      "papers_total": 126,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 2,
+        "mgi_curated": 123,
+        "name_title_abstract": 0,
+        "name_fulltext": 0
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 2,
+        "mgi_curated": 125,
+        "name_title_abstract": 0,
+        "name_fulltext": 2
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 125,
+      "named_in_pmc_body": 2,
+      "citing_a_stock": 0,
+      "first_year": 1997,
+      "peak_year": 2019,
+      "loose_alias_counts": [
+        {
+          "alias": "Brg1 fl/fl",
+          "pmc_body_hits": 9,
+          "pubmed_title_abstract_hits": 7
+        },
+        {
+          "alias": "Brg1flox",
+          "pmc_body_hits": 35,
+          "pubmed_title_abstract_hits": 2
+        },
+        {
+          "alias": "Brg1 floxed",
+          "pmc_body_hits": 28,
+          "pubmed_title_abstract_hits": 3
+        },
+        {
+          "alias": "Brg1 f/f",
+          "pmc_body_hits": 0,
+          "pubmed_title_abstract_hits": 5
+        },
+        {
+          "alias": "Smarca4 flox",
+          "pmc_body_hits": 6,
+          "pubmed_title_abstract_hits": 3
+        },
+        {
+          "alias": "Smarca4fl/fl",
+          "pmc_body_hits": 20,
+          "pubmed_title_abstract_hits": 0
+        },
+        {
+          "alias": "Smarca4 floxed",
+          "pmc_body_hits": 5,
+          "pubmed_title_abstract_hits": 1
+        }
+      ]
+    },
+    {
+      "model": "itga8_creert2",
+      "label": "Itga8-CreERT2",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "kidney mesangium / fibrosis",
+      "strains": [
+        69930
+      ],
+      "orders_3y": 18,
+      "papers_total": 37,
+      "tier_counts": {
+        "catalog": 3,
+        "stock_cited": 1,
+        "mgi_curated": 3,
+        "name_title_abstract": 2,
+        "name_fulltext": 28
+      },
+      "channel_counts": {
+        "catalog": 3,
+        "stock_cited": 1,
+        "mgi_curated": 6,
+        "name_title_abstract": 6,
+        "name_fulltext": 31
+      },
+      "catalog_pmids": 3,
+      "mgi_references": 6,
+      "named_in_pmc_body": 35,
+      "citing_a_stock": 1,
+      "first_year": 2022,
+      "peak_year": 2023,
+      "loose_alias_counts": []
+    },
+    {
+      "model": "foxp3_dtr",
+      "label": "Foxp3-DTR (DEREG)",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "regulatory T cells / autoimmunity",
+      "strains": [
+        32050
+      ],
+      "orders_3y": 17,
+      "papers_total": 597,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 24,
+        "mgi_curated": 196,
+        "name_title_abstract": 49,
+        "name_fulltext": 327
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 24,
+        "mgi_curated": 213,
+        "name_title_abstract": 87,
+        "name_fulltext": 431
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 213,
+      "named_in_pmc_body": 486,
+      "citing_a_stock": 21,
+      "first_year": 2007,
+      "peak_year": 2014,
+      "loose_alias_counts": [
+        {
+          "alias": "Foxp3-DTR",
+          "pmc_body_hits": 535,
+          "pubmed_title_abstract_hits": 80
+        },
+        {
+          "alias": "Foxp3DTR",
+          "pmc_body_hits": 569,
+          "pubmed_title_abstract_hits": 69
+        }
+      ]
+    },
+    {
+      "model": "mrgprd_cre",
+      "label": "Mrgprd-cre",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "pain / sensory neurons",
+      "strains": [
+        36118
+      ],
+      "orders_3y": 12,
+      "papers_total": 14,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 4,
+        "mgi_curated": 9,
+        "name_title_abstract": 0,
+        "name_fulltext": 0
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 4,
+        "mgi_curated": 13,
+        "name_title_abstract": 0,
+        "name_fulltext": 1
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 13,
+      "named_in_pmc_body": 1,
+      "citing_a_stock": 1,
+      "first_year": 2009,
+      "peak_year": 2020,
+      "loose_alias_counts": [
+        {
+          "alias": "Mrgprd-Cre",
+          "pmc_body_hits": 17,
+          "pubmed_title_abstract_hits": 1
+        },
+        {
+          "alias": "MrgprdCre",
+          "pmc_body_hits": 23,
+          "pubmed_title_abstract_hits": 2
+        },
+        {
+          "alias": "MrgD-Cre",
+          "pmc_body_hits": 2,
+          "pubmed_title_abstract_hits": 0
+        }
+      ]
+    },
+    {
+      "model": "nras_q61r",
+      "label": "Nras Q61R + Tyr-creERT2",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "melanoma",
+      "strains": [
+        43604
+      ],
+      "orders_3y": 12,
+      "papers_total": 224,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 3,
+        "mgi_curated": 205,
+        "name_title_abstract": 1,
+        "name_fulltext": 13
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 3,
+        "mgi_curated": 210,
+        "name_title_abstract": 2,
+        "name_fulltext": 28
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 222,
+      "named_in_pmc_body": 29,
+      "citing_a_stock": 3,
+      "first_year": 2006,
+      "peak_year": 2017,
+      "loose_alias_counts": [
+        {
+          "alias": "Tyr-CreERT2",
+          "pmc_body_hits": 234,
+          "pubmed_title_abstract_hits": 8
+        },
+        {
+          "alias": "Tyr::CreERT2",
+          "pmc_body_hits": 234,
+          "pubmed_title_abstract_hits": 8
+        }
+      ]
+    },
+    {
+      "model": "f2rl3_ko",
+      "label": "F2rl3 (PAR4) knockout",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "platelets / thrombosis",
+      "strains": [
+        15231
+      ],
+      "orders_3y": 10,
+      "papers_total": 24,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 1,
+        "mgi_curated": 21,
+        "name_title_abstract": 0,
+        "name_fulltext": 0
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 1,
+        "mgi_curated": 24,
+        "name_title_abstract": 0,
+        "name_fulltext": 2
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 24,
+      "named_in_pmc_body": 2,
+      "citing_a_stock": 0,
+      "first_year": 2001,
+      "peak_year": 2015,
+      "loose_alias_counts": [
+        {
+          "alias": "PAR4-/-",
+          "pmc_body_hits": 2930,
+          "pubmed_title_abstract_hits": 1350
+        },
+        {
+          "alias": "F2rl3-/-",
+          "pmc_body_hits": 773,
+          "pubmed_title_abstract_hits": 105
+        },
+        {
+          "alias": "PAR4 knockout mice",
+          "pmc_body_hits": 17,
+          "pubmed_title_abstract_hits": 0
+        },
+        {
+          "alias": "PAR4-deficient mice",
+          "pmc_body_hits": 44,
+          "pubmed_title_abstract_hits": 13
+        }
+      ]
+    },
+    {
+      "model": "klf4_flox",
+      "label": "Klf4 flox (tm1Khk)",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "cancer / epithelial biology",
+      "strains": [
+        29877
+      ],
+      "orders_3y": 8,
+      "papers_total": 129,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 17,
+        "mgi_curated": 108,
+        "name_title_abstract": 0,
+        "name_fulltext": 2
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 17,
+        "mgi_curated": 124,
+        "name_title_abstract": 0,
+        "name_fulltext": 12
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 124,
+      "named_in_pmc_body": 12,
+      "citing_a_stock": 3,
+      "first_year": 2002,
+      "peak_year": 2017,
+      "loose_alias_counts": [
+        {
+          "alias": "Klf4 fl/fl",
+          "pmc_body_hits": 15,
+          "pubmed_title_abstract_hits": 12
+        },
+        {
+          "alias": "Klf4flox",
+          "pmc_body_hits": 25,
+          "pubmed_title_abstract_hits": 2
+        },
+        {
+          "alias": "Klf4 floxed",
+          "pmc_body_hits": 33,
+          "pubmed_title_abstract_hits": 3
+        },
+        {
+          "alias": "Klf4 f/f",
+          "pmc_body_hits": 3,
+          "pubmed_title_abstract_hits": 4
+        },
+        {
+          "alias": "Klf4loxP",
+          "pmc_body_hits": 39,
+          "pubmed_title_abstract_hits": 5
+        }
+      ]
+    },
+    {
+      "model": "sst1_congenic",
+      "label": "Sst1 congenic (B6.Sst1-S)",
+      "model_type": "SUSCEPTIBILITY_MODEL",
+      "disease_area": "tuberculosis susceptibility",
+      "strains": [
+        43908
+      ],
+      "orders_3y": 8,
+      "papers_total": 88,
+      "tier_counts": {
+        "catalog": 5,
+        "stock_cited": 9,
+        "mgi_curated": 0,
+        "name_title_abstract": 18,
+        "name_fulltext": 56
+      },
+      "channel_counts": {
+        "catalog": 5,
+        "stock_cited": 9,
+        "mgi_curated": 0,
+        "name_title_abstract": 23,
+        "name_fulltext": 61
+      },
+      "catalog_pmids": 5,
+      "mgi_references": 0,
+      "named_in_pmc_body": 80,
+      "citing_a_stock": 7,
+      "first_year": 2000,
+      "peak_year": 2025,
+      "loose_alias_counts": [
+        {
+          "alias": "Sst1 locus",
+          "pmc_body_hits": 107,
+          "pubmed_title_abstract_hits": 20
+        },
+        {
+          "alias": "C3HeB/FeJ",
+          "pmc_body_hits": 1868,
+          "pubmed_title_abstract_hits": 545
+        }
+      ]
+    },
+    {
+      "model": "apol1_g0",
+      "label": "human APOL1 G0 transgene",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "APOL1 kidney disease",
+      "strains": [
+        69638
+      ],
+      "orders_3y": 8,
+      "papers_total": 29,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 0,
+        "mgi_curated": 0,
+        "name_title_abstract": 8,
+        "name_fulltext": 20
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 0,
+        "mgi_curated": 0,
+        "name_title_abstract": 9,
+        "name_fulltext": 20
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 0,
+      "named_in_pmc_body": 29,
+      "citing_a_stock": 0,
+      "first_year": 2017,
+      "peak_year": 2021,
+      "loose_alias_counts": [
+        {
+          "alias": "APOL1 transgenic mice",
+          "pmc_body_hits": 71,
+          "pubmed_title_abstract_hits": 8
+        }
+      ]
+    },
+    {
+      "model": "ugcg_flox",
+      "label": "Ugcg flox (tm4Rlp)",
+      "model_type": "TOOL_STRAIN",
+      "disease_area": "glycosphingolipid metabolism",
+      "strains": [
+        43532
+      ],
+      "orders_3y": 6,
+      "papers_total": 5,
+      "tier_counts": {
+        "catalog": 1,
+        "stock_cited": 0,
+        "mgi_curated": 3,
+        "name_title_abstract": 0,
+        "name_fulltext": 1
+      },
+      "channel_counts": {
+        "catalog": 1,
+        "stock_cited": 0,
+        "mgi_curated": 4,
+        "name_title_abstract": 0,
+        "name_fulltext": 2
+      },
+      "catalog_pmids": 1,
+      "mgi_references": 4,
+      "named_in_pmc_body": 2,
+      "citing_a_stock": 0,
+      "first_year": 2005,
+      "peak_year": 2005,
+      "loose_alias_counts": [
+        {
+          "alias": "Ugcg flox",
+          "pmc_body_hits": 3,
+          "pubmed_title_abstract_hits": 1
+        },
+        {
+          "alias": "Ugcgfl/fl",
+          "pmc_body_hits": 3,
+          "pubmed_title_abstract_hits": 0
+        },
+        {
+          "alias": "Ugcg floxed",
+          "pmc_body_hits": 2,
+          "pubmed_title_abstract_hits": 1
+        },
+        {
+          "alias": "Ugcg f/f",
+          "pmc_body_hits": 5,
+          "pubmed_title_abstract_hits": 1
+        },
+        {
+          "alias": "Ugcgflox",
+          "pmc_body_hits": 5,
+          "pubmed_title_abstract_hits": 0
+        }
+      ]
+    }
+  ],
+  "strains": [
+    {
+      "mmrrc_id": 34848,
+      "stock_id": "034848-JAX",
+      "model": "5xfad",
+      "label": "5XFAD, C57BL/6J congenic",
+      "center": "JAX",
+      "orders_3y": 1141,
+      "stock_cited_papers": 467,
+      "by_kind": {
+        "vendor_number": 190,
+        "repository_id": 195,
+        "unverified_strict": 14,
+        "rrid": 68
+      },
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 498,
+        "verified": 453,
+        "rejected": 21,
+        "strict_unverifiable": 14,
+        "loose_unverifiable": 10
+      }
+    },
+    {
+      "mmrrc_id": 34840,
+      "stock_id": "034840-JAX",
+      "model": "5xfad",
+      "label": "5XFAD, B6;SJL mixed",
+      "center": "JAX",
+      "orders_3y": 562,
+      "stock_cited_papers": 483,
+      "by_kind": {
+        "repository_id": 198,
+        "vendor_number": 204,
+        "rrid": 55,
+        "unverified_strict": 26
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 516,
+        "verified": 457,
+        "rejected": 28,
+        "strict_unverifiable": 26,
+        "loose_unverifiable": 5
+      }
+    },
+    {
+      "mmrrc_id": 34830,
+      "stock_id": "034830-JAX",
+      "model": "3xtg_ad",
+      "label": "3xTg-AD",
+      "center": "JAX",
+      "orders_3y": 341,
+      "stock_cited_papers": 248,
+      "by_kind": {
+        "vendor_number": 103,
+        "repository_id": 99,
+        "unverified_strict": 10,
+        "rrid": 36
+      },
+      "catalog_pmids": 6,
+      "catalog_mp_terms": 24,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 307,
+        "verified": 238,
+        "rejected": 45,
+        "strict_unverifiable": 10,
+        "loose_unverifiable": 14
+      }
+    },
+    {
+      "mmrrc_id": 34829,
+      "stock_id": "034829-JAX",
+      "model": "app_ps1",
+      "label": "APP/PS1, B6;C3H mixed",
+      "center": "JAX",
+      "orders_3y": 270,
+      "stock_cited_papers": 413,
+      "by_kind": {
+        "vendor_number": 240,
+        "unverified_strict": 40,
+        "repository_id": 89,
+        "rrid": 44
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 454,
+        "verified": 373,
+        "rejected": 30,
+        "strict_unverifiable": 40,
+        "loose_unverifiable": 11
+      }
+    },
+    {
+      "mmrrc_id": 34832,
+      "stock_id": "034832-JAX",
+      "model": "app_ps1",
+      "label": "APP/PS1, C57BL/6J congenic",
+      "center": "JAX",
+      "orders_3y": 174,
+      "stock_cited_papers": 401,
+      "by_kind": {
+        "vendor_number": 186,
+        "rrid": 55,
+        "repository_id": 124,
+        "unverified_strict": 36
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 480,
+        "verified": 365,
+        "rejected": 59,
+        "strict_unverifiable": 36,
+        "loose_unverifiable": 20
+      }
+    },
+    {
+      "mmrrc_id": 32045,
+      "stock_id": "032045-JAX",
+      "model": "ifnar1_ko",
+      "label": "Ifnar1 KO, C57BL/6J congenic",
+      "center": "JAX",
+      "orders_3y": 114,
+      "stock_cited_papers": 141,
+      "by_kind": {
+        "vendor_number": 37,
+        "repository_id": 68,
+        "unverified_strict": 10,
+        "rrid": 26
+      },
+      "catalog_pmids": 15,
+      "catalog_mp_terms": 63,
+      "catalog_research_applications": [
+        "Human Diseases",
+        "Zika Virus"
+      ],
+      "verification": {
+        "candidates": 154,
+        "verified": 131,
+        "rejected": 8,
+        "strict_unverifiable": 10,
+        "loose_unverifiable": 5
+      }
+    },
+    {
+      "mmrrc_id": 34843,
+      "stock_id": "034843-JAX",
+      "model": "tg_swdi",
+      "label": "Tg-SwDI",
+      "center": "JAX",
+      "orders_3y": 90,
+      "stock_cited_papers": 30,
+      "by_kind": {
+        "repository_id": 15,
+        "unverified_strict": 3,
+        "vendor_number": 10,
+        "rrid": 2
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 37,
+        "verified": 27,
+        "rejected": 6,
+        "strict_unverifiable": 3,
+        "loose_unverifiable": 1
+      }
+    },
+    {
+      "mmrrc_id": 69595,
+      "stock_id": "069595-JAX",
+      "model": "lrat_cre",
+      "label": "Lrat-cre",
+      "center": "JAX",
+      "orders_3y": 62,
+      "stock_cited_papers": 5,
+      "by_kind": {
+        "repository_id": 2,
+        "rrid": 1,
+        "vendor_number": 2
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Research Tools"
+      ],
+      "verification": {
+        "candidates": 6,
+        "verified": 5,
+        "rejected": 1,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 37107,
+      "stock_id": "037107-JAX",
+      "model": "scn1a_ko",
+      "label": "Scn1a KO, 129S",
+      "center": "JAX",
+      "orders_3y": 60,
+      "stock_cited_papers": 48,
+      "by_kind": {
+        "unverified_strict": 6,
+        "rrid": 19,
+        "vendor_number": 8,
+        "repository_id": 15
+      },
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 3,
+      "catalog_research_applications": [
+        "Models for Human Disease",
+        "Dravet syndrome",
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 48,
+        "verified": 42,
+        "rejected": 0,
+        "strict_unverifiable": 6,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 16842,
+      "stock_id": "016842-UNC",
+      "model": "twist1_flox",
+      "label": "Twist1 flox",
+      "center": "UNC",
+      "orders_3y": 47,
+      "stock_cited_papers": 10,
+      "by_kind": {
+        "vendor_number": 1,
+        "repository_id": 2,
+        "rrid": 5,
+        "unverified_strict": 2
+      },
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 2,
+      "catalog_research_applications": [
+        "Cancer",
+        "Developmental Biology",
+        "Models for Human Disease"
+      ],
+      "verification": {
+        "candidates": 11,
+        "verified": 8,
+        "rejected": 1,
+        "strict_unverifiable": 2,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 36548,
+      "stock_id": "036548-UNC",
+      "model": "smarca4_flox",
+      "label": "Smarca4 flox",
+      "center": "UNC",
+      "orders_3y": 18,
+      "stock_cited_papers": 2,
+      "by_kind": {
+        "repository_id": 2
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 68,
+      "catalog_research_applications": [
+        "Apoptosis",
+        "Cancer",
+        "Developmental Biology",
+        "Immunology and Inflammation"
+      ],
+      "verification": {
+        "candidates": 2,
+        "verified": 2,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 69930,
+      "stock_id": "069930-UNC",
+      "model": "itga8_creert2",
+      "label": "Itga8-CreERT2",
+      "center": "UNC",
+      "orders_3y": 18,
+      "stock_cited_papers": 1,
+      "by_kind": {
+        "repository_id": 1
+      },
+      "catalog_pmids": 3,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Cardiovascular",
+        "Diabetes",
+        "Metabolism",
+        "Obesity",
+        "Research Tools"
+      ],
+      "verification": {
+        "candidates": 1,
+        "verified": 1,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 32050,
+      "stock_id": "032050-JAX",
+      "model": "foxp3_dtr",
+      "label": "Foxp3-DTR (DEREG)",
+      "center": "JAX",
+      "orders_3y": 17,
+      "stock_cited_papers": 24,
+      "by_kind": {
+        "rrid": 4,
+        "vendor_number": 12,
+        "repository_id": 7,
+        "unverified_strict": 1
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [],
+      "verification": {
+        "candidates": 31,
+        "verified": 23,
+        "rejected": 7,
+        "strict_unverifiable": 1,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 36118,
+      "stock_id": "036118-UNC",
+      "model": "mrgprd_cre",
+      "label": "Mrgprd-cre",
+      "center": "UNC",
+      "orders_3y": 12,
+      "stock_cited_papers": 4,
+      "by_kind": {
+        "repository_id": 3,
+        "rrid": 1
+      },
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 3,
+      "catalog_research_applications": [
+        "Neurobiology"
+      ],
+      "verification": {
+        "candidates": 4,
+        "verified": 4,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 43604,
+      "stock_id": "043604-UNC",
+      "model": "nras_q61r",
+      "label": "Nras Q61R + Tyr-creERT2",
+      "center": "UNC",
+      "orders_3y": 12,
+      "stock_cited_papers": 3,
+      "by_kind": {
+        "repository_id": 3
+      },
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 4,
+      "catalog_research_applications": [
+        "Cancer"
+      ],
+      "verification": {
+        "candidates": 3,
+        "verified": 3,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 15231,
+      "stock_id": "015231-UNC",
+      "model": "f2rl3_ko",
+      "label": "F2rl3 KO",
+      "center": "UNC",
+      "orders_3y": 10,
+      "stock_cited_papers": 1,
+      "by_kind": {
+        "vendor_number": 1
+      },
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 2,
+      "catalog_research_applications": [
+        "Cardiovascular",
+        "Developmental Biology",
+        "Immunology and Inflammation",
+        "Models for Human Disease"
+      ],
+      "verification": {
+        "candidates": 1,
+        "verified": 1,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 29877,
+      "stock_id": "029877-MU",
+      "model": "klf4_flox",
+      "label": "Klf4 flox",
+      "center": "MU",
+      "orders_3y": 8,
+      "stock_cited_papers": 17,
+      "by_kind": {
+        "repository_id": 8,
+        "vendor_number": 6,
+        "rrid": 2,
+        "unverified_strict": 1
+      },
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 55,
+      "catalog_research_applications": [
+        "Cancer",
+        "Cell Biology",
+        "Developmental Biology"
+      ],
+      "verification": {
+        "candidates": 17,
+        "verified": 16,
+        "rejected": 0,
+        "strict_unverifiable": 1,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 43908,
+      "stock_id": "043908-UNC",
+      "model": "sst1_congenic",
+      "label": "Sst1 congenic",
+      "center": "UNC",
+      "orders_3y": 8,
+      "stock_cited_papers": 9,
+      "by_kind": {
+        "repository_id": 8,
+        "rrid": 1
+      },
+      "catalog_pmids": 5,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Apoptosis",
+        "Cancer",
+        "Immunology and Inflammation",
+        "Models for Human Disease"
+      ],
+      "verification": {
+        "candidates": 9,
+        "verified": 9,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 69638,
+      "stock_id": "069638-UCD",
+      "model": "apol1_g0",
+      "label": "APOL1 G0 transgene",
+      "center": "UCD",
+      "orders_3y": 8,
+      "stock_cited_papers": 0,
+      "by_kind": {},
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Immunology and Inflammation",
+        "Internal/Organ",
+        "Models for Human Disease"
+      ],
+      "verification": {
+        "candidates": 0,
+        "verified": 0,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 43532,
+      "stock_id": "043532-UCD",
+      "model": "ugcg_flox",
+      "label": "Ugcg flox",
+      "center": "UCD",
+      "orders_3y": 6,
+      "stock_cited_papers": 0,
+      "by_kind": {},
+      "catalog_pmids": 1,
+      "catalog_mp_terms": 4,
+      "catalog_research_applications": [
+        "Apoptosis",
+        "Cancer",
+        "Cardiovascular",
+        "Cell Biology",
+        "Dermatology",
+        "Developmental Biology",
+        "Diabetes",
+        "Hematology",
+        "Immunology and Inflammation",
+        "Internal Organ",
+        "Metabolism",
+        "Models for Human Disease",
+        "Neurobiology",
+        "Obesity",
+        "Reproduction",
+        "Research Tools",
+        "Sensorineural",
+        "Virology"
+      ],
+      "verification": {
+        "candidates": 0,
+        "verified": 0,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    }
+  ]
+}

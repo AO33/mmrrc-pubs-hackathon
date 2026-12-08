@@ -1,0 +1,87 @@
+{
+  "model": "itga8_creert2",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"itga8 tm1 1 cre ert2 jomm\"[tiab:~0] OR \"itga8 creer\"[tiab:~0] OR \"itga8 creert2\"[tiab:~0] OR itga8creert2[tiab] OR \"itga8tm1 1 cre ert2 jomm\"[tiab:~0])",
+      "hits": 6
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Itga8 tm1.1(cre/ERT2)Jomm\"[body] OR \"Itga8-CreER\"[body] OR \"Itga8-CreERT2\"[body] OR \"Itga8CreERT2\"[body] OR \"Itga8tm1.1(cre/ERT2)Jomm\"[body])",
+      "hits": 35
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69930,
+      "target": "MMRRC:069930-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_069930\" OR \"MMRRC_69930\" OR \"MMRRC 069930\" OR \"MMRRC 69930\" OR \"069930-UNC\" OR \"69930-UNC\" OR \"MMRRC stock 069930\" OR \"MMRRC stock 69930\" OR \"MMRRC strain 069930\" OR \"MMRRC strain 69930\")",
+      "hits": 0
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69930,
+      "target": "MMRRC:069930-UNC",
+      "strictness": "loose",
+      "query": "(\"069930\" OR \"69930\") AND (MMRRC OR \"Mutant Mouse\") AND (\"Itga8\" OR \"Itga8-CreER\" OR \"Itga8-CreERT2\" OR \"Itga8CreERT2\")",
+      "hits": 1
+    }
+  ],
+  "channel_counts": {
+    "catalog": 3,
+    "stock_cited": 1,
+    "mgi_curated": 6,
+    "name_title_abstract": 6,
+    "name_fulltext": 31
+  },
+  "names_searched": [
+    "Itga8 tm1.1(cre/ERT2)Jomm",
+    "Itga8-CreER",
+    "Itga8-CreERT2",
+    "Itga8CreERT2",
+    "Itga8tm1.1(cre/ERT2)Jomm"
+  ],
+  "loose_alias_counts": [],
+  "mgi": [
+    {
+      "allele": "MGI:7529623",
+      "references": 6
+    }
+  ],
+  "catalog_pmids": [
+    "36424917",
+    "36714313",
+    "37561588"
+  ],
+  "stock_verification": {
+    "69930": {
+      "candidates": 1,
+      "verified": 1,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 3,
+    "stock_cited": 1,
+    "mgi_curated": 3,
+    "name_title_abstract": 2,
+    "name_fulltext": 28
+  },
+  "papers_total": 37,
+  "name_in_pmc_body": 35
+}

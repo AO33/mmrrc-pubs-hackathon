@@ -1,0 +1,104 @@
+{
+  "model": "nras_q61r",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"lsl nras q61r\"[tiab:~0] OR \"lsl nras61r\"[tiab:~0] OR \"lsl nrasq61r\"[tiab:~0] OR \"nras lsl q61r\"[tiab:~0] OR \"nras tm1 1nesh\"[tiab:~0] OR \"nraslsl q61r\"[tiab:~0] OR \"nrastm1 1nesh\"[tiab:~0] OR tn61r[tiab])",
+      "hits": 2
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"LSL-Nras Q61R\"[body] OR \"LSL-Nras61R\"[body] OR \"LSL-NrasQ61R\"[body] OR \"Nras LSL-Q61R\"[body] OR \"Nras tm1.1Nesh\"[body] OR \"NrasLSL-Q61R\"[body] OR \"Nrastm1.1Nesh\"[body] OR \"TN61R\"[body])",
+      "hits": 29
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 43604,
+      "target": "MMRRC:043604-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_043604\" OR \"MMRRC_43604\" OR \"MMRRC 043604\" OR \"MMRRC 43604\" OR \"043604-UNC\" OR \"43604-UNC\" OR \"MMRRC stock 043604\" OR \"MMRRC stock 43604\" OR \"MMRRC strain 043604\" OR \"MMRRC strain 43604\")",
+      "hits": 3
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 43604,
+      "target": "MMRRC:043604-UNC",
+      "strictness": "loose",
+      "query": "(\"043604\" OR \"43604\") AND (MMRRC OR \"Mutant Mouse\") AND (\"LSL-Nras Q61R\" OR \"LSL-Nras61R\" OR \"LSL-NrasQ61R\" OR \"Nras\" OR \"Nras LSL-Q61R\" OR \"NrasLSL-Q61R\" OR \"TN61R\" OR \"Tyr\" OR \"Tyr-CreERT2\" OR \"Tyr::CreERT2\" OR \"cre/ERT2\")",
+      "hits": 3
+    }
+  ],
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 3,
+    "mgi_curated": 210,
+    "name_title_abstract": 2,
+    "name_fulltext": 28
+  },
+  "names_searched": [
+    "LSL-Nras Q61R",
+    "LSL-Nras61R",
+    "LSL-NrasQ61R",
+    "Nras LSL-Q61R",
+    "Nras tm1.1Nesh",
+    "NrasLSL-Q61R",
+    "Nrastm1.1Nesh",
+    "TN61R"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Tyr-CreERT2",
+      "pmc_body_hits": 234,
+      "pubmed_title_abstract_hits": 8
+    },
+    {
+      "alias": "Tyr::CreERT2",
+      "pmc_body_hits": 234,
+      "pubmed_title_abstract_hits": 8
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:5645358",
+      "references": 20
+    },
+    {
+      "allele": "MGI:3641203",
+      "references": 202
+    }
+  ],
+  "catalog_pmids": [
+    "16676322",
+    "25252692"
+  ],
+  "stock_verification": {
+    "43604": {
+      "candidates": 3,
+      "verified": 3,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 3,
+    "mgi_curated": 205,
+    "name_title_abstract": 1,
+    "name_fulltext": 13
+  },
+  "papers_total": 224,
+  "name_in_pmc_body": 29
+}

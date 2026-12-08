@@ -1,0 +1,77 @@
+{
+  "model": "lrat_cre",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"lrat cre\"[tiab:~0] OR lratcre[tiab])",
+      "hits": 24
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Lrat-Cre\"[body] OR \"LratCre\"[body])",
+      "hits": 165
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69595,
+      "target": "MMRRC:069595-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_069595\" OR \"MMRRC_69595\" OR \"MMRRC 069595\" OR \"MMRRC 69595\" OR \"069595-JAX\" OR \"69595-JAX\" OR \"MMRRC stock 069595\" OR \"MMRRC stock 69595\" OR \"MMRRC strain 069595\" OR \"MMRRC strain 69595\")",
+      "hits": 5
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69595,
+      "target": "MMRRC:069595-JAX",
+      "strictness": "loose",
+      "query": "(\"069595\" OR \"69595\") AND (MMRRC OR Jackson OR JAX) AND (\"Lrat\" OR \"Lrat-Cre\" OR \"LratCre\" OR \"cre\")",
+      "hits": 6
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 5,
+    "mgi_curated": 0,
+    "name_title_abstract": 24,
+    "name_fulltext": 145
+  },
+  "names_searched": [
+    "Lrat-Cre",
+    "LratCre"
+  ],
+  "loose_alias_counts": [],
+  "mgi": [],
+  "catalog_pmids": [
+    "24264436"
+  ],
+  "stock_verification": {
+    "69595": {
+      "candidates": 6,
+      "verified": 5,
+      "rejected": 1,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 5,
+    "mgi_curated": 0,
+    "name_title_abstract": 24,
+    "name_fulltext": 139
+  },
+  "papers_total": 169,
+  "name_in_pmc_body": 165
+}

@@ -1,0 +1,3066 @@
+{
+  "34848": {
+    "mmrrc_id": 34848,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34848",
+    "strain_name": "B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
+    "stock_number": "034848-JAX",
+    "rrid": "RRID:MMRRC_034848-JAX",
+    "other_names": "This strain is identical to JAX:008730. 5XFAD line Tg6799, FXFAD APP/PS1, B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
+    "published": "06/16/2019",
+    "revised": "06/25/2026",
+    "genetic_alterations": "These \"5XFAD\" transgenic mice overexpress both mutant human APP(695) with the Swedish (K670N, M671L), Florida (I716V), and London (V717I) Familial Alzheimer's Disease (FAD) mutations and human PS1 harboring two FAD mutations, M146L and L286V.",
+    "genotype_determination": "Generic APP human genomic or cDNA, QPCR Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas-Chr3, Standard PCR Generic APP human genomic or cDNA -Alt1, Probe Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygote: Phenotype is expected to be similar to hemizygote phenotype. Hemizygous: Mice are viable and fertile. expression of both transgenes is regulated by neural-specific elements of the mouse Thy1 promoter to drive overexpression in the brain. Mice from this founder line have high APP expression correlating with high burden and accelerated accumulation of the 42 amino acid species of beta-amyloid (Abeta-42). 5XFAD mice generate Abeta-42 almost exclusively and rapidly accumulate massive cerebral levels. On the B6SJL F1 genetic background ( MMRRC:034840 ), intraneuronal Abeta-42 accumulation is observed starting at 1.5 months of age, just prior to amyloid deposition and gliosis, which begins at two months of age. On a congenic C57BL/6J genetic background (this strain) it has been the observation of the MMRRC that this phenotype is not as robust as that demonstrated in the B6SJL hybrid background ( view data ). In addition, these mice have reduced synaptic marker protein levels, increased p25 levels, neuron loss, and memory impairment in the Y-maze test. 5XFAD transgenic mice rapidly recapitulate major features of Alzheimer's Disease amyloid pathology and may be useful models of intraneuronal Abeta-42 induced neurodegeneration and amyloid plaque formation. This strain does not carry the retinal degeneration allele Pde6b rd1 . Parental origin of the 5xFAD transgene can affect plaque deposition: Sasmita et al., 2025 Neuron [ PMID:39837326 ] describes breeding C57BL/6 5xFAD hemizygous mice to wildtype (noncarrier) mice that they found paternal inheritance of the transgene (n=20 hemizygous offspring) led to a 2-fold higher plaque burden compared with maternal inheritance (n=11 hemizygous offspring) via quantitative light-sheet microscopy. Importantly, the extent of the observed effect is comparable with the known sex dimorphism of the 5xFAD model. This effect was not due to gestation-in or rearing-by 5xFAD females. Immunoblotting suggested that transgenic inheritance modulates transgenic protein expression, potentially due to genomic imprinting of a CpG island within the Thy1.2 promoter. Taken together, these findings underscore the importance of the AD research community to [1] systematically report breeding schemes in publications, [2] ensure the comparison of inheritance-matched cohorts, and [3] critically review past publications for inheritance mismatches as a confounding variable.",
+    "mesh_terms": [
+      "Alzheimer Disease/genetics",
+      "Alzheimer Disease/pathology",
+      "Amyloid beta-Peptides/genetics",
+      "Animals",
+      "Cell Count",
+      "Memory Disorders/genetics",
+      "Memory Disorders/pathology",
+      "Mice",
+      "Mice, Transgenic",
+      "Mutation",
+      "Nerve Degeneration/genetics",
+      "Nerve Degeneration/pathology",
+      "Neurofibrillary Tangles/genetics",
+      "Neurofibrillary Tangles/pathology",
+      "Neurons/pathology",
+      "Plaque, Amyloid/genetics",
+      "Plaque, Amyloid/pathology"
+    ],
+    "gqc_summary": "Double congenic carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy promoter on C57BL/6J background. The two donor backgrounds (SJL/J and C57BL/6J) are present on chromosome 3. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 1.3% of the genome is segregating for the donor background. No male was genotyped; thus, the genetic background of the Y chromosome is unknown. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "Robert Vassar, Ph.D., Northwestern University",
+    "primary_reference": "Oakley H, Cole SL, Logan S, Maus E, Shao P, Craft J, Guillozet-Bongaarts A, Ohno M, Disterhoft J, Van Eldik L, Berry R, Vassar R. Intraneuronal beta-amyloid aggregates, neurodegeneration, and neuron loss in transgenic mice with five familial Alzheimer's disease mutations: potential factors in amyloid plaque formation. J Neurosci. 2006 Oct 4;26(40):10129-40 ( Medline PMID: 17021169 )",
+    "additional_references": "Sasmita AO, Ong EC, Nazarenko T, Mao S, Komarek L, Thalmann M, Hantakova V, Spieth L, Berghoff SA, Barr HJ, Hingerl M, Börensen F, Hirrlinger J, Simons M, Stevens B, Depp C, Nave KA. Parental origin of transgene modulates amyloid-β plaque burden in the 5xFAD mouse model of Alzheimer's disease. Neuron. 2025 Mar 19;113(6):838-846.e4. doi: 10.1016/j.neuron.2024.12.025. Epub 2025 Jan 20. (Medline PMID: 39837326)",
+    "strain_development": "A transgene was designed with a mutant human amyloid beta (A4) precursor protein ( APP ) cDNA sequence (altered to include the APP K670N/M671L (Swedish) + I716V (Florida) + V717I (London) Familial Alzheimer's Disease (FAD) mutations) inserted into exon 2 of the mouse Thy1 gene. A second transgene was designed with a mutant human presenilin 1 (Alzheimer disease 3) ( PSEN1 or PS1) cDNA sequence (altered to include the PS1 M146L + L286V FAD mutations) inserted into exon 2 of the mouse Thy1 gene. Both transgenes were added together in equal proportions and co-injected into the pronuclei of single-cell \"C57/B6XSJL\" hybrid embryos. Founders from the highest APP expressing line (Tg6799) were bred with (B6/SJL)F1 for more than 10 generations with stable germ-line transmission and expression of both transgenes, demonstrating that these \"5XFAD\" mice breed as single transgenics. The mice were then backcrossed to C57BL/6J mice using a speed congenic protocol and the retinal degeneration allele Pde6b rd1 was bred out of the strain. Of note, the APP transgene includes the 5' untranslated region and thus contains a putative interleukin-1beta translational enhancer element. Parental origin of the 5xFAD transgene can affect plaque deposition: Sasmita et al., 2025 Neuron [ PMID:39837326 ] describes breeding C57BL/6 5xFAD hemizygous mice to wildtype (noncarrier) mice that they found paternal inheritance of the transgene (n=20 hemizygous offspring) led to a 2-fold higher plaque burden compared with maternal inheritance (n=11 hemizygous offspring) via quantitative light-sheet microscopy. Importantly, the extent of the observed effect is comparable with the known sex dimorphism of the 5xFAD model. This effect was not due to gestation-in or rearing-by 5xFAD females. Immunoblotting suggested that transgenic inheritance modulates transgenic protein expression, potentially due to genomic imprinting of a CpG island within the Thy1.2 promoter. Taken together, these findings underscore the importance of the AD research community to [1] systematically report breeding schemes in publications, [2] ensure the comparison of inheritance-matched cohorts, and [3] critically review past publications for inheritance mismatches as a confounding variable.",
+    "special_considerations": "When maintaining a live colony, hemizygous mice may be bred to C57BL/6J. This strain ships with remnant UID MiniMax microchips implanted subcutaneously in the back. For more information on these RFID chips, including our FAQ, please visit our Mouse Identification page .",
+    "breeding_considerations": "In 2019-2020, The Jackson Laboratory public distribution colony was maintained via breeding hemizygous mice with noncarrier (wildtype) mice from the colony [an approximately equal mix of HEMI females x Noncarrier male units and Noncarrier females x HEMI male units]. In 2021, our public distribution colony maintenance plan was transitioned to breeding hemizygous mice with C57BL/6J [an approximately equal mix of HEMI females x C57BL/6J male units and C57BL/6J females x HEMI male units]. This was similar as of February 2025. Following the March 2025 publication finding that parental origin of the 5xFAD transgene can affect plaque deposition (see Strain Development section above), our Stock No. 008730 public distribution colony maintenance plan was transitioned to breeding C57BL/6J females with hemizygous males. As of June 2025, ~75% of our breeding units are C57BL/6J females x hemizygous male. Of note, researchers wishing to obtain offspring specifically generated via hemizygous females x C57BL/6J male breeding unit can do so via ordering JAX Stock No. 032883 mice.",
+    "primary_pmids": [
+      "17021169"
+    ],
+    "additional_pmids": [
+      "39837326"
+    ],
+    "all_page_pmids": [
+      "17021169",
+      "39837326"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3693208"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:1202717"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34848/34848_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "008730"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:034848-JAX",
+      "strain_type": "CON",
+      "state": "LM,SP",
+      "accepted_date": "06/16/2011",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "17021169"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:3693208",
+          "symbol": "Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas",
+          "name": "transgene insertion 6799, Robert Vassar",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:1202717",
+          "symbol": "Psen1",
+          "name": "presenilin 1",
+          "chromosome": "12"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "17021169",
+      "39837326"
+    ]
+  },
+  "34840": {
+    "mmrrc_id": 34840,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34840",
+    "strain_name": "B6;SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
+    "stock_number": "034840-JAX",
+    "rrid": "RRID:MMRRC_034840-JAX",
+    "other_names": "This strain is identical to RRID:IMSR_JAX:006554. 5XFAD line Tg6799, FXFAD APP/PS1, B6SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax, B6SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
+    "published": "06/16/2019",
+    "revised": "10/27/2026",
+    "genetic_alterations": "Four familial Alzheimer disease- (FAD-) associated mutations were introduced into a single human amyloid precursor protein cDNA: the \"Swedish\" double mutation (K670N/M671L); the \"Florida\" mutation (I716V); and the \"London\" mutation (V717I). Two FAD-associated mutations, M146L and L286V, likewise were introduced into a human presenilin 1 cDNA. Each cDNA was then cloned independently into the mouse thymus cell antigen 1 gene, replacing a segment that contains thymus-specific elements so that expression of the transgenes is targeted only to the brain. Equal molar amounts of the two transgenes were coinjected into pronuclei of single-celled embryos.",
+    "genotype_determination": "Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas-Chr3, Standard PCR Pde6b<sup>rd1</sup> Probe, Probe Cdh23<sup>ahl</sup>, End Point Analysis Cdh23<sup>ahl</sup>, Pyrosequencing Generic Pde6b, Standard PCR Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygote: Phenotype is expected to be similar to the hemizygote phenotype. Hemizygous: Mice are viable and fertile. These \"5XFAD\" transgenic mice overexpress both mutant human APP(695) with the Swedish (K670N, M671L), Florida (I716V), and London (V717I) Familial Alzheimer's Disease (FAD) mutations and human PS1 harboring two FAD mutations, M146L and L286V. The expression of both transgenes is regulated by neural-specific elements of the mouse Thy1 promoter to drive overexpression in the brain. Mice from this founder line have high APP expression correlating with high burden and accelerated accumulation of the 42 amino acid species of beta-amyloid (Abeta-42). 5XFAD mice generate Abeta-42 almost exclusively and rapidly accumulate massive cerebral levels. On the B6SJLF1 genetic background (this strain), intraneuronal Abeta-42 accumulation is observed starting at 1.5 months of age, just prior to amyloid deposition and gliosis, which begins at two months of age. On a congenic C57BL/6J genetic background ( MMRRC:034848 ) it has been the observation of the MMRRC that this phenotype is not as robust as that demonstrated in the B6SJL hybrid background ( view data ). In addition, these mice have reduced synaptic marker protein levels, increased p25 levels, neuron loss, and memory impairment in the Y-maze test. 5XFAD transgenic mice rapidly recapitulate major features of Alzheimer's Disease amyloid pathology and may be useful models of intraneuronal Abeta-42 induced neurodegeneration and amyloid plaque formation. This strain is segregating heterozygous/wildtype for the retinal degeneration allele Pde6b rd1 . It should be noted that the SJL genetic background contains the Trem2 S148E allele - a naturally occurring variant at position 48351151-48351152 on Chr 17 ( rs108080490 and rs107649577 ; Ensembl GRCm38.p6). This TC-to-GA transition results in a serine to glutamic acid substitution at amino acid 148 (S148E). Because this model (MMRRC:34840) is maintained by backcrossing transgenic animals to B6SJLF1 at every generation, SJL content is segregating in the progeny of these animals. Mice produced from this cross could be genotypically heterozygous, homozygous, or wild-type for this locus. This variant may be of particular interest to those studying the role played by TREM2 in Alzheimer's Disease pathology. NOTE: This 5XFAD transgene is also available on a C57BL/6J background ( MMRRC:34848 ), which does not carry the Trem2 S148E allele.",
+    "mesh_terms": [
+      "Alzheimer Disease/genetics",
+      "Alzheimer Disease/pathology",
+      "Amyloid beta-Peptides/genetics",
+      "Animals",
+      "Cell Count",
+      "Memory Disorders/genetics",
+      "Memory Disorders/pathology",
+      "Mice",
+      "Mice, Transgenic",
+      "Mutation",
+      "Nerve Degeneration/genetics",
+      "Nerve Degeneration/pathology",
+      "Neurofibrillary Tangles/genetics",
+      "Neurofibrillary Tangles/pathology",
+      "Neurons/pathology",
+      "Plaque, Amyloid/genetics",
+      "Plaque, Amyloid/pathology"
+    ],
+    "gqc_summary": "Cross strain carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy1 promoter on mixed C57BL/6J and SJL/J background. Neither parental background contributes at least 80% of the genome in homozygosity. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not replicable. No male was genotyped; thus, the genetic background of the Y chromosome is unknown. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "Robert Vassar, Ph.D., Northwestern University",
+    "primary_reference": "Oakley H, Cole SL, Logan S, Maus E, Shao P, Craft J, Guillozet-Bongaarts A, Ohno M, Disterhoft J, Van Eldik L, Berry R, Vassar R. Intraneuronal beta-amyloid aggregates, neurodegeneration, and neuron loss in transgenic mice with five familial Alzheimer's disease mutations: potential factors in amyloid plaque formation. J Neurosci. 2006 Oct 4;26(40):10129-40 ( Medline PMID: 17021169 )",
+    "strain_development": "A transgene was designed with a mutant human amyloid beta (A4) precursor protein ( APP ) cDNA sequence (altered to include the APP K670N/M671L (Swedish) + I716V (Florida) + V717I (London) Familial Alzheimer's Disease (FAD) mutations) inserted into exon 2 of the mouse Thy1 gene. A second transgene was designed with a mutant human presenilin 1 (Alzheimer disease 3) ( PSEN1 or PS1) cDNA sequence (altered to include the PS1 M146L + L286V FAD mutations) inserted into exon 2 of the mouse Thy1 gene. Both transgenes were added together in equal proportions and co-injected into the pronuclei of single-cell \"C57/B6XSJL\" hybrid embryos. Founders from the highest APP expressing line (Tg6799) were bred with B6SJLF1/J (RRID:IMSR_JAX:100012) for more than 10 generations with stable germ-line transmission and expression of both transgenes, demonstrating that these \"5XFAD\" mice breed as single transgenics. Of note, the APP transgene includes the 5' untranslated region and thus contains a putative interleukin-1beta translational enhancer element.",
+    "special_considerations": "When maintaining a live colony, hemizygous mice may be bred to B6SJLF1/J (RRID:IMSR_JAX:100012). Males are very aggressive and are housed at lower densities to help reduce fighting as well as given alpha twists for enrichment. Breeders receive shacks and alpha twists to reduce aggression and decrease pre-wean loss. This strain ships with remnant UID MiniMax microchips implanted subcutaneously in the back. For more information on these RFID chips, including our FAQ, please visit our Mouse Identification page .",
+    "primary_pmids": [
+      "17021169"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "17021169"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3693208"
+    ],
+    "mgi_markers_on_page": [],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34840/34840_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "006554"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:034840-JAX",
+      "strain_type": "MSR",
+      "state": "LM,EM",
+      "accepted_date": "06/16/2011",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "17021169"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:3693208",
+          "symbol": "Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas",
+          "name": "transgene insertion 6799, Robert Vassar",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "",
+          "symbol": "PSEN1",
+          "name": "presenilin 1 (Alzheimer disease 3)",
+          "chromosome": "14"
+        },
+        {
+          "id": "",
+          "symbol": "APP",
+          "name": "amyloid beta precursor protein",
+          "chromosome": "21"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "17021169"
+    ]
+  },
+  "34830": {
+    "mmrrc_id": 34830,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34830",
+    "strain_name": "STOCK-Tg(APPSwe,tauP301L)1LfaPsen1tm1Mpm/Mmjax",
+    "stock_number": "034830-JAX",
+    "rrid": "RRID:MMRRC_034830-JAX",
+    "other_names": "JAX Strain #004807 (B6;129- Psen1 tm1Mpm Tg(APPSwe,tauP301L)1Lfa/Mmjax, 3xTg-AD. , B6;129-Tg(APPSwe,tauP301L)1Lfa Psen1 tm1Mpm /Mmjax",
+    "published": "06/16/2019",
+    "revised": "03/01/2026",
+    "genetic_alterations": "This line combines two alleles, Psen1 tm1Mpm and Tg(APPSwe,tauP301L)1Lfa, which harbor several variants of the indicated genes. Transgene expression is driven by Thy1 (Thy1.2) regulatory elements. HGVS nomenclature: Psen1 allele (I145V, M146V): Genbank RefSeq - mRNA: NM_001362271.1 Genbank RefSeq, protein: Variant, nucleic acid level: c.433_436delinsGTTG Variant, amino acid level, predicted: p.Ile145_Met146delinsValVal Check this variant: LUMC Mutalyzer APP allele (\"APPswe\" or \"Swedish Mutation\" - K670N/M671L): Genbank RefSeq - mRNA: NM_001198823.1 Genbank RefSeq, protein: NP_001185752.1 Variant, nucleic acid level: c.2010G>T and c.2011A>C = c.2010_2011inv Variant, amino acid level, predicted: p.Lys670_Met671delinsAsnLeu (K670N/M671L) Check this variant: LUMC Mutalyzer MAPT allele (\"tauP301L\"): Genbank RefSeq - mRNA: NM_001123066.3 (Variant 6) Genbank RefSeq, protein: NP_001116538.2 Variant, nucleic acid level: c.1907C>T Variant, amino acid level, predicted: p.Pro636Leu Check this variant: LUMC Mutalyzer Note: The original description of \"P301L\" referenced a different (shorter) splice variant than used here, either NM_001203252.1 (Variant 8) or NM_005910.5 (Variant 2), which encode a proline at codon 301. Per HGVS nomenclature guidelines, the variant description was converted to reference the longest mRNA as shown above, which leads to P636L. Compare to NM_001203252.1:c.902C>T/p.Pro301Leu here, LUMC Mutalyzer . Note: Current nomenclature rules would name the transgene \"Tg(Thy1-APP*K670N,M671L,-MAPT*P636L)B1Lfa\".",
+    "genotype_determination": "Psen1<sup>tm1Mpm</sup>, Pyrosequencing Generic APP human genomic or cDNA -Alt1, Probe Tg(TAU*P301S)#Elan, Standard PCR Psen1<sup>tm1Mpm</sup>, Restriction Enzyme Digest Psen1<sup>tm1Mpm</sup>-EP, End Point Analysis Tg(APPSwe,tauP301L)1Lfa-Chr2-Probe-alt5, Probe Generic Tg(APP), Standard PCR ES Cell Line Psen1 allele: R1 derived from (129X1/SvJ x 129S1/Sv)F1-Kitl+ Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Mice homozygous for all three mutant alleles (3xTg-AD; homozygous for the Psen1 mutation and homozygous for the co-injected APPSwe and tauP301L transgenes (Tg(APPSwe,tauP301L)1Lfa)) are viable, fertile and display no initial gross physical or behavioral abnormalities. Translation of the overexpressed transgenes appears to be restricted to the central nervous system, notably in Alzheimer's disease-relevant areas including the hippocampus and cerebral cortex. A progressive increase in amyloid beta peptide deposition is observed, with intracellular immunoreactivity being detected in some brain regions as early as 3-4 months. Synaptic transmission and long-term potentiation are demonstrably impaired in mice 6 months of age. Between 12-15 months aggregates of conformationally altered and hyperphosphorylated tau are detected in the hippocampus. This mutant mouse exhibits plaque and tangle pathology associated with synaptic dysfunction, traits similar to those observed in Alzheimer's disease patients. Hemizygous: Hemizygous transgenic phenotype is expected to be similar to homozygote phenotype. Heterozygous: Heterozygote knockout phenotype is expected to be similar to the wild-type phenotype. The donating investigator communicated in February 2014 that, in contrast to the initial observations, male transgenic mice may not exhibit the phenotypic traits originally described. No reports of diminished traits in female carriers have been reported. Mammalian Phenotype Terms Allelic Composition: Psen1 tm1Mpm /Psen1 tm1Mpm (Genetic Background: involves: 129S1/Sv * 129X1/SvJ * C57BL/6 ) nervous system increased susceptibility to neuronal excitotoxicity [ MP:0008235 ] [ PMID:9883847 ] ( J:51950 ) neurodegeneration [ MP:0002229 ] [ PMID:9883847 ] ( J:51950 ) behavior/neurological behavior/neurological phenotype [ MP:0005386 ] [ PMID:15207348 ] homeostasis/metabolism increased susceptibility to neuronal excitotoxicity [ MP:0008235 ] [ PMID:9883847 ] ( J:51950 ) cellular increased susceptibility to neuronal excitotoxicity [ MP:0008235 ] [ PMID:9883847 ] ( J:51950 ) Allelic Composition: Psen1 tm1Mpm /Psen1 tm1Shn (Genetic Background: involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ ) mortality/aging complete lethality throughout fetal growth and development [ MP:0011099 ] [ PMID:21725313 ] ( J:175901 ) limbs/digits/tail abnormal limb development [ MP:0006279 ] [ PMID:21725313 ] ( J:175901 ) short tail [ MP:0000592 ] [ PMID:21725313 ] ( J:175901 ) cardiovascular system hemorrhage [ MP:0001914 ] [ PMID:21725313 ] ( J:175901 ) growth/size/body decreased fetal size [ MP:0004200 ] [ PMID:21725313 ] ( J:175901 ) Allelic Composition: Psen1 tm1Mpm /Psen1 tm1Pcw (Genetic Background: involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ * C57BL/6 ) behavior/neurological abnormal contextual conditioning behavior [ MP:0001469 ] [ PMID:15207348 ] nervous system abnormal neuron differentiation [ MP:0009937 ] [ PMID:15207348 ] cellular abnormal neuron differentiation [ MP:0009937 ] [ PMID:15207348 ]",
+    "mesh_terms": [
+      "Alzheimer Disease/drug therapy",
+      "Alzheimer Disease/genetics",
+      "Animals",
+      "Attention/drug effects",
+      "Attention/physiology",
+      "Conditioning, Operant/drug effects",
+      "Conditioning, Operant/physiology",
+      "Disease Models, Animal",
+      "Humans",
+      "Indans/administration & dosage",
+      "Indans/therapeutic use",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "Mice, Transgenic",
+      "Piperidines/administration & dosage",
+      "Piperidines/therapeutic use",
+      "Alternative Splicing",
+      "Chromosomes, Human, Pair 17",
+      "DNA Mutational Analysis",
+      "Dementia/genetics",
+      "Exons",
+      "Female",
+      "Male",
+      "Mutation",
+      "Nerve Degeneration/genetics",
+      "Pedigree",
+      "RNA Splicing/genetics",
+      "tau Proteins/genetics",
+      "Alzheimer Disease/pathology",
+      "Amyloid beta-Peptides/genetics",
+      "Intracellular Fluid/metabolism",
+      "Neurofibrillary Tangles/genetics",
+      "Neurofibrillary Tangles/pathology",
+      "Plaque, Amyloid/genetics",
+      "Plaque, Amyloid/pathology",
+      "Synapses/genetics",
+      "Synapses/pathology",
+      "Glutamic Acid/pharmacology",
+      "Hippocampus/cytology",
+      "Kainic Acid/toxicity",
+      "Membrane Proteins/genetics",
+      "Membrane Proteins/physiology",
+      "Mice, Knockout",
+      "Neurons/drug effects",
+      "Presenilin-1"
+    ],
+    "gqc_summary": "Stock strain carrying the tm1Mpm allele of the Psen1 gene and the APPSwe and tauP301L1Lfa transgenes under the Thy-1 promoter on mixed background. The genetic background cannot be resolved for most of the genome with MiniMUGA. 129S1/SvImJ, 129S4/SvJaeJ, 129X1/SvJ, and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable, but less than 3% of the genome is segregating. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "Frank Laferla, Ph.D., University of California, Irvine. Mark P. Mattson, Ph.D., Johns Hopkins University, School of Medicine.",
+    "primary_reference": "Romberg C, Mattson MP, Mughal MR, Bussey TJ, Saksida LM. Impaired attention in the 3xTgAD mouse model of Alzheimer's disease: rescue by donepezil (Aricept). J Neurosci. 2011 Mar 2;31(9):3500-7. ( Medline PMID: 21368062 ) Hutton M, Lendon CL, Rizzu P, Baker M, Froelich S, Houlden H, Pickering-Brown S, Chakraverty S, Isaacs A, Grover A, Hackett J, Adamson J, Lincoln S, Dickson D, Davies P, Petersen RC, Stevens M, de Graaff E, Wauters E, van Baren J, Hillebrand M, Joosse M, Kwon JM, Nowotny P, Che LK, Norton J, Morris JC, Reed LA, Trojanowski J, Basun H, Lannfelt L, Neystat M, Fahn S, Dark F, Tannenberg T, Dodd PR, Hayward N, Kwok JB, Schofield PR, Andreadis A, Snowden J, Craufurd D, Neary D, Owen F, Oostra BA, Hardy J, Goate A, van Swieten J, Mann D, Lynch T, Heutink P. Association of missense and 5'-splice-site mutations in tau with the inherited dementia FTDP-17. Nature. 1998 Jun 18;393(6686):702-5. (Medline PMID: 9641683) Oddo S, Caccamo A, Shepherd JD, Murphy MP, Golde TE, Kayed R, Metherate R, Mattson MP, Akbari Y, LaFerla FM. Triple-transgenic model of Alzheimer's disease with plaques and tangles: intracellular Abeta and synaptic dysfunction. Neuron. 2003 Jul 31;39(3):409-21. (Medline PMID: 12895417) Guo Q, Fu W, Sopher BL, Miller MW, Ware CB, Martin GM, Mattson MP. Increasedvulnerability of hippocampal neurons to excitotoxic necrosis in presenilin-1mutant knock-in mice. Nat Med. 1999 Jan;5(1):101-6. (Medline PMID: 9883847)",
+    "strain_development": "Single-cell embryos from mice bearing the presenilin PS1M146V knockin mutation on a mixed C7BL/6;129X1/SvJ;129S1/Sv genetic background (B6;129- Psen1 tm1Mpm ) were co-injected with two independent mutant human transgenes; amyloid-beta precursor protein ( APP or \"APPSwe\") and microtubule-associated protein tau ( MAPT or \"tauP30IL\"). Both transgenes integrated at the same locus and are under the control of the mouse Thy1.2 regulatory element. Founder mice (line B1) were mated to B6;129- Psen1 tm1Mpm mice. Offspring from this cross were bred together, resulting in mice homozygous for all three alleles (3xTg-AD; homozygous for the Psen1 mutation and homozygous for the co-injected APPSwe and tauP301L transgenes (Tg(APPSwe,tauP301L)1Lfa)). Both male and female 3xTg-AD mice on the mixed C57BL/6;129X1/SvJ;129S1/Sv genetic background were sent to the Repository and bred together to establish this colony.",
+    "special_considerations": "When maintaining a live colony, mice that are homozygous for the Psen1 mutation and homozygous for the co-injected APPSwe and tauP301L transgenes (Tg(APPSwe,tauP301L)1Lfa) may be bred together.",
+    "primary_pmids": [
+      "9641683",
+      "9883847",
+      "12895417",
+      "21368062"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "9641683",
+      "9883847",
+      "12895417",
+      "15207348",
+      "21368062",
+      "21725313"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:1930937",
+      "MGI:2672831"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:1202717",
+      "MGI:98747"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34830/34830_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "004807"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:034830-JAX",
+      "strain_type": "MSK",
+      "state": "LM,EM",
+      "accepted_date": "06/16/2011",
+      "mp_terms": [
+        {
+          "id": "MP:0000136",
+          "label": "abnormal microglial cell morphology"
+        },
+        {
+          "id": "MP:0000592",
+          "label": "short tail"
+        },
+        {
+          "id": "MP:0001363",
+          "label": "increased anxiety-related response"
+        },
+        {
+          "id": "MP:0001402",
+          "label": "hypoactivity"
+        },
+        {
+          "id": "MP:0001469",
+          "label": "abnormal contextual conditioning behavior"
+        },
+        {
+          "id": "MP:0001745",
+          "label": "increased circulating corticosterone level"
+        },
+        {
+          "id": "MP:0001914",
+          "label": "hemorrhage"
+        },
+        {
+          "id": "MP:0002063",
+          "label": "abnormal learning/memory/conditioning"
+        },
+        {
+          "id": "MP:0002152",
+          "label": "abnormal brain morphology"
+        },
+        {
+          "id": "MP:0002229",
+          "label": "neurodegeneration"
+        },
+        {
+          "id": "MP:0003214",
+          "label": "neurofibrillary tangles"
+        },
+        {
+          "id": "MP:0003224",
+          "label": "neuron degeneration"
+        },
+        {
+          "id": "MP:0003329",
+          "label": "amyloid beta deposits"
+        },
+        {
+          "id": "MP:0003459",
+          "label": "increased fear-related response"
+        },
+        {
+          "id": "MP:0003691",
+          "label": "abnormal microglial cell physiology"
+        },
+        {
+          "id": "MP:0004200",
+          "label": "decreased fetal size"
+        },
+        {
+          "id": "MP:0004250",
+          "label": "tau protein deposits"
+        },
+        {
+          "id": "MP:0004924",
+          "label": "abnormal behavior"
+        },
+        {
+          "id": "MP:0006279",
+          "label": "abnormal limb development"
+        },
+        {
+          "id": "MP:0008235",
+          "label": "increased susceptibility to neuronal excitotoxicity"
+        },
+        {
+          "id": "MP:0008428",
+          "label": "abnormal spatial working memory"
+        },
+        {
+          "id": "MP:0009453",
+          "label": "enhanced contextual conditioning behavior"
+        },
+        {
+          "id": "MP:0009937",
+          "label": "abnormal neuron differentiation"
+        },
+        {
+          "id": "MP:0011099",
+          "label": "lethality throughout fetal growth and development"
+        }
+      ],
+      "pubmed_ids": [
+        "21368062",
+        "9641683",
+        "12895417",
+        "9883847"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:1930937",
+          "symbol": "Psen1<tm1Mpm>",
+          "name": "presenilin 1; targeted mutation 1, Mark P Mattson",
+          "mutation_type": "TM"
+        },
+        {
+          "id": "MGI:2672831",
+          "symbol": "Tg(APPSwe,tauP301L)1Lfa",
+          "name": "transgene insertion 1, Frank M LaFerla",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:1202717",
+          "symbol": "Psen1",
+          "name": "presenilin 1",
+          "chromosome": "12"
+        },
+        {
+          "id": "",
+          "symbol": "MAPT",
+          "name": "microtubule-associated protein tau",
+          "chromosome": "17"
+        },
+        {
+          "id": "",
+          "symbol": "APP",
+          "name": "amyloid beta precursor protein",
+          "chromosome": "21"
+        },
+        {
+          "id": "MGI:98747",
+          "symbol": "Thy1",
+          "name": "thymus cell antigen 1, theta",
+          "chromosome": "9"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "9641683",
+      "9883847",
+      "12895417",
+      "15207348",
+      "21368062",
+      "21725313"
+    ]
+  },
+  "34829": {
+    "mmrrc_id": 34829,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34829",
+    "strain_name": "B6J;C3H-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
+    "stock_number": "034829-JAX",
+    "rrid": "RRID:MMRRC_034829-JAX",
+    "other_names": "This strain was formerly available as JAX Mice stock number 4462. Mo/Hu APPswe PS1dE9, APPswe/PS1dE9, APP/PS1, B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
+    "published": "06/16/2019",
+    "revised": "03/01/2026",
+    "genotype_determination": "Pde6b<sup>rd1</sup> Probe, Probe Generic Pde6b Alternate1, Standard PCR Generic Tg(APP), Standard PCR Generic APP human genomic or cDNA -Alt1, Probe Generic Human PSEN1 cDNA Probe, Probe Tg(APPswe,PSEN1dE9)85Dbo-Chr9, Standard PCR Human PSEN1 cDNA qPCR, QPCR Tg(PSEN1), Standard PCR Nnt, Separated PCR Nnt<sup>C57BL/6J</sup>, Separated MCA Nnt, Separated MCA Generic Pde6b, Standard PCR Nnt<sup>C57BL/6J</sup>, Standard PCR Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Not evaluated Hemizygous: Double transgenic mice express a chimeric mouse/human amyloid precursor protein (Mo/HuAPP695swe) and a mutant human presenilin 1 (PS1-dE9) both directed to CNS neurons. Both mutations are associated with early-onset Alzheimer's disease. The \"humanized\" Mo/HuAPP695swe transgene allows the mice to secrete a human A-beta peptide. Both the transgenic peptide and holoprotein can be detected by antibodies specific for human sequence within this region (Signet Laboratories' monoclonal 6E10 antibody). The included Swedish mutations (K595N/M596L) elevate the amount of A-beta produced from the transgene by favoring processing through the beta-secretase pathway. This \"humanized\" Mo/HuAPP695swe protein is immunodetected in whole brain protein homogenates. The transgenic mutant human presenilin protein (PS1-dE9), which in high levels displaces detectable endogenous mouse protein, is also immunodetected in whole brain protein homogenates. The donating investigator reports that transgenic mice develop beta-amyloid deposits in brain by six to seven months of age. These animals also display a slight alteration in their tail phenotype that is believed to be due to the mixed genetic background of the strain and is not related to transgene expression. APP/PS1 hemizygotes on a C57BL/6;C3H (B6C3) genetic background do not exhibit any seizure phenotype. Please note that hemizygous mice on a C57BL/6 (B6) background (N9B6) exhibit a high incidence of seizures (see MMRRC 034828).",
+    "mesh_terms": [
+      "Amyloid beta-Protein Precursor/genetics",
+      "Amyloid beta-Protein Precursor/metabolism",
+      "Animals",
+      "Brain/metabolism",
+      "Gene Transfer Techniques",
+      "Genes",
+      "Genetic Vectors",
+      "Humans",
+      "Immunoblotting",
+      "Membrane Proteins/genetics",
+      "Membrane Proteins/metabolism",
+      "Mice/genetics",
+      "Mice, Transgenic/genetics",
+      "Polymerase Chain Reaction",
+      "Presenilin-1",
+      "Transgenes"
+    ],
+    "gqc_summary": "Cross strain carrying the APPswe and PSEN1dE9 transgenes on mixed C57BL/6J and C3H/HeJ background. Neither parental background contributes at least 80% of the genome in homozygosity. C3H/HeJ and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "David Borchelt, Ph.D., McKnight Brain Institute, University of Florida",
+    "primary_reference": "Jankowsky JL, Slunt HH, Ratovitski T, Jenkins NA, Copeland NG, Borchelt DR. Co-expression of multiple transgenes in mouse CNS: a comparison of strategies. Biomol Eng. 2001 Jun;17(6):157-65. ( Medline PMID: 11337275 )",
+    "strain_development": "Two expression plasmids (Mo/HuAPP695swe and PS1-dE9) were designed to each be controlled by independent mouse prion protein (PrP) promoter elements, directing transgene expression predominantly to CNS neurons. The Mo/HuAPP695swe transgene expresses a \"humanized\" mouse amyloid beta (A4) precursor protein gene modified at three amino acids to reflect the human residues and further modified to contain the K595N/M596L mutations linked to familial Alzheimers. The PS1-dE9 transgene expresses a mutant human presenilin 1 carrying the exon-9-deleted variant (PSEN1dE9) associated with familial Alzheimer's disease. These constructs were coinjected into B6C3HF2 pronuclei and insertion of the transgenes occured at a single locus. Founder line 85 was obtained and the resulting colony was maintained as a hemizygote by crossing transgenic mice to B6C3F1/J mice.",
+    "special_considerations": "When maintaining a live colony, hemizygotes may be bred with wildtype siblings. Coat color expected from breeding Black or Agouti. This strain ships with remnant UID MiniMax microchips implanted subcutaneously in the back. For more information on these RFID chips, including our FAQ, please visit our Mouse Identification page .",
+    "primary_pmids": [
+      "11337275"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "11337275"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3524957"
+    ],
+    "mgi_markers_on_page": [],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34829/34829_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "004462"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:034829-JAX",
+      "strain_type": "UN",
+      "state": "LM,EM",
+      "accepted_date": "06/16/2011",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "11337275"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:3524957",
+          "symbol": "Tg(APPswe,PSEN1dE9)85Dbo",
+          "name": "transgene insertion 85, David R Borchelt",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "",
+          "symbol": "APPswe",
+          "name": "amyloid beta (A4) precursor protein 695 (swedish mutation)",
+          "chromosome": "21"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "11337275"
+    ]
+  },
+  "34832": {
+    "mmrrc_id": 34832,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34832",
+    "strain_name": "B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
+    "stock_number": "034832-JAX",
+    "rrid": "RRID:MMRRC_034832-JAX",
+    "other_names": "This strain was formerly available as JAX Mice stock number 5864. Mo/Hu APPswe PS1dE9, APPswe/PS1dE9 line 85 congenics, APPswe/PS1dE9, APP/PS1",
+    "published": "06/16/2019",
+    "revised": "03/01/2026",
+    "genotype_determination": "Tg(APPswe,PSEN1dE9)85Dbo-Chr9, Standard PCR Tg(APPswe,PSEN1dE9)85Dbo-Chr9 Probe, Probe Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Not evaluated Hemizygous: Double transgenic mice express a chimeric mouse/human amyloid precursor protein (Mo/HuAPP695swe) and a mutant human presenilin 1 (PS1-dE9) both directed to CNS neurons. Both mutations are associated with early-onset Alzheimer's disease. The \"humanized\" Mo/HuAPP695swe transgene allows the mice to secrete a human A-beta peptide. Both the transgenic peptide and holoprotein can be detected by antibodies specific for human sequence within this region (Signet Laboratories' monoclonal 6E10 antibody). The included Swedish mutations (K595N/M596L) elevate the amount of A-beta produced from the transgene by favoring processing through the beta-secretase pathway. This \"humanized\" Mo/HuAPP695swe protein is immunodetected in whole brain protein homogenates. The transgenic mutant human presenilin protein (PS1-dE9), which in high levels displaces detectable endogenous mouse protein, is also immunodetected in whole brain protein homogenates. The donating investigator reports that transgenic mice develop beta-amyloid deposits in brain by six to seven months of age. These animals also display a slight alteration in their tail phenotype that is believed to be due to the mixed genetic background of the strain and is not related to transgene expression. Hemizygous mice on the C57BL/6 background (N9B6) exhibit a high incidence of seizures, as detected by video-EEG. 25% of transgenic mice, 3 to 3.5 months in age, exhibit at least 1 seizure. By 4.5 months of age, seizure incidence increases to 55%. 10-15% mortality is reported for transgenic mice on the congenic (N9) C57BL/6 background (Minkeviciene et al. J Neurosci. 2009). Hemizygous mice, on the congenic C57BL/6J background (N13), 17-18 weeks in age, exhibit epileptiform discharges as detected by video-EEG. Mortality was 38% (6/16) and some mutant mice experienced spontaneous seizures during the experiments. Antiepileptic drugs (carbamazepine, phenytoin, valproate) reduce the frequency of spontaneous electrographic epileptiform discharges (Ziyatdinova et al. Epilepsy Res 2011). These mice may be useful in studies of neurological disorders of the brain, specifically Alzheimer's disease, amyloid plaque formation, and aging.",
+    "mesh_terms": [
+      "Amyloid beta-Protein Precursor/genetics",
+      "Amyloid beta-Protein Precursor/metabolism",
+      "Animals",
+      "Brain/metabolism",
+      "Gene Transfer Techniques",
+      "Genes",
+      "Genetic Vectors",
+      "Humans",
+      "Immunoblotting",
+      "Membrane Proteins/genetics",
+      "Membrane Proteins/metabolism",
+      "Mice/genetics",
+      "Mice, Transgenic/genetics",
+      "Polymerase Chain Reaction",
+      "Presenilin-1",
+      "Transgenes"
+    ],
+    "gqc_summary": "Coisogenic strain carrying the APPswe and PSEN1dE9 transgenes on C57BL/6J background. C57BL/6J was detected with diagnostic alleles. The genome of this strain is fully replicable. No male was genotyped; thus, the genetic background of the Y chromosome has not been verified. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "David Borchelt, Ph.D., McKnight Brain Institute, University of Florida",
+    "primary_reference": "Jankowsky JL, Slunt HH, Ratovitski T, Jenkins NA, Copeland NG, Borchelt DR. Co-expression of multiple transgenes in mouse CNS: a comparison of strategies. Biomol Eng. 2001 Jun;17(6):157-65. ( Medline PMID: 11337275 )",
+    "strain_development": "Two expression plasmids (Mo/HuAPP695swe and PS1-dE9) were designed to each be controlled by independent mouse prion protein (PrP) promoter elements, directing transgene expression predominantly to CNS neurons. The Mo/HuAPP695swe transgene expresses a \"humanized\" mouse amyloid beta (A4) precursor protein gene modified at three amino acids to reflect the human residues and further modified to contain the K595N/M596L mutations linked to familial Alzheimers. The PS1-dE9 transgene expresses a mutant human presenilin 1 carrying the exon-9-deleted variant (PSEN1dE9) associated with familial Alzheimer's disease. These constructs were coinjected into B6C3HF2 pronuclei and insertion of the transgenes occured at a single locus. Founder line 85 was obtained and the resulting colony was maintained as a hemizygote by crossing transgenic mice to B6C3F1/J mice. Transgenic mice were then backcrossed to C57BL/6J for at least 8 generations.",
+    "special_considerations": "When maintaining a live colony, hemizygotes may be bred with wildtype siblings. This strain ships with remnant UID MiniMax microchips implanted subcutaneously in the back. For more information on these RFID chips, including our FAQ, please visit our Mouse Identification page .",
+    "primary_pmids": [
+      "11337275"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "11337275"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3524957"
+    ],
+    "mgi_markers_on_page": [],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34832/34832_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "005864"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:034832-JAX",
+      "strain_type": "CON",
+      "state": "LM,EM",
+      "accepted_date": "06/16/2011",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "11337275"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:3524957",
+          "symbol": "Tg(APPswe,PSEN1dE9)85Dbo",
+          "name": "transgene insertion 85, David R Borchelt",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "",
+          "symbol": "APP",
+          "name": "amyloid beta precursor protein",
+          "chromosome": "21"
+        },
+        {
+          "id": "",
+          "symbol": "PSEN1",
+          "name": "presenilin 1 (Alzheimer disease 3)",
+          "chromosome": "14"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "11337275"
+    ]
+  },
+  "32045": {
+    "mmrrc_id": 32045,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=32045",
+    "strain_name": "B6J.129S2-Ifnar1tm1Agt/Mmjax",
+    "stock_number": "032045-JAX",
+    "rrid": "RRID:MMRRC_032045-JAX",
+    "other_names": "A129, 010830, IFN-αβR-, B6.129S2- Ifnar1 tm1Agt /Mmjax",
+    "published": "06/16/2019",
+    "revised": "05/01/2026",
+    "genetic_alterations": "A neomycin cassette was inserted into exon 3 at a position corresponding to amino acid 88.",
+    "genotype_determination": "Ifnar1<sup>tm1Agt</sup> Probe, Probe Ifnar1<sup>tm1Agt</sup>, Standard PCR Ifnar1<sup>tm1Agt</sup>, Standard PCR ES Cell Line D3 Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Mice that are homozygous for the targeted mutation are viable, fertile, and normal in size. No gene product (mRNA) is detected by Northern blot analysis of homozygous primary embryonic fibroblasts. Mice that are homozygous for this targeted allele lack type I IFN receptor function, exhibit enhanced osteoclastogenesis with decreased bone density, and impaired response to protozoan parasite (Leishmania) infection. NK cell mediated tumor regression does not occur in homozygotes in response to B16 melanoma tumor implant model. Mouse mutants involving this gene have been used in studies of Zika virus pathogenesis. Heterozygous: Not characterized Mammalian Phenotype Terms Allelic Composition: Ifnar1 tm1Agt /Ifnar1 tm1Agt (Genetic Background: B6.129S2-Ifnar1 tm1Agt ) immune system abnormal osteoclast morphology [ MP:0004982 ] [ PMID:11961557 ] ( J:76097 ) impaired natural killer cell mediated cytotoxicity [ MP:0005070 ] [ PMID:17190817 ] ( J:118750 ) decreased interferon-alpha secretion [ MP:0008563 ] [ PMID:17389237 ] ( J:125611 ) decreased interferon-beta secretion [ MP:0008565 ] [ PMID:17389237 ] ( J:125611 ) decreased interleukin-6 secretion [ MP:0008706 ] [ PMID:24014876 ] ( J:199862 ) decreased tumor necrosis factor secretion [ MP:0008561 ] [ PMID:24014876 ] ( J:199862 ) abnormal response to infection [ MP:0005025 ] [ PMID:16148148 ] increased susceptibility to bacterial infection induced morbidity/mortality [ MP:0009788 ] [ PMID:24014876 ] ( J:199862 ) tumorigenesis increased tumor growth/size [ MP:0003721 ] [ PMID:17190817 ] ( J:118750 ) hematopoietic system abnormal osteoclast morphology [ MP:0004982 ] [ PMID:11961557 ] ( J:76097 ) impaired natural killer cell mediated cytotoxicity [ MP:0005070 ] [ PMID:17190817 ] ( J:118750 ) skeleton abnormal osteoclast morphology [ MP:0004982 ] [ PMID:11961557 ] ( J:76097 ) decreased bone mineral density [ MP:0000063 ] [ PMID:11961557 ] ( J:76097 ) mortality/aging increased susceptibility to bacterial infection induced morbidity/mortality [ MP:0009788 ] [ PMID:24014876 ] ( J:199862 ) Allelic Composition: Ifnar1 tm1Agt /Ifnar1 tm1Agt (Genetic Background: involves: 129S2/SvPas ) mortality/aging increased susceptibility to viral infection induced morbidity/mortality [ MP:0009791 ] [ PMID:9687534 ] immune system abnormal immunoglobulin level [ MP:0002490 ] [ PMID:16123129 ] ( J:101427 ) abnormal NK cell physiology [ MP:0010766 ] [ PMID:12370359 ] impaired natural killer cell mediated cytotoxicity [ MP:0005070 ] [ PMID:12370359 ] abnormal dendritic cell physiology [ MP:0002376 ] [ PMID:12960379 ] ( J:114555 ) abnormal cytokine secretion [ MP:0003009 ] [ PMID:12960379 ] ( J:114555 ) abnormal inflammatory response [ MP:0001845 ] [ PMID:12960379 ] ( J:114555 ) increased susceptibility to viral infection [ MP:0002418 ] [ PMID:11390995 ] ( J:81243 ) increased susceptibility to viral infection induced morbidity/mortality [ MP:0009791 ] [ PMID:9687534 ] vision/eye corneal vascularization [ MP:0005542 ] [ PMID:17051153 ] ( J:114973 ) cardiovascular system corneal vascularization [ MP:0005542 ] [ PMID:17051153 ] ( J:114973 ) hematopoietic system abnormal immunoglobulin level [ MP:0002490 ] [ PMID:16123129 ] ( J:101427 ) abnormal NK cell physiology [ MP:0010766 ] [ PMID:12370359 ] impaired natural killer cell mediated cytotoxicity [ MP:0005070 ] [ PMID:12370359 ] Allelic Composition: Ifnar1 tm1Agt /Ifnar1 tm1Agt (Genetic Background: involves: 129S2/SvPas * 129S6/SvEvTac ) immune system abnormal CD8-positive, alpha-beta T cell physiology [ MP:0004392 ] [ PMID:10209048 ] increased circulating interleukin-12 level [ MP:0008617 ] [ PMID:10209048 ] abnormal interferon-gamma secretion [ MP:0008559 ] [ PMID:10209048 ] increased susceptibility to viral infection [ MP:0002418 ] [ PMID:10209048 ] homeostasis/metabolism increased circulating interleukin-12 level [ MP:0008617 ] [ PMID:10209048 ] hematopoietic system abnormal CD8-positive, alpha-beta T cell physiology [ MP:0004392 ] [ PMID:10209048 ] Allelic Composition: Ifnar1 tm1Agt /Ifnar1 tm1Agt (Genetic Background: involves: 129S2/SvPas * BALB/c * C57BL/6 * SJL ) immune system increased susceptibility to viral infection [ MP:0002418 ] [ PMID:10400797 ] Allelic Composition: Ifnar1 tm1Agt /Ifnar1 tm1Agt (Genetic Background: involves: 129S2/SvPas * C57BL/6 ) immune system altered susceptibility to infection [ MP:0001793 ] [ PMID:17426143 ] ( J:120938 )",
+    "mesh_terms": [
+      "Alphavirus Infections/immunology",
+      "Animals",
+      "Antibodies, Viral/biosynthesis",
+      "Disease Susceptibility",
+      "Immunity, Innate",
+      "Interferon Type I/physiology",
+      "Interferon-gamma/physiology",
+      "Lymphocytic Choriomeningitis/immunology",
+      "Membrane Proteins",
+      "Mice",
+      "Mutation",
+      "Receptor, Interferon alpha-beta",
+      "Receptors, Interferon/genetics",
+      "Receptors, Interferon/physiology",
+      "Rhabdoviridae Infections/immunology",
+      "Semliki forest virus",
+      "Signal Transduction",
+      "T-Lymphocytes/immunology",
+      "Vesicular stomatitis Indiana virus",
+      "Virus Diseases/immunology"
+    ],
+    "gqc_summary": "Congenic strain carrying the tm1Agt allele of the Ifnar1 gene on C57BL/6J background. The allele of interest present on chromosome 16 is on the donor background (129S2/SvHsd). C57BL/6J was detected with diagnostic alleles. The genome of this strain is fully replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Human Diseases",
+      "Zika Virus"
+    ],
+    "strain_origin": "",
+    "submitter": "Michel Aguet, Ph.D., Swiss Institute for Experimental Cancer Research",
+    "primary_reference": "Muller U; Steinhoff U; Reis LF; Hemmi S; Pavlovic J; Zinkernagel RM; Aguet M, Functional role of type I and type II interferons in antiviral defense., Science 1994 Jun 24;264(5167):1918-21 ( Medline PMID: 8009221 )",
+    "strain_development": "A targeting vector containing neomycin resistance and herpes simplex virus thymidine kinase genes was used to disrupt exon 3. The construct was electroporated into 129S2/SvPas derived D3 embryonic stem (ES) cells. Correctly targeted ES cells were injected into recipient blastocysts. The mice were backcrossed to C57BL/6 for at least 5 generations, as reported by the donating investigator.",
+    "special_considerations": "When maintaining a live colony, these mice can be bred as homozygotes. SPF conditions are recommended.",
+    "primary_pmids": [
+      "8009221"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "8009221",
+      "9687534",
+      "10209048",
+      "10400797",
+      "11390995",
+      "11961557",
+      "12370359",
+      "12960379",
+      "16123129",
+      "16148148",
+      "17051153",
+      "17190817",
+      "17389237",
+      "17426143",
+      "24014876"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:1930950"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:107658"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/32045/32045_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "010830"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:032045-JAX",
+      "strain_type": "UN",
+      "state": "LM,SP",
+      "accepted_date": "01/15/2010",
+      "mp_terms": [
+        {
+          "id": "MP:0000063",
+          "label": "decreased bone mineral density"
+        },
+        {
+          "id": "MP:0000689",
+          "label": "abnormal spleen morphology"
+        },
+        {
+          "id": "MP:0000691",
+          "label": "enlarged spleen"
+        },
+        {
+          "id": "MP:0000702",
+          "label": "enlarged lymph nodes"
+        },
+        {
+          "id": "MP:0001191",
+          "label": "abnormal skin condition"
+        },
+        {
+          "id": "MP:0001577",
+          "label": "anemia"
+        },
+        {
+          "id": "MP:0001732",
+          "label": "postnatal growth retardation"
+        },
+        {
+          "id": "MP:0001793",
+          "label": "altered susceptibility to infection"
+        },
+        {
+          "id": "MP:0001805",
+          "label": "decreased IgG level"
+        },
+        {
+          "id": "MP:0001845",
+          "label": "abnormal inflammatory response"
+        },
+        {
+          "id": "MP:0001870",
+          "label": "salivary gland inflammation"
+        },
+        {
+          "id": "MP:0002217",
+          "label": "small lymph nodes"
+        },
+        {
+          "id": "MP:0002376",
+          "label": "abnormal dendritic cell physiology"
+        },
+        {
+          "id": "MP:0002401",
+          "label": "abnormal lymphopoiesis"
+        },
+        {
+          "id": "MP:0002410",
+          "label": "decreased susceptibility to viral infection"
+        },
+        {
+          "id": "MP:0002418",
+          "label": "increased susceptibility to viral infection"
+        },
+        {
+          "id": "MP:0002446",
+          "label": "abnormal macrophage morphology"
+        },
+        {
+          "id": "MP:0002490",
+          "label": "abnormal immunoglobulin level"
+        },
+        {
+          "id": "MP:0002493",
+          "label": "increased IgG level"
+        },
+        {
+          "id": "MP:0002494",
+          "label": "increased IgM level"
+        },
+        {
+          "id": "MP:0002495",
+          "label": "increased IgA level"
+        },
+        {
+          "id": "MP:0002743",
+          "label": "glomerulonephritis"
+        },
+        {
+          "id": "MP:0002933",
+          "label": "joint inflammation"
+        },
+        {
+          "id": "MP:0002962",
+          "label": "increased urine protein level"
+        },
+        {
+          "id": "MP:0003009",
+          "label": "abnormal cytokine secretion"
+        },
+        {
+          "id": "MP:0003156",
+          "label": "abnormal leukocyte migration"
+        },
+        {
+          "id": "MP:0003561",
+          "label": "rheumatoid arthritis"
+        },
+        {
+          "id": "MP:0003721",
+          "label": "increased tumor growth/size"
+        },
+        {
+          "id": "MP:0003725",
+          "label": "increased autoantibody level"
+        },
+        {
+          "id": "MP:0003726",
+          "label": "decreased autoantibody level"
+        },
+        {
+          "id": "MP:0004200",
+          "label": "decreased fetal size"
+        },
+        {
+          "id": "MP:0004392",
+          "label": "abnormal CD8-positive"
+        },
+        {
+          "id": "MP:0004762",
+          "label": "alpha-beta T cell physiology"
+        },
+        {
+          "id": "MP:0004794",
+          "label": "increased anti-double stranded DNA antibody level"
+        },
+        {
+          "id": "MP:0004795",
+          "label": "increased anti-nuclear antigen antibody level"
+        },
+        {
+          "id": "MP:0004801",
+          "label": "decreased anti-nuclear antigen antibody level"
+        },
+        {
+          "id": "MP:0004802",
+          "label": "increased susceptibility to systemic lupus erythematosus"
+        },
+        {
+          "id": "MP:0004952",
+          "label": "decreased susceptibility to systemic lupus erythematosus"
+        },
+        {
+          "id": "MP:0004982",
+          "label": "increased spleen weight"
+        },
+        {
+          "id": "MP:0005025",
+          "label": "abnormal osteoclast morphology"
+        },
+        {
+          "id": "MP:0005027",
+          "label": "abnormal response to infection"
+        },
+        {
+          "id": "MP:0005070",
+          "label": "increased susceptibility to parasitic infection"
+        },
+        {
+          "id": "MP:0005542",
+          "label": "impaired natural killer cell mediated cytotoxicity"
+        },
+        {
+          "id": "MP:0008476",
+          "label": "corneal vascularization"
+        },
+        {
+          "id": "MP:0008501",
+          "label": "increased spleen red pulp amount"
+        },
+        {
+          "id": "MP:0008502",
+          "label": "increased IgG2b level"
+        },
+        {
+          "id": "MP:0008553",
+          "label": "increased IgG3 level"
+        },
+        {
+          "id": "MP:0008559",
+          "label": "increased circulating tumor necrosis factor level"
+        },
+        {
+          "id": "MP:0008561",
+          "label": "abnormal interferon-gamma secretion"
+        },
+        {
+          "id": "MP:0008563",
+          "label": "decreased tumor necrosis factor secretion"
+        },
+        {
+          "id": "MP:0008565",
+          "label": "decreased interferon-alpha secretion"
+        },
+        {
+          "id": "MP:0008593",
+          "label": "decreased interferon-beta secretion"
+        },
+        {
+          "id": "MP:0008617",
+          "label": "increased circulating interleukin-10 level"
+        },
+        {
+          "id": "MP:0008635",
+          "label": "increased circulating interleukin-12 level"
+        },
+        {
+          "id": "MP:0008706",
+          "label": "increased circulating interleukin-18 level"
+        },
+        {
+          "id": "MP:0008713",
+          "label": "decreased interleukin-6 secretion"
+        },
+        {
+          "id": "MP:0009642",
+          "label": "abnormal cytokine level"
+        },
+        {
+          "id": "MP:0009788",
+          "label": "abnormal blood homeostasis"
+        },
+        {
+          "id": "MP:0009790",
+          "label": "increased susceptibility to bacterial infection induced morbidity/mortality"
+        },
+        {
+          "id": "MP:0009791",
+          "label": "decreased susceptibility to viral infection induced morbidity/mortality"
+        },
+        {
+          "id": "MP:0010750",
+          "label": "increased susceptibility to viral infection induced morbidity/mortality"
+        },
+        {
+          "id": "MP:0010766",
+          "label": "increased susceptibility to parasitic infection induced morbidity/mortality"
+        },
+        {
+          "id": "MP:0011089",
+          "label": "abnormal NK cell physiology"
+        }
+      ],
+      "pubmed_ids": [
+        "8009221"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:1930950",
+          "symbol": "Ifnar1<tm1Agt>",
+          "name": "interferon (alpha and beta) receptor 1; targeted mutation 1, Michel Aguet",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:107658",
+          "symbol": "Ifnar1",
+          "name": "interferon (alpha and beta) receptor 1",
+          "chromosome": "16"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "8009221",
+      "9687534",
+      "10209048",
+      "10400797",
+      "11390995",
+      "11961557",
+      "12370359",
+      "12960379",
+      "16123129",
+      "16148148",
+      "17051153",
+      "17190817",
+      "17389237",
+      "17426143",
+      "24014876"
+    ]
+  },
+  "34843": {
+    "mmrrc_id": 34843,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34843",
+    "strain_name": "B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax",
+    "stock_number": "034843-JAX",
+    "rrid": "RRID:MMRRC_034843-JAX",
+    "other_names": "This strain is listed as Jax Stock #007027 . Tg-SwDI/B, APPSwDI, C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, B6;B6NRJ (B6NCrl)-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, B6J;B6NRJ (B6NCrl)-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax",
+    "published": "06/16/2019",
+    "revised": "04/16/2026",
+    "genotype_determination": "Generic APP human genomic or cDNA, QPCR Generic APP Version 2 Probe, Probe Generic Tg(APP), Standard PCR Tg(APP)-alternate1, QPCR Generic APP Version 2 QPCR, QPCR Generic APP human genomic or cDNA -Alt1, Probe Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Homozygote phenotype is expected to be similar to hemizygote phenotype. Hemizygous: These transgenic mice express neuronally derived human amyloid beta-precursor protein, APP gene, 770 isoform, containing the Swedish K670N/M671L, Dutch E693Q and Iowa D694N mutations, under the control of the mouse thymus cell antigen 1, theta, Thy1 , promoter. Mice hemizygous for the transgenic insert exhibit expression of human amyloid beta precursor protein in the cortex, hippocampus and brain stem with lower expression detected in the cerebellum. At age three months hemizygotes show a progressive accumulation of insoluble amyloid beta 40 and 42 peptides in brain tissue. The levels of accumulation of amyloid beta peptides is 12 to 14 fold higher in brain microvessels than in whole forebrain tissue homogenates. Fibrillar microvascular accumulations of amyloid beta peptides begin at approximately six months of age. Diffuse plaque-like deposits of amyloid beta that are similar to the plaques observed in human patients with the Dutch and Iowa familial disorders are initially detected at approximately 3 months of age in the subiculum, hippocampus and cortex. After six months of age the diffuse plaque-like deposits increase in number and spread to the olfactory bulb and thalamic region. Amyloid beta deposits are detected throughout the forebrain by 12 months of age. The donating investigator has made the strain homozygous and reports that mice homozygous for the transgenic insert are viable and fertile. This mutant mouse strain may be useful in studies of Alzheimer's disease and cerebral amyloid angiopathy.",
+    "mesh_terms": [
+      "Amyloid beta-Peptides/biosynthesis",
+      "Amyloid beta-Peptides/genetics",
+      "Animals",
+      "Brain/metabolism",
+      "Brain/pathology",
+      "DNA, Complementary/metabolism",
+      "Enzyme-Linked Immunosorbent Assay",
+      "Genetic Vectors",
+      "Humans",
+      "Immunoblotting",
+      "Immunohistochemistry",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "Mice, Transgenic",
+      "Microcirculation",
+      "Models, Genetic",
+      "Mutation",
+      "Peptides/chemistry",
+      "Promoter Regions, Genetic",
+      "Thiazoles/chemistry",
+      "Time Factors",
+      "Tissue Distribution",
+      "Transgenes"
+    ],
+    "gqc_summary": "Congenic strain carrying a APPSwDutIowa transgene under the Thy1 promoter on mixed C57BL/6 background. This report assumes that the donor for the transgene was B6NCrl. C57BL/6J, C57BL/6NCrl, and C57BL/6NRj were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 32.4% of the genome is segregating for the three B6 substrains. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "William Van Nostrand, Ph.D., Stony Brook University",
+    "primary_reference": "Davis J, Xu F, Deane R, Romanov G, Previti ML, Zeigler K, Zlokovic BV, Van Nostrand WE. Early-onset and robust cerebral microvascular accumulation of amyloid beta-protein in transgenic mice expressing low levels of a vasculotropic Dutch/Iowa mutant form of amyloid beta-protein precursor. J Biol Chem. 2004 May 7;279(19):20296-306. Epub 2004 Feb 25. ( Medline PMID: 14985348 )",
+    "strain_development": "A transgenic construct containing 2.1kb of the human amyloid beta-precursor protein, APP gene, 770 isoform, with the Swedish K670N/M671L, Dutch E693Q and Iowa D694N mutations, under the control of the mouse thymus cell antigen 1, theta, Thy1 , promoter was injected into fertilized C57BL/6 mouse eggs. Founder line B was subsequently established and homozygotes generated. A 32 SNP (single nucleotide polymorphism) panel analysis, with 27 markers covering all 19 chromosomes and the X chromosome, as well as 5 markers that distinguish between the C57BL/6J and C57BL/6N substrains, was performed on the rederived living colony at The Repository. While the 27 markers throughout the genome suggested a C57BL/6 genetic background, 3 of 5 markers that determine C57BL/6J from C57BL/6N were found to be C57BL/6N. These data suggest the mice sent to The Jackson Laboratory Repository were on a mixed C57BL/6J ; C57BL/6N genetic background.",
+    "special_considerations": "When maintaining a live colony, these mice may be bred as homozygotes.",
+    "primary_pmids": [
+      "14985348"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "14985348"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3721992"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:98747"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34843/34843_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [
+      "007027"
+    ],
+    "bulk": {
+      "stock_id": "MMRRC:034843-JAX",
+      "strain_type": "UN",
+      "state": "LM,SP",
+      "accepted_date": "06/16/2011",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "14985348"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:3721992",
+          "symbol": "Tg(Thy1-APPSwDutIowa)BWevn",
+          "name": "transgene insertion B, William E Van Nostrand",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:98747",
+          "symbol": "Thy1",
+          "name": "thymus cell antigen 1, theta",
+          "chromosome": "9"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "14985348"
+    ]
+  },
+  "69595": {
+    "mmrrc_id": 69595,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=69595",
+    "strain_name": "B6J-Tg(Lrat-cre)1Rshw/Mmjax",
+    "stock_number": "069595-JAX",
+    "rrid": "RRID:MMRRC_069595-JAX",
+    "other_names": "LratCre, B6J.Cg-Tg(Lrat-cre)1Rshw/Mmjax",
+    "published": "02/10/2022",
+    "revised": "12/19/2025",
+    "genetic_alterations": "A bacterial artificial chromosome containing the Lrat gene was modified by recombineering to insert a cre recombinase:polyA:FRT flanked neomycin cassette (with 60-bp overhangs) into the ATG site of the Lrat gene sequence. The neomycin cassette was removed by arabinose-induced flippase.",
+    "genotype_determination": "Tg(Lrat-cre)1Rshw, Standard PCR ES Cell Line Not applicable Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Hemizygous mice are viable and fertile. Homozygote viability/fertility has not been assessed. LratCre females, but not males, must be used for breeding; breeding through the male may permanently alter cre activity. Both males and females can be used in experiments.",
+    "mesh_terms": [
+      "Animals",
+      "Female",
+      "Genes, Reporter",
+      "Hepatic Stellate Cells/pathology",
+      "Hepatic Stellate Cells/physiology",
+      "Integrases/genetics",
+      "Liver Cirrhosis/etiology",
+      "Liver Cirrhosis/genetics",
+      "Liver Cirrhosis/pathology",
+      "Male",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "Mice, Inbred CBA",
+      "Myofibroblasts/pathology",
+      "Myofibroblasts/physiology"
+    ],
+    "gqc_summary": "Strain carrying a cre transgene under the Lrat promoter on C57BL/6J background. C57BL/6J was detected with diagnostic alleles. The genome of this strain is fully replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Research Tools"
+    ],
+    "strain_origin": "",
+    "submitter": "Robert Schwabe, Ph.D., Columbia University.",
+    "primary_reference": "Mederacke I, Hsu CC, Troeger JS, Huebener P, Mu X, Dapito DH, Pradere JP, Schwabe RF. Fate tracing reveals hepatic stellate cells as dominant contributors to liver fibrosis independent of its aetiology. Nat Commun. 2013;4:2823. doi: 10.1038/ncomms3823. (Medline PMID: 24264436)",
+    "strain_development": "The BAC was microinjected into the pronuclei of fertilized CBA x C57BL/6J oocytes. Founder line 1 exhibited the highest level of expression in the liver and hepatic stellate cells. This founder was bred to C57BL/6J mice. Mice were backcrossed to C57BL/6J for at least 7 generations. Upon arrival, sperm was cryopreserved. To establish the live colony, an aliquot of frozen sperm was used to fertilize C57BL/6J oocytes.",
+    "special_considerations": "Hemizygous mice are viable and fertile. Homozygote viability/fertility has not been assessed. The donating investigator indicates that Cre inactivation or Cre activity may occur in the male germline. LratCre females, but not males, must be used for breeding; breeding through the male may permanently alter cre activity.",
+    "primary_pmids": [
+      "24264436"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "24264436"
+    ],
+    "mgi_alleles_on_page": [],
+    "mgi_markers_on_page": [
+      "MGI:1891259",
+      "MGI:5545650"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/69595/69595_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:069595-JAX",
+      "strain_type": "CON",
+      "state": "LM,EM",
+      "accepted_date": "02/10/2022",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "24264436"
+      ],
+      "research_areas": [
+        "Research Tools"
+      ],
+      "alleles": [],
+      "genes": [
+        {
+          "id": "",
+          "symbol": "cre",
+          "name": "cre recombinase",
+          "chromosome": ""
+        },
+        {
+          "id": "MGI:1891259",
+          "symbol": "Lrat",
+          "name": "lecithin-retinol acyltransferase (phosphatidylcholine-retinol-O-acyltransferase)",
+          "chromosome": "3"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "24264436"
+    ]
+  },
+  "37107": {
+    "mmrrc_id": 37107,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=37107",
+    "strain_name": "129S1;129S6-Scn1atm1Kea/Mmjax",
+    "stock_number": "037107-JAX",
+    "rrid": "RRID:MMRRC_037107-JAX",
+    "other_names": "129S6/SvEvTac- Scn1a tm1Kea /Mmjax, 129S1.129S6- Scn1a tm1Kea /Mmjax",
+    "published": "06/16/2019",
+    "revised": "07/22/2026",
+    "genetic_alterations": "A loxP-flanked neomycin resistance cassette replaced the first coding exon.",
+    "genotype_determination": "Scn1a<sup>tm1Kea</sup>-Alternate 1, Standard PCR ES Cell Line TL1/TL-1 derived from 129S6/SvEvTac Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Beginning at postnatal day 9, tremors, ataxia, seizures, loss of righting reflex. Complete postnatal lethality by postnatal day 16. Heterozygous: On this solely 129S6/SvEvTac strain, heterozygotes have no overt phenotype. If mice of this 129S6/SvEvTac strain are crossed with C57BL/6, F1 heterozygotes exhibit spontaneous seizures and premature lethality, with 50% lethality by one month of age. Mammalian Phenotype Terms Allelic Composition: Scn1a tm1Kea /Scn1a + (Genetic Background: (C57BL/6J x 129S6/SvEvTac-Scn1a tm1Kea )F1 ) mortality/aging premature death [ MP:0002083 ] [ PMID:24152123 ] ( J:203040 ) behavior/neurological seizures [ MP:0002064 ] [ PMID:24152123 ] ( J:203040 ) nervous system seizures [ MP:0002064 ] [ PMID:24152123 ] ( J:203040 ) Allelic Composition: Scn1a tm1Kea /Scn1a + (Genetic Background: 129S6/SvEvTac-Scn1a tm1Kea ) normal phenotype no abnormal phenotype detected [ MP:0002169 ] [ PMID:24152123 ] ( J:203040 )",
+    "mesh_terms": [
+      "Animals",
+      "Chromosomes/genetics",
+      "Epilepsies, Myoclonic/genetics",
+      "Epilepsies, Myoclonic/physiopathology",
+      "Genes, Modifier",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "NAV1.1 Voltage-Gated Sodium Channel/genetics",
+      "Penetrance",
+      "Quantitative Trait Loci",
+      "Age Factors",
+      "Animals, Newborn",
+      "Cells, Cultured",
+      "Disease Models, Animal",
+      "Electric Stimulation",
+      "Epilepsies, Myoclonic/pathology",
+      "Female",
+      "Glial Fibrillary Acidic Protein",
+      "Glutamate Decarboxylase/genetics",
+      "Glutamate Decarboxylase/metabolism",
+      "Heterozygote",
+      "Hippocampus/pathology",
+      "In Vitro Techniques",
+      "Male",
+      "Membrane Potentials/drug effects",
+      "Membrane Potentials/genetics",
+      "Mice, Transgenic",
+      "NAV1.1 Voltage-Gated Sodium Channel/deficiency",
+      "NAV1.1 Voltage-Gated Sodium Channel/physiology",
+      "Nerve Tissue Proteins/genetics",
+      "Nerve Tissue Proteins/metabolism",
+      "Neurons/drug effects",
+      "Neurons/physiology"
+    ],
+    "gqc_summary": "Cross strain carrying the tm1Kea allele of the Scn1a gene on mixed 129S background. Neither parental background contributes at least 80% of the genome in homozygosity. The allele of interest present on chromosome 2 is on the donor background (129S6/SvEvTac). 129S1/SvImJ and 129S6/SvEvTac were detected with diagnostic alleles. The genome of this strain is not replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Models for Human Disease",
+      "Dravet syndrome",
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "Jennifer Kearney, Ph.D., Vanderbilt University.",
+    "primary_reference": "Miller AR, Hawkins NA, McCollom CE, Kearney JA. Mapping genetic modifiers of survival in a mouse model of Dravet syndrome. Genes Brain Behav. 2014 Feb;13(2):163-72. Epub 2013 Nov 14. (Medline PMID: 24152123) Mistry AM, Miller AR, Thompson CH, Vanoye CG, George AL, Kearney JA. Strain- and age-dependent hippocampal neuron sodium currents correlate with epilepsy severity in Dravet syndrome mice. Neurobiol Dis. 2014 May;65:1-11. Epub 2014 Jan 14. (Medline PMID: 24434335)",
+    "strain_development": "The Scn1a tm1Kea targeted null allele was generated by homologous recombination in TL1 ES cells derived from 129S6/SvEvTac. Exon 1 of the mouse Scn1a gene was replaced by a neomycin resistance cassette. The resultant Scn1a +/− mouse line was then maintained on the 129S6/SvEvTac inbred strain by continuous breeding to 129S6/SvEvTac. For experiments: strain C57BL/6J (B6) was crossed to 129. Scn1a +/− to generate F1 offspring.",
+    "primary_pmids": [
+      "24152123",
+      "24434335"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "24152123",
+      "24434335"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:5510417"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:98246"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/37107/37107_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:037107-JAX",
+      "strain_type": "COI",
+      "state": "LM,SP",
+      "accepted_date": "02/19/2014",
+      "mp_terms": [
+        {
+          "id": "MP:0002064",
+          "label": "seizures"
+        },
+        {
+          "id": "MP:0002083",
+          "label": "premature death"
+        },
+        {
+          "id": "MP:0002169",
+          "label": "no abnormal phenotype detected"
+        }
+      ],
+      "pubmed_ids": [
+        "24152123",
+        "24434335"
+      ],
+      "research_areas": [
+        "Models for Human Disease",
+        "Neurobiology"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:5510417",
+          "symbol": "Scn1a<tm1Kea>",
+          "name": "sodium channel, voltage-gated, type I, alpha; targeted mutation 1, Jennifer Kearney",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:98246",
+          "symbol": "Scn1a",
+          "name": "sodium channel, voltage-gated, type I, alpha",
+          "chromosome": "2"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "24152123",
+      "24434335"
+    ]
+  },
+  "16842": {
+    "mmrrc_id": 16842,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=16842",
+    "strain_name": "B6;129S7-Twist1tm2Bhr/Mmnc",
+    "stock_number": "016842-UNC",
+    "rrid": "RRID:MMRRC_016842-UNC",
+    "other_names": "Twist",
+    "published": "09/22/2019",
+    "revised": "01/08/2024",
+    "genetic_alterations": "Two loxP sites were placed flanking the entire coding region of Twist1. The first loxP site was inserted to the BamHI site upstream of the first exon. The second loxPsite was put in an EcoRI site within 3' untranslated region (UTR).",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line AB1 derived from 129S7/SvEvBrd-Hprt + Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Same as wild-type. Heterozygous: Same as wild-type. Mammalian Phenotype Terms Allelic Composition: Twist1 tm2Bhr /Twist1 tm2Bhr (Genetic Background: involves: 129S7/SvEvBrd * C57BL/6J ) skeleton skeleton phenotype [ MP:0005390 ] [ PMID:17868088 ] ( J:128714 ) Allelic Composition: Twist1 tm1Bhr /Twist1 tm2Bhr (Genetic Background: involves: 129S7/SvEvBrd * C57BL/6J ) craniofacial short squamosal bone [ MP:0008430 ] [ PMID:17868088 ] ( J:128714 ) limbs/digits/tail polydactyly [ MP:0000562 ] [ PMID:17868088 ] ( J:128714 ) skeleton short squamosal bone [ MP:0008430 ] [ PMID:17868088 ] ( J:128714 )",
+    "mesh_terms": [
+      "Alleles",
+      "Animals",
+      "Cells, Cultured",
+      "Embryo, Mammalian",
+      "Female",
+      "Gene Expression Regulation, Developmental",
+      "Gene Targeting",
+      "Integrases/genetics",
+      "Male",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "Mice, Transgenic",
+      "Nuclear Proteins/genetics",
+      "Pregnancy",
+      "Twist-Related Protein 1/genetics",
+      "Cell Differentiation",
+      "Cell Proliferation",
+      "Chondrocytes/cytology",
+      "Chondrocytes/physiology",
+      "Chondrogenesis/genetics",
+      "Core Binding Factor Alpha 1 Subunit/genetics",
+      "Core Binding Factor Alpha 1 Subunit/physiology",
+      "Fibroblast Growth Factors/genetics",
+      "Fibroblast Growth Factors/metabolism",
+      "Gene Deletion",
+      "Growth Plate/embryology",
+      "Growth Plate/metabolism",
+      "Mesoderm/cytology",
+      "Mesoderm/metabolism",
+      "Mice, Mutant Strains",
+      "Nuclear Proteins/metabolism",
+      "Twist-Related Protein 1/metabolism"
+    ],
+    "gqc_summary": "Cross strain carrying the tm2Bhr allele of the Twist1 gene on mixed background. Neither parental background contributes at least 80% of the genome in homozygosity. The allele present on chromosome 12 is on the donor background (129S7/SvEvBrd). 129S7/SvEvBrd and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2022 and 2021. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Cancer",
+      "Developmental Biology",
+      "Models for Human Disease"
+    ],
+    "strain_origin": "",
+    "submitter": "Richard R. Behringer, Ph.D., University of Texas MD Anderson Cancer Center",
+    "primary_reference": "Chen YT, Akinwunmi PO, Deng JM, Tam OH, Behringer RR. Generation of a Twist1 conditional null allele in the mouse. Genesis. 2007 Sep;45(9):588-92. ( Medline PMID: 17868088 ) Hinoi E, Bialek P, Chen YT, Rached MT, Groner Y, Behringer RR, Ornitz DM, Karsenty G. Runx2 inhibits chondrocyte proliferation and hypertrophy through its expression in the perichondrium. Genes Dev. 2006 Nov 1;20(21):2937-42. Epub 2006 Oct 18. ( Medline PMID: 17050674 )",
+    "strain_development": "The gene targeting experiment was performed using a AB1 embryonic stem cell (129SvEv). Targeted clones identified by Southern analysis were used to generate chmeric males to cross to C57BL/6J females (1st cross to B6). F1 male carrying the targeted allele (Twist13loxP) was used to set up mating with a weak CMVCre tr+G3629+G3646",
+    "primary_pmids": [
+      "17050674",
+      "17868088"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "17050674",
+      "17868088"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3768516"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:98872"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/16842/16842_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:016842-UNC",
+      "strain_type": "UN",
+      "state": "CA,SP,EM",
+      "accepted_date": "01/16/2007",
+      "mp_terms": [
+        {
+          "id": "MP:0000562",
+          "label": "polydactyly"
+        },
+        {
+          "id": "MP:0008430",
+          "label": "short temporal bone squamous part"
+        }
+      ],
+      "pubmed_ids": [
+        "17868088",
+        "17050674"
+      ],
+      "research_areas": [
+        "Cancer",
+        "Developmental Biology",
+        "Models for Human Disease"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:3768516",
+          "symbol": "Twist1<tm2Bhr>",
+          "name": "twist basic helix-loop-helix transcription factor 1; targeted mutation 2, Richard R Behringer",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:98872",
+          "symbol": "Twist1",
+          "name": "twist basic helix-loop-helix transcription factor 1",
+          "chromosome": "12"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "17050674",
+      "17868088"
+    ]
+  },
+  "36548": {
+    "mmrrc_id": 36548,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=36548",
+    "strain_name": "STOCKSmarca4tm1.2Pcn/Mmnc",
+    "stock_number": "036548-UNC",
+    "rrid": "RRID:MMRRC_036548-UNC",
+    "other_names": "Brg1 fl/fl, B6;129S2- Smarca4 tm1Pcn /Mmnc",
+    "published": "06/16/2019",
+    "revised": "03/03/2023",
+    "genetic_alterations": "A single loxP site was inserted upstream of exon 2 and a floxed hygromycin resistance cassette was inserted in intron 3. The hygromycin resistance cassette was then selectively excised from correctly targeted ES cells by transient transfection with a cre-expression vector. Exons 2 and 3 were flanked by loxP sites in the resulting ES cells.",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line P1 derived from 129S2/SvPas Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "No abnormal phenotype is expected from these conditional mice prior to Cre excision. Heterozygous and homozygous mice carrying this gene in the germline were indistinguishable from wild-type mice.",
+    "mesh_terms": [
+      "Alleles",
+      "Amino Acid Sequence",
+      "Animals",
+      "Base Sequence",
+      "Cell Differentiation",
+      "Cell Division",
+      "Cell Survival",
+      "Cloning, Molecular",
+      "DNA Helicases",
+      "DNA-Binding Proteins/genetics",
+      "DNA-Binding Proteins/physiology",
+      "Embryonal Carcinoma Stem Cells",
+      "Gene Targeting",
+      "Humans",
+      "Mice",
+      "Molecular Sequence Data",
+      "Neoplastic Stem Cells/cytology",
+      "Nuclear Proteins/genetics",
+      "Nuclear Proteins/physiology",
+      "Receptors, Retinoic Acid/physiology",
+      "Recombination, Genetic",
+      "Restriction Mapping",
+      "Retinoid X Receptors",
+      "Signal Transduction/physiology",
+      "Transcription Factors/genetics",
+      "Transcription Factors/physiology",
+      "Transcriptional Activation/physiology",
+      "Tretinoin/pharmacology"
+    ],
+    "gqc_summary": "Stock strain carrying the tm1.2Pcn allele of the Smarca4 gene on mixed background. The genetic background cannot be resolved for most of the genome with MiniMUGA. C3H/HeNCrl, C57BL/6J, and C57BL/6NTac were detected with diagnostic alleles. The genome of this strain is not replicable. This strain carries a potentially active allele of green (or similar) fluorescent protein with unknown zygosity. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2019. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Apoptosis",
+      "Cancer",
+      "Developmental Biology",
+      "Immunology and Inflammation"
+    ],
+    "strain_origin": "",
+    "submitter": "Pierre Chambon, Ph.D., Institute of Genetics and Molecular and Cellular Biology",
+    "primary_reference": "Sumi-Ichinose, C., Ichinose, H., Metzger, D., Chambon, P. SNF2beta-Brg1 is essential for the viability of F9 murine embryonal carcinoma cells. Mol Cell Biol. 1997 Oct;17(10):5976-86. ( Medline PMID:9315656 ).",
+    "strain_development": "Developed on 129S2, then crossed to C57BL/6 to get on current mixed background of B6;129S2. Strain Genetic Background Validation: A sample from this MMRRC strain was analyzed using the Mouse Universal Genotyping Array (MUGA) and MMRRC computational tools were used to assess the genetic background. A summary of the data can be found here .",
+    "primary_pmids": [
+      "9315656"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "9315656"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3605892"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:88192"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/36548/36548_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:036548-UNC",
+      "strain_type": "UN",
+      "state": "CA,SP,EM",
+      "accepted_date": "03/20/2012",
+      "mp_terms": [
+        {
+          "id": "MP:0000274",
+          "label": "enlarged heart"
+        },
+        {
+          "id": "MP:0000297",
+          "label": "abnormal atrioventricular cushion morphology"
+        },
+        {
+          "id": "MP:0000462",
+          "label": "abnormal digestive system morphology"
+        },
+        {
+          "id": "MP:0000477",
+          "label": "abnormal intestine morphology"
+        },
+        {
+          "id": "MP:0000496",
+          "label": "abnormal small intestine morphology"
+        },
+        {
+          "id": "MP:0000538",
+          "label": "abnormal urinary bladder morphology"
+        },
+        {
+          "id": "MP:0000556",
+          "label": "abnormal hindlimb morphology"
+        },
+        {
+          "id": "MP:0000714",
+          "label": "increased thymocyte number"
+        },
+        {
+          "id": "MP:0000715",
+          "label": "decreased thymocyte number"
+        },
+        {
+          "id": "MP:0000727",
+          "label": "absent CD8-positive"
+        },
+        {
+          "id": "MP:0000740",
+          "label": "alpha-beta T cells"
+        },
+        {
+          "id": "MP:0001196",
+          "label": "impaired smooth muscle contractility"
+        },
+        {
+          "id": "MP:0001237",
+          "label": "shiny skin"
+        },
+        {
+          "id": "MP:0001239",
+          "label": "enlarged spinous cells"
+        },
+        {
+          "id": "MP:0001240",
+          "label": "abnormal epidermis stratum granulosum morphology"
+        },
+        {
+          "id": "MP:0001575",
+          "label": "abnormal epidermis stratum corneum morphology"
+        },
+        {
+          "id": "MP:0001676",
+          "label": "cyanosis"
+        },
+        {
+          "id": "MP:0001823",
+          "label": "abnormal apical ectodermal ridge morphology"
+        },
+        {
+          "id": "MP:0001825",
+          "label": "thymus hypoplasia"
+        },
+        {
+          "id": "MP:0002060",
+          "label": "arrested T cell differentiation"
+        },
+        {
+          "id": "MP:0002081",
+          "label": "abnormal skin morphology"
+        },
+        {
+          "id": "MP:0002106",
+          "label": "perinatal lethality"
+        },
+        {
+          "id": "MP:0002110",
+          "label": "abnormal muscle physiology"
+        },
+        {
+          "id": "MP:0002145",
+          "label": "abnormal digit morphology"
+        },
+        {
+          "id": "MP:0002295",
+          "label": "abnormal T cell differentiation"
+        },
+        {
+          "id": "MP:0002731",
+          "label": "abnormal pulmonary circulation"
+        },
+        {
+          "id": "MP:0002746",
+          "label": "megacolon"
+        },
+        {
+          "id": "MP:0002747",
+          "label": "abnormal semilunar valve morphology"
+        },
+        {
+          "id": "MP:0002796",
+          "label": "abnormal aortic valve morphology"
+        },
+        {
+          "id": "MP:0003139",
+          "label": "impaired skin barrier function"
+        },
+        {
+          "id": "MP:0003800",
+          "label": "patent ductus arteriosus"
+        },
+        {
+          "id": "MP:0003853",
+          "label": "monodactyly"
+        },
+        {
+          "id": "MP:0003857",
+          "label": "dry skin"
+        },
+        {
+          "id": "MP:0004002",
+          "label": "abnormal hindlimb zeugopod morphology"
+        },
+        {
+          "id": "MP:0004111",
+          "label": "abnormal jejunum morphology"
+        },
+        {
+          "id": "MP:0004937",
+          "label": "abnormal coronary artery morphology"
+        },
+        {
+          "id": "MP:0005089",
+          "label": "dilated heart"
+        },
+        {
+          "id": "MP:0005090",
+          "label": "decreased double-negative T cell number"
+        },
+        {
+          "id": "MP:0005092",
+          "label": "increased double-negative T cell number"
+        },
+        {
+          "id": "MP:0005294",
+          "label": "decreased double-positive T cell number"
+        },
+        {
+          "id": "MP:0005330",
+          "label": "abnormal heart ventricle morphology"
+        },
+        {
+          "id": "MP:0006126",
+          "label": "cardiomyopathy"
+        },
+        {
+          "id": "MP:0006138",
+          "label": "abnormal cardiac outflow tract development"
+        },
+        {
+          "id": "MP:0008037",
+          "label": "congestive heart failure"
+        },
+        {
+          "id": "MP:0008075",
+          "label": "abnormal T cell morphology"
+        },
+        {
+          "id": "MP:0008802",
+          "label": "decreased CD4-positive"
+        },
+        {
+          "id": "MP:0009476",
+          "label": "alpha beta T cell number"
+        },
+        {
+          "id": "MP:0009483",
+          "label": "abnormal intestinal smooth muscle morphology"
+        },
+        {
+          "id": "MP:0010402",
+          "label": "enlarged cecum"
+        },
+        {
+          "id": "MP:0010418",
+          "label": "enlarged ileum"
+        },
+        {
+          "id": "MP:0010453",
+          "label": "ventricular septal defect"
+        },
+        {
+          "id": "MP:0010482",
+          "label": "perimembraneous ventricular septal defect"
+        },
+        {
+          "id": "MP:0010484",
+          "label": "abnormal coronary vein morphology"
+        },
+        {
+          "id": "MP:0010593",
+          "label": "abnormal aortic sinus morphology"
+        },
+        {
+          "id": "MP:0010594",
+          "label": "bicuspid aortic valve"
+        },
+        {
+          "id": "MP:0010595",
+          "label": "thick aortic valve cusps"
+        },
+        {
+          "id": "MP:0010601",
+          "label": "thick aortic valve"
+        },
+        {
+          "id": "MP:0010602",
+          "label": "abnormal aortic valve cusp morphology"
+        },
+        {
+          "id": "MP:0010656",
+          "label": "thick pulmonary valve"
+        },
+        {
+          "id": "MP:0010819",
+          "label": "abnormal pulmonary valve cusp morphology"
+        },
+        {
+          "id": "MP:0010998",
+          "label": "thick myocardium"
+        },
+        {
+          "id": "MP:0011085",
+          "label": "primary atelectasis"
+        },
+        {
+          "id": "MP:0011086",
+          "label": "pulmonary alveolar proteinosis"
+        },
+        {
+          "id": "MP:0011087",
+          "label": "postnatal lethality"
+        },
+        {
+          "id": "MP:0011109",
+          "label": "complete penetrance"
+        },
+        {
+          "id": "MP:0011648",
+          "label": "postnatal lethality"
+        },
+        {
+          "id": "MP:0013956",
+          "label": "incomplete penetrance"
+        },
+        {
+          "id": "MP:0013958",
+          "label": "neonatal lethality"
+        }
+      ],
+      "pubmed_ids": [
+        "9315656"
+      ],
+      "research_areas": [
+        "Apoptosis",
+        "Cancer",
+        "Developmental Biology",
+        "Immunology and Inflammation"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:3605892",
+          "symbol": "Smarca4<tm1.2Pcn>",
+          "name": "SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 4; targeted mutation 1.2, Pierre Chambon",
+          "mutation_type": "OTH"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:88192",
+          "symbol": "Smarca4",
+          "name": "SWI/SNF related, matrix associated, actin dependent regulator of chromatin, subfamily a, member 4",
+          "chromosome": "9"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "9315656"
+    ]
+  },
+  "69930": {
+    "mmrrc_id": 69930,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=69930",
+    "strain_name": "B6J.129S6-Itga8tm1.1(cre/ERT2)Jomm/Mmnc",
+    "stock_number": "069930-UNC",
+    "rrid": "RRID:MMRRC_069930-UNC",
+    "other_names": "Itga8-CreERT2, B6J.Cg- Itga8 tm1.1(cre/ERT2)Jomm /Mmnc",
+    "published": "06/09/2023",
+    "revised": "05/06/2026",
+    "genetic_alterations": "A targeting construct was designed to knock-in a DNA fragment containing CreERT2-P2A-mCherry coding sequence, an SV40 polyadenylation signal, and an FRT flanked pGK-Neo into exon 1 of the Itga8 gene. The neo cassette was then removed by crossing the chimeras with FLPer mice.",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line G4 Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Heterozygous mice are normal. Breeding mice to homozygosity results in a postnatal lethal phenotype due to renal agenesis",
+    "mesh_terms": [
+      "Animals",
+      "Humans",
+      "Mice",
+      "Aorta, Abdominal",
+      "Aortic Aneurysm/genetics",
+      "Aortic Aneurysm, Abdominal/genetics",
+      "Aortic Aneurysm, Abdominal/metabolism",
+      "Disease Models, Animal",
+      "Muscle, Smooth, Vascular/metabolism"
+    ],
+    "gqc_summary": "Congenic strain carrying the tm1.1(cre/ERT2)Jomm allele of the Itga8 gene on C57BL/6J background. The allele of interest present on chromosome 2 is on the donor background (129S6/SvEvTac). C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.5% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2024. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Cardiovascular",
+      "Diabetes",
+      "Metabolism",
+      "Obesity",
+      "Research Tools"
+    ],
+    "strain_origin": "",
+    "submitter": "Lin Gan, Ph.D., Medical College of Georgia. Joseph Miano, Ph.D., Augusta University.",
+    "primary_reference": "Warthi G, Faulkner JL, Doja J, Ghanam AR, Gao P, Yang AC, Slivano OJ, Barris CT, Kress TC, Zawieja SD, Griffin SH, Xie X, Ashworth A, Christie CK, Bryant WB, Kumar A, Davis MJ, Long X, Gan L, Belin de Chantemele EJ, Lyu Q, Miano JM. Generation and Comparative Analysis of an Itga8-CreERT2 Mouse with Preferential Activity in Vascular Smooth Muscle Cells. Nat Cardiovasc Res. 2022 Nov;1(11):1084-1100. doi: 10.1038/s44161-022-00162-1. Epub 2022 Nov 11. (Medline PMID: 36424917) Arévalo Martínez M, Ritsvall O, Bastrup JA, Celik S, Jakobsson G, Daoud F, Winqvist C, Aspberg A, Rippe C, Maegdefessel L, Schiopu A, Jepps TA, Holmberg J, Swärd K, Albinsson S. Vascular smooth muscle-specific YAP/TAZ deletion triggers aneurysm development in mouse aorta. JCI Insight. 2023 Sep 8;8(17):e170845. doi: 10.1172/jci.insight.170845. (Medline PMID: 37561588) Davis MJ, Kim HJ, Li M, Zawieja SD. A vascular smooth muscle-specific integrin-α8 Cre mouse for lymphatic contraction studies that allows male-female comparisons and avoids visceral myopathy. Front Physiol. 2023 Jan 12;13:1060146. doi: 10.3389/fphys.2022.1060146. (Medline PMID: 36714313)",
+    "strain_development": "A DNA fragment containing CreERT2-P2A-mCherry coding sequence and SV40 polyadenylation signal (CreERT2-P2A-mCherry-pA) was synthesized by GENEWIZ. A 0.7-kb 5′-homology arm comprising a promoter and untranslated exon 1 of Itga8 and a 1.1-kb 3′-homology arm containing the coding sequence of exons 1 and 2, intron 1 and a portion of intron 2 of Itga8 , were PCR-amplified from C57BL/6J genomic DNA. The homology arms were cloned, along with an FRT-flanked pGK-Neo, pGK-DTA and CreERT2-P2A-mCherry-pA cassette, into BlueScript SKII (+) to generate the Itga8 -CreERT2 knock-in construct. The targeting construct was linearized with AscI and electroporated into (129S6/SvEvTac x C57BL/6NCrl)F1-derivedG4 embryonic stem cells (ESC). A correctly targeted targeted ESC clone was confirmed and microinjected into C57BL/6J blastocysts to generate mouse chimeras. By crossing the chimeras with FLPer mice in C57BL/6J background, the Neo cassette was removed to produce the Itga8 -CreERT2 mouse line. Mice were back-crossed over 10 generations to C57BL/6J mice.",
+    "special_considerations": "N/A",
+    "primary_pmids": [
+      "36424917",
+      "36714313",
+      "37561588"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "36424917",
+      "36714313",
+      "37561588"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:7529623"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:109442"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/69930/69930_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:069930-UNC",
+      "strain_type": "UN",
+      "state": "LM,SP,EM",
+      "accepted_date": "02/21/2023",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "36424917",
+        "37561588",
+        "36714313"
+      ],
+      "research_areas": [
+        "Cardiovascular",
+        "Diabetes",
+        "Metabolism",
+        "Obesity",
+        "Research Tools"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:7529623",
+          "symbol": "Itga8<tm1.1(cre/ERT2)Jomm>",
+          "name": "integrin alpha 8; targeted mutation 1.1, Joseph M Miano",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:109442",
+          "symbol": "Itga8",
+          "name": "integrin alpha 8",
+          "chromosome": "2"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "36424917",
+      "36714313",
+      "37561588"
+    ]
+  },
+  "32050": {
+    "mmrrc_id": 32050,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=32050",
+    "strain_name": "B6J.B6NCrl-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax",
+    "stock_number": "032050-JAX",
+    "rrid": "RRID:MMRRC_032050-JAX",
+    "other_names": "C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax",
+    "published": "06/16/2019",
+    "revised": "02/15/2026",
+    "genetic_alterations": "The RP23-267C15 bacterial artificial chromosome (BAC) containing at least ten mouse genes was obtained. This BAC was modified by targeting a simian diphtheria toxin receptor-enhanced green fluorescent protein (DTR-eGFP) fusion protein and an SV40 polyA element into the first exon of the Foxp3 (forkhead box P3) locus: none of the other loci on the BAC were mutated.",
+    "genotype_determination": "Tg(Foxp3-HBEGF/EGFP)23.2Spar, Standard PCR Tg(Foxp3-HBEGF/EGFP)23.2Spar, Standard PCR Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: The donating investigator reports that while homozygous females breed fine, homozygous males seem infertile. Hemizygous: Mice hemizygous for the \"depletion of regulatory T cell\" (DEREG) BAC transgene are viable and fertile, with expression of a simian diphtheria toxin receptor-enhanced green fluorescent protein (DTR-eGFP) fusion protein under control of the endogenous Foxp3 (forkhead box P3) promoter/enhancer regions on the BAC transgene. The donating investigator reports that transcription/translation from the BAC Foxp3 locus is disabled. These DEREG mice have DTR-eGFP expression in fully functional Foxp3 + Foxp3 locus. Specifically, EGFP expression (via FACS) is observed mainly in CD25+CD4+ T cells, and allows specific detection of Foxp3+ regulatory T cell populations. The donating investigator also reports that EGFP expression is measurable by direct fluorescence. Diphtheria toxin (DT) administration results in ablation of Foxp3+CD4+ T reg cells with no apparent affect on CD25+ effector T cells. DT-induced depletion of Foxp3+CD4+ T reg cells is associated with enhanced and prolonged delayed-type hypersensitivity (DTH) responses and neonatal development of scurfy-like symptoms.",
+    "mesh_terms": [
+      "Animals",
+      "Animals, Newborn",
+      "Base Sequence",
+      "Chromosomes, Artificial, Bacterial/genetics",
+      "DNA Primers/genetics",
+      "Diphtheria Toxin/pharmacology",
+      "Forkhead Transcription Factors/deficiency",
+      "Forkhead Transcription Factors/genetics",
+      "Green Fluorescent Proteins/genetics",
+      "Heparin-binding EGF-like Growth Factor",
+      "Humans",
+      "Intercellular Signaling Peptides and Proteins",
+      "Lymphoproliferative Disorders/etiology",
+      "Lymphoproliferative Disorders/genetics",
+      "Lymphoproliferative Disorders/immunology",
+      "Lymphoproliferative Disorders/pathology",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "Mice, Mutant Strains",
+      "Mice, Transgenic",
+      "Phenotype",
+      "Receptors, Cell Surface/genetics",
+      "Recombinant Fusion Proteins/genetics",
+      "T-Lymphocytes, Regulatory/immunology"
+    ],
+    "gqc_summary": "Incipient congenic strain carrying a HBEGF/EGFP transgene under the Foxp3 promoter on C57BL/6J background. The donor background (C57BL/6NCrl) is also present in other chromosomes. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 2.3% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "strain_origin": "",
+    "submitter": "Tim Sparwasser, Ph.D., Twincore, Zentrum fur Esperimentelle und Klin. Infektionsforschund GmbH",
+    "primary_reference": "Lahl K; Loddenkemper C; Drouin C; Freyer J; Arnason J; Eberl G; Hamann A; Wagner H; Huehn J; Sparwasser T, Selective depletion of Foxp3+ regulatory T cells induces a scurfy-like disease., J Exp Med 2007 Jan 22;204(1):57-63 ( Medline PMID: 17200412 )",
+    "strain_development": "This modified BAC transgene was microinjected into the pronuclei of fertilized C57BL/6NCrl oocytes. Transgenic mice were identified and bred to C57BL/6J wild-type mice to establish the high transgene expressing founder line 23.2. These \"depletion of regulatory T cell\" (DEREG) mice were subsequently maintained by breeding transgenic mice with wild-type C57BL/6J or wild-type siblings for many generations prior to arrival at MMRRC. Upon arrival, mice were bred to C57BL/6J inbred mice for at least one generation to establish the colony. The allele in this mutant line is on a genetic background different from that on which the allele was first characterized.",
+    "special_considerations": "When maintaining a live colony, hemizygous mice may be bred to wildtype (noncarrier) siblings or to C57BL/6J inbred mice. The donating investigator reports that while homozygous females breed fine, homozygous males seem infertile.",
+    "primary_pmids": [
+      "17200412"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "17200412"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3849080"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:1891436"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/32050/32050_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:032050-JAX",
+      "strain_type": "UN",
+      "state": "CA,SP",
+      "accepted_date": "01/15/2010",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "17200412"
+      ],
+      "research_areas": [],
+      "alleles": [
+        {
+          "id": "MGI:3849080",
+          "symbol": "Tg(Foxp3-HBEGF/EGFP)23.2Spar",
+          "name": "transgene insertion 23.2, Tim Sparwasser",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:1891436",
+          "symbol": "Foxp3",
+          "name": "forkhead box P3",
+          "chromosome": "X"
+        },
+        {
+          "id": "",
+          "symbol": "DTR",
+          "name": "diphtheria toxin receptor",
+          "chromosome": ""
+        },
+        {
+          "id": "",
+          "symbol": "EGFP",
+          "name": "enhanced green fluorescent protein",
+          "chromosome": ""
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "17200412"
+    ]
+  },
+  "36118": {
+    "mmrrc_id": 36118,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=36118",
+    "strain_name": "B6N.129S1-Mrgprdtm1.1(cre)And/Mmnc",
+    "stock_number": "036118-UNC",
+    "rrid": "RRID:MMRRC_036118-UNC",
+    "other_names": "B6.129S1(Cg)- Mrgprd tm1.1(cre)And /Mmnc",
+    "published": "06/20/2019",
+    "revised": "07/02/2026",
+    "genetic_alterations": "Most of the open reading frame was replaced with a cassette containing EGFP, cre, and frt flanked neo that was inserted out of frame with the initiation site. The inserted cassette replaced amino acids 20 through 315 of the total 321 amino acids of the endogenous protein. The frt-flanked cassette is removed by mating to FLPe deleter mice.",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line CJ7 Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: mice have significantly diminished sensitivity to cold, heat, and mechanical stimuli in a population of nonpeptidergic neurons. Heterozygouse: mice are the same as homozygous, with a lower rheobase, and a relatively higher firing rate following the application of Mrgprd ligands than -/- animals. Mammalian Phenotype Terms Allelic Composition: Mrgprd tm1.1(cre)And /Mrgprd tm1.1(cre)And (Genetic Background: B6.129S1-Mrgprd tm1.1(cre)And ) behavior/neurological hyporesponsive to tactile stimuli [ MP:0005498 ] [ PMID:19571152 ] ( J:150802 ) increased thermal nociceptive threshold [ MP:0001973 ] [ PMID:19571152 ] ( J:150802 ) nervous system abnormal single cell response [ MP:0003463 ] [ PMID:19571152 ] ( J:150802 ) integument hyporesponsive to tactile stimuli [ MP:0005498 ] [ PMID:19571152 ] ( J:150802 ) increased thermal nociceptive threshold [ MP:0001973 ] [ PMID:19571152 ] ( J:150802 )",
+    "mesh_terms": [
+      "Analysis of Variance",
+      "Animals",
+      "Biophysics",
+      "Biotin/analogs & derivatives",
+      "Biotin/metabolism",
+      "Calcitonin Gene-Related Peptide/metabolism",
+      "Ganglia, Spinal/cytology",
+      "Green Fluorescent Proteins/genetics",
+      "In Vitro Techniques",
+      "Membrane Potentials/drug effects",
+      "Membrane Potentials/physiology",
+      "Mice",
+      "Mice, Inbred C57BL",
+      "Mice, Transgenic",
+      "Nociceptors/classification",
+      "Nociceptors/drug effects",
+      "Nociceptors/physiology",
+      "Patch-Clamp Techniques/methods",
+      "Peripheral Nerves/physiology",
+      "Physical Stimulation/methods",
+      "Receptors, G-Protein-Coupled/genetics",
+      "Receptors, G-Protein-Coupled/metabolism",
+      "Sensory Thresholds/drug effects",
+      "Sensory Thresholds/physiology",
+      "Skin/innervation",
+      "Spinal Cord/physiology",
+      "TRPV Cation Channels/metabolism",
+      "beta-Alanine/pharmacology"
+    ],
+    "gqc_summary": "Incipient congenic strain carrying the tm1.1(cre)And allele of the Mrgprd gene on C57BL/6N background. The allele of interest present on chromosome 7 is on the donor background (129S1/SvImJ). The donor background is also present on chromosome 18. C57BL/6NCrl was detected with diagnostic alleles. The genome of this strain is fully replicable. This strain carries a potentially active allele of green (or similar) fluorescent protein with unknown zygosity. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2026. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Neurobiology"
+    ],
+    "strain_origin": "",
+    "submitter": "Mark Zylka, Ph.D., The University of North Carolina at Chapel Hill.",
+    "primary_reference": "Rau KK, McIlwrath SL, Wang H, Lawson JJ, Jankowski MP, Zylka MJ, Anderson DJ, Koerber HR. Mrgprd Enhances Excitability in Specific Populations of Cutaneous Murine Polymodal Nociceptor. J Neurosci. 2009 July 1;29(26):8612-8619. ( Medline PMID: 19571152 ).",
+    "strain_development": "Chimeric mice were produced by blastocyst injection and were mated to human β-actin FLPe deleter mice to remove the frt-flanked selection cassette and then were mated to C57BL/6 mice to establish the line. All knock-in lines used for this study were backcrossed to C57BL/6 mice for five or more generations. Strain Genetic Background Validation:",
+    "primary_pmids": [
+      "19571152"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "19571152"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3852395"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:3033142"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/36118/36118_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:036118-UNC",
+      "strain_type": "UN",
+      "state": "CA,EM",
+      "accepted_date": "08/23/2011",
+      "mp_terms": [
+        {
+          "id": "MP:0001973",
+          "label": "increased thermal nociceptive threshold"
+        },
+        {
+          "id": "MP:0003463",
+          "label": "abnormal single cell response"
+        },
+        {
+          "id": "MP:0005498",
+          "label": "hyporesponsive to tactile stimuli"
+        }
+      ],
+      "pubmed_ids": [
+        "19571152"
+      ],
+      "research_areas": [
+        "Neurobiology"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:3852395",
+          "symbol": "Mrgprd<tm1.1(cre)And>",
+          "name": "MAS-related GPR, member D; targeted mutation 1.1, David Anderson",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:3033142",
+          "symbol": "Mrgprd",
+          "name": "MAS-related GPR, member D",
+          "chromosome": "7"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "19571152"
+    ]
+  },
+  "43604": {
+    "mmrrc_id": 43604,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43604",
+    "strain_name": "B6.129P2(Cg)-Tg(Tyr-cre/ERT2)13BosNrastm1.1Nesh/Mmnc",
+    "stock_number": "043604-UNC",
+    "rrid": "RRID:MMRRC_043604-UNC",
+    "other_names": "LSL-NRasQ61R, Nras-Q61R L/L, LSL-NRas61R, LSL-NrasQ61R, B6J.129P2(Cg)- Nras tm1.1Nesh Tg(Tyr-cre/ERT2)13Bos/Mmnc",
+    "published": "06/16/2019",
+    "revised": "07/08/2025",
+    "genetic_alterations": "A conditionally excisable transcriptional stop codon (lox-3x stop-FRT-Neo-FRT-lox) and single missense point mutation (Q61R - p.Gln61Arg) were placed in the endogenous Nras locus using standard homologous recombination procedures. The Neo cassette was removed using mating to FlpE mice, followed by 7 backcrosses to C57BL/6J mice from Jackson labs. The resulting mice were then crossed to mice containing tyrosinase-ERT2 Cre ( PMID:16676322 ) and floxed p16INK4a alleles. The current mice no longer have the floxed p16INK4a allele, just the LSL-NrasQ61R and tyrosinase-ERT2 Cre alleles. HGVS nomenclature: Genbank RefSeq - mRNA: NM_010937.2 Genbank RefSeq, protein: NP_035067.2 Variant, nucleic acid level: c.182A>G (CAA>CGA) Variant, amino acid level, predicted: p.Gln61Arg (Q61R) Check this variant: LUMC Mutalyzer",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line E14 derived from 129P2/OlaHsd Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: No defects in development or fertility observed. Hetero/Hemizygous: No defects in development or fertility observed. Cre-excised Phenotype: When treated topically with 4-hydroxytamoxifen to induce melanocyte-specific CRE activation, these mice spontaneously develop cutaneous melanoma. Otherwise, the mice appear phenotypically normal to wild-type C57BL6/J.",
+    "mesh_terms": [
+      "Alleles",
+      "Animals",
+      "Cell Line, Tumor",
+      "Cell Transformation, Neoplastic/genetics",
+      "Cell Transformation, Neoplastic/metabolism",
+      "Codon",
+      "Extracellular Signal-Regulated MAP Kinases/metabolism",
+      "Gene Deletion",
+      "Gene Order",
+      "Genes, ras",
+      "Genetic Loci",
+      "Genotype",
+      "Guanosine Triphosphate/metabolism",
+      "Humans",
+      "Melanoma/genetics",
+      "Melanoma/metabolism",
+      "Melanoma/mortality",
+      "Melanoma/pathology",
+      "Mice",
+      "Mitogen-Activated Protein Kinases/metabolism",
+      "Mutation",
+      "Neoplasm Metastasis",
+      "Oncogene Proteins, Fusion/genetics",
+      "Oncogene Proteins, Fusion/metabolism",
+      "Phosphatidylinositol 3-Kinases/metabolism",
+      "Protein Binding",
+      "Protein-Serine-Threonine Kinases/genetics",
+      "Proto-Oncogene Proteins B-raf/genetics",
+      "Proto-Oncogene Proteins B-raf/metabolism",
+      "Tumor Burden",
+      "Central Nervous System",
+      "Embryo, Mammalian",
+      "Enhancer Elements, Genetic",
+      "Female",
+      "Gene Expression Regulation",
+      "Integrases/metabolism",
+      "Melanocytes/chemistry",
+      "Melanocytes/cytology",
+      "Melanocytes/physiology",
+      "Mice, Transgenic",
+      "Monophenol Monooxygenase/genetics",
+      "Pregnancy",
+      "Promoter Regions, Genetic",
+      "Receptors, Estrogen/genetics",
+      "Recombination, Genetic",
+      "Stem Cells/physiology",
+      "Tamoxifen/administration & dosage",
+      "Tamoxifen/analogs & derivatives",
+      "Tamoxifen/pharmacology"
+    ],
+    "gqc_summary": "Incipient congenic strain carrying the tm1.1Nesh allele of the Nras gene on mixed C57BL/6 background. The allele of interest present on chromosome 3 is on the donor background (129P2/OlaHsd). The donor background is also present on chromosomes 2, 8, and 9. 129P2/OlaHsd, C57BL/6J, and C57BL/6NTac were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.4% of the genome is segregating for the donor background and at least 8.0% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2019. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Cancer"
+    ],
+    "strain_origin": "",
+    "submitter": "Norman Sharpless, M.D., University of North Carolina at Chapel Hill. Marcus Bosenberg, Yale University.",
+    "primary_reference": "Burd CE, Liu W, Huynh MV, Waqas MA, Gillahan JE, Clark KS, Fu K, Martin BL,Jeck WR, Souroullas GP, Darr DB, Zedek DC, Miley MJ, Baguley BC, Campbell SL,Sharpless NE. Mutation-specific RAS oncogenicity explains NRAS codon 61 selectionin melanoma. Cancer Discov. 2014 Dec;4(12):1418-29. doi:10.1158/2159-8290.CD-14-0729. Epub 2014 Sep 24. (Medline PMID: 25252692) Bosenberg M, Muthusamy V, Curley DP, Wang Z, Hobbs C, Nelson B, Nogueira C,Horner JW 2nd, Depinho R, Chin L. Characterization of melanocyte-specificinducible Cre recombinase transgenic mice. Genesis. 2006 May;44(5):262-7. (Medline PMID: 16676322)",
+    "strain_development": "Standard homologous recombination methods to generate heterozygous targeted ES cells with the targeted allele. Founding mice were first crossed to C57BL/6 FlpE mice ( The Jackson Laboratory; #005703 ) to remove the neomycin resistance cassette. Then were backcrossed 7 times to C57BL/6J ( The Jackson Laboratory, Stock# 000664 ). Followed by >5 crosses with mice containing the tyrosinase-ERT2 Cre ( PMID:16676322 ) and p16 floxed alleles on a C57BL/6J background. This strain just has the LSL-NrasQ61R and tyrosinase-ERT2 Cre alleles (no p16 floxed allele).",
+    "primary_pmids": [
+      "16676322",
+      "25252692"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "16676322",
+      "25252692"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:3641203",
+      "MGI:5645358"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:97376",
+      "MGI:98880"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/43604/43604_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:043604-UNC",
+      "strain_type": "CON",
+      "state": "CA,SP,EM",
+      "accepted_date": "08/15/2017",
+      "mp_terms": [
+        {
+          "id": "MP:0001188",
+          "label": "hyperpigmentation"
+        },
+        {
+          "id": "MP:0001272",
+          "label": "increased metastatic potential"
+        },
+        {
+          "id": "MP:0010322",
+          "label": "increased cutaneous melanoma incidence"
+        },
+        {
+          "id": "MP:0010741",
+          "label": "abnormal melanocyte proliferation"
+        }
+      ],
+      "pubmed_ids": [
+        "25252692",
+        "16676322"
+      ],
+      "research_areas": [
+        "Cancer"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:5645358",
+          "symbol": "Nras<tm1.1Nesh>",
+          "name": "Nras proto-oncogene, GTPase; targeted mutation 1.1, Norman E Sharpless",
+          "mutation_type": "TM"
+        },
+        {
+          "id": "MGI:3641203",
+          "symbol": "Tg(Tyr-cre/ERT2)13Bos",
+          "name": "transgene insertion 13, Marcus Bosenberg",
+          "mutation_type": "TG"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:97376",
+          "symbol": "Nras",
+          "name": "Nras proto-oncogene, GTPase",
+          "chromosome": "3"
+        },
+        {
+          "id": "MGI:98880",
+          "symbol": "Tyr",
+          "name": "tyrosinase",
+          "chromosome": "7"
+        },
+        {
+          "id": "",
+          "symbol": "cre/ERT2",
+          "name": "cre tamoxifen-dependent recombinase",
+          "chromosome": ""
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "16676322",
+      "25252692"
+    ]
+  },
+  "15231": {
+    "mmrrc_id": 15231,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=15231",
+    "strain_name": "B6J.129S4-F2rl3tm1.1Cgh/Mmnc",
+    "stock_number": "015231-UNC",
+    "rrid": "RRID:MMRRC_015231-UNC",
+    "other_names": "B6.129S4(FVB)- F2rl3 tm1.1Cgh /Mmnc",
+    "published": "06/20/2019",
+    "revised": "09/12/2025",
+    "genetic_alterations": "LacZ coding sequence was inserted at the start codon in exon 1",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line RF8 derived from 129S4/SvJae Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: PAR4 deficient mice have prolonged bleeding times and are protected in models of thrombosis Heterozygous: Same as wild-type Mammalian Phenotype Terms Allelic Composition: F2rl3 tm1.1Cgh /F2rl3 tm1.1Cgh (Genetic Background: involves: 129S4/SvJae * C57BL/6 ) homeostasis/metabolism increased bleeding time [ MP:0005606 ] [ PMID:12384423 ] ( J:80154 ) thrombosis [ MP:0005048 ] [ PMID:12384423 ] ( J:80154 )",
+    "mesh_terms": [
+      "Adenosine Triphosphate/metabolism",
+      "Animals",
+      "Blood Platelets/physiology",
+      "Calcium/metabolism",
+      "Disease Models, Animal",
+      "Female",
+      "Hemostasis",
+      "Male",
+      "Mice",
+      "Mutagenesis, Insertional",
+      "Platelet Activation",
+      "Platelet Glycoprotein GPIb-IX Complex/physiology",
+      "Receptors, Thrombin/deficiency",
+      "Receptors, Thrombin/genetics",
+      "Receptors, Thrombin/physiology",
+      "Signal Transduction",
+      "Thrombin/physiology",
+      "Thrombosis/etiology",
+      "Thrombosis/metabolism"
+    ],
+    "gqc_summary": "Congenic strain carrying the tm1.1Cgh allele of the F2rl3 gene on C57BL/6J background. The allele of interest present on chromosome 8 is on the donor background (129S4/SvJaeJ). C57BL/6J and C57BL/6NCrl were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.5% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2024. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Cardiovascular",
+      "Developmental Biology",
+      "Immunology and Inflammation",
+      "Models for Human Disease"
+    ],
+    "strain_origin": "",
+    "submitter": "Shaun Coughlin, M.D., Ph.D., University of California, San Francisco",
+    "primary_reference": "Sambrano GR, Weiss EJ, Zheng YW, Huang W, Coughlin SR. Role of thrombin signalling in platelets in haemostasis and thrombosis. Nature. 2001 Sep 6;413(6851):74-8. ( Medline PMID: 11544528 )",
+    "strain_development": "50%129SVJ/50%C57BL6/J were backcrossed 7 generations into C57BL/6",
+    "primary_pmids": [
+      "11544528"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "11544528",
+      "12384423"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:2182919"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:1298207"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/15231/15231_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:015231-UNC",
+      "strain_type": "UN",
+      "state": "CA,EM",
+      "accepted_date": "07/18/2006",
+      "mp_terms": [
+        {
+          "id": "MP:0005048",
+          "label": "abnormal thrombosis"
+        },
+        {
+          "id": "MP:0005606",
+          "label": "increased bleeding time"
+        }
+      ],
+      "pubmed_ids": [
+        "11544528"
+      ],
+      "research_areas": [
+        "Cardiovascular",
+        "Developmental Biology",
+        "Immunology and Inflammation",
+        "Models for Human Disease"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:2182919",
+          "symbol": "F2rl3<tm1.1Cgh>",
+          "name": "F2R like thrombin or trypsin receptor 3; targeted mutation 1.1, Shaun R Coughlin",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:1298207",
+          "symbol": "F2rl3",
+          "name": "F2R like thrombin or trypsin receptor 3",
+          "chromosome": "8"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "11544528",
+      "12384423"
+    ]
+  },
+  "29877": {
+    "mmrrc_id": 29877,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=29877",
+    "strain_name": "B6J.129S6-Klf4tm1Khk/Mmmh",
+    "stock_number": "029877-MU",
+    "rrid": "RRID:MMRRC_029877-MU",
+    "other_names": "B6.129S6- Klf4 tm1Khk /Mmmh Major Collection: BCBC-Beta Cell Biology Consortium",
+    "published": "06/20/2019",
+    "revised": "07/08/2025",
+    "genetic_alterations": "Targeting of loxP sites in introns 1 and 3 of Klf4",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. ES Cell Line TL1/TL-1 derived from 129S6/SvEvTac Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: none in the absence of Cre Heterozygous: none in the absence of Cre Mammalian Phenotype Terms Allelic Composition: Klf4 tm1Khk /Klf4 tm1Khk (Genetic Background: involves: 129S6/SvEvTac * C57BL/6 ) normal phenotype no abnormal phenotype detected [ MP:0002169 ] [ PMID:12015290 ]",
+    "mesh_terms": [
+      "Animals",
+      "CDX2 Transcription Factor",
+      "Cell Cycle Proteins/metabolism",
+      "Cell Differentiation",
+      "Cell Proliferation",
+      "Cyclin-Dependent Kinase Inhibitor p21",
+      "DNA-Binding Proteins/genetics",
+      "DNA-Binding Proteins/metabolism",
+      "Gastric Mucosa/pathology",
+      "Homeodomain Proteins/metabolism",
+      "Homeostasis",
+      "Kruppel-Like Transcription Factors",
+      "Mice",
+      "Mutation",
+      "Precancerous Conditions/genetics",
+      "Precancerous Conditions/metabolism",
+      "Precancerous Conditions/pathology",
+      "Stomach/pathology",
+      "Stomach Neoplasms/metabolism",
+      "Tissue Distribution",
+      "Transcription Factors/genetics",
+      "Transcription Factors/metabolism",
+      "Trefoil Factor-2",
+      "Base Sequence",
+      "Cell Death",
+      "Cell Differentiation/physiology",
+      "Cell Division",
+      "Colon",
+      "DNA-Binding Proteins/deficiency",
+      "Exons",
+      "Genotype",
+      "Goblet Cells/cytology",
+      "Goblet Cells/ultrastructure",
+      "Intestinal Mucosa/cytology",
+      "Mice, Knockout",
+      "Polymerase Chain Reaction",
+      "Restriction Mapping",
+      "Transcription Factors/deficiency",
+      "Zinc Fingers"
+    ],
+    "gqc_summary": "Congenic strain carrying the tm1Khk allele of the Klf4 gene on C57BL/6J background. The allele of interest present on chromosome 4 is on the donor background (129S6/SvEvTac). C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.3% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2024. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Cancer",
+      "Cell Biology",
+      "Developmental Biology"
+    ],
+    "strain_origin": "",
+    "submitter": "Klaus Kaestner, Ph.D., University of Pennsylvania",
+    "primary_reference": "Katz JP, Perreault N, Goldstein BG, Actman L, McNally SR, Silberg DG, Furth EE, Kaestner KH. Loss of Klf4 in mice causes altered proliferation and differentiation and precancerous changes in the adult stomach. Gastroenterology. 2005 Apr;128(4):935-45. ( Medline PMID: 15825076 ) Katz JP, Perreault N, Goldstein BG, Lee CS, Labosky PA, Yang VW, Kaestner KH. The zinc-finger transcription factor Klf4 is required for terminal differentiation of goblet cells in the colon. Development. 2002 Jun;129(11):2619-28. ( Medline PMID: 12015290 )",
+    "strain_development": "Strain maintained by backcross and interbreeding for production of homozygous mutants.",
+    "primary_pmids": [
+      "12015290",
+      "15825076"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "12015290",
+      "15825076"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:2183917"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:1342287"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/29877/29877_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:029877-MU",
+      "strain_type": "MSK",
+      "state": "CA,SP",
+      "accepted_date": "06/19/2007",
+      "mp_terms": [
+        {
+          "id": "MP:0000377",
+          "label": "abnormal hair follicle morphology"
+        },
+        {
+          "id": "MP:0000468",
+          "label": "abnormal esophageal epithelium morphology"
+        },
+        {
+          "id": "MP:0000471",
+          "label": "abnormal stomach epithelium morphology"
+        },
+        {
+          "id": "MP:0000488",
+          "label": "abnormal intestinal epithelium morphology"
+        },
+        {
+          "id": "MP:0000765",
+          "label": "abnormal tongue squamous epithelium morphology"
+        },
+        {
+          "id": "MP:0001212",
+          "label": "skin lesions"
+        },
+        {
+          "id": "MP:0001297",
+          "label": "microphthalmia"
+        },
+        {
+          "id": "MP:0001306",
+          "label": "small lens"
+        },
+        {
+          "id": "MP:0001320",
+          "label": "small pupils"
+        },
+        {
+          "id": "MP:0001792",
+          "label": "impaired wound healing"
+        },
+        {
+          "id": "MP:0002009",
+          "label": "preneoplasia"
+        },
+        {
+          "id": "MP:0002060",
+          "label": "abnormal skin morphology"
+        },
+        {
+          "id": "MP:0002092",
+          "label": "abnormal eye morphology"
+        },
+        {
+          "id": "MP:0002169",
+          "label": "no abnormal phenotype detected"
+        },
+        {
+          "id": "MP:0002655",
+          "label": "abnormal keratinocyte morphology"
+        },
+        {
+          "id": "MP:0002656",
+          "label": "abnormal keratinocyte differentiation"
+        },
+        {
+          "id": "MP:0002780",
+          "label": "decreased circulating testosterone level"
+        },
+        {
+          "id": "MP:0002782",
+          "label": "abnormal testes secretion"
+        },
+        {
+          "id": "MP:0002840",
+          "label": "abnormal lens fiber morphology"
+        },
+        {
+          "id": "MP:0003092",
+          "label": "decreased corneal stroma thickness"
+        },
+        {
+          "id": "MP:0003093",
+          "label": "abnormal cornea anterior stroma morphology"
+        },
+        {
+          "id": "MP:0003285",
+          "label": "gastric hypertrophy"
+        },
+        {
+          "id": "MP:0003449",
+          "label": "abnormal intestinal goblet cell morphology"
+        },
+        {
+          "id": "MP:0003892",
+          "label": "abnormal gastric gland morphology"
+        },
+        {
+          "id": "MP:0004109",
+          "label": "abnormal Sertoli cell development"
+        },
+        {
+          "id": "MP:0004137",
+          "label": "abnormal gastric surface mucous cell morphology"
+        },
+        {
+          "id": "MP:0004138",
+          "label": "abnormal mucous neck cell morphology"
+        },
+        {
+          "id": "MP:0004139",
+          "label": "abnormal gastric parietal cell morphology"
+        },
+        {
+          "id": "MP:0004140",
+          "label": "abnormal gastric chief cell morphology"
+        },
+        {
+          "id": "MP:0004481",
+          "label": "abnormal conjunctival epithelium morphology"
+        },
+        {
+          "id": "MP:0004499",
+          "label": "increased incidence of tumors by chemical induction"
+        },
+        {
+          "id": "MP:0005176",
+          "label": "eyelids fail to open"
+        },
+        {
+          "id": "MP:0005251",
+          "label": "blepharitis"
+        },
+        {
+          "id": "MP:0005300",
+          "label": "abnormal corneal stroma morphology"
+        },
+        {
+          "id": "MP:0005301",
+          "label": "abnormal corneal endothelium morphology"
+        },
+        {
+          "id": "MP:0006000",
+          "label": "abnormal corneal epithelium morphology"
+        },
+        {
+          "id": "MP:0006307",
+          "label": "abnormal seminiferous tubule size"
+        },
+        {
+          "id": "MP:0008521",
+          "label": "abnormal Bowman membrane"
+        },
+        {
+          "id": "MP:0009583",
+          "label": "increased keratinocyte proliferation"
+        },
+        {
+          "id": "MP:0009612",
+          "label": "thick epidermis suprabasal layer"
+        },
+        {
+          "id": "MP:0009742",
+          "label": "increased corneal stroma thickness"
+        },
+        {
+          "id": "MP:0010203",
+          "label": "focal ventral hair loss"
+        },
+        {
+          "id": "MP:0010792",
+          "label": "abnormal stomach mucosa morphology"
+        },
+        {
+          "id": "MP:0011697",
+          "label": "vacuolated lens"
+        },
+        {
+          "id": "MP:0011750",
+          "label": "abnormal seminiferous tubule epithelium morphology"
+        },
+        {
+          "id": "MP:0012101",
+          "label": "acoria"
+        },
+        {
+          "id": "MP:0012110",
+          "label": "increased hair follicle number"
+        },
+        {
+          "id": "MP:0012193",
+          "label": "increased keratinocyte migration"
+        },
+        {
+          "id": "MP:0013026",
+          "label": "decreased Ly6C low monocyte number"
+        },
+        {
+          "id": "MP:0013485",
+          "label": "increased Paneth cell number"
+        },
+        {
+          "id": "MP:0013527",
+          "label": "absent conjunctiva goblet cells"
+        },
+        {
+          "id": "MP:0013754",
+          "label": "abnormal ocular surface morphology"
+        },
+        {
+          "id": "MP:0013765",
+          "label": "iris hyperplasia"
+        },
+        {
+          "id": "MP:0014077",
+          "label": "ectopic Paneth cells"
+        },
+        {
+          "id": "MP:0030577",
+          "label": "increased keratinocyte adhesion"
+        }
+      ],
+      "pubmed_ids": [
+        "15825076",
+        "12015290"
+      ],
+      "research_areas": [
+        "Cancer",
+        "Cell Biology",
+        "Developmental Biology"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:2183917",
+          "symbol": "Klf4<tm1Khk>",
+          "name": "Kruppel-like transcription factor 4 (gut); targeted mutation 1, Klaus H Kaestner",
+          "mutation_type": "TM"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:1342287",
+          "symbol": "Klf4",
+          "name": "Kruppel-like transcription factor 4 (gut)",
+          "chromosome": "4"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "12015290",
+      "15825076"
+    ]
+  },
+  "43908": {
+    "mmrrc_id": 43908,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43908",
+    "strain_name": "B6.C3-Sst1C3HeB/FejKrmn/Mmnc",
+    "stock_number": "043908-UNC",
+    "rrid": "RRID:MMRRC_043908-UNC",
+    "other_names": "B6.C3H-sst1, B6J.C3- Sst1 C3HeB/Fej Krmn/Mmnc",
+    "published": "08/28/2019",
+    "revised": "02/26/2026",
+    "genetic_alterations": "The sst1 locus encompasses the HSR repeat encoding the repeat-containing Sp110 open reading frame (ORF). The full-length Sp110 ORF and corresponding protein Sp110/Lpr1 are completely lacking only in the C3HeB/FeJ substrain of C3H ( PMID:15815631 ). The sst1 locus has been transferred from C3HeB-FeJ to C57BL/6J using 12 backcrosses. The B6.C3H-sst1 mice do not express the Sp110/Ipr1 ORF and protein.",
+    "genotype_determination": "Genotyping Protocol(s) Center protocol and contact for technical support will be shipped with mice. Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: Mice develop necrotic lung lesions after infection with intracellular bacteria. Macrophages display dysregulated response to TNF characterized by escalating stress and type-I interferon pathway activation. Hetero/Hemizygous: Not characterized. The sst1 susceptibility allele is recessive",
+    "mesh_terms": [
+      "Animals",
+      "Chronic Disease",
+      "Disease Models, Animal",
+      "Genetic Predisposition to Disease",
+      "Granuloma",
+      "Humans",
+      "Immunohistochemistry",
+      "Inflammation/genetics",
+      "Inflammation/immunology",
+      "Macrophages/immunology",
+      "Mice",
+      "Mice, Congenic",
+      "Mice, Inbred C57BL",
+      "Recurrence",
+      "Reverse Transcriptase Polymerase Chain Reaction",
+      "Tuberculosis, Pulmonary/genetics",
+      "Tuberculosis, Pulmonary/immunology",
+      "Tuberculosis, Pulmonary/pathology",
+      "Antigens, Bacterial/biosynthesis",
+      "Antigens, Bacterial/genetics",
+      "Antigens, Bacterial/metabolism",
+      "Gene Expression Regulation, Bacterial/immunology",
+      "Gene Targeting/methods",
+      "Genome-Wide Association Study/methods",
+      "Mice, Inbred C3H",
+      "Mycobacterium tuberculosis/genetics",
+      "Mycobacterium tuberculosis/immunology",
+      "Reproducibility of Results",
+      "T-Lymphocyte Subsets/immunology",
+      "T-Lymphocyte Subsets/metabolism",
+      "T-Lymphocyte Subsets/microbiology",
+      "Tuberculosis Vaccines/genetics",
+      "Tuberculosis Vaccines/immunology",
+      "Tuberculosis Vaccines/therapeutic use",
+      "Tuberculosis, Pulmonary/microbiology",
+      "Antitubercular Agents/therapeutic use",
+      "Carcinoma, Squamous Cell/drug therapy",
+      "Carcinoma, Squamous Cell/etiology",
+      "Carcinoma, Squamous Cell/genetics",
+      "Cell Transformation, Neoplastic/genetics",
+      "Epidermal Growth Factor/genetics",
+      "Epiregulin",
+      "Female",
+      "Gene Expression",
+      "Genetic Predisposition to Disease/genetics",
+      "Host-Pathogen Interactions",
+      "Isoniazid/therapeutic use",
+      "Lung/metabolism",
+      "Lung/microbiology",
+      "Lung/pathology",
+      "Lung Neoplasms/drug therapy",
+      "Lung Neoplasms/etiology",
+      "Lung Neoplasms/genetics",
+      "Macrophages/metabolism",
+      "Macrophages/microbiology",
+      "Male",
+      "Mice, Inbred Strains",
+      "Mycobacterium tuberculosis/drug effects",
+      "Mycobacterium tuberculosis/physiology",
+      "Time Factors",
+      "Tuberculosis, Pulmonary/complications",
+      "Tuberculosis, Pulmonary/drug therapy",
+      "Caspase 3/genetics",
+      "Caspase 3/immunology",
+      "Chlamydophila Infections/genetics",
+      "Chlamydophila Infections/immunology",
+      "Chlamydophila Infections/pathology",
+      "Chlamydophila pneumoniae/genetics",
+      "Chlamydophila pneumoniae/immunology",
+      "Chlamydophila pneumoniae/ultrastructure",
+      "Genetic Loci/immunology",
+      "Immune Evasion/genetics",
+      "Immunity, Innate/physiology",
+      "Interferon-beta/genetics",
+      "Interferon-beta/immunology",
+      "Interleukin-10/genetics",
+      "Interleukin-10/immunology",
+      "Macrophages, Alveolar/immunology",
+      "Macrophages, Alveolar/ultrastructure",
+      "Pneumonia, Bacterial/genetics",
+      "Pneumonia, Bacterial/immunology",
+      "Pneumonia, Bacterial/pathology"
+    ],
+    "gqc_summary": "Congenic strain carrying the C3HeB/Fej allele of the Sst1 gene on mixed C57BL/6 background. The allele of interest present on chromosome 1 is on the donor background (C3HeB/FeJ). C57BL/6J and C57BL/6NJ were detected with diagnostic alleles. The genome of this strain is not fully replicable because at least 90.6% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Apoptosis",
+      "Cancer",
+      "Immunology and Inflammation",
+      "Models for Human Disease"
+    ],
+    "strain_origin": "",
+    "submitter": "Igor Kramnik, Ph.D., Boston University.",
+    "primary_reference": "Pichugin AV, Yan BS, Sloutsky A, Kobzik L, Kramnik I. Dominant role of thesst1 locus in pathogenesis of necrotizing lung granulomas during chronictuberculosis infection and reactivation in genetically resistant hosts. Am JPathol. 2009 Jun;174(6):2190-201. doi: 10.2353/ajpath.2009.081075. Epub 2009 May 14. (Medline PMID: 19443700) Commandeur S, van Meijgaarden KE, Prins C, Pichugin AV, Dijkman K, van denEeden SJ, Friggen AH, Franken KL, Dolganov G, Kramnik I, Schoolnik GK, Oftung F, Korsvold GE, Geluk A, Ottenhoff TH. An unbiased genome-wide Mycobacteriumtuberculosis gene expression approach to discover antigens targeted by human Tcells expressed during pulmonary infection. J Immunol. 2013 Feb15;190(4):1659-71. doi: 10.4049/jimmunol.1201593. Epub 2013 Jan 14. (Medline PMID: 23319735) Nalbandian A, Yan BS, Pichugin A, Bronson RT, Kramnik I. Lung carcinogenesisinduced by chronic tuberculosis infection: the experimental model and geneticcontrol. Oncogene. 2009 Apr 30;28(17):1928-38. doi: 10.1038/onc.2009.32. Epub2009 Mar 30. (Medline PMID: 19330024) He X, Berland R, Mekasha S, Christensen TG, Alroy J, Kramnik I, Ingalls RR.The sst1 resistance locus regulates evasion of type I interferon signaling byChlamydia pneumoniae as a disease tolerance mechanism. PLoS Pathog.2013;9(8):e1003569. doi: 10.1371/journal.ppat.1003569. Epub 2013 Aug 29. (Medline PMID: 24009502)",
+    "strain_development": "(C3HeB/FeJxC57BL/6J)F1 obtained from JAX were backcrossed on C57BL/6J using speed congenics protocol for the first 6 generations and for a total of 12 backcross generations and a homozygous mouse strain has been established and maintained in the Kramnik laboratory.",
+    "special_considerations": "Higher than average loss of litters, maintained on breeders chow and vitamin-enriched diet.",
+    "primary_pmids": [
+      "19330024",
+      "19443700",
+      "23319735",
+      "24009502"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "15815631",
+      "19330024",
+      "19443700",
+      "23319735",
+      "24009502"
+    ],
+    "mgi_alleles_on_page": [],
+    "mgi_markers_on_page": [
+      "MGI:1888685",
+      "MGI:1923364",
+      "MGI:2154340"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/43908/43908_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:043908-UNC",
+      "strain_type": "CON",
+      "state": "CA,SP,EM",
+      "accepted_date": "03/23/2018",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "19443700",
+        "23319735",
+        "19330024",
+        "24009502"
+      ],
+      "research_areas": [
+        "Apoptosis",
+        "Cancer",
+        "Immunology and Inflammation",
+        "Models for Human Disease"
+      ],
+      "alleles": [],
+      "genes": [
+        {
+          "id": "MGI:1923364",
+          "symbol": "Sp110",
+          "name": "Sp110 nuclear body protein",
+          "chromosome": "1"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "15815631",
+      "19330024",
+      "19443700",
+      "23319735",
+      "24009502"
+    ]
+  },
+  "69638": {
+    "mmrrc_id": 69638,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=69638",
+    "strain_name": "FVBN-Tg(APOL1)G0Mrpk/Mmucd",
+    "stock_number": "069638-UCD",
+    "rrid": "RRID:MMRRC_069638-UCD",
+    "other_names": "hAPOL1_G0_BAC tg, FVBN/J-Tg(APOL1)G0Mrpk/Mmucd",
+    "published": "03/27/2023",
+    "revised": "09/17/2026",
+    "genetic_alterations": "CRISPR-targeting of Tg(APOL1*I384M)G0Mrpk reverted the mutation at codon 384 to the G0 haplotype (E150, I228, and K255).",
+    "genotype_determination": "Genotyping Protocol ES Cell Line Not applicable Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "These transgenic mice express the G0 variant of human APOL1 .Unlike the G1 and G2 variants of APOL1 , the G0 variant is not associated with an increased risk of kidney failure",
+    "gqc_summary": "Strain carrying a transgene insertion of the APOL1 gene on mixed FVB/N background. FVB/NJ and FVB/NCrl were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 18.4% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2026. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Immunology and Inflammation",
+      "Internal/Organ",
+      "Models for Human Disease"
+    ],
+    "strain_origin": "",
+    "submitter": "Martin Pollak, M.D., Beth Israel Deaconess Medical Center.",
+    "primary_reference": "McCarthy GM, Blasio A, Donovan OG, Schaller LB, Bock-Hughes A, Magraner JM, Suh JH, Tattersfield CF, Stillman IE, Shah SS, Zsengeller ZK, Subramanian B, Friedman DJ, Pollak MR. Recessive, gain-of-function toxicity in an APOL1 BAC transgenic mouse model mirrors human APOL1 kidney disease. Dis Model Mech. 2021 Aug 1;14(8):dmm048952. doi: 10.1242/dmm.048952. Epub 2021 Aug 5. (Medline PMID: 34350953)",
+    "strain_development": "APOL1 transgenic mice were generated using a bacterial artificial chromosome (BAC) containing a human library clone (CTD2333M18) inside a pBeloBac11 vector (BACPAC Resource Center, Children’s Hospital Oakland Research Institute). The 100,104 bp clone contained the APOL1 gene as well as ∼25 kB of upstream (including exons 1-5 of the APOL2 gene) and ∼65 kB of downstream (including exons 4-41 of the MYH9 gene) sequence. The APOL1 genotype of this APOL1 BAC was determined to be G0. A second round of CRISPR was then used to change the M residue at position 384 to I, generating a congenic G0 mouse using FVB/NJ oocytes.",
+    "special_considerations": "N/A",
+    "primary_pmids": [
+      "34350953"
+    ],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "34350953"
+    ],
+    "mgi_alleles_on_page": [],
+    "mgi_markers_on_page": [],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/69638/69638_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:069638-UCD",
+      "strain_type": "UN",
+      "state": "LM",
+      "accepted_date": "04/19/2022",
+      "mp_terms": [],
+      "pubmed_ids": [
+        "34350953"
+      ],
+      "research_areas": [
+        "Immunology and Inflammation",
+        "Internal/Organ",
+        "Models for Human Disease"
+      ],
+      "alleles": [],
+      "genes": [
+        {
+          "id": "",
+          "symbol": "APOL1",
+          "name": "apolipoprotein L1",
+          "chromosome": "22"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "34350953"
+    ]
+  },
+  "43532": {
+    "mmrrc_id": 43532,
+    "sds_url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43532",
+    "strain_name": "B6.129S6-Ugcgtm4Rlp/Mmucd",
+    "stock_number": "043532-UCD",
+    "rrid": "RRID:MMRRC_043532-UCD",
+    "other_names": "floxed Ugcg, glucosylceramide synthase;Glct",
+    "published": "01/08/2019",
+    "revised": "01/08/2019",
+    "genetic_alterations": "A loxP site was inserted into intron 6 and loxP sites surrounding the neocassette were placed into the 3' UTR.",
+    "genotype_determination": "Genotyping Protocol ES Cell Line TC1/TC-1 derived from 129S6/SvEvTac Strain Description [Including phenotype, strain background, strain development and suggested control mice]",
+    "phenotype": "Homozygous: None Hetero/Hemizygous: None Cre-excised Phenotype: Undetermined Mammalian Phenotype Terms Allelic Composition: (Genetic Background: ) normal phenotype no abnormal phenotype detected [ ] [ PMID:16283624 ] ( J:103415 )",
+    "gqc_summary": "Incipient congenic strain carrying the tm4Rlp allele of the Ugcg gene on mixed C57BL/6 background. The allele of interest present on chromosome 4 is on the donor background (129S6/SvEvTac). The donor background (129S6/SvEvTac) is also present on chromosome 9. 129S6/SvEvTac, C57BL/6J, and C57BL/6NRj were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 1.4% of the genome is segregating for the donor background and at least 32.1% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2021. MMRRC Strain GQC Report",
+    "suggested_controls": "Littermates of all relevant genotypes.",
+    "research_applications": [
+      "Apoptosis",
+      "Cancer",
+      "Cardiovascular",
+      "Cell Biology",
+      "Dermatology",
+      "Developmental Biology",
+      "Diabetes",
+      "Hematology",
+      "Immunology and Inflammation",
+      "Internal Organ",
+      "Metabolism",
+      "Models for Human Disease",
+      "Neurobiology",
+      "Obesity",
+      "Reproduction",
+      "Research Tools",
+      "Sensorineural",
+      "Virology"
+    ],
+    "strain_origin": "",
+    "submitter": "Richard Proia, Ph.D., National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health.",
+    "strain_development": "A genomic clone containing the Ugcg locus was isolated from a 129-mouse library (Genome Systems, St. Louis,MO) using a mouse Ugcg cDNA probe. An 8.5-kb BglII fragment containing exons 6, 7, 8, 9, and the 3' untranslated region was used to construct the pUgcgloxPneo targeting vector using the ploxPneo plasmid as a cloning vehicle. A loxP site was inserted into intron 6 and loxP sites surrounding the neocassette were placed into the 3'untranslated region. The pUgcgloxPneo vector was linearized and electroporated into TC-1 ES cells to target the Ugcg allele. Clones resistant to ganciclovir and G418 were screened by Southern blot analysis with a probe corresponding to exon 5 of Ugcg. The targeting procedure gave about a 3% targeting frequency. One of the targeted clones was used to establish chimeric males,which were bred to C57BL/6 females to obtain germline transmission. The lab confirmed use of C57BL/6J for embryo generation. The MMRRC will continue to maintain the line using C57BL/6J at the repository (either as egg donors for IVF or to be used, if breeding).",
+    "primary_pmids": [],
+    "additional_pmids": [],
+    "all_page_pmids": [
+      "16283624"
+    ],
+    "mgi_alleles_on_page": [
+      "MGI:4442647"
+    ],
+    "mgi_markers_on_page": [
+      "MGI:1332243"
+    ],
+    "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/43532/43532_GQC_Report.pdf?access=public",
+    "equivalent_jax_stocks_detected": [],
+    "bulk": {
+      "stock_id": "MMRRC:043532-UCD",
+      "strain_type": "CON",
+      "state": "CA,SP,EM",
+      "accepted_date": "07/19/2017",
+      "mp_terms": [
+        {
+          "id": "MP:0000876",
+          "label": "Purkinje cell degeneration"
+        },
+        {
+          "id": "MP:0001406",
+          "label": "abnormal gait"
+        },
+        {
+          "id": "MP:0001513",
+          "label": "limb grasping"
+        },
+        {
+          "id": "MP:0002169",
+          "label": "no abnormal phenotype detected"
+        }
+      ],
+      "pubmed_ids": [],
+      "research_areas": [
+        "Apoptosis",
+        "Cancer",
+        "Cardiovascular",
+        "Cell Biology",
+        "Dermatology",
+        "Developmental Biology",
+        "Diabetes",
+        "Hematology",
+        "Immunology and Inflammation",
+        "Metabolism",
+        "Models for Human Disease",
+        "Neurobiology",
+        "Obesity",
+        "Reproduction",
+        "Research Tools",
+        "Sensorineural",
+        "Virology"
+      ],
+      "alleles": [
+        {
+          "id": "MGI:4442647",
+          "symbol": "Ugcg<tm4Rlp>",
+          "name": "UDP-glucose ceramide glucosyltransferase; targeted mutation 4, Richard L Proia",
+          "mutation_type": "OTH"
+        }
+      ],
+      "genes": [
+        {
+          "id": "MGI:1332243",
+          "symbol": "Ugcg",
+          "name": "UDP-glucose ceramide glucosyltransferase",
+          "chromosome": "4"
+        }
+      ]
+    },
+    "catalog_pmids": [
+      "16283624"
+    ]
+  }
+}

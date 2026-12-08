@@ -1,0 +1,142 @@
+{
+  "model": "ifnar1_ko",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"a129 mice\"[tiab:~0] OR \"a129 mouse\"[tiab:~0] OR \"ifnar1 tm1agt\"[tiab:~0] OR ifnar1tm1agt[tiab])",
+      "hits": 119
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"A129 mice\"[body] OR \"A129 mouse\"[body] OR \"Ifnar1 tm1Agt\"[body] OR \"Ifnar1tm1Agt\"[body])",
+      "hits": 807
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 32045,
+      "target": "MMRRC:032045-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_032045\" OR \"MMRRC_32045\" OR \"MMRRC 032045\" OR \"MMRRC 32045\" OR \"032045-JAX\" OR \"32045-JAX\" OR \"MMRRC stock 032045\" OR \"MMRRC stock 32045\" OR \"MMRRC strain 032045\" OR \"MMRRC strain 32045\")",
+      "hits": 99
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 32045,
+      "target": "MMRRC:032045-JAX",
+      "strictness": "loose",
+      "query": "(\"032045\" OR \"32045\") AND (MMRRC OR Jackson OR JAX) AND (\"A129 mice\" OR \"A129 mouse\" OR \"IFNAR-/-\" OR \"Ifnar1\" OR \"Ifnar1 KO\" OR \"Ifnar1 knockout\" OR \"Ifnar1-/-\" OR \"Ifnar1-deficient mice\")",
+      "hits": 122
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 32045,
+      "target": "JAX:010830",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:010830\" OR \"JAX:010830\" OR (\"010830\" AND (Jackson OR JAX)))",
+      "hits": 24
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 32045,
+      "target": "JAX:010830",
+      "strictness": "loose",
+      "query": "(\"010830\" OR \"10830\") AND (Jackson OR JAX) AND (\"A129 mice\" OR \"A129 mouse\" OR \"IFNAR-/-\" OR \"Ifnar1\" OR \"Ifnar1 KO\" OR \"Ifnar1 knockout\" OR \"Ifnar1-/-\" OR \"Ifnar1-deficient mice\")",
+      "hits": 22
+    }
+  ],
+  "channel_counts": {
+    "catalog": 15,
+    "stock_cited": 141,
+    "mgi_curated": 1260,
+    "name_title_abstract": 119,
+    "name_fulltext": 710
+  },
+  "names_searched": [
+    "A129 mice",
+    "A129 mouse",
+    "Ifnar1 tm1Agt",
+    "Ifnar1tm1Agt"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Ifnar1-/-",
+      "pmc_body_hits": 10622,
+      "pubmed_title_abstract_hits": 1392
+    },
+    {
+      "alias": "IFNAR-/-",
+      "pmc_body_hits": 10133,
+      "pubmed_title_abstract_hits": 1251
+    },
+    {
+      "alias": "Ifnar1 knockout",
+      "pmc_body_hits": 356,
+      "pubmed_title_abstract_hits": 57
+    },
+    {
+      "alias": "Ifnar1-deficient mice",
+      "pmc_body_hits": 282,
+      "pubmed_title_abstract_hits": 48
+    },
+    {
+      "alias": "Ifnar1 KO",
+      "pmc_body_hits": 337,
+      "pubmed_title_abstract_hits": 16
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:1930950",
+      "references": 1260
+    }
+  ],
+  "catalog_pmids": [
+    "8009221",
+    "9687534",
+    "10209048",
+    "10400797",
+    "11390995",
+    "11961557",
+    "12370359",
+    "12960379",
+    "16123129",
+    "16148148",
+    "17051153",
+    "17190817",
+    "17389237",
+    "17426143",
+    "24014876"
+  ],
+  "stock_verification": {
+    "32045": {
+      "candidates": 154,
+      "verified": 131,
+      "rejected": 8,
+      "strict_unverifiable": 10,
+      "loose_unverifiable": 5
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 15,
+    "stock_cited": 141,
+    "mgi_curated": 1129,
+    "name_title_abstract": 110,
+    "name_fulltext": 461
+  },
+  "papers_total": 1856,
+  "name_in_pmc_body": 807
+}

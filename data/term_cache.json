@@ -1,0 +1,174 @@
+{
+  "CL:0000186": {
+    "label": "myofibroblast cell",
+    "obsolete": false
+  },
+  "CL:0000192": {
+    "label": "smooth muscle cell",
+    "obsolete": false
+  },
+  "CL:0000632": {
+    "label": "hepatic stellate cell",
+    "obsolete": false
+  },
+  "CL:0002410": {
+    "label": "pancreatic stellate cell",
+    "obsolete": false
+  },
+  "CL:0020137": {
+    "label": "brainstem serotonergic neuron",
+    "obsolete": false
+  },
+  "CL:4023017": {
+    "label": "sst GABAergic interneuron",
+    "obsolete": false
+  },
+  "CL:4023041": {
+    "label": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+    "obsolete": false
+  },
+  "MGI:103022": {
+    "label": "Reln",
+    "obsolete": false
+  },
+  "MGI:1202717": {
+    "label": "Psen1",
+    "obsolete": false
+  },
+  "MGI:1891259": {
+    "label": "Lrat",
+    "obsolete": false
+  },
+  "MGI:1930937": {
+    "label": "Psen1<tm1Mpm>",
+    "obsolete": false
+  },
+  "MGI:2672831": {
+    "label": "Tg(APPSwe,tauP301L)1Lfa",
+    "obsolete": false
+  },
+  "MGI:3693208": {
+    "label": "Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas",
+    "obsolete": false
+  },
+  "MGI:5510417": {
+    "label": "Scn1a<tm1Kea>",
+    "obsolete": false
+  },
+  "MGI:98246": {
+    "label": "Scn1a",
+    "obsolete": false
+  },
+  "MGI:98247": {
+    "label": "Scn1b",
+    "obsolete": false
+  },
+  "MGI:98248": {
+    "label": "Scn2a",
+    "obsolete": false
+  },
+  "MGI:98250": {
+    "label": "Scn4a",
+    "obsolete": false
+  },
+  "MGI:98747": {
+    "label": "Thy1",
+    "obsolete": false
+  },
+  "MONDO:0004975": {
+    "label": "Alzheimer disease",
+    "obsolete": false
+  },
+  "MONDO:0005155": {
+    "label": "cirrhosis of liver",
+    "obsolete": false
+  },
+  "MONDO:0015140": {
+    "label": "early-onset autosomal dominant Alzheimer disease",
+    "obsolete": false
+  },
+  "MONDO:0100135": {
+    "label": "Dravet syndrome",
+    "obsolete": false
+  },
+  "MP:0000136": {
+    "label": "abnormal microglial cell morphology",
+    "obsolete": false
+  },
+  "MP:0001363": {
+    "label": "increased anxiety-related response",
+    "obsolete": false
+  },
+  "MP:0001364": {
+    "label": "decreased anxiety-related response",
+    "obsolete": false
+  },
+  "MP:0001402": {
+    "label": "decreased locomotor activity",
+    "obsolete": false
+  },
+  "MP:0001406": {
+    "label": "abnormal gait",
+    "obsolete": false
+  },
+  "MP:0001513": {
+    "label": "limb grasping",
+    "obsolete": false
+  },
+  "MP:0001745": {
+    "label": "increased circulating corticosterone level",
+    "obsolete": false
+  },
+  "MP:0002064": {
+    "label": "seizures",
+    "obsolete": false
+  },
+  "MP:0002083": {
+    "label": "premature death",
+    "obsolete": false
+  },
+  "MP:0002169": {
+    "label": "no abnormal phenotype detected",
+    "obsolete": false
+  },
+  "MP:0002229": {
+    "label": "neurodegeneration",
+    "obsolete": false
+  },
+  "MP:0003214": {
+    "label": "neurofibrillary tangles",
+    "obsolete": false
+  },
+  "MP:0003329": {
+    "label": "amyloid beta deposits",
+    "obsolete": false
+  },
+  "MP:0004250": {
+    "label": "tau protein deposits",
+    "obsolete": false
+  },
+  "MP:0008428": {
+    "label": "abnormal spatial working memory",
+    "obsolete": false
+  },
+  "MP:0009974": {
+    "label": "decreased cerebral cortex pyramidal cell number",
+    "obsolete": false
+  },
+  "MP:0014248": {
+    "label": "thin retina nerve fiber layer",
+    "obsolete": false
+  },
+  "MP:0020844": {
+    "label": "abnormal pulmonary respiratory rate response",
+    "obsolete": false
+  },
+  "UBERON:0001264": {
+    "label": "pancreas",
+    "obsolete": false
+  },
+  "UBERON:0002107": {
+    "label": "liver",
+    "obsolete": false
+  }
+}

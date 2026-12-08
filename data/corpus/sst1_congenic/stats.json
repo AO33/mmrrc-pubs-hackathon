@@ -1,0 +1,678 @@
+{
+  "model": "sst1_congenic",
+  "label": "Sst1 congenic (B6.Sst1-S)",
+  "harvested": "2026-12-08",
+  "papers_total": 88,
+  "tier_counts": {
+    "catalog": 5,
+    "stock_cited": 9,
+    "mgi_curated": 0,
+    "name_title_abstract": 18,
+    "name_fulltext": 56
+  },
+  "channel_counts": {
+    "catalog": 5,
+    "stock_cited": 9,
+    "mgi_curated": 0,
+    "name_title_abstract": 23,
+    "name_fulltext": 61
+  },
+  "first_year": 2000,
+  "last_year": 2026,
+  "peak_year": 2025,
+  "by_year": {
+    "2000": {
+      "name_title_abstract": 1
+    },
+    "2004": {
+      "name_title_abstract": 1
+    },
+    "2005": {
+      "catalog": 1
+    },
+    "2006": {
+      "name_title_abstract": 1
+    },
+    "2007": {
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2008": {
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2009": {
+      "catalog": 2,
+      "name_fulltext": 5
+    },
+    "2010": {
+      "name_fulltext": 2
+    },
+    "2013": {
+      "catalog": 2,
+      "name_fulltext": 2
+    },
+    "2014": {
+      "name_title_abstract": 1,
+      "name_fulltext": 2
+    },
+    "2015": {
+      "name_fulltext": 1
+    },
+    "2016": {
+      "name_fulltext": 2
+    },
+    "2017": {
+      "name_fulltext": 3
+    },
+    "2018": {
+      "name_fulltext": 2
+    },
+    "2019": {
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2020": {
+      "name_fulltext": 4
+    },
+    "2021": {
+      "stock_cited": 1,
+      "name_title_abstract": 1,
+      "name_fulltext": 4
+    },
+    "2022": {
+      "stock_cited": 1,
+      "name_title_abstract": 1,
+      "name_fulltext": 4
+    },
+    "2023": {
+      "stock_cited": 2,
+      "name_fulltext": 5
+    },
+    "2024": {
+      "stock_cited": 1,
+      "name_title_abstract": 1,
+      "name_fulltext": 6
+    },
+    "2025": {
+      "stock_cited": 3,
+      "name_title_abstract": 5,
+      "name_fulltext": 9
+    },
+    "2026": {
+      "stock_cited": 1,
+      "name_title_abstract": 3,
+      "name_fulltext": 2
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 56
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 18
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 5
+    },
+    {
+      "channels": [
+        "catalog",
+        "name_title_abstract"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "catalog"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_title_abstract"
+      ],
+      "papers": 2
+    }
+  ],
+  "stock": {
+    "43908": {
+      "label": "Sst1 congenic",
+      "rrid": "RRID:MMRRC_043908-UNC",
+      "orders_3y": 8,
+      "papers": 9,
+      "by_kind": {
+        "repository_id": 8,
+        "rrid": 1
+      },
+      "by_year": {
+        "2021": 1,
+        "2022": 1,
+        "2023": 2,
+        "2024": 1,
+        "2025": 3,
+        "2026": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 80,
+    "citing_a_stock": 7,
+    "by_year": {
+      "2000": {
+        "named": 1,
+        "cited": 0
+      },
+      "2005": {
+        "named": 1,
+        "cited": 0
+      },
+      "2006": {
+        "named": 1,
+        "cited": 0
+      },
+      "2007": {
+        "named": 1,
+        "cited": 0
+      },
+      "2008": {
+        "named": 1,
+        "cited": 0
+      },
+      "2009": {
+        "named": 6,
+        "cited": 0
+      },
+      "2010": {
+        "named": 2,
+        "cited": 0
+      },
+      "2013": {
+        "named": 3,
+        "cited": 0
+      },
+      "2014": {
+        "named": 2,
+        "cited": 0
+      },
+      "2015": {
+        "named": 1,
+        "cited": 0
+      },
+      "2016": {
+        "named": 2,
+        "cited": 0
+      },
+      "2017": {
+        "named": 3,
+        "cited": 0
+      },
+      "2018": {
+        "named": 2,
+        "cited": 0
+      },
+      "2019": {
+        "named": 2,
+        "cited": 0
+      },
+      "2020": {
+        "named": 4,
+        "cited": 0
+      },
+      "2021": {
+        "named": 5,
+        "cited": 0
+      },
+      "2022": {
+        "named": 5,
+        "cited": 0
+      },
+      "2023": {
+        "named": 7,
+        "cited": 2
+      },
+      "2024": {
+        "named": 8,
+        "cited": 1
+      },
+      "2025": {
+        "named": 17,
+        "cited": 3
+      },
+      "2026": {
+        "named": 6,
+        "cited": 1
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 42,
+    "recent_cited": 6
+  },
+  "stock_verification": {
+    "43908": {
+      "candidates": 9,
+      "verified": 9,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Sst1 locus",
+      "pmc_body_hits": 107,
+      "pubmed_title_abstract_hits": 20
+    },
+    {
+      "alias": "C3HeB/FeJ",
+      "pmc_body_hits": 1868,
+      "pubmed_title_abstract_hits": 545
+    }
+  ],
+  "names_searched": [
+    "B6-sst1S",
+    "B6.C3H-sst1",
+    "B6.Sst1S",
+    "B6J.C3-Sst1",
+    "sst1-susceptible",
+    "sst1S"
+  ],
+  "mgi": [],
+  "central_papers": 25,
+  "reviews": 2,
+  "preprints": 6,
+  "in_pmc": 82,
+  "mesh_top": [
+    {
+      "term": "Mycobacterium tuberculosis",
+      "papers": 12,
+      "share": 0.48,
+      "share_recent": 0.7,
+      "share_earlier": 0.25
+    },
+    {
+      "term": "Tuberculosis",
+      "papers": 11,
+      "share": 0.44,
+      "share_recent": 0.3,
+      "share_earlier": 0.4167
+    },
+    {
+      "term": "Tuberculosis, Pulmonary",
+      "papers": 10,
+      "share": 0.4,
+      "share_recent": 0.6,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Immunity, Innate",
+      "papers": 4,
+      "share": 0.16,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Genetic Predisposition to Disease",
+      "papers": 4,
+      "share": 0.16,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Lung",
+      "papers": 4,
+      "share": 0.16,
+      "share_recent": 0.3,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Macrophages",
+      "papers": 3,
+      "share": 0.12,
+      "share_recent": 0.2,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Receptors, Somatostatin",
+      "papers": 3,
+      "share": 0.12,
+      "share_recent": 0.0,
+      "share_earlier": 0.25
+    },
+    {
+      "term": "Trans-Activators",
+      "papers": 2,
+      "share": 0.08,
+      "share_recent": 0.0,
+      "share_earlier": 0.1667
+    },
+    {
+      "term": "Interferon Type I",
+      "papers": 2,
+      "share": 0.08,
+      "share_recent": 0.1,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Lung Neoplasms",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Carcinoma, Squamous Cell",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "T-Lymphocyte Subsets",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Antigens, Bacterial",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Genome-Wide Association Study",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Gene Expression Regulation, Bacterial",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Chlamydophila pneumoniae",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Pneumonia, Bacterial",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Macrophages, Alveolar",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Genetic Loci",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Chlamydophila Infections",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Mycobacterium Infections, Nontuberculous",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.1,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Mycobacterium abscessus",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.1,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Lipid Peroxidation",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.1,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Macrophage Activation",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.1,
+      "share_earlier": 0.0
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "bioRxiv",
+      "papers": 6
+    },
+    {
+      "journal": "STAR Protoc",
+      "papers": 3
+    },
+    {
+      "journal": "J Immunol",
+      "papers": 2
+    },
+    {
+      "journal": "PLoS Pathog",
+      "papers": 2
+    },
+    {
+      "journal": "Proc Natl Acad Sci U S A",
+      "papers": 2
+    },
+    {
+      "journal": "Nat Microbiol",
+      "papers": 2
+    },
+    {
+      "journal": "Nature",
+      "papers": 1
+    },
+    {
+      "journal": "Am J Pathol",
+      "papers": 1
+    },
+    {
+      "journal": "Oncogene",
+      "papers": 1
+    },
+    {
+      "journal": "Tuberculosis (Edinb)",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "15815631",
+      "title": "Ipr1 gene mediates innate immunity to tuberculosis.",
+      "authors": "Pan H et al.",
+      "journal": "Nature",
+      "year": "2005",
+      "cited_in_pmc": 274,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "10890913",
+      "title": "Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis.",
+      "authors": "Kramnik I et al.",
+      "journal": "Proc Natl Acad Sci U S A",
+      "year": "2000",
+      "cited_in_pmc": 180,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "31611644",
+      "title": "Type I interferon-driven susceptibility to Mycobacterium tuberculosis is mediated by IL-1Ra.",
+      "authors": "Ji DX et al.",
+      "journal": "Nat Microbiol",
+      "year": "2019",
+      "cited_in_pmc": 126,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "19443700",
+      "title": "Dominant role of the sst1 locus in pathogenesis of necrotizing lung granulomas during chronic tuberculosis infection and reactivation in genetically resistant hosts.",
+      "authors": "Pichugin AV et al.",
+      "journal": "Am J Pathol",
+      "year": "2009",
+      "cited_in_pmc": 89,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "19330024",
+      "title": "Lung carcinogenesis induced by chronic tuberculosis infection: the experimental model and genetic control.",
+      "authors": "Nalbandian A et al.",
+      "journal": "Oncogene",
+      "year": "2009",
+      "cited_in_pmc": 74,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "38066332",
+      "title": "BACH1 promotes tissue necrosis and Mycobacterium tuberculosis susceptibility.",
+      "authors": "Amaral EP et al.",
+      "journal": "Nat Microbiol",
+      "year": "2024",
+      "cited_in_pmc": 53,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "16803959",
+      "title": "Variants in the SP110 gene are associated with genetic susceptibility to tuberculosis in West Africa.",
+      "authors": "Tosh K et al.",
+      "journal": "Proc Natl Acad Sci U S A",
+      "year": "2006",
+      "cited_in_pmc": 51,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "23319735",
+      "title": "An unbiased genome-wide Mycobacterium tuberculosis gene expression approach to discover antigens targeted by human T cells expressed during pulmonary infection.",
+      "authors": "Commandeur S et al.",
+      "journal": "J Immunol",
+      "year": "2013",
+      "cited_in_pmc": 49,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "18727490",
+      "title": "Genetic dissection of host resistance to Mycobacterium tuberculosis: the sst1 locus and the Ipr1 gene.",
+      "authors": "Kramnik I",
+      "journal": "Curr Top Microbiol Immunol",
+      "year": "2008",
+      "cited_in_pmc": 42,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "33301427",
+      "title": "The integrated stress response mediates necrosis in murine Mycobacterium tuberculosis granulomas.",
+      "authors": "Bhattacharya B et al.",
+      "journal": "J Clin Invest",
+      "year": "2021",
+      "cited_in_pmc": 36,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "17982083",
+      "title": "Progression of pulmonary tuberculosis and efficiency of bacillus Calmette-Guérin vaccination are genetically controlled via a common sst1-mediated mechanism of innate immunity.",
+      "authors": "Yan BS et al.",
+      "journal": "J Immunol",
+      "year": "2007",
+      "cited_in_pmc": 35,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "24009502",
+      "title": "The sst1 resistance locus regulates evasion of type I interferon signaling by Chlamydia pneumoniae as a disease tolerance mechanism.",
+      "authors": "He X et al.",
+      "journal": "PLoS Pathog",
+      "year": "2013",
+      "cited_in_pmc": 22,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "38729070",
+      "title": "Preclinical murine models for the testing of antimicrobials against Mycobacterium abscessus pulmonary infections: Current practices and recommendations.",
+      "authors": "Dartois V et al.",
+      "journal": "Tuberculosis (Edinb)",
+      "year": "2024",
+      "cited_in_pmc": 19,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "34381970",
+      "title": "Channeling macrophage polarization by rocaglates increases macrophage resistance to Mycobacterium tuberculosis.",
+      "authors": "Chatterjee S et al.",
+      "journal": "iScience",
+      "year": "2021",
+      "cited_in_pmc": 17,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "41037321",
+      "title": "Lipid peroxidation and type I interferon coupling fuels pathogenic macrophage activation causing tuberculosis susceptibility.",
+      "authors": "Yabaji SM et al.",
+      "journal": "Elife",
+      "year": "2025",
+      "cited_in_pmc": 10,
+      "tier": "stock_cited"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "15815631",
+      "19330024",
+      "19443700",
+      "23319735",
+      "24009502"
+    ],
+    "mp_terms": {
+      "43908": 0
+    },
+    "research_applications": [
+      "Apoptosis",
+      "Cancer",
+      "Immunology and Inflammation",
+      "Models for Human Disease"
+    ]
+  }
+}

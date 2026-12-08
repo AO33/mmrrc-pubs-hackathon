@@ -1,0 +1,653 @@
+{
+  "model": "klf4_flox",
+  "label": "Klf4 flox (tm1Khk)",
+  "harvested": "2026-12-08",
+  "papers_total": 129,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 17,
+    "mgi_curated": 108,
+    "name_title_abstract": 0,
+    "name_fulltext": 2
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 17,
+    "mgi_curated": 124,
+    "name_title_abstract": 0,
+    "name_fulltext": 12
+  },
+  "first_year": 2002,
+  "last_year": 2027,
+  "peak_year": 2017,
+  "by_year": {
+    "2002": {
+      "catalog": 1
+    },
+    "2005": {
+      "catalog": 1
+    },
+    "2007": {
+      "mgi_curated": 2
+    },
+    "2008": {
+      "mgi_curated": 4
+    },
+    "2009": {
+      "mgi_curated": 4
+    },
+    "2010": {
+      "mgi_curated": 3
+    },
+    "2011": {
+      "mgi_curated": 8
+    },
+    "2012": {
+      "mgi_curated": 8
+    },
+    "2013": {
+      "mgi_curated": 3
+    },
+    "2014": {
+      "stock_cited": 1,
+      "mgi_curated": 7
+    },
+    "2015": {
+      "stock_cited": 1,
+      "mgi_curated": 9
+    },
+    "2016": {
+      "stock_cited": 1,
+      "mgi_curated": 11
+    },
+    "2017": {
+      "mgi_curated": 15
+    },
+    "2018": {
+      "stock_cited": 2,
+      "mgi_curated": 3
+    },
+    "2019": {
+      "mgi_curated": 8
+    },
+    "2020": {
+      "mgi_curated": 8,
+      "name_fulltext": 1
+    },
+    "2021": {
+      "stock_cited": 1,
+      "mgi_curated": 4
+    },
+    "2022": {
+      "mgi_curated": 6
+    },
+    "2023": {
+      "stock_cited": 5,
+      "mgi_curated": 2
+    },
+    "2024": {
+      "stock_cited": 2,
+      "name_fulltext": 1
+    },
+    "2025": {
+      "stock_cited": 1,
+      "mgi_curated": 2
+    },
+    "2026": {
+      "stock_cited": 2,
+      "mgi_curated": 1
+    },
+    "2027": {
+      "stock_cited": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 101
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 12
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 7
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "29877": {
+      "label": "Klf4 flox",
+      "rrid": "RRID:MMRRC_029877-MU",
+      "orders_3y": 8,
+      "papers": 17,
+      "by_kind": {
+        "repository_id": 8,
+        "vendor_number": 6,
+        "rrid": 2,
+        "unverified_strict": 1
+      },
+      "by_year": {
+        "2014": 1,
+        "2015": 1,
+        "2016": 1,
+        "2018": 2,
+        "2021": 1,
+        "2023": 5,
+        "2024": 2,
+        "2025": 1,
+        "2026": 2,
+        "2027": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 12,
+    "citing_a_stock": 3,
+    "by_year": {
+      "2017": {
+        "named": 1,
+        "cited": 0
+      },
+      "2019": {
+        "named": 1,
+        "cited": 0
+      },
+      "2020": {
+        "named": 2,
+        "cited": 0
+      },
+      "2021": {
+        "named": 1,
+        "cited": 0
+      },
+      "2022": {
+        "named": 1,
+        "cited": 0
+      },
+      "2023": {
+        "named": 3,
+        "cited": 2
+      },
+      "2024": {
+        "named": 1,
+        "cited": 0
+      },
+      "2025": {
+        "named": 1,
+        "cited": 0
+      },
+      "2027": {
+        "named": 1,
+        "cited": 1
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 7,
+    "recent_cited": 2
+  },
+  "stock_verification": {
+    "29877": {
+      "candidates": 17,
+      "verified": 16,
+      "rejected": 0,
+      "strict_unverifiable": 1,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Klf4 fl/fl",
+      "pmc_body_hits": 15,
+      "pubmed_title_abstract_hits": 12
+    },
+    {
+      "alias": "Klf4flox",
+      "pmc_body_hits": 25,
+      "pubmed_title_abstract_hits": 2
+    },
+    {
+      "alias": "Klf4 floxed",
+      "pmc_body_hits": 33,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Klf4 f/f",
+      "pmc_body_hits": 3,
+      "pubmed_title_abstract_hits": 4
+    },
+    {
+      "alias": "Klf4loxP",
+      "pmc_body_hits": 39,
+      "pubmed_title_abstract_hits": 5
+    }
+  ],
+  "names_searched": [
+    "Klf4 tm1Khk",
+    "Klf4tm1Khk"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:2183917",
+      "references": 124
+    }
+  ],
+  "central_papers": 122,
+  "reviews": 0,
+  "preprints": 1,
+  "in_pmc": 118,
+  "mesh_top": [
+    {
+      "term": "Kruppel-Like Transcription Factors",
+      "papers": 84,
+      "share": 0.6885,
+      "share_recent": 0.15,
+      "share_earlier": 0.8061
+    },
+    {
+      "term": "Cell Differentiation",
+      "papers": 11,
+      "share": 0.0902,
+      "share_recent": 0.05,
+      "share_earlier": 0.0918
+    },
+    {
+      "term": "Gene Expression Regulation",
+      "papers": 10,
+      "share": 0.082,
+      "share_recent": 0.15,
+      "share_earlier": 0.0714
+    },
+    {
+      "term": "Intestinal Mucosa",
+      "papers": 7,
+      "share": 0.0574,
+      "share_recent": 0.0,
+      "share_earlier": 0.0714
+    },
+    {
+      "term": "Gene Expression Regulation, Developmental",
+      "papers": 6,
+      "share": 0.0492,
+      "share_recent": 0.05,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Myocytes, Smooth Muscle",
+      "papers": 6,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.0612
+    },
+    {
+      "term": "Stem Cells",
+      "papers": 6,
+      "share": 0.0492,
+      "share_recent": 0.05,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Epithelial Cells",
+      "papers": 6,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Transcription Factors",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Dendritic Cells",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.05,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Macrophages",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.05,
+      "share_earlier": 0.0408
+    },
+    {
+      "term": "Kruppel-Like Factor 4",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.25,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Cell Proliferation",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Cornea",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Epithelium, Corneal",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
+      "term": "Gene Deletion",
+      "papers": 4,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0408
+    },
+    {
+      "term": "Atherosclerosis",
+      "papers": 4,
+      "share": 0.0328,
+      "share_recent": 0.05,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Endothelial Cells",
+      "papers": 4,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0408
+    },
+    {
+      "term": "Conjunctiva",
+      "papers": 4,
+      "share": 0.0328,
+      "share_recent": 0.05,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Neoplastic Stem Cells",
+      "papers": 4,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0408
+    },
+    {
+      "term": "DNA-Binding Proteins",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.0,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Precancerous Conditions",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.0,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Mutation",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.0,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "B-Lymphocytes",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.0,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Kidney",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.05,
+      "share_earlier": 0.0204
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Invest Ophthalmol Vis Sci",
+      "papers": 10
+    },
+    {
+      "journal": "J Clin Invest",
+      "papers": 7
+    },
+    {
+      "journal": "Gastroenterology",
+      "papers": 4
+    },
+    {
+      "journal": "PLoS One",
+      "papers": 4
+    },
+    {
+      "journal": "JCI Insight",
+      "papers": 4
+    },
+    {
+      "journal": "Circ Res",
+      "papers": 4
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 4
+    },
+    {
+      "journal": "Development",
+      "papers": 3
+    },
+    {
+      "journal": "Sci Immunol",
+      "papers": 3
+    },
+    {
+      "journal": "Arterioscler Thromb Vasc Biol",
+      "papers": 3
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "25985364",
+      "title": "KLF4-dependent phenotypic modulation of smooth muscle cells has a key role in atherosclerotic plaque pathogenesis.",
+      "authors": "Shankman LS et al.",
+      "journal": "Nat Med",
+      "year": "2015",
+      "cited_in_pmc": 790,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21670502",
+      "title": "Krüppel-like factor 4 regulates macrophage polarization.",
+      "authors": "Liao X et al.",
+      "journal": "J Clin Invest",
+      "year": "2011",
+      "cited_in_pmc": 497,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19815778",
+      "title": "KLF family members regulate intrinsic axon regeneration ability.",
+      "authors": "Moore DL et al.",
+      "journal": "Science",
+      "year": "2009",
+      "cited_in_pmc": 444,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "12015290",
+      "title": "The zinc-finger transcription factor Klf4 is required for terminal differentiation of goblet cells in the colon.",
+      "authors": "Katz JP et al.",
+      "journal": "Development",
+      "year": "2002",
+      "cited_in_pmc": 343,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "32674599",
+      "title": "Stem Cell Pluripotency Genes Klf4 and Oct4 Regulate Complex SMC Phenotypic Changes Critical in Late-Stage Atherosclerotic Lesion Pathogenesis.",
+      "authors": "Alencar GF et al.",
+      "journal": "Circulation",
+      "year": "2020",
+      "cited_in_pmc": 290,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25992862",
+      "title": "Klf4 expression in conventional dendritic cells is required for T helper 2 cell responses.",
+      "authors": "Tussiwand R et al.",
+      "journal": "Immunity",
+      "year": "2015",
+      "cited_in_pmc": 277,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "21238454",
+      "title": "Dll1- and dll4-mediated notch signaling are required for homeostasis of intestinal stem cells.",
+      "authors": "Pellegrinet L et al.",
+      "journal": "Gastroenterology",
+      "year": "2011",
+      "cited_in_pmc": 246,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27027284",
+      "title": "Cerebral cavernous malformations arise from endothelial gain of MEKK3-KLF2/4 signalling.",
+      "authors": "Zhou Z et al.",
+      "journal": "Nature",
+      "year": "2016",
+      "cited_in_pmc": 211,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "31638600",
+      "title": "Hedgehog signaling promotes tumor-associated macrophage polarization to suppress intratumoral CD8+ T cell recruitment.",
+      "authors": "Petty AJ et al.",
+      "journal": "J Clin Invest",
+      "year": "2019",
+      "cited_in_pmc": 194,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28920957",
+      "title": "KLF4-dependent perivascular cell plasticity mediates pre-metastatic niche formation and metastasis.",
+      "authors": "Murgai M et al.",
+      "journal": "Nat Med",
+      "year": "2017",
+      "cited_in_pmc": 170,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28239661",
+      "title": "KLF2 and KLF4 control endothelial identity and vascular integrity.",
+      "authors": "Sangwung P et al.",
+      "journal": "JCI Insight",
+      "year": "2017",
+      "cited_in_pmc": 166,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32243809",
+      "title": "Smooth Muscle Cell Reprogramming in Aortic Aneurysms.",
+      "authors": "Chen PY et al.",
+      "journal": "Cell Stem Cell",
+      "year": "2020",
+      "cited_in_pmc": 146,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "15825076",
+      "title": "Loss of Klf4 in mice causes altered proliferation and differentiation and precancerous changes in the adult stomach.",
+      "authors": "Katz JP et al.",
+      "journal": "Gastroenterology",
+      "year": "2005",
+      "cited_in_pmc": 139,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "18483411",
+      "title": "Conditional deletion of Krüppel-like factor 4 delays downregulation of smooth muscle cell differentiation markers but accelerates neointimal formation following vascular injury.",
+      "authors": "Yoshida T et al.",
+      "journal": "Circ Res",
+      "year": "2008",
+      "cited_in_pmc": 139,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23160196",
+      "title": "Endothelial Kruppel-like factor 4 protects against atherothrombosis in mice.",
+      "authors": "Zhou G et al.",
+      "journal": "J Clin Invest",
+      "year": "2012",
+      "cited_in_pmc": 137,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "12015290",
+      "15825076"
+    ],
+    "mp_terms": {
+      "29877": 55
+    },
+    "research_applications": [
+      "Cancer",
+      "Cell Biology",
+      "Developmental Biology"
+    ]
+  }
+}

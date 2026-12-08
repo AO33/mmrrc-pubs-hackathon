@@ -1,0 +1,94 @@
+{
+  "model": "foxp3_dtr",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"dereg mice\"[tiab:~0] OR \"dereg mouse\"[tiab:~0] OR \"foxp3 dtr egfp\"[tiab:~0])",
+      "hits": 87
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"DEREG mice\"[body] OR \"DEREG mouse\"[body] OR \"Foxp3-DTR/EGFP\"[body])",
+      "hits": 486
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 32050,
+      "target": "MMRRC:032050-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_032050\" OR \"MMRRC_32050\" OR \"MMRRC 032050\" OR \"MMRRC 32050\" OR \"032050-JAX\" OR \"32050-JAX\" OR \"MMRRC stock 032050\" OR \"MMRRC stock 32050\" OR \"MMRRC strain 032050\" OR \"MMRRC strain 32050\")",
+      "hits": 14
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 32050,
+      "target": "MMRRC:032050-JAX",
+      "strictness": "loose",
+      "query": "(\"032050\" OR \"32050\") AND (MMRRC OR Jackson OR JAX) AND (\"DEREG mice\" OR \"DEREG mouse\" OR \"DTR\" OR \"EGFP\" OR \"Foxp3\" OR \"Foxp3-DTR\" OR \"Foxp3-DTR/EGFP\" OR \"Foxp3DTR\")",
+      "hits": 31
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 24,
+    "mgi_curated": 213,
+    "name_title_abstract": 87,
+    "name_fulltext": 431
+  },
+  "names_searched": [
+    "DEREG mice",
+    "DEREG mouse",
+    "Foxp3-DTR/EGFP"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Foxp3-DTR",
+      "pmc_body_hits": 535,
+      "pubmed_title_abstract_hits": 80
+    },
+    {
+      "alias": "Foxp3DTR",
+      "pmc_body_hits": 569,
+      "pubmed_title_abstract_hits": 69
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3849080",
+      "references": 213
+    }
+  ],
+  "catalog_pmids": [
+    "17200412"
+  ],
+  "stock_verification": {
+    "32050": {
+      "candidates": 31,
+      "verified": 23,
+      "rejected": 7,
+      "strict_unverifiable": 1,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 24,
+    "mgi_curated": 196,
+    "name_title_abstract": 49,
+    "name_fulltext": 327
+  },
+  "papers_total": 597,
+  "name_in_pmc_body": 486
+}

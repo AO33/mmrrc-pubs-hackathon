@@ -1,0 +1,310 @@
+{
+  "model": "ugcg_flox",
+  "label": "Ugcg flox (tm4Rlp)",
+  "harvested": "2026-12-08",
+  "papers_total": 5,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 3,
+    "name_title_abstract": 0,
+    "name_fulltext": 1
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 4,
+    "name_title_abstract": 0,
+    "name_fulltext": 2
+  },
+  "first_year": 2005,
+  "last_year": 2025,
+  "peak_year": 2005,
+  "by_year": {
+    "2005": {
+      "catalog": 1
+    },
+    "2010": {
+      "mgi_curated": 1
+    },
+    "2012": {
+      "mgi_curated": 1
+    },
+    "2021": {
+      "name_fulltext": 1
+    },
+    "2025": {
+      "mgi_curated": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "43532": {
+      "label": "Ugcg flox",
+      "rrid": "RRID:MMRRC_043532-UCD",
+      "orders_3y": 6,
+      "papers": 0,
+      "by_kind": {},
+      "by_year": {}
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 2,
+    "citing_a_stock": 0,
+    "by_year": {
+      "2021": {
+        "named": 1,
+        "cited": 0
+      },
+      "2025": {
+        "named": 1,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 2,
+    "recent_cited": 0
+  },
+  "stock_verification": {
+    "43532": {
+      "candidates": 0,
+      "verified": 0,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Ugcg flox",
+      "pmc_body_hits": 3,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Ugcgfl/fl",
+      "pmc_body_hits": 3,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "Ugcg floxed",
+      "pmc_body_hits": 2,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Ugcg f/f",
+      "pmc_body_hits": 5,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Ugcgflox",
+      "pmc_body_hits": 5,
+      "pubmed_title_abstract_hits": 0
+    }
+  ],
+  "names_searched": [
+    "Ugcg tm4Rlp",
+    "Ugcgtm4Rlp"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:4442647",
+      "references": 4
+    }
+  ],
+  "central_papers": 4,
+  "reviews": 0,
+  "preprints": 0,
+  "in_pmc": 3,
+  "mesh_top": [
+    {
+      "term": "Glycosphingolipids",
+      "papers": 4,
+      "share": 1.0,
+      "share_recent": 1.0,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "Glucosyltransferases",
+      "papers": 2,
+      "share": 0.5,
+      "share_recent": 0.0,
+      "share_earlier": 0.6667
+    },
+    {
+      "term": "Brain",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Recombination, Genetic",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Disease Progression",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Osteoarthritis",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Purkinje Cells",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Axons",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Myelin Sheath",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Killer Cells, Natural",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 1.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "T-Lymphocytes, Cytotoxic",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 1.0,
+      "share_earlier": 0.0
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Genesis",
+      "papers": 1
+    },
+    {
+      "journal": "Arthritis Rheum",
+      "papers": 1
+    },
+    {
+      "journal": "Glia",
+      "papers": 1
+    },
+    {
+      "journal": "Cell",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "16283624",
+      "title": "Conditional LoxP-flanked glucosylceramide synthase allele controlling glycosphingolipid synthesis.",
+      "authors": "Yamashita T et al.",
+      "journal": "Genesis",
+      "year": "2005",
+      "cited_in_pmc": 20,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "22391889",
+      "title": "Interruption of glycosphingolipid synthesis enhances osteoarthritis development in mice.",
+      "authors": "Seito N et al.",
+      "journal": "Arthritis Rheum",
+      "year": "2012",
+      "cited_in_pmc": 20,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "20544855",
+      "title": "Glycosphingolipid synthesis in cerebellar Purkinje neurons: roles in myelin formation and axonal homeostasis.",
+      "authors": "Watanabe S et al.",
+      "journal": "Glia",
+      "year": "2010",
+      "cited_in_pmc": 18,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "40306279",
+      "title": "Selective requirement of glycosphingolipid synthesis for natural killer and cytotoxic T cells.",
+      "authors": "Morrison TA et al.",
+      "journal": "Cell",
+      "year": "2025",
+      "cited_in_pmc": 14,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "16283624"
+    ],
+    "mp_terms": {
+      "43532": 4
+    },
+    "research_applications": [
+      "Apoptosis",
+      "Cancer",
+      "Cardiovascular",
+      "Cell Biology",
+      "Dermatology",
+      "Developmental Biology",
+      "Diabetes",
+      "Hematology",
+      "Immunology and Inflammation",
+      "Internal Organ",
+      "Metabolism",
+      "Models for Human Disease",
+      "Neurobiology",
+      "Obesity",
+      "Reproduction",
+      "Research Tools",
+      "Sensorineural",
+      "Virology"
+    ]
+  }
+}

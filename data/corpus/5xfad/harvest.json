@@ -1,0 +1,145 @@
+{
+  "model": "5xfad",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"5x fad\"[tiab:~0] OR 5xfad[tiab] OR tg6799[tiab] OR (\"5 fad\"[tiab:~0] AND (mice[tiab] OR mouse[tiab]) AND (amyloid[tiab] OR alzheimer[tiab])))",
+      "hits": 2693
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"5X-FAD\"[body] OR \"5XFAD\"[body] OR \"Tg6799\"[body] OR (\"5 FAD\"[body] AND (mice[body] OR mouse[body]) AND (amyloid[body] OR alzheimer[body])))",
+      "hits": 9924
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34848,
+      "target": "MMRRC:034848-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_034848\" OR \"MMRRC_34848\" OR \"MMRRC 034848\" OR \"MMRRC 34848\" OR \"034848-JAX\" OR \"34848-JAX\" OR \"MMRRC stock 034848\" OR \"MMRRC stock 34848\" OR \"MMRRC strain 034848\" OR \"MMRRC strain 34848\")",
+      "hits": 274
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34848,
+      "target": "MMRRC:034848-JAX",
+      "strictness": "loose",
+      "query": "(\"034848\" OR \"34848\") AND (MMRRC OR Jackson OR JAX) AND (\"5X-FAD\" OR \"5XFAD\" OR \"APP\" OR \"PSEN1\" OR \"Psen1\" OR \"Tg6799\")",
+      "hits": 414
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34848,
+      "target": "JAX:008730",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:008730\" OR \"JAX:008730\" OR (\"008730\" AND (Jackson OR JAX)))",
+      "hits": 75
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34848,
+      "target": "JAX:008730",
+      "strictness": "loose",
+      "query": "(\"008730\" OR \"8730\") AND (Jackson OR JAX) AND (\"5X-FAD\" OR \"5XFAD\" OR \"APP\" OR \"PSEN1\" OR \"Psen1\" OR \"Tg6799\")",
+      "hits": 93
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34840,
+      "target": "MMRRC:034840-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_034840\" OR \"MMRRC_34840\" OR \"MMRRC 034840\" OR \"MMRRC 34840\" OR \"034840-JAX\" OR \"34840-JAX\" OR \"MMRRC stock 034840\" OR \"MMRRC stock 34840\" OR \"MMRRC strain 034840\" OR \"MMRRC strain 34840\")",
+      "hits": 268
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34840,
+      "target": "MMRRC:034840-JAX",
+      "strictness": "loose",
+      "query": "(\"034840\" OR \"34840\") AND (MMRRC OR Jackson OR JAX) AND (\"5X-FAD\" OR \"5XFAD\" OR \"APP\" OR \"PSEN1\" OR \"Psen1\" OR \"Tg6799\")",
+      "hits": 365
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34840,
+      "target": "JAX:006554",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:006554\" OR \"JAX:006554\" OR (\"006554\" AND (Jackson OR JAX)))",
+      "hits": 153
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34840,
+      "target": "JAX:006554",
+      "strictness": "loose",
+      "query": "(\"006554\" OR \"6554\") AND (Jackson OR JAX) AND (\"5X-FAD\" OR \"5XFAD\" OR \"APP\" OR \"PSEN1\" OR \"Psen1\" OR \"Tg6799\")",
+      "hits": 164
+    }
+  ],
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 925,
+    "mgi_curated": 1795,
+    "name_title_abstract": 2693,
+    "name_fulltext": 7943
+  },
+  "names_searched": [
+    "5X-FAD",
+    "5XFAD",
+    "Tg6799"
+  ],
+  "loose_alias_counts": [],
+  "mgi": [
+    {
+      "allele": "MGI:3693208",
+      "references": 1795
+    }
+  ],
+  "catalog_pmids": [
+    "17021169",
+    "39837326"
+  ],
+  "stock_verification": {
+    "34848": {
+      "candidates": 498,
+      "verified": 453,
+      "rejected": 21,
+      "strict_unverifiable": 14,
+      "loose_unverifiable": 10
+    },
+    "34840": {
+      "candidates": 516,
+      "verified": 457,
+      "rejected": 28,
+      "strict_unverifiable": 26,
+      "loose_unverifiable": 5
+    }
+  },
+  "dropped_before_first_report": 1,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 925,
+    "mgi_curated": 1067,
+    "name_title_abstract": 1253,
+    "name_fulltext": 7499
+  },
+  "papers_total": 10746,
+  "name_in_pmc_body": 9923
+}

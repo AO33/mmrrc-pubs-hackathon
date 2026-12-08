@@ -1,0 +1,102 @@
+{
+  "model": "tg_swdi",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(appswdi[tiab] OR \"swdi mice\"[tiab:~0] OR \"tg swdi\"[tiab:~0] OR tgswdi[tiab])",
+      "hits": 127
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"APPSwDI\"[body] OR \"SwDI mice\"[body] OR \"Tg-SwDI\"[body] OR \"TgSwDI\"[body])",
+      "hits": 531
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34843,
+      "target": "MMRRC:034843-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_034843\" OR \"MMRRC_34843\" OR \"MMRRC 034843\" OR \"MMRRC 34843\" OR \"034843-JAX\" OR \"34843-JAX\" OR \"MMRRC stock 034843\" OR \"MMRRC stock 34843\" OR \"MMRRC strain 034843\" OR \"MMRRC strain 34843\")",
+      "hits": 18
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34843,
+      "target": "MMRRC:034843-JAX",
+      "strictness": "loose",
+      "query": "(\"034843\" OR \"34843\") AND (MMRRC OR Jackson OR JAX) AND (\"APPSwDI\" OR \"SwDI mice\" OR \"Tg-SwDI\" OR \"TgSwDI\" OR \"Thy1\")",
+      "hits": 22
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34843,
+      "target": "JAX:007027",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:007027\" OR \"JAX:007027\" OR (\"007027\" AND (Jackson OR JAX)))",
+      "hits": 11
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34843,
+      "target": "JAX:007027",
+      "strictness": "loose",
+      "query": "(\"007027\" OR \"7027\") AND (Jackson OR JAX) AND (\"APPSwDI\" OR \"SwDI mice\" OR \"Tg-SwDI\" OR \"TgSwDI\" OR \"Thy1\")",
+      "hits": 11
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 30,
+    "mgi_curated": 98,
+    "name_title_abstract": 127,
+    "name_fulltext": 429
+  },
+  "names_searched": [
+    "APPSwDI",
+    "SwDI mice",
+    "Tg-SwDI",
+    "TgSwDI"
+  ],
+  "loose_alias_counts": [],
+  "mgi": [
+    {
+      "allele": "MGI:3721992",
+      "references": 98
+    }
+  ],
+  "catalog_pmids": [
+    "14985348"
+  ],
+  "stock_verification": {
+    "34843": {
+      "candidates": 37,
+      "verified": 27,
+      "rejected": 6,
+      "strict_unverifiable": 3,
+      "loose_unverifiable": 1
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 30,
+    "mgi_curated": 75,
+    "name_title_abstract": 68,
+    "name_fulltext": 410
+  },
+  "papers_total": 584,
+  "name_in_pmc_body": 531
+}

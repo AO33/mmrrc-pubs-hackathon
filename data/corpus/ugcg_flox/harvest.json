@@ -1,0 +1,108 @@
+{
+  "model": "ugcg_flox",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"ugcg tm4rlp\"[tiab:~0] OR ugcgtm4rlp[tiab])",
+      "hits": 0
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Ugcg tm4Rlp\"[body] OR \"Ugcgtm4Rlp\"[body])",
+      "hits": 2
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 43532,
+      "target": "MMRRC:043532-UCD",
+      "strictness": "strict",
+      "query": "(\"MMRRC_043532\" OR \"MMRRC_43532\" OR \"MMRRC 043532\" OR \"MMRRC 43532\" OR \"043532-UCD\" OR \"43532-UCD\" OR \"MMRRC stock 043532\" OR \"MMRRC stock 43532\" OR \"MMRRC strain 043532\" OR \"MMRRC strain 43532\")",
+      "hits": 0
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 43532,
+      "target": "MMRRC:043532-UCD",
+      "strictness": "loose",
+      "query": "(\"043532\" OR \"43532\") AND (MMRRC OR \"Mutant Mouse\") AND (\"Ugcg\" OR \"Ugcg f/f\" OR \"Ugcg flox\" OR \"Ugcg floxed\" OR \"Ugcgfl/fl\" OR \"Ugcgflox\")",
+      "hits": 0
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 4,
+    "name_title_abstract": 0,
+    "name_fulltext": 2
+  },
+  "names_searched": [
+    "Ugcg tm4Rlp",
+    "Ugcgtm4Rlp"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Ugcg flox",
+      "pmc_body_hits": 3,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Ugcgfl/fl",
+      "pmc_body_hits": 3,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "Ugcg floxed",
+      "pmc_body_hits": 2,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Ugcg f/f",
+      "pmc_body_hits": 5,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "Ugcgflox",
+      "pmc_body_hits": 5,
+      "pubmed_title_abstract_hits": 0
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:4442647",
+      "references": 4
+    }
+  ],
+  "catalog_pmids": [
+    "16283624"
+  ],
+  "stock_verification": {
+    "43532": {
+      "candidates": 0,
+      "verified": 0,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 3,
+    "name_title_abstract": 0,
+    "name_fulltext": 1
+  },
+  "papers_total": 5,
+  "name_in_pmc_body": 2
+}

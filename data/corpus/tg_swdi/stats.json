@@ -1,0 +1,757 @@
+{
+  "model": "tg_swdi",
+  "label": "Tg-SwDI",
+  "harvested": "2026-12-08",
+  "papers_total": 584,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 30,
+    "mgi_curated": 75,
+    "name_title_abstract": 68,
+    "name_fulltext": 410
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 30,
+    "mgi_curated": 98,
+    "name_title_abstract": 127,
+    "name_fulltext": 429
+  },
+  "first_year": 2004,
+  "last_year": 2026,
+  "peak_year": 2025,
+  "by_year": {
+    "2004": {
+      "catalog": 1
+    },
+    "2005": {
+      "mgi_curated": 3,
+      "name_fulltext": 1
+    },
+    "2006": {
+      "mgi_curated": 3,
+      "name_title_abstract": 1
+    },
+    "2007": {
+      "mgi_curated": 4,
+      "name_title_abstract": 2,
+      "name_fulltext": 2
+    },
+    "2008": {
+      "mgi_curated": 4,
+      "name_fulltext": 5
+    },
+    "2009": {
+      "mgi_curated": 2,
+      "name_title_abstract": 1,
+      "name_fulltext": 7
+    },
+    "2010": {
+      "mgi_curated": 1,
+      "name_title_abstract": 1,
+      "name_fulltext": 8
+    },
+    "2011": {
+      "stock_cited": 1,
+      "mgi_curated": 1,
+      "name_title_abstract": 1,
+      "name_fulltext": 4
+    },
+    "2012": {
+      "mgi_curated": 2,
+      "name_title_abstract": 4,
+      "name_fulltext": 11
+    },
+    "2013": {
+      "mgi_curated": 4,
+      "name_title_abstract": 4,
+      "name_fulltext": 7
+    },
+    "2014": {
+      "mgi_curated": 6,
+      "name_title_abstract": 6,
+      "name_fulltext": 13
+    },
+    "2015": {
+      "mgi_curated": 10,
+      "name_title_abstract": 2,
+      "name_fulltext": 12
+    },
+    "2016": {
+      "stock_cited": 1,
+      "mgi_curated": 7,
+      "name_title_abstract": 6,
+      "name_fulltext": 12
+    },
+    "2017": {
+      "stock_cited": 2,
+      "mgi_curated": 3,
+      "name_title_abstract": 5,
+      "name_fulltext": 27
+    },
+    "2018": {
+      "stock_cited": 3,
+      "mgi_curated": 3,
+      "name_title_abstract": 1,
+      "name_fulltext": 12
+    },
+    "2019": {
+      "stock_cited": 1,
+      "mgi_curated": 3,
+      "name_title_abstract": 3,
+      "name_fulltext": 19
+    },
+    "2020": {
+      "stock_cited": 1,
+      "mgi_curated": 4,
+      "name_title_abstract": 3,
+      "name_fulltext": 38
+    },
+    "2021": {
+      "stock_cited": 2,
+      "mgi_curated": 6,
+      "name_title_abstract": 2,
+      "name_fulltext": 29
+    },
+    "2022": {
+      "stock_cited": 2,
+      "mgi_curated": 3,
+      "name_title_abstract": 3,
+      "name_fulltext": 41
+    },
+    "2023": {
+      "stock_cited": 3,
+      "mgi_curated": 3,
+      "name_title_abstract": 6,
+      "name_fulltext": 31
+    },
+    "2024": {
+      "mgi_curated": 2,
+      "name_title_abstract": 3,
+      "name_fulltext": 41
+    },
+    "2025": {
+      "stock_cited": 9,
+      "name_title_abstract": 8,
+      "name_fulltext": 44
+    },
+    "2026": {
+      "stock_cited": 5,
+      "mgi_curated": 1,
+      "name_title_abstract": 6,
+      "name_fulltext": 46
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 410
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 68
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 39
+    },
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 25
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 16
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 11
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 5
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_title_abstract"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "34843": {
+      "label": "Tg-SwDI",
+      "rrid": "RRID:MMRRC_034843-JAX",
+      "orders_3y": 90,
+      "papers": 30,
+      "by_kind": {
+        "repository_id": 15,
+        "unverified_strict": 3,
+        "vendor_number": 10,
+        "rrid": 2
+      },
+      "by_year": {
+        "2011": 1,
+        "2016": 1,
+        "2017": 2,
+        "2018": 3,
+        "2019": 1,
+        "2020": 1,
+        "2021": 2,
+        "2022": 2,
+        "2023": 3,
+        "2025": 9,
+        "2026": 5
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 531,
+    "citing_a_stock": 27,
+    "by_year": {
+      "2005": {
+        "named": 3,
+        "cited": 0
+      },
+      "2006": {
+        "named": 1,
+        "cited": 0
+      },
+      "2007": {
+        "named": 7,
+        "cited": 0
+      },
+      "2008": {
+        "named": 9,
+        "cited": 0
+      },
+      "2009": {
+        "named": 10,
+        "cited": 0
+      },
+      "2010": {
+        "named": 10,
+        "cited": 0
+      },
+      "2011": {
+        "named": 6,
+        "cited": 0
+      },
+      "2012": {
+        "named": 15,
+        "cited": 0
+      },
+      "2013": {
+        "named": 15,
+        "cited": 0
+      },
+      "2014": {
+        "named": 21,
+        "cited": 0
+      },
+      "2015": {
+        "named": 18,
+        "cited": 0
+      },
+      "2016": {
+        "named": 18,
+        "cited": 1
+      },
+      "2017": {
+        "named": 32,
+        "cited": 1
+      },
+      "2018": {
+        "named": 14,
+        "cited": 2
+      },
+      "2019": {
+        "named": 24,
+        "cited": 1
+      },
+      "2020": {
+        "named": 44,
+        "cited": 1
+      },
+      "2021": {
+        "named": 37,
+        "cited": 2
+      },
+      "2022": {
+        "named": 47,
+        "cited": 2
+      },
+      "2023": {
+        "named": 39,
+        "cited": 3
+      },
+      "2024": {
+        "named": 46,
+        "cited": 0
+      },
+      "2025": {
+        "named": 59,
+        "cited": 9
+      },
+      "2026": {
+        "named": 56,
+        "cited": 5
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 228,
+    "recent_cited": 16
+  },
+  "stock_verification": {
+    "34843": {
+      "candidates": 37,
+      "verified": 27,
+      "rejected": 6,
+      "strict_unverifiable": 3,
+      "loose_unverifiable": 1
+    }
+  },
+  "loose_alias_counts": [],
+  "names_searched": [
+    "APPSwDI",
+    "SwDI mice",
+    "Tg-SwDI",
+    "TgSwDI"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3721992",
+      "references": 98
+    }
+  ],
+  "central_papers": 150,
+  "reviews": 8,
+  "preprints": 7,
+  "in_pmc": 555,
+  "mesh_top": [
+    {
+      "term": "Alzheimer Disease",
+      "papers": 87,
+      "share": 0.58,
+      "share_recent": 0.7297,
+      "share_earlier": 0.5385
+    },
+    {
+      "term": "Amyloid beta-Peptides",
+      "papers": 47,
+      "share": 0.3133,
+      "share_recent": 0.1892,
+      "share_earlier": 0.3846
+    },
+    {
+      "term": "Cerebral Amyloid Angiopathy",
+      "papers": 41,
+      "share": 0.2733,
+      "share_recent": 0.3784,
+      "share_earlier": 0.2115
+    },
+    {
+      "term": "Brain",
+      "papers": 24,
+      "share": 0.16,
+      "share_recent": 0.1622,
+      "share_earlier": 0.1635
+    },
+    {
+      "term": "Amyloid beta-Protein Precursor",
+      "papers": 16,
+      "share": 0.1067,
+      "share_recent": 0.0541,
+      "share_earlier": 0.1346
+    },
+    {
+      "term": "Cerebral Cortex",
+      "papers": 10,
+      "share": 0.0667,
+      "share_recent": 0.027,
+      "share_earlier": 0.0865
+    },
+    {
+      "term": "Cognitive Dysfunction",
+      "papers": 9,
+      "share": 0.06,
+      "share_recent": 0.1351,
+      "share_earlier": 0.0288
+    },
+    {
+      "term": "Blood-Brain Barrier",
+      "papers": 9,
+      "share": 0.06,
+      "share_recent": 0.0811,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Plaque, Amyloid",
+      "papers": 9,
+      "share": 0.06,
+      "share_recent": 0.0,
+      "share_earlier": 0.0769
+    },
+    {
+      "term": "Peptide Fragments",
+      "papers": 9,
+      "share": 0.06,
+      "share_recent": 0.0,
+      "share_earlier": 0.0865
+    },
+    {
+      "term": "tau Proteins",
+      "papers": 7,
+      "share": 0.0467,
+      "share_recent": 0.0,
+      "share_earlier": 0.0673
+    },
+    {
+      "term": "Hippocampus",
+      "papers": 7,
+      "share": 0.0467,
+      "share_recent": 0.027,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Neuroprotective Agents",
+      "papers": 7,
+      "share": 0.0467,
+      "share_recent": 0.027,
+      "share_earlier": 0.0577
+    },
+    {
+      "term": "Cerebrovascular Circulation",
+      "papers": 6,
+      "share": 0.04,
+      "share_recent": 0.0541,
+      "share_earlier": 0.0385
+    },
+    {
+      "term": "Neurons",
+      "papers": 6,
+      "share": 0.04,
+      "share_recent": 0.027,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Amyloid",
+      "papers": 6,
+      "share": 0.04,
+      "share_recent": 0.027,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Microglia",
+      "papers": 6,
+      "share": 0.04,
+      "share_recent": 0.0811,
+      "share_earlier": 0.0192
+    },
+    {
+      "term": "Nitric Oxide Synthase Type II",
+      "papers": 5,
+      "share": 0.0333,
+      "share_recent": 0.0,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Mutation",
+      "papers": 5,
+      "share": 0.0333,
+      "share_recent": 0.0,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Inflammation",
+      "papers": 5,
+      "share": 0.0333,
+      "share_recent": 0.0,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Cognition Disorders",
+      "papers": 5,
+      "share": 0.0333,
+      "share_recent": 0.0,
+      "share_earlier": 0.0385
+    },
+    {
+      "term": "Astrocytes",
+      "papers": 4,
+      "share": 0.0267,
+      "share_recent": 0.027,
+      "share_earlier": 0.0288
+    },
+    {
+      "term": "Neurodegenerative Diseases",
+      "papers": 4,
+      "share": 0.0267,
+      "share_recent": 0.027,
+      "share_earlier": 0.0288
+    },
+    {
+      "term": "Cognition",
+      "papers": 4,
+      "share": 0.0267,
+      "share_recent": 0.0,
+      "share_earlier": 0.0192
+    },
+    {
+      "term": "Apolipoproteins E",
+      "papers": 4,
+      "share": 0.0267,
+      "share_recent": 0.0,
+      "share_earlier": 0.0385
+    }
+  ],
+  "mesh_rising": [
+    {
+      "term": "Cognitive Dysfunction",
+      "recent_papers": 5,
+      "share_recent": 0.1351,
+      "share_earlier": 0.0288
+    }
+  ],
+  "journals_top": [
+    {
+      "journal": "J Alzheimers Dis",
+      "papers": 11
+    },
+    {
+      "journal": "Alzheimers Dement",
+      "papers": 9
+    },
+    {
+      "journal": "J Neurosci",
+      "papers": 9
+    },
+    {
+      "journal": "Neuroscience",
+      "papers": 8
+    },
+    {
+      "journal": "Front Aging Neurosci",
+      "papers": 7
+    },
+    {
+      "journal": "J Neuroinflammation",
+      "papers": 7
+    },
+    {
+      "journal": "PLoS One",
+      "papers": 5
+    },
+    {
+      "journal": "bioRxiv",
+      "papers": 5
+    },
+    {
+      "journal": "Am J Pathol",
+      "papers": 5
+    },
+    {
+      "journal": "Sci Rep",
+      "papers": 5
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "29273078",
+      "title": "Practical considerations for choosing a mouse model of Alzheimer's disease.",
+      "authors": "Jankowsky JL et al.",
+      "journal": "Mol Neurodegener",
+      "year": "2017",
+      "cited_in_pmc": 273,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "14985348",
+      "title": "Early-onset and robust cerebral microvascular accumulation of amyloid beta-protein in transgenic mice expressing low levels of a vasculotropic Dutch/Iowa mutant form of amyloid beta-protein precursor.",
+      "authors": "Davis J et al.",
+      "journal": "J Biol Chem",
+      "year": "2004",
+      "cited_in_pmc": 239,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "17005052",
+      "title": "Expression profiles for macrophage alternative activation genes in AD and in mouse models of AD.",
+      "authors": "Colton CA et al.",
+      "journal": "J Neuroinflammation",
+      "year": "2006",
+      "cited_in_pmc": 216,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "25654552",
+      "title": "Autophagy and neurodegeneration.",
+      "authors": "Frake RA et al.",
+      "journal": "J Clin Invest",
+      "year": "2015",
+      "cited_in_pmc": 204,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19356689",
+      "title": "Vascular amyloid alters astrocytic water and potassium channels in mouse models and humans with Alzheimer's disease.",
+      "authors": "Wilcock DM et al.",
+      "journal": "Neuroscience",
+      "year": "2009",
+      "cited_in_pmc": 155,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "16207707",
+      "title": "The absence of ABCA1 decreases soluble ApoE levels but does not diminish amyloid deposition in two murine models of Alzheimer disease.",
+      "authors": "Hirsch-Reinshagen V et al.",
+      "journal": "J Biol Chem",
+      "year": "2005",
+      "cited_in_pmc": 123,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "17376966",
+      "title": "Minocycline reduces microglial activation and improves behavioral deficits in a transgenic model of cerebral microvascular amyloid.",
+      "authors": "Fan R et al.",
+      "journal": "J Neurosci",
+      "year": "2007",
+      "cited_in_pmc": 120,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "18272675",
+      "title": "Progression of amyloid pathology to Alzheimer's disease pathology in an amyloid precursor protein transgenic mouse model by removal of nitric oxide synthase 2.",
+      "authors": "Wilcock DM et al.",
+      "journal": "J Neurosci",
+      "year": "2008",
+      "cited_in_pmc": 116,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "16049335",
+      "title": "Cerebral microvascular amyloid beta protein deposition induces vascular degeneration and neuroinflammation in transgenic mice expressing human vasculotropic mutant amyloid beta precursor protein.",
+      "authors": "Miao J et al.",
+      "journal": "Am J Pathol",
+      "year": "2005",
+      "cited_in_pmc": 114,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "17215356",
+      "title": "Serum response factor and myocardin mediate arterial hypercontractility and cerebral blood flow dysregulation in Alzheimer's phenotype.",
+      "authors": "Chow N et al.",
+      "journal": "Proc Natl Acad Sci U S A",
+      "year": "2007",
+      "cited_in_pmc": 114,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25920959",
+      "title": "Hypertension enhances Aβ-induced neurovascular dysfunction, promotes β-secretase activity, and leads to amyloidogenic processing of APP.",
+      "authors": "Faraco G et al.",
+      "journal": "J Cereb Blood Flow Metab",
+      "year": "2016",
+      "cited_in_pmc": 103,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "25878270",
+      "title": "Arginine deprivation and immune suppression in a mouse model of Alzheimer's disease.",
+      "authors": "Kan MJ et al.",
+      "journal": "J Neurosci",
+      "year": "2015",
+      "cited_in_pmc": 99,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19403814",
+      "title": "ABCG2 is upregulated in Alzheimer's brain with cerebral amyloid angiopathy and may act as a gatekeeper at the blood-brain barrier for Abeta(1-40) peptides.",
+      "authors": "Xiong H et al.",
+      "journal": "J Neurosci",
+      "year": "2009",
+      "cited_in_pmc": 99,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "24781082",
+      "title": "Age-dependent neurovascular dysfunction and damage in a mouse model of cerebral amyloid angiopathy.",
+      "authors": "Park L et al.",
+      "journal": "Stroke",
+      "year": "2014",
+      "cited_in_pmc": 92,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "26708939",
+      "title": "Toward more predictive genetic mouse models of Alzheimer's disease.",
+      "authors": "Onos KD et al.",
+      "journal": "Brain Res Bull",
+      "year": "2016",
+      "cited_in_pmc": 91,
+      "tier": "stock_cited"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "14985348"
+    ],
+    "mp_terms": {
+      "34843": 0
+    },
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ]
+  }
+}

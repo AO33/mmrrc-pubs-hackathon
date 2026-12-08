@@ -1,0 +1,889 @@
+{
+  "model": "ifnar1_ko",
+  "label": "Ifnar1 knockout (tm1Agt)",
+  "harvested": "2026-12-08",
+  "papers_total": 1856,
+  "tier_counts": {
+    "catalog": 15,
+    "stock_cited": 141,
+    "mgi_curated": 1129,
+    "name_title_abstract": 110,
+    "name_fulltext": 461
+  },
+  "channel_counts": {
+    "catalog": 15,
+    "stock_cited": 141,
+    "mgi_curated": 1260,
+    "name_title_abstract": 119,
+    "name_fulltext": 710
+  },
+  "first_year": 1994,
+  "last_year": 2027,
+  "peak_year": 2020,
+  "by_year": {
+    "1994": {
+      "catalog": 1
+    },
+    "1995": {
+      "mgi_curated": 2,
+      "name_title_abstract": 1
+    },
+    "1997": {
+      "mgi_curated": 2,
+      "name_fulltext": 2
+    },
+    "1998": {
+      "catalog": 1,
+      "mgi_curated": 4,
+      "name_fulltext": 1
+    },
+    "1999": {
+      "catalog": 2,
+      "mgi_curated": 3
+    },
+    "2000": {
+      "mgi_curated": 9,
+      "name_fulltext": 2
+    },
+    "2001": {
+      "catalog": 1,
+      "mgi_curated": 9
+    },
+    "2002": {
+      "catalog": 2,
+      "mgi_curated": 9
+    },
+    "2003": {
+      "catalog": 1,
+      "mgi_curated": 6,
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2004": {
+      "mgi_curated": 20,
+      "name_fulltext": 1
+    },
+    "2005": {
+      "catalog": 2,
+      "mgi_curated": 36
+    },
+    "2006": {
+      "catalog": 1,
+      "mgi_curated": 33
+    },
+    "2007": {
+      "catalog": 3,
+      "mgi_curated": 42
+    },
+    "2008": {
+      "mgi_curated": 46,
+      "name_fulltext": 2
+    },
+    "2009": {
+      "mgi_curated": 41,
+      "name_title_abstract": 1
+    },
+    "2010": {
+      "mgi_curated": 52,
+      "name_fulltext": 3
+    },
+    "2011": {
+      "mgi_curated": 42,
+      "name_title_abstract": 2,
+      "name_fulltext": 2
+    },
+    "2012": {
+      "mgi_curated": 62,
+      "name_title_abstract": 2,
+      "name_fulltext": 4
+    },
+    "2013": {
+      "catalog": 1,
+      "mgi_curated": 64,
+      "name_title_abstract": 3,
+      "name_fulltext": 5
+    },
+    "2014": {
+      "stock_cited": 1,
+      "mgi_curated": 65,
+      "name_title_abstract": 1,
+      "name_fulltext": 8
+    },
+    "2015": {
+      "stock_cited": 2,
+      "mgi_curated": 55,
+      "name_title_abstract": 2,
+      "name_fulltext": 12
+    },
+    "2016": {
+      "stock_cited": 5,
+      "mgi_curated": 69,
+      "name_title_abstract": 3,
+      "name_fulltext": 24
+    },
+    "2017": {
+      "stock_cited": 7,
+      "mgi_curated": 67,
+      "name_title_abstract": 4,
+      "name_fulltext": 53
+    },
+    "2018": {
+      "stock_cited": 5,
+      "mgi_curated": 69,
+      "name_title_abstract": 9,
+      "name_fulltext": 33
+    },
+    "2019": {
+      "stock_cited": 18,
+      "mgi_curated": 67,
+      "name_title_abstract": 11,
+      "name_fulltext": 30
+    },
+    "2020": {
+      "stock_cited": 17,
+      "mgi_curated": 73,
+      "name_title_abstract": 10,
+      "name_fulltext": 45
+    },
+    "2021": {
+      "stock_cited": 15,
+      "mgi_curated": 49,
+      "name_title_abstract": 7,
+      "name_fulltext": 40
+    },
+    "2022": {
+      "stock_cited": 11,
+      "mgi_curated": 41,
+      "name_title_abstract": 8,
+      "name_fulltext": 24
+    },
+    "2023": {
+      "stock_cited": 10,
+      "mgi_curated": 35,
+      "name_title_abstract": 7,
+      "name_fulltext": 39
+    },
+    "2024": {
+      "stock_cited": 19,
+      "mgi_curated": 27,
+      "name_title_abstract": 13,
+      "name_fulltext": 44
+    },
+    "2025": {
+      "stock_cited": 14,
+      "mgi_curated": 17,
+      "name_title_abstract": 8,
+      "name_fulltext": 38
+    },
+    "2026": {
+      "stock_cited": 17,
+      "mgi_curated": 13,
+      "name_title_abstract": 16,
+      "name_fulltext": 48
+    },
+    "2027": {
+      "name_title_abstract": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 945
+    },
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 461
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 179
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 110
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 66
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 47
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 20
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 15
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 5
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 4
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "32045": {
+      "label": "Ifnar1 KO, C57BL/6J congenic",
+      "rrid": "RRID:MMRRC_032045-JAX",
+      "orders_3y": 114,
+      "papers": 141,
+      "by_kind": {
+        "vendor_number": 37,
+        "repository_id": 68,
+        "unverified_strict": 10,
+        "rrid": 26
+      },
+      "by_year": {
+        "2014": 1,
+        "2015": 2,
+        "2016": 5,
+        "2017": 7,
+        "2018": 5,
+        "2019": 18,
+        "2020": 17,
+        "2021": 15,
+        "2022": 11,
+        "2023": 10,
+        "2024": 19,
+        "2025": 14,
+        "2026": 17
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 807,
+    "citing_a_stock": 74,
+    "by_year": {
+      "1995": {
+        "named": 1,
+        "cited": 0
+      },
+      "1997": {
+        "named": 2,
+        "cited": 0
+      },
+      "1998": {
+        "named": 1,
+        "cited": 0
+      },
+      "1999": {
+        "named": 1,
+        "cited": 0
+      },
+      "2000": {
+        "named": 2,
+        "cited": 0
+      },
+      "2003": {
+        "named": 1,
+        "cited": 0
+      },
+      "2004": {
+        "named": 5,
+        "cited": 0
+      },
+      "2006": {
+        "named": 1,
+        "cited": 0
+      },
+      "2007": {
+        "named": 2,
+        "cited": 0
+      },
+      "2008": {
+        "named": 2,
+        "cited": 0
+      },
+      "2009": {
+        "named": 1,
+        "cited": 0
+      },
+      "2010": {
+        "named": 6,
+        "cited": 0
+      },
+      "2011": {
+        "named": 6,
+        "cited": 0
+      },
+      "2012": {
+        "named": 13,
+        "cited": 0
+      },
+      "2013": {
+        "named": 11,
+        "cited": 0
+      },
+      "2014": {
+        "named": 15,
+        "cited": 0
+      },
+      "2015": {
+        "named": 23,
+        "cited": 0
+      },
+      "2016": {
+        "named": 42,
+        "cited": 3
+      },
+      "2017": {
+        "named": 82,
+        "cited": 5
+      },
+      "2018": {
+        "named": 62,
+        "cited": 3
+      },
+      "2019": {
+        "named": 60,
+        "cited": 9
+      },
+      "2020": {
+        "named": 81,
+        "cited": 6
+      },
+      "2021": {
+        "named": 71,
+        "cited": 9
+      },
+      "2022": {
+        "named": 49,
+        "cited": 8
+      },
+      "2023": {
+        "named": 59,
+        "cited": 5
+      },
+      "2024": {
+        "named": 79,
+        "cited": 10
+      },
+      "2025": {
+        "named": 60,
+        "cited": 8
+      },
+      "2026": {
+        "named": 69,
+        "cited": 8
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 318,
+    "recent_cited": 40
+  },
+  "stock_verification": {
+    "32045": {
+      "candidates": 154,
+      "verified": 131,
+      "rejected": 8,
+      "strict_unverifiable": 10,
+      "loose_unverifiable": 5
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Ifnar1-/-",
+      "pmc_body_hits": 10622,
+      "pubmed_title_abstract_hits": 1392
+    },
+    {
+      "alias": "IFNAR-/-",
+      "pmc_body_hits": 10133,
+      "pubmed_title_abstract_hits": 1251
+    },
+    {
+      "alias": "Ifnar1 knockout",
+      "pmc_body_hits": 356,
+      "pubmed_title_abstract_hits": 57
+    },
+    {
+      "alias": "Ifnar1-deficient mice",
+      "pmc_body_hits": 282,
+      "pubmed_title_abstract_hits": 48
+    },
+    {
+      "alias": "Ifnar1 KO",
+      "pmc_body_hits": 337,
+      "pubmed_title_abstract_hits": 16
+    }
+  ],
+  "names_searched": [
+    "A129 mice",
+    "A129 mouse",
+    "Ifnar1 tm1Agt",
+    "Ifnar1tm1Agt"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:1930950",
+      "references": 1260
+    }
+  ],
+  "central_papers": 1335,
+  "reviews": 3,
+  "preprints": 2,
+  "in_pmc": 1529,
+  "mesh_top": [
+    {
+      "term": "Interferon Type I",
+      "papers": 285,
+      "share": 0.2135,
+      "share_recent": 0.1667,
+      "share_earlier": 0.2277
+    },
+    {
+      "term": "Dendritic Cells",
+      "papers": 132,
+      "share": 0.0989,
+      "share_recent": 0.0437,
+      "share_earlier": 0.1134
+    },
+    {
+      "term": "Zika Virus",
+      "papers": 102,
+      "share": 0.0764,
+      "share_recent": 0.0913,
+      "share_earlier": 0.0663
+    },
+    {
+      "term": "Zika Virus Infection",
+      "papers": 100,
+      "share": 0.0749,
+      "share_recent": 0.0873,
+      "share_earlier": 0.0653
+    },
+    {
+      "term": "CD8-Positive T-Lymphocytes",
+      "papers": 88,
+      "share": 0.0659,
+      "share_recent": 0.0317,
+      "share_earlier": 0.074
+    },
+    {
+      "term": "Receptor, Interferon alpha-beta",
+      "papers": 83,
+      "share": 0.0622,
+      "share_recent": 0.0317,
+      "share_earlier": 0.0682
+    },
+    {
+      "term": "Interferon-beta",
+      "papers": 81,
+      "share": 0.0607,
+      "share_recent": 0.0119,
+      "share_earlier": 0.0749
+    },
+    {
+      "term": "Immunity, Innate",
+      "papers": 73,
+      "share": 0.0547,
+      "share_recent": 0.0357,
+      "share_earlier": 0.0605
+    },
+    {
+      "term": "Macrophages",
+      "papers": 72,
+      "share": 0.0539,
+      "share_recent": 0.0357,
+      "share_earlier": 0.0596
+    },
+    {
+      "term": "Interferon-gamma",
+      "papers": 62,
+      "share": 0.0464,
+      "share_recent": 0.0317,
+      "share_earlier": 0.0509
+    },
+    {
+      "term": "Interferon-alpha",
+      "papers": 55,
+      "share": 0.0412,
+      "share_recent": 0.004,
+      "share_earlier": 0.0519
+    },
+    {
+      "term": "Viral Vaccines",
+      "papers": 51,
+      "share": 0.0382,
+      "share_recent": 0.0556,
+      "share_earlier": 0.0327
+    },
+    {
+      "term": "Membrane Proteins",
+      "papers": 48,
+      "share": 0.036,
+      "share_recent": 0.0238,
+      "share_earlier": 0.0394
+    },
+    {
+      "term": "Virus Replication",
+      "papers": 44,
+      "share": 0.033,
+      "share_recent": 0.0317,
+      "share_earlier": 0.0307
+    },
+    {
+      "term": "Receptors, Interferon",
+      "papers": 43,
+      "share": 0.0322,
+      "share_recent": 0.0119,
+      "share_earlier": 0.0384
+    },
+    {
+      "term": "Orthomyxoviridae Infections",
+      "papers": 43,
+      "share": 0.0322,
+      "share_recent": 0.0397,
+      "share_earlier": 0.0298
+    },
+    {
+      "term": "B-Lymphocytes",
+      "papers": 43,
+      "share": 0.0322,
+      "share_recent": 0.0278,
+      "share_earlier": 0.0346
+    },
+    {
+      "term": "Interferons",
+      "papers": 42,
+      "share": 0.0315,
+      "share_recent": 0.0357,
+      "share_earlier": 0.0317
+    },
+    {
+      "term": "T-Lymphocytes",
+      "papers": 36,
+      "share": 0.027,
+      "share_recent": 0.0119,
+      "share_earlier": 0.0288
+    },
+    {
+      "term": "Killer Cells, Natural",
+      "papers": 35,
+      "share": 0.0262,
+      "share_recent": 0.0079,
+      "share_earlier": 0.0317
+    },
+    {
+      "term": "Cytokines",
+      "papers": 34,
+      "share": 0.0255,
+      "share_recent": 0.0079,
+      "share_earlier": 0.0298
+    },
+    {
+      "term": "Inflammation",
+      "papers": 33,
+      "share": 0.0247,
+      "share_recent": 0.0198,
+      "share_earlier": 0.0269
+    },
+    {
+      "term": "Lymphocytic choriomeningitis virus",
+      "papers": 32,
+      "share": 0.024,
+      "share_recent": 0.0119,
+      "share_earlier": 0.0269
+    },
+    {
+      "term": "Antiviral Agents",
+      "papers": 32,
+      "share": 0.024,
+      "share_recent": 0.0238,
+      "share_earlier": 0.0221
+    },
+    {
+      "term": "Antibodies, Viral",
+      "papers": 32,
+      "share": 0.024,
+      "share_recent": 0.0357,
+      "share_earlier": 0.0192
+    }
+  ],
+  "mesh_rising": [
+    {
+      "term": "Virus Diseases",
+      "recent_papers": 10,
+      "share_recent": 0.0397,
+      "share_earlier": 0.0154
+    },
+    {
+      "term": "COVID-19",
+      "recent_papers": 8,
+      "share_recent": 0.0317,
+      "share_earlier": 0.0019
+    },
+    {
+      "term": "Hemorrhagic Fever, Crimean",
+      "recent_papers": 7,
+      "share_recent": 0.0278,
+      "share_earlier": 0.0038
+    },
+    {
+      "term": "Immunotherapy",
+      "recent_papers": 6,
+      "share_recent": 0.0238,
+      "share_earlier": 0.0029
+    },
+    {
+      "term": "Phlebovirus",
+      "recent_papers": 6,
+      "share_recent": 0.0238,
+      "share_earlier": 0.0038
+    }
+  ],
+  "journals_top": [
+    {
+      "journal": "J Immunol",
+      "papers": 194
+    },
+    {
+      "journal": "J Virol",
+      "papers": 119
+    },
+    {
+      "journal": "Cell Rep",
+      "papers": 69
+    },
+    {
+      "journal": "PLoS Pathog",
+      "papers": 64
+    },
+    {
+      "journal": "Immunity",
+      "papers": 61
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 55
+    },
+    {
+      "journal": "J Exp Med",
+      "papers": 51
+    },
+    {
+      "journal": "Proc Natl Acad Sci U S A",
+      "papers": 48
+    },
+    {
+      "journal": "Cell",
+      "papers": 37
+    },
+    {
+      "journal": "Eur J Immunol",
+      "papers": 33
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "16625202",
+      "title": "Differential roles of MDA5 and RIG-I helicases in the recognition of RNA viruses.",
+      "authors": "Kato H et al.",
+      "journal": "Nature",
+      "year": "2006",
+      "cited_in_pmc": 2082,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "8009221",
+      "title": "Functional role of type I and type II interferons in antiviral defense.",
+      "authors": "Müller U et al.",
+      "journal": "Science",
+      "year": "1994",
+      "cited_in_pmc": 1312,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "28598415",
+      "title": "DNA exonuclease Trex1 regulates radiotherapy-induced tumour immunogenicity.",
+      "authors": "Vanpouille-Box C et al.",
+      "journal": "Nat Commun",
+      "year": "2017",
+      "cited_in_pmc": 1176,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "33278357",
+      "title": "Synergism of TNF-α and IFN-γ Triggers Inflammatory Cell Death, Tissue Damage, and Mortality in SARS-CoV-2 Infection and Cytokine Shock Syndromes.",
+      "authors": "Karki R et al.",
+      "journal": "Cell",
+      "year": "2021",
+      "cited_in_pmc": 1149,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26867177",
+      "title": "Dysregulated Type I Interferon and Inflammatory Monocyte-Macrophage Responses Cause Lethal Pneumonia in SARS-CoV-Infected Mice.",
+      "authors": "Channappanavar R et al.",
+      "journal": "Cell Host Microbe",
+      "year": "2016",
+      "cited_in_pmc": 1015,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23887873",
+      "title": "Noncanonical inflammasome activation by intracellular LPS independent of TLR4.",
+      "authors": "Kayagaki N et al.",
+      "journal": "Science",
+      "year": "2013",
+      "cited_in_pmc": 979,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27158906",
+      "title": "Type I interferons and microbial metabolites of tryptophan modulate astrocyte activity and central nervous system inflammation via the aryl hydrocarbon receptor.",
+      "authors": "Rothhammer V et al.",
+      "journal": "Nat Med",
+      "year": "2016",
+      "cited_in_pmc": 956,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "16525420",
+      "title": "CD69 acts downstream of interferon-alpha/beta to inhibit S1P1 and lymphocyte egress from lymphoid organs.",
+      "authors": "Shiow LR et al.",
+      "journal": "Nature",
+      "year": "2006",
+      "cited_in_pmc": 760,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "18083102",
+      "title": "TAM receptors are pleiotropic inhibitors of the innate immune response.",
+      "authors": "Rothlin CV et al.",
+      "journal": "Cell",
+      "year": "2007",
+      "cited_in_pmc": 635,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27917412",
+      "title": "ZBP1/DAI is an innate sensor of influenza virus triggering the NLRP3 inflammasome and programmed cell death pathways.",
+      "authors": "Kuriakose T et al.",
+      "journal": "Sci Immunol",
+      "year": "2016",
+      "cited_in_pmc": 601,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21349431",
+      "title": "Type I interferon inhibits interleukin-1 production and inflammasome activation.",
+      "authors": "Guarda G et al.",
+      "journal": "Immunity",
+      "year": "2011",
+      "cited_in_pmc": 592,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21085181",
+      "title": "2'-O methylation of the viral mRNA cap evades host restriction by IFIT family members.",
+      "authors": "Daffis S et al.",
+      "journal": "Nature",
+      "year": "2010",
+      "cited_in_pmc": 590,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "16129706",
+      "title": "Type I interferons act directly on CD8 T cells to allow clonal expansion and memory formation in response to viral infection.",
+      "authors": "Kolumam GA et al.",
+      "journal": "J Exp Med",
+      "year": "2005",
+      "cited_in_pmc": 588,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "16413926",
+      "title": "Recognition of cytosolic DNA activates an IRF3-dependent innate immune response.",
+      "authors": "Stetson DB et al.",
+      "journal": "Immunity",
+      "year": "2006",
+      "cited_in_pmc": 548,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25525875",
+      "title": "Apoptotic caspases prevent the induction of type I interferons by mitochondrial DNA.",
+      "authors": "Rongvaux A et al.",
+      "journal": "Cell",
+      "year": "2014",
+      "cited_in_pmc": 541,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "8009221",
+      "9687534",
+      "10209048",
+      "10400797",
+      "11390995",
+      "11961557",
+      "12370359",
+      "12960379",
+      "16123129",
+      "16148148",
+      "17051153",
+      "17190817",
+      "17389237",
+      "17426143",
+      "24014876"
+    ],
+    "mp_terms": {
+      "32045": 63
+    },
+    "research_applications": [
+      "Human Diseases",
+      "Zika Virus"
+    ]
+  }
+}

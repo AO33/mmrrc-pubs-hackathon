@@ -1,0 +1,350 @@
+# Strain registry for the MMRRC hackathon demo set.
+#
+# The 20 strains are the most-ordered MMRRC mutant strains (orders over the
+# last three years) that have a released Genetic Quality Control (GQC) report.
+#
+# The unit of *literature harvesting and mechanism curation* is the MODEL: one
+# allele (or allele set) under one widely used name. The unit of the *catalog*
+# is the STRAIN: one MMRRC stock on one genetic background. A model can have
+# several strains (5XFAD and APP/PS1 are each offered on two backgrounds), and
+# the literature can only tell them apart when a paper cites a stock number.
+#
+# Fields
+#   aliases        names that, in a paper, almost always mean this allele set.
+#                  Harvested from title/abstract and from full text.
+#   guarded_aliases  spellings the search indexes cannot match as one word
+#                  ("5×FAD" is indexed as the words "5" and "FAD", which also
+#                  match the flavin cofactor). Harvested only when every
+#                  `requires` word group is present in the same field.
+#                  `fields` limits the alias to title/abstract (tiab) or
+#                  full text (body); default is both.
+#   first_report_year  year the model was first published. Papers found by
+#                  name alone and dated earlier are name collisions and are
+#                  dropped.
+#   loose_aliases  names that are shared with other alleles of the same gene
+#                  (e.g. "Ifnar1-/-"). Counted for context, never harvested.
+#   mgi_alleles    MGI allele identifiers whose curated reference lists are
+#                  harvested. Taken from the catalog; listed here so the run
+#                  is explicit and reviewable.
+#   equivalent_stocks  other repository numbers for the same stock, as stated
+#                  in the catalog's "Other Names" field.
+#   disease_area   assigned quickly for the hackathon (partly with AI help);
+#                  a starting point, not a curated annotation.
+#   dismech_entries  dismech disorder files (kb/disorders/<name>.yaml) whose
+#                  pathograph the model is aligned to, where one exists.
+#
+# Allele-symbol spellings (e.g. "Scn1atm1Kea", "Scn1a tm1Kea") are added to
+# `aliases` automatically from the catalog and need not be listed.
+
+models:
+  - id: 5xfad
+    label: 5XFAD
+    disease_area: Alzheimer's disease
+    model_type: DISEASE_MODEL
+    dismech_entries: [Alzheimer_Disease]
+    mgi_alleles: ["MGI:3693208"]
+    aliases: ["5XFAD", "5X-FAD", "Tg6799"]
+    first_report_year: 2006
+    guarded_aliases:
+      - {phrase: "5 FAD", requires: ["mice|mouse", "amyloid|alzheimer"]}
+    loose_aliases: []
+    strains:
+      - mmrrc_id: 34848
+        center: JAX
+        orders_3y: 1141
+        label: 5XFAD, C57BL/6J congenic
+        background: C57BL/6J (congenic)
+        equivalent_stocks: [{repository: JAX, stock: "008730"}]
+      - mmrrc_id: 34840
+        center: JAX
+        orders_3y: 562
+        label: 5XFAD, B6;SJL mixed
+        background: B6;SJL (mixed)
+        equivalent_stocks: [{repository: JAX, stock: "006554"}]
+
+  - id: 3xtg_ad
+    label: 3xTg-AD
+    disease_area: Alzheimer's disease
+    model_type: DISEASE_MODEL
+    dismech_entries: [Alzheimer_Disease]
+    mgi_alleles: ["MGI:2672831", "MGI:1930937"]
+    aliases: ["3xTg-AD", "3xTgAD", "3xTg"]
+    first_report_year: 2003
+    guarded_aliases:
+      - {phrase: "3 Tg AD", requires: ["mice|mouse"]}
+      # "3×Tg mice" without "-AD": abstracts only. In full text the words "3"
+      # and "Tg" also meet across a figure reference ("Fig. 3. Tg mice ...").
+      - {phrase: "3 Tg", requires: ["mice|mouse", "alzheimer|amyloid|tau"], fields: [tiab]}
+    loose_aliases: ["triple-transgenic Alzheimer"]
+    strains:
+      - mmrrc_id: 34830
+        center: JAX
+        orders_3y: 341
+        label: 3xTg-AD
+        background: mixed B6;129 (STOCK)
+        equivalent_stocks: [{repository: JAX, stock: "004807"}]
+
+  - id: app_ps1
+    label: APP/PS1 (APPswe/PS1dE9, line 85)
+    disease_area: Alzheimer's disease
+    model_type: DISEASE_MODEL
+    dismech_entries: [Alzheimer_Disease]
+    mgi_alleles: ["MGI:3524957"]
+    aliases: ["APPswe/PS1dE9", "APPswe/PSEN1dE9", "APP/PS1dE9", "APPswe/PS1ΔE9", "APP/PS1ΔE9", "APPswe/PS1deltaE9", "APdE9"]
+    # "APP/PS1" on its own is used for at least three unrelated lines.
+    loose_aliases: ["APP/PS1"]
+    strains:
+      - mmrrc_id: 34829
+        center: JAX
+        orders_3y: 270
+        label: APP/PS1, B6;C3H mixed
+        background: B6J;C3H (mixed)
+        equivalent_stocks: [{repository: JAX, stock: "004462"}]
+      - mmrrc_id: 34832
+        center: JAX
+        orders_3y: 174
+        label: APP/PS1, C57BL/6J congenic
+        background: C57BL/6J (congenic)
+        equivalent_stocks: [{repository: JAX, stock: "005864"}]
+
+  - id: ifnar1_ko
+    label: Ifnar1 knockout (tm1Agt)
+    disease_area: viral infection (Zika and others)
+    model_type: SUSCEPTIBILITY_MODEL
+    dismech_entries: [Zika_Virus_Infectious_Disease]
+    mgi_alleles: ["MGI:1930950"]
+    aliases: ["A129 mice", "A129 mouse"]
+    loose_aliases: ["Ifnar1-/-", "IFNAR-/-", "Ifnar1 knockout", "Ifnar1-deficient mice", "Ifnar1 KO"]
+    strains:
+      - mmrrc_id: 32045
+        center: JAX
+        orders_3y: 114
+        label: Ifnar1 KO, C57BL/6J congenic
+        background: C57BL/6J (congenic; allele region 129S2)
+        equivalent_stocks: [{repository: JAX, stock: "010830"}]
+
+  - id: tg_swdi
+    label: Tg-SwDI
+    disease_area: cerebral amyloid angiopathy
+    model_type: DISEASE_MODEL
+    dismech_entries: [Cerebral_Amyloid_Angiopathy]
+    mgi_alleles: ["MGI:3721992"]
+    aliases: ["Tg-SwDI", "TgSwDI", "APPSwDI", "SwDI mice"]
+    loose_aliases: []
+    strains:
+      - mmrrc_id: 34843
+        center: JAX
+        orders_3y: 90
+        label: Tg-SwDI
+        background: C57BL/6 (mixed B6 substrains)
+        equivalent_stocks: [{repository: JAX, stock: "007027"}]
+
+  - id: lrat_cre
+    label: Lrat-cre
+    disease_area: liver fibrosis
+    model_type: TOOL_STRAIN
+    dismech_entries: [Liver_Cirrhosis]
+    mgi_alleles: []
+    aliases: ["Lrat-Cre", "LratCre"]
+    loose_aliases: []
+    strains:
+      - mmrrc_id: 69595
+        center: JAX
+        orders_3y: 62
+        label: Lrat-cre
+        background: C57BL/6J
+        equivalent_stocks: []
+
+  - id: scn1a_ko
+    label: Scn1a knockout (tm1Kea)
+    disease_area: Dravet syndrome / epilepsy
+    model_type: DISEASE_MODEL
+    dismech_entries: [Dravet_syndrome]
+    mgi_alleles: ["MGI:5510417"]
+    aliases: []
+    loose_aliases: ["Scn1a+/-", "Scn1a heterozygous", "Dravet syndrome mouse model", "Dravet mice"]
+    strains:
+      - mmrrc_id: 37107
+        center: JAX
+        orders_3y: 60
+        label: Scn1a KO, 129S
+        background: 129S1;129S6 (mixed 129S)
+        equivalent_stocks: []
+
+  - id: twist1_flox
+    label: Twist1 flox (tm2Bhr)
+    disease_area: craniosynostosis
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:3768516"]
+    aliases: []
+    loose_aliases: ["Twist1 flox", "Twist1fl/fl", "Twist1 floxed", "Twist1 f/f", "Twist1 conditional knockout"]
+    strains:
+      - mmrrc_id: 16842
+        center: UNC
+        orders_3y: 47
+        label: Twist1 flox
+        background: B6;129S7 (mixed)
+        equivalent_stocks: []
+
+  - id: smarca4_flox
+    label: Smarca4 (Brg1) flox
+    disease_area: cancer (SWI/SNF)
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:3605892"]
+    aliases: []
+    loose_aliases: ["Brg1 fl/fl", "Brg1flox", "Brg1 floxed", "Brg1 f/f", "Smarca4 flox", "Smarca4fl/fl", "Smarca4 floxed"]
+    strains:
+      - mmrrc_id: 36548
+        center: UNC
+        orders_3y: 18
+        label: Smarca4 flox
+        background: mixed (STOCK)
+        equivalent_stocks: []
+
+  - id: itga8_creert2
+    label: Itga8-CreERT2
+    disease_area: kidney mesangium / fibrosis
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:7529623"]
+    aliases: ["Itga8-CreERT2", "Itga8-CreER", "Itga8CreERT2"]
+    loose_aliases: []
+    strains:
+      - mmrrc_id: 69930
+        center: UNC
+        orders_3y: 18
+        label: Itga8-CreERT2
+        background: C57BL/6J (congenic; allele region 129S6)
+        equivalent_stocks: []
+
+  - id: foxp3_dtr
+    label: Foxp3-DTR (DEREG)
+    disease_area: regulatory T cells / autoimmunity
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:3849080"]
+    aliases: ["DEREG mice", "DEREG mouse", "Foxp3-DTR/EGFP"]
+    # "Foxp3-DTR" also names the unrelated Foxp3 knock-in allele (tm3Ayr).
+    loose_aliases: ["Foxp3-DTR", "Foxp3DTR"]
+    strains:
+      - mmrrc_id: 32050
+        center: JAX
+        orders_3y: 17
+        label: Foxp3-DTR (DEREG)
+        background: C57BL/6J (incipient congenic)
+        equivalent_stocks: []
+
+  - id: mrgprd_cre
+    label: Mrgprd-cre
+    disease_area: pain / sensory neurons
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:3852395"]
+    aliases: []
+    loose_aliases: ["Mrgprd-Cre", "MrgprdCre", "MrgD-Cre"]
+    strains:
+      - mmrrc_id: 36118
+        center: UNC
+        orders_3y: 12
+        label: Mrgprd-cre
+        background: C57BL/6N (incipient congenic)
+        equivalent_stocks: []
+
+  - id: nras_q61r
+    label: Nras Q61R + Tyr-creERT2
+    disease_area: melanoma
+    model_type: DISEASE_MODEL
+    dismech_entries: []
+    mgi_alleles: ["MGI:5645358", "MGI:3641203"]
+    aliases: ["LSL-NrasQ61R", "LSL-Nras Q61R", "NrasLSL-Q61R", "Nras LSL-Q61R", "LSL-Nras61R", "TN61R"]
+    loose_aliases: ["Tyr-CreERT2", "Tyr::CreERT2"]
+    strains:
+      - mmrrc_id: 43604
+        center: UNC
+        orders_3y: 12
+        label: Nras Q61R + Tyr-creERT2
+        background: C57BL/6 (incipient congenic)
+        equivalent_stocks: []
+
+  - id: f2rl3_ko
+    label: F2rl3 (PAR4) knockout
+    disease_area: platelets / thrombosis
+    model_type: DISEASE_MODEL
+    dismech_entries: []
+    mgi_alleles: ["MGI:2182919"]
+    aliases: []
+    # "Par-4" is also the name of an unrelated gene (Pawr).
+    loose_aliases: ["PAR4-/-", "F2rl3-/-", "PAR4 knockout mice", "PAR4-deficient mice"]
+    strains:
+      - mmrrc_id: 15231
+        center: UNC
+        orders_3y: 10
+        label: F2rl3 KO
+        background: C57BL/6J (congenic; allele region 129S4)
+        equivalent_stocks: []
+
+  - id: klf4_flox
+    label: Klf4 flox (tm1Khk)
+    disease_area: cancer / epithelial biology
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:2183917"]
+    aliases: []
+    loose_aliases: ["Klf4 fl/fl", "Klf4flox", "Klf4 floxed", "Klf4 f/f", "Klf4loxP"]
+    strains:
+      - mmrrc_id: 29877
+        center: MU
+        orders_3y: 8
+        label: Klf4 flox
+        background: C57BL/6J (congenic; allele region 129S6)
+        equivalent_stocks: []
+
+  - id: sst1_congenic
+    label: Sst1 congenic (B6.Sst1-S)
+    disease_area: tuberculosis susceptibility
+    model_type: SUSCEPTIBILITY_MODEL
+    dismech_entries: [Tuberculosis]
+    mgi_alleles: []
+    aliases: ["B6.Sst1S", "B6J.C3-Sst1", "B6.C3H-sst1", "B6-sst1S", "sst1S", "sst1-susceptible"]
+    loose_aliases: ["Sst1 locus", "C3HeB/FeJ"]
+    strains:
+      - mmrrc_id: 43908
+        center: UNC
+        orders_3y: 8
+        label: Sst1 congenic
+        background: C57BL/6 (congenic; Sst1 region C3HeB/FeJ)
+        equivalent_stocks: []
+
+  - id: apol1_g0
+    label: human APOL1 G0 transgene
+    disease_area: APOL1 kidney disease
+    model_type: DISEASE_MODEL
+    dismech_entries: []
+    mgi_alleles: []
+    aliases: ["BAC/APOL1", "BAC-APOL1", "APOL1-G0 mice", "APOL1 BAC transgenic", "hAPOL1_G0"]
+    loose_aliases: ["APOL1 transgenic mice"]
+    strains:
+      - mmrrc_id: 69638
+        center: UCD
+        orders_3y: 8
+        label: APOL1 G0 transgene
+        background: FVB/N
+        equivalent_stocks: []
+
+  - id: ugcg_flox
+    label: Ugcg flox (tm4Rlp)
+    disease_area: glycosphingolipid metabolism
+    model_type: TOOL_STRAIN
+    dismech_entries: []
+    mgi_alleles: ["MGI:4442647"]
+    aliases: []
+    loose_aliases: ["Ugcg flox", "Ugcgfl/fl", "Ugcg floxed", "Ugcg f/f", "Ugcgflox"]
+    strains:
+      - mmrrc_id: 43532
+        center: UCD
+        orders_3y: 6
+        label: Ugcg flox
+        background: C57BL/6 (incipient congenic; allele region 129S6)
+        equivalent_stocks: []

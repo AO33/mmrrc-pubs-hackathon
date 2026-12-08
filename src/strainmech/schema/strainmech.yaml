@@ -1,0 +1,528 @@
+id: https://w3id.org/strainmech
+name: strainmech
+title: Strain mechanism cards
+description: >-
+  Data model for a literature-grounded mechanism card describing one mouse model
+  (an allele set distributed as one or more MMRRC stocks). The shapes mirror the
+  dismech disease schema on purpose: evidence items, ontology term descriptors,
+  mechanism nodes with causal `downstream` edges, and model-to-mechanism links
+  use the same slot names and value sets, so a card can be exported as a dismech
+  `animal_models` entry without translation.
+license: https://creativecommons.org/publicdomain/zero/1.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  strainmech: https://w3id.org/strainmech/
+  MMRRC: "https://www.mmrrc.org/catalog/sds.php?mmrrc_id="
+  MGI: "https://www.informatics.jax.org/accession/MGI:"
+  MP: http://purl.obolibrary.org/obo/MP_
+  MONDO: http://purl.obolibrary.org/obo/MONDO_
+  GO: http://purl.obolibrary.org/obo/GO_
+  CL: http://purl.obolibrary.org/obo/CL_
+  UBERON: http://purl.obolibrary.org/obo/UBERON_
+  PMID: https://pubmed.ncbi.nlm.nih.gov/
+default_prefix: strainmech
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  ModelCard:
+    tree_root: true
+    description: >-
+      Everything curated about one mouse model. The unit is the allele set under
+      its common name ("5XFAD"); the MMRRC stocks that carry it are listed in
+      `strains`, because most papers name the model without saying which stock
+      or background was used.
+    attributes:
+      id:
+        description: Model identifier, matching `config/strains.yaml`.
+        required: true
+        identifier: true
+      name:
+        description: Common name of the model.
+        required: true
+      model_type:
+        range: ModelTypeEnum
+        required: true
+      summary:
+        description: >-
+          Two to four sentences a catalog reader can take away: what the model
+          is, what it reproduces, and the caveat that matters most.
+        required: true
+      strains:
+        range: StrainStock
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      genetic_components:
+        range: GeneticComponent
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      modeled_conditions:
+        description: Human diseases or biological questions the model is used for.
+        range: ModeledCondition
+        multivalued: true
+        inlined_as_list: true
+      mechanisms:
+        description: >-
+          Mechanism nodes of the model's own pathograph: what the genetic
+          alteration does, step by step, in the mouse.
+        range: Mechanism
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      phenotypes:
+        range: Phenotype
+        multivalued: true
+        inlined_as_list: true
+      human_alignment:
+        description: >-
+          How the model relates to each mechanism node of the human disease
+          pathograph in dismech. Same shape as dismech's `modeled_mechanisms`.
+        range: HumanMechanismLink
+        multivalued: true
+        inlined_as_list: true
+      modifiers:
+        description: >-
+          Factors that change what the model shows: genetic background, sex,
+          age, parental origin of a transgene, zygosity, transgene instability.
+        range: Modifier
+        multivalued: true
+        inlined_as_list: true
+      applications:
+        description: What the model is used for in practice.
+        range: Application
+        multivalued: true
+        inlined_as_list: true
+      limitations:
+        description: Caveats that are not modifiers (what the model cannot show).
+        range: Limitation
+        multivalued: true
+        inlined_as_list: true
+      catalog_suggestions:
+        description: Concrete, evidence-backed additions to the MMRRC catalog record.
+        range: CatalogSuggestion
+        multivalued: true
+        inlined_as_list: true
+      curation:
+        range: CurationRecord
+        required: true
+
+  StrainStock:
+    description: One MMRRC stock carrying the model's alleles on one genetic background.
+    attributes:
+      mmrrc_id:
+        description: MMRRC stock CURIE, e.g. MMRRC:034848-JAX.
+        required: true
+        pattern: "^MMRRC:\\d{6}-(JAX|UNC|UCD|MU)$"
+      rrid:
+        required: true
+        pattern: "^RRID:MMRRC_\\d{6}-(JAX|UNC|UCD|MU)$"
+      strain_designation:
+        description: Full strain nomenclature as printed in the catalog.
+        required: true
+      background:
+        description: Genetic background in plain words.
+        required: true
+      equivalent_stocks:
+        description: Other repository identifiers for the same stock, e.g. "JAX:008730".
+        multivalued: true
+      gqc_summary:
+        description: >-
+          The MMRRC Genetic Quality Control summary, quoted from the catalog
+          record. Not paraphrased.
+      gqc_report_url:
+        range: uri
+      notes: {}
+
+  GeneticComponent:
+    description: One engineered or selected genetic element of the model.
+    attributes:
+      name:
+        required: true
+      component_type:
+        range: GeneticComponentTypeEnum
+        required: true
+      allele:
+        description: MGI allele record, where one exists.
+        range: Term
+      genes:
+        description: >-
+          Genes carried, expressed or disrupted, named in their own species:
+          `hgnc:` for a human transgene, `MGI:` for a mouse gene.
+        range: TermDescriptor
+        multivalued: true
+        inlined_as_list: true
+      variants:
+        description: Sequence variants carried, in the paper's own notation.
+        multivalued: true
+      regulatory_elements:
+        description: Promoter or other elements driving expression.
+      description:
+        required: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+
+  ModeledCondition:
+    attributes:
+      name:
+        required: true
+      disease_term:
+        range: TermDescriptor
+      dismech_entry:
+        description: dismech disorder file stem (kb/disorders/<stem>.yaml), where the disease is curated there.
+      relationship:
+        range: ConditionRelationshipEnum
+        required: true
+      description:
+        required: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+
+  Mechanism:
+    description: >-
+      One node of the model's pathograph. `name` is the node's key: causal
+      edges, modifiers and alignment links refer to it verbatim.
+    attributes:
+      name:
+        required: true
+      description:
+        required: true
+      biological_scale:
+        range: BiologicalScaleEnum
+      onset:
+        description: Age at which the change is first reported, in the paper's units.
+      cell_types:
+        range: TermDescriptor
+        multivalued: true
+        inlined_as_list: true
+      biological_processes:
+        range: TermDescriptor
+        multivalued: true
+        inlined_as_list: true
+      locations:
+        range: TermDescriptor
+        multivalued: true
+        inlined_as_list: true
+      downstream:
+        range: CausalEdge
+        multivalued: true
+        inlined_as_list: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      notes: {}
+
+  CausalEdge:
+    description: A causal step from the enclosing mechanism to another node.
+    attributes:
+      target:
+        description: Bare `name` of a mechanism or phenotype in the same card.
+        required: true
+      description: {}
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+
+  Phenotype:
+    attributes:
+      name:
+        required: true
+      phenotype_term:
+        description: Mammalian Phenotype (MP) term.
+        range: TermDescriptor
+      description: {}
+      onset:
+        description: Age at first report, in the paper's units.
+      genotype:
+        description: Zygosity or genotype in which the phenotype is reported.
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+        required: true
+      notes: {}
+
+  HumanMechanismLink:
+    description: >-
+      The model's relationship to one mechanism node of a human disease in
+      dismech. A context-of-use statement: "informative for this node", not
+      "a good model".
+    attributes:
+      dismech_entry:
+        description: dismech disorder file stem.
+        required: true
+      target:
+        description: Exact `name` of a pathophysiology node in that dismech entry.
+        required: true
+      relationship:
+        range: ModelMechanismRelationshipEnum
+        required: true
+      fidelity:
+        range: ModelFidelityEnum
+      description:
+        required: true
+      limitations:
+        description: >-
+          The specific translational caveat. Required for
+          FAILS_TO_RECAPITULATE and PARTIALLY_RECAPITULATES.
+      model_mechanisms:
+        description: Names of this card's mechanism or phenotype nodes that ground the link.
+        multivalued: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+
+  Modifier:
+    attributes:
+      name:
+        required: true
+      modifier_type:
+        range: ModifierTypeEnum
+        required: true
+      description:
+        description: What changes, in which direction, and by how much where reported.
+        required: true
+      affects:
+        description: Names of the mechanism or phenotype nodes the modifier changes.
+        multivalued: true
+      strains:
+        description: MMRRC stock CURIEs the statement applies to, when it is stock-specific.
+        multivalued: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+        required: true
+
+  Application:
+    attributes:
+      name:
+        required: true
+      description:
+        required: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+
+  Limitation:
+    attributes:
+      name:
+        required: true
+      description:
+        required: true
+      evidence:
+        range: EvidenceItem
+        multivalued: true
+        inlined_as_list: true
+
+  CatalogSuggestion:
+    description: A proposed change to a field of the MMRRC catalog record.
+    attributes:
+      field:
+        range: CatalogFieldEnum
+        required: true
+      suggestion:
+        description: The proposed text or term, ready for a curator to accept or reject.
+        required: true
+      rationale:
+        required: true
+      strains:
+        description: "MMRRC stock CURIEs the suggestion applies to (default: all)."
+        multivalued: true
+      terms:
+        description: Ontology terms proposed (for phenotype-term suggestions).
+        range: TermDescriptor
+        multivalued: true
+        inlined_as_list: true
+      supported_by:
+        description: References behind the suggestion (PMID CURIEs).
+        multivalued: true
+        pattern: "^PMID:\\d+$"
+
+  EvidenceItem:
+    description: >-
+      One quoted statement from one source. Same shape and rules as dismech:
+      `snippet` is an exact quote of the cited abstract (or of the catalog
+      record), never a paraphrase.
+    attributes:
+      reference:
+        description: "`PMID:<n>` or, for catalog text, `MMRRC:<stock id>`."
+        required: true
+        pattern: "^(PMID:\\d+|MMRRC:\\d{6}-(JAX|UNC|UCD|MU))$"
+        implements:
+          - linkml:authoritative_reference
+      reference_title: {}
+      supports:
+        range: EvidenceSupportEnum
+        required: true
+      evidence_source:
+        range: EvidenceSourceEnum
+        required: true
+      snippet:
+        description: Exact quote. Use " ... " to join two passages of the same abstract.
+        required: true
+        implements:
+          - linkml:excerpt
+      explanation:
+        description: Why the quote supports (or refutes) the statement it is attached to.
+        required: true
+
+  TermDescriptor:
+    description: A curator's wording plus the ontology term it is bound to.
+    attributes:
+      preferred_term:
+        required: true
+      term:
+        range: Term
+      modifier:
+        range: ModifierDirectionEnum
+
+  Term:
+    attributes:
+      id:
+        description: CURIE (MP, GO, CL, UBERON, MONDO, HP, CHEBI, MGI, hgnc).
+        required: true
+        pattern: "^(MP|GO|CL|UBERON|MONDO|HP|CHEBI|MGI|hgnc|NCBITaxon):[A-Za-z0-9_]+$"
+      label:
+        description: The term's own label, copied from the source.
+        required: true
+
+  CurationRecord:
+    attributes:
+      status:
+        range: CurationStatusEnum
+        required: true
+      curated_by:
+        required: true
+      date:
+        required: true
+      corpus_harvested:
+        description: Date of the literature harvest the evidence pack was built from.
+      dismech_commit:
+        description: Commit of monarch-initiative/dismech the alignment targets were read from.
+      notes: {}
+
+enums:
+  ModelTypeEnum:
+    permissible_values:
+      DISEASE_MODEL:
+        description: The alleles themselves produce a disease-like phenotype.
+      SUSCEPTIBILITY_MODEL:
+        description: A host that becomes informative once challenged (infection, injury, diet).
+      TOOL_STRAIN:
+        description: A genetic tool (Cre driver, floxed allele, reporter, depletion system) with no phenotype of its own intended.
+
+  GeneticComponentTypeEnum:
+    permissible_values:
+      TRANSGENE: {}
+      TARGETED_KNOCKOUT: {}
+      KNOCK_IN: {}
+      CONDITIONAL_FLOXED: {}
+      CONDITIONAL_ACTIVATABLE:
+        description: An allele silent until Cre removes a stop cassette (lox-stop-lox).
+      CRE_DRIVER: {}
+      INDUCIBLE_CRE_DRIVER: {}
+      CONGENIC_INTERVAL:
+        description: A naturally occurring chromosomal segment moved onto another background.
+      REPORTER_OR_DEPLETION_CASSETTE: {}
+
+  ConditionRelationshipEnum:
+    permissible_values:
+      MODELS:
+        description: Reproduces the disease broadly.
+      MODELS_ASPECT:
+        description: Reproduces a defined part of the disease.
+      SUSCEPTIBLE_HOST:
+        description: Permits or worsens the disease when challenged.
+      TOOL_FOR:
+        description: Used to manipulate or label cells relevant to the disease.
+
+  BiologicalScaleEnum:
+    permissible_values:
+      MOLECULAR: {}
+      CELLULAR: {}
+      TISSUE: {}
+      ORGANISM: {}
+
+  ModelMechanismRelationshipEnum:
+    description: Same values as dismech.
+    permissible_values:
+      RECAPITULATES: {}
+      PARTIALLY_RECAPITULATES: {}
+      FAILS_TO_RECAPITULATE: {}
+      PERTURBS: {}
+      MEASURES: {}
+      RESCUES: {}
+
+  ModelFidelityEnum:
+    permissible_values:
+      HIGH: {}
+      MODERATE: {}
+      LOW: {}
+      UNKNOWN: {}
+
+  ModifierTypeEnum:
+    permissible_values:
+      GENETIC_BACKGROUND: {}
+      SEX: {}
+      AGE: {}
+      PARENTAL_ORIGIN: {}
+      ZYGOSITY: {}
+      TRANSGENE_INSTABILITY:
+        description: Copy-number loss, silencing or drift of expression over generations.
+      PASSENGER_VARIANT:
+        description: A linked or segregating variant unrelated to the engineered allele.
+      ENVIRONMENT:
+        description: Housing, diet, microbiome, pathogen status.
+      OTHER: {}
+
+  CatalogFieldEnum:
+    permissible_values:
+      PHENOTYPE_TERMS: {}
+      PHENOTYPE_DESCRIPTION: {}
+      REFERENCES: {}
+      RESEARCH_APPLICATIONS: {}
+      SPECIAL_CONSIDERATIONS: {}
+      SUGGESTED_CONTROLS: {}
+      NOMENCLATURE: {}
+      DISEASE_ANNOTATION: {}
+
+  EvidenceSupportEnum:
+    permissible_values:
+      SUPPORT: {}
+      REFUTE: {}
+      NO_EVIDENCE: {}
+
+  EvidenceSourceEnum:
+    description: The kind of study the quoted text reports (same values as dismech).
+    permissible_values:
+      MODEL_ORGANISM: {}
+      IN_VITRO: {}
+      HUMAN_CLINICAL: {}
+      COMPUTATIONAL: {}
+      OTHER:
+        description: Reviews, resource descriptions and catalog records.
+
+  ModifierDirectionEnum:
+    permissible_values:
+      INCREASED: {}
+      DECREASED: {}
+      ABNORMAL: {}
+
+  CurationStatusEnum:
+    permissible_values:
+      AI_DRAFT:
+        description: Written by an AI agent and machine-validated; not reviewed by a domain expert.
+      EXPERT_REVIEWED: {}

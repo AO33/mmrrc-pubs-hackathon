@@ -1,0 +1,96 @@
+{
+  "model": "sst1_congenic",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"b6 sst1s\"[tiab:~0] OR \"b6 c3h sst1\"[tiab:~0] OR \"b6 sst1s\"[tiab:~0] OR \"b6j c3 sst1\"[tiab:~0] OR \"sst1 susceptible\"[tiab:~0] OR sst1s[tiab])",
+      "hits": 23
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"B6-sst1S\"[body] OR \"B6.C3H-sst1\"[body] OR \"B6.Sst1S\"[body] OR \"B6J.C3-Sst1\"[body] OR \"sst1-susceptible\"[body] OR \"sst1S\"[body])",
+      "hits": 80
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 43908,
+      "target": "MMRRC:043908-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_043908\" OR \"MMRRC_43908\" OR \"MMRRC 043908\" OR \"MMRRC 43908\" OR \"043908-UNC\" OR \"43908-UNC\" OR \"MMRRC stock 043908\" OR \"MMRRC stock 43908\" OR \"MMRRC strain 043908\" OR \"MMRRC strain 43908\")",
+      "hits": 9
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 43908,
+      "target": "MMRRC:043908-UNC",
+      "strictness": "loose",
+      "query": "(\"043908\" OR \"43908\") AND (MMRRC OR \"Mutant Mouse\") AND (\"B6-sst1S\" OR \"B6.C3H-sst1\" OR \"B6.Sst1S\" OR \"B6J.C3-Sst1\" OR \"C3HeB/FeJ\" OR \"Sp110\" OR \"Sst1 locus\" OR \"sst1-susceptible\" OR \"sst1S\")",
+      "hits": 9
+    }
+  ],
+  "channel_counts": {
+    "catalog": 5,
+    "stock_cited": 9,
+    "mgi_curated": 0,
+    "name_title_abstract": 23,
+    "name_fulltext": 61
+  },
+  "names_searched": [
+    "B6-sst1S",
+    "B6.C3H-sst1",
+    "B6.Sst1S",
+    "B6J.C3-Sst1",
+    "sst1-susceptible",
+    "sst1S"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Sst1 locus",
+      "pmc_body_hits": 107,
+      "pubmed_title_abstract_hits": 20
+    },
+    {
+      "alias": "C3HeB/FeJ",
+      "pmc_body_hits": 1868,
+      "pubmed_title_abstract_hits": 545
+    }
+  ],
+  "mgi": [],
+  "catalog_pmids": [
+    "15815631",
+    "19330024",
+    "19443700",
+    "23319735",
+    "24009502"
+  ],
+  "stock_verification": {
+    "43908": {
+      "candidates": 9,
+      "verified": 9,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 5,
+    "stock_cited": 9,
+    "mgi_curated": 0,
+    "name_title_abstract": 18,
+    "name_fulltext": 56
+  },
+  "papers_total": 88,
+  "name_in_pmc_body": 80
+}

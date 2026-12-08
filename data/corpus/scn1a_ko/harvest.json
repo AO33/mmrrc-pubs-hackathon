@@ -1,0 +1,104 @@
+{
+  "model": "scn1a_ko",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"scn1a tm1kea\"[tiab:~0] OR scn1atm1kea[tiab])",
+      "hits": 4
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Scn1a tm1Kea\"[body] OR \"Scn1atm1Kea\"[body])",
+      "hits": 57
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 37107,
+      "target": "MMRRC:037107-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_037107\" OR \"MMRRC_37107\" OR \"MMRRC 037107\" OR \"MMRRC 37107\" OR \"037107-JAX\" OR \"37107-JAX\" OR \"MMRRC stock 037107\" OR \"MMRRC stock 37107\" OR \"MMRRC strain 037107\" OR \"MMRRC strain 37107\")",
+      "hits": 43
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 37107,
+      "target": "MMRRC:037107-JAX",
+      "strictness": "loose",
+      "query": "(\"037107\" OR \"37107\") AND (MMRRC OR Jackson OR JAX) AND (\"Dravet mice\" OR \"Dravet syndrome mouse model\" OR \"Scn1a\" OR \"Scn1a heterozygous\" OR \"Scn1a+/-\")",
+      "hits": 48
+    }
+  ],
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 48,
+    "mgi_curated": 63,
+    "name_title_abstract": 4,
+    "name_fulltext": 56
+  },
+  "names_searched": [
+    "Scn1a tm1Kea",
+    "Scn1atm1Kea"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Scn1a+/-",
+      "pmc_body_hits": 6026,
+      "pubmed_title_abstract_hits": 1873
+    },
+    {
+      "alias": "Scn1a heterozygous",
+      "pmc_body_hits": 62,
+      "pubmed_title_abstract_hits": 30
+    },
+    {
+      "alias": "Dravet syndrome mouse model",
+      "pmc_body_hits": 81,
+      "pubmed_title_abstract_hits": 20
+    },
+    {
+      "alias": "Dravet mice",
+      "pmc_body_hits": 65,
+      "pubmed_title_abstract_hits": 13
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:5510417",
+      "references": 63
+    }
+  ],
+  "catalog_pmids": [
+    "24152123",
+    "24434335"
+  ],
+  "stock_verification": {
+    "37107": {
+      "candidates": 48,
+      "verified": 42,
+      "rejected": 0,
+      "strict_unverifiable": 6,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 48,
+    "mgi_curated": 30,
+    "name_title_abstract": 1,
+    "name_fulltext": 17
+  },
+  "papers_total": 98,
+  "name_in_pmc_body": 57
+}

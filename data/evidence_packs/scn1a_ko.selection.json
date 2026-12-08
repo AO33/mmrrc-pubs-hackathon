@@ -1,0 +1,902 @@
+[
+  {
+    "pmid": "24152123",
+    "year": "2014",
+    "tier": "catalog",
+    "cited_in_pmc": 127,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: genetic background",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic"
+    ]
+  },
+  {
+    "pmid": "24434335",
+    "year": "2014",
+    "tier": "catalog",
+    "cited_in_pmc": 116,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "topic: Neurons"
+    ]
+  },
+  {
+    "pmid": "42926085",
+    "year": "2027",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "modifier: sex",
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Hyperthermia",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32848094",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 204,
+    "reasons": [
+      "most cited",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Sudden Unexpected Death in Epilepsy"
+    ]
+  },
+  {
+    "pmid": "30104343",
+    "year": "2018",
+    "tier": "stock_cited",
+    "cited_in_pmc": 100,
+    "reasons": [
+      "most cited",
+      "cites stock 037107-JAX",
+      "modifier: sex",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "topic: Interneurons",
+      "topic: Action Potentials"
+    ]
+  },
+  {
+    "pmid": "31943325",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 96,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic"
+    ]
+  },
+  {
+    "pmid": "29487082",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 83,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28491900",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 76,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28490751",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 56,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel"
+    ]
+  },
+  {
+    "pmid": "31282864",
+    "year": "2019",
+    "tier": "stock_cited",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "most cited",
+      "cites stock 037107-JAX",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Interneurons"
+    ]
+  },
+  {
+    "pmid": "32102923",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "most cited",
+      "cites stock 037107-JAX",
+      "modifier: sex",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Seizures",
+      "topic: Interneurons"
+    ]
+  },
+  {
+    "pmid": "27768696",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 49,
+    "reasons": [
+      "most cited",
+      "modifier: genetic background",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "topic: Epilepsy"
+    ]
+  },
+  {
+    "pmid": "35354025",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "most cited",
+      "cites stock 037107-JAX",
+      "recent and cited",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Parvalbumins"
+    ]
+  },
+  {
+    "pmid": "34384142",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Epilepsy",
+      "topic: Cannabidiol",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28556246",
+    "year": "2017",
+    "tier": "stock_cited",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30868126",
+    "year": "2019",
+    "tier": "stock_cited",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "modifier: genetic background",
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35212623",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 34,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "recent and cited",
+      "topic: Epilepsies, Myoclonic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32608111",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Cannabidiol",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37310860",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "recent and cited",
+      "topic: Epilepsies, Myoclonic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32321192",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Cannabidiol",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33676317",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "cites stock 037107-JAX",
+      "topic: Seizures",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35606653",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "modifier: genetic background",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38862622",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "modifier: genetic background",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38659879",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: genetic background",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26656780",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "modifier: genetic background",
+      "modifier: age / time course",
+      "topic: Epilepsy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30347190",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "modifier: genetic background",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34086081",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "modifier: genetic background",
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31045243",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "modifier: genetic background",
+      "topic: Seizures",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37206664",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "modifier: genetic background",
+      "modifier: transgene / allele behaviour",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39390983",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40203292",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "modifier: sex",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38777288",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 22,
+    "reasons": [
+      "modifier: sex",
+      "recent and cited",
+      "topic: Seizures",
+      "topic: Neurons",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35487274",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "modifier: sex",
+      "recent and cited",
+      "topic: Epilepsy",
+      "topic: Sudden Unexpected Death in Epilepsy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34980287",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "modifier: sex",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38443186",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "modifier: sex",
+      "recent and cited",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "topic: Interneurons",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29127345",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: Anticonvulsants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36701411",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Cannabidiol",
+      "topic: Hyperthermia",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42495533",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24862204",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 47,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Seizures",
+      "topic: Anticonvulsants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34843701",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "topic: Seizures",
+      "topic: Interneurons",
+      "topic: Action Potentials",
+      "topic: Parvalbumins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30996233",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 28,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33998858",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 15,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Seizures",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32394465",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 13,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35219855",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "recent and cited",
+      "topic: Epilepsies, Myoclonic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37665666",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37901435",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35523580",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "recent and cited",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34822817",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "recent and cited",
+      "topic: Anticonvulsants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38593237",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "recent and cited",
+      "topic: Seizures",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36240080",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "recent and cited",
+      "topic: Epilepsy",
+      "topic: Sudden Unexpected Death in Epilepsy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39368670",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "recent and cited",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35844228",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40924494",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "recent and cited",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31870807",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "topic: Epilepsies, Myoclonic",
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34045209",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "topic: Epilepsies, Myoclonic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32114117",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41693565",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "topic: NAV1.1 Voltage-Gated Sodium Channel",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31445030",
+    "year": "2019",
+    "tier": "stock_cited",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "topic: Seizures",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36640370",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "topic: Seizures",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31693171",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "topic: Epilepsy",
+      "topic: Cannabidiol",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37119576",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "topic: Epilepsy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40331861",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "topic: Interneurons",
+      "topic: Action Potentials",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40974976",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "topic: Interneurons",
+      "topic: Action Potentials",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41074603",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "topic: Anticonvulsants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41574838",
+    "year": "2026",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "topic: Anticonvulsants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40622667",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "topic: Neurons",
+      "topic: Parvalbumins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42424614",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "topic: Neurons",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42257687",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "topic: Parvalbumins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42019822",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "topic: Hyperthermia",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34079465",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33344908",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36811143",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37452008",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42527551",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33732797",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37082241",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40672171",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41676493",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41676684",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41756866",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42856211",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  }
+]

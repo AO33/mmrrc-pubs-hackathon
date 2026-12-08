@@ -1,0 +1,334 @@
+{
+  "entry": "Alzheimer_Disease",
+  "name": "Alzheimer Disease",
+  "disease_term": {
+    "id": "MONDO:0004975",
+    "label": "Alzheimer disease"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1/kb/disorders/Alzheimer_Disease.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Alzheimer_Disease.html",
+  "dismech_commit": "e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "Amyloid Plaque Formation",
+      "description": "Accumulation of amyloid-beta proteins in the brain, forming extracellular plaques that disrupt cell function and communication between neurons.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Neurofibrillary Tangle Formation",
+        "Synaptic Dysfunction",
+        "Neuroinflammation"
+      ],
+      "evidence_items": 9
+    },
+    {
+      "name": "Neurofibrillary Tangle Formation",
+      "description": "Intracellular accumulation of hyperphosphorylated tau protein, forming twisted fibers that disrupt cellular transport and eventually lead to neuronal death.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Synaptic Dysfunction",
+        "Necroptotic Neuronal Death",
+        "Intercellular Tau Transmission via Extracellular Vesicles",
+        "Agnosia",
+        "Aphasia",
+        "Cortical and Entorhinal Neuronal Loss",
+        "Basal Forebrain Cholinergic Neuron Degeneration"
+      ],
+      "evidence_items": 10
+    },
+    {
+      "name": "Synaptic Dysfunction",
+      "description": "Progressive loss of synapses and impaired neurotransmitter signaling, leading to disrupted neuronal communication and cognitive decline.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Cortical Structural Connectivity Degeneration",
+        "Memory Loss"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Cortical Structural Connectivity Degeneration",
+      "description": "Loss and reorganization of long-range cortical connections disrupt large-scale brain-network communication during the preclinical and clinical Alzheimer disease continuum.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Memory Loss"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Neuroinflammation",
+      "description": "Chronic activation of immune responses in the brain, contributing to neuronal damage and disease progression.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Amyloid Plaque Formation",
+        "Neurofibrillary Tangle Formation",
+        "Oxidative Stress",
+        "Vascular Dysfunction",
+        "Senescent Cell Accumulation"
+      ],
+      "evidence_items": 15
+    },
+    {
+      "name": "Oxidative Stress",
+      "description": "Imbalance between the production of reactive oxygen species and the brain's ability to detoxify them, leading to cellular damage.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Synaptic Dysfunction"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "Mitochondrial Quality-Control Failure",
+      "description": "Impaired mitophagy and accumulation of damaged mitochondria are modeled as a mitochondrial stress layer that can feed into amyloid-beta accumulation, tau hyperphosphorylation, neuroinflammation, and cognitive decline.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Amyloid Plaque Formation",
+        "Neurofibrillary Tangle Formation",
+        "Memory Loss",
+        "Neuroinflammation"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Vascular Dysfunction",
+      "description": "Alterations in cerebral blood flow and blood-brain barrier integrity, contributing to neuronal dysfunction and amyloid accumulation.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Amyloid Plaque Formation",
+        "Synaptic Dysfunction"
+      ],
+      "evidence_items": 5
+    },
+    {
+      "name": "Glymphatic Clearance Failure",
+      "description": "Failure of the sleep-dependent perivascular (glymphatic) route by which cerebrospinal fluid exchanges with interstitial fluid and carries interstitial amyloid-beta out of the brain. This is a clearance arm distinct from the transcytotic blood-brain-barrier / LRP1 efflux route modeled in Vascular Dysfunction: it operates along perivascular spaces and depends on perivascular polarization of astroglial aquaporin-4, which is lost in aged and Alzheimer brains independently of age. Reduced clearance raises the steady-state interstitial amyloid-beta concentration and so feeds amyloid plaque formation rather than replacing it.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Amyloid Plaque Formation"
+      ],
+      "evidence_items": 5
+    },
+    {
+      "name": "Autophagy-Lysosomal Dysfunction",
+      "description": "Impaired autophagy and lysosomal degradation pathways leading to accumulation of protein aggregates and cellular dysfunction.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Amyloid Plaque Formation",
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "HSV-1 Reactivation in RORB+ Glutamatergic Neurons",
+      "description": "Latent herpes simplex virus 1 (HSV-1) reactivates specifically within RORB+ glutamatergic neurons — a cortical neuronal population selectively vulnerable in Alzheimer's disease. Petabase-scale mining of human sequencing data and single-nucleus analyses detect viral transcripts in this population in HEALTHY (but not pathological) post-mortem brain tissue, consistent with a model in which viral reactivation precedes the progressive loss of this neuronal population during dementia and so is no longer detectable in end-stage disease.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Synaptic Dysfunction"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Intercellular Tau Transmission via Extracellular Vesicles",
+      "description": "Pathological tau spreads cell to cell in Alzheimer's disease, in part by being packaged into neuronal extracellular vesicles (EVs) and released for uptake by recipient neurons (and microglia), where the delivered tau seeds aggregation of endogenous tau. The activity-regulated, capsid-forming neuronal protein Arc binds tau directly (with higher affinity for phosphorylated tau) and, together with the I-BAR protein IRSp53, drives release of seed-competent tau from dendrites in EVs. Arc and tau are co-packaged in mouse and human brain-derived EVs, and in human AD brain EVs Arc levels correlate with phosphorylated EV-tau. Loss of Arc reduces EV-tau and tau seeding potential and nearly abolishes neuron-to-neuron tau transmission, while causing intracellular tau to accumulate in donor neurons — consistent with EV-tau release being partly protective for the donor but a driver of pathology spread.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "PARP1-Mediated Parthanatos",
+      "description": "PARP1 (poly(ADP-ribose) polymerase 1) plays a dual role in Alzheimer's disease: physiological nuclear PARP1 activity is essential for DNA repair and memory consolidation, but overactivity triggered by oxidative stress and amyloid-beta-induced DNA damage leads to excessive NAD+ and ATP consumption. PARP1 overactivation causes NAD+ depletion, triggering AIF (apoptosis-inducing factor) release and formation of AIF-MIF complexes that drive parthanatos, a caspase-independent programmed cell-death mechanism. This PARP1-driven pathway converges with neuroinflammation (NF-κB pathway activation), mitophagy dysregulation, and disruption of SIRT1-mediated neuroprotection, collectively contributing to neuronal death and disease progression.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neuroinflammation",
+        "Oxidative Stress",
+        "Mitochondrial Quality-Control Failure"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Adaptive Immune T Cell Response to Tau Pathology",
+      "description": "Downstream of tau pathology and microglial activation, clonally expanded T cells — predominantly CD8+ cytotoxic T cells — infiltrate the brain in a spatiotemporal pattern that tracks tau (not amyloid) pathology and correlates with neuronal loss. Microglia are required to recruit these T cells; once in the parenchyma the cells shift from activated toward exhausted states with restricted TCR clonality, and IFN-gamma/PD-1 signaling amplifies neurodegeneration. Depletion of T cells (or of microglia) is neuroprotective in tauopathy models, and IFN-gamma or PD-1 blockade reduces brain atrophy, identifying the adaptive immune response as an active, druggable contributor to tau-driven neurodegeneration rather than a bystander.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Synaptic Dysfunction"
+      ],
+      "evidence_items": 7
+    },
+    {
+      "name": "Muscarinic M1 Receptor Signaling Loss",
+      "description": "Loss of signaling through the M1 muscarinic acetylcholine receptor, arising either from degeneration of basal forebrain cholinergic input or from sustained pharmacologic antagonism by anticholinergic drugs. M1 signaling tonically favors non-amyloidogenic ADAM17-mediated alpha-secretase cleavage of APP and restrains GSK3-beta; withdrawing it shifts APP processing toward the amyloidogenic route and permits tau hyperphosphorylation.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Amyloid Plaque Formation",
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Basal Forebrain Cholinergic Neuron Degeneration",
+      "description": "Selective degeneration of the cholinergic projection neurons of the nucleus basalis of Meynert, the main source of acetylcholine to the cerebral cortex. More than three quarters of these neurons are lost in Alzheimer disease, which accounts for the cortical deficit in presynaptic cholinergic markers and is the deficit cholinesterase inhibitors are given to offset. In vivo volumetry places this loss early, ahead of entorhinal atrophy and of memory impairment.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Muscarinic M1 Receptor Signaling Loss",
+        "Cortical and Entorhinal Neuronal Loss",
+        "Memory Loss"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Cortical and Entorhinal Neuronal Loss",
+      "description": "Loss of neurons from the entorhinal cortex, hippocampal formation and association neocortex, the substrate of the cerebral atrophy seen on imaging. Layer II entorhinal neurons, which give rise to the perforant pathway into the hippocampus, are already reduced by about 60% at the mildest clinically detectable stage. Neuron loss tracks neurofibrillary tangle burden and disease duration, but not plaque or amyloid burden, and it exceeds the number of tangle-bearing neurons many times over.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Memory Loss"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Complement-Mediated Microglial Synapse Elimination",
+      "description": "Microglia actively engulf and remove structurally intact synapses after those synapses are tagged by the classical complement cascade. C1q binds perisynaptic membranes, C3 opsonizes the synapse, and microglia engage it through complement receptor 3 (CR3, the ITGAM/ITGB2 heterodimer). This is the same pathway that prunes surplus synapses during normal development, reactivated in the adult brain. Both soluble amyloid-beta oligomers and phosphorylated tau drive it, so it is a point at which the two proteinopathies converge on one cellular execution step. Because synapse loss is the pathological change that correlates best with cognitive decline, this node supplies the cellular mechanism that the Synaptic Dysfunction node otherwise leaves implicit.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Synaptic Dysfunction"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "Neuronal Endosomal-Lysosomal Acidification Failure",
+      "description": "Activation and enlargement of Rab5-positive early endosomes is the earliest recognized intraneuronal change in sporadic Alzheimer disease, present in neocortical pyramidal neurons at preclinical stages and, in Down syndrome, decades before classical neuropathology. The APP beta-C-terminal fragment (APP-βCTF) — not amyloid-beta itself — binds the v-ATPase V0a1 subunit and competitively blocks assembly of the V1 subcomplex, so autolysosomes fail to acidify and cathepsins are not activated. Amyloid-beta then accumulates inside enlarged, de-acidified autolysosomes; in the most compromised neurons these vacuoles pack into perikaryal rosettes (the PANTHOS pattern) before lysosomal membrane permeabilization kills the cell. This node therefore models amyloid pathology as beginning inside the neuron.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Amyloid Plaque Formation",
+        "Autophagy-Lysosomal Dysfunction"
+      ],
+      "evidence_items": 8
+    },
+    {
+      "name": "Selective Vulnerability of RORB+ Entorhinal Excitatory Neurons",
+      "description": "Neuronal loss in Alzheimer disease is not uniform. Entorhinal cortex layer II excitatory neurons and locus coeruleus noradrenergic neurons degenerate first and disproportionately, and within the entorhinal cortex the vulnerable excitatory population is marked by RORB. These neurons are selectively susceptible to neurofibrillary inclusion and are depleted as pathology advances, while neighbouring populations in the same tissue are relatively spared. This node models cell-intrinsic vulnerability as a determinant of where the disease starts, which aggregate burden alone does not explain.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 6
+    },
+    {
+      "name": "Necroptotic Neuronal Death",
+      "description": "Neurons die by necroptosis — a caspase-independent, programmed form of necrosis in which RIPK1 and RIPK3 assemble a necrosome in which RIPK3 phosphorylates and activates MLKL, which then permeabilizes the plasma membrane. Activated necrosome components are detectable in granulovacuolar degeneration bodies, a classical Alzheimer lesion that had no mechanistic account, and their regional burden is inversely correlated with neuronal density. The mechanism gives the entry an explicit terminal cell-death step, which the amyloid, tau, and synaptic nodes otherwise leave unstated.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neuroinflammation",
+        "Cortical and Entorhinal Neuronal Loss"
+      ],
+      "evidence_items": 6
+    },
+    {
+      "name": "Senescent Cell Accumulation",
+      "description": "Cells that have entered an irreversible cell-cycle arrest but remain metabolically active accumulate in the aging and Alzheimer brain, expressing p16INK4A/CDKN2A and p21/CDKN1A and secreting a proinflammatory senescence-associated secretory phenotype. Clearing them — genetically or with senolytic drugs — prevents gliosis, tau hyperphosphorylation and tangle deposition, reduces amyloid load and neuroinflammation, and preserves cognition in mouse models. Which cell type is senescent is genuinely unresolved: mouse work implicates astrocytes and microglia in tauopathy and oligodendrocyte progenitor cells around plaques, while the largest human survey assigns over 97% of senescent cells to excitatory neurons.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neurofibrillary Tangle Formation",
+        "Neuroinflammation"
+      ],
+      "evidence_items": 5
+    },
+    {
+      "name": "Oligodendrocyte and Myelin Dysfunction",
+      "description": "Age-related loss of myelin integrity and of oligodendrocyte metabolic support for the axon is modeled as an upstream contributor to amyloid deposition rather than a consequence of it. Myelin damage concentrates the amyloidogenic processing machinery within axonal swellings and increases cleavage of cortical amyloid precursor protein, while simultaneously diverting disease-associated microglia toward myelin debris and away from plaques — so one lesion both raises amyloid production and lowers its clearance. In APOE4 carriers, cholesterol is aberrantly retained in oligodendrocytes and myelination is reduced, giving the strongest genetic risk factor a route through this cell type.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Amyloid Plaque Formation"
+      ],
+      "evidence_items": 5
+    },
+    {
+      "name": "Glial and Pericyte Mesenchymal Drift",
+      "description": "Astrocytes, oligodendrocytes and pericytes in the Alzheimer's disease brain up-regulate the mesenchymal drift gene signature, which persists in age-matched comparisons; neurons, microglia and oligodendrocyte precursor cells did not show it in the same reanalysis. This is evidence at the level of a transcriptional signature only. Whether the drifting glia actually change morphology, deposit matrix, or contribute to disease progression is untested, so the node carries no downstream edges.",
+      "biological_scale": "CELLULAR",
+      "downstream": [],
+      "evidence_items": 2
+    },
+    {
+      "name": "Microglial Lipid Droplet Accumulation",
+      "description": "A distinct microglial state defined by accumulation of cytoplasmic lipid droplets. In the aging brain these lipid-droplet-accumulating microglia are defective in phagocytosis, generate high levels of reactive oxygen species and secrete proinflammatory cytokines. In Alzheimer disease the corresponding human state is marked by expression of the long-chain acyl-CoA synthetase ACSL1 and is most abundant in APOE4 homozygotes; fibrillar amyloid-beta induces it in an APOE-dependent manner, and factors secreted by these microglia phosphorylate tau and are neurotoxic. The state therefore couples the strongest common genetic risk factor to a specific, dysfunctional glial phenotype.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neurofibrillary Tangle Formation",
+        "Neuroinflammation"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Interneuron Dysfunction and Network Hypersynchrony",
+      "description": "Amyloid-beta impairs parvalbumin-expressing inhibitory interneurons, in part through reduced levels of Nav1.1 (SCN1A), the voltage-gated sodium channel subunit these cells depend on to fire at high frequency. Loss of parvalbumin-cell output degrades gamma oscillations and releases the network into hypersynchrony, producing epileptiform activity. In patients this appears as subclinical epileptiform discharges detectable in a large minority of people with Alzheimer disease who have never had a clinical seizure, and their presence tracks faster cognitive decline. The node models cognitive impairment as arising partly from failure of inhibition, not only from loss of excitatory synapses.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Memory Loss",
+        "Seizures"
+      ],
+      "evidence_items": 5
+    },
+    {
+      "name": "Tau-Induced Nucleocytoplasmic Transport Failure",
+      "description": "Pathological tau binds nucleoporins of the nuclear pore complex and disrupts their structural and functional integrity, impairing nuclear import and export in both tau-transgenic mouse brain and human Alzheimer brain tissue. Nup98 mislocalizes from the nuclear envelope into the cytoplasm of tangle-bearing neurons and, once there, accelerates tau aggregation in vitro — a feed-forward arrangement in which the transport lesion promotes the aggregation that caused it. The same Nup98 mislocalization is found across primary tauopathies and tracks regional tau burden.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "scaRNA13 Nuclear ncRNA Upregulation",
+      "description": "The nuclear noncoding RNA scaRNA13 is aberrantly upregulated in Alzheimer patient brains, with a more pronounced elevation in female patients at advanced stages. In neuronal cell systems, perturbing scaRNA13 alters splicing patterns and global translational capacity, and changes tau aggregation- and phosphorylation-related phenotypes. The abstract does not establish whether scaRNA13 drives tau pathology or follows from it.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Brain N-Glycan Hyperglycosylation",
+      "description": "Net abundance of protein N-linked glycans rises in the Alzheimer brain, across grey and white matter in human frontal cortex and most markedly in cortex, hippocampus and thalamus in amyloid (5xFAD) and tau (PS19) mouse models. In human grey matter the increase tracks Braak stage, whereas in white matter it appears early and does not progress. Stable-isotope pulse-chase tracing in 5xFAD mice attributes it to increased glycan biosynthesis rather than impaired lysosomal degradation or salvage, with more label entering the nucleotide-sugar donors UDP-hexose and UDP-HexNAc. The extra UDP-GlcNAc is channelled selectively into N-glycosylation: O-GlcNAcylation and hyaluronan show a mild decrease in the same mouse brains, and the free N-glycan precursors N-acetylglucosamine and glucosamine-6-phosphate are depleted in human AD grey matter, as expected if they are being consumed. Lowering the flux improves memory in mice without changing amyloid-beta or GFAP.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Memory Loss"
+      ],
+      "evidence_items": 9
+    },
+    {
+      "name": "Micro-MKKS63 Microprotein Depletion",
+      "description": "The MKKS locus in human dorsolateral prefrontal cortex translates two products, and the dominant one is not the annotated one. A 63-amino-acid microprotein encoded by a small ORF at the locus - designated micro-MKKS63, catalogued only in unreviewed TrEMBL as Q9HB66 - is the predominant detectable protein product there, yielding over a thousand peptide-spectrum matches across the ROSMAP tandem-mass-tag cohort, while no peptide from the canonical 570-amino-acid MKKS protein (Q9NPJ1, the McKusick-Kaufman syndrome entry) was recovered at all. The same imbalance holds in a search of a public meta-database of 66,700 mass spectrometry runs, where canonical MKKS accounts for under 0.1% of the locus's peptide-spectrum matches. Micro-MKKS63 abundance is significantly lower in symptomatic Alzheimer disease than in non-Alzheimer donors (111 versus 187 donors, log2 fold change -0.063, Cohen's d -0.596, FDR 2.42 x 10-5), and RNA reads mapping uniquely to its smORF coding sequence anchor a coexpression network enriched for mitochondrial biology across all three Gene Ontology domains - whereas the network anchored to the canonical ORF shows no enrichment in either condition. The depletion is therefore a microprotein-level change at a locus whose annotated product carries none of the signal, which is why no previous Alzheimer proteomic study could have found it.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Microglial Oxidative Phosphorylation Failure"
+      ],
+      "evidence_items": 5
+    },
+    {
+      "name": "Microglial Oxidative Phosphorylation Failure",
+      "description": "Human microglia lacking micro-MKKS63 respire less. Two independent polyclonal CRISPR-Cas9 knockout HMC3 lines, each using single-guide RNAs that disrupt the smORF while leaving the main MKKS ORF intact, showed significant reductions in basal oxygen consumption rate, ATP-linked oxygen consumption and maximal respiration against non-targeting controls on the Seahorse XF Mito Stress Test, with both lines reducing oxygen consumption independently. The node records the bioenergetic deficit itself. Whether microglia in the Alzheimer brain carry it, and whether it contributes to the disease rather than accompanying it, are both open - which is why the node is curated as HYPOTHETICAL and left without downstream edges into the established Alzheimer chain.",
+      "biological_scale": "CELLULAR",
+      "downstream": [],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Memory Loss",
+    "Executive Dysfunction",
+    "Behavioral Changes",
+    "Aphasia",
+    "Apraxia",
+    "Agnosia",
+    "Seizures",
+    "Apathy",
+    "Depression",
+    "Agitation and Aggression",
+    "Anxiety",
+    "Sleep Disturbance",
+    "Irritability",
+    "Delusions",
+    "Hallucinations"
+  ]
+}

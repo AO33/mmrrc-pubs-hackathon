@@ -1,0 +1,104 @@
+{
+  "model": "f2rl3_ko",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"f2rl3 tm1 1cgh\"[tiab:~0] OR \"f2rl3tm1 1cgh\"[tiab:~0])",
+      "hits": 0
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"F2rl3 tm1.1Cgh\"[body] OR \"F2rl3tm1.1Cgh\"[body])",
+      "hits": 2
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 15231,
+      "target": "MMRRC:015231-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_015231\" OR \"MMRRC_15231\" OR \"MMRRC 015231\" OR \"MMRRC 15231\" OR \"015231-UNC\" OR \"15231-UNC\" OR \"MMRRC stock 015231\" OR \"MMRRC stock 15231\" OR \"MMRRC strain 015231\" OR \"MMRRC strain 15231\")",
+      "hits": 0
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 15231,
+      "target": "MMRRC:015231-UNC",
+      "strictness": "loose",
+      "query": "(\"015231\" OR \"15231\") AND (MMRRC OR \"Mutant Mouse\") AND (\"F2rl3\" OR \"F2rl3-/-\" OR \"PAR4 knockout mice\" OR \"PAR4-/-\" OR \"PAR4-deficient mice\")",
+      "hits": 1
+    }
+  ],
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 1,
+    "mgi_curated": 24,
+    "name_title_abstract": 0,
+    "name_fulltext": 2
+  },
+  "names_searched": [
+    "F2rl3 tm1.1Cgh",
+    "F2rl3tm1.1Cgh"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "PAR4-/-",
+      "pmc_body_hits": 2930,
+      "pubmed_title_abstract_hits": 1350
+    },
+    {
+      "alias": "F2rl3-/-",
+      "pmc_body_hits": 773,
+      "pubmed_title_abstract_hits": 105
+    },
+    {
+      "alias": "PAR4 knockout mice",
+      "pmc_body_hits": 17,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "PAR4-deficient mice",
+      "pmc_body_hits": 44,
+      "pubmed_title_abstract_hits": 13
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:2182919",
+      "references": 24
+    }
+  ],
+  "catalog_pmids": [
+    "11544528",
+    "12384423"
+  ],
+  "stock_verification": {
+    "15231": {
+      "candidates": 1,
+      "verified": 1,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 1,
+    "mgi_curated": 21,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "papers_total": 24,
+  "name_in_pmc_body": 2
+}

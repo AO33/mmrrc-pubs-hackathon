@@ -1,0 +1,817 @@
+{
+  "model": "5xfad",
+  "label": "5XFAD",
+  "harvested": "2026-12-08",
+  "papers_total": 10746,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 925,
+    "mgi_curated": 1067,
+    "name_title_abstract": 1253,
+    "name_fulltext": 7499
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 925,
+    "mgi_curated": 1795,
+    "name_title_abstract": 2693,
+    "name_fulltext": 7943
+  },
+  "first_year": 1996,
+  "last_year": 2027,
+  "peak_year": 2026,
+  "by_year": {
+    "1996": {
+      "mgi_curated": 1
+    },
+    "2006": {
+      "catalog": 1,
+      "name_title_abstract": 1
+    },
+    "2007": {
+      "mgi_curated": 2,
+      "name_fulltext": 4
+    },
+    "2008": {
+      "name_title_abstract": 1,
+      "name_fulltext": 3
+    },
+    "2009": {
+      "mgi_curated": 4,
+      "name_title_abstract": 1,
+      "name_fulltext": 8
+    },
+    "2010": {
+      "stock_cited": 1,
+      "mgi_curated": 6,
+      "name_title_abstract": 3,
+      "name_fulltext": 11
+    },
+    "2011": {
+      "mgi_curated": 6,
+      "name_title_abstract": 11,
+      "name_fulltext": 18
+    },
+    "2012": {
+      "stock_cited": 3,
+      "mgi_curated": 15,
+      "name_title_abstract": 9,
+      "name_fulltext": 32
+    },
+    "2013": {
+      "stock_cited": 3,
+      "mgi_curated": 26,
+      "name_title_abstract": 16,
+      "name_fulltext": 36
+    },
+    "2014": {
+      "stock_cited": 9,
+      "mgi_curated": 30,
+      "name_title_abstract": 21,
+      "name_fulltext": 63
+    },
+    "2015": {
+      "stock_cited": 7,
+      "mgi_curated": 39,
+      "name_title_abstract": 29,
+      "name_fulltext": 88
+    },
+    "2016": {
+      "stock_cited": 10,
+      "mgi_curated": 25,
+      "name_title_abstract": 40,
+      "name_fulltext": 105
+    },
+    "2017": {
+      "stock_cited": 17,
+      "mgi_curated": 42,
+      "name_title_abstract": 37,
+      "name_fulltext": 179
+    },
+    "2018": {
+      "stock_cited": 18,
+      "mgi_curated": 49,
+      "name_title_abstract": 43,
+      "name_fulltext": 226
+    },
+    "2019": {
+      "stock_cited": 40,
+      "mgi_curated": 59,
+      "name_title_abstract": 55,
+      "name_fulltext": 283
+    },
+    "2020": {
+      "stock_cited": 50,
+      "mgi_curated": 97,
+      "name_title_abstract": 60,
+      "name_fulltext": 517
+    },
+    "2021": {
+      "stock_cited": 71,
+      "mgi_curated": 111,
+      "name_title_abstract": 90,
+      "name_fulltext": 703
+    },
+    "2022": {
+      "stock_cited": 80,
+      "mgi_curated": 106,
+      "name_title_abstract": 89,
+      "name_fulltext": 836
+    },
+    "2023": {
+      "stock_cited": 124,
+      "mgi_curated": 125,
+      "name_title_abstract": 99,
+      "name_fulltext": 844
+    },
+    "2024": {
+      "stock_cited": 124,
+      "mgi_curated": 117,
+      "name_title_abstract": 125,
+      "name_fulltext": 992
+    },
+    "2025": {
+      "catalog": 1,
+      "stock_cited": 195,
+      "mgi_curated": 115,
+      "name_title_abstract": 182,
+      "name_fulltext": 1282
+    },
+    "2026": {
+      "stock_cited": 173,
+      "mgi_curated": 91,
+      "name_title_abstract": 335,
+      "name_fulltext": 1264
+    },
+    "2027": {
+      "mgi_curated": 1,
+      "name_title_abstract": 6,
+      "name_fulltext": 5
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 7499
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 1253
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 774
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 519
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 200
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 194
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_title_abstract"
+      ],
+      "papers": 145
+    },
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 99
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 50
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 7
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 4
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 2
+    }
+  ],
+  "stock": {
+    "34848": {
+      "label": "5XFAD, C57BL/6J congenic",
+      "rrid": "RRID:MMRRC_034848-JAX",
+      "orders_3y": 1141,
+      "papers": 467,
+      "by_kind": {
+        "vendor_number": 190,
+        "repository_id": 195,
+        "unverified_strict": 14,
+        "rrid": 68
+      },
+      "by_year": {
+        "2012": 1,
+        "2014": 1,
+        "2015": 2,
+        "2016": 5,
+        "2017": 3,
+        "2018": 6,
+        "2019": 13,
+        "2020": 20,
+        "2021": 33,
+        "2022": 38,
+        "2023": 62,
+        "2024": 63,
+        "2025": 117,
+        "2026": 103
+      }
+    },
+    "34840": {
+      "label": "5XFAD, B6;SJL mixed",
+      "rrid": "RRID:MMRRC_034840-JAX",
+      "orders_3y": 562,
+      "papers": 483,
+      "by_kind": {
+        "repository_id": 198,
+        "vendor_number": 204,
+        "rrid": 55,
+        "unverified_strict": 26
+      },
+      "by_year": {
+        "2010": 1,
+        "2012": 2,
+        "2013": 3,
+        "2014": 8,
+        "2015": 5,
+        "2016": 6,
+        "2017": 15,
+        "2018": 15,
+        "2019": 29,
+        "2020": 31,
+        "2021": 41,
+        "2022": 45,
+        "2023": 63,
+        "2024": 62,
+        "2025": 84,
+        "2026": 73
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 25,
+  "identifiability": {
+    "named_in_pmc_body": 9923,
+    "citing_a_stock": 913,
+    "by_year": {
+      "2006": {
+        "named": 1,
+        "cited": 0
+      },
+      "2007": {
+        "named": 6,
+        "cited": 0
+      },
+      "2008": {
+        "named": 4,
+        "cited": 0
+      },
+      "2009": {
+        "named": 11,
+        "cited": 0
+      },
+      "2010": {
+        "named": 18,
+        "cited": 0
+      },
+      "2011": {
+        "named": 29,
+        "cited": 0
+      },
+      "2012": {
+        "named": 51,
+        "cited": 3
+      },
+      "2013": {
+        "named": 65,
+        "cited": 2
+      },
+      "2014": {
+        "named": 97,
+        "cited": 9
+      },
+      "2015": {
+        "named": 143,
+        "cited": 7
+      },
+      "2016": {
+        "named": 148,
+        "cited": 10
+      },
+      "2017": {
+        "named": 247,
+        "cited": 15
+      },
+      "2018": {
+        "named": 301,
+        "cited": 17
+      },
+      "2019": {
+        "named": 388,
+        "cited": 38
+      },
+      "2020": {
+        "named": 684,
+        "cited": 50
+      },
+      "2021": {
+        "named": 910,
+        "cited": 71
+      },
+      "2022": {
+        "named": 1056,
+        "cited": 79
+      },
+      "2023": {
+        "named": 1129,
+        "cited": 123
+      },
+      "2024": {
+        "named": 1274,
+        "cited": 122
+      },
+      "2025": {
+        "named": 1673,
+        "cited": 194
+      },
+      "2026": {
+        "named": 1682,
+        "cited": 173
+      },
+      "2027": {
+        "named": 6,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 6042,
+    "recent_cited": 589
+  },
+  "stock_verification": {
+    "34848": {
+      "candidates": 498,
+      "verified": 453,
+      "rejected": 21,
+      "strict_unverifiable": 14,
+      "loose_unverifiable": 10
+    },
+    "34840": {
+      "candidates": 516,
+      "verified": 457,
+      "rejected": 28,
+      "strict_unverifiable": 26,
+      "loose_unverifiable": 5
+    }
+  },
+  "loose_alias_counts": [],
+  "names_searched": [
+    "5X-FAD",
+    "5XFAD",
+    "Tg6799"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3693208",
+      "references": 1795
+    }
+  ],
+  "central_papers": 2559,
+  "reviews": 44,
+  "preprints": 172,
+  "in_pmc": 9961,
+  "mesh_top": [
+    {
+      "term": "Alzheimer Disease",
+      "papers": 2141,
+      "share": 0.8367,
+      "share_recent": 0.8544,
+      "share_earlier": 0.7895
+    },
+    {
+      "term": "Amyloid beta-Peptides",
+      "papers": 498,
+      "share": 0.1946,
+      "share_recent": 0.1471,
+      "share_earlier": 0.2901
+    },
+    {
+      "term": "Brain",
+      "papers": 330,
+      "share": 0.129,
+      "share_recent": 0.084,
+      "share_earlier": 0.1951
+    },
+    {
+      "term": "Microglia",
+      "papers": 282,
+      "share": 0.1102,
+      "share_recent": 0.1107,
+      "share_earlier": 0.0976
+    },
+    {
+      "term": "Cognitive Dysfunction",
+      "papers": 191,
+      "share": 0.0746,
+      "share_recent": 0.0825,
+      "share_earlier": 0.0513
+    },
+    {
+      "term": "Plaque, Amyloid",
+      "papers": 169,
+      "share": 0.066,
+      "share_recent": 0.0453,
+      "share_earlier": 0.1027
+    },
+    {
+      "term": "Neurons",
+      "papers": 159,
+      "share": 0.0621,
+      "share_recent": 0.0416,
+      "share_earlier": 0.0976
+    },
+    {
+      "term": "Hippocampus",
+      "papers": 152,
+      "share": 0.0594,
+      "share_recent": 0.0379,
+      "share_earlier": 0.086
+    },
+    {
+      "term": "Cognition",
+      "papers": 100,
+      "share": 0.0391,
+      "share_recent": 0.0349,
+      "share_earlier": 0.0359
+    },
+    {
+      "term": "tau Proteins",
+      "papers": 81,
+      "share": 0.0317,
+      "share_recent": 0.029,
+      "share_earlier": 0.0385
+    },
+    {
+      "term": "Astrocytes",
+      "papers": 80,
+      "share": 0.0313,
+      "share_recent": 0.0319,
+      "share_earlier": 0.0244
+    },
+    {
+      "term": "Neuroprotective Agents",
+      "papers": 77,
+      "share": 0.0301,
+      "share_recent": 0.0201,
+      "share_earlier": 0.0475
+    },
+    {
+      "term": "Amyloid beta-Protein Precursor",
+      "papers": 74,
+      "share": 0.0289,
+      "share_recent": 0.0163,
+      "share_earlier": 0.0565
+    },
+    {
+      "term": "Peptide Fragments",
+      "papers": 72,
+      "share": 0.0281,
+      "share_recent": 0.0141,
+      "share_earlier": 0.0565
+    },
+    {
+      "term": "Memory Disorders",
+      "papers": 70,
+      "share": 0.0274,
+      "share_recent": 0.0156,
+      "share_earlier": 0.0552
+    },
+    {
+      "term": "Neuroinflammatory Diseases",
+      "papers": 68,
+      "share": 0.0266,
+      "share_recent": 0.0305,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Neurodegenerative Diseases",
+      "papers": 63,
+      "share": 0.0246,
+      "share_recent": 0.0349,
+      "share_earlier": 0.0193
+    },
+    {
+      "term": "Gastrointestinal Microbiome",
+      "papers": 63,
+      "share": 0.0246,
+      "share_recent": 0.026,
+      "share_earlier": 0.0103
+    },
+    {
+      "term": "Amyloid Precursor Protein Secretases",
+      "papers": 61,
+      "share": 0.0238,
+      "share_recent": 0.0104,
+      "share_earlier": 0.0578
+    },
+    {
+      "term": "Synapses",
+      "papers": 60,
+      "share": 0.0234,
+      "share_recent": 0.0186,
+      "share_earlier": 0.0321
+    },
+    {
+      "term": "Mitochondria",
+      "papers": 57,
+      "share": 0.0223,
+      "share_recent": 0.023,
+      "share_earlier": 0.0205
+    },
+    {
+      "term": "Amyloidosis",
+      "papers": 52,
+      "share": 0.0203,
+      "share_recent": 0.0312,
+      "share_earlier": 0.0039
+    },
+    {
+      "term": "Receptors, Immunologic",
+      "papers": 47,
+      "share": 0.0184,
+      "share_recent": 0.0111,
+      "share_earlier": 0.0257
+    },
+    {
+      "term": "Membrane Glycoproteins",
+      "papers": 47,
+      "share": 0.0184,
+      "share_recent": 0.0119,
+      "share_earlier": 0.027
+    },
+    {
+      "term": "Autophagy",
+      "papers": 45,
+      "share": 0.0176,
+      "share_recent": 0.0149,
+      "share_earlier": 0.0116
+    }
+  ],
+  "mesh_rising": [
+    {
+      "term": "Amyloidosis",
+      "recent_papers": 42,
+      "share_recent": 0.0312,
+      "share_earlier": 0.0039
+    },
+    {
+      "term": "Neuroinflammatory Diseases",
+      "recent_papers": 41,
+      "share_recent": 0.0305,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Gastrointestinal Microbiome",
+      "recent_papers": 35,
+      "share_recent": 0.026,
+      "share_earlier": 0.0103
+    }
+  ],
+  "journals_top": [
+    {
+      "journal": "bioRxiv",
+      "papers": 151
+    },
+    {
+      "journal": "J Alzheimers Dis",
+      "papers": 120
+    },
+    {
+      "journal": "Alzheimers Dement",
+      "papers": 119
+    },
+    {
+      "journal": "Int J Mol Sci",
+      "papers": 116
+    },
+    {
+      "journal": "Sci Rep",
+      "papers": 91
+    },
+    {
+      "journal": "J Neuroinflammation",
+      "papers": 69
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 64
+    },
+    {
+      "journal": "Mol Neurodegener",
+      "papers": 55
+    },
+    {
+      "journal": "Front Aging Neurosci",
+      "papers": 52
+    },
+    {
+      "journal": "Mol Neurobiol",
+      "papers": 50
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "28602351",
+      "title": "A Unique Microglia Type Associated with Restricting Development of Alzheimer's Disease.",
+      "authors": "Keren-Shaul H et al.",
+      "journal": "Cell",
+      "year": "2017",
+      "cited_in_pmc": 3621,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "17021169",
+      "title": "Intraneuronal beta-amyloid aggregates, neurodegeneration, and neuron loss in transgenic mice with five familial Alzheimer's disease mutations: potential factors in amyloid plaque formation.",
+      "authors": "Oakley H et al.",
+      "journal": "J Neurosci",
+      "year": "2006",
+      "cited_in_pmc": 2273,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "25728668",
+      "title": "TREM2 lipid sensing sustains the microglial response in an Alzheimer's disease model.",
+      "authors": "Wang Y et al.",
+      "journal": "Cell",
+      "year": "2015",
+      "cited_in_pmc": 1136,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "30046111",
+      "title": "Functional aspects of meningeal lymphatics in ageing and Alzheimer's disease.",
+      "authors": "Da Mesquita S et al.",
+      "journal": "Nature",
+      "year": "2018",
+      "cited_in_pmc": 934,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "28802038",
+      "title": "TREM2 Maintains Microglial Metabolic Fitness in Alzheimer's Disease.",
+      "authors": "Ulland TK et al.",
+      "journal": "Cell",
+      "year": "2017",
+      "cited_in_pmc": 833,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "31932797",
+      "title": "Human and mouse single-nucleus transcriptomics reveal TREM2-dependent and TREM2-independent cellular responses in Alzheimer's disease.",
+      "authors": "Zhou Y et al.",
+      "journal": "Nat Med",
+      "year": "2020",
+      "cited_in_pmc": 793,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28426964",
+      "title": "iPSC-Derived Human Microglia-like Cells to Study Neurological Diseases.",
+      "authors": "Abud EM et al.",
+      "journal": "Neuron",
+      "year": "2017",
+      "cited_in_pmc": 767,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32341542",
+      "title": "Disease-associated astrocytes in Alzheimer's disease and aging.",
+      "authors": "Habib N et al.",
+      "journal": "Nat Neurosci",
+      "year": "2020",
+      "cited_in_pmc": 663,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26214837",
+      "title": "Neutrophils promote Alzheimer's disease-like pathology and cognitive decline via LFA-1 integrin.",
+      "authors": "Zenaro E et al.",
+      "journal": "Nat Med",
+      "year": "2015",
+      "cited_in_pmc": 603,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32999463",
+      "title": "Negative feedback control of neuronal activity by microglia.",
+      "authors": "Badimon A et al.",
+      "journal": "Nature",
+      "year": "2020",
+      "cited_in_pmc": 597,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "35303422",
+      "title": "Positive feedback regulation of microglial glucose metabolism by histone H4 lysine 12 lactylation in Alzheimer's disease.",
+      "authors": "Pan RY et al.",
+      "journal": "Cell Metab",
+      "year": "2022",
+      "cited_in_pmc": 576,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "31434879",
+      "title": "Sustained microglial depletion with CSF1R inhibitor impairs parenchymal plaque development in an Alzheimer's disease model.",
+      "authors": "Spangenberg E et al.",
+      "journal": "Nat Commun",
+      "year": "2019",
+      "cited_in_pmc": 571,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27225182",
+      "title": "Amyloid-β peptide protects against microbial infection in mouse and worm models of Alzheimer's disease.",
+      "authors": "Kumar DK et al.",
+      "journal": "Sci Transl Med",
+      "year": "2016",
+      "cited_in_pmc": 566,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27091843",
+      "title": "TREM2-mediated early microglial response limits diffusion and toxicity of amyloid plaques.",
+      "authors": "Wang Y et al.",
+      "journal": "J Exp Med",
+      "year": "2016",
+      "cited_in_pmc": 535,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "31257151",
+      "title": "A Breakdown in Metabolic Reprogramming Causes Microglia Dysfunction in Alzheimer's Disease.",
+      "authors": "Baik SH et al.",
+      "journal": "Cell Metab",
+      "year": "2019",
+      "cited_in_pmc": 522,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "17021169",
+      "39837326"
+    ],
+    "mp_terms": {
+      "34848": 0,
+      "34840": 0
+    },
+    "research_applications": [
+      "Models for Human Disease",
+      "Neurobiology"
+    ]
+  }
+}

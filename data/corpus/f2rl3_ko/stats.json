@@ -1,0 +1,549 @@
+{
+  "model": "f2rl3_ko",
+  "label": "F2rl3 (PAR4) knockout",
+  "harvested": "2026-12-08",
+  "papers_total": 24,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 1,
+    "mgi_curated": 21,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 1,
+    "mgi_curated": 24,
+    "name_title_abstract": 0,
+    "name_fulltext": 2
+  },
+  "first_year": 2001,
+  "last_year": 2026,
+  "peak_year": 2015,
+  "by_year": {
+    "2001": {
+      "catalog": 1
+    },
+    "2002": {
+      "catalog": 1
+    },
+    "2004": {
+      "mgi_curated": 1
+    },
+    "2006": {
+      "mgi_curated": 1
+    },
+    "2007": {
+      "mgi_curated": 1
+    },
+    "2008": {
+      "mgi_curated": 1
+    },
+    "2013": {
+      "mgi_curated": 3
+    },
+    "2014": {
+      "mgi_curated": 3
+    },
+    "2015": {
+      "mgi_curated": 4
+    },
+    "2016": {
+      "mgi_curated": 1
+    },
+    "2019": {
+      "mgi_curated": 1
+    },
+    "2020": {
+      "stock_cited": 1,
+      "mgi_curated": 1
+    },
+    "2022": {
+      "mgi_curated": 2
+    },
+    "2023": {
+      "mgi_curated": 1
+    },
+    "2026": {
+      "mgi_curated": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 19
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "15231": {
+      "label": "F2rl3 KO",
+      "rrid": "RRID:MMRRC_015231-UNC",
+      "orders_3y": 10,
+      "papers": 1,
+      "by_kind": {
+        "vendor_number": 1
+      },
+      "by_year": {
+        "2020": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 2,
+    "citing_a_stock": 0,
+    "by_year": {
+      "2023": {
+        "named": 1,
+        "cited": 0
+      },
+      "2026": {
+        "named": 1,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 1,
+    "recent_cited": 0
+  },
+  "stock_verification": {
+    "15231": {
+      "candidates": 1,
+      "verified": 1,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "PAR4-/-",
+      "pmc_body_hits": 2930,
+      "pubmed_title_abstract_hits": 1350
+    },
+    {
+      "alias": "F2rl3-/-",
+      "pmc_body_hits": 773,
+      "pubmed_title_abstract_hits": 105
+    },
+    {
+      "alias": "PAR4 knockout mice",
+      "pmc_body_hits": 17,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "PAR4-deficient mice",
+      "pmc_body_hits": 44,
+      "pubmed_title_abstract_hits": 13
+    }
+  ],
+  "names_searched": [
+    "F2rl3 tm1.1Cgh",
+    "F2rl3tm1.1Cgh"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:2182919",
+      "references": 24
+    }
+  ],
+  "central_papers": 24,
+  "reviews": 1,
+  "preprints": 0,
+  "in_pmc": 18,
+  "mesh_top": [
+    {
+      "term": "Blood Platelets",
+      "papers": 9,
+      "share": 0.375,
+      "share_recent": 0.3333,
+      "share_earlier": 0.35
+    },
+    {
+      "term": "Receptors, Thrombin",
+      "papers": 8,
+      "share": 0.3333,
+      "share_recent": 0.0,
+      "share_earlier": 0.4
+    },
+    {
+      "term": "Thrombosis",
+      "papers": 7,
+      "share": 0.2917,
+      "share_recent": 0.3333,
+      "share_earlier": 0.3
+    },
+    {
+      "term": "Platelet Activation",
+      "papers": 6,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3
+    },
+    {
+      "term": "Blood Coagulation",
+      "papers": 4,
+      "share": 0.1667,
+      "share_recent": 0.0,
+      "share_earlier": 0.15
+    },
+    {
+      "term": "Thrombin",
+      "papers": 3,
+      "share": 0.125,
+      "share_recent": 0.0,
+      "share_earlier": 0.15
+    },
+    {
+      "term": "Factor V",
+      "papers": 3,
+      "share": 0.125,
+      "share_recent": 0.0,
+      "share_earlier": 0.15
+    },
+    {
+      "term": "Hemostasis",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.0,
+      "share_earlier": 0.1
+    },
+    {
+      "term": "Myocardium",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.0,
+      "share_earlier": 0.1
+    },
+    {
+      "term": "Thromboplastin",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.0,
+      "share_earlier": 0.1
+    },
+    {
+      "term": "Receptor, PAR-1",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.3333,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Endothelial Cells",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.6667,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Placenta",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Mesentery",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Pulmonary Embolism",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Endothelial Protein C Receptor",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Abruptio Placentae",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Thrombophilia",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Receptors, G-Protein-Coupled",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Fibrin",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Liver Regeneration",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Liver Diseases",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Fibrinogen",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Hepatectomy",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    },
+    {
+      "term": "Fibrinolysin",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.05
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Blood",
+      "papers": 6
+    },
+    {
+      "journal": "J Thromb Haemost",
+      "papers": 4
+    },
+    {
+      "journal": "Nature",
+      "papers": 1
+    },
+    {
+      "journal": "Sci Adv",
+      "papers": 1
+    },
+    {
+      "journal": "Circ Res",
+      "papers": 1
+    },
+    {
+      "journal": "J Biol Chem",
+      "papers": 1
+    },
+    {
+      "journal": "J Mol Cell Cardiol",
+      "papers": 1
+    },
+    {
+      "journal": "Circulation",
+      "papers": 1
+    },
+    {
+      "journal": "Arterioscler Thromb Vasc Biol",
+      "papers": 1
+    },
+    {
+      "journal": "PLoS One",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "17158345",
+      "title": "Activation of platelet function through G protein-coupled receptors.",
+      "authors": "Offermanns S",
+      "journal": "Circ Res",
+      "year": "2006",
+      "cited_in_pmc": 261,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "11544528",
+      "title": "Role of thrombin signalling in platelets in haemostasis and thrombosis.",
+      "authors": "Sambrano GR et al.",
+      "journal": "Nature",
+      "year": "2001",
+      "cited_in_pmc": 168,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "12384423",
+      "title": "Protection against thrombosis in mice lacking PAR3.",
+      "authors": "Weiss EJ et al.",
+      "journal": "Blood",
+      "year": "2002",
+      "cited_in_pmc": 59,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "18310501",
+      "title": "Identification of a fibrin-independent platelet contractile mechanism regulating primary hemostasis and thrombus growth.",
+      "authors": "Ono A et al.",
+      "journal": "Blood",
+      "year": "2008",
+      "cited_in_pmc": 53,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "30655274",
+      "title": "Intrahepatic fibrin(ogen) deposition drives liver regeneration after partial hepatectomy in mice and humans.",
+      "authors": "Groeneveld D et al.",
+      "journal": "Blood",
+      "year": "2019",
+      "cited_in_pmc": 42,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "14973136",
+      "title": "Plasmin-mediated activation of platelets occurs by cleavage of protease-activated receptor 4.",
+      "authors": "Quinton TM et al.",
+      "journal": "J Biol Chem",
+      "year": "2004",
+      "cited_in_pmc": 41,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26643815",
+      "title": "Protease-activated receptor 4 deficiency offers cardioprotection after acute ischemia reperfusion injury.",
+      "authors": "Kolpakov MA et al.",
+      "journal": "J Mol Cell Cardiol",
+      "year": "2016",
+      "cited_in_pmc": 32,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25353084",
+      "title": "Coagulation-driven platelet activation reduces cholestatic liver injury and fibrosis in mice.",
+      "authors": "Joshi N et al.",
+      "journal": "J Thromb Haemost",
+      "year": "2015",
+      "cited_in_pmc": 30,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26341257",
+      "title": "Coagulation factor V mediates inhibition of tissue factor signaling by activated protein C in mice.",
+      "authors": "Liang HP et al.",
+      "journal": "Blood",
+      "year": "2015",
+      "cited_in_pmc": 22,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32489148",
+      "title": "Loss of Protease-Activated Receptor 4 Prevents Inflammation Resolution and Predisposes the Heart to Cardiac Rupture After Myocardial Infarction.",
+      "authors": "Kolpakov MA et al.",
+      "journal": "Circulation",
+      "year": "2020",
+      "cited_in_pmc": 20,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25278288",
+      "title": "Redundancy and interaction of thrombin- and collagen-mediated platelet activation in tail bleeding and carotid thrombosis in mice.",
+      "authors": "Bynagari-Settipalli YS et al.",
+      "journal": "Arterioscler Thromb Vasc Biol",
+      "year": "2014",
+      "cited_in_pmc": 19,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "24888424",
+      "title": "Targeting the anionic region of human protease-activated receptor 4 inhibits platelet aggregation and thrombosis without interfering with hemostasis.",
+      "authors": "Mumaw MM et al.",
+      "journal": "J Thromb Haemost",
+      "year": "2014",
+      "cited_in_pmc": 16,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25954015",
+      "title": "A balance between TFPI and thrombin-mediated platelet activation is required for murine embryonic development.",
+      "authors": "Ellery PE et al.",
+      "journal": "Blood",
+      "year": "2015",
+      "cited_in_pmc": 16,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "24830314",
+      "title": "Platelet specific promoters are insufficient to express protease activated receptor 1 (PAR1) transgene in mouse platelets.",
+      "authors": "Arachiche A et al.",
+      "journal": "PLoS One",
+      "year": "2014",
+      "cited_in_pmc": 14,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25890453",
+      "title": "Development and characterization of monoclonal antibodies against Protease Activated Receptor 4 (PAR4).",
+      "authors": "Mumaw MM et al.",
+      "journal": "Thromb Res",
+      "year": "2015",
+      "cited_in_pmc": 14,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "11544528",
+      "12384423"
+    ],
+    "mp_terms": {
+      "15231": 2
+    },
+    "research_applications": [
+      "Cardiovascular",
+      "Developmental Biology",
+      "Immunology and Inflammation",
+      "Models for Human Disease"
+    ]
+  }
+}

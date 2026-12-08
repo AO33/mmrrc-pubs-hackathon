@@ -1,0 +1,154 @@
+{
+  "model": "app_ps1",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"app ps1de9\"[tiab:~0] OR \"app ps1 e9\"[tiab:~0] OR \"appswe ps1de9\"[tiab:~0] OR \"appswe ps1deltae9\"[tiab:~0] OR \"appswe ps1 e9\"[tiab:~0] OR \"appswe psen1de9\"[tiab:~0] OR apde9[tiab])",
+      "hits": 879
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"APP/PS1dE9\"[body] OR \"APP/PS1ΔE9\"[body] OR \"APPswe/PS1dE9\"[body] OR \"APPswe/PS1deltaE9\"[body] OR \"APPswe/PS1ΔE9\"[body] OR \"APPswe/PSEN1dE9\"[body] OR \"APdE9\"[body])",
+      "hits": 4053
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34829,
+      "target": "MMRRC:034829-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_034829\" OR \"MMRRC_34829\" OR \"MMRRC 034829\" OR \"MMRRC 34829\" OR \"034829-JAX\" OR \"34829-JAX\" OR \"MMRRC stock 034829\" OR \"MMRRC stock 34829\" OR \"MMRRC strain 034829\" OR \"MMRRC strain 34829\")",
+      "hits": 139
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34829,
+      "target": "MMRRC:034829-JAX",
+      "strictness": "loose",
+      "query": "(\"034829\" OR \"34829\") AND (MMRRC OR Jackson OR JAX) AND (\"APP\" OR \"APP/PS1\" OR \"APP/PS1dE9\" OR \"APP/PS1ΔE9\" OR \"APPswe\" OR \"APPswe/PS1dE9\" OR \"APPswe/PS1deltaE9\" OR \"APPswe/PS1ΔE9\" OR \"APPswe/PSEN1dE9\" OR \"APdE9\" OR \"PSEN1\")",
+      "hits": 192
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34829,
+      "target": "JAX:004462",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:004462\" OR \"JAX:004462\" OR (\"004462\" AND (Jackson OR JAX)))",
+      "hits": 256
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34829,
+      "target": "JAX:004462",
+      "strictness": "loose",
+      "query": "(\"004462\" OR \"4462\") AND (Jackson OR JAX) AND (\"APP\" OR \"APP/PS1\" OR \"APP/PS1dE9\" OR \"APP/PS1ΔE9\" OR \"APPswe\" OR \"APPswe/PS1dE9\" OR \"APPswe/PS1deltaE9\" OR \"APPswe/PS1ΔE9\" OR \"APPswe/PSEN1dE9\" OR \"APdE9\" OR \"PSEN1\")",
+      "hits": 276
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34832,
+      "target": "MMRRC:034832-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_034832\" OR \"MMRRC_34832\" OR \"MMRRC 034832\" OR \"MMRRC 34832\" OR \"034832-JAX\" OR \"34832-JAX\" OR \"MMRRC stock 034832\" OR \"MMRRC stock 34832\" OR \"MMRRC strain 034832\" OR \"MMRRC strain 34832\")",
+      "hits": 192
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34832,
+      "target": "MMRRC:034832-JAX",
+      "strictness": "loose",
+      "query": "(\"034832\" OR \"34832\") AND (MMRRC OR Jackson OR JAX) AND (\"APP\" OR \"APP/PS1\" OR \"APP/PS1dE9\" OR \"APP/PS1ΔE9\" OR \"APPswe\" OR \"APPswe/PS1dE9\" OR \"APPswe/PS1deltaE9\" OR \"APPswe/PS1ΔE9\" OR \"APPswe/PSEN1dE9\" OR \"APdE9\" OR \"PSEN1\")",
+      "hits": 247
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34832,
+      "target": "JAX:005864",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:005864\" OR \"JAX:005864\" OR (\"005864\" AND (Jackson OR JAX)))",
+      "hits": 189
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34832,
+      "target": "JAX:005864",
+      "strictness": "loose",
+      "query": "(\"005864\" OR \"5864\") AND (Jackson OR JAX) AND (\"APP\" OR \"APP/PS1\" OR \"APP/PS1dE9\" OR \"APP/PS1ΔE9\" OR \"APPswe\" OR \"APPswe/PS1dE9\" OR \"APPswe/PS1deltaE9\" OR \"APPswe/PS1ΔE9\" OR \"APPswe/PSEN1dE9\" OR \"APdE9\" OR \"PSEN1\")",
+      "hits": 253
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 808,
+    "mgi_curated": 1791,
+    "name_title_abstract": 879,
+    "name_fulltext": 3563
+  },
+  "names_searched": [
+    "APP/PS1dE9",
+    "APP/PS1ΔE9",
+    "APPswe/PS1dE9",
+    "APPswe/PS1deltaE9",
+    "APPswe/PS1ΔE9",
+    "APPswe/PSEN1dE9",
+    "APdE9"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "APP/PS1",
+      "pmc_body_hits": 15321,
+      "pubmed_title_abstract_hits": 4290
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3524957",
+      "references": 1791
+    }
+  ],
+  "catalog_pmids": [
+    "11337275"
+  ],
+  "stock_verification": {
+    "34829": {
+      "candidates": 454,
+      "verified": 373,
+      "rejected": 30,
+      "strict_unverifiable": 40,
+      "loose_unverifiable": 11
+    },
+    "34832": {
+      "candidates": 480,
+      "verified": 365,
+      "rejected": 59,
+      "strict_unverifiable": 36,
+      "loose_unverifiable": 20
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 808,
+    "mgi_curated": 1110,
+    "name_title_abstract": 570,
+    "name_fulltext": 2802
+  },
+  "papers_total": 5291,
+  "name_in_pmc_body": 4053
+}

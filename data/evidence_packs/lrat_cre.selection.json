@@ -1,0 +1,344 @@
+[
+  {
+    "pmid": "24264436",
+    "year": "2013",
+    "tier": "catalog",
+    "cited_in_pmc": 841,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "topic: Myofibroblasts"
+    ]
+  },
+  {
+    "pmid": "41542649",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31982409",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 122,
+    "reasons": [
+      "most cited",
+      "topic: Hepatic Stellate Cells"
+    ]
+  },
+  {
+    "pmid": "30180270",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 83,
+    "reasons": [
+      "most cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis"
+    ]
+  },
+  {
+    "pmid": "34440898",
+    "year": "2021",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 34,
+    "reasons": [
+      "most cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver"
+    ]
+  },
+  {
+    "pmid": "32615075",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "topic: Carcinoma, Hepatocellular"
+    ]
+  },
+  {
+    "pmid": "38176898",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis"
+    ]
+  },
+  {
+    "pmid": "38564479",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Non-alcoholic Fatty Liver Disease"
+    ]
+  },
+  {
+    "pmid": "38582490",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "most cited",
+      "cites stock 069595-JAX",
+      "recent and cited",
+      "topic: Fatty Liver",
+      "topic: Early Growth Response Transcription Factors",
+      "topic: Hepatocyte Nuclear Factor 4",
+      "topic: Kruppel-Like Transcription Factors"
+    ]
+  },
+  {
+    "pmid": "40180937",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Carcinoma, Hepatocellular"
+    ]
+  },
+  {
+    "pmid": "39168268",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Hepatic Stellate Cells"
+    ]
+  },
+  {
+    "pmid": "38340725",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "most cited",
+      "cites stock 069595-JAX",
+      "modifier: transgene / allele behaviour",
+      "recent and cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Non-alcoholic Fatty Liver Disease"
+    ]
+  },
+  {
+    "pmid": "39654034",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "cites stock 069595-JAX",
+      "recent and cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "topic: Receptors, Aryl Hydrocarbon",
+      "topic: Ferroptosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41581151",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "cites stock 069595-JAX",
+      "recent and cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42560363",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "cites stock 069595-JAX",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "43121925",
+    "year": "2027",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "modifier: environment",
+      "topic: Liver Cirrhosis",
+      "topic: Fatty Liver",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39138336",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "recent and cited",
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "topic: Myofibroblasts",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36181700",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37860002",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "recent and cited",
+      "topic: Hepatic Stellate Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37378313",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37147343",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "recent and cited",
+      "topic: Liver Cirrhosis",
+      "topic: Liver",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37461560",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40177539",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39491218",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37205462",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38617330",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30236172",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "topic: Liver",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "43035521",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "topic: Hepatic Stellate Cells",
+      "topic: Liver Cirrhosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32685902",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42576599",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited"
+    ]
+  }
+]

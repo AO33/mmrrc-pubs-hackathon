@@ -1,0 +1,149 @@
+{
+  "entry": "Liver_Cirrhosis",
+  "name": "Liver Cirrhosis",
+  "disease_term": {
+    "id": "MONDO:0005155",
+    "label": "cirrhosis of liver"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1/kb/disorders/Liver_Cirrhosis.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Liver_Cirrhosis.html",
+  "dismech_commit": "e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "Reactive Metabolite Formation and Covalent Protein Adduction",
+      "description": "Cytochrome P450-dependent bioactivation of a haloalkane hepatotoxicant generates a carbon-centred radical that binds covalently to hepatic macromolecules. For carbon tetrachloride the proximate species is the trichloromethyl radical, which trichloromethylates microsomal protein and lipid, preferentially in the centrilobular zone where oxygen tension is lowest and the glutathione-dependent protective route is least effective. The adduction is a measured quantity rather than an asserted step: covalent binding of 14C from labelled CCl4 is quantified against oxygen tension, added glutathione, cytochrome P-450 induction and CCl4 dose, and the protein-bound label localises to the cytochrome P-450 apoprotein mass range.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Hepatocyte Injury and Death"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Hepatocyte Injury and Death",
+      "description": "Chronic liver injury from any cause leads to ongoing hepatocyte death, triggering inflammation and regenerative responses that promote fibrosis.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Kupffer Cell Activation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "IL-11 Signalling in Hepatic Stellate Cells",
+      "description": "Fibrogenic cytokine stimulation of hepatic stellate cells induces autocrine IL-11, which signals through IL11RA1 to activate ERK and drive the fibrotic stellate-cell programme. This IL-11 receptor-signalling arm is an organ-specific instance of the conserved IL-11 signalling module and feeds hepatic stellate cell activation; neutralizing anti-IL-11 (X203) or anti-IL11RA (X209) antibodies block it and reduce liver fibrosis.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Hepatic Stellate Cell Activation"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Hepatic Stellate Cell Activation",
+      "description": "Quiescent stellate cells transform into myofibroblasts, producing excessive collagen and extracellular matrix. This is the central event in liver fibrosis.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Excessive Hepatic ECM Deposition"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "Excessive Hepatic ECM Deposition",
+      "description": "Activated hepatic stellate cells/myofibroblasts deposit excessive fibrillar collagen and other extracellular-matrix proteins in the hepatic parenchyma, disrupting sinusoidal exchange and forming the scar tissue that constitutes fibrosis -- the step between stellate-cell activation and the architectural distortion of cirrhosis proper. This is distinct from cirrhosis itself: fibrosis is matrix accumulation, cirrhosis is the architectural end stage downstream of it (see 'Cirrhotic Architectural Distortion').",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Cirrhotic Architectural Distortion"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Cirrhotic Architectural Distortion",
+      "description": "Bridging fibrous septa, regenerative nodules, and vascular remodeling distort the normal hepatic lobular architecture and impair hepatocyte function. This is the architectural end stage proper -- cirrhosis -- and is kept distinct from the upstream matrix-accumulation event ('Excessive Hepatic ECM Deposition'): fibrosis is the lesion, cirrhosis is the structural consequence of enough of it accumulating over enough time.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Increased Intrahepatic Vascular Resistance",
+        "Synthetic Dysfunction",
+        "Jaundice"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Increased Intrahepatic Vascular Resistance",
+      "description": "Fibrosis and architectural distortion, together with a dynamic vasoconstrictive phenotype acquired by sinusoidal cells, raise the resistance the hepatic vasculature offers to portal blood flow. This is the sinusoidal-resistance route the portal hypertension module documents for cirrhosis of any etiology, feeding the disorder-agnostic Portal Hypertension node below.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Portal Hypertension"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "TGF-beta Signaling in Fibrogenesis",
+      "description": "Transforming growth factor beta is the master profibrogenic cytokine driving hepatic stellate cell activation and extracellular matrix production. TGF-beta signals through SMAD2/3 phosphorylation to upregulate collagen synthesis and inhibit matrix degradation.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Hepatic Stellate Cell Activation",
+        "IL-11 Signalling in Hepatic Stellate Cells"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Kupffer Cell Activation",
+      "description": "Hepatocyte death triggers activation of Kupffer cells and recruitment of inflammatory cells including macrophages.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Hepatic Pro-Inflammatory Mediator Release"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Hepatic Pro-Inflammatory Mediator Release",
+      "description": "Activated Kupffer cells and recruited macrophages release profibrogenic cytokines and chemokines such as TGF-beta, IL-6, and TNF-alpha that activate hepatic stellate cells and perpetuate the fibrotic response.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Hepatic Stellate Cell Activation",
+        "TGF-beta Signaling in Fibrogenesis"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Splanchnic Vasodilation and Hyperdynamic Circulation",
+      "description": "Arterial vasodilation in the splanchnic bed increases the volume of blood delivered into the portal system, while systemic vasodilation triggers compensatory cardiac output rise and sodium-retaining neurohormonal activation. This hyperdynamic circulatory syndrome aggravates, rather than compensates, the portal pressure raised by intrahepatic resistance, and is the arm nonselective beta-blockade acts on.",
+      "biological_scale": "ORGANISM",
+      "downstream": [
+        "Portal Hypertension"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Portal Hypertension",
+      "description": "Increased resistance to portal blood flow due to architectural distortion and nodule formation. Leads to varices, ascites, and splenomegaly.",
+      "biological_scale": "",
+      "downstream": [
+        "Esophageal Varices",
+        "Ascites",
+        "Hepatic Encephalopathy",
+        "Splenomegaly"
+      ],
+      "evidence_items": 4
+    },
+    {
+      "name": "Synthetic Dysfunction",
+      "description": "Reduced hepatocyte mass impairs production of clotting factors, albumin, and other proteins, leading to coagulopathy and hypoalbuminemia.",
+      "biological_scale": "",
+      "downstream": [
+        "Coagulopathy"
+      ],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Ascites",
+    "Jaundice",
+    "Hepatomegaly",
+    "Splenomegaly",
+    "Coagulopathy",
+    "Hepatic Encephalopathy",
+    "Esophageal Varices",
+    "Gastrointestinal Hemorrhage",
+    "Fatigue"
+  ]
+}

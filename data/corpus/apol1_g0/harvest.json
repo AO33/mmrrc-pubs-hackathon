@@ -1,0 +1,86 @@
+{
+  "model": "apol1_g0",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"apol1 bac transgenic\"[tiab:~0] OR \"apol1 g0 mice\"[tiab:~0] OR \"bac apol1\"[tiab:~0] OR \"bac apol1\"[tiab:~0] OR \"hapol1 g0\"[tiab:~0])",
+      "hits": 9
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"APOL1 BAC transgenic\"[body] OR \"APOL1-G0 mice\"[body] OR \"BAC-APOL1\"[body] OR \"BAC/APOL1\"[body] OR \"hAPOL1_G0\"[body])",
+      "hits": 29
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69638,
+      "target": "MMRRC:069638-UCD",
+      "strictness": "strict",
+      "query": "(\"MMRRC_069638\" OR \"MMRRC_69638\" OR \"MMRRC 069638\" OR \"MMRRC 69638\" OR \"069638-UCD\" OR \"69638-UCD\" OR \"MMRRC stock 069638\" OR \"MMRRC stock 69638\" OR \"MMRRC strain 069638\" OR \"MMRRC strain 69638\")",
+      "hits": 0
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69638,
+      "target": "MMRRC:069638-UCD",
+      "strictness": "loose",
+      "query": "(\"069638\" OR \"69638\") AND (MMRRC OR \"Mutant Mouse\") AND (\"APOL1\" OR \"APOL1 BAC transgenic\" OR \"APOL1 transgenic mice\" OR \"APOL1-G0 mice\" OR \"BAC-APOL1\" OR \"BAC/APOL1\" OR \"hAPOL1_G0\")",
+      "hits": 0
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 0,
+    "name_title_abstract": 9,
+    "name_fulltext": 20
+  },
+  "names_searched": [
+    "APOL1 BAC transgenic",
+    "APOL1-G0 mice",
+    "BAC-APOL1",
+    "BAC/APOL1",
+    "hAPOL1_G0"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "APOL1 transgenic mice",
+      "pmc_body_hits": 71,
+      "pubmed_title_abstract_hits": 8
+    }
+  ],
+  "mgi": [],
+  "catalog_pmids": [
+    "34350953"
+  ],
+  "stock_verification": {
+    "69638": {
+      "candidates": 0,
+      "verified": 0,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 0,
+    "mgi_curated": 0,
+    "name_title_abstract": 8,
+    "name_fulltext": 20
+  },
+  "papers_total": 29,
+  "name_in_pmc_body": 29
+}

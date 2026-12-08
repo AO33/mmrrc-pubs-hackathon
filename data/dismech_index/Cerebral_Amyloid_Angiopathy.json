@@ -1,0 +1,173 @@
+{
+  "entry": "Cerebral_Amyloid_Angiopathy",
+  "name": "Cerebral Amyloid Angiopathy",
+  "disease_term": {
+    "id": "MONDO:0005620",
+    "label": "cerebral amyloid angiopathy"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1/kb/disorders/Cerebral_Amyloid_Angiopathy.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Cerebral_Amyloid_Angiopathy.html",
+  "dismech_commit": "e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1",
+  "animal_models_curated": 1,
+  "pathophysiology": [
+    {
+      "name": "Impaired perivascular amyloid-beta clearance",
+      "description": "Impaired drainage of soluble amyloid-beta along perivascular pathways is a proposed contributor to its vascular accumulation. Vascular dysfunction may further reduce clearance, creating a feedback loop; the initiating factors in sporadic CAA remain incompletely understood.",
+      "biological_scale": "",
+      "downstream": [
+        "Vascular amyloid-beta deposition",
+        "Enlarged centrum semiovale perivascular spaces"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Vascular amyloid-beta deposition",
+      "description": "Amyloid-beta accumulates in cortical and leptomeningeal vessel walls, principally arterioles and less often capillaries and venules. This is deposition of an APP-derived peptide, not necessarily increased peptide synthesis; substantial overproduction is not established for sporadic or Dutch-type disease.",
+      "biological_scale": "",
+      "downstream": [
+        "Cerebral vascular smooth muscle cell degeneration",
+        "Blood-brain barrier leakage",
+        "CAA-related immune inflammation"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Cerebral vascular smooth muscle cell degeneration",
+      "description": "Contractile smooth muscle cell coverage is reduced in affected cerebral arterioles. Amyloid-beta and cystatin C angiopathies can converge on this loss of the mural cell layer.",
+      "biological_scale": "",
+      "downstream": [
+        "Impaired cerebrovascular reactivity",
+        "Cerebral vessel-wall remodeling"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Impaired cerebrovascular reactivity",
+      "description": "Reduced cerebrovascular responses to stimulation are found in sporadic and hereditary amyloid-beta CAA. Mouse experiments link impaired reactivity to reduced paravascular tracer clearance, supporting a possible self-reinforcing clearance defect.",
+      "biological_scale": "",
+      "downstream": [
+        "Impaired perivascular amyloid-beta clearance",
+        "Cortical microinfarction",
+        "White matter microstructural injury"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Blood-brain barrier leakage",
+      "description": "Fibrin(ogen) in vessel walls and surrounding tissue indicates blood-brain barrier leakage. Human autopsy studies detect leakage in mildly affected vessels as well as remodeled vessels. The observed association does not establish exact temporal ordering in living patients.",
+      "biological_scale": "",
+      "downstream": [
+        "Perivascular glial activation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Perivascular glial activation",
+      "description": "Reactive astrocytes and activated microglia surround amyloid-affected arterioles, especially advanced remodeled vessels. This local response is distinct from the overt clinical syndrome of CAA-related inflammation.",
+      "biological_scale": "",
+      "downstream": [
+        "Cerebral vessel-wall remodeling"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Cerebral vessel-wall remodeling",
+      "description": "Affected arterioles can develop wall fragmentation, concentric splitting and fibrinoid-necrotic remodeling. Human serial sections show that bleeding segments often have little residual amyloid-beta despite deposits upstream or downstream; this is more specific than a simple relation between total amyloid burden and bleeding.",
+      "biological_scale": "",
+      "downstream": [
+        "Cerebral vascular hemorrhage"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Cortical microinfarction",
+      "description": "Small cortical ischemic lesions occur in association with amyloid-laden, smooth-muscle-depleted and narrowed arterioles. Local hypoperfusion is a proposed mechanism; these lesions need not be microembolic.",
+      "biological_scale": "",
+      "downstream": [
+        "Cerebral microinfarcts",
+        "Progressive cognitive decline"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "White matter microstructural injury",
+      "description": "White-matter rarefaction and loss of axonal or myelin integrity accompany CAA. Diffusion abnormalities correlate with tissue pathology and cognitive performance; the specific mechanisms can include impaired perfusion and other small-vessel injury.",
+      "biological_scale": "",
+      "downstream": [
+        "White matter hyperintensities",
+        "Progressive cognitive decline"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Cerebral vascular hemorrhage",
+      "description": "Extravasation of blood from diseased cerebral vessels produces hemorrhagic injury. The distribution depends on the amyloid subtype: amyloid-beta CAA is predominantly lobar or leptomeningeal, whereas cystatin C angiopathy can also cause severe deep hemorrhage.",
+      "biological_scale": "",
+      "downstream": [
+        "Lobar intracerebral hemorrhage",
+        "Cerebral microbleeds",
+        "Convexity subarachnoid hemorrhage",
+        "Cortical superficial siderosis",
+        "Transient focal neurological episodes",
+        "Deep intracerebral hemorrhage"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "CAA-related immune inflammation",
+      "description": "An inflammatory response around amyloid-beta-containing cerebral vessels produces the clinical CAA-ri syndrome. Perivascular inflammation and angio-destructive ABRA occupy a spectrum; the triggers and exact immune effectors remain incompletely established.",
+      "biological_scale": "",
+      "downstream": [
+        "Encephalopathy",
+        "Seizures",
+        "Headache",
+        "White matter hyperintensities"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Iatrogenic prion-like Abeta seeding",
+      "description": "Exogenous amyloid-beta assemblies introduced through certain historical cadaveric-tissue treatments can seed cerebral vascular amyloid pathology after a prolonged latency. This is a templated-aggregation mechanism, not evidence of increased amyloid-beta peptide synthesis. It is distinct from prion-protein CJD.",
+      "biological_scale": "",
+      "downstream": [
+        "Vascular amyloid-beta deposition"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Cystatin C amyloid aggregation",
+      "description": "The CST3 L68Q mature-protein variant destabilizes cystatin C and promotes dimer and oligomer formation. These assemblies can aggregate as cystatin C amyloid, a distinct protein species from amyloid-beta.",
+      "biological_scale": "",
+      "downstream": [
+        "Vascular cystatin C amyloid deposition"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Vascular cystatin C amyloid deposition",
+      "description": "Cystatin C amyloid deposits in cerebral vessel walls together with collagen IV-rich extracellular matrix. The basement-membrane lesion is associated with smooth-muscle degeneration; the relative causal roles of fibrosis and amyloid deposition remain under investigation.",
+      "biological_scale": "",
+      "downstream": [
+        "Cerebral vascular smooth muscle cell degeneration",
+        "Cerebral vascular hemorrhage"
+      ],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Lobar intracerebral hemorrhage",
+    "Cerebral microbleeds",
+    "Convexity subarachnoid hemorrhage",
+    "Cortical superficial siderosis",
+    "Transient focal neurological episodes",
+    "Progressive cognitive decline",
+    "Dementia",
+    "Seizures",
+    "White matter hyperintensities",
+    "Enlarged centrum semiovale perivascular spaces",
+    "Cerebral microinfarcts",
+    "Deep intracerebral hemorrhage",
+    "Encephalopathy",
+    "Headache"
+  ]
+}

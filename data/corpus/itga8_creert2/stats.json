@@ -1,0 +1,406 @@
+{
+  "model": "itga8_creert2",
+  "label": "Itga8-CreERT2",
+  "harvested": "2026-12-08",
+  "papers_total": 37,
+  "tier_counts": {
+    "catalog": 3,
+    "stock_cited": 1,
+    "mgi_curated": 3,
+    "name_title_abstract": 2,
+    "name_fulltext": 28
+  },
+  "channel_counts": {
+    "catalog": 3,
+    "stock_cited": 1,
+    "mgi_curated": 6,
+    "name_title_abstract": 6,
+    "name_fulltext": 31
+  },
+  "first_year": 2022,
+  "last_year": 2026,
+  "peak_year": 2023,
+  "by_year": {
+    "2022": {
+      "catalog": 2
+    },
+    "2023": {
+      "catalog": 1,
+      "mgi_curated": 1,
+      "name_title_abstract": 2,
+      "name_fulltext": 12
+    },
+    "2024": {
+      "mgi_curated": 1,
+      "name_fulltext": 2
+    },
+    "2025": {
+      "mgi_curated": 1,
+      "name_fulltext": 8
+    },
+    "2026": {
+      "stock_cited": 1,
+      "name_fulltext": 6
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 28
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "69930": {
+      "label": "Itga8-CreERT2",
+      "rrid": "RRID:MMRRC_069930-UNC",
+      "orders_3y": 18,
+      "papers": 1,
+      "by_kind": {
+        "repository_id": 1
+      },
+      "by_year": {
+        "2026": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 35,
+    "citing_a_stock": 1,
+    "by_year": {
+      "2022": {
+        "named": 2,
+        "cited": 0
+      },
+      "2023": {
+        "named": 14,
+        "cited": 0
+      },
+      "2024": {
+        "named": 3,
+        "cited": 0
+      },
+      "2025": {
+        "named": 9,
+        "cited": 0
+      },
+      "2026": {
+        "named": 7,
+        "cited": 1
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 28,
+    "recent_cited": 0
+  },
+  "stock_verification": {
+    "69930": {
+      "candidates": 1,
+      "verified": 1,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [],
+  "names_searched": [
+    "Itga8 tm1.1(cre/ERT2)Jomm",
+    "Itga8-CreER",
+    "Itga8-CreERT2",
+    "Itga8CreERT2",
+    "Itga8tm1.1(cre/ERT2)Jomm"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:7529623",
+      "references": 6
+    }
+  ],
+  "central_papers": 6,
+  "reviews": 0,
+  "preprints": 0,
+  "in_pmc": 35,
+  "mesh_top": [
+    {
+      "term": "Myocytes, Smooth Muscle",
+      "papers": 3,
+      "share": 0.5,
+      "share_recent": 0.4,
+      "share_earlier": null
+    },
+    {
+      "term": "Aortic Aneurysm",
+      "papers": 2,
+      "share": 0.3333,
+      "share_recent": 0.4,
+      "share_earlier": null
+    },
+    {
+      "term": "Muscle, Smooth, Vascular",
+      "papers": 2,
+      "share": 0.3333,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Aortic Aneurysm, Abdominal",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Muscle Proteins",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.0,
+      "share_earlier": null
+    },
+    {
+      "term": "Coronary Artery Disease",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.0,
+      "share_earlier": null
+    },
+    {
+      "term": "Transcription Factors",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "DNA-Binding Proteins",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Circadian Rhythm",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Blood Pressure",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Urinary Bladder",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Intracellular Signaling Peptides and Proteins",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Aorta",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Serum Response Factor",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Tamoxifen",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Nat Cardiovasc Res",
+      "papers": 2
+    },
+    {
+      "journal": "JCI Insight",
+      "papers": 2
+    },
+    {
+      "journal": "Front Physiol",
+      "papers": 1
+    },
+    {
+      "journal": "Circulation",
+      "papers": 1
+    },
+    {
+      "journal": "J Clin Invest",
+      "papers": 1
+    },
+    {
+      "journal": "Am J Physiol Cell Physiol",
+      "papers": 1
+    },
+    {
+      "journal": "J Biol Chem",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "36424917",
+      "title": "Generation and Comparative Analysis of an Itga8-CreER T2 Mouse with Preferential Activity in Vascular Smooth Muscle Cells.",
+      "authors": "Warthi G et al.",
+      "journal": "Nat Cardiovasc Res",
+      "year": "2022",
+      "cited_in_pmc": 52,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "37561588",
+      "title": "Vascular smooth muscle-specific YAP/TAZ deletion triggers aneurysm development in mouse aorta.",
+      "authors": "Arévalo Martínez M et al.",
+      "journal": "JCI Insight",
+      "year": "2023",
+      "cited_in_pmc": 38,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "39625782",
+      "title": "Vascular smooth muscle cell PRDM16 regulates circadian variation in blood pressure.",
+      "authors": "Wang Z et al.",
+      "journal": "J Clin Invest",
+      "year": "2024",
+      "cited_in_pmc": 23,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "36714313",
+      "title": "A vascular smooth muscle-specific integrin-α8 Cre mouse for lymphatic contraction studies that allows male-female comparisons and avoids visceral myopathy.",
+      "authors": "Davis MJ et al.",
+      "journal": "Front Physiol",
+      "year": "2022",
+      "cited_in_pmc": 16,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "37289544",
+      "title": "Generating endogenous Myh11-driven Cre mice for sex-independent gene deletion in smooth muscle cells.",
+      "authors": "Zhao Y et al.",
+      "journal": "JCI Insight",
+      "year": "2023",
+      "cited_in_pmc": 8,
+      "tier": "name_title_abstract"
+    },
+    {
+      "pmid": "37927241",
+      "title": "Itga8-Cre-mediated deletion of YAP and TAZ impairs bladder contractility with minimal inflammation and chondrogenic differentiation.",
+      "authors": "Liu L et al.",
+      "journal": "Am J Physiol Cell Physiol",
+      "year": "2023",
+      "cited_in_pmc": 4,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "40081573",
+      "title": "Declining activity of serum response factor in aging aorta in relation to aneurysm progression.",
+      "authors": "Rippe C et al.",
+      "journal": "J Biol Chem",
+      "year": "2025",
+      "cited_in_pmc": 3,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "42549503",
+      "title": "Loss of the Coronary Artery Disease Risk Gene LMOD1 in Vascular Smooth Muscle Cells Triggers Rapid-Onset Coronary Atherosclerosis.",
+      "authors": "Salem AR et al.",
+      "journal": "Circulation",
+      "year": "2026",
+      "cited_in_pmc": 1,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "39195929",
+      "title": "Author Correction: Generation and comparative analysis of an Itga8-CreERT2 mouse with preferential activity in vascular smooth muscle cells.",
+      "authors": "Warthi G et al.",
+      "journal": "Nat Cardiovasc Res",
+      "year": "2023",
+      "cited_in_pmc": 1,
+      "tier": "name_title_abstract"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "36424917",
+      "36714313",
+      "37561588"
+    ],
+    "mp_terms": {
+      "69930": 0
+    },
+    "research_applications": [
+      "Cardiovascular",
+      "Diabetes",
+      "Metabolism",
+      "Obesity",
+      "Research Tools"
+    ]
+  }
+}

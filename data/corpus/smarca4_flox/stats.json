@@ -1,0 +1,604 @@
+{
+  "model": "smarca4_flox",
+  "label": "Smarca4 (Brg1) flox",
+  "harvested": "2026-12-08",
+  "papers_total": 126,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 2,
+    "mgi_curated": 123,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 2,
+    "mgi_curated": 125,
+    "name_title_abstract": 0,
+    "name_fulltext": 2
+  },
+  "first_year": 1997,
+  "last_year": 2026,
+  "peak_year": 2019,
+  "by_year": {
+    "1997": {
+      "catalog": 1
+    },
+    "2000": {
+      "mgi_curated": 1
+    },
+    "2002": {
+      "mgi_curated": 1
+    },
+    "2003": {
+      "mgi_curated": 2
+    },
+    "2005": {
+      "mgi_curated": 1
+    },
+    "2006": {
+      "mgi_curated": 2
+    },
+    "2007": {
+      "mgi_curated": 1
+    },
+    "2008": {
+      "mgi_curated": 2
+    },
+    "2009": {
+      "mgi_curated": 2
+    },
+    "2010": {
+      "mgi_curated": 2
+    },
+    "2011": {
+      "mgi_curated": 3
+    },
+    "2012": {
+      "mgi_curated": 6
+    },
+    "2013": {
+      "mgi_curated": 11
+    },
+    "2014": {
+      "mgi_curated": 5
+    },
+    "2015": {
+      "mgi_curated": 9
+    },
+    "2016": {
+      "mgi_curated": 10
+    },
+    "2017": {
+      "mgi_curated": 6
+    },
+    "2018": {
+      "mgi_curated": 9
+    },
+    "2019": {
+      "mgi_curated": 12
+    },
+    "2020": {
+      "mgi_curated": 7
+    },
+    "2021": {
+      "mgi_curated": 11
+    },
+    "2022": {
+      "mgi_curated": 4
+    },
+    "2023": {
+      "stock_cited": 1,
+      "mgi_curated": 4
+    },
+    "2024": {
+      "mgi_curated": 5
+    },
+    "2025": {
+      "mgi_curated": 2
+    },
+    "2026": {
+      "stock_cited": 1,
+      "mgi_curated": 5
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 121
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "36548": {
+      "label": "Smarca4 flox",
+      "rrid": "RRID:MMRRC_036548-UNC",
+      "orders_3y": 18,
+      "papers": 2,
+      "by_kind": {
+        "repository_id": 2
+      },
+      "by_year": {
+        "2023": 1,
+        "2026": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 2,
+    "citing_a_stock": 0,
+    "by_year": {
+      "2017": {
+        "named": 1,
+        "cited": 0
+      },
+      "2023": {
+        "named": 1,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 1,
+    "recent_cited": 0
+  },
+  "stock_verification": {
+    "36548": {
+      "candidates": 2,
+      "verified": 2,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Brg1 fl/fl",
+      "pmc_body_hits": 9,
+      "pubmed_title_abstract_hits": 7
+    },
+    {
+      "alias": "Brg1flox",
+      "pmc_body_hits": 35,
+      "pubmed_title_abstract_hits": 2
+    },
+    {
+      "alias": "Brg1 floxed",
+      "pmc_body_hits": 28,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Brg1 f/f",
+      "pmc_body_hits": 0,
+      "pubmed_title_abstract_hits": 5
+    },
+    {
+      "alias": "Smarca4 flox",
+      "pmc_body_hits": 6,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Smarca4fl/fl",
+      "pmc_body_hits": 20,
+      "pubmed_title_abstract_hits": 0
+    },
+    {
+      "alias": "Smarca4 floxed",
+      "pmc_body_hits": 5,
+      "pubmed_title_abstract_hits": 1
+    }
+  ],
+  "names_searched": [
+    "Smarca4 tm1.2Pcn",
+    "Smarca4tm1.2Pcn"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3605892",
+      "references": 125
+    }
+  ],
+  "central_papers": 116,
+  "reviews": 0,
+  "preprints": 1,
+  "in_pmc": 100,
+  "mesh_top": [
+    {
+      "term": "Transcription Factors",
+      "papers": 94,
+      "share": 0.8103,
+      "share_recent": 0.5833,
+      "share_earlier": 0.8966
+    },
+    {
+      "term": "Nuclear Proteins",
+      "papers": 89,
+      "share": 0.7672,
+      "share_recent": 0.5,
+      "share_earlier": 0.8621
+    },
+    {
+      "term": "DNA Helicases",
+      "papers": 83,
+      "share": 0.7155,
+      "share_recent": 0.5833,
+      "share_earlier": 0.7701
+    },
+    {
+      "term": "Chromatin Assembly and Disassembly",
+      "papers": 23,
+      "share": 0.1983,
+      "share_recent": 0.2083,
+      "share_earlier": 0.1954
+    },
+    {
+      "term": "Chromatin",
+      "papers": 13,
+      "share": 0.1121,
+      "share_recent": 0.1667,
+      "share_earlier": 0.1034
+    },
+    {
+      "term": "Cell Differentiation",
+      "papers": 9,
+      "share": 0.0776,
+      "share_recent": 0.0417,
+      "share_earlier": 0.092
+    },
+    {
+      "term": "DNA-Binding Proteins",
+      "papers": 8,
+      "share": 0.069,
+      "share_recent": 0.0,
+      "share_earlier": 0.092
+    },
+    {
+      "term": "Chromosomal Proteins, Non-Histone",
+      "papers": 7,
+      "share": 0.0603,
+      "share_recent": 0.0,
+      "share_earlier": 0.0805
+    },
+    {
+      "term": "Gene Expression Regulation, Developmental",
+      "papers": 7,
+      "share": 0.0603,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0575
+    },
+    {
+      "term": "Gene Deletion",
+      "papers": 6,
+      "share": 0.0517,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0575
+    },
+    {
+      "term": "Enhancer Elements, Genetic",
+      "papers": 6,
+      "share": 0.0517,
+      "share_recent": 0.125,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Gene Expression Regulation",
+      "papers": 6,
+      "share": 0.0517,
+      "share_recent": 0.0833,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Neurons",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Neural Stem Cells",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Pancreatic Neoplasms",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Carcinoma, Pancreatic Ductal",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Stem Cells",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Trans-Activators",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Endothelial Cells",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Cardiomegaly",
+      "papers": 4,
+      "share": 0.0345,
+      "share_recent": 0.0,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Oligodendroglia",
+      "papers": 4,
+      "share": 0.0345,
+      "share_recent": 0.0,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Cell Proliferation",
+      "papers": 4,
+      "share": 0.0345,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Multipotent Stem Cells",
+      "papers": 3,
+      "share": 0.0259,
+      "share_recent": 0.0,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Lung Neoplasms",
+      "papers": 3,
+      "share": 0.0259,
+      "share_recent": 0.0,
+      "share_earlier": 0.023
+    },
+    {
+      "term": "Heart",
+      "papers": 3,
+      "share": 0.0259,
+      "share_recent": 0.0,
+      "share_earlier": 0.0345
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Development",
+      "papers": 10
+    },
+    {
+      "journal": "Front Cell Dev Biol",
+      "papers": 7
+    },
+    {
+      "journal": "Mol Cell Biol",
+      "papers": 6
+    },
+    {
+      "journal": "Nature",
+      "papers": 5
+    },
+    {
+      "journal": "Nat Commun",
+      "papers": 5
+    },
+    {
+      "journal": "Dev Cell",
+      "papers": 4
+    },
+    {
+      "journal": "Dev Biol",
+      "papers": 4
+    },
+    {
+      "journal": "J Neurosci",
+      "papers": 4
+    },
+    {
+      "journal": "Biochim Biophys Acta Mol Basis Dis",
+      "papers": 4
+    },
+    {
+      "journal": "J Clin Invest",
+      "papers": 3
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "17640523",
+      "title": "An essential switch in subunit composition of a chromatin remodeling complex during neural development.",
+      "authors": "Lessard J et al.",
+      "journal": "Neuron",
+      "year": "2007",
+      "cited_in_pmc": 452,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "11163203",
+      "title": "A Brg1 null mutation in the mouse reveals functional differences among mammalian SWI/SNF complexes.",
+      "authors": "Bultman S et al.",
+      "journal": "Mol Cell",
+      "year": "2000",
+      "cited_in_pmc": 436,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25119045",
+      "title": "A long noncoding RNA protects the heart from pathological hypertrophy.",
+      "authors": "Han P et al.",
+      "journal": "Nature",
+      "year": "2014",
+      "cited_in_pmc": 428,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "20596014",
+      "title": "Chromatin regulation by Brg1 underlies heart muscle development and disease.",
+      "authors": "Hang CT et al.",
+      "journal": "Nature",
+      "year": "2010",
+      "cited_in_pmc": 290,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28262751",
+      "title": "The SWI/SNF chromatin remodelling complex is required for maintenance of lineage specific enhancers.",
+      "authors": "Alver BH et al.",
+      "journal": "Nat Commun",
+      "year": "2017",
+      "cited_in_pmc": 286,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23332759",
+      "title": "Olig2 targets chromatin remodelers to enhancers to initiate oligodendrocyte differentiation.",
+      "authors": "Yu Y et al.",
+      "journal": "Cell",
+      "year": "2013",
+      "cited_in_pmc": 243,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21785422",
+      "title": "esBAF facilitates pluripotency by conditioning the genome for LIF/STAT3 signalling and by regulating polycomb function.",
+      "authors": "Ho L et al.",
+      "journal": "Nat Cell Biol",
+      "year": "2011",
+      "cited_in_pmc": 198,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23698369",
+      "title": "BAF complexes facilitate decatenation of DNA by topoisomerase IIα.",
+      "authors": "Dykhuizen EC et al.",
+      "journal": "Nature",
+      "year": "2013",
+      "cited_in_pmc": 175,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "29892061",
+      "title": "Mutations in the SWI/SNF complex induce a targetable dependence on oxidative phosphorylation in lung cancer.",
+      "authors": "Lissanu Deribe Y et al.",
+      "journal": "Nat Med",
+      "year": "2018",
+      "cited_in_pmc": 170,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "18267097",
+      "title": "Endocardial Brg1 represses ADAMTS1 to maintain the microenvironment for myocardial morphogenesis.",
+      "authors": "Stankunas K et al.",
+      "journal": "Dev Cell",
+      "year": "2008",
+      "cited_in_pmc": 160,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "16818606",
+      "title": "Maternal BRG1 regulates zygotic genome activation in the mouse.",
+      "authors": "Bultman SJ et al.",
+      "journal": "Genes Dev",
+      "year": "2006",
+      "cited_in_pmc": 151,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "21304516",
+      "title": "Chromatin remodelling complex dosage modulates transcription factor function in heart development.",
+      "authors": "Takeuchi JK et al.",
+      "journal": "Nat Commun",
+      "year": "2011",
+      "cited_in_pmc": 131,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23933087",
+      "title": "The BAF complex interacts with Pax6 in adult neural progenitors to establish a neurogenic cross-regulatory transcriptional network.",
+      "authors": "Ninkovic J et al.",
+      "journal": "Cell Stem Cell",
+      "year": "2013",
+      "cited_in_pmc": 130,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "35614216",
+      "title": "Divergent transcriptional regulation of astrocyte reactivity across disorders.",
+      "authors": "Burda JE et al.",
+      "journal": "Nature",
+      "year": "2022",
+      "cited_in_pmc": 124,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26928066",
+      "title": "Chd7 cooperates with Sox10 and regulates the onset of CNS myelination and remyelination.",
+      "authors": "He D et al.",
+      "journal": "Nat Neurosci",
+      "year": "2016",
+      "cited_in_pmc": 119,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "9315656"
+    ],
+    "mp_terms": {
+      "36548": 68
+    },
+    "research_applications": [
+      "Apoptosis",
+      "Cancer",
+      "Developmental Biology",
+      "Immunology and Inflammation"
+    ]
+  }
+}

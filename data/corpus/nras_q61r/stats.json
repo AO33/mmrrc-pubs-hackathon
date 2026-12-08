@@ -1,0 +1,630 @@
+{
+  "model": "nras_q61r",
+  "label": "Nras Q61R + Tyr-creERT2",
+  "harvested": "2026-12-08",
+  "papers_total": 224,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 3,
+    "mgi_curated": 205,
+    "name_title_abstract": 1,
+    "name_fulltext": 13
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 3,
+    "mgi_curated": 210,
+    "name_title_abstract": 2,
+    "name_fulltext": 28
+  },
+  "first_year": 2006,
+  "last_year": 2026,
+  "peak_year": 2017,
+  "by_year": {
+    "2006": {
+      "catalog": 1
+    },
+    "2009": {
+      "mgi_curated": 1
+    },
+    "2010": {
+      "mgi_curated": 5
+    },
+    "2011": {
+      "mgi_curated": 4
+    },
+    "2012": {
+      "mgi_curated": 4
+    },
+    "2013": {
+      "mgi_curated": 12
+    },
+    "2014": {
+      "catalog": 1,
+      "mgi_curated": 5
+    },
+    "2015": {
+      "mgi_curated": 13
+    },
+    "2016": {
+      "mgi_curated": 16
+    },
+    "2017": {
+      "mgi_curated": 26
+    },
+    "2018": {
+      "mgi_curated": 16,
+      "name_fulltext": 2
+    },
+    "2019": {
+      "mgi_curated": 16
+    },
+    "2020": {
+      "mgi_curated": 15,
+      "name_title_abstract": 1,
+      "name_fulltext": 1
+    },
+    "2021": {
+      "mgi_curated": 17,
+      "name_fulltext": 1
+    },
+    "2022": {
+      "stock_cited": 1,
+      "mgi_curated": 16,
+      "name_fulltext": 3
+    },
+    "2023": {
+      "mgi_curated": 11,
+      "name_fulltext": 4
+    },
+    "2024": {
+      "stock_cited": 1,
+      "mgi_curated": 9,
+      "name_fulltext": 1
+    },
+    "2025": {
+      "stock_cited": 1,
+      "mgi_curated": 11,
+      "name_fulltext": 1
+    },
+    "2026": {
+      "mgi_curated": 8
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 192
+    },
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 13
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 12
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "43604": {
+      "label": "Nras Q61R + Tyr-creERT2",
+      "rrid": "RRID:MMRRC_043604-UNC",
+      "orders_3y": 12,
+      "papers": 3,
+      "by_kind": {
+        "repository_id": 3
+      },
+      "by_year": {
+        "2022": 1,
+        "2024": 1,
+        "2025": 1
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 29,
+    "citing_a_stock": 3,
+    "by_year": {
+      "2016": {
+        "named": 2,
+        "cited": 0
+      },
+      "2017": {
+        "named": 1,
+        "cited": 0
+      },
+      "2018": {
+        "named": 3,
+        "cited": 0
+      },
+      "2020": {
+        "named": 2,
+        "cited": 0
+      },
+      "2021": {
+        "named": 3,
+        "cited": 0
+      },
+      "2022": {
+        "named": 7,
+        "cited": 1
+      },
+      "2023": {
+        "named": 4,
+        "cited": 0
+      },
+      "2024": {
+        "named": 2,
+        "cited": 1
+      },
+      "2025": {
+        "named": 3,
+        "cited": 1
+      },
+      "2026": {
+        "named": 2,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 19,
+    "recent_cited": 3
+  },
+  "stock_verification": {
+    "43604": {
+      "candidates": 3,
+      "verified": 3,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Tyr-CreERT2",
+      "pmc_body_hits": 234,
+      "pubmed_title_abstract_hits": 8
+    },
+    {
+      "alias": "Tyr::CreERT2",
+      "pmc_body_hits": 234,
+      "pubmed_title_abstract_hits": 8
+    }
+  ],
+  "names_searched": [
+    "LSL-Nras Q61R",
+    "LSL-Nras61R",
+    "LSL-NrasQ61R",
+    "Nras LSL-Q61R",
+    "Nras tm1.1Nesh",
+    "NrasLSL-Q61R",
+    "Nrastm1.1Nesh",
+    "TN61R"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:5645358",
+      "references": 20
+    },
+    {
+      "allele": "MGI:3641203",
+      "references": 202
+    }
+  ],
+  "central_papers": 199,
+  "reviews": 1,
+  "preprints": 0,
+  "in_pmc": 193,
+  "mesh_top": [
+    {
+      "term": "Melanoma",
+      "papers": 120,
+      "share": 0.603,
+      "share_recent": 0.5345,
+      "share_earlier": 0.6165
+    },
+    {
+      "term": "Skin Neoplasms",
+      "papers": 39,
+      "share": 0.196,
+      "share_recent": 0.2069,
+      "share_earlier": 0.188
+    },
+    {
+      "term": "Proto-Oncogene Proteins B-raf",
+      "papers": 32,
+      "share": 0.1608,
+      "share_recent": 0.0517,
+      "share_earlier": 0.2105
+    },
+    {
+      "term": "Melanocytes",
+      "papers": 23,
+      "share": 0.1156,
+      "share_recent": 0.069,
+      "share_earlier": 0.1353
+    },
+    {
+      "term": "Melanoma, Experimental",
+      "papers": 23,
+      "share": 0.1156,
+      "share_recent": 0.069,
+      "share_earlier": 0.1353
+    },
+    {
+      "term": "Neoplasms",
+      "papers": 15,
+      "share": 0.0754,
+      "share_recent": 0.1207,
+      "share_earlier": 0.0602
+    },
+    {
+      "term": "Mutation",
+      "papers": 13,
+      "share": 0.0653,
+      "share_recent": 0.0172,
+      "share_earlier": 0.0827
+    },
+    {
+      "term": "Drug Resistance, Neoplasm",
+      "papers": 12,
+      "share": 0.0603,
+      "share_recent": 0.0517,
+      "share_earlier": 0.0526
+    },
+    {
+      "term": "Stem Cells",
+      "papers": 11,
+      "share": 0.0553,
+      "share_recent": 0.069,
+      "share_earlier": 0.0526
+    },
+    {
+      "term": "Carcinogenesis",
+      "papers": 10,
+      "share": 0.0503,
+      "share_recent": 0.0,
+      "share_earlier": 0.0752
+    },
+    {
+      "term": "Cell Transformation, Neoplastic",
+      "papers": 9,
+      "share": 0.0452,
+      "share_recent": 0.0,
+      "share_earlier": 0.0677
+    },
+    {
+      "term": "T-Lymphocytes",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0,
+      "share_earlier": 0.0526
+    },
+    {
+      "term": "PTEN Phosphohydrolase",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0,
+      "share_earlier": 0.0526
+    },
+    {
+      "term": "Antineoplastic Agents",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0345,
+      "share_earlier": 0.0376
+    },
+    {
+      "term": "Nevus",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0517,
+      "share_earlier": 0.0301
+    },
+    {
+      "term": "Tumor Microenvironment",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0172,
+      "share_earlier": 0.0376
+    },
+    {
+      "term": "Integrases",
+      "papers": 6,
+      "share": 0.0302,
+      "share_recent": 0.0,
+      "share_earlier": 0.0376
+    },
+    {
+      "term": "Immunotherapy",
+      "papers": 6,
+      "share": 0.0302,
+      "share_recent": 0.0517,
+      "share_earlier": 0.0226
+    },
+    {
+      "term": "Protein Kinase Inhibitors",
+      "papers": 6,
+      "share": 0.0302,
+      "share_recent": 0.0172,
+      "share_earlier": 0.0301
+    },
+    {
+      "term": "Protein Serine-Threonine Kinases",
+      "papers": 6,
+      "share": 0.0302,
+      "share_recent": 0.0345,
+      "share_earlier": 0.0301
+    },
+    {
+      "term": "Dendritic Cells",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0345,
+      "share_earlier": 0.0226
+    },
+    {
+      "term": "Lung Neoplasms",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0,
+      "share_earlier": 0.0376
+    },
+    {
+      "term": "Cell Proliferation",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0172,
+      "share_earlier": 0.0301
+    },
+    {
+      "term": "SOXE Transcription Factors",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0,
+      "share_earlier": 0.0376
+    },
+    {
+      "term": "Gene Expression Regulation, Neoplastic",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0,
+      "share_earlier": 0.0376
+    }
+  ],
+  "mesh_rising": [
+    {
+      "term": "Neoplasms",
+      "recent_papers": 7,
+      "share_recent": 0.1207,
+      "share_earlier": 0.0602
+    }
+  ],
+  "journals_top": [
+    {
+      "journal": "Nat Commun",
+      "papers": 18
+    },
+    {
+      "journal": "Cancer Res",
+      "papers": 15
+    },
+    {
+      "journal": "Cell Rep",
+      "papers": 13
+    },
+    {
+      "journal": "Cancer Cell",
+      "papers": 11
+    },
+    {
+      "journal": "Oncogene",
+      "papers": 10
+    },
+    {
+      "journal": "Cell",
+      "papers": 8
+    },
+    {
+      "journal": "Cancer Discov",
+      "papers": 7
+    },
+    {
+      "journal": "J Invest Dermatol",
+      "papers": 7
+    },
+    {
+      "journal": "PLoS Genet",
+      "papers": 7
+    },
+    {
+      "journal": "Pigment Cell Melanoma Res",
+      "papers": 7
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "26645196",
+      "title": "Loss of PTEN Promotes Resistance to T Cell-Mediated Immunotherapy.",
+      "authors": "Peng W et al.",
+      "journal": "Cancer Discov",
+      "year": "2016",
+      "cited_in_pmc": 1029,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28486109",
+      "title": "Tumor-Residing Batf3 Dendritic Cells Are Required for Effector T Cell Trafficking and Adoptive T Cell Therapy.",
+      "authors": "Spranger S et al.",
+      "journal": "Cancer Cell",
+      "year": "2017",
+      "cited_in_pmc": 950,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "19282848",
+      "title": "Braf(V600E) cooperates with Pten loss to induce metastatic melanoma.",
+      "authors": "Dankort D et al.",
+      "journal": "Nat Genet",
+      "year": "2009",
+      "cited_in_pmc": 708,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28111070",
+      "title": "Systemic Immunity Is Required for Effective Cancer Immunotherapy.",
+      "authors": "Spitzer MH et al.",
+      "journal": "Cell",
+      "year": "2017",
+      "cited_in_pmc": 629,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "32066953",
+      "title": "CD36-mediated metabolic adaptation supports regulatory T cell survival and function in tumors.",
+      "authors": "Wang H et al.",
+      "journal": "Nat Immunol",
+      "year": "2020",
+      "cited_in_pmc": 456,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "22000016",
+      "title": "In vivo identification of tumor- suppressive PTEN ceRNAs in an oncogenic BRAF-induced mouse model of melanoma.",
+      "authors": "Karreth FA et al.",
+      "journal": "Cell",
+      "year": "2011",
+      "cited_in_pmc": 396,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "26446958",
+      "title": "Antioxidants can increase melanoma metastasis in mice.",
+      "authors": "Le Gal K et al.",
+      "journal": "Sci Transl Med",
+      "year": "2015",
+      "cited_in_pmc": 373,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "27775706",
+      "title": "Eradication of large established tumors in mice by combination immunotherapy that engages innate and adaptive immune responses.",
+      "authors": "Moynihan KD et al.",
+      "journal": "Nat Med",
+      "year": "2016",
+      "cited_in_pmc": 344,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "24691994",
+      "title": "VISTA Regulates the Development of Protective Antitumor Immunity.",
+      "authors": "Le Mercier I et al.",
+      "journal": "Cancer Res",
+      "year": "2014",
+      "cited_in_pmc": 307,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23332765",
+      "title": "Monitoring tumorigenesis and senescence in vivo with a p16(INK4a)-luciferase model.",
+      "authors": "Burd CE et al.",
+      "journal": "Cell",
+      "year": "2013",
+      "cited_in_pmc": 268,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "35525247",
+      "title": "Lymph node colonization induces tumor-immune tolerance to promote distant metastasis.",
+      "authors": "Reticker-Flynn NE et al.",
+      "journal": "Cell",
+      "year": "2022",
+      "cited_in_pmc": 259,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "23123854",
+      "title": "An ultraviolet-radiation-independent pathway to melanoma carcinogenesis in the red hair/fair skin background.",
+      "authors": "Mitra D et al.",
+      "journal": "Nature",
+      "year": "2012",
+      "cited_in_pmc": 229,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "25609585",
+      "title": "The epigenetic modifier EZH2 controls melanoma growth and metastasis through silencing of distinct tumour suppressors.",
+      "authors": "Zingg D et al.",
+      "journal": "Nat Commun",
+      "year": "2015",
+      "cited_in_pmc": 227,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "22172720",
+      "title": "β-catenin signaling controls metastasis in Braf-activated Pten-deficient melanomas.",
+      "authors": "Damsky WE et al.",
+      "journal": "Cancer Cell",
+      "year": "2011",
+      "cited_in_pmc": 208,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "37225988",
+      "title": "Tumour extracellular vesicles and particles induce liver metabolic dysfunction.",
+      "authors": "Wang G et al.",
+      "journal": "Nature",
+      "year": "2023",
+      "cited_in_pmc": 203,
+      "tier": "mgi_curated"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "16676322",
+      "25252692"
+    ],
+    "mp_terms": {
+      "43604": 4
+    },
+    "research_applications": [
+      "Cancer"
+    ]
+  }
+}

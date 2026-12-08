@@ -1,0 +1,98 @@
+{
+  "model": "mrgprd_cre",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"mrgprd tm1 1 cre and\"[tiab:~0] OR \"mrgprdtm1 1 cre and\"[tiab:~0])",
+      "hits": 0
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Mrgprd tm1.1(cre)And\"[body] OR \"Mrgprdtm1.1(cre)And\"[body])",
+      "hits": 1
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 36118,
+      "target": "MMRRC:036118-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_036118\" OR \"MMRRC_36118\" OR \"MMRRC 036118\" OR \"MMRRC 36118\" OR \"036118-UNC\" OR \"36118-UNC\" OR \"MMRRC stock 036118\" OR \"MMRRC stock 36118\" OR \"MMRRC strain 036118\" OR \"MMRRC strain 36118\")",
+      "hits": 4
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 36118,
+      "target": "MMRRC:036118-UNC",
+      "strictness": "loose",
+      "query": "(\"036118\" OR \"36118\") AND (MMRRC OR \"Mutant Mouse\") AND (\"MrgD-Cre\" OR \"Mrgprd\" OR \"Mrgprd-Cre\" OR \"MrgprdCre\")",
+      "hits": 4
+    }
+  ],
+  "channel_counts": {
+    "catalog": 1,
+    "stock_cited": 4,
+    "mgi_curated": 13,
+    "name_title_abstract": 0,
+    "name_fulltext": 1
+  },
+  "names_searched": [
+    "Mrgprd tm1.1(cre)And",
+    "Mrgprdtm1.1(cre)And"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Mrgprd-Cre",
+      "pmc_body_hits": 17,
+      "pubmed_title_abstract_hits": 1
+    },
+    {
+      "alias": "MrgprdCre",
+      "pmc_body_hits": 23,
+      "pubmed_title_abstract_hits": 2
+    },
+    {
+      "alias": "MrgD-Cre",
+      "pmc_body_hits": 2,
+      "pubmed_title_abstract_hits": 0
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:3852395",
+      "references": 13
+    }
+  ],
+  "catalog_pmids": [
+    "19571152"
+  ],
+  "stock_verification": {
+    "36118": {
+      "candidates": 4,
+      "verified": 4,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 1,
+    "stock_cited": 4,
+    "mgi_curated": 9,
+    "name_title_abstract": 0,
+    "name_fulltext": 0
+  },
+  "papers_total": 14,
+  "name_in_pmc_body": 1
+}

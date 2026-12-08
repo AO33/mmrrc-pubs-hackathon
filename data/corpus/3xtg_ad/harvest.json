@@ -1,0 +1,118 @@
+{
+  "model": "3xtg_ad",
+  "harvested": "2026-12-08",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(3xtg[tiab] OR \"3xtg ad\"[tiab:~0] OR 3xtgad[tiab] OR \"psen1 tm1mpm\"[tiab:~0] OR psen1tm1mpm[tiab] OR (\"3 tg ad\"[tiab:~0] AND (mice[tiab] OR mouse[tiab])) OR (\"3 tg\"[tiab:~0] AND (mice[tiab] OR mouse[tiab]) AND (alzheimer[tiab] OR amyloid[tiab] OR tau[tiab])))",
+      "hits": 1873
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"3xTg\"[body] OR \"3xTg-AD\"[body] OR \"3xTgAD\"[body] OR \"Psen1 tm1Mpm\"[body] OR \"Psen1tm1Mpm\"[body] OR (\"3 Tg AD\"[body] AND (mice[body] OR mouse[body])))",
+      "hits": 7282
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34830,
+      "target": "MMRRC:034830-JAX",
+      "strictness": "strict",
+      "query": "(\"MMRRC_034830\" OR \"MMRRC_34830\" OR \"MMRRC 034830\" OR \"MMRRC 34830\" OR \"034830-JAX\" OR \"34830-JAX\" OR \"MMRRC stock 034830\" OR \"MMRRC stock 34830\" OR \"MMRRC strain 034830\" OR \"MMRRC strain 34830\")",
+      "hits": 142
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34830,
+      "target": "MMRRC:034830-JAX",
+      "strictness": "loose",
+      "query": "(\"034830\" OR \"34830\") AND (MMRRC OR Jackson OR JAX) AND (\"3xTg\" OR \"3xTg-AD\" OR \"3xTgAD\" OR \"APP\" OR \"MAPT\" OR \"Psen1\" OR \"Thy1\" OR \"triple-transgenic Alzheimer\")",
+      "hits": 192
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34830,
+      "target": "JAX:004807",
+      "strictness": "strict",
+      "query": "(\"IMSR_JAX:004807\" OR \"JAX:004807\" OR (\"004807\" AND (Jackson OR JAX)))",
+      "hits": 102
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 34830,
+      "target": "JAX:004807",
+      "strictness": "loose",
+      "query": "(\"004807\" OR \"4807\") AND (Jackson OR JAX) AND (\"3xTg\" OR \"3xTg-AD\" OR \"3xTgAD\" OR \"APP\" OR \"MAPT\" OR \"Psen1\" OR \"Thy1\" OR \"triple-transgenic Alzheimer\")",
+      "hits": 112
+    }
+  ],
+  "channel_counts": {
+    "catalog": 6,
+    "stock_cited": 248,
+    "mgi_curated": 979,
+    "name_title_abstract": 1871,
+    "name_fulltext": 6113
+  },
+  "names_searched": [
+    "3xTg",
+    "3xTg-AD",
+    "3xTgAD",
+    "Psen1 tm1Mpm",
+    "Psen1tm1Mpm"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "triple-transgenic Alzheimer",
+      "pmc_body_hits": 29,
+      "pubmed_title_abstract_hits": 98
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:2672831",
+      "references": 936
+    },
+    {
+      "allele": "MGI:1930937",
+      "references": 949
+    }
+  ],
+  "catalog_pmids": [
+    "9641683",
+    "9883847",
+    "12895417",
+    "15207348",
+    "21368062",
+    "21725313"
+  ],
+  "stock_verification": {
+    "34830": {
+      "candidates": 307,
+      "verified": 238,
+      "rejected": 45,
+      "strict_unverifiable": 10,
+      "loose_unverifiable": 14
+    }
+  },
+  "dropped_before_first_report": 2,
+  "tier_counts": {
+    "catalog": 6,
+    "stock_cited": 248,
+    "mgi_curated": 778,
+    "name_title_abstract": 1140,
+    "name_fulltext": 5928
+  },
+  "papers_total": 8100,
+  "name_in_pmc_body": 7282
+}

@@ -1,0 +1,659 @@
+{
+  "model": "scn1a_ko",
+  "label": "Scn1a knockout (tm1Kea)",
+  "harvested": "2026-12-08",
+  "papers_total": 98,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 48,
+    "mgi_curated": 30,
+    "name_title_abstract": 1,
+    "name_fulltext": 17
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 48,
+    "mgi_curated": 63,
+    "name_title_abstract": 4,
+    "name_fulltext": 56
+  },
+  "first_year": 2014,
+  "last_year": 2027,
+  "peak_year": 2026,
+  "by_year": {
+    "2014": {
+      "catalog": 2,
+      "mgi_curated": 1
+    },
+    "2016": {
+      "mgi_curated": 2
+    },
+    "2017": {
+      "stock_cited": 1,
+      "mgi_curated": 3
+    },
+    "2018": {
+      "stock_cited": 1,
+      "mgi_curated": 1,
+      "name_fulltext": 1
+    },
+    "2019": {
+      "stock_cited": 3,
+      "mgi_curated": 3
+    },
+    "2020": {
+      "stock_cited": 4,
+      "mgi_curated": 6,
+      "name_fulltext": 2
+    },
+    "2021": {
+      "stock_cited": 4,
+      "mgi_curated": 2,
+      "name_fulltext": 2
+    },
+    "2022": {
+      "stock_cited": 8,
+      "mgi_curated": 4
+    },
+    "2023": {
+      "stock_cited": 7,
+      "mgi_curated": 3,
+      "name_fulltext": 1
+    },
+    "2024": {
+      "stock_cited": 5,
+      "mgi_curated": 2,
+      "name_fulltext": 3
+    },
+    "2025": {
+      "stock_cited": 4,
+      "mgi_curated": 2,
+      "name_fulltext": 3
+    },
+    "2026": {
+      "stock_cited": 11,
+      "mgi_curated": 1,
+      "name_fulltext": 5
+    },
+    "2027": {
+      "name_title_abstract": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 21
+    },
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 17
+    },
+    {
+      "channels": [
+        "mgi_curated"
+      ],
+      "papers": 15
+    },
+    {
+      "channels": [
+        "stock_cited"
+      ],
+      "papers": 12
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 12
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "mgi_curated"
+      ],
+      "papers": 10
+    },
+    {
+      "channels": [
+        "stock_cited",
+        "name_fulltext"
+      ],
+      "papers": 5
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 3
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_fulltext"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "37107": {
+      "label": "Scn1a KO, 129S",
+      "rrid": "RRID:MMRRC_037107-JAX",
+      "orders_3y": 60,
+      "papers": 48,
+      "by_kind": {
+        "unverified_strict": 6,
+        "rrid": 19,
+        "vendor_number": 8,
+        "repository_id": 15
+      },
+      "by_year": {
+        "2017": 1,
+        "2018": 1,
+        "2019": 3,
+        "2020": 4,
+        "2021": 4,
+        "2022": 8,
+        "2023": 7,
+        "2024": 5,
+        "2025": 4,
+        "2026": 11
+      }
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 57,
+    "citing_a_stock": 26,
+    "by_year": {
+      "2014": {
+        "named": 1,
+        "cited": 0
+      },
+      "2016": {
+        "named": 2,
+        "cited": 0
+      },
+      "2017": {
+        "named": 2,
+        "cited": 1
+      },
+      "2018": {
+        "named": 2,
+        "cited": 0
+      },
+      "2019": {
+        "named": 5,
+        "cited": 3
+      },
+      "2020": {
+        "named": 6,
+        "cited": 1
+      },
+      "2021": {
+        "named": 6,
+        "cited": 2
+      },
+      "2022": {
+        "named": 5,
+        "cited": 4
+      },
+      "2023": {
+        "named": 4,
+        "cited": 3
+      },
+      "2024": {
+        "named": 7,
+        "cited": 4
+      },
+      "2025": {
+        "named": 5,
+        "cited": 2
+      },
+      "2026": {
+        "named": 12,
+        "cited": 6
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 27,
+    "recent_cited": 15
+  },
+  "stock_verification": {
+    "37107": {
+      "candidates": 48,
+      "verified": 42,
+      "rejected": 0,
+      "strict_unverifiable": 6,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Scn1a+/-",
+      "pmc_body_hits": 6026,
+      "pubmed_title_abstract_hits": 1873
+    },
+    {
+      "alias": "Scn1a heterozygous",
+      "pmc_body_hits": 62,
+      "pubmed_title_abstract_hits": 30
+    },
+    {
+      "alias": "Dravet syndrome mouse model",
+      "pmc_body_hits": 81,
+      "pubmed_title_abstract_hits": 20
+    },
+    {
+      "alias": "Dravet mice",
+      "pmc_body_hits": 65,
+      "pubmed_title_abstract_hits": 13
+    }
+  ],
+  "names_searched": [
+    "Scn1a tm1Kea",
+    "Scn1atm1Kea"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:5510417",
+      "references": 63
+    }
+  ],
+  "central_papers": 63,
+  "reviews": 0,
+  "preprints": 6,
+  "in_pmc": 87,
+  "mesh_top": [
+    {
+      "term": "Epilepsies, Myoclonic",
+      "papers": 49,
+      "share": 0.7778,
+      "share_recent": 0.8065,
+      "share_earlier": 0.7917
+    },
+    {
+      "term": "NAV1.1 Voltage-Gated Sodium Channel",
+      "papers": 20,
+      "share": 0.3175,
+      "share_recent": 0.2581,
+      "share_earlier": 0.3333
+    },
+    {
+      "term": "Seizures",
+      "papers": 14,
+      "share": 0.2222,
+      "share_recent": 0.2258,
+      "share_earlier": 0.1667
+    },
+    {
+      "term": "Epilepsy",
+      "papers": 9,
+      "share": 0.1429,
+      "share_recent": 0.1613,
+      "share_earlier": 0.125
+    },
+    {
+      "term": "Interneurons",
+      "papers": 8,
+      "share": 0.127,
+      "share_recent": 0.129,
+      "share_earlier": 0.125
+    },
+    {
+      "term": "Cannabidiol",
+      "papers": 5,
+      "share": 0.0794,
+      "share_recent": 0.0645,
+      "share_earlier": 0.125
+    },
+    {
+      "term": "Anticonvulsants",
+      "papers": 5,
+      "share": 0.0794,
+      "share_recent": 0.0323,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Neurons",
+      "papers": 4,
+      "share": 0.0635,
+      "share_recent": 0.0645,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Action Potentials",
+      "papers": 4,
+      "share": 0.0635,
+      "share_recent": 0.0968,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Parvalbumins",
+      "papers": 4,
+      "share": 0.0635,
+      "share_recent": 0.0968,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Hyperthermia",
+      "papers": 3,
+      "share": 0.0476,
+      "share_recent": 0.0323,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Sudden Unexpected Death in Epilepsy",
+      "papers": 3,
+      "share": 0.0476,
+      "share_recent": 0.0645,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Receptors, GABA-A",
+      "papers": 3,
+      "share": 0.0476,
+      "share_recent": 0.0323,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Genes, Modifier",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Dronabinol",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0323,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "GABAergic Neurons",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0645,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Serotonin",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0323,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Drug Resistant Epilepsy",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Seizures, Febrile",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0645,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "NAV1.6 Voltage-Gated Sodium Channel",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Pyridines",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Triazoles",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Penetrance",
+      "papers": 1,
+      "share": 0.0159,
+      "share_recent": 0.0,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Hippocampus",
+      "papers": 1,
+      "share": 0.0159,
+      "share_recent": 0.0,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Membrane Potentials",
+      "papers": 1,
+      "share": 0.0159,
+      "share_recent": 0.0,
+      "share_earlier": 0.0417
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "Epilepsia",
+      "papers": 6
+    },
+    {
+      "journal": "bioRxiv",
+      "papers": 6
+    },
+    {
+      "journal": "Neurobiol Dis",
+      "papers": 4
+    },
+    {
+      "journal": "Br J Pharmacol",
+      "papers": 4
+    },
+    {
+      "journal": "J Neurosci",
+      "papers": 3
+    },
+    {
+      "journal": "Cell Rep",
+      "papers": 3
+    },
+    {
+      "journal": "Mamm Genome",
+      "papers": 3
+    },
+    {
+      "journal": "Sci Rep",
+      "papers": 3
+    },
+    {
+      "journal": "Exp Neurol",
+      "papers": 3
+    },
+    {
+      "journal": "eNeuro",
+      "papers": 3
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "32848094",
+      "title": "Antisense oligonucleotides increase Scn1a expression and reduce seizures and SUDEP incidence in a mouse model of Dravet syndrome.",
+      "authors": "Han Z et al.",
+      "journal": "Sci Transl Med",
+      "year": "2020",
+      "cited_in_pmc": 204,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "24152123",
+      "title": "Mapping genetic modifiers of survival in a mouse model of Dravet syndrome.",
+      "authors": "Miller AR et al.",
+      "journal": "Genes Brain Behav",
+      "year": "2014",
+      "cited_in_pmc": 127,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "24434335",
+      "title": "Strain- and age-dependent hippocampal neuron sodium currents correlate with epilepsy severity in Dravet syndrome mice.",
+      "authors": "Mistry AM et al.",
+      "journal": "Neurobiol Dis",
+      "year": "2014",
+      "cited_in_pmc": 116,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "30104343",
+      "title": "A Transient Developmental Window of Fast-Spiking Interneuron Dysfunction in a Mouse Model of Dravet Syndrome.",
+      "authors": "Favero M et al.",
+      "journal": "J Neurosci",
+      "year": "2018",
+      "cited_in_pmc": 100,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "31943325",
+      "title": "Scn8a Antisense Oligonucleotide Is Protective in Mouse Models of SCN8A Encephalopathy and Dravet Syndrome.",
+      "authors": "Lenk GM et al.",
+      "journal": "Ann Neurol",
+      "year": "2020",
+      "cited_in_pmc": 96,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "29487082",
+      "title": "Peripherally derived T regulatory and γδ T cells have opposing roles in the pathogenesis of intractable pediatric epilepsy.",
+      "authors": "Xu D et al.",
+      "journal": "J Exp Med",
+      "year": "2018",
+      "cited_in_pmc": 83,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28491900",
+      "title": "Screening of conventional anticonvulsants in a genetic mouse model of epilepsy.",
+      "authors": "Hawkins NA et al.",
+      "journal": "Ann Clin Transl Neurol",
+      "year": "2017",
+      "cited_in_pmc": 76,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "28490751",
+      "title": "Unexpected Efficacy of a Novel Sodium Channel Modulator in Dravet Syndrome.",
+      "authors": "Anderson LL et al.",
+      "journal": "Sci Rep",
+      "year": "2017",
+      "cited_in_pmc": 56,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "31282864",
+      "title": "Vasoactive intestinal peptide-expressing interneurons are impaired in a mouse model of Dravet syndrome.",
+      "authors": "Goff KM et al.",
+      "journal": "Elife",
+      "year": "2019",
+      "cited_in_pmc": 54,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "32102923",
+      "title": "Interneuron Desynchronization Precedes Seizures in a Mouse Model of Dravet Syndrome.",
+      "authors": "Tran CH et al.",
+      "journal": "J Neurosci",
+      "year": "2020",
+      "cited_in_pmc": 54,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "27768696",
+      "title": "Fine Mapping of a Dravet Syndrome Modifier Locus on Mouse Chromosome 5 and Candidate Gene Analysis by RNA-Seq.",
+      "authors": "Hawkins NA et al.",
+      "journal": "PLoS Genet",
+      "year": "2016",
+      "cited_in_pmc": 49,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "35354025",
+      "title": "Developmentally regulated impairment of parvalbumin interneuron synaptic transmission in an experimental model of Dravet syndrome.",
+      "authors": "Kaneko K et al.",
+      "journal": "Cell Rep",
+      "year": "2022",
+      "cited_in_pmc": 48,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "24862204",
+      "title": "Antiepileptic activity of preferential inhibitors of persistent sodium current.",
+      "authors": "Anderson LL et al.",
+      "journal": "Epilepsia",
+      "year": "2014",
+      "cited_in_pmc": 47,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "34384142",
+      "title": "Cannabigerolic acid, a major biosynthetic precursor molecule in cannabis, exhibits divergent effects on seizures in mouse models of epilepsy.",
+      "authors": "Anderson LL et al.",
+      "journal": "Br J Pharmacol",
+      "year": "2021",
+      "cited_in_pmc": 41,
+      "tier": "stock_cited"
+    },
+    {
+      "pmid": "28556246",
+      "title": "Cacna1g is a genetic modifier of epilepsy in a mouse model of Dravet syndrome.",
+      "authors": "Calhoun JD et al.",
+      "journal": "Epilepsia",
+      "year": "2017",
+      "cited_in_pmc": 38,
+      "tier": "stock_cited"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "24152123",
+      "24434335"
+    ],
+    "mp_terms": {
+      "37107": 3
+    },
+    "research_applications": [
+      "Dravet syndrome",
+      "Models for Human Disease",
+      "Neurobiology"
+    ]
+  }
+}
