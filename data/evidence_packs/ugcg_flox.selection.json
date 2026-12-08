@@ -1,0 +1,55 @@
+[
+  {
+    "pmid": "16283624",
+    "year": "2005",
+    "tier": "catalog",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Glycosphingolipids",
+      "topic: Glucosyltransferases",
+      "topic: Brain",
+      "topic: Recombination, Genetic"
+    ]
+  },
+  {
+    "pmid": "22391889",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "most cited",
+      "topic: Glycosphingolipids",
+      "topic: Osteoarthritis",
+      "topic: Disease Progression"
+    ]
+  },
+  {
+    "pmid": "20544855",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited",
+      "topic: Glycosphingolipids",
+      "topic: Glucosyltransferases",
+      "topic: Axons",
+      "topic: Purkinje Cells",
+      "topic: Myelin Sheath"
+    ]
+  },
+  {
+    "pmid": "40306279",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Glycosphingolipids",
+      "topic: Killer Cells, Natural",
+      "topic: T-Lymphocytes, Cytotoxic"
+    ]
+  }
+]

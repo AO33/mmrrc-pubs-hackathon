@@ -1,0 +1,108 @@
+[
+  {
+    "pmid": "36424917",
+    "year": "2022",
+    "tier": "catalog",
+    "cited_in_pmc": 52,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited paper naming the model in its title",
+      "most cited",
+      "modifier: sex",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "37561588",
+    "year": "2023",
+    "tier": "catalog",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "recent and cited",
+      "topic: Aortic Aneurysm",
+      "topic: Aortic Aneurysm, Abdominal"
+    ]
+  },
+  {
+    "pmid": "36714313",
+    "year": "2022",
+    "tier": "catalog",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: sex",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "39625782",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Myocytes, Smooth Muscle",
+      "topic: Muscle, Smooth, Vascular",
+      "topic: Transcription Factors",
+      "topic: Blood Pressure",
+      "topic: DNA-Binding Proteins",
+      "topic: Circadian Rhythm"
+    ]
+  },
+  {
+    "pmid": "37289544",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "most cited",
+      "modifier: transgene / allele behaviour",
+      "recent and cited",
+      "topic: Myocytes, Smooth Muscle"
+    ]
+  },
+  {
+    "pmid": "37927241",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Urinary Bladder",
+      "topic: Intracellular Signaling Peptides and Proteins"
+    ]
+  },
+  {
+    "pmid": "40081573",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Aortic Aneurysm"
+    ]
+  },
+  {
+    "pmid": "42549503",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "most cited",
+      "cites stock 069930-UNC",
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Myocytes, Smooth Muscle",
+      "topic: Muscle, Smooth, Vascular",
+      "topic: Muscle Proteins",
+      "topic: Coronary Artery Disease"
+    ]
+  }
+]

@@ -1,0 +1,338 @@
+# For dismech kb/disorders/Alzheimer_Disease.yaml: an `animal_models` entry generated from
+# kb/models/5xfad.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: 5XFAD
+  species: Mouse
+  genotype: Human APP transgene (Swedish, Florida, London FAD mutations); Human PSEN1 transgene (M146L,
+    L286V FAD mutations)
+  background: C57BL/6J (congenic) (RRID:MMRRC_034848-JAX); B6;SJL (mixed) (RRID:MMRRC_034840-JAX)
+  alleles:
+  - Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas (MGI:3693208)
+  genes:
+  - preferred_term: human amyloid precursor protein
+    term:
+      id: hgnc:620
+      label: APP
+  - preferred_term: human presenilin 1
+    term:
+      id: hgnc:9508
+      label: PSEN1
+  description: '5XFAD is an early-onset amyloid model that co-expresses human APP and PSEN1 carrying five
+    familial Alzheimer''s disease mutations under the neuron-specific mouse Thy1 promoter, driving almost
+    exclusive Abeta42 overproduction, intraneuronal Abeta42 by 1.5 months, amyloid plaques and gliosis
+    from 2 months, layer-5/subiculum neuron loss and memory deficits. It reproduces amyloid plaque formation,
+    neuroinflammation and synaptic/neuronal loss but does not develop neurofibrillary tangles. The two
+    MMRRC stocks differ in background: the congenic C57BL/6J stock (MMRRC:034848-JAX) has had the Pde6b
+    rd1 retinal degeneration allele bred out and gives a less robust phenotype than the B6SJL hybrid stock
+    (MMRRC:034840-JAX), which segregates Pde6b rd1 and the SJL Trem2 S148E variant; parental origin and
+    sex of the transgene also shift plaque burden.'
+  associated_phenotypes:
+  - amyloid beta deposits
+  - gliosis
+  - microgliosis
+  - astrocytosis
+  - decreased cerebral cortex pyramidal cell number
+  - reduced long-term potentiation
+  - impaired spatial working memory
+  - impaired contextual conditioning behavior
+  - abnormal gait
+  - limb grasping
+  - decreased body weight
+  - thin retina nerve fiber layer
+  - axon degeneration
+  - demyelination
+  modeled_mechanisms:
+  - target: Amyloid Plaque Formation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: 5XFAD rapidly develops extracellular amyloid plaques from 2 months, a defining feature
+      it reproduces faithfully and aggressively.
+    evidence:
+    - reference: PMID:17021169
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Thus, 5XFAD mice rapidly recapitulate major features of AD amyloid pathology and may be
+        useful models of intraneuronal Abeta42-induced neurodegeneration and amyloid plaque formation.
+      explanation: States the model reproduces amyloid plaque pathology.
+  - target: Neurofibrillary Tangle Formation
+    relationship: FAILS_TO_RECAPITULATE
+    fidelity: LOW
+    description: 5XFAD develops amyloid plaques but not neurofibrillary tangles; tau pathology only arises
+      when 5XFAD is crossed to a mutant-tau transgenic line.
+    limitations: The model lacks the tau/NFT arm of AD entirely, so it cannot be used to study tangle
+      formation or amyloid-to-tau progression without adding a tau transgene.
+    evidence:
+    - reference: PMID:37409006
+      supports: REFUTE
+      evidence_source: MODEL_ORGANISM
+      snippet: we repeated the jet lag behavioral test with the 5xFAD mouse model, which develops amyloid
+        plaques, but not neurofibrillary tangles.
+      explanation: Explicitly states 5XFAD develops plaques but not neurofibrillary tangles.
+    - reference: PMID:33446720
+      supports: REFUTE
+      evidence_source: MODEL_ORGANISM
+      snippet: While the recent 5xFAD AD mouse model exhibits many AD-related phenotypes and a relatively
+        early and aggressive amyloid β production, it does not show NFTs.
+      explanation: Confirms absence of neurofibrillary tangles in 5XFAD.
+  - target: Synaptic Dysfunction
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: Age-dependent loss of synaptic markers and dendritic spines with reduced baseline transmission
+      and LTP reproduce the synaptic-dysfunction node.
+    evidence:
+    - reference: PMID:17021169
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Synaptic markers synaptophysin, syntaxin, and postsynaptic density-95 decrease with age
+        in 5XFAD brain, and large pyramidal neurons in cortical layer 5 and subiculum are lost.
+      explanation: Synaptic marker loss reflects synaptic dysfunction.
+    - reference: PMID:19026746
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We found that 5XFAD mice show hippocampal dysfunctions as observed by reduced levels of
+        baseline transmission and long-term potentiation at Schaffer collateral-CA1 synapses.
+      explanation: Electrophysiological evidence of synaptic dysfunction.
+  - target: Neuroinflammation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: Sustained microglial activation, reactive astrogliosis and innate-immune cGAS-STING signalling
+      reproduce the neuroinflammation node.
+    evidence:
+    - reference: PMID:25213090
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Overall, our data suggest that, from M4 to M9, sustained microglial activation becomes
+        the predominant feature and point out that both detrimental and neuroprotective mechanisms appear
+        to be at play in this model.
+      explanation: Sustained microglial activation is the dominant neuroinflammatory feature.
+    - reference: PMID:37118112
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Cgas-/-;5×FAD mice were largely protected from cognitive impairment, amyloid-β pathology,
+        neuroinflammation and other sequelae associated with AD.
+      explanation: cGAS-STING neuroinflammation drives pathology, modeling the human node.
+  - target: Oxidative Stress
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: 5XFAD mice show ferroptosis-related oxidative markers including increased lipid peroxidation
+      and reduced Gpx4; evidence comes from stock MMRRC:034848.
+    limitations: Documented mainly through lipid-peroxidation/ferroptosis markers rather than a comprehensive
+      accounting of reactive oxygen species detoxification.
+    evidence:
+    - reference: PMID:34998934
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: 5xFAD mice, a widely used AD mouse model with cognitive impairment and robust neurodegeneration,
+        exhibit markers of ferroptosis including increased lipid peroxidation, elevated lyso-phospholipids,
+        and reduced level of Gpx4, the master defender against ferroptosis.
+      explanation: Reports oxidative lipid-peroxidation markers in 5XFAD.
+  - target: Mitochondrial Quality-Control Failure
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Early alterations in mitochondrial dynamics, including mitophagy, and function appear
+      in the hippocampus from 2 months.
+    limitations: The abstracts report altered mitophagy and mitochondrial function but do not demonstrate
+      the full accumulation-of-damaged-mitochondria clearance failure.
+    evidence:
+    - reference: PMID:36617782
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We discovered progressive alterations in mitochondrial dynamics (biogenesis, fission, fusion,
+        and mitophagy) and function (O2 consumption, ATP generation, and Ca2+ import) in the hippocampus
+        of 5xFAD mice in both sexes as early as 2 months of age.
+      explanation: Documents early mitochondrial dynamics (including mitophagy) alterations.
+  - target: Vascular Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Cerebral amyloid angiopathy, microvascular inflammation and early pericyte loss occur,
+      but a separate study of adult female 5xFAD found preserved blood-brain barrier and neurovascular
+      coupling, so vascular dysfunction is reported inconsistently.
+    limitations: Vascular findings conflict across studies (sex, age and background differences), and
+      C57BL/6J background has been called protective for vascular phenotypes.
+    evidence:
+    - reference: PMID:26774030
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Cerebral amyloid angiopathy and microvascular inflammation occur in 5xFAD mice concomitantly
+        to parenchymal plaque deposition.
+      explanation: Reports CAA and microvascular inflammation in 5XFAD.
+    - reference: PMID:37261266
+      supports: REFUTE
+      evidence_source: MODEL_ORGANISM
+      snippet: We report a lack of abnormal increase in adsorptive-mediated transcytosis of albumin and
+        preserved paracellular barrier for fibrinogen and small molecules despite an extensive load of
+        Aβ.
+      explanation: Finds preserved BBB in female 5xFAD, conflicting with vascular dysfunction.
+  - target: Autophagy-Lysosomal Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Intraneuronal Abeta42 localizes to endosomal/lysosomal compartments, and protease-deficient
+      lysosome-like organelles accumulate in swollen axons at plaques, indicating impaired lysosomal degradation.
+    limitations: Described through lysosome accumulation and protease deficiency around plaques rather
+      than a complete demonstration of autophagic flux failure.
+    evidence:
+    - reference: PMID:26124111
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Notably, we discovered that lysosomes that accumulate in such axons are lacking in multiple
+        soluble luminal proteases and thus are predicted to be unable to efficiently degrade proteinaceous
+        cargos.
+      explanation: Protease-deficient axonal lysosomes at plaques model lysosomal dysfunction.
+  - target: Basal Forebrain Cholinergic Neuron Degeneration
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Cholinergic fiber lesions precede cholinergic neuron loss, with basal forebrain cholinergic
+      neuron loss first observed at 9 months.
+    evidence:
+    - reference: PMID:28597200
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: However, the basal forebrain was the first brain region observed with cholinergic neuron
+        loss at the age of 9 months in 5XFAD mice, whereas such phenomenon first occurred at the age of
+        15 months in C57BL/6 control mice.
+      explanation: Documents basal forebrain cholinergic neuron loss in 5XFAD.
+  - target: Cortical and Entorhinal Neuronal Loss
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Selective loss of layer-5 cortical pyramidal neurons and subiculum neurons occurs, but
+      total frontal cortex and hippocampal neuron numbers are preserved, so loss is regionally selective
+      rather than widespread.
+    limitations: Neuron loss is confined to specific populations (layer 5, subiculum); overall cortical/hippocampal
+      counts are unaffected, unlike widespread human atrophy.
+    evidence:
+    - reference: PMID:20619937
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Using unbiased stereology, we demonstrate that the 5XFAD mice develop a significant selective
+        neuron loss in layer 5 of the cortex, leaving the overall neuron number of the total frontal cortex
+        and hippocampus unaffected.
+      explanation: Shows selective but not global cortical neuron loss.
+  - target: Interneuron Dysfunction and Network Hypersynchrony
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Parvalbumin and calretinin interneuron loss and a seizure-exacerbated excitatory:inhibitory
+      imbalance are reported, but one longitudinal study found resilient gamma rhythmogenesis and PV-interneuron
+      function despite plaque load.
+    limitations: Interneuron/network findings conflict; gamma-oscillation and PV-cell deficits are not
+      consistently observed even with heavy plaque burden.
+    evidence:
+    - reference: PMID:32423230
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: while, in comparison with wild-type mice, CR-positive interneurons were mainly reduced
+        in the CA1 and CA2/3 regions in plaque-bearing 5XFAD mice, PV-positive interneurons were reduced
+        in all analyzed subfields including the dentate gyrus.
+      explanation: Documents hippocampal interneuron loss in 5XFAD.
+    - reference: PMID:38662500
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Patch clamp recordings of prodromal 5XFAD CA1 neurons showed increased intrinsic excitability,
+        along with decreased GABAergic inhibitory transmission and altered glutamatergic neurotransmission,
+        indicating that E:I imbalance may occur in early disease stages.
+      explanation: Shows early excitatory:inhibitory imbalance in 5XFAD.
+    - reference: PMID:35645763
+      supports: REFUTE
+      evidence_source: MODEL_ORGANISM
+      snippet: this comprehensive longitudinal evaluation failed to reveal any obvious correlations between
+        PVIN deficits (electrical and molecular), circuit rhythmogenesis (gamma frequency and power),
+        and Aβ deposits/plaque formation.
+      explanation: Finds resilient PV-interneuron function and gamma rhythms, conflicting with the deficit.
+  - target: Oligodendrocyte and Myelin Dysfunction
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Early myelin deficits from 1 month and a reactive oligodendrocyte population reproduce
+      the oligodendrocyte/myelin node.
+    evidence:
+    - reference: PMID:29288735
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Myelin deficits in 5XFAD mice started from 1 month of age and this deterioration continued
+        during ageing, whereas the same myelin abnormality could only be observed in 5-month-old wild-type
+        mice.
+      explanation: Documents early, progressive myelin deficits.
+    - reference: PMID:31932797
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We confirmed the presence of Trem2-dependent DAM and identified a previously undiscovered
+        Serpina3n+C4b+ reactive oligodendrocyte population in mice.
+      explanation: Identifies a reactive oligodendrocyte population in 5XFAD.
+  - target: Senescent Cell Accumulation
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: The senescence marker p16 rises early, mainly in neurons, and correlates inversely with
+      cognition.
+    limitations: Shown chiefly through neuronal p16 upregulation rather than a full senescence-associated
+      secretory phenotype across cell types.
+    evidence:
+    - reference: PMID:27453234
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In 5XFAD mice, of all the DEGs, the senescence-associated marker p16 was most significantly
+        increased, even at the early age. It was mainly localized in neurons, with a marginal expression
+        in astrocytes (labeled as glutamine synthetase), nil expression in activated microglia (labeled
+        as Iba1), and negatively correlated with the spatial cognitive impairments of 5XFAD mice.
+      explanation: Reports early neuronal p16 (senescence marker) elevation in 5XFAD.
+  - target: Microglial Lipid Droplet Accumulation
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Microglia accumulate lipid droplets near plaques, with loads increasing toward amyloid
+      plaques in both human AD and 5xFAD brain.
+    evidence:
+    - reference: PMID:40393454
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Here, we showed that microglia formed lipid droplets (LDs) upon amyloid-β (Aβ) exposure
+        and that LD loads increased with proximity to amyloid plaques in brains from individuals with
+        AD and the 5xFAD mouse model.
+      explanation: Documents plaque-associated microglial lipid droplets in 5xFAD.
+  - target: Adaptive Immune T Cell Response to Tau Pathology
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: CD8+ T cells infiltrate the 5xFAD brain and modulate pathology by engaging disease-associated
+      microglia, but because the model lacks tau pathology this response tracks amyloid/DAM rather than
+      tau.
+    limitations: The human node is defined by T cells tracking tau pathology; 5XFAD has no tau pathology,
+      so the T-cell response here is amyloid/DAM-driven, not tau-driven.
+    evidence:
+    - reference: PMID:39191349
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: The CD8+ T cells appear to act by targeting disease associated microglia (DAM), as we find
+        them in tight complexes with microglia around Aβ plaques in the brain of mice and humans with
+        AD.
+      explanation: Shows CD8+ T cells engaging DAM around plaques in 5xFAD.
+  - target: Muscarinic M1 Receptor Signaling Loss
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Amyloid-beta-mediated mGluR5 activation suppresses M1 muscarinic receptor function; blocking
+      mGluR5 restores M1 function and object recognition memory in 5XFAD mice.
+    evidence:
+    - reference: PMID:32766549
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Crucially, blocking metabotropic glutamate receptor 5 restores muscarinic acetylcholine
+        receptor function and object recognition memory in 5XFAD transgenic mice.
+      explanation: Demonstrates reversible M1 muscarinic receptor dysfunction in 5XFAD.
+  - target: Cortical Structural Connectivity Degeneration
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Diffusion and connectome imaging show altered structural network topology and age-dependent
+      white-matter microstructure changes.
+    limitations: Based on small imaging cohorts; reproduces network-topology changes but not the full
+      preclinical-to-clinical connectivity continuum.
+    evidence:
+    - reference: PMID:30215035
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Transgenic mice showed higher characteristic path length in weighted structural connectomes
+        and functional connectomes at minimum density.
+      explanation: Reports altered structural connectome topology in 5XFAD.
+    - reference: PMID:36061588
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: FA values of 5xFAD mice gradually decreased in cortex (0.140 ± 0.007 at 4 months, 0.132
+        ± 0.008 at 7.5 months, 0.126 ± 0.013 at 12 months) and fornix (0.140 ± 0.007 at 4 months, 0.132
+        ± 0.008 at 7.5 months, 0.126 ± 0.013 at 12 months) with aging.
+      explanation: Age-dependent white-matter microstructure decline by DTI.
+  notes: Exported from the strainmech card "5xfad" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC as
+    MMRRC:034848-JAX, MMRRC:034840-JAX.

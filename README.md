@@ -89,7 +89,9 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 
 | Model | Mechanisms | Phenotypes | Human-disease links | Modifiers | Catalog suggestions | Quotes | Validation |
 |---|---:|---:|---:|---:|---:|---:|---|
+| [5XFAD](kb/models/5xfad.yaml) | 14 | 14 | 17 | 10 | 8 | 91 | passes |
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
+| [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
 <!-- findings:end -->
 
 ## Run it

@@ -1,0 +1,397 @@
+[
+  {
+    "pmid": "15815631",
+    "year": "2005",
+    "tier": "catalog",
+    "cited_in_pmc": 274,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: genetic background",
+      "topic: Tuberculosis",
+      "topic: Immunity, Innate",
+      "topic: Macrophages",
+      "topic: Trans-Activators"
+    ]
+  },
+  {
+    "pmid": "19443700",
+    "year": "2009",
+    "tier": "catalog",
+    "cited_in_pmc": 89,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: genetic background",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Genetic Predisposition to Disease"
+    ]
+  },
+  {
+    "pmid": "19330024",
+    "year": "2009",
+    "tier": "catalog",
+    "cited_in_pmc": 74,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: age / time course",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Lung Neoplasms",
+      "topic: Carcinoma, Squamous Cell"
+    ]
+  },
+  {
+    "pmid": "23319735",
+    "year": "2013",
+    "tier": "catalog",
+    "cited_in_pmc": 49,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis, Pulmonary"
+    ]
+  },
+  {
+    "pmid": "24009502",
+    "year": "2013",
+    "tier": "catalog",
+    "cited_in_pmc": 22,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Immunity, Innate"
+    ]
+  },
+  {
+    "pmid": "10890913",
+    "year": "2000",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 180,
+    "reasons": [
+      "most cited",
+      "modifier: genetic background",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis"
+    ]
+  },
+  {
+    "pmid": "31611644",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 126,
+    "reasons": [
+      "most cited",
+      "modifier: genetic background",
+      "topic: Tuberculosis",
+      "topic: Genetic Predisposition to Disease",
+      "topic: Receptors, Somatostatin",
+      "topic: Interferon Type I"
+    ]
+  },
+  {
+    "pmid": "38066332",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 53,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis",
+      "topic: Tuberculosis, Pulmonary"
+    ]
+  },
+  {
+    "pmid": "16803959",
+    "year": "2006",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 51,
+    "reasons": [
+      "most cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis",
+      "topic: Genetic Predisposition to Disease"
+    ]
+  },
+  {
+    "pmid": "18727490",
+    "year": "2008",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "most cited",
+      "review",
+      "topic: Tuberculosis",
+      "topic: Immunity, Innate",
+      "topic: Genetic Predisposition to Disease",
+      "topic: Trans-Activators"
+    ]
+  },
+  {
+    "pmid": "33301427",
+    "year": "2021",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "most cited",
+      "modifier: genetic background",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Lung"
+    ]
+  },
+  {
+    "pmid": "17982083",
+    "year": "2007",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "most cited",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Immunity, Innate"
+    ]
+  },
+  {
+    "pmid": "38729070",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "most cited",
+      "review",
+      "cites stock 043908-UNC",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "34381970",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "most cited",
+      "cites stock 043908-UNC",
+      "modifier: age / time course"
+    ]
+  },
+  {
+    "pmid": "41037321",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "most cited",
+      "cites stock 043908-UNC",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Macrophages",
+      "topic: Interferon Type I"
+    ]
+  },
+  {
+    "pmid": "37756395",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "cites stock 043908-UNC",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35310069",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "cites stock 043908-UNC",
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40714561",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "cites stock 043908-UNC",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Lung",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39982826",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "cites stock 043908-UNC",
+      "recent and cited",
+      "topic: Tuberculosis, Pulmonary",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36798271",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "cites stock 043908-UNC",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41972664",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "cites stock 043908-UNC",
+      "modifier: genetic background",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis",
+      "topic: Lung",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42098153",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Tuberculosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41052208",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis, Pulmonary",
+      "topic: Lung",
+      "topic: Macrophages",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40093068",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40631209",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41573927",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42505131",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Mycobacterium tuberculosis",
+      "topic: Tuberculosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35682679",
+    "year": "2022",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38496444",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42465263",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "15560870",
+    "year": "2004",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "topic: Receptors, Somatostatin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24368669",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "topic: Receptors, Somatostatin",
+      "most cited"
+    ]
+  }
+]

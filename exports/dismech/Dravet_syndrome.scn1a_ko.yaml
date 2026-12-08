@@ -1,0 +1,125 @@
+# For dismech kb/disorders/Dravet_syndrome.yaml: an `animal_models` entry generated from
+# kb/models/scn1a_ko.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: Scn1a knockout (Scn1a<tm1Kea>)
+  species: Mouse
+  genotype: Scn1a<tm1Kea> targeted null allele
+  background: Mixed 129S (129S1;129S6); the targeted allele is on the 129S6/SvEvTac donor background.
+    Heterozygotes are typically studied after an F1 cross to C57BL/6J to produce the severe phenotype.
+    (RRID:MMRRC_037107-JAX)
+  alleles:
+  - Scn1a<tm1Kea> (MGI:5510417)
+  genes:
+  - preferred_term: Scn1a (mouse)
+    term:
+      id: MGI:98246
+      label: Scn1a
+  description: 'Scn1a<tm1Kea> is a targeted null allele of mouse Scn1a (exon 1 replaced by a loxP-flanked
+    neomycin cassette) maintained on 129S6/SvEvTac and used heterozygously as a model of Dravet syndrome,
+    usually after an F1 cross to C57BL/6J. NaV1.1 haploinsufficiency preferentially reduces the sodium
+    current of GABAergic interneurons, producing excitatory-inhibitory imbalance, spontaneous and hyperthermia-induced
+    seizures, and premature death/SUDEP. The single most important caveat is genetic background: on the
+    inbred 129 strain heterozygotes have no overt phenotype, whereas (C57BL/6J x 129S6/SvEvTac)F1 heterozygotes
+    have severe epilepsy and early lethality, and the MMRRC stock itself is a non-replicable mixed-129S
+    cross.'
+  associated_phenotypes:
+  - Spontaneous seizures
+  - Hyperthermia-induced seizures
+  - Premature death
+  - Sudden unexpected death in epilepsy (SUDEP)
+  - No overt phenotype on the 129 background
+  - Hyperactivity
+  - Impaired learning and memory
+  - Impaired social recognition
+  - Ataxia (homozygotes)
+  - Tremors (homozygotes)
+  - Blunted hypercapnic ventilatory response
+  - Cardiac arrhythmia susceptibility
+  modeled_mechanisms:
+  - target: SCN1A Gene Mutation
+    relationship: PERTURBS
+    fidelity: HIGH
+    description: 'The model directly engineers the human lesion: a heterozygous loss-of-function deletion
+      of Scn1a causing NaV1.1 haploinsufficiency, the cause of Dravet syndrome.'
+    evidence:
+    - reference: PMID:24152123
+      supports: SUPPORT
+      evidence_source: HUMAN_CLINICAL
+      snippet: Heterozygous loss-of-function mutations in SCN1A result in Dravet syndrome, a severe infant-onset
+        epileptic encephalopathy characterized by intractable seizures, developmental delays and increased
+        mortality.
+      explanation: States the human lesion that the heterozygous deletion reproduces.
+  - target: Neuronal Hyperexcitability
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: 'The model reproduces reduced interneuron function and network hyperexcitability, but
+      the picture is more complex than pure disinhibition: the PV-interneuron deficit is developmentally
+      transient, and some circuit hyperexcitability reflects excess excitation rather than impaired inhibition.'
+    limitations: Interneuron hypoexcitability is transient (normalizing by ~P35) and does not fully explain
+      ongoing chronic epilepsy; in young adult hippocampus hyperexcitability is driven by excess excitation
+      with only mild PV-IN impairment.
+    evidence:
+    - reference: PMID:30104343
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Our results imply that transient impairment of action potential generation by PVINs may
+        contribute to the initial appearance of epilepsy, but is not the mechanism of ongoing, chronic
+        epilepsy in Dravet syndrome.
+      explanation: Supports partial recapitulation with a stated developmental limitation.
+    - reference: PMID:35212623
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: This was not due to dysfunction of DG parvalbumin inhibitory interneurons (PV-INs), which
+        were only mildly impaired at this timepoint; however, we identified enhanced excitatory input
+        to granule cells, suggesting that circuit dysfunction is due to excessive excitation rather than
+        impaired inhibition.
+      explanation: Shows hyperexcitability partly reflects excess excitation, a difference from the simple
+        node.
+  - target: Postictal Serotonergic Neuron Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: The model shows endogenous serotonin-system abnormalities and responds to serotonergic
+      agents that prevent seizure-induced death, consistent with serotonergic involvement in mortality.
+    limitations: The pack shows serotonergic abnormalities and protection by 5-HT agents but does not
+      directly demonstrate a transient postictal loss of serotonergic tone as the specific mechanism linking
+      seizures to hypoventilation.
+    evidence:
+    - reference: PMID:38593237
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: These findings suggest that deficits in serotonergic neurotransmission likely play an important
+        role in the pathogenesis of SSIM, and fluoxetine and fenfluramine, which are US Food and Drug
+        Administration-approved medications, may potentially prevent SUDEP in at-risk patients.
+      explanation: Supports serotonergic contribution to seizure-induced death.
+  - target: Impaired CO2 Chemoreception and Postictal Hypoventilation
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: The model reproduces impaired central CO2 chemoreception, with a blunted hypercapnic
+      ventilatory response arising from retrotrapezoid nucleus dysfunction whose severity correlates with
+      mortality.
+    limitations: In the mouse the blunted ventilatory response appears before overt seizures and worsens
+      progressively (an interictal biomarker) rather than being strictly a postictal event as the human
+      node specifies.
+    evidence:
+    - reference: PMID:40924494
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Importantly, the severity of respiratory problems correlated with mortality.
+      explanation: Ties impaired chemoreception/breathing to mortality as in the human node.
+  - target: Astrocyte Dysregulation
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: 'The model shows one glial abnormality relevant to this node: reduced expression of the
+      astrocytic glutamate transporter GLT-1, implicating impaired glutamate clearance in seizures.'
+    limitations: Only reduced GLT-1 is reported; aberrant astrocyte calcium signaling and gliotransmission,
+      the processes this node specifies, were not assessed in the pack.
+    evidence:
+    - reference: PMID:37452008
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Here, we demonstrate reduced expression of the rodent glutamate transporter type 1 (GLT-1)
+        in a DS mouse model, and in wild type mouse strains where Scn1a haploinsufficiency is most likely
+        to cause epilepsy, indicating that GLT-1 depression may play a role in DS seizures.
+      explanation: Supports a glial transporter abnormality relevant to this node.
+  notes: Exported from the strainmech card "scn1a_ko" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC
+    as MMRRC:037107-JAX.

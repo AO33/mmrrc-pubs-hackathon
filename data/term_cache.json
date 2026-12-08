@@ -1,10 +1,30 @@
 {
+  "CL:0000127": {
+    "label": "astrocyte",
+    "obsolete": false
+  },
+  "CL:0000128": {
+    "label": "oligodendrocyte",
+    "obsolete": false
+  },
+  "CL:0000129": {
+    "label": "microglial cell",
+    "obsolete": false
+  },
   "CL:0000186": {
     "label": "myofibroblast cell",
     "obsolete": false
   },
   "CL:0000192": {
     "label": "smooth muscle cell",
+    "obsolete": false
+  },
+  "CL:0000540": {
+    "label": "neuron",
+    "obsolete": false
+  },
+  "CL:0000598": {
+    "label": "pyramidal neuron",
     "obsolete": false
   },
   "CL:0000632": {
@@ -15,16 +35,88 @@
     "label": "pancreatic stellate cell",
     "obsolete": false
   },
+  "CL:0011005": {
+    "label": "GABAergic interneuron",
+    "obsolete": false
+  },
   "CL:0020137": {
     "label": "brainstem serotonergic neuron",
+    "obsolete": false
+  },
+  "CL:4023016": {
+    "label": "VIP GABAergic interneuron",
     "obsolete": false
   },
   "CL:4023017": {
     "label": "sst GABAergic interneuron",
     "obsolete": false
   },
+  "CL:4023018": {
+    "label": "pvalb GABAergic interneuron",
+    "obsolete": false
+  },
   "CL:4023041": {
     "label": "L5 extratelencephalic projecting glutamatergic cortical neuron",
+    "obsolete": false
+  },
+  "GO:0001774": {
+    "label": "microglial cell activation",
+    "obsolete": false
+  },
+  "GO:0003031": {
+    "label": "detection of carbon dioxide",
+    "obsolete": false
+  },
+  "GO:0005248": {
+    "label": "voltage-gated sodium channel activity",
+    "obsolete": false
+  },
+  "GO:0007005": {
+    "label": "mitochondrion organization",
+    "obsolete": false
+  },
+  "GO:0007268": {
+    "label": "chemical synaptic transmission",
+    "obsolete": false
+  },
+  "GO:0019228": {
+    "label": "neuronal action potential",
+    "obsolete": false
+  },
+  "GO:0034205": {
+    "label": "amyloid-beta formation",
+    "obsolete": false
+  },
+  "GO:0042552": {
+    "label": "myelination",
+    "obsolete": false
+  },
+  "GO:0042987": {
+    "label": "amyloid precursor protein catabolic process",
+    "obsolete": false
+  },
+  "GO:0048143": {
+    "label": "astrocyte activation",
+    "obsolete": false
+  },
+  "GO:0051402": {
+    "label": "neuron apoptotic process",
+    "obsolete": false
+  },
+  "GO:0051932": {
+    "label": "synaptic transmission, GABAergic",
+    "obsolete": false
+  },
+  "GO:0060291": {
+    "label": "long-term synaptic potentiation",
+    "obsolete": false
+  },
+  "GO:0098930": {
+    "label": "axonal transport",
+    "obsolete": false
+  },
+  "GO:0150076": {
+    "label": "neuroinflammatory response",
     "obsolete": false
   },
   "MGI:103022": {
@@ -95,12 +187,32 @@
     "label": "abnormal microglial cell morphology",
     "obsolete": false
   },
+  "MP:0000745": {
+    "label": "tremors",
+    "obsolete": false
+  },
+  "MP:0000921": {
+    "label": "demyelination",
+    "obsolete": false
+  },
+  "MP:0001262": {
+    "label": "decreased body weight",
+    "obsolete": false
+  },
   "MP:0001363": {
     "label": "increased anxiety-related response",
     "obsolete": false
   },
   "MP:0001364": {
     "label": "decreased anxiety-related response",
+    "obsolete": false
+  },
+  "MP:0001393": {
+    "label": "ataxia",
+    "obsolete": false
+  },
+  "MP:0001399": {
+    "label": "hyperactivity",
     "obsolete": false
   },
   "MP:0001402": {
@@ -111,12 +223,20 @@
     "label": "abnormal gait",
     "obsolete": false
   },
+  "MP:0001473": {
+    "label": "reduced long-term potentiation",
+    "obsolete": false
+  },
   "MP:0001513": {
     "label": "limb grasping",
     "obsolete": false
   },
   "MP:0001745": {
     "label": "increased circulating corticosterone level",
+    "obsolete": false
+  },
+  "MP:0002063": {
+    "label": "abnormal learning/memory/conditioning",
     "obsolete": false
   },
   "MP:0002064": {
@@ -131,6 +251,10 @@
     "label": "no abnormal phenotype detected",
     "obsolete": false
   },
+  "MP:0002183": {
+    "label": "gliosis",
+    "obsolete": false
+  },
   "MP:0002229": {
     "label": "neurodegeneration",
     "obsolete": false
@@ -143,32 +267,96 @@
     "label": "amyloid beta deposits",
     "obsolete": false
   },
+  "MP:0003354": {
+    "label": "astrocytosis",
+    "obsolete": false
+  },
   "MP:0004250": {
     "label": "tau protein deposits",
+    "obsolete": false
+  },
+  "MP:0005405": {
+    "label": "axon degeneration",
     "obsolete": false
   },
   "MP:0008428": {
     "label": "abnormal spatial working memory",
     "obsolete": false
   },
+  "MP:0008918": {
+    "label": "microgliosis",
+    "obsolete": false
+  },
+  "MP:0009454": {
+    "label": "impaired contextual conditioning behavior",
+    "obsolete": false
+  },
   "MP:0009974": {
     "label": "decreased cerebral cortex pyramidal cell number",
+    "obsolete": false
+  },
+  "MP:0012349": {
+    "label": "increased susceptibility to induction of seizure by inducing agent",
     "obsolete": false
   },
   "MP:0014248": {
     "label": "thin retina nerve fiber layer",
     "obsolete": false
   },
+  "MP:0014370": {
+    "label": "impaired spatial working memory",
+    "obsolete": false
+  },
   "MP:0020844": {
     "label": "abnormal pulmonary respiratory rate response",
+    "obsolete": false
+  },
+  "MP:0021112": {
+    "label": "impaired social recognition",
+    "obsolete": false
+  },
+  "MP:0031185": {
+    "label": "sudden unexpected death in epilepsy",
+    "obsolete": false
+  },
+  "UBERON:0000955": {
+    "label": "brain",
+    "obsolete": false
+  },
+  "UBERON:0000956": {
+    "label": "cerebral cortex",
     "obsolete": false
   },
   "UBERON:0001264": {
     "label": "pancreas",
     "obsolete": false
   },
+  "UBERON:0001903": {
+    "label": "thalamic reticular nucleus",
+    "obsolete": false
+  },
   "UBERON:0002107": {
     "label": "liver",
+    "obsolete": false
+  },
+  "UBERON:0002191": {
+    "label": "subiculum",
+    "obsolete": false
+  },
+  "UBERON:0002421": {
+    "label": "hippocampal formation",
+    "obsolete": false
+  },
+  "UBERON:0009918": {
+    "label": "retrotrapezoid nucleus",
+    "obsolete": false
+  },
+  "hgnc:620": {
+    "label": "APP",
+    "obsolete": false
+  },
+  "hgnc:9508": {
+    "label": "PSEN1",
     "obsolete": false
   }
 }

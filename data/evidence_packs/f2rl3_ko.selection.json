@@ -1,0 +1,277 @@
+[
+  {
+    "pmid": "11544528",
+    "year": "2001",
+    "tier": "catalog",
+    "cited_in_pmc": 168,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Blood Platelets",
+      "topic: Receptors, Thrombin",
+      "topic: Thrombosis",
+      "topic: Thrombin"
+    ]
+  },
+  {
+    "pmid": "12384423",
+    "year": "2002",
+    "tier": "catalog",
+    "cited_in_pmc": 59,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Receptors, Thrombin",
+      "topic: Thrombosis",
+      "topic: Platelet Activation"
+    ]
+  },
+  {
+    "pmid": "17158345",
+    "year": "2006",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 261,
+    "reasons": [
+      "most cited",
+      "review",
+      "topic: Blood Platelets",
+      "topic: Thrombosis",
+      "topic: Platelet Activation"
+    ]
+  },
+  {
+    "pmid": "18310501",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 53,
+    "reasons": [
+      "most cited",
+      "topic: Blood Platelets",
+      "topic: Thrombosis",
+      "topic: Hemostasis"
+    ]
+  },
+  {
+    "pmid": "30655274",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "most cited",
+      "topic: Blood Coagulation"
+    ]
+  },
+  {
+    "pmid": "14973136",
+    "year": "2004",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "most cited",
+      "modifier: transgene / allele behaviour",
+      "topic: Receptors, Thrombin",
+      "topic: Platelet Activation"
+    ]
+  },
+  {
+    "pmid": "26643815",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Receptors, Thrombin",
+      "topic: Myocardium"
+    ]
+  },
+  {
+    "pmid": "25353084",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 30,
+    "reasons": [
+      "most cited",
+      "topic: Blood Platelets",
+      "topic: Platelet Activation",
+      "topic: Blood Coagulation"
+    ]
+  },
+  {
+    "pmid": "26341257",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 22,
+    "reasons": [
+      "most cited",
+      "topic: Factor V",
+      "topic: Thromboplastin"
+    ]
+  },
+  {
+    "pmid": "32489148",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "most cited",
+      "topic: Receptors, Thrombin",
+      "topic: Myocardium"
+    ]
+  },
+  {
+    "pmid": "25278288",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "most cited",
+      "topic: Platelet Activation",
+      "topic: Thrombin"
+    ]
+  },
+  {
+    "pmid": "24888424",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "most cited",
+      "topic: Receptors, Thrombin",
+      "topic: Thrombosis",
+      "topic: Hemostasis"
+    ]
+  },
+  {
+    "pmid": "33158859",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "cites stock 015231-UNC",
+      "modifier: age / time course",
+      "topic: Thrombosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36696221",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Thrombosis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35700057",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 13,
+    "reasons": [
+      "recent and cited",
+      "topic: Receptor, PAR-1",
+      "topic: Endothelial Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35144762",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "recent and cited",
+      "topic: Endothelial Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42490403",
+    "year": "2026",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "recent and cited",
+      "topic: Blood Coagulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24830314",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "topic: Blood Platelets",
+      "topic: Receptor, PAR-1",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "17438064",
+    "year": "2007",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "topic: Blood Platelets",
+      "topic: Factor V",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25890453",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "topic: Receptors, Thrombin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24030758",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "topic: Receptors, Thrombin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25954015",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "topic: Platelet Activation",
+      "topic: Thrombin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23325830",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "topic: Blood Coagulation",
+      "topic: Factor V",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23516969",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "topic: Thromboplastin",
+      "most cited"
+    ]
+  }
+]

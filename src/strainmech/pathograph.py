@@ -34,7 +34,8 @@ def build(card: dict, anchor_prefix: str) -> str:
     modifiers: dict[str, list[str]] = {}
     for mod in card.get("modifiers") or []:
         for target in mod.get("affects") or []:
-            modifiers.setdefault(target, []).append(mod["modifier_type"].replace("_", " ").lower())
+            kind = mod["modifier_type"].replace("_", " ").lower()
+            modifiers.setdefault(target, []).append("other factors" if kind == "other" else kind)
 
     nodes: dict[str, dict] = {}
     for m in card.get("mechanisms") or []:
@@ -91,10 +92,14 @@ def build(card: dict, anchor_prefix: str) -> str:
 
     width = max(x for x, _ in placed.values()) + NODE_W / 2 + 6
     height = offset
+    # Each graph needs its own marker: one defined inside a hidden view does not draw.
+    marker = f"arrow-{anchor_prefix}"
+    # Moderately wide graphs shrink to fit; very wide ones keep their size and scroll.
+    fit = ' style="max-width:100%;height:auto"' if width <= 1180 else ""
     out = [
-        f'<svg class="pathograph" viewBox="0 0 {width:.0f} {height:.0f}" width="{width:.0f}" height="{height:.0f}" '
+        f'<svg class="pathograph" viewBox="0 0 {width:.0f} {height:.0f}" width="{width:.0f}" height="{height:.0f}"{fit} '
         f'role="img" aria-label="Causal graph of the model">',
-        '<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
+        f'<defs><marker id="{marker}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
         'orient="auto-start-reverse"><path class="arrowhead" d="M0,1 L9,5 L0,9 z"/></marker></defs>',
     ]
     for a, b, has_evidence, description in edges:
@@ -108,7 +113,7 @@ def build(card: dict, anchor_prefix: str) -> str:
         d = f"M{x1:.1f},{ay:.1f} C{x1 + sign * bend:.1f},{ay:.1f} {x2 - sign * bend:.1f},{by:.1f} {x2:.1f},{by:.1f}"
         tip = f"{a} → {b}" + (f": {description}" if description else "") + ("" if has_evidence else " (no edge-specific quote)")
         cls = "edge" if has_evidence else "edge weak"
-        out.append(f'<path class="{cls}" d="{d}" marker-end="url(#arrow)"/>')
+        out.append(f'<path class="{cls}" d="{d}" marker-end="url(#{marker})"/>')
         out.append(f'<path class="edge-hit" d="{d}" data-tip="{escape(tip)}"/>')
     for name, (x, y) in placed.items():
         node = nodes[name]

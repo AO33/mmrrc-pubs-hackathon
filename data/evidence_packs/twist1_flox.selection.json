@@ -1,0 +1,656 @@
+[
+  {
+    "pmid": "17050674",
+    "year": "2006",
+    "tier": "catalog",
+    "cited_in_pmc": 77,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Gene Expression Regulation, Developmental",
+      "topic: Mesoderm"
+    ]
+  },
+  {
+    "pmid": "17868088",
+    "year": "2007",
+    "tier": "catalog",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "modifier: transgene / allele behaviour",
+      "topic: Gene Expression Regulation, Developmental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26560028",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 1310,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Epithelial-Mesenchymal Transition"
+    ]
+  },
+  {
+    "pmid": "26236991",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 577,
+    "reasons": [
+      "most cited",
+      "topic: Epithelial-Mesenchymal Transition"
+    ]
+  },
+  {
+    "pmid": "25575080",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 122,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Twist-Related Protein 1",
+      "topic: Nuclear Proteins"
+    ]
+  },
+  {
+    "pmid": "28611395",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 119,
+    "reasons": [
+      "most cited",
+      "topic: Epithelial-Mesenchymal Transition"
+    ]
+  },
+  {
+    "pmid": "33417861",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 100,
+    "reasons": [
+      "most cited",
+      "topic: Craniosynostoses",
+      "topic: Skull"
+    ]
+  },
+  {
+    "pmid": "32518142",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 98,
+    "reasons": [
+      "most cited",
+      "topic: Kidney Diseases"
+    ]
+  },
+  {
+    "pmid": "27245171",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 96,
+    "reasons": [
+      "most cited",
+      "topic: Twist-Related Protein 1",
+      "topic: Nuclear Proteins"
+    ]
+  },
+  {
+    "pmid": "30069061",
+    "year": "2018",
+    "tier": "stock_cited",
+    "cited_in_pmc": 81,
+    "reasons": [
+      "most cited",
+      "cites stock 016842-UNC"
+    ]
+  },
+  {
+    "pmid": "29073077",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 76,
+    "reasons": [
+      "most cited",
+      "topic: Twist-Related Protein 1",
+      "topic: Nuclear Proteins"
+    ]
+  },
+  {
+    "pmid": "23898200",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 73,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37730988",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 63,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "recent and cited",
+      "topic: Craniosynostoses",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30375332",
+    "year": "2018",
+    "tier": "stock_cited",
+    "cited_in_pmc": 55,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "topic: Craniosynostoses",
+      "topic: Basic Helix-Loop-Helix Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37917195",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "recent and cited",
+      "topic: Craniosynostoses",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35664054",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 43,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "recent and cited",
+      "topic: Kidney Diseases",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38416830",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33482080",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "topic: Neural Crest",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23906809",
+    "year": "2013",
+    "tier": "stock_cited",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35944701",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "cites stock 016842-UNC",
+      "recent and cited",
+      "topic: Craniosynostoses",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31505764",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25486906",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 44,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Nuclear Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29920276",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 46,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Nuclear Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28179498",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22411303",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "modifier: age / time course",
+      "modifier: transgene / allele behaviour",
+      "topic: Neural Crest",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31131995",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39707586",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "modifier: age / time course",
+      "modifier: transgene / allele behaviour",
+      "recent and cited",
+      "topic: Body Patterning",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32278689",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22685315",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24893291",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29296200",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35182235",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 49,
+    "reasons": [
+      "recent and cited",
+      "topic: Kidney Diseases",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35781329",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "recent and cited",
+      "topic: Neural Crest",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34908123",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 13,
+    "reasons": [
+      "recent and cited",
+      "topic: Craniosynostoses",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37590085",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28915063",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 68,
+    "reasons": [
+      "topic: Twist-Related Protein 1",
+      "topic: Nuclear Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "19414008",
+    "year": "2009",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 67,
+    "reasons": [
+      "topic: Twist-Related Protein 1",
+      "topic: Nuclear Proteins",
+      "topic: Neural Crest",
+      "topic: Skull",
+      "topic: Morphogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23095887",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "topic: Nuclear Proteins",
+      "topic: Skull",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23555309",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "topic: Nuclear Proteins",
+      "topic: Neural Crest",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27546376",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "topic: Neural Crest",
+      "topic: Skull",
+      "topic: Mesoderm",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28844842",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 29,
+    "reasons": [
+      "topic: Skull",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26677825",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "topic: Skull",
+      "topic: Gene Expression Regulation, Developmental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20826535",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 34,
+    "reasons": [
+      "topic: Basic Helix-Loop-Helix Proteins",
+      "topic: Body Patterning",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27335460",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "topic: Basic Helix-Loop-Helix Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26487719",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "topic: Gene Expression Regulation, Developmental",
+      "topic: Morphogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31315922",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "topic: Kidney Diseases",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30120146",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 52,
+    "reasons": [
+      "topic: Epithelial-Mesenchymal Transition",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33972536",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 57,
+    "reasons": [
+      "topic: Morphogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22178153",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "topic: Morphogenesis",
+      "topic: Body Patterning",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26959361",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "topic: Body Patterning",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23261931",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "topic: Mesoderm",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27281171",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25414194",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20732316",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24023872",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25100001",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 25,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25661109",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 25,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23935104",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34369383",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24971743",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31268604",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30026340",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "most cited"
+    ]
+  }
+]

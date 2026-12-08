@@ -1,0 +1,1250 @@
+[
+  {
+    "pmid": "14985348",
+    "year": "2004",
+    "tier": "catalog",
+    "cited_in_pmc": 239,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Amyloid beta-Peptides"
+    ]
+  },
+  {
+    "pmid": "26348065",
+    "year": "2015",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 90,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: Alzheimer Disease",
+      "topic: Amyloid beta-Peptides",
+      "topic: Brain",
+      "topic: Blood-Brain Barrier",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25941345",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 70,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "characterisation of the model",
+      "topic: Alzheimer Disease",
+      "topic: Hippocampus",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28123027",
+    "year": "2017",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 55,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: Cerebral Amyloid Angiopathy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31244050",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 49,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: Blood-Brain Barrier",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26344778",
+    "year": "2015",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 43,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22796588",
+    "year": "2012",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 37,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: Brain",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "18057195",
+    "year": "2007",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21239853",
+    "year": "2011",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28667120",
+    "year": "2017",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22347510",
+    "year": "2012",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "characterisation of the model",
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24330773",
+    "year": "2013",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 25,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31296239",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23470163",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25447943",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "most cited paper naming the model in its title",
+      "topic: Blood-Brain Barrier",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29273078",
+    "year": "2017",
+    "tier": "stock_cited",
+    "cited_in_pmc": 273,
+    "reasons": [
+      "most cited",
+      "review",
+      "cites stock 034843-JAX",
+      "topic: Alzheimer Disease"
+    ]
+  },
+  {
+    "pmid": "17005052",
+    "year": "2006",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 216,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25654552",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 204,
+    "reasons": [
+      "most cited",
+      "review"
+    ]
+  },
+  {
+    "pmid": "19356689",
+    "year": "2009",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 155,
+    "reasons": [
+      "most cited",
+      "topic: Alzheimer Disease",
+      "topic: Cerebral Amyloid Angiopathy"
+    ]
+  },
+  {
+    "pmid": "16207707",
+    "year": "2005",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 123,
+    "reasons": [
+      "most cited",
+      "topic: Alzheimer Disease"
+    ]
+  },
+  {
+    "pmid": "17376966",
+    "year": "2007",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 120,
+    "reasons": [
+      "most cited",
+      "topic: Cerebral Amyloid Angiopathy"
+    ]
+  },
+  {
+    "pmid": "18272675",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 116,
+    "reasons": [
+      "most cited",
+      "topic: Alzheimer Disease",
+      "topic: Cerebral Amyloid Angiopathy"
+    ]
+  },
+  {
+    "pmid": "16049335",
+    "year": "2005",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 114,
+    "reasons": [
+      "most cited",
+      "topic: Amyloid beta-Peptides",
+      "topic: Amyloid beta-Protein Precursor"
+    ]
+  },
+  {
+    "pmid": "17215356",
+    "year": "2007",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 114,
+    "reasons": [
+      "most cited",
+      "topic: Alzheimer Disease"
+    ]
+  },
+  {
+    "pmid": "25920959",
+    "year": "2016",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 103,
+    "reasons": [
+      "most cited",
+      "topic: Alzheimer Disease",
+      "topic: Amyloid beta-Peptides",
+      "topic: Cerebral Amyloid Angiopathy"
+    ]
+  },
+  {
+    "pmid": "22578166",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "characterisation of the model",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35398231",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "characterisation of the model",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38254938",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "characterisation of the model",
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39968126",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "characterisation of the model",
+      "cites stock 034843-JAX",
+      "modifier: transgene / allele behaviour",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39978567",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "review",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26708939",
+    "year": "2016",
+    "tier": "stock_cited",
+    "cited_in_pmc": 91,
+    "reasons": [
+      "review",
+      "cites stock 034843-JAX",
+      "topic: Alzheimer Disease",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32898852",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 86,
+    "reasons": [
+      "review",
+      "cites stock 034843-JAX",
+      "topic: Alzheimer Disease",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "19096157",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 53,
+    "reasons": [
+      "review",
+      "topic: Amyloid beta-Protein Precursor",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32119976",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "review",
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39482909",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "review",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29540298",
+    "year": "2018",
+    "tier": "stock_cited",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41652508",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "modifier: sex",
+      "modifier: environment",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42081138",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41282259",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "modifier: sex",
+      "modifier: environment",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21930790",
+    "year": "2011",
+    "tier": "stock_cited",
+    "cited_in_pmc": 82,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37402721",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 80,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "recent and cited",
+      "topic: Alzheimer Disease",
+      "topic: Cerebral Amyloid Angiopathy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37973869",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29042416",
+    "year": "2018",
+    "tier": "stock_cited",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "cites stock 034843-JAX",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34589766",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42697420",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38035277",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40285374",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42441801",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "43136910",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "43137424",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24781082",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 92,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Amyloid beta-Peptides",
+      "topic: Cerebral Amyloid Angiopathy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24006891",
+    "year": "2013",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37467699",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42667812",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25878270",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 99,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Alzheimer Disease",
+      "topic: Brain",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23747948",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 71,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Alzheimer Disease",
+      "topic: Brain",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16899370",
+    "year": "2006",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 69,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Alzheimer Disease",
+      "topic: Amyloid beta-Peptides",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28039950",
+    "year": "2017",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Cerebral Cortex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "18599612",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "topic: Plaque, Amyloid",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28455100",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "17331655",
+    "year": "2007",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 61,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "topic: Amyloid beta-Peptides",
+      "topic: Cerebral Amyloid Angiopathy",
+      "topic: Amyloid beta-Protein Precursor",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39308178",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39009412",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40906020",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37961542",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37186121",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 29,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35584626",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 25,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35933420",
+    "year": "2022",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37194065",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35813502",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 15,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38132159",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 13,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "19403814",
+    "year": "2009",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 99,
+    "reasons": [
+      "topic: Alzheimer Disease",
+      "topic: Amyloid beta-Peptides",
+      "topic: Cerebral Amyloid Angiopathy",
+      "topic: Blood-Brain Barrier",
+      "topic: Peptide Fragments",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21704011",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 59,
+    "reasons": [
+      "topic: Alzheimer Disease",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28376923",
+    "year": "2017",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 66,
+    "reasons": [
+      "topic: Amyloid beta-Peptides",
+      "topic: Cerebral Amyloid Angiopathy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "19553436",
+    "year": "2009",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "topic: Amyloid beta-Peptides",
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16105708",
+    "year": "2006",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "topic: Cerebral Amyloid Angiopathy",
+      "topic: Amyloid beta-Protein Precursor",
+      "topic: Cerebral Cortex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "17877807",
+    "year": "2007",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "topic: Cerebral Amyloid Angiopathy",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26235435",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 46,
+    "reasons": [
+      "topic: Brain",
+      "topic: Plaque, Amyloid",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23204056",
+    "year": "2013",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "topic: Brain",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16000616",
+    "year": "2005",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "topic: Amyloid beta-Protein Precursor",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30341392",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "topic: Amyloid beta-Protein Precursor",
+      "topic: Cerebral Cortex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24037035",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 37,
+    "reasons": [
+      "topic: Cerebral Cortex",
+      "topic: Cognitive Dysfunction",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25619662",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "topic: Cerebral Cortex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26159193",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 30,
+    "reasons": [
+      "topic: Cognitive Dysfunction",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32239698",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "topic: Cognitive Dysfunction",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33513818",
+    "year": "2021",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "topic: Blood-Brain Barrier",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31683487",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "topic: Blood-Brain Barrier",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28694463",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "topic: Plaque, Amyloid",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32727580",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "topic: Plaque, Amyloid",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20050683",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 51,
+    "reasons": [
+      "topic: Peptide Fragments",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24117759",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 40,
+    "reasons": [
+      "topic: Peptide Fragments",
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28869476",
+    "year": "2017",
+    "tier": "stock_cited",
+    "cited_in_pmc": 13,
+    "reasons": [
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20876489",
+    "year": "2010",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "topic: tau Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27521741",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 37,
+    "reasons": [
+      "topic: Hippocampus",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34333153",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "topic: Hippocampus",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24587158",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32450297",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "18480287",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24145381",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26852943",
+    "year": "2016",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28450267",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22635103",
+    "year": "2012",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24337465",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 90,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32291962",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 86,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25356424",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 56,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35095472",
+    "year": "2021",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 45,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23565247",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24728903",
+    "year": "2014",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23016931",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30519973",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24926425",
+    "year": "2013",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25914642",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 28,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29725295",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "17027170",
+    "year": "2006",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25003233",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27869115",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 26,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32776088",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30679733",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32012921",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33577447",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "most cited"
+    ]
+  }
+]

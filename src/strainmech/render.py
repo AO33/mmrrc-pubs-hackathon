@@ -133,7 +133,9 @@ def evidence_block(items: list[dict] | None, model: Model, ctx: Context, label: 
         if ref.startswith("PMID:"):
             pmid = ref.split(":")[1]
             source = pubmed(pmid)
-            detail = " · ".join(str(x) for x in (meta.get("authors"), meta.get("journal"), meta.get("year")) if x)
+            authors = [a.strip() for a in str(meta.get("authors") or "").split(",") if a.strip()]
+            who = (authors[0] + (" et al." if len(authors) > 1 else "")) if authors else ""
+            detail = " · ".join(str(x) for x in (who, meta.get("journal"), meta.get("year")) if x)
             paper = papers.get(pmid)
             chips = ""
             if paper and paper["stock_citations"]:
@@ -414,7 +416,9 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
             '<div class="block"><h2>Pathograph</h2>'
             "<p>The model's causal chain as curated from the literature, read left to right. Solid arrows carry their own "
             "quote; dashed arrows are asserted from the node descriptions. Select a node to see its evidence.</p>"
-            f'{legend}<div class="pg-wrap">{svg}</div></div>'
+            f'{legend}<div class="pg-wrap" tabindex="0">{svg}</div>'
+            + ('<p class="small dim">The graph is wider than the page: scroll it sideways.</p>' if 'style="max-width' not in svg else "")
+            + "</div>"
         )
 
     # mechanisms

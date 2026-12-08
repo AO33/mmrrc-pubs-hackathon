@@ -1,0 +1,1193 @@
+[
+  {
+    "pmid": "9315656",
+    "year": "1997",
+    "tier": "catalog",
+    "cited_in_pmc": 91,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "17640523",
+    "year": "2007",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 452,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Chromatin Assembly and Disassembly",
+      "topic: Cell Differentiation"
+    ]
+  },
+  {
+    "pmid": "11163203",
+    "year": "2000",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 436,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "modifier: transgene / allele behaviour",
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA-Binding Proteins",
+      "topic: Gene Deletion"
+    ]
+  },
+  {
+    "pmid": "25119045",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 428,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20596014",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 290,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases",
+      "topic: Chromatin"
+    ]
+  },
+  {
+    "pmid": "28262751",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 286,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Chromatin Assembly and Disassembly",
+      "topic: Chromatin",
+      "topic: Chromosomal Proteins, Non-Histone",
+      "topic: Enhancer Elements, Genetic"
+    ]
+  },
+  {
+    "pmid": "23332759",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 243,
+    "reasons": [
+      "most cited",
+      "topic: Chromatin Assembly and Disassembly",
+      "topic: Cell Differentiation",
+      "topic: Enhancer Elements, Genetic"
+    ]
+  },
+  {
+    "pmid": "21785422",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 198,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases"
+    ]
+  },
+  {
+    "pmid": "23698369",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 175,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases",
+      "topic: DNA-Binding Proteins"
+    ]
+  },
+  {
+    "pmid": "29892061",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 170,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases"
+    ]
+  },
+  {
+    "pmid": "18267097",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 160,
+    "reasons": [
+      "most cited",
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases"
+    ]
+  },
+  {
+    "pmid": "37727504",
+    "year": "2023",
+    "tier": "stock_cited",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "cites stock 036548-UNC",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "42856333",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "cites stock 036548-UNC",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28431046",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "modifier: genetic background",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38868942",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "modifier: genetic background",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38383496",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "modifier: sex",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31081019",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 24,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "14676303",
+    "year": "2003",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 78,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22740088",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Chromosomal Proteins, Non-Histone",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23319608",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25568100",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 38,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Cell Differentiation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33723076",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23922304",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 22,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30293568",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24561622",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 112,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "18483251",
+    "year": "2008",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 60,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23602386",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22363625",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38958700",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26628093",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "modifier: passenger / linked variants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "19180471",
+    "year": "2009",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "modifier: passenger / linked variants",
+      "topic: Gene Expression Regulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29857051",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "modifier: environment",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35614216",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 124,
+    "reasons": [
+      "recent and cited",
+      "topic: Gene Expression Regulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37198398",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 15,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37919824",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "40799140",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35924439",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36440965",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38426493",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38033027",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34986653",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35666215",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16818606",
+    "year": "2006",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 151,
+    "reasons": [
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21304516",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 131,
+    "reasons": [
+      "topic: Transcription Factors",
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25803486",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 113,
+    "reasons": [
+      "topic: Nuclear Proteins",
+      "topic: DNA Helicases",
+      "topic: Chromatin Assembly and Disassembly",
+      "topic: Chromatin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29920279",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 106,
+    "reasons": [
+      "topic: Nuclear Proteins",
+      "topic: Chromatin Assembly and Disassembly",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25985234",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 95,
+    "reasons": [
+      "topic: DNA Helicases",
+      "topic: Enhancer Elements, Genetic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24478402",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 74,
+    "reasons": [
+      "topic: DNA Helicases",
+      "topic: Chromatin Assembly and Disassembly",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24346698",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 71,
+    "reasons": [
+      "topic: Chromatin Assembly and Disassembly",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22814607",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 69,
+    "reasons": [
+      "topic: Chromatin Assembly and Disassembly",
+      "topic: Cell Differentiation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "12932351",
+    "year": "2003",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 95,
+    "reasons": [
+      "topic: Chromatin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "19458193",
+    "year": "2009",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "topic: Chromatin",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29604291",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 56,
+    "reasons": [
+      "topic: Cell Differentiation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23392668",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "topic: Cell Differentiation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26928066",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 119,
+    "reasons": [
+      "topic: DNA-Binding Proteins",
+      "topic: Gene Expression Regulation, Developmental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "12110891",
+    "year": "2002",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 117,
+    "reasons": [
+      "topic: DNA-Binding Proteins",
+      "topic: Gene Expression Regulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22318225",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "topic: Chromosomal Proteins, Non-Histone",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31043422",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "topic: Chromosomal Proteins, Non-Histone",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16330018",
+    "year": "2006",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 87,
+    "reasons": [
+      "topic: Gene Expression Regulation, Developmental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21518954",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "topic: Gene Expression Regulation, Developmental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29890136",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "topic: Gene Deletion",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27255603",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "topic: Gene Deletion",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34260936",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 22,
+    "reasons": [
+      "topic: Enhancer Elements, Genetic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34539636",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 15,
+    "reasons": [
+      "topic: Enhancer Elements, Genetic",
+      "topic: Gene Expression Regulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29335648",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "topic: Gene Expression Regulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33075803",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "topic: Gene Expression Regulation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23933087",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 130,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16192310",
+    "year": "2005",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 75,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30496141",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 56,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28737171",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 55,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31601814",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 53,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26952936",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 43,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30010625",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23406903",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31750301",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31341159",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 40,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27471260",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31228616",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32478075",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26459759",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32500071",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 34,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30293567",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31201281",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 33,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22290435",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25274825",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22495890",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 30,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31850346",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 30,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27067865",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 29,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27601681",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 29,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26392817",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33974912",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 27,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20421421",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27039070",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32019910",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 23,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30787318",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 21,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27185875",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33718362",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34454163",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23449535",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24330833",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25904594",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26100917",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27510977",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 18,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33816466",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34716243",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23339192",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25929186",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26418130",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28232072",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 11,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34042968",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28082674",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32504627",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28729363",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31504276",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34415580",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31349970",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32575410",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 7,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31003036",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33387268",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 4,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38718920",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "most cited"
+    ]
+  }
+]

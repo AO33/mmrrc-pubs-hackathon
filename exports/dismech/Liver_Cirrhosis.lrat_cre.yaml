@@ -1,0 +1,69 @@
+# For dismech kb/disorders/Liver_Cirrhosis.yaml: an `animal_models` entry generated from
+# kb/models/lrat_cre.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: Lrat-cre, Tg(Lrat-cre)1Rshw
+  species: Mouse
+  genotype: Tg(Lrat-cre)1Rshw
+  background: C57BL/6J (RRID:MMRRC_069595-JAX)
+  genes:
+  - preferred_term: mouse Lrat (lecithin retinol acyltransferase)
+    term:
+      id: MGI:1891259
+      label: Lrat
+  description: 'Tg(Lrat-cre)1Rshw (MMRRC:069595-JAX, "LratCre") is a constitutive BAC-transgenic Cre driver
+    that expresses Cre recombinase under the mouse Lrat promoter to target hepatic stellate cells (HSCs).
+    In the originating line Cre marks ~99% of HSCs, and fate tracing with it established HSCs as the source
+    of 82-96% of myofibroblasts across toxic, cholestatic and fatty liver injury, making it the most widely
+    used driver for HSC lineage tracing and HSC-specific conditional gene targeting in liver fibrosis
+    research. It is not strictly HSC-specific: it also labels smooth muscle cells and shows widespread,
+    incompletely characterized extrahepatic expression (including pancreatic stellate cells), so Cre-only
+    and reporter controls are needed. Breeding must go through females, because Cre activity can be altered
+    in the male germline.'
+  associated_phenotypes:
+  - Viable and fertile as hemizygote; homozygote not assessed
+  modeled_mechanisms:
+  - target: Hepatic Stellate Cell Activation
+    relationship: MEASURES
+    fidelity: HIGH
+    description: The tool marks ~99% of HSCs and lineage-traces their transformation into myofibroblasts,
+      giving a direct readout of stellate-cell activation in liver injury.
+    evidence:
+    - reference: PMID:24264436
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Here we employ a novel Cre-transgenic mouse that marks 99% of hepatic stellate cells (HSCs),
+        a liver-specific pericyte population, to demonstrate that HSCs give rise to 82-96% of myofibroblasts
+        in models of toxic, cholestatic and fatty liver disease.
+      explanation: Reads out HSC activation (to myofibroblasts) by lineage tracing.
+  - target: Excessive Hepatic ECM Deposition
+    relationship: PERTURBS
+    description: 'HSC-specific gene manipulation with the driver changes collagen/ECM output: depleting
+      TAp63 in HSCs (this stock cited) reduced diet-induced liver fibrosis, and deleting PAR-1 in HSCs
+      reduced stellate-cell collagen deposition.'
+    evidence:
+    - reference: PMID:38340725
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In mice, genetic depletion of TAp63 in HSCs reduces the diet-induced liver fibrosis.
+      explanation: HSC-specific manipulation with the driver reduces fibrotic ECM; this paper cites stock
+        069595-JAX.
+    - reference: PMID:32685902
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Notably, stellate cell activation and collagen deposition were significantly reduced (>30%)
+        in PAR-1flox/flox/LRATCre mice.
+      explanation: HSC-specific deletion with the driver reduces collagen deposition.
+  - target: TGF-beta Signaling in Fibrogenesis
+    relationship: PERTURBS
+    description: 'HSC-specific deletion with the driver modulates TGF-beta signalling: inactivation of
+      KLF10 in HSCs (this stock cited) exacerbated fibrosis by activating the TGF-beta/SMAD2/3 pathway.'
+    evidence:
+    - reference: PMID:38582490
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In addition, the inactivation of KLF10 in hepatic stellate cells exacerbated Western diet-induced
+        liver fibrosis by activating the TGF-β/SMAD2/3 pathway.
+      explanation: HSC-specific manipulation with the driver perturbs TGF-beta/SMAD signalling; paper
+        cites stock 069595-JAX.
+  notes: Exported from the strainmech card "lrat_cre" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC
+    as MMRRC:069595-JAX.

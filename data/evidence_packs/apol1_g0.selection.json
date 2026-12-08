@@ -1,0 +1,108 @@
+[
+  {
+    "pmid": "34350953",
+    "year": "2021",
+    "tier": "catalog",
+    "cited_in_pmc": 46,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited paper naming the model in its title",
+      "most cited",
+      "modifier: transgene / allele behaviour",
+      "topic: Apolipoprotein L1",
+      "topic: AIDS-Associated Nephropathy"
+    ]
+  },
+  {
+    "pmid": "30998685",
+    "year": "2019",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 46,
+    "reasons": [
+      "most cited",
+      "topic: Apolipoprotein L1",
+      "topic: Macrophages",
+      "topic: Cholesterol",
+      "topic: Kidney"
+    ]
+  },
+  {
+    "pmid": "32854642",
+    "year": "2020",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "most cited",
+      "topic: Apolipoprotein L1",
+      "topic: Kidney Glomerulus",
+      "topic: Nephrectomy",
+      "topic: Podocytes",
+      "topic: RNA, Messenger",
+      "topic: Stress, Physiological",
+      "topic: Inflammation"
+    ]
+  },
+  {
+    "pmid": "39181397",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Apolipoprotein L1",
+      "topic: Glucosides"
+    ]
+  },
+  {
+    "pmid": "39803526",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "most cited",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "38709562",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Apolipoprotein L1"
+    ]
+  },
+  {
+    "pmid": "39803524",
+    "year": "2024",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "most cited",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "40459058",
+    "year": "2025",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "most cited",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "37090576",
+    "year": "2023",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "most cited",
+      "recent and cited"
+    ]
+  }
+]

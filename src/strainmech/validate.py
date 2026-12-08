@@ -17,6 +17,7 @@ right; that is what expert review is for.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 import yaml
@@ -90,6 +91,36 @@ def check_terms(card: dict, online: bool) -> tuple[list[str], int]:
     return errors, count
 
 
+FREE_TEXT_ID = re.compile(r"\b(?:MP|GO|CL|UBERON|MONDO|HP|CHEBI):\d{4,}\b")
+
+
+def free_text_ids(card: dict) -> dict[str, str]:
+    """Ontology identifiers written inside prose, with the place they were found.
+
+    A structured ``{id, label}`` pair is checked by :func:`check_terms`; an
+    identifier typed into a sentence would otherwise escape every check.
+    """
+    found: dict[str, str] = {}
+    for path, node in walk(card):
+        for key, value in node.items():
+            if key == "id" or not isinstance(value, str):
+                continue
+            for curie in FREE_TEXT_ID.findall(value):
+                found.setdefault(curie, f"{path}.{key}")
+    return found
+
+
+def check_free_text_ids(card: dict, online: bool) -> list[str]:
+    errors = []
+    for curie, where in free_text_ids(card).items():
+        entry = terms.resolve(curie, online=online)
+        if entry is None:
+            errors.append(f"term: {where}: {curie} is written in the text but does not resolve")
+        elif entry["obsolete"]:
+            errors.append(f"term: {where}: {curie} is written in the text but is obsolete")
+    return errors
+
+
 def check_links(card: dict) -> list[str]:
     errors = []
     mech = [m["name"] for m in card.get("mechanisms") or []]
@@ -151,7 +182,7 @@ def validate_card(path: Path, online: bool = True) -> dict:
     errors = check_schema(card)
     evidence_errors, seen = check_evidence(card, online)
     term_errors, n_terms = check_terms(card, online)
-    errors += evidence_errors + term_errors + check_links(card)
+    errors += evidence_errors + term_errors + check_free_text_ids(card, online) + check_links(card)
     tiers = corpus_tiers(card)
     return {
         "card": path.stem,

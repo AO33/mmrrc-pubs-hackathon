@@ -1,0 +1,166 @@
+[
+  {
+    "pmid": "19571152",
+    "year": "2009",
+    "tier": "catalog",
+    "cited_in_pmc": 98,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "topic: Skin",
+      "topic: Receptors, G-Protein-Coupled",
+      "topic: Nociceptors",
+      "topic: Ganglia, Spinal"
+    ]
+  },
+  {
+    "pmid": "33116307",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 160,
+    "reasons": [
+      "most cited",
+      "topic: Touch",
+      "topic: Pain"
+    ]
+  },
+  {
+    "pmid": "23364746",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 146,
+    "reasons": [
+      "most cited",
+      "topic: Skin",
+      "topic: Receptors, G-Protein-Coupled",
+      "topic: Touch"
+    ]
+  },
+  {
+    "pmid": "33765440",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 113,
+    "reasons": [
+      "most cited",
+      "topic: Skin"
+    ]
+  },
+  {
+    "pmid": "30826183",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 44,
+    "reasons": [
+      "most cited",
+      "topic: Skin",
+      "topic: Sensory Receptor Cells",
+      "topic: Touch"
+    ]
+  },
+  {
+    "pmid": "32769979",
+    "year": "2020",
+    "tier": "stock_cited",
+    "cited_in_pmc": 39,
+    "reasons": [
+      "most cited",
+      "cites stock 036118-UNC",
+      "topic: Nociception",
+      "topic: Neuronal Plasticity",
+      "topic: Chlorides",
+      "topic: Posterior Horn Cells"
+    ]
+  },
+  {
+    "pmid": "36334588",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 39,
+    "reasons": [
+      "most cited",
+      "recent and cited",
+      "topic: Mechanoreceptors"
+    ]
+  },
+  {
+    "pmid": "34980925",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 37,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "recent and cited"
+    ]
+  },
+  {
+    "pmid": "34130311",
+    "year": "2021",
+    "tier": "stock_cited",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "most cited",
+      "cites stock 036118-UNC"
+    ]
+  },
+  {
+    "pmid": "30563864",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 29,
+    "reasons": [
+      "most cited",
+      "topic: Sensory Receptor Cells",
+      "topic: Receptors, G-Protein-Coupled",
+      "topic: Nociception"
+    ]
+  },
+  {
+    "pmid": "25834056",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 19,
+    "reasons": [
+      "most cited",
+      "topic: Nociceptors",
+      "topic: Mechanoreceptors"
+    ]
+  },
+  {
+    "pmid": "38112748",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "cites stock 036118-UNC",
+      "recent and cited",
+      "topic: Sensory Receptor Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "43011974",
+    "year": "2026",
+    "tier": "stock_cited",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "cites stock 036118-UNC",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "41807847",
+    "year": "2026",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "recent and cited",
+      "topic: Sensory Receptor Cells",
+      "topic: Neuronal Plasticity",
+      "topic: Pain",
+      "most cited"
+    ]
+  }
+]

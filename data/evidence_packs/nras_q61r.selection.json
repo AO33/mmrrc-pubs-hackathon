@@ -1,0 +1,1175 @@
+[
+  {
+    "pmid": "25252692",
+    "year": "2014",
+    "tier": "catalog",
+    "cited_in_pmc": 142,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "topic: Mutation",
+      "topic: Cell Transformation, Neoplastic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "16676322",
+    "year": "2006",
+    "tier": "catalog",
+    "cited_in_pmc": 102,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "topic: Melanocytes",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26645196",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 1029,
+    "reasons": [
+      "most cited",
+      "topic: Melanoma",
+      "topic: T-Lymphocytes"
+    ]
+  },
+  {
+    "pmid": "28486109",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 950,
+    "reasons": [
+      "most cited",
+      "topic: Melanoma",
+      "topic: Skin Neoplasms",
+      "topic: T-Lymphocytes"
+    ]
+  },
+  {
+    "pmid": "19282848",
+    "year": "2009",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 708,
+    "reasons": [
+      "most cited",
+      "topic: Melanoma",
+      "topic: Proto-Oncogene Proteins B-raf"
+    ]
+  },
+  {
+    "pmid": "28111070",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 629,
+    "reasons": [
+      "most cited",
+      "topic: Neoplasms"
+    ]
+  },
+  {
+    "pmid": "32066953",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 456,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "topic: Neoplasms"
+    ]
+  },
+  {
+    "pmid": "22000016",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 396,
+    "reasons": [
+      "most cited",
+      "topic: Melanoma",
+      "topic: Proto-Oncogene Proteins B-raf"
+    ]
+  },
+  {
+    "pmid": "26446958",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 373,
+    "reasons": [
+      "most cited",
+      "topic: Melanoma"
+    ]
+  },
+  {
+    "pmid": "27775706",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 344,
+    "reasons": [
+      "most cited",
+      "topic: Melanoma, Experimental",
+      "topic: T-Lymphocytes"
+    ]
+  },
+  {
+    "pmid": "24691994",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 307,
+    "reasons": [
+      "most cited",
+      "topic: Neoplasms",
+      "topic: T-Lymphocytes"
+    ]
+  },
+  {
+    "pmid": "23332765",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 268,
+    "reasons": [
+      "most cited",
+      "topic: Neoplasms",
+      "topic: Cell Transformation, Neoplastic"
+    ]
+  },
+  {
+    "pmid": "27236105",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 17,
+    "reasons": [
+      "review",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35672316",
+    "year": "2022",
+    "tier": "stock_cited",
+    "cited_in_pmc": 28,
+    "reasons": [
+      "cites stock 043604-UNC",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38711167",
+    "year": "2024",
+    "tier": "stock_cited",
+    "cited_in_pmc": 10,
+    "reasons": [
+      "cites stock 043604-UNC",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "39723841",
+    "year": "2025",
+    "tier": "stock_cited",
+    "cited_in_pmc": 6,
+    "reasons": [
+      "cites stock 043604-UNC",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38280858",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 9,
+    "reasons": [
+      "modifier: sex",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35422482",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 3,
+    "reasons": [
+      "modifier: sex"
+    ]
+  },
+  {
+    "pmid": "35267510",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 14,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34909714",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 2,
+    "reasons": [
+      "modifier: age / time course"
+    ]
+  },
+  {
+    "pmid": "25609585",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 227,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Melanoma",
+      "topic: Skin Neoplasms",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22772081",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 163,
+    "reasons": [
+      "modifier: age / time course",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25673642",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 152,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Proto-Oncogene Proteins B-raf",
+      "topic: Mutation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37451271",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 138,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Neoplasms",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36150390",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 123,
+    "reasons": [
+      "modifier: age / time course",
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28986383",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 106,
+    "reasons": [
+      "modifier: age / time course",
+      "topic: Drug Resistance, Neoplasm",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28053125",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 44,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29490280",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 59,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37335131",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 8,
+    "reasons": [
+      "modifier: transgene / allele behaviour",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29464040",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 5,
+    "reasons": [
+      "modifier: transgene / allele behaviour"
+    ]
+  },
+  {
+    "pmid": "40571713",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "modifier: transgene / allele behaviour"
+    ]
+  },
+  {
+    "pmid": "41397511",
+    "year": "2026",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 0,
+    "reasons": [
+      "modifier: transgene / allele behaviour"
+    ]
+  },
+  {
+    "pmid": "39265628",
+    "year": "2025",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 12,
+    "reasons": [
+      "modifier: passenger / linked variants",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35525247",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 259,
+    "reasons": [
+      "recent and cited",
+      "topic: Melanoma",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37225988",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 203,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36131018",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 170,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34912121",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 156,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "38728412",
+    "year": "2024",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 123,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36849745",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 104,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36113478",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 92,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "37076619",
+    "year": "2023",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 76,
+    "reasons": [
+      "recent and cited",
+      "topic: Stem Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "36417489",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 41,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "35768444",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 20,
+    "reasons": [
+      "recent and cited",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23123854",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 229,
+    "reasons": [
+      "topic: Melanoma",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29643229",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 201,
+    "reasons": [
+      "topic: Melanoma",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22172720",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 208,
+    "reasons": [
+      "topic: Skin Neoplasms",
+      "topic: Proto-Oncogene Proteins B-raf",
+      "topic: Melanoma, Experimental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30381467",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 122,
+    "reasons": [
+      "topic: Skin Neoplasms",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24145418",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 149,
+    "reasons": [
+      "topic: Proto-Oncogene Proteins B-raf",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23171796",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 138,
+    "reasons": [
+      "topic: Proto-Oncogene Proteins B-raf",
+      "topic: Mutation",
+      "topic: Carcinogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21663796",
+    "year": "2011",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 176,
+    "reasons": [
+      "topic: Melanocytes",
+      "topic: Stem Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30008323",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 92,
+    "reasons": [
+      "topic: Melanocytes",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31375534",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 153,
+    "reasons": [
+      "topic: Melanoma, Experimental",
+      "topic: T-Lymphocytes",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "34099918",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 122,
+    "reasons": [
+      "topic: Melanoma, Experimental",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30905671",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 177,
+    "reasons": [
+      "topic: Neoplasms",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33514748",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 136,
+    "reasons": [
+      "topic: Neoplasms",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31257073",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 93,
+    "reasons": [
+      "topic: Mutation",
+      "topic: Drug Resistance, Neoplasm",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29033351",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 64,
+    "reasons": [
+      "topic: Mutation",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25624498",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 90,
+    "reasons": [
+      "topic: Drug Resistance, Neoplasm",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30209062",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 68,
+    "reasons": [
+      "topic: Drug Resistance, Neoplasm",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29033353",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 71,
+    "reasons": [
+      "topic: Stem Cells",
+      "topic: Carcinogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27134165",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 55,
+    "reasons": [
+      "topic: Stem Cells",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28869973",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 146,
+    "reasons": [
+      "topic: Cell Transformation, Neoplastic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27400148",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 123,
+    "reasons": [
+      "topic: Cell Transformation, Neoplastic",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27135738",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 145,
+    "reasons": [
+      "topic: Carcinogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25629959",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 59,
+    "reasons": [
+      "topic: Carcinogenesis",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31471106",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 98,
+    "reasons": [
+      "topic: T-Lymphocytes",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26048575",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 30,
+    "reasons": [
+      "topic: T-Lymphocytes",
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28886380",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 199,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29343435",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 199,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32017708",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 180,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23563312",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 105,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29339718",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 98,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22573620",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 90,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25705882",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 90,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23225891",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 88,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28433543",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 86,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24736544",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 85,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "22698401",
+    "year": "2012",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 83,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25584893",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 78,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24746818",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 73,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28202513",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 73,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27052162",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 72,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29438700",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 72,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32620791",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 68,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25313567",
+    "year": "2014",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 67,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28011934",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 65,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30914431",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 65,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28652244",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 64,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20550935",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 63,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26113083",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 61,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33951424",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 59,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29180473",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 55,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "23935512",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33953176",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 54,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20048081",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 52,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30664764",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 52,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30787281",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 51,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "32938795",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 51,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25848750",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 50,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26923591",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 49,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "24200692",
+    "year": "2013",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26450788",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 48,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28174173",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 47,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30951662",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 47,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33086062",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 47,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "29343685",
+    "year": "2018",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 44,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "25472943",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 43,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "31685822",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 42,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "20697345",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 40,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33184221",
+    "year": "2020",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 40,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "21203491",
+    "year": "2010",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 39,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28465357",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 39,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "30664687",
+    "year": "2019",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 39,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27977682",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 37,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "33690225",
+    "year": "2021",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 36,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "28202614",
+    "year": "2017",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 35,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26884185",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 34,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26206884",
+    "year": "2015",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "26679841",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "most cited"
+    ]
+  },
+  {
+    "pmid": "27055865",
+    "year": "2016",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 31,
+    "reasons": [
+      "most cited"
+    ]
+  }
+]
