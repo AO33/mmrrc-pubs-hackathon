@@ -23,6 +23,18 @@
     "label": "smooth muscle cell",
     "obsolete": false
   },
+  "CL:0000235": {
+    "label": "macrophage",
+    "obsolete": false
+  },
+  "CL:0000359": {
+    "label": "vascular associated smooth muscle cell",
+    "obsolete": false
+  },
+  "CL:0000451": {
+    "label": "dendritic cell",
+    "obsolete": false
+  },
   "CL:0000540": {
     "label": "neuron",
     "obsolete": false
@@ -31,8 +43,20 @@
     "label": "pyramidal neuron",
     "obsolete": false
   },
+  "CL:0000623": {
+    "label": "natural killer cell",
+    "obsolete": false
+  },
+  "CL:0000625": {
+    "label": "CD8-positive, alpha-beta T cell",
+    "obsolete": false
+  },
   "CL:0000632": {
     "label": "hepatic stellate cell",
+    "obsolete": false
+  },
+  "CL:0000669": {
+    "label": "pericyte",
     "obsolete": false
   },
   "CL:0002410": {
@@ -53,6 +77,10 @@
   },
   "CL:1001571": {
     "label": "hippocampal pyramidal neuron",
+    "obsolete": false
+  },
+  "CL:2000044": {
+    "label": "brain microvascular endothelial cell",
     "obsolete": false
   },
   "CL:4023016": {
@@ -81,6 +109,10 @@
   },
   "GO:0005248": {
     "label": "voltage-gated sodium channel activity",
+    "obsolete": false
+  },
+  "GO:0006954": {
+    "label": "inflammatory response",
     "obsolete": false
   },
   "GO:0007005": {
@@ -123,6 +155,10 @@
     "label": "long-term synaptic potentiation",
     "obsolete": false
   },
+  "GO:0097242": {
+    "label": "amyloid-beta clearance",
+    "obsolete": false
+  },
   "GO:0098930": {
     "label": "axonal transport",
     "obsolete": false
@@ -133,6 +169,22 @@
   },
   "MGI:103022": {
     "label": "Reln",
+    "obsolete": false
+  },
+  "MGI:105370": {
+    "label": "Bst1",
+    "obsolete": false
+  },
+  "MGI:105384": {
+    "label": "Hspa8",
+    "obsolete": false
+  },
+  "MGI:107658": {
+    "label": "Ifnar1",
+    "obsolete": false
+  },
+  "MGI:1096398": {
+    "label": "Cd81",
     "obsolete": false
   },
   "MGI:1202717": {
@@ -147,16 +199,32 @@
     "label": "Psen1<tm1Mpm>",
     "obsolete": false
   },
+  "MGI:1930950": {
+    "label": "Ifnar1<tm1Agt>",
+    "obsolete": false
+  },
   "MGI:2672831": {
     "label": "Tg(APPSwe,tauP301L)1Lfa",
+    "obsolete": false
+  },
+  "MGI:3524957": {
+    "label": "Tg(APPswe,PSEN1dE9)85Dbo",
     "obsolete": false
   },
   "MGI:3693208": {
     "label": "Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas",
     "obsolete": false
   },
+  "MGI:3721992": {
+    "label": "Tg(Thy1-APPSwDutIowa)BWevn",
+    "obsolete": false
+  },
   "MGI:5510417": {
     "label": "Scn1a<tm1Kea>",
+    "obsolete": false
+  },
+  "MGI:88059": {
+    "label": "App",
     "obsolete": false
   },
   "MGI:98246": {
@@ -187,12 +255,24 @@
     "label": "cirrhosis of liver",
     "obsolete": false
   },
+  "MONDO:0005620": {
+    "label": "cerebral amyloid angiopathy",
+    "obsolete": false
+  },
   "MONDO:0015140": {
     "label": "early-onset autosomal dominant Alzheimer disease",
     "obsolete": false
   },
+  "MONDO:0018661": {
+    "label": "Zika virus infectious disease",
+    "obsolete": false
+  },
   "MONDO:0100135": {
     "label": "Dravet syndrome",
+    "obsolete": false
+  },
+  "MP:0000063": {
+    "label": "decreased bone mineral density",
     "obsolete": false
   },
   "MP:0000136": {
@@ -235,6 +315,10 @@
     "label": "abnormal gait",
     "obsolete": false
   },
+  "MP:0001458": {
+    "label": "abnormal object recognition memory",
+    "obsolete": false
+  },
   "MP:0001473": {
     "label": "reduced long-term potentiation",
     "obsolete": false
@@ -249,6 +333,14 @@
   },
   "MP:0001745": {
     "label": "increased circulating corticosterone level",
+    "obsolete": false
+  },
+  "MP:0001793": {
+    "label": "abnormal susceptibility to infection",
+    "obsolete": false
+  },
+  "MP:0001916": {
+    "label": "intracerebral hemorrhage",
     "obsolete": false
   },
   "MP:0002063": {
@@ -275,6 +367,14 @@
     "label": "neurodegeneration",
     "obsolete": false
   },
+  "MP:0002376": {
+    "label": "abnormal dendritic cell physiology",
+    "obsolete": false
+  },
+  "MP:0002418": {
+    "label": "increased susceptibility to viral infection",
+    "obsolete": false
+  },
   "MP:0003214": {
     "label": "neurofibrillary tangles",
     "obsolete": false
@@ -295,12 +395,36 @@
     "label": "tau protein deposits",
     "obsolete": false
   },
+  "MP:0004254": {
+    "label": "cerebral amyloid angiopathy",
+    "obsolete": false
+  },
+  "MP:0004982": {
+    "label": "abnormal osteoclast morphology",
+    "obsolete": false
+  },
+  "MP:0004994": {
+    "label": "abnormal brain wave pattern",
+    "obsolete": false
+  },
+  "MP:0005070": {
+    "label": "impaired natural killer cell mediated cytotoxicity",
+    "obsolete": false
+  },
   "MP:0005293": {
     "label": "impaired glucose tolerance",
     "obsolete": false
   },
   "MP:0005405": {
     "label": "axon degeneration",
+    "obsolete": false
+  },
+  "MP:0005591": {
+    "label": "decreased vasodilation",
+    "obsolete": false
+  },
+  "MP:0008396": {
+    "label": "abnormal osteoclast differentiation",
     "obsolete": false
   },
   "MP:0008428": {
@@ -315,8 +439,16 @@
     "label": "impaired contextual conditioning behavior",
     "obsolete": false
   },
+  "MP:0009791": {
+    "label": "increased susceptibility to viral infection induced morbidity/mortality",
+    "obsolete": false
+  },
   "MP:0009974": {
     "label": "decreased cerebral cortex pyramidal cell number",
+    "obsolete": false
+  },
+  "MP:0012029": {
+    "label": "abnormal electroretinogram waveform feature",
     "obsolete": false
   },
   "MP:0012307": {
@@ -331,16 +463,32 @@
     "label": "thin retina nerve fiber layer",
     "obsolete": false
   },
+  "MP:0014367": {
+    "label": "impaired long-term object recognition memory",
+    "obsolete": false
+  },
   "MP:0014370": {
     "label": "impaired spatial working memory",
+    "obsolete": false
+  },
+  "MP:0014433": {
+    "label": "increased cytokine level",
     "obsolete": false
   },
   "MP:0020467": {
     "label": "abnormal circadian behavior",
     "obsolete": false
   },
+  "MP:0020477": {
+    "label": "abnormal locomotor circadian rhythm",
+    "obsolete": false
+  },
   "MP:0020844": {
     "label": "abnormal pulmonary respiratory rate response",
+    "obsolete": false
+  },
+  "MP:0021004": {
+    "label": "cerebral microinfarct",
     "obsolete": false
   },
   "MP:0021112": {
@@ -351,12 +499,20 @@
     "label": "sudden unexpected death in epilepsy",
     "obsolete": false
   },
+  "UBERON:0000473": {
+    "label": "testis",
+    "obsolete": false
+  },
   "UBERON:0000955": {
     "label": "brain",
     "obsolete": false
   },
   "UBERON:0000956": {
     "label": "cerebral cortex",
+    "obsolete": false
+  },
+  "UBERON:0000992": {
+    "label": "ovary",
     "obsolete": false
   },
   "UBERON:0001264": {
@@ -371,8 +527,20 @@
     "label": "dentate gyrus of hippocampal formation",
     "obsolete": false
   },
+  "UBERON:0001897": {
+    "label": "dorsal plus ventral thalamus",
+    "obsolete": false
+  },
   "UBERON:0001903": {
     "label": "thalamic reticular nucleus",
+    "obsolete": false
+  },
+  "UBERON:0001982": {
+    "label": "capillary",
+    "obsolete": false
+  },
+  "UBERON:0002106": {
+    "label": "spleen",
     "obsolete": false
   },
   "UBERON:0002107": {
@@ -381,6 +549,10 @@
   },
   "UBERON:0002191": {
     "label": "subiculum",
+    "obsolete": false
+  },
+  "UBERON:0002264": {
+    "label": "olfactory bulb",
     "obsolete": false
   },
   "UBERON:0002421": {
@@ -393,6 +565,10 @@
   },
   "UBERON:0004922": {
     "label": "postnatal subventricular zone",
+    "obsolete": false
+  },
+  "UBERON:0008998": {
+    "label": "vasculature of brain",
     "obsolete": false
   },
   "UBERON:0009918": {

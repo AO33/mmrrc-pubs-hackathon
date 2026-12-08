@@ -1,0 +1,1032 @@
+id: ifnar1_ko
+name: "Ifnar1 knockout (tm1Agt), A129"
+model_type: SUSCEPTIBILITY_MODEL
+
+summary: >-
+  B6J.129S2-Ifnar1tm1Agt/Mmjax (MMRRC:032045-JAX, "A129") is a whole-body knockout of the alpha chain
+  of the type I interferon receptor (Ifnar1), made by disrupting exon 3. Homozygotes are viable, fertile
+  and normal in size but completely unresponsive to type I interferons, so their value is as a
+  general-purpose susceptible host: with no interferon-induced antiviral state, cells across the body
+  permit high-titer replication and lethal systemic dissemination of many viruses (Zika, dengue,
+  chikungunya and other arboviruses and haemorrhagic-fever viruses) that cause little or no disease in
+  immunocompetent mice, making the strain a workhorse for vaccine and antiviral efficacy testing. It
+  reproduces host permissiveness rather than the human viral interferon-antagonism mechanism (in humans
+  ZIKV NS5 degrades STAT2; this mouse simply lacks the receptor), and outcome depends strongly on age,
+  challenge route/dose, sex and genetic background. A key buyer caveat: this stock is the C57BL/6J
+  congenic line, whereas much of the canonical "A129" Zika literature used the 129-background parent
+  strain, and type I IFN responses differ between those backgrounds.
+
+strains:
+  - mmrrc_id: MMRRC:032045-JAX
+    rrid: RRID:MMRRC_032045-JAX
+    strain_designation: "B6J.129S2-Ifnar1tm1Agt/Mmjax"
+    background: "C57BL/6J (congenic; allele region 129S2/SvHsd)"
+    equivalent_stocks:
+      - "JAX:010830"
+    gqc_summary: >-
+      Congenic strain carrying the tm1Agt allele of the Ifnar1 gene on C57BL/6J background. The allele of
+      interest present on chromosome 16 is on the donor background (129S2/SvHsd). C57BL/6J was detected
+      with diagnostic alleles. The genome of this strain is fully replicable. This GQC report is based on
+      the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain GQC Report
+    gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/32045/32045_GQC_Report.pdf?access=public"
+    notes: >-
+      Also listed as A129, 010830, IFN-alpha/beta-R knockout and B6.129S2-Ifnar1tm1Agt/Mmjax. Catalog MGI
+      allele MGI:1930950. 114 orders in three years. Targeting construct (neomycin resistance + HSV
+      thymidine kinase) was electroporated into 129S2/SvPas-derived D3 ES cells; mice were backcrossed to
+      C57BL/6 for at least 5 generations. Much of the published "A129" literature used the 129-background
+      parent line, not this C57BL/6J congenic stock.
+
+genetic_components:
+  - name: "Ifnar1tm1Agt (type I interferon receptor alpha-chain knockout)"
+    component_type: TARGETED_KNOCKOUT
+    allele:
+      id: MGI:1930950
+      label: "Ifnar1<tm1Agt>"
+    genes:
+      - preferred_term: "mouse Ifnar1 (interferon (alpha and beta) receptor 1)"
+        term:
+          id: MGI:107658
+          label: "Ifnar1"
+    description: >-
+      Targeted disruption of exon 3 of the mouse Ifnar1 gene by insertion of a neomycin cassette at a
+      position corresponding to amino acid 88, abolishing type I interferon receptor function. No gene
+      product is detectable in homozygous cells, and homozygotes are completely unresponsive to type I
+      interferons.
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "A neomycin cassette was inserted into exon 3 at a position corresponding to amino acid 88."
+        explanation: Catalog describes the engineered disruption of the Ifnar1 gene.
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "No gene product (mRNA) is detected by Northern blot analysis of homozygous primary embryonic fibroblasts."
+        explanation: Catalog confirms the knockout eliminates the gene product.
+      - reference: PMID:8009221
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Mice lacking the known subunit of the type I interferon (IFN) receptor were completely
+          unresponsive to type I IFNs, suggesting that this receptor chain is essential for type I
+          IFN-mediated signal transduction.
+        explanation: The originating paper shows the disrupted receptor chain is essential for type I IFN signalling.
+
+modeled_conditions:
+  - name: "Zika virus infection (susceptible host)"
+    disease_term:
+      preferred_term: "Zika virus infectious disease"
+      term:
+        id: MONDO:0018661
+        label: "Zika virus infectious disease"
+    dismech_entry: Zika_Virus_Infectious_Disease
+    relationship: SUSCEPTIBLE_HOST
+    description: >-
+      Used as a permissive host for Zika virus: whole-body loss of type I IFN signalling renders the
+      otherwise-resistant mouse susceptible to lethal, systemically disseminating ZIKV infection, so the
+      strain supports pathogenesis, antiviral and vaccine studies.
+    evidence:
+      - reference: PMID:27149521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "A129 mice developed severe symptoms with widespread viral RNA detection in the blood, brain, spleen, liver and ovaries."
+        explanation: The IFNAR knockout is a susceptible host for systemic ZIKV infection.
+      - reference: PMID:27022155
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          a low-passage Cambodian isolate caused disease and mortality in mice lacking the interferon
+          (IFN) alpha receptor (A129 mice) in an age-dependent manner, but not in similarly aged
+          immunocompetent mice.
+        explanation: Susceptibility to ZIKV depends on the IFNAR loss, not seen in immunocompetent mice.
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Mouse mutants involving this gene have been used in studies of Zika virus pathogenesis."
+        explanation: Catalog records the strain's established use in Zika pathogenesis research.
+
+  - name: "Emerging arboviral and haemorrhagic-fever virus infection (general susceptible host)"
+    relationship: SUSCEPTIBLE_HOST
+    description: >-
+      Beyond Zika, the strain is a general permissive host for viruses restricted by type I IFN in
+      immunocompetent mice, including dengue, chikungunya, Mayaro, Rift Valley fever, Crimean-Congo
+      haemorrhagic fever, severe fever with thrombocytopenia syndrome, hantavirus and West Nile virus.
+    evidence:
+      - reference: PMID:8825279
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Type I IFN is shown to be responsible for the immune defence against most viral infections
+          tested (Lymphocytic Choriomeningitis Virus, Semliki Forest Virus, Theiler's Virus, Vesicular
+          Stomatitis Virus), type II IFN seems to be of little importance.
+        explanation: Review establishes type I IFN as the dominant antiviral defence whose loss broadens susceptibility.
+      - reference: PMID:38140260
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "we assessed A129 mice that lacked IFN-α/β receptors, rendering them susceptible to dengue virus (DENV) infection."
+        explanation: Example of the same strain used as a susceptible host for another flavivirus (dengue).
+
+mechanisms:
+  - name: "Targeted disruption of Ifnar1 eliminates the type I interferon receptor"
+    description: >-
+      Insertion of a neomycin cassette into exon 3 abolishes the alpha chain of the type I IFN receptor;
+      homozygous cells make no gene product and homozygotes lack type I IFN receptor function.
+    biological_scale: MOLECULAR
+    downstream:
+      - target: "Cells become completely unresponsive to type I interferon"
+        description: Loss of the receptor chain removes the cell's ability to transduce a type I IFN signal.
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Mice that are homozygous for this targeted allele lack type I IFN receptor function, exhibit
+          enhanced osteoclastogenesis with decreased bone density, and impaired response to protozoan
+          parasite (Leishmania) infection.
+        explanation: Catalog states the homozygous allele abolishes type I IFN receptor function.
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "No gene product (mRNA) is detected by Northern blot analysis of homozygous primary embryonic fibroblasts."
+        explanation: Confirms the targeted disruption eliminates expression.
+
+  - name: "Cells become completely unresponsive to type I interferon"
+    description: >-
+      Without the receptor, cells cannot respond to IFN-alpha/beta; the receptor chain is essential for
+      type I IFN-mediated signal transduction.
+    biological_scale: CELLULAR
+    downstream:
+      - target: "Failure to induce the interferon-stimulated antiviral state"
+        description: Unresponsive cells cannot switch on the interferon-stimulated gene program.
+    evidence:
+      - reference: PMID:8009221
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Mice lacking the known subunit of the type I interferon (IFN) receptor were completely
+          unresponsive to type I IFNs, suggesting that this receptor chain is essential for type I
+          IFN-mediated signal transduction.
+        explanation: Directly states complete unresponsiveness to type I IFN in the knockout.
+
+  - name: "Failure to induce the interferon-stimulated antiviral state"
+    description: >-
+      Because the cells cannot respond to type I IFN, they fail to express the interferon-induced
+      antiviral effector proteins that would otherwise restrict virus; the knockout is "unable to express
+      other IFN-induced proteins", leaving no antiviral state.
+    biological_scale: MOLECULAR
+    downstream:
+      - target: "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+        description: With no antiviral state, infected cells support unrestricted viral replication and spread.
+      - target: "Impaired antiviral and antitumor NK cell cytotoxicity"
+        description: Type I IFN is also required to induce NK cell cytotoxicity.
+      - target: "Impaired dendritic cell maturation to viral and dsRNA stimuli"
+        description: Type I IFN is required for DC maturation to viral/dsRNA stimuli.
+      - target: "Loss of the type I IFN third signal for CD8 T cell expansion and memory"
+        description: Type I IFN provides a direct third signal to responding CD8 T cells.
+    evidence:
+      - reference: PMID:10400797
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          These mice are an ideal animal model to investigate the unique antiviral activity of human MxA
+          in vivo, because they are unable to express other IFN-induced proteins.
+        explanation: IFNAR-1 knockouts cannot express IFN-induced antiviral proteins, so no antiviral state forms.
+      - reference: PMID:8009221
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These mice showed no overt anomalies but were unable to cope with viral infections, despite otherwise normal immune responses."
+        explanation: The functional consequence of the missing antiviral state is inability to control viruses.
+
+  - name: "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+    description: >-
+      After peripheral challenge the knockout develops high viral loads in nearly all tissues, including
+      many not infected in wild-type mice, with altered cellular tropism (increased infection of
+      macrophages and lymphocytes); ZIKV reaches high titers in spleen, brain, testis and ovaries.
+    biological_scale: ORGANISM
+    cell_types:
+      - preferred_term: "macrophage"
+        term:
+          id: CL:0000235
+          label: "macrophage"
+    locations:
+      - preferred_term: "spleen"
+        term:
+          id: UBERON:0002106
+          label: "spleen"
+      - preferred_term: "brain"
+        term:
+          id: UBERON:0000955
+          label: "brain"
+      - preferred_term: "testis"
+        term:
+          id: UBERON:0000473
+          label: "testis"
+      - preferred_term: "ovary"
+        term:
+          id: UBERON:0000992
+          label: "ovary"
+    downstream:
+      - target: "Increased susceptibility to viral infection"
+        description: Unrestricted replication translates into susceptibility to otherwise-controlled viruses.
+      - target: "Increased morbidity and mortality from viral infection"
+        description: Uncontrolled dissemination drives lethal disease.
+    evidence:
+      - reference: PMID:16227257
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          IFN-alpha/betaR-/- mice developed high viral loads by day 3 after infection in nearly all
+          tissues assayed, including many that were not infected in wild-type mice. IFN-alpha/betaR-/-
+          mice also demonstrated altered cellular tropism, with increased infection in macrophages, B
+          cells, and T cells in the spleen.
+        explanation: Receptor loss expands viral burden and tropism (West Nile virus).
+      - reference: PMID:27022155
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In A129 mice, viremia peaked at ∼10(7) plaque-forming units/mL by day 2 postinfection (PI) and
+          reached high titers in the spleen by day 1. ZIKV was detected in the brain on day 3 PI and
+          caused signs of neurologic disease, including tremors, by day 6. Robust replication was also
+          noted in the testis.
+        explanation: Quantifies systemic ZIKV dissemination and tissue tropism in the knockout.
+      - reference: PMID:27149521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "A129 mice developed severe symptoms with widespread viral RNA detection in the blood, brain, spleen, liver and ovaries."
+        explanation: Shows widespread multi-organ ZIKV RNA after peripheral challenge.
+
+  - name: "Impaired antiviral and antitumor NK cell cytotoxicity"
+    description: >-
+      Type I IFN (via STAT1) is required to induce NK cell cytotoxicity; in the knockout NK-dependent
+      antitumor responses fail, and the catalog records that NK-mediated tumor regression does not occur
+      in homozygotes.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "natural killer cell"
+        term:
+          id: CL:0000623
+          label: "natural killer cell"
+    downstream:
+      - target: "Impaired NK cell mediated cytotoxicity and loss of NK-dependent tumour regression"
+        description: Loss of IFN-driven NK cytotoxicity is observed as a phenotype.
+    evidence:
+      - reference: PMID:12370359
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "IL-12/STAT4 was critical for NK cell IFN-gamma expression, whereas IFN-alphabeta/STAT1 were required for induction of cytotoxicity."
+        explanation: Type I IFN signalling is specifically required to induce NK cytotoxicity.
+      - reference: PMID:17190817
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "This NK-dependent tumor regression did not occur in TICAM-1(-/-) or IFNAR(-/-) mice, whereas a normal NK antitumor response was induced in PKR(-/-), MyD88(-/-), IFN-beta(-/-), and wild-type mice."
+        explanation: NK-dependent antitumor activity fails specifically in IFNAR knockouts.
+
+  - name: "Impaired dendritic cell maturation to viral and dsRNA stimuli"
+    description: >-
+      Type I IFN signalling is selectively required for dendritic cell maturation induced by
+      double-stranded RNA or viral infection; without it, DCs migrate to the splenic T cell zone but fail
+      to mature.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "dendritic cell"
+        term:
+          id: CL:0000451
+          label: "dendritic cell"
+    locations:
+      - preferred_term: "spleen"
+        term:
+          id: UBERON:0002106
+          label: "spleen"
+    downstream:
+      - target: "Failure of dendritic cell maturation"
+        description: The maturation defect is the observed dendritic-cell phenotype.
+    evidence:
+      - reference: PMID:12960379
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Here, we show that IFN-alpha/beta signaling is selectively required for the maturation of DCs induced by double-stranded RNA or viral infection in vitro."
+        explanation: Type I IFN is selectively required for virus/dsRNA-induced DC maturation.
+      - reference: PMID:12960379
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We also show that the DCs stimulated in vivo by these agents can migrate into the T cell zone of the spleen but fail to mature without the IFN signal."
+        explanation: In vivo, DCs fail to mature in the absence of the IFN signal.
+
+  - name: "Loss of the type I IFN third signal for CD8 T cell expansion and memory"
+    description: >-
+      Type I IFN acts directly on CD8 T cells as a third signal; without it, antigen-specific CD8 T cell
+      expansion and memory formation during viral infection collapse, and the virus-induced CD8 IFN-gamma
+      response that normally depends on type I IFN is lost (though an IL-12 pathway can partially
+      substitute).
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "CD8-positive, alpha-beta T cell"
+        term:
+          id: CL:0000625
+          label: "CD8-positive, alpha-beta T cell"
+    evidence:
+      - reference: PMID:16129706
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the lack of direct CD8 T cell contact with IFN-I causes >99% reduction in their capacity to expand and generate memory cells."
+        explanation: Direct type I IFN signalling to CD8 T cells is required for their expansion and memory.
+      - reference: PMID:10209048
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Under normal conditions of infections, the CD8 T cell IFN-gamma response was dependent on endogenous IFN-alpha/beta effects, but was IL-12 independent."
+        explanation: The normal CD8 IFN-gamma response depends on type I IFN, which is absent in the knockout.
+
+  - name: "Loss of type I IFN amplification of innate proinflammatory cytokine responses"
+    description: >-
+      Type I IFN signalling amplifies LPS-induced proinflammatory cytokines such as TNF and IL-6 through
+      IFNAR-dependent effectors; in the knockout this amplification is lost, contributing to altered
+      innate cytokine output and increased susceptibility to bacterial infection.
+    biological_scale: CELLULAR
+    evidence:
+      - reference: PMID:24014876
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Type I IFN signaling amplifies the secretion of LPS-induced proinflammatory cytokines such as
+          TNF-α or IL-6 and might thus contribute to the high mortality associated with Gram-negative
+          septic shock in humans.
+        explanation: Establishes type I IFN as an amplifier of innate cytokine secretion.
+      - reference: PMID:24014876
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Ifit2 expression was significantly upregulated in response to LPS challenge in an IFN-α receptor- and IFN regulatory factor (Irf)9-dependent manner."
+        explanation: The amplifying effector is induced in an IFN-alpha-receptor-dependent manner, so it is lost in the knockout.
+
+  - name: "Loss of homeostatic type I IFN restraint on osteoclastogenesis"
+    description: >-
+      Tonic IFN-beta signalling normally restrains osteoclast differentiation; mice deficient in this
+      signalling show severe osteopenia with enhanced osteoclastogenesis, a baseline (non-infectious)
+      phenotype of the knockout.
+    biological_scale: TISSUE
+    downstream:
+      - target: "Enhanced osteoclastogenesis"
+        description: Removing IFN-beta restraint increases osteoclast differentiation.
+      - target: "Decreased bone mineral density"
+        description: Enhanced osteoclastogenesis reduces bone mass.
+    evidence:
+      - reference: PMID:11961557
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The importance of this regulatory mechanism for bone homeostasis is emphasized by the
+          observation that mice deficient in IFN-beta signalling exhibit severe osteopenia (loss of bone
+          mass) accompanied by enhanced osteoclastogenesis.
+        explanation: Loss of IFN-beta signalling (as in the IFNAR knockout) causes osteopenia and enhanced osteoclastogenesis.
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Mice that are homozygous for this targeted allele lack type I IFN receptor function, exhibit
+          enhanced osteoclastogenesis with decreased bone density, and impaired response to protozoan
+          parasite (Leishmania) infection.
+        explanation: Catalog attributes enhanced osteoclastogenesis and decreased bone density to the homozygous allele.
+
+  - name: "Context-dependent susceptibility: type I IFN can be protective or pathogenic"
+    description: >-
+      Although loss of type I IFN increases susceptibility to most viruses, where type I IFN itself
+      drives immunopathology the receptor loss is instead protective; the net effect of the knockout
+      therefore depends on the challenge.
+    biological_scale: ORGANISM
+    downstream:
+      - target: "Pathogen-dependent, bidirectional susceptibility to infection"
+        description: Direction of the susceptibility phenotype depends on whether type I IFN is protective or pathogenic for the challenge.
+    evidence:
+      - reference: PMID:26867177
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Genetic ablation of the IFN-αβ receptor (IFNAR) or IMM depletion protects mice from lethal infection, without affecting viral load."
+        explanation: For SARS-CoV, receptor loss is protective rather than sensitising.
+      - reference: PMID:24844667
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "IFNαβ receptor deficiency in 129 mice decreases morbidity, lung damage, proinflammatory cytokines and lung-infiltrating inflammatory cells, and reduces expression of the death-inducing receptor DR5 on lung epithelia and its ligand TRAIL on inflammatory monocytes."
+        explanation: For influenza in 129 mice, receptor loss reduces immunopathology and morbidity.
+
+phenotypes:
+  - name: "Viable, fertile and normal in size at baseline"
+    description: >-
+      The uninfected knockout has no overt anomaly; homozygotes are viable, fertile and normal in size,
+      with otherwise normal immune responses.
+    genotype: "homozygous (Ifnar1tm1Agt/Ifnar1tm1Agt)"
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Mice that are homozygous for the targeted mutation are viable, fertile, and normal in size."
+        explanation: Catalog reports normal baseline viability, fertility and size.
+      - reference: PMID:8009221
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These mice showed no overt anomalies but were unable to cope with viral infections, despite otherwise normal immune responses."
+        explanation: Baseline is unremarkable apart from the antiviral defect.
+
+  - name: "Decreased bone mineral density"
+    phenotype_term:
+      preferred_term: "decreased bone mineral density"
+      term:
+        id: MP:0000063
+        label: "decreased bone mineral density"
+    description: Homozygotes show osteopenia (reduced bone mass) from loss of IFN-beta restraint on osteoclasts.
+    genotype: "homozygous"
+    evidence:
+      - reference: PMID:11961557
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The importance of this regulatory mechanism for bone homeostasis is emphasized by the
+          observation that mice deficient in IFN-beta signalling exhibit severe osteopenia (loss of bone
+          mass) accompanied by enhanced osteoclastogenesis.
+        explanation: Reports severe osteopenia (decreased bone mass) with loss of IFN-beta signalling.
+
+  - name: "Enhanced osteoclastogenesis"
+    phenotype_term:
+      preferred_term: "enhanced osteoclastogenesis"
+      term:
+        id: MP:0008396
+        label: "abnormal osteoclast differentiation"
+    description: Osteoclast differentiation is increased when IFN-beta restraint is removed.
+    genotype: "homozygous"
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Mice that are homozygous for this targeted allele lack type I IFN receptor function, exhibit
+          enhanced osteoclastogenesis with decreased bone density, and impaired response to protozoan
+          parasite (Leishmania) infection.
+        explanation: Catalog attributes enhanced osteoclastogenesis to the homozygous allele.
+
+  - name: "Impaired NK cell mediated cytotoxicity and loss of NK-dependent tumour regression"
+    phenotype_term:
+      preferred_term: "impaired natural killer cell mediated cytotoxicity"
+      term:
+        id: MP:0005070
+        label: "impaired natural killer cell mediated cytotoxicity"
+    description: >-
+      NK cytotoxicity fails without type I IFN, and NK-mediated tumor regression does not occur in
+      homozygotes in a B16 melanoma implant model.
+    genotype: "homozygous"
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "NK cell mediated tumor regression does not occur in homozygotes in response to B16 melanoma tumor implant model."
+        explanation: Catalog records loss of NK-dependent tumor regression in homozygotes.
+      - reference: PMID:17190817
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "This NK-dependent tumor regression did not occur in TICAM-1(-/-) or IFNAR(-/-) mice, whereas a normal NK antitumor response was induced in PKR(-/-), MyD88(-/-), IFN-beta(-/-), and wild-type mice."
+        explanation: NK-dependent antitumor cytotoxicity fails specifically in IFNAR knockouts.
+
+  - name: "Failure of dendritic cell maturation"
+    phenotype_term:
+      preferred_term: "abnormal dendritic cell physiology"
+      term:
+        id: MP:0002376
+        label: "abnormal dendritic cell physiology"
+    description: Dendritic cells fail to mature in response to viral or dsRNA stimuli without the type I IFN signal.
+    evidence:
+      - reference: PMID:12960379
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We also show that the DCs stimulated in vivo by these agents can migrate into the T cell zone of the spleen but fail to mature without the IFN signal."
+        explanation: DCs fail to mature in the absence of type I IFN signalling.
+
+  - name: "Increased susceptibility to viral infection"
+    phenotype_term:
+      preferred_term: "increased susceptibility to viral infection"
+      term:
+        id: MP:0002418
+        label: "increased susceptibility to viral infection"
+    description: The knockout cannot cope with viral infections that immunocompetent mice control.
+    genotype: "homozygous"
+    evidence:
+      - reference: PMID:8009221
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These mice showed no overt anomalies but were unable to cope with viral infections, despite otherwise normal immune responses."
+        explanation: Directly reports inability to control viral infection.
+      - reference: PMID:8825279
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Type I IFN is shown to be responsible for the immune defence against most viral infections
+          tested (Lymphocytic Choriomeningitis Virus, Semliki Forest Virus, Theiler's Virus, Vesicular
+          Stomatitis Virus), type II IFN seems to be of little importance.
+        explanation: Type I IFN loss broadly removes antiviral defence across many viruses.
+
+  - name: "Increased morbidity and mortality from viral infection"
+    phenotype_term:
+      preferred_term: "increased susceptibility to viral infection induced morbidity/mortality"
+      term:
+        id: MP:0009791
+        label: "increased susceptibility to viral infection induced morbidity/mortality"
+    description: >-
+      Peripheral viral challenge is frequently lethal; ZIKV infection causes age-dependent mortality and,
+      at young age, 100% death.
+    genotype: "homozygous"
+    evidence:
+      - reference: PMID:27022155
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "all mice infected at the youngest age (3 weeks) succumbed to illness by day 7 PI. Older mice (11 weeks) showed signs of illness, viremia, and weight loss but recovered starting on day 8."
+        explanation: ZIKV causes lethal, age-dependent disease in the knockout.
+      - reference: PMID:36226984
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "ZIKV infection caused 100% death of the A129 mice with decreasing body weight, worsening health score, shrugging fur, and paralysis. The viral replication was detected in multiple organs."
+        explanation: Stock-citing paper reports 100% ZIKV mortality with multi-organ replication.
+
+  - name: "Pathogen-dependent, bidirectional susceptibility to infection"
+    phenotype_term:
+      preferred_term: "abnormal susceptibility to infection"
+      term:
+        id: MP:0001793
+        label: "abnormal susceptibility to infection"
+    description: >-
+      The strain is more susceptible to most viruses but, where type I IFN is pathogenic, loss of the
+      receptor is instead protective; susceptibility is therefore bidirectional and challenge-specific.
+    genotype: "homozygous"
+    evidence:
+      - reference: PMID:26867177
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Genetic ablation of the IFN-αβ receptor (IFNAR) or IMM depletion protects mice from lethal infection, without affecting viral load."
+        explanation: For SARS-CoV the knockout is protected, showing susceptibility is not uniformly increased.
+
+human_alignment:
+  - dismech_entry: Zika_Virus_Infectious_Disease
+    target: "ZIKV NS5-Mediated STAT2 Degradation"
+    relationship: PERTURBS
+    fidelity: MODERATE
+    description: >-
+      In humans ZIKV NS5 degrades STAT2 to suppress type I IFN signalling; this strain removes the same
+      pathway genetically, one step upstream, by deleting the receptor. The model therefore manipulates
+      the node rather than reproducing the viral mechanism: in A129 mice ZIKV NS5 mutants that cannot
+      degrade STAT2 replicate like wild-type, confirming the receptor loss short-circuits this axis (and
+      that the node itself requires human STAT2 knock-in mice to study).
+    model_mechanisms:
+      - "Cells become completely unresponsive to type I interferon"
+      - "Failure to induce the interferon-stimulated antiviral state"
+    evidence:
+      - reference: PMID:42900722
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Zika virus (ZIKV) and dengue virus evade this pathway through nonstructural protein 5
+          (NS5)-mediated ubiquitination and proteasomal degradation of STAT2, yet the contribution of
+          this immune-evasion strategy to viral fitness and pathogenesis remains incompletely defined.
+        explanation: Defines the human node in which ZIKV NS5 degrades STAT2 to suppress type I IFN signalling.
+      - reference: PMID:42900722
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In A129 mice (type I IFN receptor deficient), mutant and WT viruses replicated comparably, but in human STAT2 knock-in mice, ZIKV-NS5L162G exhibited markedly reduced viral loads and disease."
+        explanation: Receptor loss makes NS5-STAT2 antagonism irrelevant in this strain, i.e. the model perturbs rather than models the node.
+
+  - dismech_entry: Zika_Virus_Infectious_Disease
+    target: "Bloodstream Dissemination and Systemic Tropism"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      After peripheral challenge the strain develops viraemia and disseminates ZIKV to the immune
+      (spleen), neural (brain) and urogenital (testis, ovary) compartments that match the human systemic
+      tropism. This reproduces the dissemination step, but driven by the engineered whole-body IFN loss
+      rather than the brief viraemic phase of immunocompetent humans.
+    limitations: >-
+      Dissemination reflects the engineered type I IFN deficiency, not a natural short viraemic phase, and
+      is usually lethal rather than the self-limited systemic illness of immunocompetent adults.
+    model_mechanisms:
+      - "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+    evidence:
+      - reference: PMID:27022155
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In A129 mice, viremia peaked at ∼10(7) plaque-forming units/mL by day 2 postinfection (PI) and
+          reached high titers in the spleen by day 1. ZIKV was detected in the brain on day 3 PI and
+          caused signs of neurologic disease, including tremors, by day 6. Robust replication was also
+          noted in the testis.
+        explanation: Reproduces viraemia and dissemination to immune, neural and urogenital compartments.
+      - reference: PMID:27149521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "A129 mice developed severe symptoms with widespread viral RNA detection in the blood, brain, spleen, liver and ovaries."
+        explanation: Confirms widespread multi-organ ZIKV dissemination after a mosquito-bite-mimicking challenge.
+
+  - dismech_entry: Zika_Virus_Infectious_Disease
+    target: "Transplacental Seeding of the Fetal Compartment"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      In pregnant Ifnar1-/- dams ZIKV crosses to the fetal compartment: placental type I IFN controls
+      placental viral replication and transmission to the fetus (shown with this stock for viral
+      infection generally), and ZIKV vaccines are tested for fetal protection in A129 pregnancies. The
+      seeding is demonstrable but depends on maternal receptor loss.
+    limitations: >-
+      Fetal seeding requires maternal type I IFN receptor loss; the abstracts do not establish fetal
+      neural-progenitor cytopathy/microcephaly (Congenital Zika Syndrome) for this stock.
+    model_mechanisms:
+      - "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+    evidence:
+      - reference: PMID:28264970
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Placental IFN was also an important regulator of viral replication in placental tissue and significantly affected viral transmission to the fetus."
+        explanation: Stock-citing paper shows placental type I IFN governs viral transmission to the fetus.
+      - reference: PMID:33946611
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In challenge tests in IFN knock-out mice (A129), AcHERV-ZIKV showed complete protection in both challenge and pregnancy tests."
+        explanation: ZIKV reaches and threatens the fetus in A129 pregnancies, so vaccination can protect it.
+      - reference: PMID:35471083
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In Ifnar1-/- dams, which sustain robust ZIKV infection, maternal IFN-λ signaling caused fetal resorption and intrauterine growth restriction."
+        explanation: Confirms robust maternal ZIKV infection with fetal consequences in the knockout.
+
+modifiers:
+  - name: "Genetic background: C57BL/6J congenic stock vs 129-background A129 literature"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      This stock is C57BL/6J congenic (backcrossed to C57BL/6 for at least 5 generations), whereas the
+      canonical "A129" literature often used the 129-background parent strain; 129 and B6 differ in
+      plasmacytoid DC frequency and type I IFN production, so disease severity and immune readouts can
+      differ between the two lines.
+    affects:
+      - "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+    strains:
+      - MMRRC:032045-JAX
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The mice were backcrossed to C57BL/6 for at least 5 generations, as reported by the donating investigator."
+        explanation: Establishes that this stock is the C57BL/6J congenic line.
+      - reference: PMID:27149521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our report has studied the effect of ZIKV infection in type-I interferon receptor deficient (A129) mice and the parent strain (129Sv/Ev) after subcutaneous challenge in the lower leg to mimic a mosquito bite."
+        explanation: Shows the published "A129" line used here is on the 129Sv/Ev background, not C57BL/6J.
+      - reference: PMID:14662846
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The higher ability of 129Sv mice to produce IFN-alpha in vivo is related to a higher number of pDC, but also to a higher ability of pDC from 129Sv mice to produce IFN-alpha in vitro in response to viral stimulation."
+        explanation: Documents 129 vs B6 differences in type I IFN production that the background change can affect.
+
+  - name: "Age: younger mice are far more susceptible"
+    modifier_type: AGE
+    description: >-
+      ZIKV outcome is age-dependent: 3-week-old mice uniformly succumb while 11-week-old mice recover;
+      most stock-citing ZIKV studies use juvenile (3-4 week) animals.
+    affects:
+      - "Increased morbidity and mortality from viral infection"
+    evidence:
+      - reference: PMID:27022155
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "all mice infected at the youngest age (3 weeks) succumbed to illness by day 7 PI. Older mice (11 weeks) showed signs of illness, viremia, and weight loss but recovered starting on day 8."
+        explanation: Directly shows age-dependent ZIKV mortality.
+      - reference: PMID:36226984
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "we employed 3 to 4 week-old A129 mice for ZIKV infection."
+        explanation: Illustrates the juvenile age typically chosen for lethal ZIKV challenge.
+
+  - name: "Sex: outcome and reproductive-tract tropism differ by sex"
+    modifier_type: SEX
+    description: >-
+      Sex influences infection outcome in the knockout: male Ifnar1-/- mice replicate and shed more virus
+      and sustain more severe liver injury than females in HAV infection, and ZIKV shows robust
+      replication in the testis.
+    affects:
+      - "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+    evidence:
+      - reference: PMID:42837374
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Male mice replicated and shed more virus than female mice, and demonstrated both accelerated and more severe liver injury, as evidenced by increased serum alanine aminotransferase (ALT) activity, greater immune cell infiltration in the liver, and higher intrahepatic expression of chemokines and interferon-stimulated genes."
+        explanation: Documents a clear sex difference in viral burden and injury in Ifnar1-/- mice.
+      - reference: PMID:27022155
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Robust replication was also noted in the testis."
+        explanation: Male-specific reproductive-tract tropism of ZIKV in the knockout.
+
+  - name: "Challenge route and dose shape tropism and disease kinetics"
+    modifier_type: OTHER
+    description: >-
+      Infection route changes tissue tropism (intranasal hantavirus challenge localises to the lung,
+      intramuscular/intraperitoneal disseminate systemically) and ZIKV challenge dose changes disease
+      kinetics, with low doses producing more neurological signs.
+    affects:
+      - "Permissive high-titer viral replication, altered tropism and systemic dissemination"
+    evidence:
+      - reference: PMID:32667279
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In contrast, intranasal challenge of A129 mice demonstrated virus tropism to the lung, which was maintained to day 14 post-challenge."
+        explanation: Route of inoculation determines organ tropism in the knockout.
+      - reference: PMID:28672028
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Animals challenged with a low dose of 10 plaque-forming units (pfu) developed more neurological symptoms than those challenged with 5-log higher doses."
+        explanation: Challenge dose changes the ZIKV disease phenotype.
+
+  - name: "Zygosity: phenotype is recessive; heterozygote uncharacterised"
+    modifier_type: ZYGOSITY
+    description: >-
+      The strain is used and bred as homozygotes; the catalog does not characterise the heterozygote, and
+      in a lupus model receptor-gene dosage gave intermediate (heterozygous) effects, implying partial
+      loss in heterozygotes.
+    affects:
+      - "Cells become completely unresponsive to type I interferon"
+    strains:
+      - MMRRC:032045-JAX
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "When maintaining a live colony, these mice can be bred as homozygotes."
+        explanation: The strain is maintained as homozygotes for the recessive phenotype.
+      - reference: PMID:12642605
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These reductions were intermediate in the heterozygous-deleted mice."
+        explanation: Receptor gene dosage produces intermediate effects, so heterozygotes are not phenotypically null.
+
+  - name: "Whole-body knockout: cannot localise cell-intrinsic IFN effects"
+    modifier_type: OTHER
+    description: >-
+      Loss of the receptor is whole-body, so a phenotype is the sum across all cell types; conditional
+      (cell-type-specific) IFNAR strains - which this stock is not - are required to attribute effects to
+      a particular cell, as shown where myeloid- versus lymphocyte-specific IFNAR ablation give opposite
+      outcomes.
+    affects:
+      - "Loss of the type I IFN third signal for CD8 T cell expansion and memory"
+    evidence:
+      - reference: PMID:18424188
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "newly created conditional mice with B or T lymphocyte-specific IFNAR ablation showed normal EAE."
+        explanation: Cell-type-specific IFNAR deletion is needed to localise effects that a whole-body knockout cannot resolve.
+
+  - name: "Environment: microbiome and housing set baseline antiviral tone"
+    modifier_type: ENVIRONMENT
+    description: >-
+      Baseline antiviral priming depends on the commensal microbiota (which drive tonic type I IFN), so
+      housing and microbiome status modulate infection outcome; the catalog recommends SPF housing.
+    affects:
+      - "Failure to induce the interferon-stimulated antiviral state"
+    evidence:
+      - reference: PMID:35545033
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Antibiotic suppression of the gut microbiota reduced systemic tonic type I interferon (IFN-I) and antiviral priming."
+        explanation: Microbiome status sets the tonic type I IFN level that primes antiviral defence.
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "SPF conditions are recommended."
+        explanation: Catalog recommends defined (SPF) housing, consistent with microbiome sensitivity.
+
+applications:
+  - name: "Susceptible host for arbovirus and emerging-virus pathogenesis"
+    description: >-
+      Provides a small-animal model in which otherwise-resistant mice sustain productive, disseminating
+      infection with Zika, dengue and other arboviruses for pathogenesis studies.
+    evidence:
+      - reference: PMID:27149521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "A129 mice represent a suitable, and urgently required, small animal model for the testing of vaccines and antivirals."
+        explanation: Establishes the strain as a susceptible-host model for ZIKV.
+
+  - name: "Vaccine and antiviral efficacy testing"
+    description: >-
+      Lethal challenge in the knockout provides a survival/viral-load readout for vaccines and
+      antivirals against many viruses.
+    evidence:
+      - reference: PMID:30326204
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "ZIKV-infected A129 mice treated with intraperitoneally or orally administered AR-12 had significantly higher survival rate (50.0%-83.3% vs 0%, P < 0.05), less body weight loss, and lower blood and tissue ZIKV RNA loads than untreated control A129 mice."
+        explanation: Antiviral efficacy read out as survival and viral load in the knockout.
+      - reference: PMID:33224148
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We vaccinated A129 mice (IFNAR -/-) with vaccines based on chimpanzee adenoviral vectors encoding the structural proteins of either MAYV or CHIKV."
+        explanation: The strain is used as the challenge host for vaccine efficacy studies.
+
+  - name: "Dissecting type I interferon functions in immunity and cancer"
+    description: >-
+      Used to define the non-redundant roles of type I IFN in NK cells, dendritic cells, CD8 T cells,
+      bone homeostasis and tumour immunosurveillance.
+    evidence:
+      - reference: PMID:15951814
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "like IFN-gamma, endogenously produced IFN-alpha/beta was required for the prevention of the growth of primary carcinogen-induced and transplantable tumors."
+        explanation: The knockout reveals a required role for type I IFN in tumour immunosurveillance.
+      - reference: PMID:16129706
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the massive expansion of antigen-specific CD8 T cells that occurs in response to viral infection is critically dependent on the direct action of type I interferons (IFN-Is) on CD8 T cells."
+        explanation: The knockout defines the direct role of type I IFN on CD8 T cells.
+
+  - name: "In vivo platform for antiviral effector proteins"
+    description: >-
+      Because the knockout expresses no other IFN-induced proteins, it is an isolated background for
+      testing a single antiviral effector (e.g. transgenic human MxA).
+    evidence:
+      - reference: PMID:10400797
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We have generated MxA-transgenic mice that lack a functional IFN system by crossing
+          MxA-transgenic mice constitutively expressing MxA with genetically targeted (knockout) mice
+          lacking the beta subunit of the IFN-alpha/beta receptor (IFNAR-1(-/-) mice).
+        explanation: The IFNAR knockout provides an IFN-effector-null background to test one effector in isolation.
+
+limitations:
+  - name: "Models host permissiveness, not the human viral IFN-antagonism mechanism"
+    description: >-
+      The strain reproduces the consequence of suppressed type I IFN (no signalling) by deleting the
+      receptor, not the viral mechanism that causes it in humans; ZIKV NS5-STAT2 antagonism cannot be
+      studied here (A129 replicates NS5 mutants and wild-type equally) and many human viral IFN
+      antagonists do not work on mouse proteins, which is why receptor knockout is needed at all.
+    evidence:
+      - reference: PMID:42900722
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In A129 mice (type I IFN receptor deficient), mutant and WT viruses replicated comparably, but in human STAT2 knock-in mice, ZIKV-NS5L162G exhibited markedly reduced viral loads and disease."
+        explanation: The NS5-STAT2 evasion step is invisible in this strain and needs human STAT2 knock-in mice.
+      - reference: PMID:30814285
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "NSs cannot inhibit type I IFN signaling in murine cells due to an inability to bind to murine STAT2."
+        explanation: Human viral IFN antagonists often fail on mouse STAT2 (here SFTSV), so the receptor knockout substitutes for them.
+
+  - name: "Whole-body knockout cannot attribute effects to a cell type"
+    description: >-
+      All cells lack the receptor, so phenotypes cannot be localised to a specific cell; conditional
+      IFNAR strains (not this stock) are required, and these can reveal opposite cell-specific effects.
+    evidence:
+      - reference: PMID:18424188
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "absence of IFNAR on myeloid cells led to severe disease with an enhanced effector phase and increased lethality, indicating a distinct protective function of type I IFNs during autoimmune inflammation of the CNS."
+        explanation: Cell-specific IFNAR effects (here myeloid vs lymphocyte) are undetectable in a whole-body knockout.
+
+  - name: "\"A129\" in the literature is often the 129-background parent, not this congenic stock"
+    description: >-
+      Much published "A129" work used the 129 inbred background; this MMRRC stock is the C57BL/6J
+      congenic version, and because 129 and B6 differ in type I IFN responses, results may not transfer
+      directly.
+    evidence:
+      - reference: PMID:27149521
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our report has studied the effect of ZIKV infection in type-I interferon receptor deficient (A129) mice and the parent strain (129Sv/Ev) after subcutaneous challenge in the lower leg to mimic a mosquito bite."
+        explanation: Shows the canonical "A129" line used on the 129Sv/Ev background, distinct from this B6 congenic stock.
+
+  - name: "Direction of susceptibility is pathogen-dependent"
+    description: >-
+      The strain is not uniformly more susceptible: where type I IFN drives immunopathology, receptor
+      loss is protective, so the knockout can mislead if applied without knowing the pathogen's IFN
+      dependence.
+    evidence:
+      - reference: PMID:26867177
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Genetic ablation of the IFN-αβ receptor (IFNAR) or IMM depletion protects mice from lethal infection, without affecting viral load."
+        explanation: For some pathogens the knockout is protected, not sensitised.
+
+  - name: "Abstracts are silent on skin-level ZIKV replication, Guillain-Barre and the heterozygote"
+    description: >-
+      The pack does not address local dermal ZIKV entry/replication at the inoculation site (the
+      Cutaneous Inoculation node), the Post-ZIKV Guillain-Barre node, or the heterozygote phenotype, so
+      the card cannot speak to these; the catalog itself leaves the heterozygote uncharacterised.
+    evidence:
+      - reference: MMRRC:032045-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Heterozygous: Not characterized"
+        explanation: Catalog confirms the heterozygote is uncharacterised.
+
+catalog_suggestions:
+  - field: REFERENCES
+    suggestion: >-
+      Add the Zika susceptible-host characterisation papers (PMID:27149521, PMID:27022155, PMID:28672028)
+      and recent stock-citing studies (PMID:36226984, PMID:28264970, PMID:38029747, PMID:28846084). The
+      record's references end around 2013 and omit the ZIKV model literature that drives current demand.
+    rationale: >-
+      The listed references predate the Zika era entirely; the strain's main modern use (susceptible
+      host for ZIKV and other arboviruses) is unrepresented.
+    strains:
+      - MMRRC:032045-JAX
+    supported_by:
+      - PMID:27149521
+      - PMID:27022155
+      - PMID:28672028
+      - PMID:36226984
+      - PMID:28264970
+      - PMID:38029747
+      - PMID:28846084
+
+  - field: RESEARCH_APPLICATIONS
+    suggestion: >-
+      Expand "Human Diseases, Zika Virus" to: general type I IFN-deficient susceptible host for
+      arboviruses and haemorrhagic-fever viruses (dengue, chikungunya, Mayaro, Rift Valley fever,
+      Crimean-Congo haemorrhagic fever, severe fever with thrombocytopenia syndrome, hantavirus, West
+      Nile), used as a challenge host for vaccine and antiviral efficacy testing, and as a tool to dissect
+      type I IFN biology (NK cells, dendritic cells, CD8 T cells, bone, tumour immunity).
+    rationale: >-
+      The strain's documented use is far broader than Zika; capturing it helps researchers find the stock.
+    strains:
+      - MMRRC:032045-JAX
+    supported_by:
+      - PMID:38140260
+      - PMID:33224148
+      - PMID:30326204
+      - PMID:38815869
+      - PMID:8825279
+
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Note two caveats: (1) this is the C57BL/6J congenic line, whereas much published "A129" Zika work
+      used the 129-background parent strain, and type I IFN responses differ between backgrounds; (2) the
+      allele is a whole-body knockout, so cell-type-specific questions require conditional IFNAR strains,
+      not this stock.
+    rationale: >-
+      Current special considerations cover only breeding/SPF housing; the background/line ambiguity and
+      whole-body nature are central to correct interpretation.
+    strains:
+      - MMRRC:032045-JAX
+    supported_by:
+      - PMID:27149521
+      - PMID:14662846
+      - PMID:18424188
+
+  - field: SUGGESTED_CONTROLS
+    suggestion: >-
+      In addition to littermates of all relevant genotypes, specify background-matched wild-type controls
+      (C57BL/6J for this congenic stock; 129Sv/Ev for 129-line comparisons) and age- and sex-matched
+      animals, given strong age and sex effects on infection outcome.
+    rationale: >-
+      The present "littermates of all relevant genotypes" does not address the background, age and sex
+      dependencies documented for this strain.
+    strains:
+      - MMRRC:032045-JAX
+    supported_by:
+      - PMID:27149521
+      - PMID:27022155
+      - PMID:42837374
+
+  - field: DISEASE_ANNOTATION
+    suggestion: >-
+      Annotate the stock as a susceptible host for Zika virus infectious disease (MONDO:0018661) rather
+      than a disease model, reflecting that it models host permissiveness (loss of type I IFN) rather than
+      the human ZIKV mechanism.
+    rationale: >-
+      The record's application list implies a disease model; the literature supports a susceptible-host
+      annotation.
+    strains:
+      - MMRRC:032045-JAX
+    terms:
+      - preferred_term: "Zika virus infectious disease"
+        term:
+          id: MONDO:0018661
+          label: "Zika virus infectious disease"
+    supported_by:
+      - PMID:27149521
+      - PMID:27022155
+
+  - field: PHENOTYPE_TERMS
+    suggestion: >-
+      Add increased susceptibility to viral infection induced morbidity/mortality (MP:0009791) at the
+      strain level, which captures the lethal viral-challenge outcome that defines the strain's use.
+    rationale: >-
+      The strain's MP term list records altered susceptibility but not the morbidity/mortality term that
+      best reflects the lethal-challenge assays it is bought for.
+    strains:
+      - MMRRC:032045-JAX
+    terms:
+      - preferred_term: "increased susceptibility to viral infection induced morbidity/mortality"
+        term:
+          id: MP:0009791
+          label: "increased susceptibility to viral infection induced morbidity/mortality"
+    supported_by:
+      - PMID:27022155
+      - PMID:36226984
+
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-08"
+  corpus_harvested: "2026-12-08"
+  dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1

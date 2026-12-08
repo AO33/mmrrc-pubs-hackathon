@@ -1,0 +1,230 @@
+# For dismech kb/disorders/Cerebral_Amyloid_Angiopathy.yaml: an `animal_models` entry generated from
+# kb/models/tg_swdi.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: Tg-SwDI, B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn
+  species: Mouse
+  genotype: Tg(Thy1-APPSwDutIowa)BWevn
+  background: C57BL/6 (mixed B6J;B6NCrl;B6NRj substrains) (RRID:MMRRC_034843-JAX)
+  alleles:
+  - Tg(Thy1-APPSwDutIowa)BWevn (MGI:3721992)
+  genes:
+  - preferred_term: human APP (amyloid beta precursor protein)
+    term:
+      id: hgnc:620
+      label: APP
+  description: 'Tg-SwDI (MMRRC:034843-JAX; JAX:007027) expresses human amyloid-beta precursor protein
+    (770 isoform) carrying the Swedish (K670N/M671L), Dutch (E693Q/E22Q) and Iowa (D694N/D23N) mutations
+    in neurons under the mouse Thy1 promoter, at levels below endogenous mouse APP. Despite this low expression
+    the vasculotropic Dutch/Iowa Abeta is poorly exported from brain and accumulates early (from ~3 months)
+    and robustly in cerebral microvessels, producing fibrillar capillary cerebral amyloid angiopathy (CAA)
+    with perivascular reactive astrocytes/microglia, diffuse parenchymal plaque-like deposits, microhemorrhage,
+    microinfarcts and Barnes-maze deficits; it is sold and used as a model of CAA and Alzheimer''s disease.
+    The caveats a buyer most needs: deposition is capillary/microvascular-predominant (CAA type 1) rather
+    than the arteriolar-predominant pattern of human sporadic CAA; on its own the line lacks tau pathology
+    and overt neuron loss; cerebrovascular-reactivity findings conflict between laboratories; and the
+    stock segregates up to 32.4% of its genome across three C57BL/6 substrains, so the background is not
+    fully replicable.'
+  associated_phenotypes:
+  - Cerebral amyloid angiopathy
+  - Amyloid beta deposits in brain
+  - Impaired spatial learning and memory
+  - Impaired long-term object recognition memory
+  - Reactive astrocytosis
+  - Microgliosis
+  - Cerebral microhemorrhage
+  - Cerebral microinfarcts
+  - Decreased cerebrovascular vasodilatory responses
+  - Abnormal locomotor circadian rhythm
+  - Increased brain cytokine levels
+  modeled_mechanisms:
+  - target: Impaired perivascular amyloid-beta clearance
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: 'The model''s cerebrovascular accumulation is driven by deficient clearance: Dutch/Iowa
+      Abeta is poorly exported from brain to plasma, and brain capillaries show reduced P-gp and increased
+      RAGE, matching the node''s impaired-clearance mechanism.'
+    evidence:
+    - reference: PMID:16105708
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: while wild-type A beta is readily transported out of brain into plasma, Dutch/Iowa mutant
+        A beta is deficient in this clearance process, likely contributing to its robust accumulation
+        in the cerebral vasculature.
+      explanation: Deficient clearance drives cerebrovascular accumulation, as in the human node.
+    - reference: PMID:32450297
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Isolated capillaries from Tg-SwDI had decreased levels of P-gp, which transports Aβ from
+        brain to blood, and increased levels of RAGE, which transports Aβ from blood to brain.
+      explanation: Transporter changes consistent with impaired perivascular/transvascular clearance.
+  - target: Vascular amyloid-beta deposition
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Abundant Abeta deposits in cerebral vessel walls, and (matching the node) this occurs
+      without APP overexpression. However deposition is capillary/microvascular-predominant (CAA type
+      1) rather than the arteriolar-predominant pattern of human sporadic CAA.
+    limitations: Deposition is concentrated in capillaries/microvessels (CAA type 1), especially thalamic
+      microvessels, whereas human sporadic CAA is principally arteriolar and leptomeningeal; the model
+      therefore over-represents the capillary compartment.
+    evidence:
+    - reference: PMID:14985348
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: These results with Tg-SwDI mice demonstrate that overexpression of human AbetaPP is not
+        required for early-onset and robust accumulation of both vascular and parenchymal Abeta in mouse
+        brain.
+      explanation: Vascular deposition without overproduction, matching the node's point that overproduction
+        is not established.
+    - reference: PMID:20876489
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Cerebral amyloid angiopathy Type 1 is characterized by amyloid β protein deposition along
+        cerebral capillaries
+      explanation: The model's deposition is capillary CAA (type 1), the stated difference from arteriolar
+        human CAA.
+  - target: Cerebral vascular smooth muscle cell degeneration
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Smooth-muscle fragmentation and vascular cell loss occur, and amyloid induces vascular
+      smooth-muscle apoptosis, but in this capillary-predominant model these arteriolar changes are seen
+      mainly at advanced ages.
+    limitations: Smooth-muscle fragmentation is reported only at 18-24 months and the model is capillary-predominant,
+      so the arteriolar mural-cell loss central to the human node is under-represented and late.
+    evidence:
+    - reference: PMID:24781082
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: At this time, there was evidence of cerebrovascular amyloid deposition, smooth muscle fragmentation,
+        and pericyte loss.
+      explanation: Smooth-muscle fragmentation and pericyte loss at advanced age.
+    - reference: PMID:38132159
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: reducing caspase 3 activation and Aβ deposition in the arterial walls of TgSwDI animals,
+        a murine model of cerebral amyloid angiopathy (CAA).
+      explanation: Amyloid in arterial walls drives smooth-muscle apoptosis (caspase-3), reversible by
+        treatment.
+  - target: Impaired cerebrovascular reactivity
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: Reduced cerebral blood-flow responses to vasodilatory stimuli were reported from 3 months
+      and worsen with age in one body of work, but an independent stock-citing study found preserved perfusion
+      and reactivity, so the alignment is uncertain.
+    limitations: 'Findings conflict between laboratories: impaired reactivity (PMID:24781082) versus preserved
+      perfusion and reactivity (PMID:33577447), which questions how representative the model is of human
+      CAA cerebrovascular dysfunction.'
+    evidence:
+    - reference: PMID:24781082
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Tg-SwDI mice exhibit a profound age-dependent cerebrovascular dysfunction, involving multiple
+        regulatory mechanisms.
+      explanation: Reports age-dependent impaired cerebrovascular reactivity.
+    - reference: PMID:33577447
+      supports: REFUTE
+      evidence_source: MODEL_ORGANISM
+      snippet: Our findings contradict earlier results obtained in the same model and question to what
+        extent microvascular amyloidosis as seen in Tg-SwDI mice is representative of cerebrovascular
+        dysfunction observed in CAA patients.
+      explanation: Directly refutes impaired reactivity and its translational relevance.
+  - target: Blood-brain barrier leakage
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: The model shows blood-brain barrier dysfunction and increased permeability driven by
+      vascular Abeta, with loss of tight-junction occludin.
+    evidence:
+    - reference: PMID:32450297
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: the TJ protein occludin was decreased in Tg-SwDI mice relative to WT mice, which correlated
+        with an increase in BBB permeability in cultured brain endothelial cells.
+      explanation: Tight-junction loss and increased barrier permeability.
+    - reference: PMID:35813502
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Aβ has a critical role in triggering brain endothelial cell and BBB dysfunction in CAA
+        vasculopathy, causing an intense proinflammatory response, impairing oxidative metabolism, altering
+        the coagulation status of brain endothelial cells, and remodeling barrier properties.
+      explanation: Transcriptomic study of Tg-SwDI CAA vasculopathy shows Abeta-driven BBB dysfunction.
+  - target: Perivascular glial activation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: Reactive astrocytes and activated microglia consistently surround the fibrillar microvascular
+      amyloid, with induction of complement components.
+    evidence:
+    - reference: PMID:16049335
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Abundant neuroinflammatory reactive astrocytes and activated microglia strongly associated
+        with the cerebral microvascular fibrillar Abeta deposits.
+      explanation: Perivascular glial activation around vascular amyloid.
+    - reference: PMID:17331655
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: markedly elevated numbers of reactive astrocytes and activated microglia restricted to
+        the subiculum.
+      explanation: Early perivascular glial activation localized to amyloid-bearing regions.
+  - target: Cerebral vessel-wall remodeling
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: Vascular cell loss, apoptotic vascular cells and decreased vessel density occur, but
+      the classic arteriolar wall fragmentation/concentric splitting/fibrinoid necrosis of advanced human
+      CAA is not described in the abstracts.
+    limitations: Only vascular degeneration/cell loss and (late) smooth-muscle fragmentation are documented;
+      concentric splitting and fibrinoid-necrotic remodeling of arterioles are not reported for this model.
+    evidence:
+    - reference: PMID:16049335
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: decreased cerebral vascular densities, the presence of apoptotic cerebral vascular cells,
+        and cerebral vascular cell loss in Tg-SwDI mice.
+      explanation: Vascular degeneration/cell loss, a partial correlate of vessel-wall remodeling.
+  - target: Cortical microinfarction
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Microinfarct load is increased relative to wild-type and is further exacerbated by hypoperfusion,
+      matching the node's amyloid-associated small ischemic lesions.
+    evidence:
+    - reference: PMID:28667120
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Microinfarct load was significantly increased in the Tg-SwDI as compared with wild-type
+        mice and further exacerbated by hypoperfusion at 1 and 3 months.
+      explanation: Increased microinfarct burden, as in the human node.
+  - target: Cerebral vascular hemorrhage
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Blood extravasates from diseased vessels as microhemorrhage/cerebral microbleeds, increased
+      in aging females and under hypoperfusion, but the model shows microbleeds rather than the lobar
+      macrohemorrhage typical of human Abeta CAA.
+    limitations: Hemorrhage in the model is microhemorrhage/cerebral microbleeds associated with capillary
+      CAA, not the lobar or leptomeningeal macrohemorrhage characteristic of human amyloid-beta CAA.
+    evidence:
+    - reference: PMID:34589766
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: aging Tg-SwDI female mice had a significantly higher burden of CMBs on MRI as compared
+        to males.
+      explanation: Cerebral microbleeds, a microhemorrhagic correlate of the node.
+    - reference: PMID:28667120
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: the number of Tg-SwDI hypoperfused mice with haemorrhages was increased compared with hypoperfused
+        wild-type mice.
+      explanation: Hemorrhages increased in the model under hypoperfusion.
+  - target: Iatrogenic prion-like Abeta seeding
+    relationship: MEASURES
+    fidelity: MODERATE
+    description: The model's microvascular amyloid serves as a source of seeds that template wild-type
+      Abeta into a distinct anti-parallel fibril structure, providing a readout of templated (prion-like)
+      aggregation; this is spontaneous cross-seeding, not an iatrogenic exposure.
+    evidence:
+    - reference: PMID:27869115
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: isolated microvascular amyloid seeds from Tg-SwDI mice drive assembly of human wild-type
+        Aβ into distinct anti-parallel β-sheet fibrils.
+      explanation: Model-derived vascular seeds template wild-type Abeta, a readout of prion-like templated
+        aggregation.
+  notes: Exported from the strainmech card "tg_swdi" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC
+    as MMRRC:034843-JAX.

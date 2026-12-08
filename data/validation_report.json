@@ -42,6 +42,48 @@
     }
   },
   {
+    "card": "app_ps1",
+    "errors": [],
+    "counts": {
+      "mechanisms": 14,
+      "phenotypes": 14,
+      "causal_edges": 22,
+      "human_alignment_links": 12,
+      "modifiers": 6,
+      "catalog_suggestions": 7,
+      "evidence_items": 101,
+      "distinct_references": 45,
+      "ontology_terms": 38
+    },
+    "evidence_by_corpus_tier": {
+      "catalog": 1,
+      "mgi_curated": 21,
+      "name_title_abstract": 10,
+      "stock_cited": 11
+    }
+  },
+  {
+    "card": "ifnar1_ko",
+    "errors": [],
+    "counts": {
+      "mechanisms": 10,
+      "phenotypes": 8,
+      "causal_edges": 13,
+      "human_alignment_links": 3,
+      "modifiers": 7,
+      "catalog_suggestions": 6,
+      "evidence_items": 73,
+      "distinct_references": 33,
+      "ontology_terms": 21
+    },
+    "evidence_by_corpus_tier": {
+      "catalog": 8,
+      "mgi_curated": 15,
+      "name_title_abstract": 7,
+      "stock_cited": 2
+    }
+  },
+  {
     "card": "lrat_cre",
     "errors": [],
     "counts": {
@@ -80,6 +122,27 @@
       "mgi_curated": 8,
       "name_title_abstract": 1,
       "stock_cited": 20
+    }
+  },
+  {
+    "card": "tg_swdi",
+    "errors": [],
+    "counts": {
+      "mechanisms": 11,
+      "phenotypes": 11,
+      "causal_edges": 19,
+      "human_alignment_links": 10,
+      "modifiers": 8,
+      "catalog_suggestions": 7,
+      "evidence_items": 87,
+      "distinct_references": 35,
+      "ontology_terms": 40
+    },
+    "evidence_by_corpus_tier": {
+      "catalog": 1,
+      "mgi_curated": 16,
+      "name_title_abstract": 13,
+      "stock_cited": 4
     }
   }
 ]

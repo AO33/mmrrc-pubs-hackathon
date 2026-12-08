@@ -91,6 +91,9 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 |---|---:|---:|---:|---:|---:|---:|---|
 | [5XFAD](kb/models/5xfad.yaml) | 14 | 14 | 17 | 10 | 8 | 91 | passes |
 | [3xTg-AD](kb/models/3xtg_ad.yaml) | 14 | 13 | 11 | 7 | 8 | 79 | passes |
+| [APP/PS1 (APPswe/PS1dE9, line 85)](kb/models/app_ps1.yaml) | 14 | 14 | 12 | 6 | 7 | 101 | passes |
+| [Ifnar1 knockout (tm1Agt)](kb/models/ifnar1_ko.yaml) | 10 | 8 | 3 | 7 | 6 | 73 | passes |
+| [Tg-SwDI](kb/models/tg_swdi.yaml) | 11 | 11 | 10 | 8 | 7 | 87 | passes |
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
 <!-- findings:end -->

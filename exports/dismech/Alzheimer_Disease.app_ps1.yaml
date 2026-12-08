@@ -1,0 +1,246 @@
+# For dismech kb/disorders/Alzheimer_Disease.yaml: an `animal_models` entry generated from
+# kb/models/app_ps1.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: APP/PS1 (APPswe/PS1dE9, line 85), Tg(APPswe,PSEN1dE9)85Dbo
+  species: Mouse
+  genotype: Mo/HuAPP695swe transgene; PS1-dE9 transgene
+  background: B6J;C3H (mixed C57BL/6J and C3H/HeJ) (RRID:MMRRC_034829-JAX); C57BL/6J (congenic; backcrossed
+    to C57BL/6J for at least 8 generations) (RRID:MMRRC_034832-JAX)
+  alleles:
+  - Tg(APPswe,PSEN1dE9)85Dbo (MGI:3524957)
+  - Tg(APPswe,PSEN1dE9)85Dbo (MGI:3524957)
+  genes:
+  - preferred_term: chimeric mouse/human amyloid precursor protein (Mo/HuAPP695swe)
+    term:
+      id: MGI:88059
+      label: App
+  - preferred_term: mutant human presenilin 1, exon-9-deleted (PS1-dE9 / PSEN1dE9)
+  description: 'APP/PS1 (APPswe/PS1dE9, founder line 85) is a double transgenic that co-expresses a chimeric
+    mouse/human APP carrying the Swedish mutation (Mo/HuAPP695swe) and an exon-9-deleted mutant human
+    presenilin 1 (PS1-dE9), both under the mouse prion promoter and co-integrated at a single locus. It
+    is an amyloidosis model: mice develop progressive beta-amyloid plaques and cerebral amyloid angiopathy
+    from ~4 months, with plaque-associated gliosis, neuroinflammation, synapse loss, impaired LTP and
+    age-related spatial-memory deficits, but little or no neurofibrillary tangle pathology. MMRRC distributes
+    two stocks that share the transgene but differ in background and, critically, in excitability: the
+    congenic C57BL/6J stock (034832-JAX) is seizure-prone with substantial mortality, whereas the mixed
+    B6;C3H stock (034829-JAX) shows no seizure phenotype. Sex strongly modifies pathology (females generally
+    show earlier/greater amyloid), and the mixed-background stock''s genome is not replicable.'
+  associated_phenotypes:
+  - Beta-amyloid deposits in brain
+  - Cerebral amyloid angiopathy (vascular amyloid)
+  - Impaired spatial learning and memory
+  - Reduced hippocampal long-term potentiation
+  - Spontaneous seizures (congenic C57BL/6 background)
+  - Epileptiform EEG discharges (congenic C57BL/6 background)
+  - Premature death
+  - Astrocytosis
+  - Microgliosis
+  - Impaired object and social recognition memory
+  - Hyperactivity
+  - Impaired glucose tolerance
+  - Age-dependent neuron loss
+  - Retinal amyloid deposition with reduced electroretinogram response
+  modeled_mechanisms:
+  - target: Amyloid Plaque Formation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: 'The defining feature of the model: progressive Abeta plaque deposition from ~4 months,
+      driven by elevated Abeta42, closely reproducing the human amyloid plaque process.'
+    evidence:
+    - reference: PMID:17029828
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: The consistent and early onset of beta-amyloid accumulation in the APPswe/PS1dE9 model
+        confirms its utility for studies of biochemical and pathological mechanisms underlying beta-amyloid
+        deposition, as well as exploring new therapeutic treatments.
+      explanation: Establishes the model as a faithful amyloid-deposition model.
+  - target: Neurofibrillary Tangle Formation
+    relationship: FAILS_TO_RECAPITULATE
+    fidelity: LOW
+    description: As an APP/PS1 amyloidosis model it shows tau hyperphosphorylation but not frank neurofibrillary
+      tangles; robust tangle pathology requires crossing to a mutant-tau transgenic line.
+    limitations: No endogenous tau tangle pathology; tangles appear only when the APP/PS1 array is combined
+      with a human mutant-tau transgene. Users needing tangles must use a cross.
+    evidence:
+    - reference: PMID:25933409
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In general, mouse models relevant to EOAD recapitulate amyloidosis, show only limited amounts
+        of NFTs and neuronal cell dysfunction and low but significant levels of seizure susceptibility.
+      explanation: States that EOAD models of this class show only limited neurofibrillary tangles.
+    - reference: PMID:28500862
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: To further explore this effect, we combined mice carrying the APP/PS1 transgene array that
+        develop plaques with rTg4510 mice carrying the P301L mutant human tau transgene that develop extensive
+        tau pathology with age.
+      explanation: Tau/tangle pathology is supplied by a separate tau transgene, not by APP/PS1.
+  - target: Synaptic Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: The model reproduces early synapse loss and impaired transient LTP, but basal synaptic
+      transmission and sustained LTP can be preserved, and memory deficits are not always tied to measured
+      synaptic transmission.
+    limitations: 'Synaptic deficits are partial: one study found impaired transient (not sustained) LTP
+      and no change in basal transmission, with episodic-memory deficits dissociated from synaptic transmission.'
+    evidence:
+    - reference: PMID:27033548
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: C1q is necessary for the toxic effects of soluble β-amyloid (Aβ) oligomers on synapses
+        and hippocampal long-term potentiation.
+      explanation: Abeta-driven synapse and LTP impairment occurs in the model.
+    - reference: PMID:18790549
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: The accumulation of beta-amyloid and the episodic memory deficits, both of which increased
+        with age, were not accompanied by an alteration in synaptic transmission or sustained LTP in the
+        in vitro hippocampal slices.
+      explanation: Shows the synaptic phenotype is partial (sustained LTP/transmission preserved).
+  - target: Neuroinflammation
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: Plaque-associated microglial/astrocyte activation, age-progressive cytokine induction
+      and NLRP3 inflammasome activation closely reproduce AD neuroinflammation.
+    evidence:
+    - reference: PMID:23254930
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: NLRP3 inflammasome deficiency skewed microglial cells to an M2 phenotype and resulted in
+        the decreased deposition of amyloid-β in the APP/PS1 model of Alzheimer's disease.
+      explanation: Inflammasome-driven neuroinflammation contributes to pathology in the model.
+    - reference: PMID:19747158
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: These results demonstrate amyloid plaques and its associated inflammatory response developed
+        at early stage of life and progressively increased with age, both activated glia and neurons are
+        involved in chronic inflammation in AD.
+      explanation: Documents progressive neuroinflammation.
+  - target: Oxidative Stress
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Pre-plaque mice show oxidative damage (reduced SOD/GSH-px, increased MDA and protein
+      carbonyls) correlated with soluble Abeta and early memory impairment.
+    evidence:
+    - reference: PMID:22342520
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Collectively, this study provides direct evidence that increased oxidative damage and cholinergic
+        dysfunction may be early pathological responses to soluble Aβ and involved in early memory deficits
+        in the preplaque stage of AD.
+      explanation: Reports oxidative stress as an early response to soluble Abeta.
+  - target: Mitochondrial Quality-Control Failure
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Impaired mitophagy and downregulated mitochondrial biogenesis/respiration genes are present;
+      enhancing mitophagy lowers Abeta and rescues cognition.
+    evidence:
+    - reference: PMID:30742114
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Mitophagy diminishes insoluble Aβ1-42 and Aβ1-40 and prevents cognitive impairment in an
+        APP/PS1 mouse model through microglial phagocytosis of extracellular Aβ plaques and suppression
+        of neuroinflammation.
+      explanation: Impaired mitophagy is a modifiable pathogenic layer in APP/PS1.
+  - target: Autophagy-Lysosomal Dysfunction
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Dystrophic neurons accumulate autophagic vesicles and endosomal-lysosomal structures,
+      indicating a terminal failure of autophagic clearance.
+    evidence:
+    - reference: PMID:25158693
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: these transgenic mice displayed a large accumulation of autophagic vesicles within dystrophic
+        neurons in cortex and hippocampus, indicating a terminal failure in the autophagic process.
+      explanation: Terminal autophagic-lysosomal failure in the model.
+  - target: Complement-Mediated Microglial Synapse Elimination
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: Classical complement (C1q/C3/CR3) and microglia mediate early synapse loss before plaques;
+      C3 deletion rescues synapse and neuron loss, directly demonstrating the mechanism in this model.
+    evidence:
+    - reference: PMID:27033548
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Inhibition of C1q, C3, or the microglial complement receptor CR3 reduces the number of
+        phagocytic microglia, as well as the extent of early synapse loss.
+      explanation: Complement/microglia mediate synapse loss in the model.
+    - reference: PMID:28566429
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: C3 deficiency also protected APP/PS1 mice against age-dependent loss of synapses and neurons.
+      explanation: Genetic complement blockade rescues the phenotype in APP/PS1.
+  - target: Cortical and Entorhinal Neuronal Loss
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: Age-dependent neuron loss and hippocampal atrophy occur, but are modest and late and
+      do not reproduce the early, selective entorhinal layer-II loss of human AD.
+    limitations: Neuron loss is modest and late (aged mice) and not region-selective for entorhinal cortex;
+      the human pattern of early entorhinal/cortical loss is not reproduced.
+    evidence:
+    - reference: PMID:27439903
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte
+        atrophy were also observed in aged APP/PS1 mice.
+      explanation: Neuron loss occurs but only in aged animals.
+  - target: Vascular Dysfunction
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Endothelial dysfunction precedes amyloid pathology and cerebral blood-volume changes
+      occur; however, aortic stiffness at amyloid onset is female-specific, so the vascular phenotype
+      is partial and sex-dependent.
+    limitations: Vascular changes are partial and sex-dependent (aortic stiffness seen only in females
+      at amyloid onset); not all vascular features are reproduced.
+    evidence:
+    - reference: PMID:38862757
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We observed that endothelial dysfunction occurred prior to the onset of amyloid pathology
+        irrespective of sex. However, during the onset of amyloid pathology, only female APP/PS1 mice
+        had vascular stiffness in the aorta.
+      explanation: Endothelial dysfunction precedes amyloid; stiffness is female-specific.
+    - reference: PMID:19130883
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: These data underline the importance of vascular factors in the APP/PS1 mouse model of AD
+        pathology.
+      explanation: Vascular (cerebral blood volume) changes are part of the model's pathology.
+  - target: Interneuron Dysfunction and Network Hypersynchrony
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Abeta produces neuronal hyperexcitability, excitation-inhibition imbalance and network
+      hypersynchrony (seizures on the congenic background), with interneuron/granule-cell remodeling;
+      the specific PV-interneuron/Nav1.1 mechanism is not demonstrated in these abstracts.
+    limitations: Network hypersynchrony and E-I imbalance are reproduced (background-dependent), but the
+      specific parvalbumin-interneuron/Nav1.1 mechanism of the human node is not shown in the available
+      abstracts.
+    evidence:
+    - reference: PMID:33843674
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: The most prominent findings include abnormal synaptic function and synaptic reorganization
+        as well as changes in membrane threshold and spontaneous neuronal firing activities leading to
+        generalized excitation-inhibition imbalances in larger neuronal circuits and networks.
+      explanation: Documents E-I imbalance and network hyperexcitability.
+    - reference: PMID:19295151
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In a subset of APdE9 mice, seizure phenotype was associated with a loss of calbindin-D28k
+        immunoreactivity in dentate granular cells and ectopic expression of neuropeptide Y in mossy fibers.
+      explanation: Interneuron/granule-cell remodeling accompanies the hypersynchrony.
+  - target: Senescent Cell Accumulation
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: Plaque-associated oligodendrocyte progenitor cells adopt a senescence-like phenotype;
+      senolytic clearance reduces neuroinflammation, Abeta load and cognitive deficits.
+    evidence:
+    - reference: PMID:30936558
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Senolytic treatment of AD mice selectively removed senescent cells from the plaque environment,
+        reduced neuroinflammation, lessened Aβ load, and ameliorated cognitive deficits.
+      explanation: Senescent cells accumulate in the plaque environment and their removal is beneficial.
+  notes: Exported from the strainmech card "app_ps1" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC
+    as MMRRC:034829-JAX, MMRRC:034832-JAX.

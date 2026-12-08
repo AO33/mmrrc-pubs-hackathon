@@ -1,0 +1,1364 @@
+id: tg_swdi
+name: "Tg-SwDI, B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn"
+model_type: DISEASE_MODEL
+
+summary: >-
+  Tg-SwDI (MMRRC:034843-JAX; JAX:007027) expresses human amyloid-beta precursor protein (770 isoform)
+  carrying the Swedish (K670N/M671L), Dutch (E693Q/E22Q) and Iowa (D694N/D23N) mutations in neurons under
+  the mouse Thy1 promoter, at levels below endogenous mouse APP. Despite this low expression the
+  vasculotropic Dutch/Iowa Abeta is poorly exported from brain and accumulates early (from ~3 months) and
+  robustly in cerebral microvessels, producing fibrillar capillary cerebral amyloid angiopathy (CAA) with
+  perivascular reactive astrocytes/microglia, diffuse parenchymal plaque-like deposits, microhemorrhage,
+  microinfarcts and Barnes-maze deficits; it is sold and used as a model of CAA and Alzheimer's disease.
+  The caveats a buyer most needs: deposition is capillary/microvascular-predominant (CAA type 1) rather
+  than the arteriolar-predominant pattern of human sporadic CAA; on its own the line lacks tau pathology
+  and overt neuron loss; cerebrovascular-reactivity findings conflict between laboratories; and the stock
+  segregates up to 32.4% of its genome across three C57BL/6 substrains, so the background is not fully
+  replicable.
+
+strains:
+  - mmrrc_id: MMRRC:034843-JAX
+    rrid: RRID:MMRRC_034843-JAX
+    strain_designation: "B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax"
+    background: "C57BL/6 (mixed B6J;B6NCrl;B6NRj substrains)"
+    equivalent_stocks:
+      - "JAX:007027"
+    gqc_summary: >-
+      Congenic strain carrying a APPSwDutIowa transgene under the Thy1 promoter on mixed C57BL/6
+      background. This report assumes that the donor for the transgene was B6NCrl. C57BL/6J, C57BL/6NCrl,
+      and C57BL/6NRj were detected with diagnostic alleles. The genome of this strain is not fully
+      replicable because up to 32.4% of the genome is segregating for the three B6 substrains. This GQC
+      report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain
+      GQC Report
+    gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/34843/34843_GQC_Report.pdf?access=public"
+    notes: >-
+      Also listed as Tg-SwDI/B, APPSwDI, Jax Stock #007027, and C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax.
+      MGI allele on the catalog page: MGI:3721992. ~90 orders over three years. May be maintained as a
+      homozygous colony.
+
+genetic_components:
+  - name: "Tg(Thy1-APPSwDutIowa)BWevn"
+    component_type: TRANSGENE
+    allele:
+      id: MGI:3721992
+      label: "Tg(Thy1-APPSwDutIowa)BWevn"
+    genes:
+      - preferred_term: "human APP (amyloid beta precursor protein)"
+        term:
+          id: hgnc:620
+          label: "APP"
+    variants:
+      - "Swedish K670N/M671L"
+      - "Dutch E693Q (Abeta E22Q)"
+      - "Iowa D694N (Abeta D23N)"
+    regulatory_elements: "Mouse Thy1 (Thy1.2) promoter; neuronal, brain-restricted expression"
+    description: >-
+      Neuronal human AbetaPP 770 transgene carrying the Swedish, Dutch and Iowa mutations under the mouse
+      Thy1.2 promoter (founder line B). The Swedish mutation raises Abeta production while the vasculotropic
+      Dutch/Iowa mutations are charge-altering and drive cerebrovascular deposition. Transgene expression
+      is brain-restricted and below endogenous mouse AbetaPP levels, so the model does not depend on APP
+      overexpression.
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          A transgenic construct containing 2.1kb of the human amyloid beta-precursor protein, APP gene,
+          770 isoform, with the Swedish K670N/M671L, Dutch E693Q and Iowa D694N mutations, under the
+          control of the mouse thymus cell antigen 1, theta, Thy1 , promoter was injected into fertilized
+          C57BL/6 mouse eggs. Founder line B was subsequently established and homozygotes generated.
+        explanation: Catalog describes the transgene construct, the three mutations, the Thy1 promoter and founder line B.
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we describe the generation of several transgenic mouse lines (Tg-SwDI) expressing human neuronal
+          Abeta precursor protein (AbetaPP) harboring the Swedish K670N/M671L and vasculotropic Dutch/Iowa
+          E693Q/D694N mutations under the control of the mouse Thy1.2 promoter. Tg-SwDI mice expressed
+          transgenic human AbetaPP only in the brain, but at levels below those of endogenous mouse AbetaPP.
+        explanation: Primary report states the mutations, the Thy1.2 promoter, brain-only expression and sub-endogenous transgene levels.
+
+modeled_conditions:
+  - name: "Cerebral amyloid angiopathy (microvascular/capillary CAA)"
+    disease_term:
+      preferred_term: "cerebral amyloid angiopathy"
+      term:
+        id: MONDO:0005620
+        label: "cerebral amyloid angiopathy"
+    dismech_entry: Cerebral_Amyloid_Angiopathy
+    relationship: MODELS_ASPECT
+    description: >-
+      Used as a model of CAA: the vasculotropic Dutch/Iowa Abeta accumulates as abundant fibrillar
+      amyloid along cerebral microvessels with associated neuroinflammation, modelling the microvascular
+      (capillary) aspect of the disease.
+    evidence:
+      - reference: PMID:28123027
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we evaluated the therapeutic profile of CpG ODN in a triple transgenic mouse model, Tg-SwDI,
+          with abundant vascular amyloid, in association with low levels of parenchymal amyloid deposits.
+        explanation: Describes Tg-SwDI as a CAA model with abundant vascular amyloid and little parenchymal amyloid.
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Together, these studies identify the Tg-SwDI mouse as a unique model to investigate selective
+          accumulation of cerebral microvascular amyloid and the associated neuroinflammation.
+        explanation: Establishes the model's purpose for microvascular CAA and associated neuroinflammation.
+  - name: "Alzheimer's disease (amyloid and vascular aspects)"
+    disease_term:
+      preferred_term: "Alzheimer disease"
+      term:
+        id: MONDO:0004975
+        label: "Alzheimer disease"
+    dismech_entry: Alzheimer_Disease
+    relationship: MODELS_ASPECT
+    description: >-
+      Also used widely as an AD model for amyloid pathology, neuroinflammation and cognitive decline, and
+      for preclinical testing of anti-amyloid and Abeta-clearance therapeutics, though it reproduces amyloid
+      and vascular aspects rather than the full AD spectrum.
+    evidence:
+      - reference: PMID:25941345
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we chemically induced chronic hypertension in the TgSwDI mouse model of AD in early adulthood.
+        explanation: The line is used as a mouse model of Alzheimer's disease.
+      - reference: PMID:38254938
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "TgSwDI is a well-studied transgenic mouse model of AD"
+        explanation: Characterisation study frames Tg-SwDI as an established AD model.
+
+mechanisms:
+  - name: "Neuronal expression of human SwDI-mutant APP under the Thy1 promoter"
+    description: >-
+      The Thy1.2 transgene drives neuronal, brain-restricted expression of human AbetaPP (Swedish, Dutch,
+      Iowa), highest in cortex, hippocampus and brain stem and lower in cerebellum, at levels below
+      endogenous mouse AbetaPP.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "neuron"
+        term:
+          id: CL:0000540
+          label: "neuron"
+    locations:
+      - preferred_term: "cerebral cortex"
+        term:
+          id: UBERON:0000956
+          label: "cerebral cortex"
+      - preferred_term: "hippocampal formation"
+        term:
+          id: UBERON:0002421
+          label: "hippocampal formation"
+    downstream:
+      - target: "Generation and deficient brain clearance of vasculotropic Dutch/Iowa mutant Abeta"
+        description: Neuronal AbetaPP processing yields the Dutch/Iowa mutant Abeta peptide.
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Mice hemizygous for the transgenic insert exhibit expression of human amyloid beta precursor
+          protein in the cortex, hippocampus and brain stem with lower expression detected in the
+          cerebellum.
+        explanation: Catalog gives the regional expression pattern of the transgene.
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice expressed transgenic human AbetaPP only in the brain, but at levels below those of endogenous mouse AbetaPP."
+        explanation: Expression is brain-restricted and below endogenous levels.
+
+  - name: "Generation and deficient brain clearance of vasculotropic Dutch/Iowa mutant Abeta"
+    description: >-
+      The charge-altering Dutch/Iowa mutations enhance fibrillogenicity and, critically, the mutant Abeta
+      is poorly exported from brain to plasma; it is retained in brain far more than wild-type Abeta,
+      driving accumulation rather than overproduction.
+    biological_scale: MOLECULAR
+    biological_processes:
+      - preferred_term: "amyloid-beta clearance"
+        term:
+          id: GO:0097242
+          label: "amyloid-beta clearance"
+    downstream:
+      - target: "Early-onset accumulation of insoluble Abeta40/42 concentrated in cerebral microvessels"
+        description: Deficient export across the capillary blood-brain barrier contributes to robust cerebrovascular accumulation.
+        evidence:
+          - reference: PMID:16105708
+            supports: SUPPORT
+            evidence_source: MODEL_ORGANISM
+            snippet: >-
+              while wild-type A beta is readily transported out of brain into plasma, Dutch/Iowa mutant A
+              beta is deficient in this clearance process, likely contributing to its robust accumulation
+              in the cerebral vasculature.
+            explanation: Directly links deficient clearance to cerebrovascular accumulation.
+    evidence:
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In vivo transport studies demonstrated that Dutch/Iowa mutant Abeta was more readily retained in the brain compared with wild-type Abeta."
+        explanation: Mutant Abeta is retained in brain more than wild-type.
+      - reference: PMID:16105708
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Tg-SwDI mice strongly accumulated Dutch/Iowa mutant A beta in brain, particularly in the
+          cerebral microvasculature, whereas Tg-Sw mice exhibited no accumulations of wild-type A beta.
+        explanation: A near-identical line lacking the Dutch/Iowa mutations does not accumulate Abeta, isolating the mutations' effect.
+
+  - name: "Early-onset accumulation of insoluble Abeta40/42 concentrated in cerebral microvessels"
+    description: >-
+      From ~3 months insoluble Abeta40/42 accumulates progressively, 12-14 fold higher in brain
+      microvessels than in whole forebrain, with high association to isolated cerebral microvessels.
+    biological_scale: TISSUE
+    onset: "3 months"
+    locations:
+      - preferred_term: "vasculature of brain"
+        term:
+          id: UBERON:0008998
+          label: "vasculature of brain"
+    downstream:
+      - target: "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+        description: Microvessel-associated Abeta matures into fibrillar vascular amyloid.
+      - target: "Diffuse parenchymal plaque-like Abeta deposits"
+        description: Abeta also deposits as diffuse parenchymal plaque-like material.
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          At age three months hemizygotes show a progressive accumulation of insoluble amyloid beta 40 and
+          42 peptides in brain tissue. The levels of accumulation of amyloid beta peptides is 12 to 14 fold
+          higher in brain microvessels than in whole forebrain tissue homogenates.
+        explanation: Catalog gives onset age and the microvessel-to-parenchyma accumulation ratio.
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice developed early-onset and robust accumulation of Abeta in the brain with high association with isolated cerebral microvessels."
+        explanation: Primary report confirms early-onset microvessel-associated accumulation.
+
+  - name: "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+    description: >-
+      Fibrillar microvascular amyloid begins ~6 months, is thioflavin-S- and ApoE-positive, and is
+      concentrated in thalamic microvessels, subiculum and hippocampus; this is capillary CAA (CAA type 1).
+    biological_scale: TISSUE
+    onset: "6 months"
+    locations:
+      - preferred_term: "capillary"
+        term:
+          id: UBERON:0001982
+          label: "capillary"
+      - preferred_term: "dorsal plus ventral thalamus"
+        term:
+          id: UBERON:0001897
+          label: "dorsal plus ventral thalamus"
+    downstream:
+      - target: "Perivascular neuroinflammation: reactive astrocytes, activated microglia and complement"
+        description: Fibrillar microvascular Abeta drives associated neuroinflammation.
+        evidence:
+          - reference: PMID:16000616
+            supports: SUPPORT
+            evidence_source: MODEL_ORGANISM
+            snippet: >-
+              Using Tg-SwDI mice bred onto an apolipoprotein E gene knock-out background, we found a strong
+              reduction of fibrillar cerebral microvascular Abeta deposition, which was accompanied by a
+              sharp decrease in microvascular-associated neuroinflammatory cells and interleukin-1beta
+              levels.
+            explanation: Removing fibrillar microvascular Abeta removes the neuroinflammation, showing the dependency.
+      - target: "Cerebral vascular degeneration with smooth-muscle fragmentation and pericyte loss"
+        description: Progressive microvascular amyloid is accompanied by vascular cell degeneration and loss.
+      - target: "Cognitive and behavioral impairment"
+        description: Early subicular/microvascular amyloid correlates with learning and memory deficits.
+        evidence:
+          - reference: PMID:17331655
+            supports: SUPPORT
+            evidence_source: MODEL_ORGANISM
+            snippet: >-
+              These findings indicate that early-onset accumulation of subicular microvascular amyloid and
+              accompanying neuroinflammation correlates with impaired performance in the learning and memory
+              task in Tg-SwDI mice.
+            explanation: Links microvascular amyloid to the behavioral deficit.
+      - target: "Cerebral amyloid angiopathy"
+        description: The observable CAA phenotype.
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Fibrillar microvascular accumulations of amyloid beta peptides begin at approximately six months of age."
+        explanation: Catalog gives onset of fibrillar microvascular amyloid.
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The vascular Abeta accumulations were fibrillar, exhibiting strong thioflavin S staining, and occasionally presented signs of microhemorrhage."
+        explanation: Vascular deposits are fibrillar and thioflavin-S positive.
+      - reference: PMID:20876489
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice recapitulate capillary amyloid deposition and associated neuroinflammation"
+        explanation: Identifies the deposition as capillary CAA.
+
+  - name: "Diffuse parenchymal plaque-like Abeta deposits"
+    description: >-
+      Largely diffuse, nonfibrillar plaque-like Abeta deposits appear from ~3 months in subiculum,
+      hippocampus and cortex, spreading after 6 months to olfactory bulb and thalamus and throughout
+      forebrain by 12 months; these are distinct from the compact fibrillar thalamic microvascular deposits.
+    biological_scale: TISSUE
+    onset: "3 months"
+    locations:
+      - preferred_term: "subiculum"
+        term:
+          id: UBERON:0002191
+          label: "subiculum"
+      - preferred_term: "olfactory bulb"
+        term:
+          id: UBERON:0002264
+          label: "olfactory bulb"
+    downstream:
+      - target: "Amyloid beta deposits in brain"
+        description: Observable parenchymal amyloid deposition.
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Diffuse plaque-like deposits of amyloid beta that are similar to the plaques observed in human
+          patients with the Dutch and Iowa familial disorders are initially detected at approximately 3
+          months of age in the subiculum, hippocampus and cortex. After six months of age the diffuse
+          plaque-like deposits increase in number and spread to the olfactory bulb and thalamic region.
+          Amyloid beta deposits are detected throughout the forebrain by 12 months of age.
+        explanation: Catalog gives the spatiotemporal spread of diffuse parenchymal deposits.
+      - reference: PMID:18599612
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          the brain parenchyma accumulates numerous, diffuse, nonfibrillar plaques, whereas the thalamic
+          microvessels harbor overwhelming amounts of compact, fibrillar, thioflavine-S- and apolipoprotein
+          E-positive amyloid deposits.
+        explanation: Contrasts diffuse nonfibrillar parenchymal plaques with compact fibrillar thalamic microvascular amyloid.
+
+  - name: "Perivascular neuroinflammation: reactive astrocytes, activated microglia and complement"
+    description: >-
+      Abundant reactive astrocytes and activated microglia associate with the fibrillar microvascular
+      amyloid, with elevated IL-1beta and IL-6 and induction of complement C1q, C3 and C4 in amyloid-rich
+      regions (thalamus, hippocampus, subiculum).
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "astrocyte"
+        term:
+          id: CL:0000127
+          label: "astrocyte"
+      - preferred_term: "microglial cell"
+        term:
+          id: CL:0000129
+          label: "microglial cell"
+    biological_processes:
+      - preferred_term: "inflammatory response"
+        term:
+          id: GO:0006954
+          label: "inflammatory response"
+    downstream:
+      - target: "Reactive astrocytosis"
+        description: Observable astrocyte reactivity.
+      - target: "Microgliosis"
+        description: Observable microglial activation.
+      - target: "Increased brain cytokine levels"
+        description: Elevated IL-1beta and IL-6.
+    evidence:
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Abundant neuroinflammatory reactive astrocytes and activated microglia strongly associated with
+          the cerebral microvascular fibrillar Abeta deposits. In addition, Tg-SwDI mouse brain exhibited
+          elevated levels of the inflammatory cytokines interleukin-1beta and -6.
+        explanation: Reactive astrocytes/microglia and elevated cytokines associate with microvascular amyloid.
+      - reference: PMID:17877807
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          three native complement components in classical and alternative complement pathways, C1q, C3,
+          and C4, are elevated in Tg-SwDI mice in regions rich in fibrillar microvascular A beta.
+        explanation: Complement components are induced in amyloid-rich regions.
+
+  - name: "Cerebral vascular degeneration with smooth-muscle fragmentation and pericyte loss"
+    description: >-
+      Progressive microvascular amyloid is accompanied by decreased cerebral vascular density, apoptotic
+      vascular cells and vascular cell loss, with smooth-muscle fragmentation and pericyte loss evident at
+      advanced ages (18-24 months).
+    biological_scale: CELLULAR
+    onset: "18-24 months (smooth-muscle fragmentation, pericyte loss)"
+    cell_types:
+      - preferred_term: "vascular associated smooth muscle cell"
+        term:
+          id: CL:0000359
+          label: "vascular associated smooth muscle cell"
+      - preferred_term: "pericyte"
+        term:
+          id: CL:0000669
+          label: "pericyte"
+    downstream:
+      - target: "Impaired cerebrovascular reactivity / neurovascular dysfunction (conflicting reports)"
+        description: Structural vascular injury contributes to impaired vascular responses at advanced ages.
+      - target: "Cerebral microhemorrhage and microinfarction"
+        description: Vascular wall injury predisposes to microhemorrhage and microinfarcts.
+    evidence:
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          robust and progressive accumulation of cerebral microvascular fibrillar Abeta accompanied by
+          decreased cerebral vascular densities, the presence of apoptotic cerebral vascular cells, and
+          cerebral vascular cell loss in Tg-SwDI mice.
+        explanation: Documents vascular degeneration and cell loss accompanying microvascular amyloid.
+      - reference: PMID:24781082
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "At this time, there was evidence of cerebrovascular amyloid deposition, smooth muscle fragmentation, and pericyte loss."
+        explanation: Smooth-muscle fragmentation and pericyte loss appear at 18-24 months.
+
+  - name: "Blood-brain barrier dysfunction and impaired Abeta efflux (decreased P-gp, increased RAGE)"
+    description: >-
+      Isolated Tg-SwDI brain capillaries show decreased P-glycoprotein (brain-to-blood Abeta efflux) and
+      increased RAGE (blood-to-brain transport), with decreased tight-junction occludin and increased
+      barrier permeability, reinforcing Abeta retention.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "brain microvascular endothelial cell"
+        term:
+          id: CL:2000044
+          label: "brain microvascular endothelial cell"
+    evidence:
+      - reference: PMID:32450297
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Isolated capillaries from Tg-SwDI had decreased levels of P-gp, which transports Aβ from brain to
+          blood, and increased levels of RAGE, which transports Aβ from blood to brain.
+        explanation: Documents impaired efflux (P-gp down) and increased influx (RAGE up).
+      - reference: PMID:32450297
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the TJ protein occludin was decreased in Tg-SwDI mice relative to WT mice, which correlated with an increase in BBB permeability in cultured brain endothelial cells."
+        explanation: Tight-junction loss and increased barrier permeability.
+
+  - name: "Impaired cerebrovascular reactivity / neurovascular dysfunction (conflicting reports)"
+    description: >-
+      Cerebral blood-flow responses to whisker stimulation, endothelium-dependent vasodilators and
+      hypercapnia were reported reduced from 3 months and markedly reduced by 18-24 months (oxidative
+      stress early, structural change late) in one line of work; a later study using the stock reported
+      preserved baseline perfusion and reactivity, directly contradicting the earlier findings.
+    biological_scale: TISSUE
+    downstream:
+      - target: "Decreased cerebrovascular vasodilatory responses"
+        description: Reduced vasodilatory and functional-hyperemia responses (where reported).
+    evidence:
+      - reference: PMID:24781082
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Tg-SwDI mice exhibited reductions in cerebral blood flow responses to whisker stimulation,
+          endothelium-dependent vasodilators, or hypercapnia at 3 months when compared with wild-type mice
+        explanation: Reports impaired cerebrovascular reactivity from 3 months.
+      - reference: PMID:33577447
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as
+          age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia
+          (isoflurane or urethane and α-chloralose).
+        explanation: A stock-citing study found preserved perfusion and reactivity, contradicting impaired reactivity.
+
+  - name: "Cerebral microhemorrhage and microinfarction"
+    description: >-
+      Vascular amyloid is associated with occasional microhemorrhage (cerebral microbleeds, more in aging
+      females) and an increased microinfarct load relative to wild-type, exacerbated by hypoperfusion.
+    biological_scale: TISSUE
+    downstream:
+      - target: "Cerebral microhemorrhage"
+        description: Observable microhemorrhage/microbleeds.
+      - target: "Cerebral microinfarcts"
+        description: Observable cortical microinfarcts.
+    evidence:
+      - reference: PMID:28667120
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Microinfarct load was significantly increased in the Tg-SwDI as compared with wild-type mice and further exacerbated by hypoperfusion at 1 and 3 months."
+        explanation: Microinfarcts are increased in Tg-SwDI vs wild-type.
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "occasionally presented signs of microhemorrhage"
+        explanation: Vascular amyloid occasionally produces microhemorrhage.
+
+  - name: "Cognitive and behavioral impairment"
+    description: >-
+      Hemizygous and homozygous Tg-SwDI mice show Barnes-maze learning and memory deficits (reported at 3,
+      9 and 12 months) and long-term spatial/recognition memory deficits; microvascular amyloid precedes
+      and drives these deficits.
+    biological_scale: ORGANISM
+    downstream:
+      - target: "Impaired spatial learning and memory"
+        description: Barnes-maze and spatial-memory deficits.
+      - target: "Impaired long-term object recognition memory"
+        description: Recognition-memory deficits.
+    evidence:
+      - reference: PMID:17331655
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice were impaired in the performance of the Barnes maze learning and memory task at 3, 9, and 12 months of age."
+        explanation: Barnes-maze deficits across ages.
+      - reference: PMID:24037035
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "At 3 months of age, Tg-SwDI mice with onset of cerebral microvascular amyloid were behaviorally impaired"
+        explanation: Microvascular amyloid onset coincides with early behavioral impairment.
+
+phenotypes:
+  - name: "Cerebral amyloid angiopathy"
+    phenotype_term:
+      preferred_term: "cerebral amyloid angiopathy"
+      term:
+        id: MP:0004254
+        label: "cerebral amyloid angiopathy"
+    description: Abundant fibrillar amyloid in cerebral microvessels, developing from ~6 months.
+    onset: "6 months"
+    genotype: "hemizygous or homozygous for Tg(Thy1-APPSwDutIowa)BWevn"
+    evidence:
+      - reference: PMID:21239853
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These mice develop abundant CAA beginning at the age of 6 months."
+        explanation: States abundant CAA from 6 months.
+      - reference: PMID:17376966
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Transgenic mice expressing the vasculotropic Dutch/Iowa (E693Q/D694N) mutant human Abeta precursor protein in brain (Tg-SwDI) accumulate abundant cerebral microvascular fibrillar amyloid deposits and exhibit robust neuroinflammation."
+        explanation: Confirms abundant microvascular fibrillar amyloid.
+
+  - name: "Amyloid beta deposits in brain"
+    phenotype_term:
+      preferred_term: "amyloid beta deposits"
+      term:
+        id: MP:0003329
+        label: "amyloid beta deposits"
+    description: Progressive parenchymal amyloid-beta plaque deposition in hippocampus and cortex over time.
+    onset: "3 months"
+    genotype: "Tg(Thy1-APPSwDutIowa)BWevn vs wild-type"
+    evidence:
+      - reference: PMID:38254938
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Immunohistochemistry showed an exponential increase in β-amyloid plaque in the hippocampus and cortex of TgSwDI mice over time, whereas there was no significant accumulation of plaque in WT mice at any age."
+        explanation: Quantifies progressive parenchymal amyloid deposition against wild-type.
+
+  - name: "Impaired spatial learning and memory"
+    phenotype_term:
+      preferred_term: "impaired spatial learning"
+      term:
+        id: MP:0012307
+        label: "impaired spatial learning"
+    description: Barnes-maze deficits across ages and long-term spatial memory deficits from ~8 months.
+    genotype: "homozygous Tg(Thy1-APPSwDutIowa)BWevn"
+    evidence:
+      - reference: PMID:38254938
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The behavioral results show that TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages, but no deficits in their working memory."
+        explanation: Documents long-term spatial memory deficits (and no working-memory deficit).
+      - reference: PMID:17331655
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice were impaired in the performance of the Barnes maze learning and memory task at 3, 9, and 12 months of age."
+        explanation: Barnes-maze learning/memory deficits.
+
+  - name: "Impaired long-term object recognition memory"
+    phenotype_term:
+      preferred_term: "impaired long-term object recognition memory"
+      term:
+        id: MP:0014367
+        label: "impaired long-term object recognition memory"
+    description: Long-term recognition-memory deficits present at all ages tested, without working-memory deficits.
+    evidence:
+      - reference: PMID:38254938
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "in long-term recognition memory at all ages, but no deficits in their working memory."
+        explanation: Recognition-memory deficits at all ages; working memory spared.
+
+  - name: "Reactive astrocytosis"
+    phenotype_term:
+      preferred_term: "astrocytosis"
+      term:
+        id: MP:0003354
+        label: "astrocytosis"
+    description: Reactive astrocytes associated with fibrillar microvascular amyloid, prominent in the subiculum early.
+    onset: "3 months (subiculum)"
+    evidence:
+      - reference: PMID:17331655
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the evaluation of the Abeta pathology in the 3 months old transgenic animals revealed specific accumulation of microvascular amyloid and markedly elevated numbers of reactive astrocytes and activated microglia restricted to the subiculum."
+        explanation: Reactive astrocytes (and microglia) restricted to subiculum at 3 months.
+
+  - name: "Microgliosis"
+    phenotype_term:
+      preferred_term: "microgliosis"
+      term:
+        id: MP:0008918
+        label: "microgliosis"
+    description: Activated microglia associated with fibrillar microvascular amyloid.
+    evidence:
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Abundant neuroinflammatory reactive astrocytes and activated microglia strongly associated with the cerebral microvascular fibrillar Abeta deposits."
+        explanation: Activated microglia associated with microvascular amyloid.
+
+  - name: "Cerebral microhemorrhage"
+    phenotype_term:
+      preferred_term: "intracerebral hemorrhage"
+      term:
+        id: MP:0001916
+        label: "intracerebral hemorrhage"
+    description: Cerebral microbleeds/microhemorrhage, greater in aging females.
+    genotype: "aging Tg(Thy1-APPSwDutIowa)BWevn, female > male"
+    evidence:
+      - reference: PMID:34589766
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "aging Tg-SwDI female mice had a significantly higher burden of CMBs on MRI as compared to males."
+        explanation: Cerebral microbleeds detected by MRI, higher in females.
+
+  - name: "Cerebral microinfarcts"
+    phenotype_term:
+      preferred_term: "cerebral microinfarct"
+      term:
+        id: MP:0021004
+        label: "cerebral microinfarct"
+    description: Increased microinfarct load relative to wild-type.
+    evidence:
+      - reference: PMID:28667120
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Microinfarct load was significantly increased in the Tg-SwDI as compared with wild-type mice and further exacerbated by hypoperfusion at 1 and 3 months."
+        explanation: Microinfarcts increased versus wild-type.
+
+  - name: "Decreased cerebrovascular vasodilatory responses"
+    phenotype_term:
+      preferred_term: "decreased vasodilation"
+      term:
+        id: MP:0005591
+        label: "decreased vasodilation"
+    description: >-
+      Reduced cerebral blood-flow responses to endothelium-dependent vasodilators, whisker stimulation and
+      hypercapnia were reported; a stock-citing study instead found preserved reactivity (disagreement).
+    evidence:
+      - reference: PMID:24781082
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice exhibited reductions in cerebral blood flow responses to whisker stimulation, endothelium-dependent vasodilators, or hypercapnia at 3 months when compared with wild-type mice"
+        explanation: Reduced vasodilatory/functional-hyperemia responses reported.
+      - reference: PMID:33577447
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia (isoflurane or urethane and α-chloralose)."
+        explanation: A later stock-citing study found preserved reactivity.
+
+  - name: "Abnormal locomotor circadian rhythm"
+    phenotype_term:
+      preferred_term: "abnormal locomotor circadian rhythm"
+      term:
+        id: MP:0020477
+        label: "abnormal locomotor circadian rhythm"
+    description: Shortened free-running period of wheel-running behavior at 3, 6 and 10 months (male mice).
+    genotype: "male Tg(Thy1-APPSwDutIowa)BWevn"
+    evidence:
+      - reference: PMID:29540298
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The free-running period of wheel-running behavior was significantly shorter in Tg-SwDI mice compared to wild-type (WT) controls at all ages examined (3, 6, and 10 months)."
+        explanation: Shortened circadian free-running period across ages.
+
+  - name: "Increased brain cytokine levels"
+    phenotype_term:
+      preferred_term: "increased cytokine level"
+      term:
+        id: MP:0014433
+        label: "increased cytokine level"
+    description: Elevated brain IL-1beta and IL-6 associated with microvascular amyloid.
+    evidence:
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mouse brain exhibited elevated levels of the inflammatory cytokines interleukin-1beta and -6."
+        explanation: Elevated inflammatory cytokines in brain.
+
+human_alignment:
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Impaired perivascular amyloid-beta clearance"
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      The model's cerebrovascular accumulation is driven by deficient clearance: Dutch/Iowa Abeta is poorly
+      exported from brain to plasma, and brain capillaries show reduced P-gp and increased RAGE, matching
+      the node's impaired-clearance mechanism.
+    model_mechanisms:
+      - "Generation and deficient brain clearance of vasculotropic Dutch/Iowa mutant Abeta"
+      - "Blood-brain barrier dysfunction and impaired Abeta efflux (decreased P-gp, increased RAGE)"
+    evidence:
+      - reference: PMID:16105708
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          while wild-type A beta is readily transported out of brain into plasma, Dutch/Iowa mutant A beta
+          is deficient in this clearance process, likely contributing to its robust accumulation in the
+          cerebral vasculature.
+        explanation: Deficient clearance drives cerebrovascular accumulation, as in the human node.
+      - reference: PMID:32450297
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Isolated capillaries from Tg-SwDI had decreased levels of P-gp, which transports Aβ from brain to blood, and increased levels of RAGE, which transports Aβ from blood to brain."
+        explanation: Transporter changes consistent with impaired perivascular/transvascular clearance.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Vascular amyloid-beta deposition"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Abundant Abeta deposits in cerebral vessel walls, and (matching the node) this occurs without APP
+      overexpression. However deposition is capillary/microvascular-predominant (CAA type 1) rather than
+      the arteriolar-predominant pattern of human sporadic CAA.
+    limitations: >-
+      Deposition is concentrated in capillaries/microvessels (CAA type 1), especially thalamic microvessels,
+      whereas human sporadic CAA is principally arteriolar and leptomeningeal; the model therefore
+      over-represents the capillary compartment.
+    model_mechanisms:
+      - "Early-onset accumulation of insoluble Abeta40/42 concentrated in cerebral microvessels"
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+    evidence:
+      - reference: PMID:14985348
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These results with Tg-SwDI mice demonstrate that overexpression of human AbetaPP is not required for early-onset and robust accumulation of both vascular and parenchymal Abeta in mouse brain."
+        explanation: Vascular deposition without overproduction, matching the node's point that overproduction is not established.
+      - reference: PMID:20876489
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Cerebral amyloid angiopathy Type 1 is characterized by amyloid β protein deposition along cerebral capillaries"
+        explanation: The model's deposition is capillary CAA (type 1), the stated difference from arteriolar human CAA.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Cerebral vascular smooth muscle cell degeneration"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Smooth-muscle fragmentation and vascular cell loss occur, and amyloid induces vascular smooth-muscle
+      apoptosis, but in this capillary-predominant model these arteriolar changes are seen mainly at
+      advanced ages.
+    limitations: >-
+      Smooth-muscle fragmentation is reported only at 18-24 months and the model is capillary-predominant, so
+      the arteriolar mural-cell loss central to the human node is under-represented and late.
+    model_mechanisms:
+      - "Cerebral vascular degeneration with smooth-muscle fragmentation and pericyte loss"
+    evidence:
+      - reference: PMID:24781082
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "At this time, there was evidence of cerebrovascular amyloid deposition, smooth muscle fragmentation, and pericyte loss."
+        explanation: Smooth-muscle fragmentation and pericyte loss at advanced age.
+      - reference: PMID:38132159
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "reducing caspase 3 activation and Aβ deposition in the arterial walls of TgSwDI animals, a murine model of cerebral amyloid angiopathy (CAA)."
+        explanation: Amyloid in arterial walls drives smooth-muscle apoptosis (caspase-3), reversible by treatment.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Impaired cerebrovascular reactivity"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: >-
+      Reduced cerebral blood-flow responses to vasodilatory stimuli were reported from 3 months and worsen
+      with age in one body of work, but an independent stock-citing study found preserved perfusion and
+      reactivity, so the alignment is uncertain.
+    limitations: >-
+      Findings conflict between laboratories: impaired reactivity (PMID:24781082) versus preserved perfusion
+      and reactivity (PMID:33577447), which questions how representative the model is of human CAA
+      cerebrovascular dysfunction.
+    model_mechanisms:
+      - "Impaired cerebrovascular reactivity / neurovascular dysfunction (conflicting reports)"
+      - "Decreased cerebrovascular vasodilatory responses"
+    evidence:
+      - reference: PMID:24781082
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice exhibit a profound age-dependent cerebrovascular dysfunction, involving multiple regulatory mechanisms."
+        explanation: Reports age-dependent impaired cerebrovascular reactivity.
+      - reference: PMID:33577447
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our findings contradict earlier results obtained in the same model and question to what extent microvascular amyloidosis as seen in Tg-SwDI mice is representative of cerebrovascular dysfunction observed in CAA patients."
+        explanation: Directly refutes impaired reactivity and its translational relevance.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Blood-brain barrier leakage"
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      The model shows blood-brain barrier dysfunction and increased permeability driven by vascular Abeta,
+      with loss of tight-junction occludin.
+    model_mechanisms:
+      - "Blood-brain barrier dysfunction and impaired Abeta efflux (decreased P-gp, increased RAGE)"
+    evidence:
+      - reference: PMID:32450297
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the TJ protein occludin was decreased in Tg-SwDI mice relative to WT mice, which correlated with an increase in BBB permeability in cultured brain endothelial cells."
+        explanation: Tight-junction loss and increased barrier permeability.
+      - reference: PMID:35813502
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Aβ has a critical role in triggering brain endothelial cell and BBB dysfunction in CAA vasculopathy, causing an intense proinflammatory response, impairing oxidative metabolism, altering the coagulation status of brain endothelial cells, and remodeling barrier properties."
+        explanation: Transcriptomic study of Tg-SwDI CAA vasculopathy shows Abeta-driven BBB dysfunction.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Perivascular glial activation"
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      Reactive astrocytes and activated microglia consistently surround the fibrillar microvascular amyloid,
+      with induction of complement components.
+    model_mechanisms:
+      - "Perivascular neuroinflammation: reactive astrocytes, activated microglia and complement"
+    evidence:
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Abundant neuroinflammatory reactive astrocytes and activated microglia strongly associated with the cerebral microvascular fibrillar Abeta deposits."
+        explanation: Perivascular glial activation around vascular amyloid.
+      - reference: PMID:17331655
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "markedly elevated numbers of reactive astrocytes and activated microglia restricted to the subiculum."
+        explanation: Early perivascular glial activation localized to amyloid-bearing regions.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Cerebral vessel-wall remodeling"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: >-
+      Vascular cell loss, apoptotic vascular cells and decreased vessel density occur, but the classic
+      arteriolar wall fragmentation/concentric splitting/fibrinoid necrosis of advanced human CAA is not
+      described in the abstracts.
+    limitations: >-
+      Only vascular degeneration/cell loss and (late) smooth-muscle fragmentation are documented; concentric
+      splitting and fibrinoid-necrotic remodeling of arterioles are not reported for this model.
+    model_mechanisms:
+      - "Cerebral vascular degeneration with smooth-muscle fragmentation and pericyte loss"
+    evidence:
+      - reference: PMID:16049335
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "decreased cerebral vascular densities, the presence of apoptotic cerebral vascular cells, and cerebral vascular cell loss in Tg-SwDI mice."
+        explanation: Vascular degeneration/cell loss, a partial correlate of vessel-wall remodeling.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Cortical microinfarction"
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Microinfarct load is increased relative to wild-type and is further exacerbated by hypoperfusion,
+      matching the node's amyloid-associated small ischemic lesions.
+    model_mechanisms:
+      - "Cerebral microhemorrhage and microinfarction"
+      - "Cerebral microinfarcts"
+    evidence:
+      - reference: PMID:28667120
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Microinfarct load was significantly increased in the Tg-SwDI as compared with wild-type mice and further exacerbated by hypoperfusion at 1 and 3 months."
+        explanation: Increased microinfarct burden, as in the human node.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Cerebral vascular hemorrhage"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Blood extravasates from diseased vessels as microhemorrhage/cerebral microbleeds, increased in aging
+      females and under hypoperfusion, but the model shows microbleeds rather than the lobar macrohemorrhage
+      typical of human Abeta CAA.
+    limitations: >-
+      Hemorrhage in the model is microhemorrhage/cerebral microbleeds associated with capillary CAA, not the
+      lobar or leptomeningeal macrohemorrhage characteristic of human amyloid-beta CAA.
+    model_mechanisms:
+      - "Cerebral microhemorrhage and microinfarction"
+      - "Cerebral microhemorrhage"
+    evidence:
+      - reference: PMID:34589766
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "aging Tg-SwDI female mice had a significantly higher burden of CMBs on MRI as compared to males."
+        explanation: Cerebral microbleeds, a microhemorrhagic correlate of the node.
+      - reference: PMID:28667120
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "the number of Tg-SwDI hypoperfused mice with haemorrhages was increased compared with hypoperfused wild-type mice."
+        explanation: Hemorrhages increased in the model under hypoperfusion.
+
+  - dismech_entry: Cerebral_Amyloid_Angiopathy
+    target: "Iatrogenic prion-like Abeta seeding"
+    relationship: MEASURES
+    fidelity: MODERATE
+    description: >-
+      The model's microvascular amyloid serves as a source of seeds that template wild-type Abeta into a
+      distinct anti-parallel fibril structure, providing a readout of templated (prion-like) aggregation;
+      this is spontaneous cross-seeding, not an iatrogenic exposure.
+    model_mechanisms:
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+    evidence:
+      - reference: PMID:27869115
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "isolated microvascular amyloid seeds from Tg-SwDI mice drive assembly of human wild-type Aβ into distinct anti-parallel β-sheet fibrils."
+        explanation: Model-derived vascular seeds template wild-type Abeta, a readout of prion-like templated aggregation.
+
+modifiers:
+  - name: "Zygosity: homozygote resembles hemizygote"
+    modifier_type: ZYGOSITY
+    description: >-
+      The donating investigator reports the homozygote phenotype is expected to be similar to the
+      hemizygote, and homozygotes are viable and fertile; zygosity has little reported effect on the amyloid
+      phenotype.
+    affects:
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+    strains:
+      - MMRRC:034843-JAX
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Homozygote phenotype is expected to be similar to hemizygote phenotype. ... The donating
+          investigator has made the strain homozygous and reports that mice homozygous for the transgenic
+          insert are viable and fertile.
+        explanation: Catalog states homozygote resembles hemizygote and homozygotes are viable/fertile.
+
+  - name: "Sex: females show more severe pathology and cognitive decline"
+    modifier_type: SEX
+    description: >-
+      Female Tg-SwDI mice show more severe CAA pathology, a higher burden of cerebral microbleeds and
+      greater cognitive impairment than males.
+    affects:
+      - "Cerebral amyloid angiopathy"
+      - "Cerebral microhemorrhage"
+      - "Impaired spatial learning and memory"
+    evidence:
+      - reference: PMID:35398231
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "our data suggest female TG-SwDI mice exhibit more severe pathological alterations in CAA pathology."
+        explanation: Females have more severe CAA pathology.
+      - reference: PMID:34589766
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "aging female Tg-SwDI mice are more cognitively impaired and have higher number of CMBs, as compared to males at 12-14 months of age."
+        explanation: Females have more microbleeds and worse cognition.
+
+  - name: "Age: progressive, age-dependent pathology"
+    modifier_type: AGE
+    description: >-
+      Pathology is progressive: diffuse parenchymal deposits from ~3 months, fibrillar microvascular amyloid
+      from ~6 months, Abeta throughout forebrain by 12 months, and cerebrovascular responses markedly
+      reduced by 18-24 months.
+    affects:
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+      - "Diffuse parenchymal plaque-like Abeta deposits"
+      - "Decreased cerebrovascular vasodilatory responses"
+    strains:
+      - MMRRC:034843-JAX
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Amyloid beta deposits are detected throughout the forebrain by 12 months of age."
+        explanation: Catalog gives age-dependent spread of amyloid.
+      - reference: PMID:24781082
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "However, at 18 and 24 months, all cerebrovascular responses were markedly reduced."
+        explanation: Cerebrovascular dysfunction worsens with age.
+
+  - name: "ApoE genotype redistributes amyloid between vessels and parenchyma"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      Mouse ApoE is required for fibrillar microvascular deposition (ApoE knockout strongly reduces it),
+      and human ApoE3 or ApoE4 shift deposition from microvessels to extensive fibrillar parenchymal
+      plaques, without changing total brain Abeta.
+    affects:
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+      - "Diffuse parenchymal plaque-like Abeta deposits"
+    evidence:
+      - reference: PMID:16000616
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Using Tg-SwDI mice bred onto an apolipoprotein E gene knock-out background, we found a strong
+          reduction of fibrillar cerebral microvascular Abeta deposition, which was accompanied by a sharp
+          decrease in microvascular-associated neuroinflammatory cells and interleukin-1beta levels.
+        explanation: ApoE knockout reduces fibrillar microvascular amyloid and its inflammation.
+      - reference: PMID:18480287
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we found that both human ApoE3 and ApoE4 proteins led to a strong reduction in the amount of
+          cerebral microvascular amyloid with an unexpected concomitant appearance of extensive fibrillar
+          parenchymal plaque amyloid.
+        explanation: Human ApoE redistributes amyloid from microvessels to parenchyma.
+
+  - name: "NOS2/iNOS deletion adds tau pathology and neuron loss (CVN-AD cross)"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      Crossing onto a NOS2 knockout background (APPSwDI/NOS2-/-, CVN-AD) converts the amyloid-only model
+      into one with extensive tau pathology and significant neuron loss; the base Tg-SwDI line has neither.
+    affects:
+      - "Cognitive and behavioral impairment"
+    evidence:
+      - reference: PMID:18272675
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          APPSwDI mice do not show tau pathology, whereas APPSwDI/NOS2(-/-) mice displayed extensive tau
+          pathology associated with regions of dense microvascular amyloid deposition.
+        explanation: NOS2 deletion introduces tau pathology absent in the base line.
+      - reference: PMID:18272675
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          APPSwDI mice do not have any neuron loss, whereas the APPSwDI/NOS2(-/-) mice have significant
+          neuron loss in the hippocampus and subiculum.
+        explanation: NOS2 deletion introduces neuron loss absent in the base line.
+
+  - name: "TREM2 deletion reduces CAA despite increasing total amyloid"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      Crossing to Trem2 knockout markedly reduces cerebral amyloid angiopathy and microglial association,
+      even though overall brain Abeta load increases.
+    affects:
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+      - "Cerebral amyloid angiopathy"
+    evidence:
+      - reference: PMID:39308178
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Loss of Trem2 led to a dramatic decrease in CAA and microglial association, despite a marked increase in overall brain Aβ load."
+        explanation: TREM2 loss dissociates vascular from parenchymal amyloid.
+
+  - name: "Mixed C57BL/6 substrain background is not fully replicable"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      The distributed stock segregates up to 32.4% of its genome across three C57BL/6 substrains
+      (B6J, B6NCrl, B6NRj), so the background is not fully replicable between colonies.
+    strains:
+      - MMRRC:034843-JAX
+    evidence:
+      - reference: MMRRC:034843-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The genome of this strain is not fully replicable because up to 32.4% of the genome is segregating for the three B6 substrains."
+        explanation: GQC report documents substrain segregation affecting replicability.
+
+  - name: "Environment: hypertension and high-fat diet worsen pathology"
+    modifier_type: ENVIRONMENT
+    description: >-
+      Chronic hypertension accelerates amyloid deposition, BBB leakage and induces hippocampal
+      neurodegeneration, and a high-fat diet increases thalamic plaques and CAA (most in females).
+    affects:
+      - "Cognitive and behavioral impairment"
+      - "Fibrillar microvascular (capillary) cerebral amyloid angiopathy"
+    strains:
+      - MMRRC:034843-JAX
+    evidence:
+      - reference: PMID:25941345
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "hypertension induced hippocampal neurodegeneration at an early age in this mouse line (43% reduction in the dorsal subiculum; P<0.05), establishing this as a useful research model of AD with mixed vascular and amyloid pathologies."
+        explanation: Hypertension adds hippocampal neurodegeneration to the model.
+      - reference: PMID:41652508
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "HFD-fed AD females had greater β-amyloid plaques and CAA in the thalamus compared to LFD-fed AD controls."
+        explanation: High-fat diet worsens thalamic plaques and CAA, strongest in females.
+
+applications:
+  - name: "Model of cerebral amyloid angiopathy / microvascular amyloidosis"
+    description: >-
+      Used to study selective cerebral microvascular (capillary) amyloid accumulation and its associated
+      neuroinflammation, behavioral deficits and vascular pathology.
+    evidence:
+      - reference: PMID:31296239
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We assessed this voluntary CVE in Tg-SwDI mice, a transgenic mouse model of CAA that exhibits
+          behavioral deficits, fibrillar vascular Aβ pathology, and significant perivascular
+          neuroinflammation.
+        explanation: Describes Tg-SwDI as a CAA model with vascular amyloid, neuroinflammation and behavioral deficits.
+  - name: "Preclinical testing of anti-amyloid and Abeta-clearance therapeutics"
+    description: >-
+      Widely used to test compounds that reduce amyloid load or enhance Abeta clearance across the
+      blood-brain barrier, and to assess cognitive/vascular rescue.
+    evidence:
+      - reference: PMID:26348065
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Mice treatment for 4 weeks with oleocanthal significantly decreased amyloid load in the
+          hippocampal parenchyma and microvessels. This reduction was associated with enhanced cerebral
+          clearance of Aβ across the blood-brain barrier (BBB).
+        explanation: Example of using the model to test an Abeta-clearance therapeutic.
+      - reference: PMID:28376923
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "taxifolin completely restored decreased cerebral blood flow and cerebrovascular reactivity in Tg-SwDI mice (n = 4-6)."
+        explanation: Used as a CAA model to test rescue of cerebrovascular function.
+  - name: "Study of Abeta vascular seeding and fibril structure"
+    description: >-
+      Used as a source of cerebrovascular amyloid seeds to study templated Abeta assembly and to compare
+      fibril structures across models.
+    evidence:
+      - reference: PMID:27869115
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "isolated microvascular amyloid seeds from Tg-SwDI mice drive assembly of human wild-type Aβ into distinct anti-parallel β-sheet fibrils."
+        explanation: Model-derived vascular seeds used to study templated aggregation.
+
+limitations:
+  - name: "No tau pathology or overt neuron loss on its own"
+    description: >-
+      The base Tg-SwDI line develops amyloid and vascular pathology but not tau pathology or neuron loss;
+      those appear only when crossed onto a NOS2 knockout background.
+    evidence:
+      - reference: PMID:18272675
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "APPSwDI mice do not show tau pathology, whereas APPSwDI/NOS2(-/-) mice displayed extensive tau pathology associated with regions of dense microvascular amyloid deposition."
+        explanation: Base line lacks tau pathology.
+      - reference: PMID:20876489
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Tg-SwDI mice recapitulate capillary amyloid deposition and associated neuroinflammation but lack accumulation of perivascular phospho-tau protein."
+        explanation: Base line lacks perivascular phospho-tau.
+
+  - name: "Capillary/microvascular-predominant CAA, unlike arteriolar human CAA"
+    description: >-
+      The model reproduces capillary CAA (type 1) concentrated in thalamic microvessels, rather than the
+      arteriolar- and leptomeningeal-predominant deposition of human sporadic CAA.
+    evidence:
+      - reference: PMID:20876489
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Cerebral amyloid angiopathy Type 1 is characterized by amyloid β protein deposition along cerebral capillaries"
+        explanation: The model's deposition is capillary CAA type 1.
+
+  - name: "Fibril structure and deposition sequence differ from human disease"
+    description: >-
+      The Abeta fibril structures in this model differ from the filament folds seen in human Alzheimer's
+      disease, and (as in other transgenic models) general Abeta deposition precedes pyroglutamate Abeta,
+      the reverse of the human sequence.
+    evidence:
+      - reference: PMID:37973869
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "We found novel Aβ fibril structures in the APP/PS1, ARTE10 and tg-SwDI models, whereas the human type II filament fold was found in the ARTE10, tg-APPSwe and APP23 models."
+        explanation: tg-SwDI fibril structure does not match the human filament folds.
+      - reference: PMID:23747948
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "In contrast to humans, all transgenic models showed general Aβ deposition preceding pyroGlu-3 Aβ deposition."
+        explanation: Deposition sequence of pyroglutamate Abeta is reversed relative to humans (across models including tg-SwDI).
+
+  - name: "Abeta elevated only in brain, not plasma"
+    description: >-
+      Because the vasculotropic mutations impair export across the blood-brain barrier, Abeta is increased
+      in brain but not plasma, so peripheral-sink and plasma-based readouts behave differently than in
+      overproduction models.
+    evidence:
+      - reference: PMID:18057195
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Export of the Abeta-DI peptide across the blood-brain barrier is severely reduced because of the vasculotropic mutations."
+        explanation: Reduced export means little peripheral Abeta, affecting immunotherapy/clearance readouts.
+
+  - name: "Cerebrovascular-reactivity findings conflict between laboratories"
+    description: >-
+      Whether the model shows impaired cerebrovascular reactivity is disputed; a stock-citing study found
+      preserved perfusion and reactivity, contradicting earlier reports.
+    evidence:
+      - reference: PMID:33577447
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our findings contradict earlier results obtained in the same model and question to what extent microvascular amyloidosis as seen in Tg-SwDI mice is representative of cerebrovascular dysfunction observed in CAA patients."
+        explanation: Documents the inter-laboratory disagreement over cerebrovascular reactivity.
+
+catalog_suggestions:
+  - field: PHENOTYPE_TERMS
+    suggestion: >-
+      The record lists no Mammalian Phenotype terms. Add, at minimum: MP:0004254 (cerebral amyloid
+      angiopathy), MP:0003329 (amyloid beta deposits), MP:0003354 (astrocytosis), MP:0008918 (microgliosis),
+      MP:0012307 (impaired spatial learning), MP:0001916 (intracerebral hemorrhage), MP:0021004 (cerebral
+      microinfarct) and MP:0020477 (abnormal locomotor circadian rhythm).
+    rationale: >-
+      The catalog currently carries 0 MP terms despite extensive, well-characterized pathology and behavior.
+    strains:
+      - MMRRC:034843-JAX
+    terms:
+      - preferred_term: "cerebral amyloid angiopathy"
+        term:
+          id: MP:0004254
+          label: "cerebral amyloid angiopathy"
+      - preferred_term: "amyloid beta deposits"
+        term:
+          id: MP:0003329
+          label: "amyloid beta deposits"
+      - preferred_term: "astrocytosis"
+        term:
+          id: MP:0003354
+          label: "astrocytosis"
+      - preferred_term: "microgliosis"
+        term:
+          id: MP:0008918
+          label: "microgliosis"
+      - preferred_term: "impaired spatial learning"
+        term:
+          id: MP:0012307
+          label: "impaired spatial learning"
+      - preferred_term: "intracerebral hemorrhage"
+        term:
+          id: MP:0001916
+          label: "intracerebral hemorrhage"
+      - preferred_term: "cerebral microinfarct"
+        term:
+          id: MP:0021004
+          label: "cerebral microinfarct"
+      - preferred_term: "abnormal locomotor circadian rhythm"
+        term:
+          id: MP:0020477
+          label: "abnormal locomotor circadian rhythm"
+    supported_by:
+      - PMID:16049335
+      - PMID:38254938
+      - PMID:17331655
+      - PMID:28667120
+      - PMID:34589766
+      - PMID:29540298
+
+  - field: REFERENCES
+    suggestion: >-
+      The record lists only the primary reference (PMID:14985348). Add key characterization and alignment
+      references: PMID:16049335 (vascular degeneration/neuroinflammation), PMID:16105708 (deficient
+      clearance), PMID:17331655 (subicular amyloid and behavior), PMID:18272675 (NOS2 cross adds tau/neuron
+      loss), PMID:24781082 and PMID:33577447 (conflicting cerebrovascular reactivity), PMID:39308178 (TREM2),
+      and PMID:38254938 (longitudinal behavior/pathology).
+    rationale: >-
+      Twenty years of characterization and application are not represented by the single listed reference.
+    strains:
+      - MMRRC:034843-JAX
+    supported_by:
+      - PMID:16049335
+      - PMID:16105708
+      - PMID:17331655
+      - PMID:18272675
+      - PMID:24781082
+      - PMID:33577447
+      - PMID:39308178
+      - PMID:38254938
+
+  - field: DISEASE_ANNOTATION
+    suggestion: >-
+      Annotate the stock for cerebral amyloid angiopathy (MONDO:0005620) in addition to Alzheimer's disease
+      (MONDO:0004975); the line is primarily a microvascular CAA model.
+    rationale: >-
+      Research applications list only "Models for Human Disease, Neurobiology" with no specific disease term,
+      understating the stock's principal use as a CAA model.
+    strains:
+      - MMRRC:034843-JAX
+    terms:
+      - preferred_term: "cerebral amyloid angiopathy"
+        term:
+          id: MONDO:0005620
+          label: "cerebral amyloid angiopathy"
+      - preferred_term: "Alzheimer disease"
+        term:
+          id: MONDO:0004975
+          label: "Alzheimer disease"
+    supported_by:
+      - PMID:16049335
+      - PMID:28123027
+
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Note that (1) amyloid is capillary/microvascular-predominant (CAA type 1), not arteriolar like human
+      sporadic CAA; (2) the base line lacks tau pathology and overt neuron loss (both appear only on a NOS2
+      knockout background); (3) females show more severe pathology and cognitive decline; (4) cerebrovascular
+      reactivity is disputed between laboratories; and (5) the background segregates up to 32.4% of the
+      genome across three C57BL/6 substrains, limiting replicability.
+    rationale: >-
+      These caveats determine whether the stock fits a given study and are not captured in the current
+      phenotype text.
+    strains:
+      - MMRRC:034843-JAX
+    supported_by:
+      - PMID:20876489
+      - PMID:18272675
+      - PMID:35398231
+      - PMID:33577447
+
+  - field: SUGGESTED_CONTROLS
+    suggestion: >-
+      Beyond "littermates of all relevant genotypes", specify age-matched wild-type C57BL/6 controls and
+      sex-balanced cohorts (given strong sex effects), and matching of ApoE status where relevant, since ApoE
+      strongly redistributes amyloid.
+    rationale: >-
+      The current single control statement does not address the documented sex and ApoE effects on phenotype.
+    strains:
+      - MMRRC:034843-JAX
+    supported_by:
+      - PMID:35398231
+      - PMID:34589766
+      - PMID:18480287
+
+  - field: PHENOTYPE_DESCRIPTION
+    suggestion: >-
+      Add that parenchymal deposits are largely diffuse and nonfibrillar whereas thalamic microvessels carry
+      compact, fibrillar, thioflavin-S- and ApoE-positive amyloid, and that microhemorrhage and microinfarcts
+      occur; note female-predominant severity.
+    rationale: >-
+      The current description covers deposition timing and location but not the fibrillar-versus-diffuse
+      distinction, vascular injury, or sex differences.
+    strains:
+      - MMRRC:034843-JAX
+    supported_by:
+      - PMID:18599612
+      - PMID:28667120
+      - PMID:35398231
+
+  - field: RESEARCH_APPLICATIONS
+    suggestion: >-
+      Expand the generic "Models for Human Disease, Neurobiology" to specify: cerebral amyloid angiopathy /
+      microvascular amyloidosis modelling, blood-brain-barrier and Abeta-clearance studies, and preclinical
+      testing of anti-amyloid and anti-inflammatory therapeutics.
+    rationale: >-
+      The current applications are generic and do not reflect the stock's specific, well-established uses.
+    strains:
+      - MMRRC:034843-JAX
+    supported_by:
+      - PMID:28123027
+      - PMID:26348065
+      - PMID:32450297
+
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-08"
+  corpus_harvested: "2026-12-08"
+  dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1

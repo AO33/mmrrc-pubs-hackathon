@@ -1,0 +1,115 @@
+# For dismech kb/disorders/Zika_Virus_Infectious_Disease.yaml: an `animal_models` entry generated from
+# kb/models/ifnar1_ko.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: Ifnar1 knockout (tm1Agt), A129
+  species: Mouse
+  genotype: Ifnar1tm1Agt (type I interferon receptor alpha-chain knockout)
+  background: C57BL/6J (congenic; allele region 129S2/SvHsd) (RRID:MMRRC_032045-JAX)
+  alleles:
+  - Ifnar1<tm1Agt> (MGI:1930950)
+  genes:
+  - preferred_term: mouse Ifnar1 (interferon (alpha and beta) receptor 1)
+    term:
+      id: MGI:107658
+      label: Ifnar1
+  description: 'B6J.129S2-Ifnar1tm1Agt/Mmjax (MMRRC:032045-JAX, "A129") is a whole-body knockout of the
+    alpha chain of the type I interferon receptor (Ifnar1), made by disrupting exon 3. Homozygotes are
+    viable, fertile and normal in size but completely unresponsive to type I interferons, so their value
+    is as a general-purpose susceptible host: with no interferon-induced antiviral state, cells across
+    the body permit high-titer replication and lethal systemic dissemination of many viruses (Zika, dengue,
+    chikungunya and other arboviruses and haemorrhagic-fever viruses) that cause little or no disease
+    in immunocompetent mice, making the strain a workhorse for vaccine and antiviral efficacy testing.
+    It reproduces host permissiveness rather than the human viral interferon-antagonism mechanism (in
+    humans ZIKV NS5 degrades STAT2; this mouse simply lacks the receptor), and outcome depends strongly
+    on age, challenge route/dose, sex and genetic background. A key buyer caveat: this stock is the C57BL/6J
+    congenic line, whereas much of the canonical "A129" Zika literature used the 129-background parent
+    strain, and type I IFN responses differ between those backgrounds.'
+  associated_phenotypes:
+  - Viable, fertile and normal in size at baseline
+  - Decreased bone mineral density
+  - Enhanced osteoclastogenesis
+  - Impaired NK cell mediated cytotoxicity and loss of NK-dependent tumour regression
+  - Failure of dendritic cell maturation
+  - Increased susceptibility to viral infection
+  - Increased morbidity and mortality from viral infection
+  - Pathogen-dependent, bidirectional susceptibility to infection
+  modeled_mechanisms:
+  - target: ZIKV NS5-Mediated STAT2 Degradation
+    relationship: PERTURBS
+    fidelity: MODERATE
+    description: 'In humans ZIKV NS5 degrades STAT2 to suppress type I IFN signalling; this strain removes
+      the same pathway genetically, one step upstream, by deleting the receptor. The model therefore manipulates
+      the node rather than reproducing the viral mechanism: in A129 mice ZIKV NS5 mutants that cannot
+      degrade STAT2 replicate like wild-type, confirming the receptor loss short-circuits this axis (and
+      that the node itself requires human STAT2 knock-in mice to study).'
+    evidence:
+    - reference: PMID:42900722
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Zika virus (ZIKV) and dengue virus evade this pathway through nonstructural protein 5 (NS5)-mediated
+        ubiquitination and proteasomal degradation of STAT2, yet the contribution of this immune-evasion
+        strategy to viral fitness and pathogenesis remains incompletely defined.
+      explanation: Defines the human node in which ZIKV NS5 degrades STAT2 to suppress type I IFN signalling.
+    - reference: PMID:42900722
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In A129 mice (type I IFN receptor deficient), mutant and WT viruses replicated comparably,
+        but in human STAT2 knock-in mice, ZIKV-NS5L162G exhibited markedly reduced viral loads and disease.
+      explanation: Receptor loss makes NS5-STAT2 antagonism irrelevant in this strain, i.e. the model
+        perturbs rather than models the node.
+  - target: Bloodstream Dissemination and Systemic Tropism
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: After peripheral challenge the strain develops viraemia and disseminates ZIKV to the
+      immune (spleen), neural (brain) and urogenital (testis, ovary) compartments that match the human
+      systemic tropism. This reproduces the dissemination step, but driven by the engineered whole-body
+      IFN loss rather than the brief viraemic phase of immunocompetent humans.
+    limitations: Dissemination reflects the engineered type I IFN deficiency, not a natural short viraemic
+      phase, and is usually lethal rather than the self-limited systemic illness of immunocompetent adults.
+    evidence:
+    - reference: PMID:27022155
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In A129 mice, viremia peaked at ∼10(7) plaque-forming units/mL by day 2 postinfection (PI)
+        and reached high titers in the spleen by day 1. ZIKV was detected in the brain on day 3 PI and
+        caused signs of neurologic disease, including tremors, by day 6. Robust replication was also noted
+        in the testis.
+      explanation: Reproduces viraemia and dissemination to immune, neural and urogenital compartments.
+    - reference: PMID:27149521
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: A129 mice developed severe symptoms with widespread viral RNA detection in the blood, brain,
+        spleen, liver and ovaries.
+      explanation: Confirms widespread multi-organ ZIKV dissemination after a mosquito-bite-mimicking
+        challenge.
+  - target: Transplacental Seeding of the Fetal Compartment
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: 'In pregnant Ifnar1-/- dams ZIKV crosses to the fetal compartment: placental type I IFN
+      controls placental viral replication and transmission to the fetus (shown with this stock for viral
+      infection generally), and ZIKV vaccines are tested for fetal protection in A129 pregnancies. The
+      seeding is demonstrable but depends on maternal receptor loss.'
+    limitations: Fetal seeding requires maternal type I IFN receptor loss; the abstracts do not establish
+      fetal neural-progenitor cytopathy/microcephaly (Congenital Zika Syndrome) for this stock.
+    evidence:
+    - reference: PMID:28264970
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Placental IFN was also an important regulator of viral replication in placental tissue
+        and significantly affected viral transmission to the fetus.
+      explanation: Stock-citing paper shows placental type I IFN governs viral transmission to the fetus.
+    - reference: PMID:33946611
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In challenge tests in IFN knock-out mice (A129), AcHERV-ZIKV showed complete protection
+        in both challenge and pregnancy tests.
+      explanation: ZIKV reaches and threatens the fetus in A129 pregnancies, so vaccination can protect
+        it.
+    - reference: PMID:35471083
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: In Ifnar1-/- dams, which sustain robust ZIKV infection, maternal IFN-λ signaling caused
+        fetal resorption and intrauterine growth restriction.
+      explanation: Confirms robust maternal ZIKV infection with fetal consequences in the knockout.
+  notes: Exported from the strainmech card "ifnar1_ko" (AI_DRAFT, 2026-12-08). Distributed by the MMRRC
+    as MMRRC:032045-JAX.

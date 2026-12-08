@@ -28,12 +28,17 @@ overstates.
    abstract of the cited PubMed record as printed in the pack (or from the
    catalog text for `MMRRC:` references). Join two passages of the same abstract
    with ` ... `. Do not fix spelling, expand abbreviations or change tense.
+   Most failed checks are a quote that opens on a tidied-up subject ("we found
+   ..." where the abstract reads "We backcrossed ... and found"): copy one
+   unbroken span and start it where the abstract's own words start.
 2. **One reference per evidence item.** The quote must come from the record its
    `reference` names.
 3. **Ontology terms are looked up, not recalled.** Every `{id, label}` pair is
    checked at its source; the label must be the term's own label. Use
    `strainmech term --search`. If no term fits, give `preferred_term` only and
-   leave `term` out.
+   leave `term` out. Labels printed in the catalog text can be older synonyms
+   (the catalog's "hypoactivity" is MP:0001402 "decreased locomotor activity"),
+   so look those up too.
 4. **Names are keys.** `downstream[].target`, `modifiers[].affects` and
    `human_alignment[].model_mechanisms` must repeat the `name` of a mechanism or
    phenotype in the same card exactly. `human_alignment[].target` must repeat a

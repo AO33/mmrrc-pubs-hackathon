@@ -1,0 +1,1509 @@
+id: app_ps1
+name: "APP/PS1 (APPswe/PS1dE9, line 85), Tg(APPswe,PSEN1dE9)85Dbo"
+model_type: DISEASE_MODEL
+
+summary: >-
+  APP/PS1 (APPswe/PS1dE9, founder line 85) is a double transgenic that co-expresses a chimeric
+  mouse/human APP carrying the Swedish mutation (Mo/HuAPP695swe) and an exon-9-deleted mutant human
+  presenilin 1 (PS1-dE9), both under the mouse prion promoter and co-integrated at a single locus. It
+  is an amyloidosis model: mice develop progressive beta-amyloid plaques and cerebral amyloid
+  angiopathy from ~4 months, with plaque-associated gliosis, neuroinflammation, synapse loss, impaired
+  LTP and age-related spatial-memory deficits, but little or no neurofibrillary tangle pathology. MMRRC
+  distributes two stocks that share the transgene but differ in background and, critically, in
+  excitability: the congenic C57BL/6J stock (034832-JAX) is seizure-prone with substantial mortality,
+  whereas the mixed B6;C3H stock (034829-JAX) shows no seizure phenotype. Sex strongly modifies
+  pathology (females generally show earlier/greater amyloid), and the mixed-background stock's genome
+  is not replicable.
+
+strains:
+  - mmrrc_id: MMRRC:034829-JAX
+    rrid: RRID:MMRRC_034829-JAX
+    strain_designation: "B6J;C3H-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
+    background: "B6J;C3H (mixed C57BL/6J and C3H/HeJ)"
+    equivalent_stocks:
+      - "JAX:004462"
+    gqc_summary: >-
+      Cross strain carrying the APPswe and PSEN1dE9 transgenes on mixed C57BL/6J and C3H/HeJ
+      background. Neither parental background contributes at least 80% of the genome in homozygosity.
+      C3H/HeJ and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not
+      replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped
+      in 2025. MMRRC Strain GQC Report
+    gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/34829/34829_GQC_Report.pdf?access=public"
+    notes: >-
+      Mixed B6C3 background stock, maintained hemizygous by crossing to B6C3F1/J. Formerly JAX stock
+      4462; also B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax. MGI allele MGI:3524957. ~270 orders in 3 years.
+      Per the catalog, APP/PS1 hemizygotes on this B6;C3H background do not exhibit any seizure
+      phenotype, and show a slight tail-phenotype alteration attributed to the mixed background (not
+      the transgene).
+
+  - mmrrc_id: MMRRC:034832-JAX
+    rrid: RRID:MMRRC_034832-JAX
+    strain_designation: "B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
+    background: "C57BL/6J (congenic; backcrossed to C57BL/6J for at least 8 generations)"
+    equivalent_stocks:
+      - "JAX:005864"
+    gqc_summary: >-
+      Coisogenic strain carrying the APPswe and PSEN1dE9 transgenes on C57BL/6J background. C57BL/6J
+      was detected with diagnostic alleles. The genome of this strain is fully replicable. No male was
+      genotyped; thus, the genetic background of the Y chromosome has not been verified. This GQC
+      report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025. MMRRC Strain
+      GQC Report
+    gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/34832/34832_GQC_Report.pdf?access=public"
+    notes: >-
+      Congenic C57BL/6J background stock (APPswe/PS1dE9 line 85 congenics). Formerly JAX stock 5864.
+      MGI allele MGI:3524957. ~174 orders in 3 years. Per the catalog, hemizygotes on this congenic
+      C57BL/6 background show a high incidence of seizures and substantial mortality (Minkeviciene et
+      al. 2009; Ziyatdinova et al. 2011); this is the seizure-prone stock.
+
+genetic_components:
+  - name: "Mo/HuAPP695swe transgene"
+    component_type: TRANSGENE
+    allele:
+      id: MGI:3524957
+      label: "Tg(APPswe,PSEN1dE9)85Dbo"
+    genes:
+      - preferred_term: "chimeric mouse/human amyloid precursor protein (Mo/HuAPP695swe)"
+        term:
+          id: MGI:88059
+          label: "App"
+    variants:
+      - "K595N/M596L (Swedish; numbering varies between reports, e.g. KM594/5NL)"
+    regulatory_elements: "Mouse prion protein (PrP) promoter, directing expression predominantly to CNS neurons"
+    description: >-
+      A "humanized" mouse amyloid precursor protein cDNA (APP695) altered at three residues to the
+      human sequence and carrying the Swedish K595N/M596L mutation, which favours beta-secretase
+      processing and raises secreted human A-beta. Co-injected with the PS1-dE9 construct into B6C3HF2
+      pronuclei; both transgenes integrated at a single locus (founder line 85).
+    evidence:
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The Mo/HuAPP695swe transgene expresses a "humanized" mouse amyloid beta (A4) precursor protein gene modified at three amino acids to reflect the human residues and further modified to contain the K595N/M596L mutations linked to familial Alzheimers.
+        explanation: Catalog describes the humanized Swedish-mutant APP transgene.
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The included Swedish mutations (K595N/M596L) elevate the amount of A-beta produced from the transgene by favoring processing through the beta-secretase pathway.
+        explanation: States the Swedish mutation raises A-beta via beta-secretase processing.
+      - reference: PMID:11337275
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Copy number and protein expression correlated much better in the coinjected lines, with expression levels in one line approaching that observed in some of our best single transgenic controls.
+        explanation: Originating report on the coinjection strategy used to make the double transgenic.
+
+  - name: "PS1-dE9 transgene"
+    component_type: TRANSGENE
+    allele:
+      id: MGI:3524957
+      label: "Tg(APPswe,PSEN1dE9)85Dbo"
+    genes:
+      - preferred_term: "mutant human presenilin 1, exon-9-deleted (PS1-dE9 / PSEN1dE9)"
+    variants:
+      - "PSEN1 exon 9 deletion (dE9)"
+    regulatory_elements: "Mouse prion protein (PrP) promoter, directing expression predominantly to CNS neurons"
+    description: >-
+      A mutant human presenilin 1 bearing the familial-AD exon-9 deletion. The dE9 variant shifts
+      gamma-secretase output to raise Abeta42 specifically; at high levels the transgenic PS1 protein
+      displaces detectable endogenous mouse presenilin. Co-integrated with the APP transgene at a
+      single locus.
+    evidence:
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The PS1-dE9 transgene expresses a mutant human presenilin 1 carrying the exon-9-deleted variant (PSEN1dE9) associated with familial Alzheimer's disease.
+        explanation: Catalog describes the exon-9-deleted human PS1 transgene.
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          These constructs were coinjected into B6C3HF2 pronuclei and insertion of the transgenes occured at a single locus.
+        explanation: Both transgenes sit at one locus, so they segregate together as one allele.
+      - reference: PMID:14645205
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We further show that the shift in Abeta42 : 40 ratios associated with the expression of FAD-PS1 variants is due to a specific elevation in the steady-state levels of Abeta42, while maintaining a constant level of Abeta40.
+        explanation: Mutant PS1 raises Abeta42 specifically, the basis of the dE9 transgene's effect.
+
+modeled_conditions:
+  - name: "Alzheimer disease (familial, early-onset amyloidosis)"
+    disease_term:
+      preferred_term: "Alzheimer disease"
+      term:
+        id: MONDO:0004975
+        label: "Alzheimer disease"
+    dismech_entry: Alzheimer_Disease
+    relationship: MODELS_ASPECT
+    description: >-
+      Used as a model of Alzheimer-type amyloidosis: the FAD-linked APPswe and PS1dE9 mutations drive
+      amyloid plaque formation and downstream glial/synaptic pathology, reproducing the amyloid arm of
+      AD but not the full clinicopathological triad.
+    evidence:
+      - reference: PMID:15755686
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Transgenic mice made by crossing animals expressing mutant amyloid precursor protein (APPswe) to mutant presenilin 1 (PS1dE9) allow for incremental increases in Abeta42 production and provide a model of Alzheimer-type amyloidosis.
+        explanation: States the model's purpose as an Alzheimer-type amyloidosis model.
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Both mutations are associated with early-onset Alzheimer's disease."
+        explanation: Catalog ties the transgene mutations to early-onset AD.
+
+mechanisms:
+  - name: "Transgene-driven expression of APPswe and PS1-dE9 in CNS neurons"
+    description: >-
+      Both transgenes are driven by the mouse PrP promoter and expressed predominantly in CNS neurons;
+      the humanized APP is detected in whole-brain homogenates and the mutant PS1 displaces endogenous
+      mouse presenilin.
+    biological_scale: CELLULAR
+    locations:
+      - preferred_term: "brain"
+        term:
+          id: UBERON:0000955
+          label: "brain"
+    cell_types:
+      - preferred_term: "neuron"
+        term:
+          id: CL:0000540
+          label: "neuron"
+    downstream:
+      - target: "Elevated Abeta production with a shift toward Abeta42"
+        description: Transgene expression drives A-beta production biased to Abeta42.
+    evidence:
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Double transgenic mice express a chimeric mouse/human amyloid precursor protein (Mo/HuAPP695swe) and a mutant human presenilin 1 (PS1-dE9) both directed to CNS neurons.
+        explanation: Catalog states both transgenes are directed to CNS neurons.
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The transgenic mutant human presenilin protein (PS1-dE9), which in high levels displaces detectable endogenous mouse protein, is also immunodetected in whole brain protein homogenates.
+        explanation: Transgenic PS1 is expressed in brain and displaces endogenous mouse presenilin.
+
+  - name: "Elevated Abeta production with a shift toward Abeta42"
+    description: >-
+      The Swedish mutation increases total A-beta via beta-secretase processing, while mutant PS1
+      specifically elevates Abeta42; the Abeta42 concentration correlates directly with the rate of
+      amyloid deposition.
+    biological_scale: MOLECULAR
+    downstream:
+      - target: "Early accumulation of soluble Abeta before plaques"
+      - target: "Progressive amyloid plaque deposition"
+        description: Abeta42 concentration sets the rate of plaque deposition.
+        evidence:
+          - reference: PMID:14645205
+            supports: SUPPORT
+            evidence_source: MODEL_ORGANISM
+            snippet: "We demonstrate a direct correlation between the concentration of Abeta42 and the rate of amyloid deposition."
+            explanation: Links Abeta42 level to deposition rate.
+    evidence:
+      - reference: PMID:21788993
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Secretase activity assays did not reveal major differences among different brain regions or between wild-type and transgenic mice, suggesting that the transgene PS1 did not lead to higher γ-secretase activity but was more efficient in producing Aβ(1-42) peptides.
+        explanation: Mutant PS1 biases output toward Abeta42 rather than raising total gamma-secretase activity.
+      - reference: PMID:14645205
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We further show that the shift in Abeta42 : 40 ratios associated with the expression of FAD-PS1 variants is due to a specific elevation in the steady-state levels of Abeta42, while maintaining a constant level of Abeta40.
+        explanation: Describes the Abeta42-specific elevation.
+
+  - name: "Early accumulation of soluble Abeta before plaques"
+    description: >-
+      Insoluble and soluble Abeta are detectable from ~2.5-3 months, before plaque formation; in the
+      pre-plaque stage only soluble Abeta is present and is associated with early cognitive, oxidative
+      and cholinergic changes.
+    biological_scale: MOLECULAR
+    onset: "2.5-3 months (pre-plaque)"
+    downstream:
+      - target: "Progressive amyloid plaque deposition"
+      - target: "Oxidative stress and cholinergic deficit"
+      - target: "Impaired synaptic plasticity and network hyperexcitability"
+    evidence:
+      - reference: PMID:24887203
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Elevated levels of the insoluble Aβ (1-42) were detected in the brain extracts of the transgenic animals as early as 3 months of age, prior to the Aβ plaque formation (pre-plaque stage).
+        explanation: Insoluble Abeta42 precedes plaques at 3 months.
+      - reference: PMID:22342520
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we used preplaque APPswe/PS1dE9 mice ages 2.5 and 3.5 months to examine alterations in cognitive function, oxidative stress, and cholinergic function. We found that only soluble Aβ, not insoluble Aβ, was detected in these preplaque APPswe/PS1dE9 mice.
+        explanation: Defines a pre-plaque stage with only soluble Abeta.
+
+  - name: "Progressive amyloid plaque deposition"
+    description: >-
+      Beta-amyloid is deposited as senile plaques from ~4 months (6-7 months per the originating
+      investigator), increasing progressively with age in hippocampus and cortex.
+    biological_scale: TISSUE
+    onset: "4 months (6-7 months per the originating investigator)"
+    locations:
+      - preferred_term: "brain"
+        term:
+          id: UBERON:0000955
+          label: "brain"
+      - preferred_term: "cerebral cortex"
+        term:
+          id: UBERON:0000956
+          label: "cerebral cortex"
+    downstream:
+      - target: "Beta-amyloid deposits in brain"
+      - target: "Cerebral amyloid angiopathy"
+      - target: "Plaque-associated microglial activation and astrogliosis"
+      - target: "Complement- and microglia-mediated synapse loss"
+    evidence:
+      - reference: PMID:17029828
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ex vivo histochemistry showed Abeta deposition by 4 months with a progressive increase in plaque number up to 12 months and a similar increase of Abeta levels.
+        explanation: Natural history of plaque deposition from 4 months.
+      - reference: PMID:19747158
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Here we showed that amyloid plaques were present at 4 months of age and increased with age."
+        explanation: Independent report of plaque onset at 4 months.
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The donating investigator reports that transgenic mice develop beta-amyloid deposits in brain by six to seven months of age."
+        explanation: Catalog's stated onset (6-7 months).
+
+  - name: "Cerebral amyloid angiopathy"
+    description: >-
+      Alongside parenchymal plaques, Abeta is deposited in the cerebral vasculature as CAA; CAA appears
+      early but progresses more slowly than in the Tg2576 model.
+    biological_scale: TISSUE
+    locations:
+      - preferred_term: "brain"
+        term:
+          id: UBERON:0000955
+          label: "brain"
+    downstream:
+      - target: "Cerebral amyloid angiopathy (vascular amyloid)"
+    evidence:
+      - reference: PMID:17029828
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In vivo multiphoton microscopy at weekly intervals showed increasing beta-amyloid deposition as CAA and plaques. Although first appearing at an early age, CAA progressed at a significantly slower rate than in the Tg2576 mice.
+        explanation: Documents CAA and its comparatively slow progression.
+
+  - name: "Plaque-associated microglial activation and astrogliosis"
+    description: >-
+      Plaques are surrounded by clustered activated microglia (from ~4 months) and reactive astrocytes
+      (from ~6 months); microglial proliferation increases ~4-fold around plaques.
+    biological_scale: CELLULAR
+    onset: "4-6 months"
+    cell_types:
+      - preferred_term: "microglial cell"
+        term:
+          id: CL:0000129
+          label: "microglial cell"
+      - preferred_term: "astrocyte"
+        term:
+          id: CL:0000127
+          label: "astrocyte"
+    downstream:
+      - target: "Chronic neuroinflammation and inflammasome activation"
+      - target: "Astrocytosis"
+      - target: "Microgliosis"
+    evidence:
+      - reference: PMID:19747158
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          CD11b-positive microglia clusters appeared in hippocampus and neocortex at 4 months of age and increased with age. Clustered glial fibrillary acidic protein (GFAP)-positive astrocytes were observed in hippocampus and cortex after 6 months of age and increased with age.
+        explanation: Time course of plaque-associated microgliosis and astrogliosis.
+      - reference: PMID:22262260
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In AD mice, the number of proliferating cells increased fourfold, coinciding with plaque appearance and its associated reactive gliosis and activation of microglia.
+        explanation: Plaque-coincident microglial proliferation.
+
+  - name: "Chronic neuroinflammation and inflammasome activation"
+    description: >-
+      Plaque-associated glia drive age-progressive cytokine induction (TNF-alpha from ~8 months, then
+      IL-1beta/IL-6/MCP-1) and NLRP3-inflammasome activation that itself contributes to amyloid
+      deposition and memory loss.
+    biological_scale: TISSUE
+    onset: "8-10 months"
+    downstream:
+      - target: "Complement- and microglia-mediated synapse loss"
+    evidence:
+      - reference: PMID:19747158
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Expression of TNF-alpha was detected at 8 months of age, while IL-1 beta, IL-6 and MCP-1 at 10 months."
+        explanation: Age-progressive cytokine induction.
+      - reference: PMID:23254930
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          NLRP3 inflammasome deficiency skewed microglial cells to an M2 phenotype and resulted in the decreased deposition of amyloid-β in the APP/PS1 model of Alzheimer's disease.
+        explanation: NLRP3 inflammasome activation contributes to amyloid pathology in this model.
+
+  - name: "Complement- and microglia-mediated synapse loss"
+    description: >-
+      Classical complement (C1q/C3) tags synapses and microglia prune them early, before overt plaques;
+      Abeta oligomers drive this process, and genetic/complement blockade rescues synapse (and later
+      neuron) loss.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "microglial cell"
+        term:
+          id: CL:0000129
+          label: "microglial cell"
+    downstream:
+      - target: "Age-dependent neuron and synapse loss"
+      - target: "Impaired spatial learning and memory"
+    evidence:
+      - reference: PMID:27033548
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here we show in mouse models that complement and microglia mediate synaptic loss early in AD. C1q, the initiating protein of the classical complement cascade, is increased and associated with synapses before overt plaque deposition.
+        explanation: Early complement/microglia-mediated synapse loss in AD models including APP/PS1.
+      - reference: PMID:28566429
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "C3 deficiency also protected APP/PS1 mice against age-dependent loss of synapses and neurons."
+        explanation: Complement C3 deletion rescues synapse and neuron loss in APP/PS1.
+
+  - name: "Impaired synaptic plasticity and network hyperexcitability"
+    description: >-
+      Transgenic mice show impaired transient hippocampal LTP and Abeta-driven neuronal
+      hyperexcitability with excitation-inhibition imbalance; fibrillar Abeta depolarizes pyramidal
+      cells and can culminate in epileptiform activity and seizures (prominent on the congenic B6
+      background).
+    biological_scale: CELLULAR
+    downstream:
+      - target: "Reduced hippocampal long-term potentiation"
+      - target: "Spontaneous seizures (congenic C57BL/6 background)"
+      - target: "Epileptiform EEG discharges (congenic C57BL/6 background)"
+    evidence:
+      - reference: PMID:18790549
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Blind studies of hippocampal slices from transgenic and wild type mice demonstrate that transgenic mice have impaired transient LTP and that the degree of impairment is not related to age from 3 to 12 months.
+        explanation: Impaired transient LTP in transgenic hippocampus.
+      - reference: PMID:33843674
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The most prominent findings include abnormal synaptic function and synaptic reorganization as well as changes in membrane threshold and spontaneous neuronal firing activities leading to generalized excitation-inhibition imbalances in larger neuronal circuits and networks.
+        explanation: Reviews the hyperexcitability/E-I imbalance phenotype in APPswe/PS1dE9 mice.
+      - reference: PMID:19295151
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In a subset of APdE9 mice, seizure phenotype was associated with a loss of calbindin-D28k immunoreactivity in dentate granular cells and ectopic expression of neuropeptide Y in mossy fibers.
+        explanation: Links Abeta pathology to hippocampal network remodeling and seizures.
+
+  - name: "Oxidative stress and cholinergic deficit"
+    description: >-
+      Pre-plaque soluble Abeta is accompanied by oxidative damage (decreased SOD/GSH-px, increased MDA
+      and protein carbonyls) and reduced acetylcholine/ChAT, correlating with early spatial-memory
+      impairment.
+    biological_scale: MOLECULAR
+    onset: "3.5 months"
+    evidence:
+      - reference: PMID:22342520
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          3.5-month-old APPswe/PS1dE9 mice exhibited spatial memory impairment in the Morris water maze, accompanied by significantly decreased acetylcholine (ACh), choline acetyltransferase (ChAT), superoxide dismutase (SOD), and glutathione peroxidase (GSH-px) as well as increased malondialdehyde (MDA) and protein carbonyls.
+        explanation: Early oxidative and cholinergic changes with memory deficit.
+
+  - name: "Mitochondrial and bioenergetic dysfunction with impaired mitophagy"
+    description: >-
+      Early downregulation of mitochondrial biogenesis/respiration genes (PGC-1alpha, OXPHOS) and
+      impaired mitophagy occur in the hippocampus; restoring mitophagy lowers Abeta and rescues
+      cognition.
+    biological_scale: CELLULAR
+    onset: "3-6 months"
+    downstream:
+      - target: "Impaired glucose tolerance"
+    evidence:
+      - reference: PMID:24887203
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          mRNA and protein analysis reveals a significant downregulation of genes essential for mitochondrial replication and respiratory function, including PGC-1α in hippocampal extracts of APP/PS1 mice, compared to age-matched wild-type controls at 3 and 6 months of age.
+        explanation: Early mitochondrial/bioenergetic gene downregulation.
+      - reference: PMID:30742114
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Mitophagy diminishes insoluble Aβ1-42 and Aβ1-40 and prevents cognitive impairment in an APP/PS1 mouse model through microglial phagocytosis of extracellular Aβ plaques and suppression of neuroinflammation.
+        explanation: Impaired mitophagy is pathogenic; restoring it reduces Abeta in APP/PS1.
+
+  - name: "Autophagy-lysosomal dysfunction"
+    description: >-
+      Dystrophic neurons accumulate autophagic vesicles, indicating a terminal failure of the
+      autophagic-lysosomal pathway; this is aggravated by loss of Nrf2.
+    biological_scale: CELLULAR
+    evidence:
+      - reference: PMID:25158693
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          these transgenic mice displayed a large accumulation of autophagic vesicles within dystrophic neurons in cortex and hippocampus, indicating a terminal failure in the autophagic process.
+        explanation: Terminal autophagic failure in dystrophic neurons.
+      - reference: PMID:25316599
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Finally, neurons in the APP/PS1/Nrf2-/- mice had increased accumulation of multivesicular bodies, endosomes, and lysosomes.
+        explanation: Endosomal-lysosomal accumulation, enhanced without Nrf2.
+
+  - name: "Impaired adult hippocampal neurogenesis"
+    description: >-
+      Adult hippocampal neurogenesis is impaired very early (by ~2 months), reflecting both intrinsic
+      neural-progenitor defects and a hostile neurogenic niche with high tau phosphorylation.
+    biological_scale: CELLULAR
+    onset: "2 months"
+    evidence:
+      - reference: PMID:20209626
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We now report that transgenic mice harboring familial Alzheimer's disease-linked mutant APPswe/PS1DeltaE9 exhibit severe impairments in neurogenesis that are evident as early as 2 months of age.
+        explanation: Early impairment of adult neurogenesis.
+
+  - name: "Age-dependent neuron and synapse loss"
+    description: >-
+      With age the model develops hippocampal volume and neuron loss, reduced synaptophysin and
+      astrocyte atrophy; neuron loss is complement-dependent (rescued by C3 deletion). It is modest and
+      late relative to human AD.
+    biological_scale: TISSUE
+    onset: "16-24 months"
+    locations:
+      - preferred_term: "brain"
+        term:
+          id: UBERON:0000955
+          label: "brain"
+    downstream:
+      - target: "Age-dependent neuron loss"
+    evidence:
+      - reference: PMID:27439903
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte atrophy were also observed in aged APP/PS1 mice.
+        explanation: Aged mice show hippocampal atrophy and neuron/synapse loss.
+      - reference: PMID:28566429
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "C3 deficiency also protected APP/PS1 mice against age-dependent loss of synapses and neurons."
+        explanation: Neuron loss is age-dependent and complement-mediated.
+
+phenotypes:
+  - name: "Beta-amyloid deposits in brain"
+    phenotype_term:
+      preferred_term: "amyloid beta deposits"
+      term:
+        id: MP:0003329
+        label: "amyloid beta deposits"
+    description: "Senile plaques from ~4 months, increasing progressively to at least 12 months."
+    onset: "4 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:17029828
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ex vivo histochemistry showed Abeta deposition by 4 months with a progressive increase in plaque number up to 12 months and a similar increase of Abeta levels.
+        explanation: Quantifies plaque onset and progression.
+
+  - name: "Cerebral amyloid angiopathy (vascular amyloid)"
+    phenotype_term:
+      preferred_term: "cerebral amyloid angiopathy"
+      term:
+        id: MP:0004254
+        label: "cerebral amyloid angiopathy"
+    description: "Vascular Abeta (CAA) present from an early age, progressing more slowly than in Tg2576."
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:17029828
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In vivo multiphoton microscopy at weekly intervals showed increasing beta-amyloid deposition as CAA and plaques. Although first appearing at an early age, CAA progressed at a significantly slower rate than in the Tg2576 mice.
+        explanation: Reports CAA in the model.
+
+  - name: "Impaired spatial learning and memory"
+    phenotype_term:
+      preferred_term: "impaired spatial learning"
+      term:
+        id: MP:0012307
+        label: "impaired spatial learning"
+    description: >-
+      Spatial learning/memory deficits in water-maze and related tasks; reported from ~6 months in some
+      cohorts, though one study found no deficit at 6 months (only at 18 months).
+    onset: "6-12 months (disputed; see modifiers/limitations)"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:21513747
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          the middle-aged APPswe/PS1dE9 mice exhibited spatial learning and memory deficits in the water maze test and long-term contextual memory deficits in the step-down passive avoidance test.
+        explanation: Spatial and contextual memory deficits at 12 months.
+      - reference: PMID:15755686
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          At 6 months of age, APPswe/PS1dE9 double-transgenic mice showed visible plaque deposition; however, all genotypes, including double-transgenic mice, were indistinguishable from nontransgenic animals in all cognitive measures.
+        explanation: No cognitive deficit at 6 months in this cohort, disputing early onset.
+
+  - name: "Reduced hippocampal long-term potentiation"
+    phenotype_term:
+      preferred_term: "reduced long-term potentiation"
+      term:
+        id: MP:0001473
+        label: "reduced long-term potentiation"
+    description: "Impaired transient LTP in hippocampal slices, independent of age from 3 to 12 months."
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:18790549
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Blind studies of hippocampal slices from transgenic and wild type mice demonstrate that transgenic mice have impaired transient LTP and that the degree of impairment is not related to age from 3 to 12 months.
+        explanation: Reports reduced LTP.
+
+  - name: "Spontaneous seizures (congenic C57BL/6 background)"
+    phenotype_term:
+      preferred_term: "seizures"
+      term:
+        id: MP:0002064
+        label: "seizures"
+    description: >-
+      On the congenic C57BL/6 background, mice have a high incidence of unprovoked seizures by 3-4.5
+      months; absent on the mixed B6;C3H background.
+    onset: "3-4.5 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo, congenic C57BL/6 (N9B6); stock MMRRC:034832-JAX"
+    evidence:
+      - reference: MMRRC:034832-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Hemizygous mice on the C57BL/6 background (N9B6) exhibit a high incidence of seizures, as detected by video-EEG. 25% of transgenic mice, 3 to 3.5 months in age, exhibit at least 1 seizure. By 4.5 months of age, seizure incidence increases to 55%.
+        explanation: Catalog documents the congenic-background seizure phenotype for this stock.
+      - reference: PMID:19295151
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In two recording episodes at the onset of amyloid beta (Abeta) pathogenesis (3 and 4.5 months of age), at least one unprovoked seizure was detected in 65% of APdE9 mice, of which 46% had multiple seizures and 38% had a generalized seizure. None of the wild-type mice had seizures.
+        explanation: Primary report cited by the catalog for the seizure phenotype.
+
+  - name: "Epileptiform EEG discharges (congenic C57BL/6 background)"
+    phenotype_term:
+      preferred_term: "abnormal brain wave pattern"
+      term:
+        id: MP:0004994
+        label: "abnormal brain wave pattern"
+    description: >-
+      Video-EEG shows spontaneous epileptiform discharges on the congenic C57BL/6J background (N13);
+      sodium-channel-blocking antiepileptic drugs reduce their frequency.
+    onset: "17-18 weeks"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo, congenic C57BL/6J (N13); stock MMRRC:034832-JAX"
+    evidence:
+      - reference: MMRRC:034832-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Hemizygous mice, on the congenic C57BL/6J background (N13), 17-18 weeks in age, exhibit epileptiform discharges as detected by video-EEG. Mortality was 38% (6/16) and some mutant mice experienced spontaneous seizures during the experiments.
+        explanation: Catalog documents epileptiform EEG on the congenic background.
+      - reference: PMID:21300523
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our data show that each treatment reduced the number of spontaneous electrographic EDs."
+        explanation: AEDs reduce epileptiform discharges (primary report cited by catalog).
+
+  - name: "Premature death"
+    phenotype_term:
+      preferred_term: "premature death"
+      term:
+        id: MP:0002083
+        label: "premature death"
+    description: >-
+      Substantial premature mortality is reported, strongly background-dependent: 10-15% to 38% on the
+      congenic C57BL/6 background, and ~35% before 6 months in one mixed-model cohort.
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: MMRRC:034832-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          10-15% mortality is reported for transgenic mice on the congenic (N9) C57BL/6 background (Minkeviciene et al. J Neurosci. 2009).
+        explanation: Catalog reports mortality on the congenic background of this stock.
+      - reference: PMID:21788993
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The pre-mature death rate of transgenic mice was approximately 35% before 6-month age, and high levels of Aβ(1-40) and Aβ(1-42) were detected in these dead mice brains with a ratio of 1:10.
+        explanation: Reports ~35% premature death before 6 months.
+
+  - name: "Astrocytosis"
+    phenotype_term:
+      preferred_term: "astrocytosis"
+      term:
+        id: MP:0003354
+        label: "astrocytosis"
+    description: "Clustered reactive GFAP+ astrocytes around plaques from ~6 months, increasing with age."
+    onset: "6 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:19747158
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Clustered glial fibrillary acidic protein (GFAP)-positive astrocytes were observed in hippocampus and cortex after 6 months of age and increased with age.
+        explanation: Reports reactive astrocytosis.
+
+  - name: "Microgliosis"
+    phenotype_term:
+      preferred_term: "microgliosis"
+      term:
+        id: MP:0008918
+        label: "microgliosis"
+    description: "Clustered activated CD11b+ microglia around plaques from ~4 months; microglial proliferation increases ~4-fold."
+    onset: "4 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:22262260
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The proliferation of microglia contributes to the rapid accumulation of microglia around plaques and may play a role in limitating plaque expansion."
+        explanation: Reports plaque-associated microgliosis.
+
+  - name: "Impaired object and social recognition memory"
+    phenotype_term:
+      preferred_term: "abnormal object recognition memory"
+      term:
+        id: MP:0001458
+        label: "abnormal object recognition memory"
+    description: "Impaired novel-object and social recognition relative to wild-type-like littermates."
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:24577515
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Vehicle-treated APPxPS1 mice demonstrated impairments in social recognition and novel object recognition compared to wild type-like mice.
+        explanation: Object and social recognition deficits.
+
+  - name: "Hyperactivity"
+    phenotype_term:
+      preferred_term: "hyperactivity"
+      term:
+        id: MP:0001399
+        label: "hyperactivity"
+    description: >-
+      Task-dependent hyperlocomotion/hyperactivity reported in several cohorts (though other studies
+      report hypoactivity at older ages; see limitations).
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:23419740
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "APPxPS1 males displayed task-dependent hyperlocomotion and anxiety behaviours and exhibited social recognition memory impairments compared to wild type-like littermates."
+        explanation: Reports task-dependent hyperlocomotion.
+      - reference: PMID:23295401
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "Beginning at approximately 9 months of age, the transgenic group exhibited hypoactivity in the open field which continued throughout."
+        explanation: Opposite direction (hypoactivity) in another cohort.
+
+  - name: "Impaired glucose tolerance"
+    phenotype_term:
+      preferred_term: "impaired glucose tolerance"
+      term:
+        id: MP:0005293
+        label: "impaired glucose tolerance"
+    description: "Glucose intolerance by 6 months, part of a brain insulin-signaling and energy-metabolism phenotype."
+    onset: "6 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:24887203
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          6 month-old APP/PS1 mice demonstrated impaired cognitive ability, were glucose intolerant and showed a significant reduction in hippocampal Insr and Irs2 transcripts.
+        explanation: Reports glucose intolerance at 6 months.
+
+  - name: "Age-dependent neuron loss"
+    phenotype_term:
+      preferred_term: "neuron degeneration"
+      term:
+        id: MP:0003224
+        label: "neuron degeneration"
+    description: "Reduced hippocampal neuronal number and volume in aged mice; complement-dependent."
+    onset: "16-24 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:27439903
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte atrophy were also observed in aged APP/PS1 mice.
+        explanation: Reports neuron loss in aged mice.
+
+  - name: "Retinal amyloid deposition with reduced electroretinogram response"
+    phenotype_term:
+      preferred_term: "abnormal electroretinogram waveform feature"
+      term:
+        id: MP:0012029
+        label: "abnormal electroretinogram waveform feature"
+    description: >-
+      Aged mice accumulate thioflavine-S+ retinal plaques (appearing earlier/more in females) with
+      reduced ERG a- and b-wave amplitudes and retinal neurodegeneration.
+    onset: "12 months"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo"
+    evidence:
+      - reference: PMID:18791173
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          ERG recordings revealed a significant reduction in the amplitudes of a- and b-waves in aged APPswe/PS1DeltaE9 tg compared to ntg littermates.
+        explanation: Functional retinal deficit by ERG.
+      - reference: PMID:18566467
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The results suggest that amyloid-beta causes neurodegeneration in the retina of the doubly mutant transgenic mouse model of AD."
+        explanation: Retinal neurodegeneration attributed to Abeta.
+
+human_alignment:
+  - dismech_entry: Alzheimer_Disease
+    target: "Amyloid Plaque Formation"
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      The defining feature of the model: progressive Abeta plaque deposition from ~4 months, driven by
+      elevated Abeta42, closely reproducing the human amyloid plaque process.
+    model_mechanisms:
+      - "Progressive amyloid plaque deposition"
+      - "Elevated Abeta production with a shift toward Abeta42"
+      - "Beta-amyloid deposits in brain"
+    evidence:
+      - reference: PMID:17029828
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The consistent and early onset of beta-amyloid accumulation in the APPswe/PS1dE9 model confirms its utility for studies of biochemical and pathological mechanisms underlying beta-amyloid deposition, as well as exploring new therapeutic treatments.
+        explanation: Establishes the model as a faithful amyloid-deposition model.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Neurofibrillary Tangle Formation"
+    relationship: FAILS_TO_RECAPITULATE
+    fidelity: LOW
+    description: >-
+      As an APP/PS1 amyloidosis model it shows tau hyperphosphorylation but not frank neurofibrillary
+      tangles; robust tangle pathology requires crossing to a mutant-tau transgenic line.
+    limitations: >-
+      No endogenous tau tangle pathology; tangles appear only when the APP/PS1 array is combined with a
+      human mutant-tau transgene. Users needing tangles must use a cross.
+    model_mechanisms:
+      - "Elevated Abeta production with a shift toward Abeta42"
+    evidence:
+      - reference: PMID:25933409
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In general, mouse models relevant to EOAD recapitulate amyloidosis, show only limited amounts of NFTs and neuronal cell dysfunction and low but significant levels of seizure susceptibility.
+        explanation: States that EOAD models of this class show only limited neurofibrillary tangles.
+      - reference: PMID:28500862
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          To further explore this effect, we combined mice carrying the APP/PS1 transgene array that develop plaques with rTg4510 mice carrying the P301L mutant human tau transgene that develop extensive tau pathology with age.
+        explanation: Tau/tangle pathology is supplied by a separate tau transgene, not by APP/PS1.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Synaptic Dysfunction"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      The model reproduces early synapse loss and impaired transient LTP, but basal synaptic
+      transmission and sustained LTP can be preserved, and memory deficits are not always tied to
+      measured synaptic transmission.
+    limitations: >-
+      Synaptic deficits are partial: one study found impaired transient (not sustained) LTP and no
+      change in basal transmission, with episodic-memory deficits dissociated from synaptic
+      transmission.
+    model_mechanisms:
+      - "Complement- and microglia-mediated synapse loss"
+      - "Impaired synaptic plasticity and network hyperexcitability"
+      - "Reduced hippocampal long-term potentiation"
+    evidence:
+      - reference: PMID:27033548
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "C1q is necessary for the toxic effects of soluble β-amyloid (Aβ) oligomers on synapses and hippocampal long-term potentiation."
+        explanation: Abeta-driven synapse and LTP impairment occurs in the model.
+      - reference: PMID:18790549
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The accumulation of beta-amyloid and the episodic memory deficits, both of which increased with age, were not accompanied by an alteration in synaptic transmission or sustained LTP in the in vitro hippocampal slices.
+        explanation: Shows the synaptic phenotype is partial (sustained LTP/transmission preserved).
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Neuroinflammation"
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      Plaque-associated microglial/astrocyte activation, age-progressive cytokine induction and NLRP3
+      inflammasome activation closely reproduce AD neuroinflammation.
+    model_mechanisms:
+      - "Plaque-associated microglial activation and astrogliosis"
+      - "Chronic neuroinflammation and inflammasome activation"
+      - "Astrocytosis"
+      - "Microgliosis"
+    evidence:
+      - reference: PMID:23254930
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          NLRP3 inflammasome deficiency skewed microglial cells to an M2 phenotype and resulted in the decreased deposition of amyloid-β in the APP/PS1 model of Alzheimer's disease.
+        explanation: Inflammasome-driven neuroinflammation contributes to pathology in the model.
+      - reference: PMID:19747158
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These results demonstrate amyloid plaques and its associated inflammatory response developed at early stage of life and progressively increased with age, both activated glia and neurons are involved in chronic inflammation in AD."
+        explanation: Documents progressive neuroinflammation.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Oxidative Stress"
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Pre-plaque mice show oxidative damage (reduced SOD/GSH-px, increased MDA and protein carbonyls)
+      correlated with soluble Abeta and early memory impairment.
+    model_mechanisms:
+      - "Oxidative stress and cholinergic deficit"
+    evidence:
+      - reference: PMID:22342520
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Collectively, this study provides direct evidence that increased oxidative damage and cholinergic dysfunction may be early pathological responses to soluble Aβ and involved in early memory deficits in the preplaque stage of AD.
+        explanation: Reports oxidative stress as an early response to soluble Abeta.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Mitochondrial Quality-Control Failure"
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Impaired mitophagy and downregulated mitochondrial biogenesis/respiration genes are present;
+      enhancing mitophagy lowers Abeta and rescues cognition.
+    model_mechanisms:
+      - "Mitochondrial and bioenergetic dysfunction with impaired mitophagy"
+    evidence:
+      - reference: PMID:30742114
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Mitophagy diminishes insoluble Aβ1-42 and Aβ1-40 and prevents cognitive impairment in an APP/PS1 mouse model through microglial phagocytosis of extracellular Aβ plaques and suppression of neuroinflammation.
+        explanation: Impaired mitophagy is a modifiable pathogenic layer in APP/PS1.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Autophagy-Lysosomal Dysfunction"
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Dystrophic neurons accumulate autophagic vesicles and endosomal-lysosomal structures, indicating
+      a terminal failure of autophagic clearance.
+    model_mechanisms:
+      - "Autophagy-lysosomal dysfunction"
+    evidence:
+      - reference: PMID:25158693
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          these transgenic mice displayed a large accumulation of autophagic vesicles within dystrophic neurons in cortex and hippocampus, indicating a terminal failure in the autophagic process.
+        explanation: Terminal autophagic-lysosomal failure in the model.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Complement-Mediated Microglial Synapse Elimination"
+    relationship: RECAPITULATES
+    fidelity: HIGH
+    description: >-
+      Classical complement (C1q/C3/CR3) and microglia mediate early synapse loss before plaques; C3
+      deletion rescues synapse and neuron loss, directly demonstrating the mechanism in this model.
+    model_mechanisms:
+      - "Complement- and microglia-mediated synapse loss"
+    evidence:
+      - reference: PMID:27033548
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Inhibition of C1q, C3, or the microglial complement receptor CR3 reduces the number of phagocytic microglia, as well as the extent of early synapse loss.
+        explanation: Complement/microglia mediate synapse loss in the model.
+      - reference: PMID:28566429
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "C3 deficiency also protected APP/PS1 mice against age-dependent loss of synapses and neurons."
+        explanation: Genetic complement blockade rescues the phenotype in APP/PS1.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Cortical and Entorhinal Neuronal Loss"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: >-
+      Age-dependent neuron loss and hippocampal atrophy occur, but are modest and late and do not
+      reproduce the early, selective entorhinal layer-II loss of human AD.
+    limitations: >-
+      Neuron loss is modest and late (aged mice) and not region-selective for entorhinal cortex; the
+      human pattern of early entorhinal/cortical loss is not reproduced.
+    model_mechanisms:
+      - "Age-dependent neuron and synapse loss"
+      - "Age-dependent neuron loss"
+    evidence:
+      - reference: PMID:27439903
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte atrophy were also observed in aged APP/PS1 mice.
+        explanation: Neuron loss occurs but only in aged animals.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Vascular Dysfunction"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Endothelial dysfunction precedes amyloid pathology and cerebral blood-volume changes occur;
+      however, aortic stiffness at amyloid onset is female-specific, so the vascular phenotype is
+      partial and sex-dependent.
+    limitations: >-
+      Vascular changes are partial and sex-dependent (aortic stiffness seen only in females at amyloid
+      onset); not all vascular features are reproduced.
+    model_mechanisms:
+      - "Cerebral amyloid angiopathy"
+    evidence:
+      - reference: PMID:38862757
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We observed that endothelial dysfunction occurred prior to the onset of amyloid pathology irrespective of sex. However, during the onset of amyloid pathology, only female APP/PS1 mice had vascular stiffness in the aorta.
+        explanation: Endothelial dysfunction precedes amyloid; stiffness is female-specific.
+      - reference: PMID:19130883
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "These data underline the importance of vascular factors in the APP/PS1 mouse model of AD pathology."
+        explanation: Vascular (cerebral blood volume) changes are part of the model's pathology.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Interneuron Dysfunction and Network Hypersynchrony"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Abeta produces neuronal hyperexcitability, excitation-inhibition imbalance and network
+      hypersynchrony (seizures on the congenic background), with interneuron/granule-cell remodeling;
+      the specific PV-interneuron/Nav1.1 mechanism is not demonstrated in these abstracts.
+    limitations: >-
+      Network hypersynchrony and E-I imbalance are reproduced (background-dependent), but the specific
+      parvalbumin-interneuron/Nav1.1 mechanism of the human node is not shown in the available
+      abstracts.
+    model_mechanisms:
+      - "Impaired synaptic plasticity and network hyperexcitability"
+      - "Spontaneous seizures (congenic C57BL/6 background)"
+    evidence:
+      - reference: PMID:33843674
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The most prominent findings include abnormal synaptic function and synaptic reorganization as well as changes in membrane threshold and spontaneous neuronal firing activities leading to generalized excitation-inhibition imbalances in larger neuronal circuits and networks.
+        explanation: Documents E-I imbalance and network hyperexcitability.
+      - reference: PMID:19295151
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In a subset of APdE9 mice, seizure phenotype was associated with a loss of calbindin-D28k immunoreactivity in dentate granular cells and ectopic expression of neuropeptide Y in mossy fibers.
+        explanation: Interneuron/granule-cell remodeling accompanies the hypersynchrony.
+
+  - dismech_entry: Alzheimer_Disease
+    target: "Senescent Cell Accumulation"
+    relationship: RECAPITULATES
+    fidelity: MODERATE
+    description: >-
+      Plaque-associated oligodendrocyte progenitor cells adopt a senescence-like phenotype; senolytic
+      clearance reduces neuroinflammation, Abeta load and cognitive deficits.
+    evidence:
+      - reference: PMID:30936558
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Senolytic treatment of AD mice selectively removed senescent cells from the plaque environment, reduced neuroinflammation, lessened Aβ load, and ameliorated cognitive deficits.
+        explanation: Senescent cells accumulate in the plaque environment and their removal is beneficial.
+
+modifiers:
+  - name: "Genetic background sets seizure susceptibility and mortality (congenic B6 vs mixed B6;C3H)"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      The single biggest difference between the two MMRRC stocks: on the congenic C57BL/6 background
+      (034832-JAX) mice have a high incidence of unprovoked seizures (25% by 3-3.5 months, 55% by 4.5
+      months), epileptiform EEG and 10-38% mortality, whereas on the mixed B6;C3H background
+      (034829-JAX) they show no seizure phenotype. A seizure-prone DBA/2J background is even more lethal
+      (~70% dead at 2-3 months) yet shows reduced plaque deposition, underscoring strong
+      background-dependence of both excitability and amyloid.
+    affects:
+      - "Spontaneous seizures (congenic C57BL/6 background)"
+      - "Epileptiform EEG discharges (congenic C57BL/6 background)"
+      - "Premature death"
+      - "Impaired synaptic plasticity and network hyperexcitability"
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    evidence:
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          APP/PS1 hemizygotes on a C57BL/6;C3H (B6C3) genetic background do not exhibit any seizure phenotype. Please note that hemizygous mice on a C57BL/6 (B6) background (N9B6) exhibit a high incidence of seizures (see MMRRC 034828).
+        explanation: Catalog states the mixed-background stock has no seizures while the B6 background does.
+      - reference: MMRRC:034832-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Hemizygous mice on the C57BL/6 background (N9B6) exhibit a high incidence of seizures, as detected by video-EEG. 25% of transgenic mice, 3 to 3.5 months in age, exhibit at least 1 seizure. By 4.5 months of age, seizure incidence increases to 55%.
+        explanation: Catalog documents the congenic-background seizure phenotype of this stock.
+      - reference: PMID:25933409
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Our study shows that DBA/2J.APPswePSEN1de9 mice are significantly more prone to premature lethality, likely to due to lethal seizures, compared to B6.APPswePSEN1de9 mice-70% of DBA/2J.APPswePSEN1de9 mice die between 2-3 months of age. Of the DBA/2J.APPswePSEN1de9 mice that survived to 6 months of age, plaque deposition was greatly reduced compared to age-matched B6.APPswePSEN1de9 mice.
+        explanation: A third background shows background strongly modifies both lethal seizures and plaque load.
+
+  - name: "Genetic background shapes amyloid and glial pathology"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      Both distributed stocks carry the same transgene but on different backgrounds; reviews of the
+      line specifically flag the effect of genetic background on Abeta pathology, and spatial-memory
+      and locomotor deficits reported for the line are noted to depend on sex and background.
+    affects:
+      - "Progressive amyloid plaque deposition"
+      - "Impaired spatial learning and memory"
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    evidence:
+      - reference: PMID:33634529
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          We first give an overview of the model; that is, how it was generated, which cells express the transgenes, and the effect of its genetic background on Aβ pathology.
+        explanation: Review (citing both stocks) highlights background effects on amyloid pathology.
+      - reference: PMID:23419740
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          suggests that spatial learning and memory deficits reported in earlier studies are dependent on the sex and genetic background of the APPxPS1 mouse line used.
+        explanation: Behavioral deficits depend on background (and sex) in this line.
+
+  - name: "Sex: females generally show earlier and greater amyloid pathology"
+    modifier_type: SEX
+    description: >-
+      Across cohorts, female APP/PS1 mice tend to have higher amyloid plaque load and associated
+      microglial activation (e.g. ~10-fold higher cerebellar amyloid at 15 months, higher hippocampal
+      plaque load, glycolytic microglia linked to increased amyloidosis). One study found no sex
+      difference in memory deficits at 9 months, so the behavioral consequence is not uniform.
+    affects:
+      - "Beta-amyloid deposits in brain"
+      - "Impaired spatial learning and memory"
+    evidence:
+      - reference: PMID:34112929
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Microglia from female APP/PS1 mice were glycolytic and less phagocytic and associated with increased amyloidosis whereas microglia from males were amoeboid and this was also the case in post-mortem tissue from male AD patients, where plaque load was reduced.
+        explanation: Female microglial state is associated with increased amyloidosis.
+      - reference: PMID:27567877
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The accumulation of amyloid in the cerebellum differentially affects males and females of the AβPP/PS1 transgenic line, which was found to be ten-fold higher in 15-month-old females.
+        explanation: Markedly higher amyloid in aged females.
+      - reference: PMID:35294867
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: "we conclude that there are no sex dependent memory deficit differences in this AD mouse model at this age."
+        explanation: No sex difference in memory at 9 months, so the sex effect is not uniform across readouts.
+
+  - name: "Age: soluble Abeta and early deficits precede plaques and inflammation"
+    modifier_type: AGE
+    description: >-
+      Soluble Abeta, oxidative stress, cholinergic changes and impaired neurogenesis appear pre-plaque
+      (2-3.5 months); plaques from ~4 months; glial cytokines from 8-10 months. Cognitive-deficit onset
+      is debated (reported from ~3.5-6 months in some studies but only at 18 months in another).
+    affects:
+      - "Early accumulation of soluble Abeta before plaques"
+      - "Progressive amyloid plaque deposition"
+      - "Impaired spatial learning and memory"
+    evidence:
+      - reference: PMID:22342520
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          A large body of evidence has shown that cognitive deficits occur early, before amyloid plaque deposition, suggesting that soluble amyloid-β protein (Aβ) contributes to the development of early cognitive dysfunction in Alzheimer disease (AD).
+        explanation: Pre-plaque soluble Abeta linked to early deficits.
+      - reference: PMID:15755686
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          At 6 months of age, APPswe/PS1dE9 double-transgenic mice showed visible plaque deposition; however, all genotypes, including double-transgenic mice, were indistinguishable from nontransgenic animals in all cognitive measures.
+        explanation: Contradicts early cognitive onset (no deficit at 6 months here).
+
+  - name: "Environment: diet, microbiome and enrichment modulate amyloid and cognition"
+    modifier_type: ENVIRONMENT
+    description: >-
+      High-fat diet worsens amyloid, inflammation and behavior; perturbing the gut microbiome
+      (antibiotics) reduces brain Abeta; environmental enrichment lowers tau/oligomeric Abeta and
+      rescues neurogenesis. These are robust, reproducible modifiers across both stocks' citing papers.
+    affects:
+      - "Progressive amyloid plaque deposition"
+      - "Impaired spatial learning and memory"
+    evidence:
+      - reference: PMID:32555372
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "The Hfd led to increases in amyloid-beta monomers and plaques in APP/PS1 mice, as well as increased brain inflammation."
+        explanation: High-fat diet worsens amyloid and inflammation.
+      - reference: PMID:28874832
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We show that early post-natal (P) ABX treatment (P14-P21) results in long-term alterations of gut microbial genera (predominantly Lachnospiraceae and S24-7) and reduction in brain Aβ deposition in aged APPSWE/PS1ΔE9 mice.
+        explanation: Microbiome perturbation reduces brain Abeta.
+      - reference: PMID:20086049
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Enhanced neurogenesis was accompanied by a significant reduction in levels of hyperphosphorylated tau and oligomeric Abeta, the precursors of AD hallmarks, in the hippocampus and cortex of enriched mice.
+        explanation: Environmental enrichment lowers Abeta/tau and rescues neurogenesis.
+
+  - name: "Zygosity: distributed and maintained as hemizygote"
+    modifier_type: ZYGOSITY
+    description: >-
+      Both stocks are maintained hemizygous (bred to wildtype siblings or B6C3F1/J); the homozygous
+      state has not been evaluated.
+    affects:
+      - "Transgene-driven expression of APPswe and PS1-dE9 in CNS neurons"
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    evidence:
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "When maintaining a live colony, hemizygotes may be bred with wildtype siblings."
+        explanation: Catalog maintenance instruction (hemizygous).
+
+applications:
+  - name: "Preclinical testing of anti-amyloid and disease-modifying therapeutics"
+    description: >-
+      Widely used to test drugs, diets and other interventions for effects on amyloid load,
+      neuroinflammation and cognition.
+    evidence:
+      - reference: PMID:17029828
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          The consistent and early onset of beta-amyloid accumulation in the APPswe/PS1dE9 model confirms its utility for studies of biochemical and pathological mechanisms underlying beta-amyloid deposition, as well as exploring new therapeutic treatments.
+        explanation: States the model's utility for mechanism and therapeutic studies.
+
+  - name: "Studying amyloid deposition mechanisms and its glial/inflammatory response"
+    description: "Used to dissect microglial clearance, complement, and inflammasome contributions to amyloid pathology."
+    evidence:
+      - reference: PMID:23254930
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          These results show an important role for the NLRP3/caspase-1 axis in the pathogenesis of Alzheimer's disease, and suggest that NLRP3 inflammasome inhibition represents a new therapeutic intervention for the disease.
+        explanation: The model is used to establish inflammasome contribution to AD pathology.
+
+  - name: "Modeling amyloid-associated network hyperexcitability and epilepsy (congenic background)"
+    description: >-
+      On the congenic C57BL/6 background the line is used to study Abeta-driven hyperexcitability,
+      seizures and antiepileptic responses.
+    evidence:
+      - reference: PMID:21300523
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Here we addressed this question by investigating whether common antiepileptic drugs (AEDs) that block sodium channels, including carbamazepine (CBZ), phenytoin (DPH), or valproic acid (VPA) have any effect on spontaneous seizures or EDs in APdE9 mice.
+        explanation: Used to study seizures and antiepileptic drug responses.
+
+  - name: "Studying AD-metabolic comorbidity (diet, insulin resistance)"
+    description: "Used with high-fat diet/metabolic challenge to study interactions between metabolic stress and amyloid pathology."
+    evidence:
+      - reference: PMID:30096853
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our study demonstrates the pivotal role of AD-related pathology in augmenting HFD-induced insulin and leptin resistance and impairing hypothalamic regulation of energy homeostasis."
+        explanation: Used as a model of AD-metabolic interaction.
+
+  - name: "Longitudinal in vivo amyloid and neuroinflammation imaging"
+    description: "Used for longitudinal PET/MRI of amyloid load and neuroinflammation, with the caveat that plaque structure affects some tracers."
+    evidence:
+      - reference: PMID:25680265
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We studied concomitantly the level of neuroinflammation and β-amyloid (Aβ) load in the APPswePS1dE9 transgenic mouse model of Alzheimer's disease using positron emission tomography.
+        explanation: Used for longitudinal in vivo amyloid/neuroinflammation imaging.
+
+limitations:
+  - name: "Amyloid model without neurofibrillary tangles"
+    description: >-
+      The line reproduces amyloidosis but not tau neurofibrillary tangles; tangle pathology requires
+      crossing to a mutant-tau transgenic line.
+    evidence:
+      - reference: PMID:25933409
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In general, mouse models relevant to EOAD recapitulate amyloidosis, show only limited amounts of NFTs and neuronal cell dysfunction and low but significant levels of seizure susceptibility.
+        explanation: Limited tangle and neuronal-loss pathology in this class of model.
+
+  - name: "Plaque structure differs from human AD (imaging and composition)"
+    description: >-
+      Abeta plaques bind the clinical PET tracer 11C-PIB poorly, and plaque iron/glial composition
+      differs from human AD, limiting translational imaging and some comparisons.
+    evidence:
+      - reference: PMID:23833271
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          no increases in (11)C-PIB retention were observed in aging Tg2576 or APP(swe)-PS1(dE9) mice in vivo, although in the latter, extensive Aβ deposition was already observed at 9 mo of age with immunohistochemistry.
+        explanation: Plaques do not bind 11C-PIB despite extensive deposition.
+      - reference: PMID:26257600
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          an association between focal iron deposition and Aβ plaques is found ubiquitously throughout the AD tissue and is not observed in the APP/PS1 mouse model.
+        explanation: Plaque iron composition differs from human AD.
+
+  - name: "Cognitive-deficit onset is inconsistent across studies"
+    description: >-
+      Reported onset of spatial-memory deficits ranges from pre-plaque ages to only 18 months, and
+      water-maze deficits can be confounded by thigmotaxis/floating, so reported onset should be
+      interpreted cautiously.
+    evidence:
+      - reference: PMID:15755686
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          At 6 months of age, APPswe/PS1dE9 double-transgenic mice showed visible plaque deposition; however, all genotypes, including double-transgenic mice, were indistinguishable from nontransgenic animals in all cognitive measures.
+        explanation: Shows no cognitive deficit at 6 months, contrary to other reports.
+      - reference: PMID:23295401
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Latency to locate the platform and swim path length were longer in the transgenic group; however, these appeared to be more related to increased floating and thigmotactic behavior and only partially related to a cognitive impairment.
+        explanation: Water-maze deficits partly reflect non-cognitive behaviors.
+
+  - name: "Mixed-background stock (034829) has a non-replicable genome"
+    description: >-
+      The B6;C3H stock's genome is not replicable (neither parental background reaches 80%), and it
+      shows a mixed-background tail phenotype; results may be less reproducible than for the congenic
+      stock.
+    evidence:
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Neither parental background contributes at least 80% of the genome in homozygosity. C3H/HeJ and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable.
+        explanation: GQC states the mixed-background genome is not replicable.
+      - reference: MMRRC:034829-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          These animals also display a slight alteration in their tail phenotype that is believed to be due to the mixed genetic background of the strain and is not related to transgene expression.
+        explanation: Mixed-background tail phenotype noted for this stock.
+
+  - name: "Retinal and peripheral phenotypes reported only in aged mice; background not resolved"
+    description: >-
+      Retinal amyloid/degeneration and metabolic phenotypes are reported in aged mice and attributed to
+      Abeta; the abstracts do not resolve whether these differ between the mixed and congenic stocks or
+      reflect background-strain alleles, so the pack cannot assign them to one stock.
+    evidence:
+      - reference: PMID:18566467
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Amyloid-beta deposits accumulate with age in the retina of a transgenic mouse model of AD."
+        explanation: Retinal phenotype is reported from aged mice and attributed to Abeta, without resolving background.
+
+catalog_suggestions:
+  - field: PHENOTYPE_TERMS
+    suggestion: >-
+      Both stocks list zero Mammalian Phenotype terms. Add shared terms: amyloid beta deposits
+      (MP:0003329), cerebral amyloid angiopathy (MP:0004254), astrocytosis (MP:0003354), microgliosis
+      (MP:0008918), reduced long-term potentiation (MP:0001473), impaired spatial learning
+      (MP:0012307) and abnormal object recognition memory (MP:0001458).
+    rationale: "The literature robustly supports these phenotypes; the record currently annotates none."
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    terms:
+      - preferred_term: "amyloid beta deposits"
+        term:
+          id: MP:0003329
+          label: "amyloid beta deposits"
+      - preferred_term: "cerebral amyloid angiopathy"
+        term:
+          id: MP:0004254
+          label: "cerebral amyloid angiopathy"
+      - preferred_term: "astrocytosis"
+        term:
+          id: MP:0003354
+          label: "astrocytosis"
+      - preferred_term: "microgliosis"
+        term:
+          id: MP:0008918
+          label: "microgliosis"
+      - preferred_term: "reduced long-term potentiation"
+        term:
+          id: MP:0001473
+          label: "reduced long-term potentiation"
+      - preferred_term: "impaired spatial learning"
+        term:
+          id: MP:0012307
+          label: "impaired spatial learning"
+      - preferred_term: "abnormal object recognition memory"
+        term:
+          id: MP:0001458
+          label: "abnormal object recognition memory"
+    supported_by:
+      - PMID:17029828
+      - PMID:19747158
+      - PMID:18790549
+      - PMID:21513747
+      - PMID:24577515
+
+  - field: PHENOTYPE_TERMS
+    suggestion: >-
+      For the congenic C57BL/6J stock (034832-JAX) only, add seizures (MP:0002064), abnormal brain wave
+      pattern (MP:0004994) and premature death (MP:0002083); do not add these to the mixed B6;C3H stock
+      (034829-JAX), which the record states has no seizure phenotype.
+    rationale: >-
+      The seizure/epilepsy/mortality phenotype is specific to the congenic background and is a key
+      distinction between the two stocks.
+    strains:
+      - MMRRC:034832-JAX
+    terms:
+      - preferred_term: "seizures"
+        term:
+          id: MP:0002064
+          label: "seizures"
+      - preferred_term: "abnormal brain wave pattern"
+        term:
+          id: MP:0004994
+          label: "abnormal brain wave pattern"
+      - preferred_term: "premature death"
+        term:
+          id: MP:0002083
+          label: "premature death"
+    supported_by:
+      - PMID:19295151
+      - PMID:21300523
+
+  - field: REFERENCES
+    suggestion: >-
+      Both records cite only the strain-construction paper (PMID:11337275). Add characterization and
+      key mechanism references: PMID:17029828 (amyloid natural history), PMID:19747158 (amyloid and
+      inflammation time course), PMID:15755686 (cognition/amyloidosis), PMID:19295151 and PMID:21300523
+      (seizures/epileptiform EEG, congenic), and PMID:27033548/PMID:28566429 (complement-mediated
+      synapse/neuron loss).
+    rationale: "The records do not represent the model's well-characterized pathology or its stock-specific seizure literature."
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    supported_by:
+      - PMID:17029828
+      - PMID:19747158
+      - PMID:15755686
+      - PMID:19295151
+      - PMID:21300523
+
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      State the stock-distinguishing caveat prominently: the congenic C57BL/6 stock (034832-JAX) is
+      seizure-prone with 10-38% mortality, while the mixed B6;C3H stock (034829-JAX) has no seizure
+      phenotype; other backgrounds (e.g. DBA/2J) further modify both seizures and amyloid. Investigators
+      should choose the stock accordingly and report background.
+    rationale: "The background-dependent excitability difference is the most decision-relevant distinction between the two stocks."
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    supported_by:
+      - PMID:19295151
+      - PMID:25933409
+
+  - field: DISEASE_ANNOTATION
+    suggestion: >-
+      Annotate both stocks to Alzheimer disease (MONDO:0004975) as a familial early-onset amyloidosis
+      model (models the amyloid aspect; does not reproduce neurofibrillary tangles).
+    rationale: "The records list only generic 'Models for Human Disease'; a specific disease annotation aids discovery."
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    terms:
+      - preferred_term: "Alzheimer disease"
+        term:
+          id: MONDO:0004975
+          label: "Alzheimer disease"
+    supported_by:
+      - PMID:15755686
+      - PMID:17029828
+
+  - field: PHENOTYPE_DESCRIPTION
+    suggestion: >-
+      Note two practically important caveats in the phenotype description: (1) it is an amyloid model
+      that does not develop neurofibrillary tangles, and (2) pathology is sex-dependent, with females
+      generally showing earlier/greater amyloid burden.
+    rationale: "These caveats affect experimental design and interpretation and are not currently stated."
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    supported_by:
+      - PMID:25933409
+      - PMID:34112929
+      - PMID:27567877
+
+  - field: SUGGESTED_CONTROLS
+    suggestion: >-
+      Beyond 'littermates of all relevant genotypes', recommend sex-balanced and age-matched cohorts
+      given strong sex and age effects on amyloid and behavior, and for the mixed B6;C3H stock
+      (034829-JAX) note the non-replicable background when comparing cohorts.
+    rationale: "Strong sex/age/background effects mean genotype-matched littermates alone are insufficient for reproducible comparisons."
+    strains:
+      - MMRRC:034829-JAX
+      - MMRRC:034832-JAX
+    supported_by:
+      - PMID:22738723
+      - PMID:33634529
+
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-08"
+  corpus_harvested: "2026-12-08"
+  dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1
