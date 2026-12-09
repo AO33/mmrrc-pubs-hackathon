@@ -1,6 +1,6 @@
 {
   "model": "foxp3_dtr",
-  "harvested": "2026-12-08",
+  "harvested": "2026-12-09",
   "sources": {
     "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
     "pmc": "NCBI E-utilities, db=pmc (full text)",
@@ -18,7 +18,7 @@
       "channel": "name_fulltext",
       "database": "pmc",
       "query": "(\"DEREG mice\"[body] OR \"DEREG mouse\"[body] OR \"Foxp3-DTR/EGFP\"[body])",
-      "hits": 486
+      "hits": 487
     },
     {
       "channel": "stock_cited",
@@ -44,7 +44,7 @@
     "stock_cited": 24,
     "mgi_curated": 213,
     "name_title_abstract": 87,
-    "name_fulltext": 431
+    "name_fulltext": 432
   },
   "names_searched": [
     "DEREG mice",
@@ -54,13 +54,13 @@
   "loose_alias_counts": [
     {
       "alias": "Foxp3-DTR",
-      "pmc_body_hits": 535,
-      "pubmed_title_abstract_hits": 80
+      "pmc_body_hits": 536,
+      "pubmed_title_abstract_hits": 81
     },
     {
       "alias": "Foxp3DTR",
       "pmc_body_hits": 569,
-      "pubmed_title_abstract_hits": 69
+      "pubmed_title_abstract_hits": 70
     }
   ],
   "mgi": [
@@ -87,8 +87,8 @@
     "stock_cited": 24,
     "mgi_curated": 196,
     "name_title_abstract": 49,
-    "name_fulltext": 327
+    "name_fulltext": 328
   },
-  "papers_total": 597,
-  "name_in_pmc_body": 486
+  "papers_total": 598,
+  "name_in_pmc_body": 487
 }

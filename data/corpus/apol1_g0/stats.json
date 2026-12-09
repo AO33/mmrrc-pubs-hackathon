@@ -182,7 +182,35 @@
       "share_earlier": 0.0
     },
     {
-      "term": "Macrophages",
+      "term": "Angiotensin-Converting Enzyme Inhibitors",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Benzhydryl Compounds",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Cholesterol",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Glucosides",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Inflammation",
       "papers": 1,
       "share": 0.2,
       "share_recent": 0.0,
@@ -196,7 +224,28 @@
       "share_earlier": 0.5
     },
     {
-      "term": "Cholesterol",
+      "term": "Kidney Glomerulus",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Lisinopril",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Macrophages",
+      "papers": 1,
+      "share": 0.2,
+      "share_recent": 0.0,
+      "share_earlier": 0.5
+    },
+    {
+      "term": "Nephrectomy",
       "papers": 1,
       "share": 0.2,
       "share_recent": 0.0,
@@ -217,60 +266,11 @@
       "share_earlier": 0.5
     },
     {
-      "term": "Kidney Glomerulus",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.0,
-      "share_earlier": 0.5
-    },
-    {
       "term": "Stress, Physiological",
       "papers": 1,
       "share": 0.2,
       "share_recent": 0.0,
       "share_earlier": 0.5
-    },
-    {
-      "term": "Nephrectomy",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.0,
-      "share_earlier": 0.5
-    },
-    {
-      "term": "Inflammation",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.0,
-      "share_earlier": 0.5
-    },
-    {
-      "term": "Benzhydryl Compounds",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.3333,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Lisinopril",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.3333,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Glucosides",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.3333,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Angiotensin-Converting Enzyme Inhibitors",
-      "papers": 1,
-      "share": 0.2,
-      "share_recent": 0.3333,
-      "share_earlier": 0.0
     }
   ],
   "mesh_rising": [],

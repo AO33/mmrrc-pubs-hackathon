@@ -64,8 +64,8 @@ See `reports/index.html` for the figures. The numbers below are filled in by
 the run; `data/corpus/overview.json` holds them in machine-readable form.
 
 <!-- findings:start -->
-- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,179** papers tied to the 18 models in some way (harvested 2026-12-08).
-- Of 23,501 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
+- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,180** papers tied to the 18 models in some way (harvested 2026-12-08 to 2026-12-09).
+- Of 23,502 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
 - 10 of 20 strains have no Mammalian Phenotype terms in the catalog.
 - Stock-number verification read 2,364 full texts and rejected 206 (9%) where the number was not a stock number.
 
@@ -83,7 +83,7 @@ the run; `data/corpus/overview.json` holds them in machine-readable form.
 | Twist1 flox (`016842-UNC`) | 47 | 2 | 2 | 10 | 62 |
 | Smarca4 flox (`036548-UNC`) | 18 | 1 | 68 | 2 | 126 |
 | Itga8-CreERT2 (`069930-UNC`) | 18 | 3 | 0 | 1 | 37 |
-| Foxp3-DTR (DEREG) (`032050-JAX`) | 17 | 1 | 0 | 24 | 597 |
+| Foxp3-DTR (DEREG) (`032050-JAX`) | 17 | 1 | 0 | 24 | 598 |
 | Mrgprd-cre (`036118-UNC`) | 12 | 1 | 3 | 4 | 14 |
 | Nras Q61R + Tyr-creERT2 (`043604-UNC`) | 12 | 2 | 4 | 3 | 224 |
 | F2rl3 KO (`015231-UNC`) | 10 | 2 | 2 | 1 | 24 |

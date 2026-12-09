@@ -127,8 +127,12 @@ class Context:
         self.annotations: dict[str, list[dict]] = {}
         for row in store["phenotype_annotations"]:
             self.annotations.setdefault(row["model_id"], []).append(row)
-        self.harvested = max((s["harvested"] for s in self.stats.values()), default="")
-        self.last_full_year = int(self.harvested[:4]) - 1 if self.harvested else 0
+        # Models are harvested per model, so a re-harvest of one leaves the rest
+        # on their earlier date. Report the span rather than the latest date,
+        # which would claim a freshness most of the corpus does not have.
+        dates = sorted({s["harvested"] for s in self.stats.values() if s.get("harvested")})
+        self.harvested = dates[-1] if len(dates) < 2 else f"{dates[0]} to {dates[-1]}"
+        self.last_full_year = int(dates[-1][:4]) - 1 if dates else 0
 
     def paper_index(self, model_id: str) -> dict[str, dict]:
         if model_id not in self.papers:

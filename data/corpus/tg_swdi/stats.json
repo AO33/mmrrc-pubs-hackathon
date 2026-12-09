@@ -422,13 +422,6 @@
       "share_earlier": 0.0865
     },
     {
-      "term": "Cognitive Dysfunction",
-      "papers": 9,
-      "share": 0.06,
-      "share_recent": 0.1351,
-      "share_earlier": 0.0288
-    },
-    {
       "term": "Blood-Brain Barrier",
       "papers": 9,
       "share": 0.06,
@@ -436,11 +429,11 @@
       "share_earlier": 0.0481
     },
     {
-      "term": "Plaque, Amyloid",
+      "term": "Cognitive Dysfunction",
       "papers": 9,
       "share": 0.06,
-      "share_recent": 0.0,
-      "share_earlier": 0.0769
+      "share_recent": 0.1351,
+      "share_earlier": 0.0288
     },
     {
       "term": "Peptide Fragments",
@@ -450,11 +443,11 @@
       "share_earlier": 0.0865
     },
     {
-      "term": "tau Proteins",
-      "papers": 7,
-      "share": 0.0467,
+      "term": "Plaque, Amyloid",
+      "papers": 9,
+      "share": 0.06,
       "share_recent": 0.0,
-      "share_earlier": 0.0673
+      "share_earlier": 0.0769
     },
     {
       "term": "Hippocampus",
@@ -471,18 +464,11 @@
       "share_earlier": 0.0577
     },
     {
-      "term": "Cerebrovascular Circulation",
-      "papers": 6,
-      "share": 0.04,
-      "share_recent": 0.0541,
-      "share_earlier": 0.0385
-    },
-    {
-      "term": "Neurons",
-      "papers": 6,
-      "share": 0.04,
-      "share_recent": 0.027,
-      "share_earlier": 0.0481
+      "term": "tau Proteins",
+      "papers": 7,
+      "share": 0.0467,
+      "share_recent": 0.0,
+      "share_earlier": 0.0673
     },
     {
       "term": "Amyloid",
@@ -492,6 +478,13 @@
       "share_earlier": 0.0481
     },
     {
+      "term": "Cerebrovascular Circulation",
+      "papers": 6,
+      "share": 0.04,
+      "share_recent": 0.0541,
+      "share_earlier": 0.0385
+    },
+    {
       "term": "Microglia",
       "papers": 6,
       "share": 0.04,
@@ -499,7 +492,21 @@
       "share_earlier": 0.0192
     },
     {
-      "term": "Nitric Oxide Synthase Type II",
+      "term": "Neurons",
+      "papers": 6,
+      "share": 0.04,
+      "share_recent": 0.027,
+      "share_earlier": 0.0481
+    },
+    {
+      "term": "Cognition Disorders",
+      "papers": 5,
+      "share": 0.0333,
+      "share_recent": 0.0,
+      "share_earlier": 0.0385
+    },
+    {
+      "term": "Inflammation",
       "papers": 5,
       "share": 0.0333,
       "share_recent": 0.0,
@@ -513,16 +520,23 @@
       "share_earlier": 0.0481
     },
     {
-      "term": "Inflammation",
+      "term": "Nitric Oxide Synthase Type II",
       "papers": 5,
       "share": 0.0333,
       "share_recent": 0.0,
       "share_earlier": 0.0481
     },
     {
-      "term": "Cognition Disorders",
-      "papers": 5,
-      "share": 0.0333,
+      "term": "Amyloidosis",
+      "papers": 4,
+      "share": 0.0267,
+      "share_recent": 0.027,
+      "share_earlier": 0.0288
+    },
+    {
+      "term": "Apolipoproteins E",
+      "papers": 4,
+      "share": 0.0267,
       "share_recent": 0.0,
       "share_earlier": 0.0385
     },
@@ -534,21 +548,7 @@
       "share_earlier": 0.0288
     },
     {
-      "term": "Neurodegenerative Diseases",
-      "papers": 4,
-      "share": 0.0267,
-      "share_recent": 0.027,
-      "share_earlier": 0.0288
-    },
-    {
-      "term": "Cognition",
-      "papers": 4,
-      "share": 0.0267,
-      "share_recent": 0.0,
-      "share_earlier": 0.0192
-    },
-    {
-      "term": "Apolipoproteins E",
+      "term": "Blood Platelets",
       "papers": 4,
       "share": 0.0267,
       "share_recent": 0.0,

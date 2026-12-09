@@ -211,6 +211,13 @@
       "share_earlier": 0.15
     },
     {
+      "term": "Factor V",
+      "papers": 3,
+      "share": 0.125,
+      "share_recent": 0.0,
+      "share_earlier": 0.15
+    },
+    {
       "term": "Thrombin",
       "papers": 3,
       "share": 0.125,
@@ -218,11 +225,11 @@
       "share_earlier": 0.15
     },
     {
-      "term": "Factor V",
-      "papers": 3,
-      "share": 0.125,
-      "share_recent": 0.0,
-      "share_earlier": 0.15
+      "term": "Endothelial Cells",
+      "papers": 2,
+      "share": 0.0833,
+      "share_recent": 0.6667,
+      "share_earlier": 0.0
     },
     {
       "term": "Hemostasis",
@@ -239,11 +246,11 @@
       "share_earlier": 0.1
     },
     {
-      "term": "Thromboplastin",
+      "term": "Placenta",
       "papers": 2,
       "share": 0.0833,
       "share_recent": 0.0,
-      "share_earlier": 0.1
+      "share_earlier": 0.05
     },
     {
       "term": "Receptor, PAR-1",
@@ -253,39 +260,11 @@
       "share_earlier": 0.05
     },
     {
-      "term": "Endothelial Cells",
-      "papers": 2,
-      "share": 0.0833,
-      "share_recent": 0.6667,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Placenta",
+      "term": "Thromboplastin",
       "papers": 2,
       "share": 0.0833,
       "share_recent": 0.0,
-      "share_earlier": 0.05
-    },
-    {
-      "term": "Mesentery",
-      "papers": 1,
-      "share": 0.0417,
-      "share_recent": 0.0,
-      "share_earlier": 0.05
-    },
-    {
-      "term": "Pulmonary Embolism",
-      "papers": 1,
-      "share": 0.0417,
-      "share_recent": 0.0,
-      "share_earlier": 0.05
-    },
-    {
-      "term": "Endothelial Protein C Receptor",
-      "papers": 1,
-      "share": 0.0417,
-      "share_recent": 0.0,
-      "share_earlier": 0.05
+      "share_earlier": 0.1
     },
     {
       "term": "Abruptio Placentae",
@@ -295,60 +274,81 @@
       "share_earlier": 0.05
     },
     {
-      "term": "Thrombophilia",
+      "term": "Activated Protein C Resistance",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Receptors, G-Protein-Coupled",
+      "term": "Antibodies",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Fibrin",
+      "term": "Antibodies, Monoclonal",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Liver Regeneration",
+      "term": "Blood Coagulation Factors",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.3333,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Carotid Artery Thrombosis",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Liver Diseases",
+      "term": "Cell Adhesion Molecules",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Fibrinogen",
+      "term": "Chemical and Drug Induced Liver Injury",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Hepatectomy",
+      "term": "Cholestasis",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
     },
     {
-      "term": "Fibrinolysin",
+      "term": "Collagen",
       "papers": 1,
       "share": 0.0417,
       "share_recent": 0.0,
       "share_earlier": 0.05
+    },
+    {
+      "term": "Complement Activation",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Complement C3",
+      "papers": 1,
+      "share": 0.0417,
+      "share_recent": 0.0,
+      "share_earlier": 0.0
     }
   ],
   "mesh_rising": [],

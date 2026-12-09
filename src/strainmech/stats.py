@@ -20,6 +20,19 @@ CENTRAL = {"catalog", "stock_cited", "mgi_curated", "name_title_abstract"}
 RECENT_YEARS = 5
 
 
+def _ranked(counter: Counter) -> list[tuple[str, int]]:
+    """Most frequent first, ties broken by name.
+
+    ``Counter.most_common`` leaves ties in insertion order, and these counters
+    are filled by iterating a ``set`` of MeSH terms, whose order varies between
+    processes with string hash randomisation. So two runs over identical input
+    ranked equal-count terms differently, and re-running ``strainmech stats``
+    rewrote committed files with no change in the data behind them. Ranking is
+    cheap; a diff that means nothing is not.
+    """
+    return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
+
+
 def _year(paper: dict) -> int | None:
     return int(paper["year"]) if paper["year"].isdigit() else None
 
@@ -80,7 +93,7 @@ def model_stats(model: Model, catalog: dict[int, dict]) -> dict:
     mesh_old = Counter(m for p in old for m in set(p["mesh_major"]))
     mesh_new = Counter(m for p in new for m in set(p["mesh_major"]))
     mesh_top = []
-    for term, n in mesh.most_common(25):
+    for term, n in _ranked(mesh)[:25]:
         mesh_top.append(
             {
                 "term": term,
@@ -100,7 +113,7 @@ def model_stats(model: Model, catalog: dict[int, dict]) -> dict:
                 rising.append(
                     {"term": term, "recent_papers": n, "share_recent": round(share_new, 4), "share_earlier": round(share_old, 4)}
                 )
-        rising.sort(key=lambda r: -r["recent_papers"])
+        rising.sort(key=lambda r: (-r["recent_papers"], r["term"]))
 
     journals = Counter(p["journal"] for p in papers if set(p["channels"]) & CENTRAL and p["journal"])
     top_cited = sorted(
