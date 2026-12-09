@@ -1,13 +1,18 @@
-# strainmech
+# mmrrc-pubs-hackathon
 
-Literature-grounded evidence for MMRRC mouse strains: find every paper tied to a
-strain, grade how specifically it is tied, and turn that body of work into a
-mechanism card that a catalog curator can check line by line.
+**`strainmech`** — literature-grounded evidence for MMRRC mouse strains: find
+every paper tied to a strain, grade how specifically it is tied, and turn that
+body of work into a mechanism card that a catalog curator can check line by line.
 
 Built as a prototype for the 20 most-ordered MMRRC strains that have a released
 Genetic Quality Control (GQC) report. It borrows its data model and its
 evidence discipline from [dismech](https://github.com/monarch-initiative/dismech)
 but is a separate project about strains, not diseases.
+
+> **Status.** Hackathon prototype. The seven mechanism cards are AI-drafted and
+> machine-validated (every quote and ontology term is checked) but **not yet
+> reviewed by someone who works with the strains** (`status: AI_DRAFT`). This repo
+> is standalone and makes no changes to dismech.
 
 **Start with the report:** open `reports/index.html` in a browser. It is one
 self-contained file with an overview, a methods page and a page per model.
