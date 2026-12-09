@@ -1,0 +1,65 @@
+{
+  "entry": "thrombogenesis",
+  "kind": "module",
+  "name": "Thrombogenesis Module",
+  "disease_term": null,
+  "source": "https://github.com/monarch-initiative/dismech/blob/eac8c032c1cc6cfad15ebaafd7bba0639d68c29c/kb/modules/thrombogenesis.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/modules/thrombogenesis.html",
+  "dismech_commit": "eac8c032c1cc6cfad15ebaafd7bba0639d68c29c",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "Virchow-Triad Prothrombotic Context",
+      "description": "An optional upstream context in which one or more of vessel-wall perturbation, altered or stagnant blood flow, and hypercoagulability predisposes to thrombosis. The dominant limb and its concrete cells and processes are disease-specific. This generic context node intentionally has no endothelial-cell or coagulation-process binding; those belong on a specialized disease trigger or the downstream coagulation node when directly evidenced.",
+      "biological_scale": "",
+      "downstream": [
+        "Platelet Adhesion, Activation, and Aggregation",
+        "Coagulation Cascade Activation and Thrombin-Driven Fibrin Formation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Platelet Adhesion, Activation, and Aggregation",
+      "description": "Platelet adhesion, activation, secretion, and aggregation participate in thrombus formation alongside tissue-factor-initiated thrombin generation and fibrin formation. This amplifier node represents platelet participation and its interaction with coagulation without asserting a fixed sequence, abundance, composition, or dominance in arterial versus venous thrombi.",
+      "biological_scale": "",
+      "downstream": [
+        "Coagulation Cascade Activation and Thrombin-Driven Fibrin Formation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Coagulation Cascade Activation and Thrombin-Driven Fibrin Formation",
+      "description": "The central coagulation convergence step of thrombogenesis. Tissue factor exposed by injury forms the extrinsic tenase complex, driving assembly of the prothrombinase complex (FXa-FVa) that converts prothrombin to thrombin; intrinsic tenase amplifies thrombin generation on the activated platelet surface. Thrombin then cleaves fibrinogen into fibrin monomers that polymerize and crosslink into an insoluble fibrin network. This thrombin-driven fibrin formation solidifies the thrombus and is the module's principal anticoagulant target, without claiming that one universal rate-limiting step applies across every arterial and venous context.",
+      "biological_scale": "",
+      "downstream": [
+        "Pathological Fibrin-Platelet Thrombus Formation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Pathological Fibrin-Platelet Thrombus Formation",
+      "description": "The crosslinked fibrin network and aggregated platelets assemble into a pathological intravascular thrombus, the atomic structure-formation output of this Xogenesis module. Subsequent growth, propagation, narrowing, or complete vascular occlusion are conditional later states and are not part of the defining formation claim.",
+      "biological_scale": "",
+      "downstream": [
+        "Thrombotic Vascular Occlusion and Ischemic Tissue Injury",
+        "Venous Thrombus Embolization to Pulmonary Arteries"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Thrombotic Vascular Occlusion and Ischemic Tissue Injury",
+      "description": "A conditional local consequence, distinct from the thrombus formed by the Xogenesis module. A formed thrombus may grow and obstruct local blood flow; when the affected vessel supplies perfusion-dependent tissue, the obstruction can cause ischemia or infarction. Nonocclusive thrombi may cause neither, so this consequence is not required for every conforming branch.",
+      "biological_scale": "",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Venous Thrombus Embolization to Pulmonary Arteries",
+      "description": "A separate, conditional venous consequence in which a formed thrombus dislodges and travels to the pulmonary arteries, producing pulmonary embolism. This narrow node does not generalize the evidence to arterial embolization, every distant vascular bed, or every formed thrombus.",
+      "biological_scale": "",
+      "downstream": [],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": []
+}

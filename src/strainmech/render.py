@@ -1264,6 +1264,12 @@ def methods_view(ctx: Context) -> str:
         "<li><div><h3>Validate</h3><p>Four checks, none of which trusts the agent: the curation matches the schema; every quote occurs word for word in the "
         "cited abstract; every ontology identifier exists and carries the stated label; every link points at a node that exists, in the curation or in dismech.</p></div></li>"
         "</ol></div>",
+        '<div class="block"><h2>Stage 3: past the abstracts</h2>'
+        "<p>The limit of a card is the limit of its pack: an abstract rarely gives the age, the sex, the background, the cohort size or the thing "
+        "looked for and not found. <code>strainmech prompt &lt;strain&gt;</code> renders a deep-research prompt that asks for those, about one "
+        "<em>stock</em> rather than one model, and asks first which publications are about that stock rather than about a sibling line sharing its "
+        "name. It carries the counts above into the prompt, so a run starts from what the harvest already established and is asked to go beyond it. "
+        "Two strains have a prompt today; no report has been run, so no card has yet been improved by one.</p></div>",
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a curation is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "
@@ -1274,6 +1280,7 @@ def methods_view(ctx: Context) -> str:
         "strainmech harvest            # build the corpus for every model\n"
         "strainmech stats              # statistics per model and overall\n"
         "strainmech pack 5xfad         # evidence pack for one model\n"
+        "strainmech prompt             # strain research prompts; name one to print it\n"
         "strainmech validate           # check the curations in kb/models/\n"
         "strainmech render             # write this report</pre></div>",
         "</section>",

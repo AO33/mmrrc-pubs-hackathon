@@ -1,0 +1,6 @@
+{
+  "dismech_commit": "eac8c032c1cc6cfad15ebaafd7bba0639d68c29c",
+  "class": "ModelMechanismLink",
+  "schema": "https://github.com/monarch-initiative/dismech/blob/eac8c032c1cc6cfad15ebaafd7bba0639d68c29c/src/dismech/schema/dismech.yaml",
+  "emitter": "https://github.com/monarch-initiative/dismech/blob/eac8c032c1cc6cfad15ebaafd7bba0639d68c29c/scripts/nam_mining_vars.py"
+}

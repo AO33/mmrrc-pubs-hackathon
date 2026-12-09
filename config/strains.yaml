@@ -33,8 +33,20 @@
 #   dismech_entries  dismech disorder files (kb/disorders/<name>.yaml) whose
 #                  pathograph the model is aligned to, where one exists.
 #
+#   extra_dismech_entries  (top level) dismech disorders or mechanism modules
+#                  indexed in data/dismech_index/ although no model lists them
+#                  in `dismech_entries`. They are the link targets named by
+#                  the research specs in templates/strain_research/.
+#
 # Allele-symbol spellings (e.g. "Scn1atm1Kea", "Scn1a tm1Kea") are added to
 # `aliases` automatically from the catalog and need not be listed.
+
+# dismech issue #19899 proposes these as the targets for 5XFAD and for the
+# F2rl3 knockout. The cards in kb/models/ are still aligned to the entries in
+# each model's `dismech_entries`.
+extra_dismech_entries:
+  - Early-Onset_Autosomal_Dominant_Alzheimer_Disease
+  - thrombogenesis
 
 models:
   - id: 5xfad

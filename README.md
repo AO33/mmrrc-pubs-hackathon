@@ -120,6 +120,7 @@ strainmech catalog        # snapshot the 20 MMRRC records          -> data/catal
 strainmech harvest        # build the corpus for every model       -> data/corpus/<model>/
 strainmech stats          # per-model and overall statistics       -> stats.json, overview.json
 strainmech pack 5xfad     # evidence pack for one model            -> data/evidence_packs/
+strainmech prompt         # list the strain research prompts; name one to print it
 strainmech validate       # check every card in kb/models/
 strainmech export         # dismech `animal_models` blocks         -> exports/dismech/
 strainmech render         # the report                             -> reports/index.html
@@ -135,6 +136,50 @@ Curating a card is described in [docs/curation-guide.md](docs/curation-guide.md)
 Two helpers support it: `strainmech find <model> "<regex>"` searches a model's
 abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
 
+## Going past abstracts: the strain research prompt
+
+A card is curated from abstracts, so the ages, effect sizes, cohort sizes and
+negative results that live only in full text are the gap in every one of them.
+`strainmech prompt <slug>` renders a deep-research prompt that asks for exactly
+those, for **one stock** rather than one model, and asks the identity question
+first: which publications are about this stock rather than about a sibling line
+sharing its name.
+
+```bash
+strainmech prompt                      # the strains a prompt exists for
+strainmech prompt 034848_5xfad_b6      # print it; pipe it to a provider
+strainmech prompt 034848_5xfad_b6 --vars   # the variables, as JSON
+```
+
+It is a prompt and not a pipeline stage: this repository does not call a
+provider, and nothing validates a report it returns. Print it before spending a
+run — the prompt is the whole experiment.
+
+The prompt comes from dismech, where `just mmrrc-strain-research` drives it
+against a provider (branch `research/mmrrc-strain-phenotype-template`, issue
+[#19899](https://github.com/monarch-initiative/dismech/issues/19899)). What this
+repository adds is that most of it is no longer typed: the stock's nomenclature,
+holding centre and catalog URL come from `data/catalog/`, the mechanism nodes a
+link may target from `data/dismech_index/`, the definition of the link itself
+from dismech's own schema, and section 1 carries what the harvest here already
+found — how many papers cite this stock and by what kind of citation, how many
+name the model without placing it, how many candidate numbers were rejected, and
+how many papers cite the sibling stock instead.
+
+What stays hand-written is the judgement a run cannot be given any other way, in
+`templates/strain_research/<slug>.yaml`: which sub-lines the strain is confused
+with (`anchors_to_avoid`), which background confounds bear on its readouts, which
+nodes are worth testing against, and what the strain cannot show. Two specs are
+committed as two shapes rather than two examples — 5XFAD on the B6 congenic
+background, a disease model aimed at a disorder entry, and the F2rl3/PAR4
+knockout, a tool line aimed at a node inside a mechanism module, where the
+expected relationship is `PERTURBS` and not `RECAPITULATES`.
+
+`strainmech prompt` refuses to render a prompt with a placeholder left in it, and
+`pytest` checks every committed spec: that its stock is one of that model's
+stocks, that its catalog URL carries that stock's own number, and that every node
+it lists exists in the indexed entry.
+
 ## Layout
 
 | Path | Contents |
@@ -142,10 +187,13 @@ abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
 | `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
 | `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
+| `templates/strain_research.md` | The deep-research prompt for one stock, with `{placeholders}` |
+| `templates/strain_research/` | One spec per strain: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
 | `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `stock_contexts.tsv` (the sentence around each stock number), `harvest.json` (queries and counts), `stats.json` |
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |
 | `data/dismech_index/` | The human-disease mechanism nodes cards align to, with the dismech commit they were read from |
+| `data/dismech_schema/` | dismech's definition of a model-to-mechanism link, slot by slot, generated from its schema by its own emitter |
 | `references_cache/` | The exact PubMed and catalog text every quote is checked against |
 | `exports/dismech/` | Cards re-arranged as dismech `animal_models` entries |
 | `reports/index.html` | The report |
@@ -153,7 +201,9 @@ abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
 ## Limits
 
 - Cards are curated from titles and abstracts. Detail that lives only in full
-  text is missing, and silence in a card is not evidence of absence.
+  text is missing, and silence in a card is not evidence of absence. The strain
+  research prompt is the intended way past this, and no report from it has been
+  run yet, so no card has been improved by one.
 - Name searches depend on the alias lists in `config/strains.yaml`. Names shared
   with other alleles (`Ifnar1-/-`, `Klf4 flox`) are counted but not harvested,
   so those models rest on stock citations and MGI curation.
@@ -170,3 +220,31 @@ Nothing here writes to dismech. Cards reuse dismech's evidence item, term
 descriptor and model-to-mechanism link shapes, read dismech's mechanism nodes
 as alignment targets (`scripts/build_dismech_index.py`), and can be exported as
 `animal_models` entries for a dismech curator to review.
+
+What is copied in from dismech is copied at one commit and committed here, so
+this repository needs no dismech clone to run:
+
+```bash
+python scripts/build_dismech_index.py ../dismech --rev origin/main
+```
+
+That writes `data/dismech_index/<entry>.json` for each entry named in
+`config/strains.yaml` (as `dismech_entries` on a model, or in the top-level
+`extra_dismech_entries`, which is where an entry only a research spec targets
+goes), and `data/dismech_schema/link_slot_definitions.md` by running dismech's
+own emitter. Each records the commit it was read from.
+
+An entry already indexed is left at its commit unless you name it or pass
+`--all`, because re-reading one re-pins the alignment targets of every card
+curated against it, and each card records the dismech commit it was curated
+against. When you do re-read one, re-run `strainmech validate`: a node that was
+renamed upstream breaks the cards that link to it, which is the point of
+checking.
+
+Two entries are indexed for the research prompts rather than for the cards:
+`Early-Onset_Autosomal_Dominant_Alzheimer_Disease` and the `thrombogenesis`
+module, which dismech issue
+[#19899](https://github.com/monarch-initiative/dismech/issues/19899) names as the
+destinations for 5XFAD and for the F2rl3 knockout. The cards in `kb/models/` are
+still aligned to the broader `Alzheimer_Disease` entry; where a card and a
+research spec disagree about the destination, the spec is the later judgement.
