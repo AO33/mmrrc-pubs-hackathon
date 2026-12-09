@@ -1,0 +1,112 @@
+#!/usr/bin/env bash
+# Send one strain's research prompt to a deep-research provider.
+#
+# Usage: scripts/run_research.sh <slug> <provider> [extra client args...]
+#   e.g. scripts/run_research.sh 032050_foxp3_dtr openscientist
+#        scripts/run_research.sh 032050_foxp3_dtr openscientist -- --param max_iterations=3
+#
+# Needs deep-research-client, which is on PyPI and is an optional extra here:
+#
+#   uv pip install -e ".[research]"
+#
+# and a credential for the provider, as an environment variable:
+# OPENSCIENTIST_API_KEY for openscientist, FALCON_API_KEY for falcon, and so on.
+# `deep-research-client providers` lists what is available and what each
+# unavailable one is missing. Nothing in this repository stores a credential.
+#
+# A dry run costs nothing and exercises the whole path:
+#   ENABLE_MOCK_PROVIDER=true scripts/run_research.sh 032050_foxp3_dtr mock
+#
+# Set DISMECH_DIR to a dismech checkout to reuse its reference and term caches,
+# which are large and already resolve most of the literature these reports cite.
+# Without it, the caches here start empty and fill as runs resolve citations.
+#
+# Output goes to research/ and is committed, which is the point: a report is the
+# evidence behind whatever a card later claims, and the prompt beside it is
+# exactly what was sent. In a Claude Code on the web session, committing is also
+# the only way the report survives the session.
+set -euo pipefail
+
+repo="$(cd "$(dirname "$0")/.." && pwd)"
+
+# NCBI_EMAIL and NCBI_API_KEY, if you keep them in a local .env. The file is
+# gitignored on purpose: a contact address belongs in the environment of whoever
+# runs this, not in a repository that may be pushed to a public org.
+if [ -f "$repo/.env" ]; then
+    set -a
+    # shellcheck disable=SC1091
+    . "$repo/.env"
+    set +a
+fi
+
+if [ "$#" -lt 2 ]; then
+    sed -n '2,30p' "$0" >&2
+    exit 2
+fi
+slug="$1"; provider="$2"; shift 2
+
+# strainmech renders the prompt. Prefer the local venv, fall back to whatever is
+# on PATH, so a fresh clone with `uv pip install -e .` works unchanged.
+if [ -x "$repo/.venv/bin/strainmech" ]; then
+    strainmech="$repo/.venv/bin/strainmech"
+elif command -v strainmech >/dev/null 2>&1; then
+    strainmech="strainmech"
+else
+    echo "strainmech not found: run 'uv pip install -e \".[research]\"' first" >&2
+    exit 1
+fi
+
+if command -v deep-research-client >/dev/null 2>&1; then
+    client=(deep-research-client)
+elif [ -x "$repo/.venv/bin/deep-research-client" ]; then
+    client=("$repo/.venv/bin/deep-research-client")
+else
+    echo "deep-research-client not found: run 'uv pip install -e \".[research]\"' first" >&2
+    exit 1
+fi
+
+out_dir="$repo/research"
+mkdir -p "$out_dir"
+rendered="$out_dir/$slug.prompt.md"
+report="$out_dir/$slug-deep-research-$provider.md"
+
+# Its own cache directories, not this repository's references_cache/. That
+# directory is what `strainmech validate` checks every quote in every card
+# against, and the client's validator writes its own record format; letting it
+# rewrite entries there would corrupt the thing the cards are verified with.
+ref_cache="${DISMECH_DIR:+$DISMECH_DIR/references_cache}"
+term_cache="${DISMECH_DIR:+$DISMECH_DIR/terms_cache}"
+ref_cache="${ref_cache:-$repo/.cache/dr_references}"
+term_cache="${term_cache:-$repo/.cache/dr_terms}"
+mkdir -p "$ref_cache" "$term_cache"
+
+# NCBI asks automated clients for a contact address and throttles traffic that
+# gives none. Reference validation resolves every PMID the report cites.
+email_args=()
+if [ -n "${NCBI_EMAIL:-}" ]; then
+    email_args=(--validation-email "$NCBI_EMAIL")
+else
+    echo "note: NCBI_EMAIL is unset, so reference validation will go out anonymously" >&2
+fi
+
+"$strainmech" prompt "$slug" > "$rendered"
+echo "prompt  -> $rendered"
+echo "report  -> $report"
+echo "caches  -> $ref_cache, $term_cache"
+
+# The ontology config is this repository's: a report about a mouse needs MP,
+# which dismech's own config does not list, and the stock registries have to be
+# named or every report comes back flagged over its own stock number. See
+# conf/dr_ontologies.yaml.
+"${client[@]}" research \
+    --template "$rendered" \
+    --provider "$provider" \
+    --output "$report" \
+    --separate-citations "$report.citations.md" \
+    --validate-references \
+    --validation-cache-dir "$ref_cache" \
+    --validation-trust-cache \
+    "${email_args[@]}" \
+    --ontology-config "$repo/conf/dr_ontologies.yaml" \
+    --term-cache-dir "$term_cache" \
+    "$@"

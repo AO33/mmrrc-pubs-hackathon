@@ -156,30 +156,52 @@ strainmech prompt 034848_5xfad_b6      # print it; pipe it to a provider
 strainmech prompt 034848_5xfad_b6 --vars   # the variables, as JSON
 ```
 
-It is a prompt and not a pipeline stage: this repository calls no provider of its
-own and nothing here validates a report one returns. Print it before spending a
-run — the prompt is the whole experiment.
-
-To actually run it, borrow dismech's client, which is where the provider
-credentials, the reference cache and the ontology config already live:
+Print it before spending a run — the prompt is the whole experiment. To send it:
 
 ```bash
-scripts/run_with_dismech.sh 032050_foxp3_dtr openscientist ../dismech
+uv pip install -e ".[research]"             # deep-research-client, from PyPI
+export OPENSCIENTIST_API_KEY=...            # or the provider's own variable
+scripts/run_research.sh 032050_foxp3_dtr openscientist
 ```
 
-That renders the prompt, hands it to `deep-research-client` as a template with
-nothing left to substitute, and keeps the checks dismech wraps around a run:
-every citation resolved against `references_cache`, every ontology term looked
-up. Output lands in `research/`, which is not committed. The provider slug is any
-that deep-research-client offers and has credentials for — `providers` lists
-them. dismech's own `just mmrrc-strain-research openscientist <slug>` is the same
-run driven from that side, against the specs committed there.
-
-Dry-run it first; it costs nothing and exercises the whole path:
+Dry-run it first. It costs nothing and exercises the whole path — render,
+provider call, citation split, reference resolution, term lookup:
 
 ```bash
-ENABLE_MOCK_PROVIDER=true scripts/run_with_dismech.sh 032050_foxp3_dtr mock ../dismech
+ENABLE_MOCK_PROVIDER=true scripts/run_research.sh 032050_foxp3_dtr mock
 ```
+
+`deep-research-client providers` lists what is available and what each
+unavailable one is missing. Nothing here stores a credential. Pass provider
+parameters after the slug and provider — `-- --param max_iterations=3` is the
+one that governs what a run costs. Output goes to `research/` and **is
+committed**: a report is the evidence behind whatever a card later claims, and
+the rendered prompt beside it is exactly what was sent.
+
+Set `DISMECH_DIR` to a dismech checkout to reuse its reference and term caches,
+which are large and already resolve most of what these reports cite. Without it
+the caches here start empty under `.cache/` and fill as runs resolve citations.
+Either way the client gets its own cache directory and never writes to
+`references_cache/`, which is what `strainmech validate` checks every quote in
+every card against. dismech's `just mmrrc-strain-research openscientist <slug>`
+is the same run driven from that side, against the specs committed there.
+
+### Running it from Claude Code on the web
+
+The runner needs no dismech checkout, which matters in a cloud session where
+cloning 160,000 files to borrow a cache is not worth it. In the session:
+
+1. `uv venv && uv pip install -e ".[research]"`
+2. Give it `OPENSCIENTIST_API_KEY` as a secret. Optionally `NCBI_EMAIL`, so
+   reference validation identifies itself to NCBI, and `NCBI_API_KEY`.
+3. `scripts/run_research.sh 032050_foxp3_dtr openscientist`
+4. Commit `research/` and push. A cloud session is not durable; the report
+   exists only once it is on a branch.
+
+A run can take the better part of an hour — the provider's default is five
+research iterations and a 3600-second timeout — so start it before you need it
+and expect to wait. `strainmech prompt` works on a fresh clone with no cache and
+no network, because everything it reads is committed.
 
 Term validation uses this repository's [conf/dr_ontologies.yaml](conf/dr_ontologies.yaml)
 rather than dismech's, for two reasons the dry run found. dismech curates human
