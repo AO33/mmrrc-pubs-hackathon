@@ -15,12 +15,18 @@
         "url": "https://fms.alliancegenome.org/download/PHENOTYPE_MGI.json.gz",
         "release": "MGI 6.27 2026-06-30"
       }
+    },
+    "mp": {
+      "adapter": "sqlite:obo:mp",
+      "version": "obo:mp/releases/2026-08-25/mp.owl"
     }
   },
   "tables": {
     "genotypes.parquet": 178,
     "genotype_alleles.parquet": 359,
-    "phenotype_annotations.parquet": 1143
+    "phenotype_annotations.parquet": 1143,
+    "phenotype_terms.parquet": 399,
+    "phenotype_ancestors.parquet": 3493
   },
   "models": {
     "3xtg_ad": {

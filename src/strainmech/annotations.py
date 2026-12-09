@@ -15,7 +15,7 @@ each read from where it is published:
     genotypes (``AGM``), alleles (``ALLELE``) and phenotype annotations
     (``PHENOTYPE``). The files are cached under ``.cache/alliance``.
 
-Three tables are written under ``data/annotations/``:
+Five tables are written under ``data/annotations/``:
 
 ``genotypes.parquet``
     One row per model and genotype (an MMRRC stock, or an MGI genotype):
@@ -26,6 +26,14 @@ Three tables are written under ``data/annotations/``:
 ``phenotype_annotations.parquet``
     One row per model, subject (stock, genotype or allele), MP term and
     publication, with the paper's publication year and ``date_assigned``.
+
+``phenotype_terms.parquet``
+    One row per MP term used by the catalog, MGI or a mechanism card, with the
+    top-level MP systems it belongs to (a term can belong to several).
+``phenotype_ancestors.parquet``
+    The ``is_a`` closure of those terms (each term with itself and every
+    ancestor), so two sources' terms can be matched as broader or narrower
+    instead of only exactly. Both are built from the MP ontology with oaklib.
 
 ``date_assigned`` means different things by source, and ``date_basis`` says which:
 
@@ -56,7 +64,13 @@ OUT = DATA / "annotations"
 SNAPSHOT = DATA / "catalog" / "snapshot.json"
 ALLIANCE_URL = "https://fms.alliancegenome.org/download/{name}_MGI.json.gz"
 ALLIANCE_CACHE = ROOT / ".cache" / "alliance"
-TABLES = ("genotypes.parquet", "genotype_alleles.parquet", "phenotype_annotations.parquet")
+TABLES = (
+    "genotypes.parquet", "genotype_alleles.parquet", "phenotype_annotations.parquet",
+    "phenotype_terms.parquet", "phenotype_ancestors.parquet",
+)  # fmt: skip
+CARDS = ROOT / "kb" / "models"
+MP_ROOT = "MP:0000001"
+MP_ADAPTER = "sqlite:obo:mp"
 BACKGROUND_MARK = "[background:]"
 ZYGOSITY = {
     "GENO:0000134": "hemizygous",
@@ -165,6 +179,52 @@ def catalog_rows(models: list[Model], snapshot: dict) -> dict[str, list[tuple]]:
     return rows
 
 
+def card_terms(models: list[Model]) -> set[str]:
+    """MP terms the mechanism cards use, as phenotypes or as catalog suggestions."""
+    import yaml
+
+    found: set[str] = set()
+    for model in models:
+        path = CARDS / f"{model.id}.yaml"
+        if not path.exists():
+            continue
+        card = yaml.safe_load(path.read_text())
+        descriptors = [p.get("phenotype_term") for p in card.get("phenotypes") or []]
+        descriptors += [t for s in card.get("catalog_suggestions") or [] for t in s.get("terms") or []]
+        for descriptor in descriptors:
+            term = ((descriptor or {}).get("term") or {}).get("id", "")
+            if term.startswith("MP:"):
+                found.add(term)
+    return found
+
+
+def mp_hierarchy(terms: set[str]) -> tuple[list[tuple], list[tuple], str]:
+    """Top-level systems and ``is_a`` ancestors for ``terms``, from the MP ontology via oaklib.
+
+    Returns ``(term rows, ancestor rows, ontology version)``. A top-level system
+    is a direct ``is_a`` child of the MP root ("nervous system phenotype").
+    """
+    from oaklib import get_adapter
+    from oaklib.datamodels.vocabulary import IS_A
+
+    adapter = get_adapter(MP_ADAPTER)
+    systems = {s for s, _, _ in adapter.relationships(objects=[MP_ROOT], predicates=[IS_A])}
+    term_rows, ancestor_rows = [], []
+    for term in sorted(terms):
+        ancestors = sorted(set(adapter.ancestors(term, predicates=[IS_A], reflexive=True)) - {MP_ROOT})
+        if not ancestors:  # not in this MP release
+            term_rows.append((term, None, [], []))
+            continue
+        own = [a for a in ancestors if a in systems]
+        term_rows.append((term, adapter.label(term), own, [adapter.label(a) for a in own]))
+        ancestor_rows += [(term, a, adapter.label(a), a in systems) for a in ancestors]
+    version = ""
+    for ontology in adapter.ontologies():
+        for iri in adapter.ontology_metadata_map(ontology).get("owl:versionIRI", []):
+            version = iri
+    return term_rows, ancestor_rows, version
+
+
 def publication_years(pmids: list[str]) -> list[tuple]:
     """``(PMID CURIE, year)`` from PubMed, through the pipeline's cached client."""
     from . import ncbi
@@ -197,6 +257,23 @@ def mmrrc_terms(path: Path | None = None) -> dict[str, list[dict]]:
     for stock, term, label in duckdb.connect().execute(query).fetchall():
         out.setdefault(stock, []).append({"id": term, "label": label})
     return out
+
+
+def load(out: Path | None = None) -> dict[str, list[dict]]:
+    """Every table of the store as a list of row dicts, keyed by table name without the suffix."""
+    import duckdb
+
+    out = out or OUT
+    con = duckdb.connect()
+    store = {}
+    for name in TABLES:
+        path = out / name
+        if not path.exists():
+            raise FileNotFoundError(f"{path} is missing: run `strainmech annotations` first")
+        cursor = con.execute(f"SELECT * FROM '{path}'")
+        columns = [d[0] for d in cursor.description]
+        store[name.removesuffix(".parquet")] = [dict(zip(columns, row)) for row in cursor.fetchall()]
+    return store
 
 
 # ------------------------------------------------------------------ build
@@ -347,6 +424,16 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
         """
     )
 
+    used = {r[0] for r in con.execute("SELECT DISTINCT phenotype_id FROM annotation").fetchall()} | card_terms(models)
+    term_rows, ancestor_rows, mp_version = mp_hierarchy(used)
+    con.execute("CREATE TEMP TABLE term (phenotype_id VARCHAR, label VARCHAR, systems VARCHAR[], system_labels VARCHAR[])")
+    con.executemany("INSERT INTO term VALUES (?, ?, ?, ?)", term_rows)
+    _table(con, "ancestor", "phenotype_id VARCHAR, ancestor_id VARCHAR, ancestor_label VARCHAR, is_system BOOLEAN", ancestor_rows)
+    con.execute(f"COPY (SELECT * FROM term ORDER BY phenotype_id) TO '{out / 'phenotype_terms.parquet'}' (FORMAT parquet)")
+    con.execute(
+        f"COPY (SELECT * FROM ancestor ORDER BY phenotype_id, ancestor_id) TO '{out / 'phenotype_ancestors.parquet'}' (FORMAT parquet)"
+    )
+
     per_model = con.execute(
         f"""
         SELECT g.model_id,
@@ -375,6 +462,7 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
         "sources": {
             "mmrrc": "data/catalog/snapshot.json",
             "mgi": {name: {"url": ALLIANCE_URL.format(name=name), "release": release} for name, release in releases.items()},
+            "mp": {"adapter": MP_ADAPTER, "version": mp_version},
         },
         "tables": {name: con.execute(f"SELECT count(*) FROM '{out / name}'").fetchone()[0] for name in TABLES},
         "models": {

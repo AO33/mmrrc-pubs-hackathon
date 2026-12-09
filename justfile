@@ -25,7 +25,7 @@ harvest *models:
 stats *models:
     uv run strainmech stats {{models}}
 
-# MMRRC and MGI phenotype annotations as parquet (network: Alliance downloads, NCBI)
+# MMRRC and MGI phenotype annotations as parquet (network: Alliance downloads, NCBI, MP ontology via oaklib)
 annotations:
     uv run strainmech annotations
 

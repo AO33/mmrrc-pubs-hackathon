@@ -105,6 +105,15 @@ class Context:
             self.cards[card["id"]] = card
             self.validation[card["id"]] = validate.validate_card(path, online=False)
         self.dismech = {p.stem: json.loads(p.read_text()) for p in sorted((DATA / "dismech_index").glob("*.json"))}
+        store = annotations.load()
+        self.terms = {t["phenotype_id"]: t for t in store["phenotype_terms"]}
+        self.ancestors: dict[str, set[str]] = {}
+        for row in store["phenotype_ancestors"]:
+            self.ancestors.setdefault(row["phenotype_id"], set()).add(row["ancestor_id"])
+        self.crosses = {(g["model_id"], g["genotype_id"]): g["n_other_alleles"] > 0 for g in store["genotypes"]}
+        self.annotations: dict[str, list[dict]] = {}
+        for row in store["phenotype_annotations"]:
+            self.annotations.setdefault(row["model_id"], []).append(row)
         self.harvested = max((s["harvested"] for s in self.stats.values()), default="")
         self.last_full_year = int(self.harvested[:4]) - 1 if self.harvested else 0
 
@@ -366,6 +375,140 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
     )
 
 
+def phenotype_systems(model: Model, card: dict | None, ctx: Context) -> str:
+    """Existing MP annotations (catalog, MGI) next to the card's, rolled up to top-level MP systems."""
+    catalog: set[str] = set()
+    mgi: dict[str, dict] = {}
+    for row in ctx.annotations.get(model.id, []):
+        term = row["phenotype_id"]
+        if row["source"] == "MMRRC":
+            catalog.add(term)
+        elif row["subject_type"] == "genotype":
+            entry = mgi.setdefault(term, {"alone": False, "first": None, "papers": set()})
+            entry["alone"] |= not ctx.crosses.get((model.id, row["subject_id"]), False)
+            if row["publication"]:
+                entry["papers"].add(row["publication"])
+            if row["date_assigned"] and (entry["first"] is None or row["date_assigned"] < entry["first"]):
+                entry["first"] = row["date_assigned"]
+    in_card: dict[str, str] = {}
+    for phenotype in (card or {}).get("phenotypes") or []:
+        term = ((phenotype.get("phenotype_term") or {}).get("term") or {}).get("id", "")
+        if term.startswith("MP:"):
+            in_card[term] = phenotype["name"]
+    existing = catalog | set(mgi)
+    every = existing | set(in_card)
+    if not every:
+        return ""
+
+    def label(term: str) -> str:
+        return (ctx.terms.get(term) or {}).get("label") or term
+
+    def systems(term: str) -> list[str]:
+        return (ctx.terms.get(term) or {}).get("system_labels") or ["not in the current MP release"]
+
+    # How each card term relates to what is already annotated.
+    relation: dict[str, tuple[str, str]] = {}
+    for term in in_card:
+        if term in existing:
+            relation[term] = ("same", "")
+            continue
+        broader = sorted(label(o) for o in existing if o in ctx.ancestors.get(term, set()))
+        narrower = sorted(label(o) for o in existing if term in ctx.ancestors.get(o, set()))
+        if broader:
+            relation[term] = ("related", "narrower than " + broader[0])
+        elif narrower:
+            relation[term] = ("related", "broader than " + narrower[0])
+        else:
+            relation[term] = ("new", "")
+
+    columns = [("catalog", "MMRRC catalog"), ("alone", "MGI, model's alleles alone"), ("cross", "MGI, crosses only")]
+    if card:
+        columns.append(("card", "Mechanism card"))
+
+    def member(term: str) -> dict[str, bool]:
+        return {
+            "catalog": term in catalog,
+            "alone": term in mgi and mgi[term]["alone"],
+            "cross": term in mgi and not mgi[term]["alone"],
+            "card": term in in_card,
+        }
+
+    by_system: dict[str, dict[str, int]] = {}
+    for term in every:
+        flags = member(term)
+        for system in systems(term):
+            counts = by_system.setdefault(system, dict.fromkeys(("catalog", "alone", "cross", "card", "any"), 0))
+            counts["any"] += 1
+            for key, _ in columns:
+                counts[key] += flags[key]
+    totals = {key: sum(member(t)[key] for t in every) for key, _ in columns}
+
+    def be(n: int) -> str:
+        return f"{n} {'is' if n == 1 else 'are'}"
+
+    def cell(n: int) -> str:
+        return f'<td class="num">{fmt(n)}</td>' if n else '<td class="num"><span class="dim">–</span></td>'
+
+    rows = [
+        f"<tr><td>{h(system)}</td>" + "".join(cell(counts[key]) for key, _ in columns) + "</tr>"
+        for system, counts in sorted(by_system.items(), key=lambda kv: (-kv[1]["any"], kv[0]))
+    ]
+    rows.append("<tr><td><b>Distinct terms</b></td>" + "".join(cell(totals[key]) for key, _ in columns) + "</tr>")
+    head = "<tr><th>MP system</th>" + "".join(f'<th class="num">{h(name)}</th>' for _, name in columns) + "</tr>"
+
+    detail = []
+    for term in sorted(every, key=lambda t: (systems(t)[0], label(t))):
+        flags = member(term)
+        cells = [
+            f'<td><span class="term">{h(label(term))} <span class="mono">{h(term)}</span></span></td>',
+            f"<td>{h('; '.join(systems(term)))}</td>",
+            f"<td>{'listed' if flags['catalog'] else ''}</td>",
+        ]
+        if term in mgi:
+            entry = mgi[term]
+            note = [f"first annotated {entry['first'].year}"] if entry["first"] else []
+            note.append(f"{len(entry['papers'])} paper{'s' if len(entry['papers']) != 1 else ''}")
+            cells.append(
+                f"<td>{'model alone' if entry['alone'] else 'crosses only'}<span class=\"sub\">{h(' · '.join(note))}</span></td>"
+            )
+        else:
+            cells.append("<td></td>")
+        if card:
+            if term in in_card:
+                kind, note = relation[term]
+                text = {"same": "also annotated elsewhere", "related": note, "new": "not in MGI or the catalog"}[kind]
+                cells.append(f'<td>{h(in_card[term])}<span class="sub">{h(text)}</span></td>')
+            else:
+                cells.append("<td></td>")
+        detail.append("<tr>" + "".join(cells) + "</tr>")
+    detail_head = "<tr><th>Term</th><th>MP system</th><th>MMRRC catalog</th><th>MGI</th>" + ("<th>Mechanism card</th>" if card else "") + "</tr>"
+
+    parts = [
+        f"The MMRRC catalog lists {fmt(len(catalog))} Mammalian Phenotype term{'s' if len(catalog) != 1 else ''} for this model; "
+        f"MGI curators have annotated {fmt(len(mgi))} to genotypes that carry its alleles"
+    ]
+    if mgi:
+        alone = sum(e["alone"] for e in mgi.values())
+        parts[0] += f", {fmt(alone)} of them in mice carrying the model's alleles alone and {fmt(len(mgi) - alone)} only in crosses with other alleles"
+    parts[0] += "."
+    if in_card:
+        kinds = [relation[t][0] for t in in_card]
+        parts.append(
+            f"Of the mechanism card's {len(in_card)} terms, {be(kinds.count('same'))} also in MGI or the catalog, "
+            f"{be(kinds.count('related'))} broader or narrower than one that is, and {be(kinds.count('new'))} in neither."
+        )
+    parts.append(
+        "Terms are grouped by top-level MP system; a term can belong to more than one, so rows overlap. "
+        "An MGI genotype is the mice of one paper, on that paper's background, and is not necessarily an MMRRC stock."
+    )
+    return (
+        f'<div class="figure"><h3>Phenotype annotations by body system</h3><p>{h(" ".join(parts))}</p>'
+        f'<div class="scroll"><table><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
+        f'<details class="datatable"><summary>All {fmt(len(every))} terms</summary><div class="scroll"><table>'
+        f'<thead>{detail_head}</thead><tbody>{"".join(detail)}</tbody></table></div></details></div>'
+    )
+
+
 def card_section(model: Model, card: dict, ctx: Context) -> str:
     vid = view_id(model.id)
     val = ctx.validation[model.id]
@@ -571,7 +714,7 @@ def model_view(model: Model, ctx: Context) -> str:
         + ('<span class="chip draft">Mechanism card: AI draft</span>' if card else '<span class="chip">Literature profile only</span>')
         + "</div></div>"
     )
-    body = [head, catalog_gap(model, card, ctx)]
+    body = [head, catalog_gap(model, card, ctx), phenotype_systems(model, card, ctx)]
     if card:
         body.append(card_section(model, card, ctx))
         body.append('<hr class="rule">')
@@ -814,6 +957,10 @@ def methods_view(ctx: Context) -> str:
         '<div class="block"><h2>Stage 1: find the papers</h2><ol class="steps">'
         "<li><div><h3>Snapshot the catalog</h3><p>Each strain's MMRRC Strain Detail Sheet and its row in the bulk catalog file give the strain name, "
         "RRID, allele identifiers, other repositories' stock numbers, listed references, phenotype terms and the GQC summary.</p></div></li>"
+        "<li><div><h3>Collect the existing phenotype annotations</h3><p>The Mammalian Phenotype terms in the catalog, and the terms MGI curators "
+        "have annotated to every genotype carrying the model's alleles (from the files MGI submits to the Alliance of Genome Resources), are stored "
+        "side by side with their dates. Each term is placed in its top-level MP systems using the ontology, so the sources can be compared by system "
+        "and matched as broader or narrower as well as exactly.</p></div></li>"
         "<li><div><h3>Search five ways</h3><p>(a) References listed in the catalog. (b) Stock identifiers in the full text of PubMed Central: "
         "the MMRRC number, the RRID, and the equivalent stock number at another repository. (c) References MGI curators have attached to the allele. "
         "(d) The model's name in PubMed titles and abstracts. (e) The model's name in PMC full text.</p></div></li>"
