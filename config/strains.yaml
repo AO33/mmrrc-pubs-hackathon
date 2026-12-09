@@ -235,7 +235,10 @@ models:
     label: Foxp3-DTR (DEREG)
     disease_area: regulatory T cells / autoimmunity
     model_type: TOOL_STRAIN
-    dismech_entries: []
+    # Treg depletion is how this line is used, but its own primary paper asks an
+    # IPEX question: whether losing the cells is sufficient for the scurfy-like
+    # phenotype. IPEX_Syndrome carries that cascade and no model of any kind.
+    dismech_entries: [IPEX_Syndrome]
     mgi_alleles: ["MGI:3849080"]
     aliases: ["DEREG mice", "DEREG mouse", "Foxp3-DTR/EGFP"]
     # "Foxp3-DTR" also names the unrelated Foxp3 knock-in allele (tm3Ayr).

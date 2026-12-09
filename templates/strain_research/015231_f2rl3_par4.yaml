@@ -50,6 +50,24 @@ anchors_to_avoid: |-
   Do not land this strain on a node that merely shares a word with "platelet".
   The module's nodes are listed below; nothing outside that list is a target.
 
+intervention_required: |-
+  An injury, in almost every case. This line has little to show unchallenged: the
+  phenotype of interest appears when thrombosis is provoked, so the provocation
+  is part of the finding and not a method detail.
+
+  - Report the model, the agent and its concentration, the vessel and the
+    endpoint for every result: ferric chloride at what percentage for how long,
+    laser injury of which vessel, tail transection at what site, aggregometry to
+    which agonist at which concentration. Do not merge results across models or
+    across agonists.
+  - Where the readout is a time to occlusion or a bleeding time, report what was
+    being timed and when the clock started.
+  - Report the unchallenged state as its own finding: whether haemostasis is
+    normal, and whether there is any spontaneous bleeding or thrombosis.
+  - Where thrombin or a PAR agonist peptide was given directly, say which
+    receptor the peptide is selective for and at what concentration that
+    selectivity holds.
+
 background_and_confounds: |-
   The central confound here is a species difference in the receptor repertoire
   itself, not a background passenger, and it governs every translational claim:

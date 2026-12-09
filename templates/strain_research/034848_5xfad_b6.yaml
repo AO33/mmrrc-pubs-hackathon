@@ -50,6 +50,17 @@ anchors_to_avoid: |-
   Do not treat "5XFAD" in a paper's title as evidence about this stock. Quote
   the sentence that names the stock, the nomenclature or the background.
 
+intervention_required: |-
+  None. The phenotype of this line is constitutive and age-driven: a hemizygous
+  carrier develops it on its own, and the independent variable is age rather than
+  a protocol. Treat that as the baseline against which the following are reported
+  separately:
+
+  - Any finding that required a cross, a diet, an immunisation or a drug, which
+    belongs in section 6 and not in the phenotype catalogue.
+  - Anaesthesia and the imaging or electrophysiology protocol where a readout
+    depends on it.
+
 background_and_confounds: |-
   The background is the point of this stock's existence, so treat it as a
   finding rather than as metadata.

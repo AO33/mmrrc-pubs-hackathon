@@ -56,6 +56,7 @@ HAND_WRITTEN = (
     "common_name",
     "allele_notes",
     "anchors_to_avoid",
+    "intervention_required",
     "background_and_confounds",
     "dismech_target",
     "candidate_nodes",

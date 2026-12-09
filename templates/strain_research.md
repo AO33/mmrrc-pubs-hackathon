@@ -89,9 +89,39 @@ crossed to a driver.
 
 ### 3. Zygosity, background and the other factors that move the result
 
+#### What has to be done to the animal before anything is seen
+
+{intervention_required}
+
+Where the line needs an intervention — a toxin, a tamoxifen course, a driver
+cross, an injury model, an infection, a diet — that intervention is part of
+every phenotype it has, and a phenotype reported without it is a different
+claim. Report, with citations:
+
+- The protocol itself, each time it varies: agent, dose, route, schedule, and
+  the age at which it was given. Where published protocols differ, give the
+  range and say which findings used which.
+- How completely it did what it was meant to do, measured rather than assumed —
+  the depletion efficiency, the recombination efficiency, the knockdown — in
+  each tissue examined, and in which tissues it was never measured.
+- Whether the effect is transient. If the depleted or recombined population
+  recovers, give the time course, and say which findings were made inside that
+  window.
+- What the intervention does on its own. The agent given to a wild-type or
+  non-carrier littermate is the control that matters, and a reported effect of
+  the agent alone belongs here.
+- Where the intervention is reported to be lethal, toxic or to need a reduced
+  dose, say so: that is the practical limit on what the line can be asked.
+
+Keep the line's own phenotype apart from the consequence of the intervention.
+An unmanipulated carrier may be entirely normal; that is a finding, and it is
+not the same finding as what happens after the intervention.
+
+#### Everything else that moves the result
+
 {background_and_confounds}
 
-Cover each of the following and say where the literature is silent:
+Cover each of the following too, and say where the literature is silent:
 
 - **Zygosity.** Which findings are homozygous, which heterozygous, which
   hemizygous for a transgene? Where the line is maintained hemizygous, what is
@@ -131,6 +161,7 @@ This is the body of the report. For each distinct phenotype, give:
 | age | age or age range at measurement |
 | sex | sexes studied |
 | zygosity and background | as above |
+| intervention | the protocol from section 3 that this result required, with dose and timing, or `none` where the phenotype is constitutive |
 | reference | PMID or DOI |
 | quote | the verbatim sentence carrying the result |
 

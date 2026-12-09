@@ -151,9 +151,25 @@ strainmech prompt 034848_5xfad_b6      # print it; pipe it to a provider
 strainmech prompt 034848_5xfad_b6 --vars   # the variables, as JSON
 ```
 
-It is a prompt and not a pipeline stage: this repository does not call a
-provider, and nothing validates a report it returns. Print it before spending a
+It is a prompt and not a pipeline stage: this repository calls no provider of its
+own and nothing here validates a report one returns. Print it before spending a
 run — the prompt is the whole experiment.
+
+To actually run it, borrow dismech's client, which is where the provider
+credentials, the reference cache and the ontology config already live:
+
+```bash
+scripts/run_with_dismech.sh 032050_foxp3_dtr openscientist ../dismech
+```
+
+That renders the prompt, hands it to `deep-research-client` as a template with
+nothing left to substitute, and keeps what dismech wraps around a run: citations
+resolved against `references_cache`, ontology terms checked, and the report
+staged until it succeeds. Output lands in `research/`, which is not committed. A
+provider slug is any that deep-research-client offers (`openscientist`, `falcon`,
+`asta`, `perplexity`, …); dismech's own `just mmrrc-strain-research
+openscientist <slug>` is the same run driven from that side, against the specs
+committed there.
 
 The prompt comes from dismech, where `just mmrrc-strain-research` drives it
 against a provider (branch `research/mmrrc-strain-phenotype-template`, issue
@@ -168,12 +184,24 @@ how many papers cite the sibling stock instead.
 
 What stays hand-written is the judgement a run cannot be given any other way, in
 `templates/strain_research/<slug>.yaml`: which sub-lines the strain is confused
-with (`anchors_to_avoid`), which background confounds bear on its readouts, which
-nodes are worth testing against, and what the strain cannot show. Two specs are
-committed as two shapes rather than two examples — 5XFAD on the B6 congenic
-background, a disease model aimed at a disorder entry, and the F2rl3/PAR4
-knockout, a tool line aimed at a node inside a mechanism module, where the
-expected relationship is `PERTURBS` and not `RECAPITULATES`.
+with (`anchors_to_avoid`), what has to be done to the animal before anything is
+seen (`intervention_required`), which background confounds bear on its readouts,
+which nodes are worth testing against, and what the strain cannot show.
+
+Three specs are committed, as three shapes rather than three examples:
+
+| Spec | Shape | Target | Expected link |
+|---|---|---|---|
+| `034848_5xfad_b6` | Disease model; phenotype is constitutive and age-driven | `Early-Onset_Autosomal_Dominant_Alzheimer_Disease` | `PARTIALLY_RECAPITULATES` |
+| `015231_f2rl3_par4` | Tool line; phenotype needs an injury model | A node inside the `thrombogenesis` module | `PERTURBS` |
+| `032050_foxp3_dtr` | Tool line; phenotype needs a toxin, and reverses | `IPEX_Syndrome` | `PERTURBS`, at most `PARTIALLY_RECAPITULATES` downstream |
+
+The third is why `intervention_required` exists. DEREG has almost no phenotype
+until diphtheria toxin is given, so the protocol is the independent variable
+rather than a method detail: the dose, the age, how completely the depletion
+worked, whether it reversed, and what the toxin does to a non-carrier are all
+part of every phenotype the line has. The phenotype table carries an
+`intervention` column for the same reason.
 
 `strainmech prompt` refuses to render a prompt with a placeholder left in it, and
 `pytest` checks every committed spec: that its stock is one of that model's
