@@ -1,0 +1,132 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0000063	11961557	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0003721	17190817	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0004982	11961557	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0005025	16148148	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0005070	17190817	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0008561	24014876	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0008563	17389237	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0008565	17389237	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0008706	24014876	Ifnar1<tm1Agt>		MODEL		
+MGI:3703445	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	B6.129S2-Ifnar1<tm1Agt>	MP:0009788	24014876	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0001406	9696838	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0001845	12960379	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0002376	12960379	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0002490	16123129	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0002941	16985170	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0003009	12960379	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0003888	16985170	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0005070	12370359	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0005202	9696838	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0005542	17051153	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0008911	9696838	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0010766	12370359|18656388	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0020916	11390995|23449591	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0020928	16123129	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0020937	16625202	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0020949	16985170	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0020952	9696838	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0031026	9687534	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0031048	16985170	Ifnar1<tm1Agt>		MODEL		
+MGI:2654514	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas	MP:0031050	9696838	Ifnar1<tm1Agt>		MODEL		
+MGI:3813912	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * 129S6/SvEvTac	MP:0004392	10209048	Ifnar1<tm1Agt>		MODEL		
+MGI:3813912	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * 129S6/SvEvTac	MP:0008559	10209048	Ifnar1<tm1Agt>		MODEL		
+MGI:3813912	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * 129S6/SvEvTac	MP:0008617	10209048	Ifnar1<tm1Agt>		MODEL		
+MGI:3813912	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * 129S6/SvEvTac	MP:0020913	10209048	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0006414	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0008074	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0008078	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0008248	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0008713	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0013023	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0020950	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0031046	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:6449667	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c	MP:0031048	26867177	Ifnar1<tm1Agt>		MODEL		
+MGI:3765898	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * BALB/c * C57BL/6 * SJL	MP:0020946	10400797	Ifnar1<tm1Agt>		MODEL		
+MGI:3526797	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S2/SvPas * C57BL/6	MP:0001793	17426143	Ifnar1<tm1Agt>		MODEL		
+MGI:7281848	Adar<em1Stsn>/Adar<tm1Olds>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S/SvEv * 129S2/SvPas * C57BL/6J	MP:0005378	34343497	Ifnar1<tm1Agt>	Adar<tm1Olds>|Adar<em1Stsn>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0000689	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0000691	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0003561	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0003725	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0004952	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0008553	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:5823437	Aim2<tm1.2Arte>/Aim2<tm1.2Arte>,Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129 * BALB/c * C57BL/6 * C57BL/6J	MP:0008593	26114879	Ifnar1<tm1Agt>	Aim2<tm1.2Arte>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0000689	26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0000691	17066036|26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0001577	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0001732	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0002446	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0002933	17066036|26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0003561	17066036|26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0003725	26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0004762	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0004952	26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0008476	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0008553	17066036|26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0008593	26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0008635	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0008713	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0009642	17066036	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:3526798	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0014708	17066036|26114879	Ifnar1<tm1Agt>	Dnase2a<tm1Osa>	COMPOUND		
+MGI:7614309	Dnase2a<tm1Osa>/Dnase2a<tm1Osa>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Xkr8<tm1.2Osa>/Xkr8<tm1.2Osa>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ * C57BL/6	MP:0009851	31712393	Ifnar1<tm1Agt>	Xkr8<tm1.2Osa>|Dnase2a<tm1Osa>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0000702	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0001870	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0002493	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0002494	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0002495	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0002743	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0002962	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0003725	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0004794	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0004801	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0008501	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838774	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>	MRL.Cg-Ifnar1<tm1Agt> Fas<lpr>	MP:0008502	15265950	Ifnar1<tm1Agt>	Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0001805	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0001870	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0002217	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0002493	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0002743	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0002962	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0003726	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0004795	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0004801	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:4838775	Fas<lpr>/Fas<lpr>,Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	MRL.Cg-Ifngr1<tm1Agt> Ifnar1<tm1Agt> Fas<lpr>	MP:0004802	15265950	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>|Fas<lpr>	COMPOUND		
+MGI:5617222	Ifih1<Rgsc422>/Ifih1<+>,Ifnar1<tm1Agt>/Ifnar1<+>	involves: 129S2/SvPas * C57BL/6JJcl * DBA/2JJcl	MP:0002743	24530055	Ifnar1<tm1Agt>	Ifih1<Rgsc422>	COMPOUND		
+MGI:3575517	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	involves: 129S2/SvPas * 129S7/SvEvBrd	MP:0002490	16123129	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>	COMPOUND		
+MGI:3575517	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	involves: 129S2/SvPas * 129S7/SvEvBrd	MP:0020916	11390995	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>	COMPOUND		
+MGI:3575517	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	involves: 129S2/SvPas * 129S7/SvEvBrd	MP:0020928	16123129	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>	COMPOUND		
+MGI:3575517	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	involves: 129S2/SvPas * 129S7/SvEvBrd	MP:0020940	11390995	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>	COMPOUND		
+MGI:3575517	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ifngr1<tm1Agt>/Ifngr1<tm1Agt>	involves: 129S2/SvPas * 129S7/SvEvBrd	MP:0031026	9687534	Ifnar1<tm1Agt>	Ifngr1<tm1Agt>	COMPOUND		
+MGI:3630272	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Irf2<tm1Mak>/Irf2<tm1Mak>	involves: 129S2/SvPas * C57BL/6	MP:0001191	11114377	Ifnar1<tm1Agt>	Irf2<tm1Mak>	COMPOUND		
+MGI:5432885	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Myd88<tm1Aki>/Myd88<+>	B6.129-Myd88<tm1Aki> Ifnar1<tm1Agt>	MP:0005027	17082622	Ifnar1<tm1Agt>	Myd88<tm1Aki>	COMPOUND		
+MGI:5432884	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Myd88<tm1Aki>/Myd88<tm1Aki>	B6.129-Myd88<tm1Aki> Ifnar1<tm1Agt>	MP:0005027	17082622	Ifnar1<tm1Agt>	Myd88<tm1Aki>	COMPOUND		
+MGI:5432884	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Myd88<tm1Aki>/Myd88<tm1Aki>	B6.129-Myd88<tm1Aki> Ifnar1<tm1Agt>	MP:0010750	17082622	Ifnar1<tm1Agt>	Myd88<tm1Aki>	COMPOUND		
+MGI:4950286	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Myd88<tm1Aki>/Myd88<tm1Aki>	involves: 129P2/OlaHsd * 129S2/SvPas	MP:0003156	21458307	Ifnar1<tm1Agt>	Myd88<tm1Aki>	COMPOUND		
+MGI:7256625	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Otulin<tm1c(EUCOMM)Hmgu>/Otulin<tm1c(EUCOMM)Hmgu>,Tg(KRT14-cre)1Cgn/0	involves: 129S2/SvPas * C57BL/6 * C57BL/6N * DBA/2	MP:0001194	34625556	Ifnar1<tm1Agt>	Tg(KRT14-cre)1Cgn|Otulin<tm1c(EUCOMM)Hmgu>	COMPOUND		
+MGI:5911414	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Rnaseh2b<tm1a(EUCOMM)Wtsi>/Rnaseh2b<tm1a(EUCOMM)Wtsi>	involves: 129S2/SvPas * C57BL/6N	MP:0004200	22802351	Ifnar1<tm1Agt>	Rnaseh2b<tm1a(EUCOMM)Wtsi>	COMPOUND		
+MGI:5911414	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Rnaseh2b<tm1a(EUCOMM)Wtsi>/Rnaseh2b<tm1a(EUCOMM)Wtsi>	involves: 129S2/SvPas * C57BL/6N	MP:0011089	22802351	Ifnar1<tm1Agt>	Rnaseh2b<tm1a(EUCOMM)Wtsi>	COMPOUND		
+MGI:3777089	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Slamf1<tm1Oono>/Slamf1<tm1Oono>	B6.129-Slamf1<tm1Oono> Ifnar1<tm1Agt>	MP:0002401	17135325	Ifnar1<tm1Agt>	Slamf1<tm1Oono>	COMPOUND		
+MGI:3777089	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Slamf1<tm1Oono>/Slamf1<tm1Oono>	B6.129-Slamf1<tm1Oono> Ifnar1<tm1Agt>	MP:0020952	17135325	Ifnar1<tm1Agt>	Slamf1<tm1Oono>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0000219	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0000685	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0000691	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0002083	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0004956	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0005018	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:8355623	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Sting1<em2Kaf>/Sting1<+>	involves: 129S2/SvPas * C57BL/6J	MP:0009395	30944222	Ifnar1<tm1Agt>	Sting1<em2Kaf>	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0001182	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0001406	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0001847	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0001861	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0003354	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0004811	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0005202	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0008911	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0010855	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0020952	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0031050	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:6501995	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(CD46)373Zbz/Tg(CD46)373Zbz	involves: 129S2/SvPas * C3H/He * C57BL/6	MP:0031110	9696838	Ifnar1<tm1Agt>	Tg(CD46)373Zbz	COMPOUND		
+MGI:3765897	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(Hmgcr-MX1)LStae/Tg(Hmgcr-MX1)LStae	involves: 129S2/SvPas * BALB/c * C57BL/6 * SJL	MP:0020947	10400797	Ifnar1<tm1Agt>	Tg(Hmgcr-MX1)LStae	COMPOUND		
+MGI:3765897	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Tg(Hmgcr-MX1)LStae/Tg(Hmgcr-MX1)LStae	involves: 129S2/SvPas * BALB/c * C57BL/6 * SJL	MP:0031045	10400797	Ifnar1<tm1Agt>	Tg(Hmgcr-MX1)LStae	COMPOUND		
+MGI:6479103	Ifnar1<tm1Agt>/Ifnar1<tm1Agt>,Ythdf3<em1Caox>/Ythdf3<em1Caox>	involves: C57BL/6J	MP:0002451	30591559	Ifnar1<tm1Agt>	Ythdf3<em1Caox>	COMPOUND		

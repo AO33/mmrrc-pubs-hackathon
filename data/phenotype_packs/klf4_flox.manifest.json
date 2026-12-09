@@ -1,0 +1,1569 @@
+[
+ {
+  "pmid": "12015290",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2002",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "modifier: transgene / allele behaviour",
+   "topic: Cell Differentiation",
+   "topic: Intestinal Mucosa",
+   "topic: Transcription Factors"
+  ]
+ },
+ {
+  "pmid": "15825076",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "topic: Transcription Factors",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25985364",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Myocytes, Smooth Muscle"
+  ]
+ },
+ {
+  "pmid": "21670502",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Macrophages"
+  ]
+ },
+ {
+  "pmid": "19815778",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Kruppel-Like Transcription Factors"
+  ]
+ },
+ {
+  "pmid": "32674599",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Myocytes, Smooth Muscle"
+  ]
+ },
+ {
+  "pmid": "25992862",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2015",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "cites stock 029877-MU",
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Dendritic Cells"
+  ]
+ },
+ {
+  "pmid": "21238454",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Intestinal Mucosa"
+  ]
+ },
+ {
+  "pmid": "27027284",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Kruppel-Like Transcription Factors"
+  ]
+ },
+ {
+  "pmid": "31638600",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Macrophages"
+  ]
+ },
+ {
+  "pmid": "28920957",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Myocytes, Smooth Muscle"
+  ]
+ },
+ {
+  "pmid": "28239661",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Gene Expression Regulation"
+  ]
+ },
+ {
+  "pmid": "36827419",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "recent and cited",
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30279176",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2018",
+  "stock_citations": {
+   "29877": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "topic: Dendritic Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37615937",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "29877": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33448926",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "29877": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27277677",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2016",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25417726",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2014",
+  "stock_citations": {
+   "29877": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37823339",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29324844",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2018",
+  "stock_citations": {
+   "29877": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 029877-MU",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26670825",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22345706",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "topic: Dendritic Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21531817",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21600198",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29925693",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31515251",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18243172",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "40815670",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "recent and cited",
+   "topic: Dendritic Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34589087",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26977883",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20347813",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37490341",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28910443",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38145289",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "29877": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "topic: Kruppel-Like Factor 4",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36427304",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Kruppel-Like Factor 4",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35852857",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34750102",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Kruppel-Like Factor 4",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35735018",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36425528",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "40072341",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2025",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Macrophages",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35483525",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Kruppel-Like Factor 4",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37128911",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37180153",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "29877": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36584722",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18483411",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Kruppel-Like Transcription Factors",
+   "topic: Myocytes, Smooth Muscle",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23160196",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Kruppel-Like Transcription Factors",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21070761",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Cell Differentiation",
+   "topic: Intestinal Mucosa",
+   "topic: Gene Expression Regulation, Developmental",
+   "topic: Epithelial Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27814941",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Cell Differentiation",
+   "topic: Macrophages",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17060454",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18469187",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24681655",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Intestinal Mucosa",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25414097",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Intestinal Mucosa",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29056552",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21398290",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26446956",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Myocytes, Smooth Muscle",
+   "topic: Stem Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29631369",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Myocytes, Smooth Muscle",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27834190",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Stem Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28589954",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Stem Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22384261",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Epithelial Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28549095",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Epithelial Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19412182",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Transcription Factors",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18375530",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Transcription Factors",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "42481649",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2026",
+  "stock_citations": {
+   "29877": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Dendritic Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31337692",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Macrophages",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34893592",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Kruppel-Like Factor 4",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32243809",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26612856",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27923814",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24129709",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26241060",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24030402",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24812666",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27872905",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20433848",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28167653",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22155367",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26113043",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26880805",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28882480",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26471129",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31112333",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21685331",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24156273",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26108068",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17878366",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22491752",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25581502",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27872496",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27777310",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33119549",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23139280",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24616223",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21051695",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25100730",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24470523",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33608506",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26077572",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31805013",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20439457",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29374155",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32467224",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26839262",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24148820",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30108164",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30998758",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34516901",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19387067",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22745808",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26047041",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31405994",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30786277",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27184424",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24076321",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33231937",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27899394",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19539755",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23065825",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28867182",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27022622",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33110120",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ }
+]

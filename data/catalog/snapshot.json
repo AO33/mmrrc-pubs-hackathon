@@ -59,6 +59,7 @@
     "mgi_markers_on_page": [
       "MGI:1202717"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34848/34848_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
       "008730"
@@ -148,6 +149,7 @@
       "MGI:3693208"
     ],
     "mgi_markers_on_page": [],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34840/34840_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
       "006554"
@@ -281,6 +283,121 @@
     "mgi_markers_on_page": [
       "MGI:1202717",
       "MGI:98747"
+    ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Mpm>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ * C57BL/6",
+        "systems": [
+          "nervous system",
+          "homeostasis/metabolism",
+          "cellular"
+        ],
+        "mp_id": "MP:0008235",
+        "mp_label": "increased susceptibility to neuronal excitotoxicity",
+        "pmid": "9883847",
+        "mgi_reference": "J:51950"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Mpm>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ * C57BL/6",
+        "systems": [
+          "nervous system"
+        ],
+        "mp_id": "MP:0002229",
+        "mp_label": "neurodegeneration",
+        "pmid": "9883847",
+        "mgi_reference": "J:51950"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Mpm>",
+        "genetic_background": "involves: 129S1/Sv * 129X1/SvJ * C57BL/6",
+        "systems": [
+          "behavior/neurological"
+        ],
+        "mp_id": "MP:0005386",
+        "mp_label": "behavior/neurological phenotype",
+        "pmid": "15207348",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Shn>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ",
+        "systems": [
+          "mortality/aging"
+        ],
+        "mp_id": "MP:0011099",
+        "mp_label": "complete lethality throughout fetal growth and development",
+        "pmid": "21725313",
+        "mgi_reference": "J:175901"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Shn>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ",
+        "systems": [
+          "limbs/digits/tail"
+        ],
+        "mp_id": "MP:0006279",
+        "mp_label": "abnormal limb development",
+        "pmid": "21725313",
+        "mgi_reference": "J:175901"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Shn>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ",
+        "systems": [
+          "limbs/digits/tail"
+        ],
+        "mp_id": "MP:0000592",
+        "mp_label": "short tail",
+        "pmid": "21725313",
+        "mgi_reference": "J:175901"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Shn>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ",
+        "systems": [
+          "cardiovascular system"
+        ],
+        "mp_id": "MP:0001914",
+        "mp_label": "hemorrhage",
+        "pmid": "21725313",
+        "mgi_reference": "J:175901"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Shn>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ",
+        "systems": [
+          "growth/size/body"
+        ],
+        "mp_id": "MP:0004200",
+        "mp_label": "decreased fetal size",
+        "pmid": "21725313",
+        "mgi_reference": "J:175901"
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Pcw>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ * C57BL/6",
+        "systems": [
+          "behavior/neurological"
+        ],
+        "mp_id": "MP:0001469",
+        "mp_label": "abnormal contextual conditioning behavior",
+        "pmid": "15207348",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Psen1<tm1Mpm>/Psen1<tm1Pcw>",
+        "genetic_background": "involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ * C57BL/6",
+        "systems": [
+          "nervous system",
+          "cellular"
+        ],
+        "mp_id": "MP:0009937",
+        "mp_label": "abnormal neuron differentiation",
+        "pmid": "15207348",
+        "mgi_reference": ""
+      }
     ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34830/34830_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
@@ -497,6 +614,7 @@
       "MGI:3524957"
     ],
     "mgi_markers_on_page": [],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34829/34829_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
       "004462"
@@ -583,6 +701,7 @@
       "MGI:3524957"
     ],
     "mgi_markers_on_page": [],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34832/34832_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
       "005864"
@@ -695,6 +814,294 @@
     ],
     "mgi_markers_on_page": [
       "MGI:107658"
+    ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system",
+          "hematopoietic system",
+          "skeleton"
+        ],
+        "mp_id": "MP:0004982",
+        "mp_label": "abnormal osteoclast morphology",
+        "pmid": "11961557",
+        "mgi_reference": "J:76097"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system",
+          "hematopoietic system"
+        ],
+        "mp_id": "MP:0005070",
+        "mp_label": "impaired natural killer cell mediated cytotoxicity",
+        "pmid": "17190817",
+        "mgi_reference": "J:118750"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0008563",
+        "mp_label": "decreased interferon-alpha secretion",
+        "pmid": "17389237",
+        "mgi_reference": "J:125611"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0008565",
+        "mp_label": "decreased interferon-beta secretion",
+        "pmid": "17389237",
+        "mgi_reference": "J:125611"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0008706",
+        "mp_label": "decreased interleukin-6 secretion",
+        "pmid": "24014876",
+        "mgi_reference": "J:199862"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0008561",
+        "mp_label": "decreased tumor necrosis factor secretion",
+        "pmid": "24014876",
+        "mgi_reference": "J:199862"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0005025",
+        "mp_label": "abnormal response to infection",
+        "pmid": "16148148",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "immune system",
+          "mortality/aging"
+        ],
+        "mp_id": "MP:0009788",
+        "mp_label": "increased susceptibility to bacterial infection induced morbidity/mortality",
+        "pmid": "24014876",
+        "mgi_reference": "J:199862"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "tumorigenesis"
+        ],
+        "mp_id": "MP:0003721",
+        "mp_label": "increased tumor growth/size",
+        "pmid": "17190817",
+        "mgi_reference": "J:118750"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "B6.129S2-Ifnar1<tm1Agt>",
+        "systems": [
+          "skeleton"
+        ],
+        "mp_id": "MP:0000063",
+        "mp_label": "decreased bone mineral density",
+        "pmid": "11961557",
+        "mgi_reference": "J:76097"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "mortality/aging",
+          "immune system"
+        ],
+        "mp_id": "MP:0009791",
+        "mp_label": "increased susceptibility to viral infection induced morbidity/mortality",
+        "pmid": "9687534",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system",
+          "hematopoietic system"
+        ],
+        "mp_id": "MP:0002490",
+        "mp_label": "abnormal immunoglobulin level",
+        "pmid": "16123129",
+        "mgi_reference": "J:101427"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system",
+          "hematopoietic system"
+        ],
+        "mp_id": "MP:0010766",
+        "mp_label": "abnormal NK cell physiology",
+        "pmid": "12370359",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system",
+          "hematopoietic system"
+        ],
+        "mp_id": "MP:0005070",
+        "mp_label": "impaired natural killer cell mediated cytotoxicity",
+        "pmid": "12370359",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0002376",
+        "mp_label": "abnormal dendritic cell physiology",
+        "pmid": "12960379",
+        "mgi_reference": "J:114555"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0003009",
+        "mp_label": "abnormal cytokine secretion",
+        "pmid": "12960379",
+        "mgi_reference": "J:114555"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0001845",
+        "mp_label": "abnormal inflammatory response",
+        "pmid": "12960379",
+        "mgi_reference": "J:114555"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0002418",
+        "mp_label": "increased susceptibility to viral infection",
+        "pmid": "11390995",
+        "mgi_reference": "J:81243"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas",
+        "systems": [
+          "vision/eye",
+          "cardiovascular system"
+        ],
+        "mp_id": "MP:0005542",
+        "mp_label": "corneal vascularization",
+        "pmid": "17051153",
+        "mgi_reference": "J:114973"
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas * 129S6/SvEvTac",
+        "systems": [
+          "immune system",
+          "hematopoietic system"
+        ],
+        "mp_id": "MP:0004392",
+        "mp_label": "abnormal CD8-positive, alpha-beta T cell physiology",
+        "pmid": "10209048",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas * 129S6/SvEvTac",
+        "systems": [
+          "immune system",
+          "homeostasis/metabolism"
+        ],
+        "mp_id": "MP:0008617",
+        "mp_label": "increased circulating interleukin-12 level",
+        "pmid": "10209048",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas * 129S6/SvEvTac",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0008559",
+        "mp_label": "abnormal interferon-gamma secretion",
+        "pmid": "10209048",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas * 129S6/SvEvTac",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0002418",
+        "mp_label": "increased susceptibility to viral infection",
+        "pmid": "10209048",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas * BALB/c * C57BL/6 * SJL",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0002418",
+        "mp_label": "increased susceptibility to viral infection",
+        "pmid": "10400797",
+        "mgi_reference": ""
+      },
+      {
+        "allelic_composition": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+        "genetic_background": "involves: 129S2/SvPas * C57BL/6",
+        "systems": [
+          "immune system"
+        ],
+        "mp_id": "MP:0001793",
+        "mp_label": "altered susceptibility to infection",
+        "pmid": "17426143",
+        "mgi_reference": "J:120938"
+      }
     ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/32045/32045_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
@@ -1058,6 +1465,7 @@
     "mgi_markers_on_page": [
       "MGI:98747"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/34843/34843_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [
       "007027"
@@ -1144,6 +1552,7 @@
       "MGI:1891259",
       "MGI:5545650"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/69595/69595_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -1250,6 +1659,42 @@
     ],
     "mgi_markers_on_page": [
       "MGI:98246"
+    ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "Scn1a<tm1Kea>/Scn1a<+>",
+        "genetic_background": "(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1",
+        "systems": [
+          "mortality/aging"
+        ],
+        "mp_id": "MP:0002083",
+        "mp_label": "premature death",
+        "pmid": "24152123",
+        "mgi_reference": "J:203040"
+      },
+      {
+        "allelic_composition": "Scn1a<tm1Kea>/Scn1a<+>",
+        "genetic_background": "(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1",
+        "systems": [
+          "behavior/neurological",
+          "nervous system"
+        ],
+        "mp_id": "MP:0002064",
+        "mp_label": "seizures",
+        "pmid": "24152123",
+        "mgi_reference": "J:203040"
+      },
+      {
+        "allelic_composition": "Scn1a<tm1Kea>/Scn1a<+>",
+        "genetic_background": "129S6/SvEvTac-Scn1a<tm1Kea>",
+        "systems": [
+          "normal phenotype"
+        ],
+        "mp_id": "MP:0002169",
+        "mp_label": "no abnormal phenotype detected",
+        "pmid": "24152123",
+        "mgi_reference": "J:203040"
+      }
     ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/37107/37107_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
@@ -1374,6 +1819,42 @@
     "mgi_markers_on_page": [
       "MGI:98872"
     ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "Twist1<tm2Bhr>/Twist1<tm2Bhr>",
+        "genetic_background": "involves: 129S7/SvEvBrd * C57BL/6J",
+        "systems": [
+          "skeleton"
+        ],
+        "mp_id": "MP:0005390",
+        "mp_label": "skeleton phenotype",
+        "pmid": "17868088",
+        "mgi_reference": "J:128714"
+      },
+      {
+        "allelic_composition": "Twist1<tm1Bhr>/Twist1<tm2Bhr>",
+        "genetic_background": "involves: 129S7/SvEvBrd * C57BL/6J",
+        "systems": [
+          "craniofacial",
+          "skeleton"
+        ],
+        "mp_id": "MP:0008430",
+        "mp_label": "short squamosal bone",
+        "pmid": "17868088",
+        "mgi_reference": "J:128714"
+      },
+      {
+        "allelic_composition": "Twist1<tm1Bhr>/Twist1<tm2Bhr>",
+        "genetic_background": "involves: 129S7/SvEvBrd * C57BL/6J",
+        "systems": [
+          "limbs/digits/tail"
+        ],
+        "mp_id": "MP:0000562",
+        "mp_label": "polydactyly",
+        "pmid": "17868088",
+        "mgi_reference": "J:128714"
+      }
+    ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/16842/16842_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -1489,6 +1970,7 @@
     "mgi_markers_on_page": [
       "MGI:88192"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/36548/36548_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -1854,6 +2336,7 @@
     "mgi_markers_on_page": [
       "MGI:109442"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/69930/69930_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -1955,6 +2438,7 @@
     "mgi_markers_on_page": [
       "MGI:1891436"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/32050/32050_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -2063,6 +2547,43 @@
     ],
     "mgi_markers_on_page": [
       "MGI:3033142"
+    ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "Mrgprd<tm1.1(cre)And>/Mrgprd<tm1.1(cre)And>",
+        "genetic_background": "B6.129S1-Mrgprd<tm1.1(cre)And>",
+        "systems": [
+          "behavior/neurological",
+          "integument"
+        ],
+        "mp_id": "MP:0005498",
+        "mp_label": "hyporesponsive to tactile stimuli",
+        "pmid": "19571152",
+        "mgi_reference": "J:150802"
+      },
+      {
+        "allelic_composition": "Mrgprd<tm1.1(cre)And>/Mrgprd<tm1.1(cre)And>",
+        "genetic_background": "B6.129S1-Mrgprd<tm1.1(cre)And>",
+        "systems": [
+          "behavior/neurological",
+          "integument"
+        ],
+        "mp_id": "MP:0001973",
+        "mp_label": "increased thermal nociceptive threshold",
+        "pmid": "19571152",
+        "mgi_reference": "J:150802"
+      },
+      {
+        "allelic_composition": "Mrgprd<tm1.1(cre)And>/Mrgprd<tm1.1(cre)And>",
+        "genetic_background": "B6.129S1-Mrgprd<tm1.1(cre)And>",
+        "systems": [
+          "nervous system"
+        ],
+        "mp_id": "MP:0003463",
+        "mp_label": "abnormal single cell response",
+        "pmid": "19571152",
+        "mgi_reference": "J:150802"
+      }
     ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/36118/36118_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
@@ -2201,6 +2722,7 @@
       "MGI:97376",
       "MGI:98880"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/43604/43604_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -2332,6 +2854,30 @@
     "mgi_markers_on_page": [
       "MGI:1298207"
     ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "F2rl3<tm1.1Cgh>/F2rl3<tm1.1Cgh>",
+        "genetic_background": "involves: 129S4/SvJae * C57BL/6",
+        "systems": [
+          "homeostasis/metabolism"
+        ],
+        "mp_id": "MP:0005606",
+        "mp_label": "increased bleeding time",
+        "pmid": "12384423",
+        "mgi_reference": "J:80154"
+      },
+      {
+        "allelic_composition": "F2rl3<tm1.1Cgh>/F2rl3<tm1.1Cgh>",
+        "genetic_background": "involves: 129S4/SvJae * C57BL/6",
+        "systems": [
+          "homeostasis/metabolism"
+        ],
+        "mp_id": "MP:0005048",
+        "mp_label": "thrombosis",
+        "pmid": "12384423",
+        "mgi_reference": "J:80154"
+      }
+    ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/15231/15231_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -2458,6 +3004,19 @@
     ],
     "mgi_markers_on_page": [
       "MGI:1342287"
+    ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "Klf4<tm1Khk>/Klf4<tm1Khk>",
+        "genetic_background": "involves: 129S6/SvEvTac * C57BL/6",
+        "systems": [
+          "normal phenotype"
+        ],
+        "mp_id": "MP:0002169",
+        "mp_label": "no abnormal phenotype detected",
+        "pmid": "12015290",
+        "mgi_reference": ""
+      }
     ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/29877/29877_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
@@ -2848,6 +3407,7 @@
       "MGI:1923364",
       "MGI:2154340"
     ],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/43908/43908_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -2919,6 +3479,7 @@
     ],
     "mgi_alleles_on_page": [],
     "mgi_markers_on_page": [],
+    "mp_annotations": [],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/69638/69638_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],
     "bulk": {
@@ -2996,6 +3557,19 @@
     ],
     "mgi_markers_on_page": [
       "MGI:1332243"
+    ],
+    "mp_annotations": [
+      {
+        "allelic_composition": "",
+        "genetic_background": "",
+        "systems": [
+          "normal phenotype"
+        ],
+        "mp_id": "",
+        "mp_label": "no abnormal phenotype detected",
+        "pmid": "16283624",
+        "mgi_reference": "J:103415"
+      }
     ],
     "gqc_report_url": "https://www.mmrrc.org/icc/strains/repository/43532/43532_GQC_Report.pdf?access=public",
     "equivalent_jax_stocks_detected": [],

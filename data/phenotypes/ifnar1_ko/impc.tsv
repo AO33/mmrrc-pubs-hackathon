@@ -1,0 +1,11 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	not_considered	Early adult	MP:0008804	abnormal circulating amylase level	4.75734340810163e-10	204.326485075317	Alpha-amylase	Clinical Chemistry	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	not_considered	Early adult	MP:0005328	abnormal circulating creatinine level	4.32457914256723e-07	0.0555668139690519	Creatinine	Clinical Chemistry	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	male	Early adult	MP:0002098	abnormal vibrissa morphology	6.9832980976024e-05		Vibrissae	Combined SHIRPA and Dysmorphology	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	male	Early adult	MP:0012768	decreased KLRG1-positive NK cell number	0.0	1.0	KLRG1+ mature NK cell percentage	Whole blood peripheral blood leukocyte immunophenotyping	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	male	Early adult	MP:0010088	decreased circulating fructosamine level	8.09161317140789e-05	-15.8956714480371	Fructosamine	Clinical Chemistry	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	not_considered	Early adult	MP:0000223	decreased monocyte cell number	0.0	1.0	Monocytes - % of CD45+	Mesenteric Lymph Node Immunophenotyping	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	male	Early adult	MP:0005292	improved glucose tolerance	1.16266875746802e-06	-6388.87629584584	Area under glucose response curve	Intraperitoneal glucose tolerance test (IPGTT)	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	male	Early adult	MP:0010123	increased bone mineral content	6.71080818180266e-05	0.00284423518193242	BMC/Body weight	Body Composition (DEXA lean/fat)	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	female	Early adult	MP:0008806	increased circulating amylase level	4.75734313925514e-10	204.326485075746	Alpha-amylase	Clinical Chemistry	WTSI	C57BL/6N
+Ifnar1	MGI:107658	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	female	Early adult	MP:0005553	increased circulating creatinine level	4.32457914235304e-07	0.055566813969051	Creatinine	Clinical Chemistry	WTSI	C57BL/6N

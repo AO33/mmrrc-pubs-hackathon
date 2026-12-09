@@ -1,0 +1,197 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - Global	0	0.363613032648531	MP:0009141|MP:0003088|MP:0009142	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI1	0	0.763938321218712	MP:0009141|MP:0003088|MP:0009142	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI2	0	0.664321294683796	MP:0009141|MP:0003088|MP:0009142	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI3	0	0.488761692799647	MP:0009141|MP:0003088|MP:0009142	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI4	1	0.119267569745576	MP:0009141|MP:0003088|MP:0009142	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	Response amplitude - S	1	0.176241037460333	MP:0001489|MP:0001486|MP:0001488	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.149026374273371	MP:0002896|MP:0010124|MP:0010123	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Body length	0	0.129762458786681	MP:0001258|MP:0001257|MP:0001256	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.00100854519347645	MP:0003795	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	1	9.83678160006886e-05	MP:0002896|MP:0010124|MP:0010123	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.0205351247473987	MP:0000063|MP:0010119|MP:0000062	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.234183290779986	MP:0010025|MP:0010024|MP:0005452	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.463794158641755	MP:0010025|MP:0010024|MP:0005452	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.786706281963187	MP:0003959|MP:0003960|MP:0003961	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.307765914925111	MP:0003959|MP:0003960|MP:0003961	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Alanine aminotransferase	0	0.354430591021832	MP:0002941|MP:0002942|MP:0001573	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Albumin	0	0.000899358305282094	MP:0000199	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Alkaline phosphatase	0	0.324742441938474	MP:0002968|MP:0000202|MP:0002966	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Alkaline phosphatase	1	1.71554944890926e-11	MP:0000202	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Alpha-amylase	0	0.22635300521167	MP:0008805|MP:0008806|MP:0008804	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.61601136891937	MP:0000203	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Calcium	0	0.844579667419432	MP:0001562	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Cholesterol ratio	1	0.385786328865706	MP:0005278	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Cholesterol ratio	0	0.151200429024145	MP:0005278	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Creatine kinase	0	0.4462098834211	MP:0010089	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Creatinine	0	0.483968422056856	MP:0005328	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Glucose	0	0.490024974822423	MP:0005559|MP:0000188|MP:0005560	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Glycosilated hemoglobin A1c (HbA1c)	0	0.2945955192301	MP:0006353|MP:0006351|MP:0006352	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	HDL-cholesterol	0	0.983836860724656	MP:0000184	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Iron	0	0.261873017596289	MP:0004152	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	LDL-cholesterol	0	0.630192239674595	MP:0000183|MP:0000181|MP:0000182	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Lactate dehydrogenase	0	0.0139595787119324	MP:0011972|MP:0011970|MP:0011971	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Phosphorus	0	0.00077832008226165	MP:0001565	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Total bilirubin	0	0.217910030244375	MP:0001569	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Total cholesterol	0	0.138571931291836	MP:0000180|MP:0005178|MP:0005179	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Total protein	1	7.074562267572e-05	MP:0011888	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Total protein	0	0.65776721511998	MP:0011888|MP:0005568|MP:0005567	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Triglycerides	0	0.773847769465725	MP:0011969	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.624609538377518	MP:0005565|MP:0005566|MP:0005265	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Clinical Chemistry	Uric acid	0	0.0771732295559819	MP:0008820	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Activity (body position)	0	1.0	MP:0001392|MP:0001399|MP:0005202	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Aggression	0	1.0	MP:0005655	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	1.0	MP:0002075	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	0.999999999999686	MP:0002075	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - head	0	1.0	MP:0002075	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - back	0	0.999999999999686	MP:0002075	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - head	0	1.0	MP:0002075	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	1.0	MP:0000367	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - abdomen	0	1.0	MP:0001510	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - back	0	0.999999999999686	MP:0001510	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - head	0	0.999999999999686	MP:0001510	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Contact righting	0	1.0	MP:0001523	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Ears	0	1.0	MP:0002102	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - size	0	0.000706642438925906	MP:0002110|MP:0000564	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - number	0	0.000706642438925906	MP:0000579	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Gait	0	1.0	MP:0001406	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - morphology	0	1.0	MP:0009198|MP:0009208	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - presence	0	1.0	MP:0009211|MP:0009204	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - size	0	1.0	MP:0009198|MP:0009208	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	0.0980175528210705	MP:0000432	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - number	1	1.37028739924193e-27	MP:0002110|MP:0000565|MP:0000562	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - shape	0	0.0145985401459856	MP:0002110	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - size	1	1.18043912237445e-29	MP:0002110|MP:0000564	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - length	0	0.02755905511811	MP:0000579	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - length	1	2.48402853250712e-06	MP:0000579	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	1	1.37028739924193e-27	MP:0000579	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - shape	0	0.02755905511811	MP:0000579	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindpaw - shape	1	3.78863607101804e-17	MP:0000572	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Hindpaw - size	1	2.43922142162846e-23	MP:0000572	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Limb grasp	0	1.0	MP:0001513	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.137598295665455	MP:0001417|MP:0013189|MP:0001415	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	0.999999999999686	MP:0002100	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Skin color - tail	0	1.0	MP:0011239	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - back paws	1	8.26135292406331e-06	MP:0002060	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - back paws	0	1.0	MP:0002060	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - front paws	0	1.0	MP:0002060	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - tail	0	1.0	MP:0002060	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000443	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Startle response	0	0.000224157018075269	MP:0001486|MP:0006359	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	0.057215460463349	MP:0002111	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	0.999999999999686	MP:0002100	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - appearance	0	1.0	MP:0002098	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	CV	0	0.0241148176977344	MP:0005385	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	HR	0	0.8002011544028	MP:0002626|MP:0001629|MP:0005333	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	PR	0	0.00135982489202778	MP:0003901|MP:0003896|MP:0010511	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	QRS	0	0.855974495389306	MP:0010393|MP:0003898|MP:0010392	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	QT	0	0.443583670296405	MP:0003899|MP:0003233|MP:0003900	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	RR	0	0.746889085473344	MP:0010507|MP:0010506|MP:0010504	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Electrocardiogram (ECG)	ST	0	0.129298363741934	MP:0003897|MP:0010570|MP:0010571	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Eye Morphology	Corneal opacity	0	1.0	MP:0001314	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Eye Morphology	Lens Opacity	0	0.485294117647059	MP:0001304	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Eye Morphology	Optic Disc	0	1.0	MP:0008259	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Eye Morphology	Retina (combined)	0	0.0768115942028986	MP:0001325	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.643173870383424	MP:0010052|MP:0001515|MP:0010053	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.0455062947965356	MP:0010052|MP:0001515|MP:0010053	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Adrenal gland	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Brain	1	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Esophagus	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Eye with optic nerve	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Gall bladder	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Heart	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Kidney	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Large intestine	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Liver	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Lung	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Lymph node	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Pancreas	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Salivary gland	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Skeletal muscle	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Skin	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Small intestine	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Spinal cord	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Spleen	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Sternum	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Stomach	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Thymus	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Thyroid	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Tongue	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Trachea	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Trigeminal V nerve	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Urinary bladder	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Gross Pathology and Tissue Collection	Uterus	0	0.0		RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Heart Weight	Heart weight	0	0.00133167063795327	MP:0004857	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Basophil cell count	0	0.994325900902898	MP:0012442|MP:0002606|MP:0002607	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Basophil differential count	0	0.12208990582703	MP:0012442|MP:0002606|MP:0002607	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Eosinophil cell count	0	0.000660786514134204	MP:0002602|MP:0005011|MP:0005012	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Eosinophil differential count	0	0.0395303054614188	MP:0002602|MP:0005011|MP:0005012	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Hematocrit	0	0.372707069686202	MP:0000208|MP:0002608|MP:0002596	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Hemoglobin	0	0.00392277563636695	MP:0005563|MP:0005564|MP:0002874	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Large Unstained Cell (LUC) count	1	0.0364035832212662	MP:0012361|MP:0012362|MP:0012360	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Large Unstained Cell (LUC) count	0	0.0175847042282889	MP:0012361|MP:0012362|MP:0012360	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Large Unstained Cell (LUC) differential count	0	0.013682887514318	MP:0012361|MP:0012362|MP:0012360	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Lymphocyte cell count	0	0.213838033417126	MP:0005016|MP:0005013|MP:0000717	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Lymphocyte differential count	0	0.644427582003193	MP:0005016|MP:0005013|MP:0000717	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Mean cell hemoglobin concentration	0	0.81717937940305	MP:0005641|MP:0005642|MP:0005640	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Mean cell volume	0	0.476235819900553	MP:0000226|MP:0002591|MP:0002590	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Mean corpuscular hemoglobin	0	0.0369556439718512	MP:0001589|MP:0005562|MP:0005561	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Mean platelet volume	1	1.67248125956653e-11	MP:0008935|MP:0002599|MP:0002586	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Mean platelet volume	0	0.152096300763212	MP:0008935|MP:0002599|MP:0002586	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Monocyte cell count	0	0.980088371912684	MP:0000223|MP:0012441|MP:0000220	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Monocyte differential count	0	0.243411262779822	MP:0000223|MP:0012441|MP:0000220	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Neutrophil cell count	0	0.2194501283991	MP:0000219|MP:0012440|MP:0000222	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Neutrophil cell count	1	0.436131532888226	MP:0000219|MP:0012440|MP:0000222	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Neutrophil differential count	0	0.764441602632182	MP:0000219|MP:0012440|MP:0000222	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Platelet count	0	0.000266414244762987	MP:0003179|MP:0011898|MP:0005505	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Red blood cell count	0	0.472985526194982	MP:0003131|MP:0001586|MP:0002875	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	Red blood cell distribution width	0	0.118351930338534	MP:0010066|MP:0010068|MP:0010067	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Hematology	White blood cell count	0	0.159011102491563	MP:0000221|MP:0000218|MP:0000217	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.014716685574887	MP:0005293|MP:0005292|MP:0005291	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.976935891959123	MP:0013279|MP:0013277|MP:0013278	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.0215372551391241	MP:0005293|MP:0005292|MP:0005291	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Center average speed	0	0.419433508970566	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Center distance travelled	0	0.0815039469698942	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Center permanence time	0	0.158828435356918	MP:0002797|MP:0020870|MP:0001362	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Center resting time	0	0.448015886872787	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Distance travelled - total	0	0.144433890482464	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Latency to center entry	0	0.241494156243604	MP:0001417|MP:0013189|MP:0001415	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Number of center entries	0	0.406019094885354	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Percentage center movement time	0	0.0703528553808756	MP:0001363|MP:0001364|MP:0001362	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Percentage center time	0	0.158828435356918	MP:0004924	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Periphery average speed	0	0.0853385635744872	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Periphery distance travelled	0	0.350239166027818	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Periphery permanence time	0	0.158828435356918	MP:0002797|MP:0020870|MP:0001362	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Periphery resting time	0	0.00151676143427944	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Whole arena average speed	0	0.144239432900476	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Open Field	Whole arena resting time	0	0.110881485771735	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Cervical processes	1	1.12125890141225e-07	MP:0004599	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Digit integrity	0	0.129556042681619	MP:0002110	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Fusion of processes	0	1.0	MP:0004613	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Fusion of vertebrae	0	0.614163523656994	MP:0004609	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Joints	0	0.452141667651359	MP:0002932	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Kyphosis	0	1.0	MP:0000160	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Lordosis	0	1.0	MP:0000162	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Lumbar processes	0	1.0	MP:0004599	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Mandibles	0	1.0	MP:0000458	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Maxilla/Pre-maxilla	0	1.0	MP:0000455	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Pelvis	1	3.30616792317096e-11	MP:0004509	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Polysyndactylism	0	0.015479876160991	MP:0004083	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Processes on vertebrae	1	8.19174142550743e-08	MP:0004599	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Radius	0	1.0	MP:0000552	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Scoliosis	0	1.0	MP:0000161	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Shape of ribcage	0	0.610279432961511	MP:0010099	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Shape of ribs	0	0.616118017784898	MP:0000150	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Shape of vertebrae	0	0.000525718184232182	MP:0000137	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Skull shape	1	2.46243073754733e-18	MP:0000438	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Teeth	0	1.0	MP:0002100	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Thoracic processes	0	1.0	MP:0004599	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Tibia	0	1.0	MP:0000558	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Tibia length	1	5.8324896840926e-05	MP:0002764|MP:0000558|MP:0004357	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Transitional vertebrae	0	1.0	MP:0003036	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Ulna	0	1.0	MP:0005108	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	X-ray	Zygomatic bone	1	3.38245980432329e-21	MP:0005270	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Y-maze	Alternation ratio per number of triplets	0	0.0426208310479522	MP:0008428	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Y-maze	Latency to leave start arm	0	0.00078916400355048	MP:0013189	RBRC	C57BL/6NJcl
+Twist1	Twist1<em1(IMPC)Rbrc>	heterozygote	Y-maze	Total arm entries	0	0.955278996817	MP:0003313|MP:0001399|MP:0001402	RBRC	C57BL/6NJcl

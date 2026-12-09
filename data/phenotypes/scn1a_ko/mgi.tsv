@@ -1,0 +1,4 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:5523996	Scn1a<tm1Kea>/Scn1a<+>	(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1	MP:0002064	24152123	Scn1a<tm1Kea>		MODEL		
+MGI:5523996	Scn1a<tm1Kea>/Scn1a<+>	(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1	MP:0002083	24152123	Scn1a<tm1Kea>		MODEL		
+MGI:5523995	Scn1a<tm1Kea>/Scn1a<+>	129S6/SvEvTac-Scn1a<tm1Kea>	MP:0002169	24152123	Scn1a<tm1Kea>		MODEL		

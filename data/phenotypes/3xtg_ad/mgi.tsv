@@ -1,0 +1,33 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:2174994	Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0002229	9883847	Psen1<tm1Mpm>		MODEL		
+MGI:2174994	Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0008235	9883847	Psen1<tm1Mpm>		MODEL		
+MGI:5003275	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/?	B6.Cg-Psen1<tm1Mpm> Tg(APPSwe,tauP301L)1Lfa	MP:0004924	21368062	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>		MODEL		
+MGI:3720789	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/?	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0003214	16282321	Psen1<tm1Mpm>|Tg(APPSwe,tauP301L)1Lfa		MODEL		
+MGI:3720789	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/?	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0003329	16282321	Psen1<tm1Mpm>|Tg(APPSwe,tauP301L)1Lfa		MODEL		
+MGI:3720782	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/Tg(APPSwe,tauP301L)1Lfa	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0001469	15748844	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>		MODEL		
+MGI:3720782	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/Tg(APPSwe,tauP301L)1Lfa	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0002063	15748844	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>		MODEL		
+MGI:3720782	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/Tg(APPSwe,tauP301L)1Lfa	involves: 129S1/Sv * 129X1/SvJ * C57BL/6	MP:0003329	15748844	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>		MODEL		
+MGI:4847595	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129 * 129S1/Sv * 129X1/SvJ	MP:0001363	22336193	Psen1<tm1Mpm>	App<tm1Ck>	COMPOUND		
+MGI:4847595	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129 * 129S1/Sv * 129X1/SvJ	MP:0001745	22336193	Psen1<tm1Mpm>	App<tm1Ck>	COMPOUND		
+MGI:4847595	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129 * 129S1/Sv * 129X1/SvJ	MP:0002152	22336193	Psen1<tm1Mpm>	App<tm1Ck>	COMPOUND		
+MGI:4847595	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129 * 129S1/Sv * 129X1/SvJ	MP:0003329	20693289	Psen1<tm1Mpm>	App<tm1Ck>	COMPOUND		
+MGI:4847595	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129 * 129S1/Sv * 129X1/SvJ	MP:0008428	22336193	Psen1<tm1Mpm>	App<tm1Ck>	COMPOUND		
+MGI:4847595	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129 * 129S1/Sv * 129X1/SvJ	MP:0009453	22336193	Psen1<tm1Mpm>	App<tm1Ck>	COMPOUND		
+MGI:5581681	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(MAPT)8cPdav/0	B6.Cg-Tg(MAPT)8cPdav Psen1<tm1Mpm> App<tm1Ck>	MP:0001363	24278307	Psen1<tm1Mpm>	Tg(MAPT)8cPdav|App<tm1Ck>	COMPOUND		
+MGI:5581681	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(MAPT)8cPdav/0	B6.Cg-Tg(MAPT)8cPdav Psen1<tm1Mpm> App<tm1Ck>	MP:0001402	24278307	Psen1<tm1Mpm>	Tg(MAPT)8cPdav|App<tm1Ck>	COMPOUND		
+MGI:5581681	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(MAPT)8cPdav/0	B6.Cg-Tg(MAPT)8cPdav Psen1<tm1Mpm> App<tm1Ck>	MP:0003329	24278307	Psen1<tm1Mpm>	Tg(MAPT)8cPdav|App<tm1Ck>	COMPOUND		
+MGI:5581681	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(MAPT)8cPdav/0	B6.Cg-Tg(MAPT)8cPdav Psen1<tm1Mpm> App<tm1Ck>	MP:0003459	24278307	Psen1<tm1Mpm>	Tg(MAPT)8cPdav|App<tm1Ck>	COMPOUND		
+MGI:5581681	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(MAPT)8cPdav/0	B6.Cg-Tg(MAPT)8cPdav Psen1<tm1Mpm> App<tm1Ck>	MP:0004250	24278307	Psen1<tm1Mpm>	Tg(MAPT)8cPdav|App<tm1Ck>	COMPOUND		
+MGI:5581681	App<tm1Ck>/App<tm1Ck>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(MAPT)8cPdav/0	B6.Cg-Tg(MAPT)8cPdav Psen1<tm1Mpm> App<tm1Ck>	MP:0009453	24278307	Psen1<tm1Mpm>	Tg(MAPT)8cPdav|App<tm1Ck>	COMPOUND		
+MGI:4847594	App<tm3.1Zhe>/App<tm3.1Zhe>,Psen1<tm1Mpm>/Psen1<tm1Mpm>	involves: 129S1/Sv * 129S4/SvJae * 129X1/SvJ * C57BL/6	MP:0003329	20693289	Psen1<tm1Mpm>	App<tm3.1Zhe>	COMPOUND		
+MGI:4834197	Cx3cr1<tm1Litt>/Cx3cr1<+>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/0,Tg(Thy1-YFP)HJrs/0	involves: 129P2/OlaHsd * 129S1/Sv * 129X1/SvJ * C57BL/6 * CBA	MP:0000136	20305648	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>	Cx3cr1<tm1Litt>|Tg(Thy1-YFP)HJrs	COMPOUND		
+MGI:4834197	Cx3cr1<tm1Litt>/Cx3cr1<+>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/0,Tg(Thy1-YFP)HJrs/0	involves: 129P2/OlaHsd * 129S1/Sv * 129X1/SvJ * C57BL/6 * CBA	MP:0003224	20305648	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>	Cx3cr1<tm1Litt>|Tg(Thy1-YFP)HJrs	COMPOUND		
+MGI:4834197	Cx3cr1<tm1Litt>/Cx3cr1<+>,Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSwe,tauP301L)1Lfa/0,Tg(Thy1-YFP)HJrs/0	involves: 129P2/OlaHsd * 129S1/Sv * 129X1/SvJ * C57BL/6 * CBA	MP:0003691	20305648	Tg(APPSwe,tauP301L)1Lfa|Psen1<tm1Mpm>	Cx3cr1<tm1Litt>|Tg(Thy1-YFP)HJrs	COMPOUND		
+MGI:5292247	Psen1<tm1Mpm>/Psen1<tm1Mpm>,Tg(APPSWE)2576Kha/0	involves: 129S1/Sv * 129X1/SvJ * C57BL/6 * SJL	MP:0003329	21725313	Psen1<tm1Mpm>	Tg(APPSWE)2576Kha	COMPOUND		
+MGI:3702925	Psen1<tm1Mpm>/Psen1<tm1Pcw>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ * C57BL/6	MP:0001469	15207348	Psen1<tm1Mpm>	Psen1<tm1Pcw>	COMPOUND		
+MGI:3702925	Psen1<tm1Mpm>/Psen1<tm1Pcw>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ * C57BL/6	MP:0009937	15207348	Psen1<tm1Mpm>	Psen1<tm1Pcw>	COMPOUND		
+MGI:5292245	Psen1<tm1Mpm>/Psen1<tm1Shn>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ	MP:0000592	21725313	Psen1<tm1Mpm>	Psen1<tm1Shn>	COMPOUND		
+MGI:5292245	Psen1<tm1Mpm>/Psen1<tm1Shn>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ	MP:0001914	21725313	Psen1<tm1Mpm>	Psen1<tm1Shn>	COMPOUND		
+MGI:5292245	Psen1<tm1Mpm>/Psen1<tm1Shn>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ	MP:0004200	21725313	Psen1<tm1Mpm>	Psen1<tm1Shn>	COMPOUND		
+MGI:5292245	Psen1<tm1Mpm>/Psen1<tm1Shn>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ	MP:0006279	21725313	Psen1<tm1Mpm>	Psen1<tm1Shn>	COMPOUND		
+MGI:5292245	Psen1<tm1Mpm>/Psen1<tm1Shn>	involves: 129S1/Sv * 129S7/SvEvBrd * 129X1/SvJ	MP:0011099	21725313	Psen1<tm1Mpm>	Psen1<tm1Shn>	COMPOUND		

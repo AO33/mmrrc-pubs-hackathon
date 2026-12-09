@@ -1,0 +1,671 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	hemizygote	Viability Primary Screen	Hemizygous males viability	0	1.0	MP:0011100|MP:0011110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - Global	0	0.0474028831852368	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - Global	0	0.966754437467917	MP:0009141|MP:0003088|MP:0009142	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI1	0	0.0741832098645762	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI1	0	0.697329427945224	MP:0009141|MP:0003088|MP:0009142	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI2	0	0.0721921793054277	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI2	0	0.983378329053397	MP:0009141|MP:0003088|MP:0009142	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI3	0	0.790116233584721	MP:0009141|MP:0003088|MP:0009142	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI3	0	0.110668080496929	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI4	0	0.211432387670639	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	Response amplitude - S	0	0.544068190579891	MP:0001489|MP:0001486|MP:0001488	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	Response amplitude - S	0	0.416763868131268	MP:0001489|MP:0001486|MP:0001488	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	12kHz-evoked ABR Threshold	0	0.0626477541371158	MP:0004738|MP:0011967|MP:0011968	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	12kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	18kHz-evoked ABR Threshold	0	0.0728920409771474	MP:0004738|MP:0011967|MP:0011968	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	18kHz-evoked ABR Threshold	0	0.0292999603291788	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	24kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	24kHz-evoked ABR Threshold	0	0.21682964387542	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	30kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	30kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	6kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	6kHz-evoked ABR Threshold	0	0.276685952527281	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Auditory Brain Stem Response	Click-evoked ABR threshold	0	0.30788805041154	MP:0004738|MP:0011967|MP:0011968	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.0762951650041697	MP:0002896|MP:0010124|MP:0010123	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.111113912212591	MP:0002896|MP:0010124|MP:0010123	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Body length	0	0.142755903409206	MP:0001258|MP:0001257|MP:0001256	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.380440631609708	MP:0003795	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.0646997688597786	MP:0003795	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.22484355765483	MP:0002896|MP:0010124|MP:0010123	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.0741323790723158	MP:0002896|MP:0010124|MP:0010123	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.0690531899653234	MP:0000063|MP:0010119|MP:0000062	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.153905835203961	MP:0000063|MP:0010119|MP:0000062	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.843446569078945	MP:0010025|MP:0010024|MP:0005452	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.747660526908714	MP:0010025|MP:0010024|MP:0005452	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.707998946522682	MP:0010025|MP:0010024|MP:0005452	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.803681142317034	MP:0010025|MP:0010024|MP:0005452	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.840244322678825	MP:0003959|MP:0003960|MP:0003961	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.424613380417947	MP:0003959|MP:0003960|MP:0003961	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.907862682760695	MP:0003959|MP:0003960|MP:0003961	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.809478006224015	MP:0003959|MP:0003960|MP:0003961	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Alanine aminotransferase	0	0.821230089177641	MP:0002941|MP:0002942|MP:0001573	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Alanine aminotransferase	0	0.69273085141364	MP:0002941|MP:0002942|MP:0001573	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Albumin	0	0.607755572874073	MP:0002965|MP:0000199|MP:0005419	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Albumin	0	0.361250082781258	MP:0002965|MP:0000199|MP:0005419	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Alkaline phosphatase	0	0.0203904654944091	MP:0002968|MP:0000202|MP:0002966	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Alkaline phosphatase	0	0.6471978175405	MP:0002968|MP:0000202|MP:0002966	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.246752989733802	MP:0005343|MP:0005632|MP:0000203	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.775999302351445	MP:0005343|MP:0005632|MP:0000203	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Calcium	0	0.542303310669355	MP:0000195|MP:0001562|MP:0000194	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Calcium	0	0.918179961459916	MP:0000195|MP:0001562|MP:0000194	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Chloride	0	0.349732826087101	MP:0003019|MP:0003020|MP:0003018	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Cholesterol ratio	0	0.668651086538201	MP:0005278	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Cholesterol ratio	0	0.412466745514743	MP:0005278	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Creatinine	0	0.494162746187382	MP:0005328|MP:0005553|MP:0005554	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Free fatty acids	0	0.360113810778128	MP:0001553|MP:0001554|MP:0002702	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Glucose	0	0.862516565245522	MP:0005559|MP:0000188|MP:0005560	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Glucose	0	0.560057109743531	MP:0005559|MP:0000188|MP:0005560	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	HDL-cholesterol	0	0.985979019004187	MP:0000184|MP:0000186|MP:0001556	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	HDL-cholesterol	0	0.0412103066062741	MP:0000184|MP:0000186|MP:0001556	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Iron	0	0.393687682503474	MP:0004152|MP:0008810|MP:0004151	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Phosphorus	0	0.783505305135779	MP:0001566|MP:0001565|MP:0000198	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Phosphorus	0	0.452393910374943	MP:0001566|MP:0001565|MP:0000198	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Potassium	0	0.869323895714537	MP:0005627|MP:0002668|MP:0005628	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Sodium	0	0.326044122683286	MP:0001776|MP:0005633|MP:0005634	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Total bilirubin	0	0.231536991207251	MP:0005635|MP:0001569|MP:0005344	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Total bilirubin	0	0.198485704841144	MP:0005635|MP:0001569|MP:0005344	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Total cholesterol	0	0.786170863979808	MP:0000180|MP:0005178|MP:0005179	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Total cholesterol	0	0.120329689124133	MP:0000180|MP:0005178|MP:0005179	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Total protein	0	0.762356763911135	MP:0011888|MP:0005568|MP:0005567	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Total protein	0	0.305161073694102	MP:0011888|MP:0005568|MP:0005567	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Triglycerides	0	0.0784531648211167	MP:0011969|MP:0002644|MP:0001552	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Triglycerides	0	0.0990095972925249	MP:0011969|MP:0002644|MP:0001552	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.40586467573139	MP:0005565|MP:0005566|MP:0005265	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.10500638087769	MP:0005565|MP:0005566|MP:0005265	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Activity (body position)	0	1.0	MP:0001392|MP:0001399|MP:0005202	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Activity (body position)	0	1.0	MP:0001392|MP:0001399|MP:0005202	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Aggression	0	1.0	MP:0005655	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	1.0	MP:0002075	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	0.0280843349998228	MP:0002075	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	1.0	MP:0002075	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - head	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - head	0	1.0	MP:0002075	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - back	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - back	0	1.0	MP:0002075	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - head	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - head	0	1.0	MP:0002075	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	0.404067094034361	MP:0000367	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - back	0	1.0	MP:0000367	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - back	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - head	0	1.0	MP:0000367	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - head	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - abdomen	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - back	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - head	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Contact righting	0	1.0	MP:0001523	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - shape	0	1.0	MP:0002110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - shape	0	1.0	MP:0002110	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - size	0	1.0	MP:0002110|MP:0000564	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - size	0	1.0	MP:0002110|MP:0000564	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - length	0	1.0	MP:0000579	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - number	0	1.0	MP:0000579	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - number	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - shape	0	1.0	MP:0000579	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forepaw - shape	0	1.0	MP:0000572	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Forepaw - size	0	1.0	MP:0000572	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Gait	0	1.0	MP:0001406	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - morphology	0	1.0	MP:0009198|MP:0009208	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - morphology	0	1.0	MP:0009198|MP:0009208	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - size	0	1.0	MP:0009198|MP:0009208	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	1.0	MP:0000432	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Head size	0	1.0	MP:0011496|MP:0000434|MP:0000433	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - shape	0	1.0	MP:0002110	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - size	0	1.0	MP:0002110|MP:0000564	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - length	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	0	1.0	MP:0000579	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - shape	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimbs - size	0	1.0	MP:0000556	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindpaw - shape	0	1.0	MP:0000572	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Hindpaw - size	0	1.0	MP:0000572	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Limb grasp	0	1.0	MP:0001513	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Limb grasp	0	0.616678068477218	MP:0001513	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.0538260829084333	MP:0001417|MP:0013189|MP:0001415	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.143519936335316	MP:0001417|MP:0013189|MP:0001415	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Lower lip morphology	0	1.0	MP:0003769	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	1.0	MP:0002100	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	1.0	MP:0002100	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Mouth morphology	0	1.0	MP:0000452	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Skin color - tail	0	1.0	MP:0011239	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Skin color - whole body	0	1.0	MP:0011239	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - tail	0	1.0	MP:0002060	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - whole body	0	1.0	MP:0002060	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000443	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000443	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Startle response	0	1.0	MP:0001486|MP:0006359	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Startle response	0	1.0	MP:0001486|MP:0006359	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - length	0	1.0	MP:0000592|MP:0002758|MP:0011999	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - length	0	0.00297508243803839	MP:0000592|MP:0002758|MP:0011999	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	1.0	MP:0002111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	1.0	MP:0002111	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Teeth presence	0	1.0	MP:0030610	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Teeth presence	0	1.0	MP:0030610	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Tremor	0	1.0	MP:0000745	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Tremor	0	1.0	MP:0000745	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Trunk curl	0	1.0	MP:0001512	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Trunk curl	0	1.0	MP:0001512	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Unexpected behaviors	0	0.0251872776409761	MP:0004924|MP:0001394|MP:0010323|MP:0001401	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Unexpected behaviors	0	1.0	MP:0004924|MP:0001394|MP:0010323|MP:0001401	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	1.0	MP:0002100	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	1.0	MP:0002100	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - appearance	0	1.0	MP:0002098	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - appearance	0	1.0	MP:0002098	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - presence	0	1.0	MP:0001284	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - presence	0	1.0	MP:0001284	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Vocalization	0	1.0	MP:0001529	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Combined SHIRPA and Dysmorphology	Vocalization	0	1.0	MP:0001529	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	CV	0	0.322163465763885	MP:0005385	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	HR	0	0.52323656254785	MP:0002626|MP:0001629|MP:0005333	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	HR	0	0.17007824500377	MP:0002626|MP:0001629|MP:0005333	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	HRV	0	0.349385969026826	MP:0003928|MP:0004122|MP:0003929	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	PQ	0	0.984447616434574	MP:0011953|MP:0011918|MP:0011954	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	PR	0	0.771793076782753	MP:0003901|MP:0003896|MP:0010511	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	PR	0	0.964549679070067	MP:0003901|MP:0003896|MP:0010511	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	QRS	0	0.465185524584691	MP:0010393|MP:0003898|MP:0010392	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	QRS	0	0.105238825727838	MP:0010393|MP:0003898|MP:0010392	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	QT	0	0.376032014658281	MP:0003899|MP:0003233|MP:0003900	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	RR	0	0.460014252279229	MP:0010507|MP:0010506|MP:0010504	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	RR	0	0.150985652530394	MP:0010507|MP:0010506|MP:0010504	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	ST	0	0.254473727823195	MP:0003897|MP:0010570|MP:0010571	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	ST	0	0.914741958631988	MP:0003897|MP:0010570|MP:0010571	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electrocardiogram (ECG)	rMSSD	0	0.310888869856028	MP:0004122	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Electroconvulsive Threshold Testing	mA threshold inducing clonic seizure	0	0.501916544555037	MP:0000947	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Bulging eye	0	1.0	MP:0002750	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Bulging eye	0	1.0	MP:0002750	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Cornea	0	0.24978261035584	MP:0001312	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Corneal Sclerization	0	1.0	MP:0012121	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Corneal deposits	0	1.0	MP:0005544	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Corneal opacity	0	1.0	MP:0001314	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Corneal opacity	0	0.999999999993806	MP:0001314	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Eye	0	0.999999999997587	MP:0001293	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Eye Hemorrhage or Blood Presence	0	0.99999999999841	MP:0006203	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Eye Hemorrhage or Blood Presence	0	1.0	MP:0006203	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Eyelid closure	0	1.0	MP:0005176	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Eyelid morphology	0	1.0	MP:0001340	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Fusion between cornea and lens	0	1.0	MP:0001307	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Iris Pigmentation	0	0.99999999999732	MP:0005102	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Iris Pigmentation	0	1.0	MP:0005102	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Iris transilumination	0	1.0	MP:0012122	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Iris/Pupil	0	0.145201795247102	MP:0001322	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Iris/Pupil	0	0.999999999999363	MP:0001322	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Lens	0	0.328246092849652	MP:0001303	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Lens Opacity	0	0.999999999999161	MP:0001304	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Lens Opacity	0	0.999999999984371	MP:0001304	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Narrow eye opening	0	1.0	MP:0005287	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Optic Disc	0	1.0	MP:0008259	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Persistence of hyaloid vascular system	0	0.663350924228141	MP:0001289	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Persistence of hyaloid vascular system	0	0.99999999999844	MP:0001289	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Pupil Dilation	0	1.0	MP:0002546	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Pupil Light Response	0	1.0	MP:0006243	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Pupil Position	0	0.999999999998067	MP:0006241	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Pupil Position	0	0.329569601202843	MP:0006241	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Pupil Shape	0	1.0	MP:0001319	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Pupil Shape	0	0.0793193338001868	MP:0001319	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Retina (combined)	0	0.999999999999161	MP:0001325	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Retina (combined)	0	0.0522475310271798	MP:0001325	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Retinal Blood Vessels	0	1.0	MP:0002792	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Retinal Blood Vessels Pattern	0	0.0355937655902908	MP:0010097	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Retinal Blood Vessels Structure	0	1.0	MP:0010097	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Retinal Blood Vessels Structure	0	1.0	MP:0010097	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Synechia	0	1.0	MP:0004222	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Synechia	0	1.0	MP:0004222	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Vitreous	0	1.0	MP:0002699	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Eye Morphology	Vitreous	0	1.0	MP:0002699	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.954481379991028	MP:0010052|MP:0001515|MP:0010053	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.805447432617848	MP:0010052|MP:0001515|MP:0010053	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.32298660176854	MP:0010052|MP:0001515|MP:0010053	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.779034189159268	MP:0010052|MP:0001515|MP:0010053	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Abdominal wall	0	1.0	MP:0003257	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Blebs	0	1.0	MP:0008854	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Blebs	0	1.0	MP:0008854	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Craniofacial morphology	0	1.0	MP:0000428	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Craniofacial morphology	0	1.0	MP:0000428	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Delayed embryonic development	0	1.0	MP:0003984	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Ear Morphology	0	1.0	MP:0002102	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Edema	0	1.0	MP:0001785	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Embryo Size	0	1.0	MP:0001697	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Embryo Size	0	1.0	MP:0001697	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Eye Morphology	0	1.0	MP:0002092	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Facial cleft	0	1.0	MP:0008797	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Forebrain morphology	0	1.0	MP:0000783	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Forebrain morphology	0	1.0	MP:0000783	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Head shape	0	1.0	MP:0000438	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Heart looping	0	1.0	MP:0000269	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Hemorrhage	0	1.0	MP:0001914	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Hindbrain morphology	0	1.0	MP:0000841	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Hindbrain morphology	0	1.0	MP:0000841	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Limb Bud Morphology	0	1.0	MP:0005650	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Limb Bud Morphology	0	1.0	MP:0005650	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Liver Size	0	1.0	MP:0004848	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Microcephaly	0	1.0	MP:0000433	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Midbrain morphology	0	1.0	MP:0000897	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Midbrain morphology	0	1.0	MP:0000897	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Neural Tube Closure	0	1.0	MP:0003720	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Neural Tube Closure	0	1.0	MP:0003720	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pale Liver	0	1.0	MP:0000603	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pale Liver	0	1.0	MP:0000603	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pale yolk sac	0	1.0	MP:0001722	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pale yolk sac	0	1.0	MP:0001722	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pallor	0	1.0	MP:0003717	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pallor	0	1.0	MP:0003717	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pericardium Morphology	0	1.0	MP:0000288	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Pericardium Morphology	0	1.0	MP:0000288	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Tail Morphology	0	1.0	MP:0002111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E12.5	Visceral yolk sac morphology	0	1.0	MP:0001718	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Anophthalmia	0	1.0	MP:0001293	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Blebs	0	1.0	MP:0008854	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Craniofacial morphology	0	1.0	MP:0000428	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Edema	1	0.0	MP:0001785	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Embryo Size	0	1.0	MP:0001697	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Heart Morphology	0	1.0	MP:0000266	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Hemorrhage	0	1.0	MP:0001914	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Limb morphology	0	1.0	MP:0002109	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Liver Size	0	1.0	MP:0004848	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Microphthalmia	0	1.0	MP:0001297	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Pallor	0	1.0	MP:0003717	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Polydactyly	0	1.0	MP:0000562	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Skin Coloration	0	1.0	MP:0011239	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E14.5-E15.5	Tail Morphology	0	1.0	MP:0002111	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Anophthalmia	0	1.0	MP:0001293	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Blebs	0	1.0	MP:0008854	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Body wall morphology	0	1.0	MP:0003385	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Cleft palate	0	1.0	MP:0000111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Cyanosis	0	1.0	MP:0001575	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Delayed embryonic development	0	1.0	MP:0003984	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Edema	0	1.0	MP:0001785	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Embryo Size	0	1.0	MP:0001697	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Exencephaly	0	1.0	MP:0000914	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Facial Cleft	0	1.0	MP:0008797	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Facial Morphology	0	1.0	MP:0003743	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Failure of Eyelid Fusion	0	1.0	MP:0009263	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Head shape	0	1.0	MP:0011495	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Head size	0	1.0	MP:0011496	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Hemorrhage	0	1.0	MP:0001914	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Holoprosencephaly	0	1.0	MP:0005157	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Limb morphology	0	1.0	MP:0002109	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Microphthalmia	0	1.0	MP:0001297	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Outer ear morpholgy	0	1.0	MP:0002177	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Pallor	0	1.0	MP:0003717	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Polydactyly	0	1.0	MP:0000562	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Respiratory System	0	1.0	MP:0005388	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Responsive to tactile stimuli	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Skin Appearance	0	1.0	MP:0009931	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Syndactyly	0	1.0	MP:0000564	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	Tail Morphology	0	1.0	MP:0002111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E18.5	spina bifida	0	1.0	MP:0003054	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Blebs	0	1.0	MP:0008854	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Chorioallantoic fusion	0	1.0	MP:0002824	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Edema	0	1.0	MP:0001785	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Embryo Size	0	1.0	MP:0001697	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Forebrain	0	1.0	MP:0003232	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Hindbrain	0	1.0	MP:0006108	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Midbrain	0	1.0	MP:0003864	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Neural tube closure	0	1.0	MP:0003720	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Pale yolk sac	0	1.0	MP:0001722	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Pallor	0	1.0	MP:0003717	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Embryo E9.5	Pericardium Morphology	0	1.0	MP:0000288	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E12.5	Placenta Development	0	1.0	MP:0001712	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E12.5	Placenta Morphology	0	1.0	MP:0001711	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E12.5	Placenta Size	0	1.0	MP:0004258	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E12.5	Placenta Size	0	1.0	MP:0004258	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E12.5	Placenta Vasculature	0	1.0	MP:0003231	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E12.5	Umbilical cord morphology	0	1.0	MP:0001725	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Development	0	1.0	MP:0001712	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Morphology	0	1.0	MP:0001711	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Size	0	1.0	MP:0004258	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Vasculature	0	1.0	MP:0003231	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E18.5	Placenta Development	0	1.0	MP:0001712	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E18.5	Placenta Morphology	0	1.0	MP:0001711	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E18.5	Placenta Size	0	1.0	MP:0004258	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E18.5	Placenta Vasculature	0	1.0	MP:0003231	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E18.5	Umbilical cord morphology	0	1.0	MP:0001725	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E9.5	Placenta Development	0	1.0	MP:0001712	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E9.5	Placenta Morphology	0	1.0	MP:0001711	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E9.5	Placenta Size	0	1.0	MP:0004258	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Morphology Placenta E9.5	Placenta Vasculature	0	1.0	MP:0003231	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Adrenal gland	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Adrenal gland	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Brain	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Brain	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Epididymis	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Esophagus	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Esophagus	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Eye with optic nerve	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Eye with optic nerve	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Gall bladder	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Gall bladder	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Heart	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Heart	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Kidney	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Kidney	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Large intestine	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Large intestine	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Liver	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Liver	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Lung	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Lung	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Lymph node	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Lymph node	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Mammary gland	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Ovary	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Pancreas	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Pancreas	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Prostate	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Seminal vesicle	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Skeletal muscle	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Skeletal muscle	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Skin	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Skin	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Small intestine	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Small intestine	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Spinal cord	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Spinal cord	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Spleen	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Spleen	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Stomach	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Stomach	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Testes	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Thymus	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Thymus	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Thyroid	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Thyroid	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Trachea	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Trachea	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Urinary bladder	0	0.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Urinary bladder	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Gross Pathology and Tissue Collection	Uterus	0	0.0		UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Heart Weight	Heart weight	0	0.234715981503126	MP:0002833|MP:0004857|MP:0002834	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Heart Weight	Heart weight	0	0.107611895554074	MP:0002833|MP:0004857|MP:0002834	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Basophil differential count	0	0.00316261843878962	MP:0012442|MP:0002606|MP:0002607	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Eosinophil cell count	0	0.0130607089589968	MP:0002602|MP:0005011|MP:0005012	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Eosinophil differential count	0	0.00220343600536999	MP:0002602|MP:0005011|MP:0005012	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Hematocrit	0	0.000841719708519872	MP:0000208|MP:0002608|MP:0002596	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Hematocrit	0	0.00697809173663799	MP:0000208|MP:0002608|MP:0002596	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Hemoglobin	0	0.185687507584404	MP:0005563|MP:0005564|MP:0002874	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Hemoglobin	0	0.0490834875755414	MP:0005563|MP:0005564|MP:0002874	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Lymphocyte cell count	0	0.894130221360986	MP:0005016|MP:0005013|MP:0000717	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Lymphocyte differential count	0	0.0320378940180126	MP:0005016|MP:0005013|MP:0000717	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean cell hemoglobin concentration	0	0.0918624235727628	MP:0005641|MP:0005642|MP:0005640	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean cell hemoglobin concentration	0	0.412176336364454	MP:0005641|MP:0005642|MP:0005640	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean cell volume	0	0.227456214835216	MP:0000226|MP:0002591|MP:0002590	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean cell volume	0	0.419633253588959	MP:0000226|MP:0002591|MP:0002590	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean corpuscular hemoglobin	0	0.556091485384273	MP:0001589|MP:0005562|MP:0005561	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean corpuscular hemoglobin	0	0.497888045987143	MP:0001589|MP:0005562|MP:0005561	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Mean platelet volume	0	0.00942495650945352	MP:0008935|MP:0002599|MP:0002586	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Monocyte cell count	0	0.0314794778244438	MP:0000223|MP:0012441|MP:0000220	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Monocyte differential count	0	0.00564808505874292	MP:0000223|MP:0012441|MP:0000220	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Neutrophil cell count	0	0.0864663298429196	MP:0000219|MP:0012440|MP:0000222	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Neutrophil differential count	0	0.209053099512188	MP:0000219|MP:0012440|MP:0000222	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Platelet count	0	0.882108357739406	MP:0003179|MP:0011898|MP:0005505	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Platelet count	0	0.74939485150244	MP:0003179|MP:0011898|MP:0005505	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Red blood cell count	0	0.125115073328804	MP:0003131|MP:0001586|MP:0002875	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Red blood cell count	0	0.662966393843756	MP:0003131|MP:0001586|MP:0002875	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	Red blood cell distribution width	0	0.304749891346478	MP:0010066|MP:0010068|MP:0010067	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	White blood cell count	0	0.507410741392847	MP:0000221|MP:0000218|MP:0000217	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hematology	White blood cell count	0	0.434519095234784	MP:0000221|MP:0000218|MP:0000217	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Adrenal gland - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Adrenal gland - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Brain - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Brain - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Epididymis - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Epididymis - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Esophagus - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Esophagus - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Eye with optic nerve - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Eye with optic nerve - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Gall bladder - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Gall bladder - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Heart - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Heart - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Kidney - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Kidney - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Large intestine - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Large intestine - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Liver - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Liver - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Lung - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Lung - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Lymph node - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Lymph node - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Mammary gland - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Mammary gland - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Ovary - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Ovary - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Pancreas - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Pancreas - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Prostate - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Prostate - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Seminal vesicle - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Seminal vesicle - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Skeletal muscle - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Skeletal muscle - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Skin - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Skin - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Small intestine - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Small intestine - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Spinal cord - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Spinal cord - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Spleen - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Spleen - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Stomach - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Stomach - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Testes - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Testes - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Thymus - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Thymus - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Thyroid - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Thyroid - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Trachea - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Trachea - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Urinary bladder - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Urinary bladder - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Uterus - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Histopathology	Uterus - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Hole-board Exploration	Total holepokes	0	0.849467192880318	MP:0001417|MP:0001413|MP:0001415	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Indirect Calorimetry	Respiratory Exchange Ratio	0	0.558520112886272	MP:0010378|MP:0004129|MP:0010379	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Insulin Blood Level	Insulin	0	0.285357362778546	MP:0002727|MP:0001560|MP:0002079	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Insulin Blood Level	Insulin	0	0.570557279609401	MP:0002727|MP:0001560|MP:0002079	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.420078848526391	MP:0005293|MP:0005292|MP:0005291	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.105794574653748	MP:0005293|MP:0005292|MP:0005291	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.537340439216846	MP:0013279|MP:0013277|MP:0013278	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.843842645238454	MP:0013279|MP:0013277|MP:0013278	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.65019858771	MP:0005293|MP:0005292|MP:0005291	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.151813804997972	MP:0005293|MP:0005292|MP:0005291	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Dark side time spent	0	0.362545533809604	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Fecal boli	0	0.648300453747736	MP:0001363|MP:0001364|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Latency to first transition into dark	0	0.749047428554723	MP:0001417|MP:0013189|MP:0001415	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Light side time spent	0	0.362545533814306	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Percent time in dark	0	0.395833769827932	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Percent time in light	0	0.395919151532777	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Side changes	0	0.806830822421809	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Time mobile dark side	0	0.617387260521468	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Light-Dark Test	Time mobile light side	0	0.168722139472379	MP:0001392|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Center average speed	0	0.24103252320807	MP:0003313|MP:0001399|MP:0001402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Center distance travelled	0	0.138677278930713	MP:0003313|MP:0001399|MP:0001402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Center permanence time	0	0.744781788316664	MP:0002797|MP:0020870|MP:0001362	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Distance travelled - total	0	0.575698605759766	MP:0003313|MP:0001399|MP:0001402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Percentage center time	0	0.74477367793001	MP:0004924	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Periphery average speed	0	0.718185101917609	MP:0003313|MP:0001399|MP:0001402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Periphery distance travelled	0	0.81643962598196	MP:0003313|MP:0001399|MP:0001402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Periphery permanence time	0	0.744689405748097	MP:0002797|MP:0020870|MP:0001362	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field	Whole arena average speed	0	0.575733771475593	MP:0003313|MP:0001399|MP:0001402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Center average speed	0	0.706725067424863	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Center distance travelled	0	0.0191811079730982	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Center permanence time	0	0.0448945331682005	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Distance travelled - total	0	0.0704547670060344	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Number of rears - total	0	0.094387910081681	MP:0002574|MP:0003313|MP:0002757	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Percentage center time	0	0.0448945331682005	MP:0004924	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Periphery average speed	0	0.0458957733158373	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Periphery distance travelled	0	0.2505392101415	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Periphery permanence time	0	0.0448872877707206	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Whole arena average speed	0	0.0707126086009524	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Open Field - centre start	Whole arena resting time	0	0.0230646706017988	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Brain weight	0	0.487339129950897	MP:0002176|MP:0002175|MP:0012775	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Heart weight	0	0.10296726773233	MP:0002833|MP:0004857|MP:0002834	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Left kidney	0	0.312555315298444	MP:0002707|MP:0003918|MP:0003917	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Left lung weight	0	0.529860637268718	MP:0005631|MP:0005629|MP:0005630	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Left testis weight	0	0.2570013616674	MP:0004852|MP:0004851|MP:0004850	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Liver weight	0	0.645896603309042	MP:0002981|MP:0004847|MP:0003402	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Right kidney	0	0.894940310406889	MP:0002707|MP:0003918|MP:0003917	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Right lung weight	0	0.762918266961842	MP:0005631|MP:0005629|MP:0005630	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Right testis weight	0	0.125670335851492	MP:0004852|MP:0004851|MP:0004850	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Spleen weight	0	0.517770743077375	MP:0004951|MP:0004953|MP:0004952	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Organ Weight	Thymus weight	0	0.667937261756249	MP:0004954|MP:0004956|MP:0004955	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Plasma Chemistry	Free fatty acids	0	0.37471531716853	MP:0001553|MP:0001554|MP:0002702	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Plasma Chemistry	Glucose	0	0.493802354461652	MP:0005559|MP:0000188|MP:0005560	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Plasma Chemistry	HDL cholesterol	0	0.431139049378765	MP:0000184|MP:0000186|MP:0001556	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Plasma Chemistry	Total cholesterol	0	0.183229575334198	MP:0000180|MP:0005178|MP:0005179	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Plasma Chemistry	Triglycerides	0	0.407998378724581	MP:0011969|MP:0002644|MP:0001552	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Rotarod	Average duration	0	0.272363473552258	MP:0001516	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Rotarod	Learning difference	0	0.879912939533543	MP:0002804	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Rotarod	Learning slope	0	0.918572900997397	MP:0002804	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Breath rate during sleep mean	0	0.413091809896226	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Breath rate during sleep standard deviation	0	0.00286940162704941	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Dark sleep bout lengths mean	0	0.634996283016603	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Dark sleep bout lengths standard deviation	0	0.976676863979284	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Light sleep bout lengths mean	0	0.963004460437541	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Light sleep bout lengths standard deviation	0	0.946501683614076	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Peak wake with respect to dark onset median	0	0.929051261225014	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Sleep bout lengths mean	0	0.713874824924665	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Sleep bout lengths standard deviation	0	0.759866481991302	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Sleep daily percent	0	0.104690970847851	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Sleep dark phase percent	0	0.149694535265332	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Sleep Wake	Sleep light phase percent	0	0.238398723511568	MP:0011396	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Tail Suspension	Latency to immobility	0	0.369042004612876	MP:0003062|MP:0003063|MP:0003064	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Tail Suspension	Time immobile	0	0.284542667836342	MP:0003062|MP:0003063|MP:0003064	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	Viability Primary Screen	Heterozygous animals viability	0	1.0	MP:0011100|MP:0011110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Brachydactyly	0	1.0	MP:0002544	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Digit integrity	0	1.0	MP:0002110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Joints	0	1.0	MP:0002932	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Maxilla/Pre-maxilla	0	1.0	MP:0000455	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Pelvis	0	1.0	MP:0004509	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Skull shape	0	1.0	MP:0000438	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	X-ray	Teeth	0	1.0	MP:0002100	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Abdominal wall	0	1.0	MP:0003257	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Blebs	0	1.0	MP:0008854	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Blebs	0	1.0	MP:0008854	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Craniofacial morphology	0	1.0	MP:0000428	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Craniofacial morphology	0	1.0	MP:0000428	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Delayed embryonic development	0	1.0	MP:0003984	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Ear Morphology	0	1.0	MP:0002102	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Edema	0	1.0	MP:0001785	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Embryo Size	0	1.0	MP:0001697	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Embryo Size	0	1.0	MP:0001697	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Eye Morphology	0	1.0	MP:0002092	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Facial cleft	0	1.0	MP:0008797	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Forebrain morphology	0	1.0	MP:0000783	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Forebrain morphology	0	1.0	MP:0000783	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Head shape	0	1.0	MP:0000438	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Heart looping	0	1.0	MP:0000269	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Hemorrhage	0	1.0	MP:0001914	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Hindbrain morphology	0	1.0	MP:0000841	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Hindbrain morphology	0	1.0	MP:0000841	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Limb Bud Morphology	0	1.0	MP:0005650	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Limb Bud Morphology	0	1.0	MP:0005650	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Liver Size	0	1.0	MP:0004848	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Microcephaly	0	1.0	MP:0000433	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Midbrain morphology	0	1.0	MP:0000897	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Midbrain morphology	0	1.0	MP:0000897	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Neural Tube Closure	0	1.0	MP:0003720	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Neural Tube Closure	0	1.0	MP:0003720	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pale Liver	0	1.0	MP:0000603	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pale Liver	0	1.0	MP:0000603	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pale yolk sac	0	1.0	MP:0001722	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pale yolk sac	0	1.0	MP:0001722	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pallor	0	1.0	MP:0003717	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pallor	0	1.0	MP:0003717	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pericardium Morphology	0	1.0	MP:0000288	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Pericardium Morphology	0	1.0	MP:0000288	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Tail Morphology	1	0.0	MP:0002111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E12.5	Visceral yolk sac morphology	0	1.0	MP:0001718	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Anophthalmia	0	1.0	MP:0001293	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Blebs	0	1.0	MP:0008854	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Craniofacial morphology	0	1.0	MP:0000428	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Edema	1	0.0	MP:0001785	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Embryo Size	0	1.0	MP:0001697	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Heart Morphology	0	1.0	MP:0000266	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Hemorrhage	1	0.0	MP:0001914	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Limb morphology	1	0.0	MP:0002109	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Liver Size	0	1.0	MP:0004848	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Microphthalmia	0	1.0	MP:0001297	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Pallor	0	1.0	MP:0003717	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Polydactyly	0	1.0	MP:0000562	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Skin Coloration	0	1.0	MP:0011239	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E14.5-E15.5	Tail Morphology	1	0.0	MP:0002111	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Anophthalmia	0	1.0	MP:0001293	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Blebs	0	1.0	MP:0008854	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Body wall morphology	0	1.0	MP:0003385	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Cleft palate	0	1.0	MP:0000111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Cyanosis	1	0.0	MP:0001575	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Delayed embryonic development	0	1.0	MP:0003984	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Edema	1	0.0	MP:0001785	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Embryo Size	0	1.0	MP:0001697	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Exencephaly	0	1.0	MP:0000914	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Facial Cleft	0	1.0	MP:0008797	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Facial Morphology	0	1.0	MP:0003743	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Failure of Eyelid Fusion	0	1.0	MP:0009263	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Head shape	0	1.0	MP:0011495	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Head size	0	1.0	MP:0011496	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Hemorrhage	1	0.0	MP:0001914	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Holoprosencephaly	0	1.0	MP:0005157	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Limb morphology	1	0.0	MP:0002109	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Microphthalmia	0	1.0	MP:0001297	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Outer ear morpholgy	0	1.0	MP:0002177	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Pallor	0	1.0	MP:0003717	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Polydactyly	0	1.0	MP:0000562	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Respiratory System	0	1.0	MP:0005388	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Responsive to tactile stimuli	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Skin Appearance	0	1.0	MP:0009931	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Spontaneous movement	0	1.0		JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Syndactyly	0	1.0	MP:0000564	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	Tail Morphology	1	0.0	MP:0002111	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E18.5	spina bifida	0	1.0	MP:0003054	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Blebs	0	1.0	MP:0008854	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Chorioallantoic fusion	0	1.0	MP:0002824	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Edema	0	1.0	MP:0001785	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Embryo Size	0	1.0	MP:0001697	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Forebrain	0	1.0	MP:0003232	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Hindbrain	0	1.0	MP:0006108	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Midbrain	0	1.0	MP:0003864	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Neural tube closure	0	1.0	MP:0003720	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Pale yolk sac	0	1.0	MP:0001722	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Pallor	0	1.0	MP:0003717	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Embryo E9.5	Pericardium Morphology	0	1.0	MP:0000288	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E12.5	Placenta Development	0	1.0	MP:0001712	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E12.5	Placenta Morphology	0	1.0	MP:0001711	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E12.5	Placenta Size	0	1.0	MP:0004258	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E12.5	Placenta Size	0	1.0	MP:0004258	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E12.5	Placenta Vasculature	0	1.0	MP:0003231	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E12.5	Umbilical cord morphology	0	1.0	MP:0001725	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Development	0	1.0	MP:0001712	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Morphology	0	1.0	MP:0001711	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Size	0	1.0	MP:0004258	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E14.5-E15.5	Placenta Vasculature	0	1.0	MP:0003231	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E18.5	Placenta Development	0	1.0	MP:0001712	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E18.5	Placenta Morphology	0	1.0	MP:0001711	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E18.5	Placenta Size	0	1.0	MP:0004258	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E18.5	Placenta Vasculature	0	1.0	MP:0003231	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E18.5	Umbilical cord morphology	0	1.0	MP:0001725	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E9.5	Placenta Development	0	1.0	MP:0001712	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E9.5	Placenta Morphology	0	1.0	MP:0001711	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E9.5	Placenta Size	0	1.0	MP:0004258	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Gross Morphology Placenta E9.5	Placenta Vasculature	0	1.0	MP:0003231	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability E12.5 Secondary Screen	Outcome	0	1.0	MP:0013293	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability E12.5 Secondary Screen	Outcome	0	1.0	MP:0013293	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability E14.5-E15.5 Secondary Screen	Outcome	0	1.0	MP:0013294	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability E18.5 Secondary Screen	Outcome	0	1.0	MP:0002080	JAX	C57BL/6NJ
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability E9.5 Secondary Screen	Outcome	0	1.0	MP:0013292	TCP	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability Primary Screen	Homozygous animals viability	1	0.0	MP:0011100|MP:0011110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability Primary Screen	Homozygous females viability	1	0.0	MP:0011100|MP:0011110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability Primary Screen	Homozygous males viability	1	0.0	MP:0011100|MP:0011110	UC Davis	C57BL/6NCrl
+Psen1	Psen1<tm1.1(KOMP)Vlcg>	homozygote	Viability Primary Screen	Viability Outcome	1	0.0	MP:0011100|MP:0011110	JAX	C57BL/6NJ

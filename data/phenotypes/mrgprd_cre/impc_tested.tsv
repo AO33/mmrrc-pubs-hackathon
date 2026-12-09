@@ -1,0 +1,160 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - Global	0	0.3637168532587	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI1	0	0.167701950577581	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI2	0	0.057337568554815	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI3	0	0.0533440773934981	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	Response amplitude - S	0	0.523978367053926	MP:0001489|MP:0001486|MP:0001488	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Auditory Brain Stem Response	12kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Auditory Brain Stem Response	18kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Auditory Brain Stem Response	24kHz-evoked ABR Threshold	0	0.136803948479317	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Auditory Brain Stem Response	30kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Auditory Brain Stem Response	6kHz-evoked ABR Threshold	0	0.0601363989525482	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.248507695530068	MP:0002896|MP:0010124|MP:0010123	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.173324226482301	MP:0003795	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.0563486885509894	MP:0002896|MP:0010124|MP:0010123	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.0133048225355417	MP:0000063|MP:0010119|MP:0000062	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.190531297854262	MP:0010025|MP:0010024|MP:0005452	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.427835715980983	MP:0010025|MP:0010024|MP:0005452	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.115281465139126	MP:0003959|MP:0003960|MP:0003961	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.474659675433786	MP:0003959|MP:0003960|MP:0003961	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Alanine aminotransferase	0	0.565815054809339	MP:0002941|MP:0002942|MP:0001573	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Albumin	0	0.894509218951069	MP:0002965|MP:0000199|MP:0005419	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Alkaline phosphatase	0	0.892811704875636	MP:0002968|MP:0000202|MP:0002966	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.774995613893986	MP:0005343|MP:0005632|MP:0000203	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Calcium	0	0.376791049089638	MP:0000195|MP:0001562|MP:0000194	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Cholesterol ratio	0	0.522805202012286	MP:0005278	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Creatinine	0	0.168635220256079	MP:0005328|MP:0005553|MP:0005554	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Glucose	0	0.698566853481031	MP:0005559|MP:0000188|MP:0005560	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	HDL-cholesterol	0	0.311503295662875	MP:0000184|MP:0000186|MP:0001556	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Phosphorus	0	0.354603513384277	MP:0001566|MP:0001565|MP:0000198	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Total bilirubin	0	0.523748583569925	MP:0005635|MP:0001569|MP:0005344	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Total cholesterol	0	0.284843730465423	MP:0000180|MP:0005178|MP:0005179	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Total protein	0	0.816915642247455	MP:0011888|MP:0005568|MP:0005567	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Triglycerides	0	0.546690808231422	MP:0011969|MP:0002644|MP:0001552	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.281003949143768	MP:0005565|MP:0005566|MP:0005265	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Activity (body position)	0	1.0	MP:0001392|MP:0001399|MP:0005202	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Aggression	0	1.0	MP:0005655	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color - head	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - back	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - head	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - head	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - abdomen	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - back	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - head	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Contact righting	0	1.0	MP:0001523	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - number	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Gait	0	1.0	MP:0001406	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Genitalia - size	0	1.0	MP:0009198|MP:0009208	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	1.0	MP:0000432	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Head size	0	1.0	MP:0011496|MP:0000434|MP:0000433	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - shape	0	1.0	MP:0002110	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Limb grasp	0	1.0	MP:0001513	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.715408527538769	MP:0001417|MP:0013189|MP:0001415	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	1.0	MP:0002100	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Mouth morphology	0	1.0	MP:0000452	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Skin texture - whole body	0	1.0	MP:0002060	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000443	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Startle response	0	1.0	MP:0001486|MP:0006359	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	1.0	MP:0002111	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Tremor	0	1.0	MP:0000745	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Trunk curl	0	1.0	MP:0001512	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Unexpected behaviors	0	1.0	MP:0004924|MP:0001394|MP:0010323|MP:0001401	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	1.0	MP:0002100	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Vibrissae - appearance	0	0.999999999996914	MP:0002098	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Vibrissae - presence	0	1.0	MP:0001284	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Combined SHIRPA and Dysmorphology	Vocalization	0	1.0	MP:0001529	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	CV	0	0.0975939627329141	MP:0005385	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	HR	0	0.0286462806190795	MP:0002626|MP:0001629|MP:0005333	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	HRV	0	0.116304240697877	MP:0003928|MP:0004122|MP:0003929	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	PQ	0	0.000344548359544561	MP:0011953|MP:0011918|MP:0011954	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	PR	1	7.38324307967275e-05	MP:0003901|MP:0003896|MP:0010511	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	QRS	0	0.360011977893319	MP:0010393|MP:0003898|MP:0010392	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	RR	0	0.0373776795007041	MP:0010507|MP:0010506|MP:0010504	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	ST	0	0.379693297450709	MP:0003897|MP:0010570|MP:0010571	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Electrocardiogram (ECG)	rMSSD	0	0.335343391107474	MP:0004122	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Bulging eye	0	1.0	MP:0002750	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Cornea	0	1.0	MP:0001312	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Corneal Sclerization	0	1.0	MP:0012121	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Corneal deposits	0	1.0	MP:0005544	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Corneal opacity	0	1.0	MP:0001314	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Eye	0	0.999999999993608	MP:0001293	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Eye Hemorrhage or Blood Presence	0	1.0	MP:0006203	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Eyelid closure	0	1.0	MP:0005176	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Eyelid morphology	0	1.0	MP:0001340	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Fusion between cornea and lens	0	1.0	MP:0001307	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Iris Pigmentation	0	0.999999999997935	MP:0005102	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Iris transilumination	0	1.0	MP:0012122	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Iris/Pupil	0	0.99999999998644	MP:0001322	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Lens	0	1.0	MP:0001303	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Lens Opacity	0	0.448009514814582	MP:0001304	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Narrow eye opening	0	0.999999999998966	MP:0005287	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Optic Disc	0	0.0199954563693501	MP:0008259	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Persistence of hyaloid vascular system	0	0.0225289047532406	MP:0001289	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Pupil Dilation	0	0.999999999996589	MP:0002546	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Pupil Light Response	0	0.999999999999814	MP:0006243	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Pupil Position	0	0.99999999999963	MP:0006241	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Pupil Shape	0	0.99999999998282	MP:0001319	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Retina (combined)	0	0.726774960877208	MP:0001325	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Retinal Blood Vessels	0	0.999999999998606	MP:0002792	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Retinal Blood Vessels Pattern	0	0.999999999995409	MP:0010097	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Retinal Blood Vessels Structure	0	1.0	MP:0010097	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Synechia	0	1.0	MP:0004222	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Eye Morphology	Vitreous	0	0.999999999998044	MP:0002699	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Female	0	1.0	MP:0001926	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Male	0	1.0	MP:0001925	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.769593346370954	MP:0010052|MP:0001515|MP:0010053	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.826500153268805	MP:0010052|MP:0001515|MP:0010053	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Heart Weight	Heart weight	0	0.569620268789747	MP:0002833|MP:0004857|MP:0002834	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Hematocrit	0	0.196764143691774	MP:0000208|MP:0002608|MP:0002596	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Hemoglobin	0	0.487074752109429	MP:0005563|MP:0005564|MP:0002874	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Mean cell hemoglobin concentration	0	0.981563493942481	MP:0005641|MP:0005642|MP:0005640	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Mean cell volume	0	0.0271943853597236	MP:0000226|MP:0002591|MP:0002590	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Mean corpuscular hemoglobin	0	0.853334110688997	MP:0001589|MP:0005562|MP:0005561	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Platelet count	0	0.660015624821736	MP:0003179|MP:0011898|MP:0005505	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	Red blood cell count	0	0.449512014000441	MP:0003131|MP:0001586|MP:0002875	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hematology	White blood cell count	0	0.804208735297679	MP:0000221|MP:0000218|MP:0000217	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Hole-board Exploration	Total holepokes	0	0.480277102456979	MP:0001417|MP:0001413|MP:0001415	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.665920022961001	MP:0005293|MP:0005292|MP:0005291	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.965097391631769	MP:0013279|MP:0013277|MP:0013278	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.477829668654507	MP:0005293|MP:0005292|MP:0005291	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Dark side time spent	0	0.820784040443995	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Fecal boli	0	0.658561257058465	MP:0001363|MP:0001364|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Latency to first transition into dark	0	0.700015652607371	MP:0001417|MP:0013189|MP:0001415	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Light side time spent	0	0.820784040455244	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Percent time in dark	0	0.59221809768554	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Percent time in light	0	0.59221809768552	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Side changes	0	0.159624643565049	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Time mobile dark side	0	0.22484490777809	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Light-Dark Test	Time mobile light side	0	0.630138325697013	MP:0001392|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Center average speed	0	0.0970762900935213	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Center distance travelled	0	0.0396263258990825	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Center permanence time	0	0.783040600858974	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Distance travelled - total	0	0.000677534374927236	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Number of rears - total	0	0.0859146990857702	MP:0002574|MP:0003313|MP:0002757	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Percentage center time	0	0.783040600857627	MP:0004924	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Periphery average speed	0	0.00252913699924762	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Periphery distance travelled	0	0.00175523751366269	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Periphery permanence time	0	0.782778855714054	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Whole arena average speed	0	0.00067202308659553	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Open Field - centre start	Whole arena resting time	0	0.00225403509700273	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Breath rate during sleep mean	0	0.808285970253312	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Breath rate during sleep standard deviation	0	0.531137176252501	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Dark sleep bout lengths mean	0	0.0444985996673586	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Dark sleep bout lengths standard deviation	0	0.102153652280922	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Light sleep bout lengths mean	0	0.427345782628221	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Light sleep bout lengths standard deviation	0	0.596382691676548	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Peak wake with respect to dark onset median	0	0.36740862502621	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Sleep bout lengths mean	0	0.167718430905738	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Sleep bout lengths standard deviation	0	0.963938789774736	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Sleep daily percent	0	0.752631754234513	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Sleep dark phase percent	0	0.67515713735713	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Sleep Wake	Sleep light phase percent	0	0.993919404598847	MP:0011396	JAX	C57BL/6NJ
+Mrgprd	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	Viability Primary Screen	Viability Outcome	0	1.0	MP:0011100|MP:0011110	JAX	C57BL/6NJ

@@ -1,0 +1,7 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Ugcg	MGI:1332243	Ugcg<em1(IMPC)H>	heterozygote	not_considered	Early adult	MP:0001573	abnormal circulating alanine transaminase level	5.12550255025524e-05	43.0536815597689	Alanine aminotransferase	Clinical Chemistry	MRC Harwell	C57BL/6NTac
+Ugcg	MGI:1332243	Ugcg<em1(IMPC)H>	heterozygote	male	Early adult	MP:0005016	decreased lymphocyte cell number	9.37795937085191e-05	-8.28313946895971	Lymphocyte differential count	Hematology	MRC Harwell	C57BL/6NTac
+Ugcg	MGI:1332243	Ugcg<em1(IMPC)H>	heterozygote	female	Early adult	MP:0002941	increased circulating alanine transaminase level	5.12550255025522e-05	43.0536815597689	Alanine aminotransferase	Clinical Chemistry	MRC Harwell	C57BL/6NTac
+Ugcg	MGI:1332243	Ugcg<em1(IMPC)H>	heterozygote	male	Early adult	MP:0000219	increased neutrophil cell number	3.50798314204554e-05	0.765363287688558	Neutrophil cell count	Hematology	MRC Harwell	C57BL/6NTac
+Ugcg	MGI:1332243	Ugcg<em1(IMPC)H>	heterozygote	male	Early adult	MP:0000219	increased neutrophil cell number	2.84932519215642e-05	6.47212344706239	Neutrophil differential count	Hematology	MRC Harwell	C57BL/6NTac
+Ugcg	MGI:1332243	Ugcg<em1(IMPC)H>	homozygote	not_considered	Early adult	MP:0011100	preweaning lethality, complete penetrance	0.0	1.0	Viability Outcome	Viability Primary Screen	MRC Harwell	C57BL/6NTac

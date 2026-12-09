@@ -1,0 +1,67 @@
+[
+ {
+  "pmid": "16283624",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "topic: Glycosphingolipids",
+   "topic: Glucosyltransferases",
+   "topic: Brain",
+   "topic: Recombination, Genetic"
+  ]
+ },
+ {
+  "pmid": "22391889",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Glycosphingolipids",
+   "topic: Osteoarthritis",
+   "topic: Disease Progression"
+  ]
+ },
+ {
+  "pmid": "20544855",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Glycosphingolipids",
+   "topic: Glucosyltransferases",
+   "topic: Axons",
+   "topic: Purkinje Cells",
+   "topic: Myelin Sheath"
+  ]
+ },
+ {
+  "pmid": "40306279",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited",
+   "topic: Glycosphingolipids",
+   "topic: Killer Cells, Natural",
+   "topic: T-Lymphocytes, Cytotoxic"
+  ]
+ }
+]

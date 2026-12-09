@@ -1,0 +1,197 @@
+id: https://w3id.org/strainmech/phenotypes
+name: strainmech-phenotypes
+title: Phenotype annotations for a mouse model
+description: >-
+  Data model for one file of curated phenotype annotations
+  (`kb/phenotypes/<model id>/<part>.yaml`). Each annotation is one row of the
+  model's phenotype table: a Mammalian Phenotype term, whether it was observed
+  or looked for and not found, the genotype and context it was reported in, and
+  the verbatim sentence it rests on with the record it was copied from.
+license: https://creativecommons.org/publicdomain/zero/1.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  strainmech: https://w3id.org/strainmech/
+  MP: http://purl.obolibrary.org/obo/MP_
+  PMID: https://pubmed.ncbi.nlm.nih.gov/
+  MMRRC: "https://www.mmrrc.org/catalog/sds.php?mmrrc_id="
+default_prefix: strainmech
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+  PhenotypeAnnotationFile:
+    tree_root: true
+    attributes:
+      model:
+        description: Model identifier, matching `config/strains.yaml`.
+        required: true
+      part:
+        description: Part of the phenotype pack this file was curated from ("part1").
+        required: true
+      curation:
+        range: PhenotypeCuration
+        required: true
+      annotations:
+        range: PhenotypeAnnotation
+        multivalued: true
+        inlined_as_list: true
+      no_phenotype:
+        description: >-
+          Papers of the part that were read and carry no phenotype of the
+          model, with the reason. Every paper of a part is either annotated or
+          listed here, so that nothing is skipped silently.
+        range: PaperWithoutPhenotype
+        multivalued: true
+        inlined_as_list: true
+      observations:
+        description: >-
+          What the curator noticed across papers: findings that conflict, and
+          statements that a phenotype depends on background, sex, age or
+          another factor.
+        range: CuratorObservation
+        multivalued: true
+        inlined_as_list: true
+
+  PhenotypeCuration:
+    attributes:
+      status:
+        range: CurationStatusEnum
+        required: true
+      curated_by:
+        required: true
+      date:
+        range: date
+        required: true
+      notes: {}
+
+  PhenotypeAnnotation:
+    attributes:
+      mp_id:
+        description: Mammalian Phenotype identifier. Left out only when no term fits after searching.
+        pattern: "^MP:\\d{7}$"
+      mp_label:
+        description: >-
+          The term's own label, exactly as the ontology has it. When `mp_id`
+          is left out, a short plain-language name for the phenotype.
+        required: true
+      status:
+        range: PhenotypeStatusEnum
+        required: true
+      attribution:
+        range: AttributionEnum
+        required: true
+      genotype:
+        description: Genotype or zygosity the phenotype was reported in, in the source's words.
+        required: true
+      background:
+        description: >-
+          Genetic background, only as the source states it (in the abstract,
+          the catalog text, or the strain statements printed in the pack).
+          Never inferred.
+      sex:
+        range: SexEnum
+      age:
+        description: Age or stage at which it was reported, in the source's units.
+      condition:
+        description: >-
+          Induction or challenge the phenotype depends on (tamoxifen,
+          diphtheria toxin, an infection, a diet). Empty for an unmanipulated mouse.
+      reference:
+        description: "`PMID:<n>` for a paper, `MMRRC:<stock id>` for the catalog record."
+        required: true
+        pattern: "^(PMID:\\d+|MMRRC:\\d{6}-(JAX|UNC|UCD|MU))$"
+      snippet:
+        description: >-
+          Verbatim text from the title or abstract of the cited PubMed record,
+          or from the catalog record. Two passages of the same text are joined
+          with " ... ".
+        required: true
+      note:
+        description: One short clarification, when the row needs it.
+
+  PaperWithoutPhenotype:
+    attributes:
+      reference:
+        required: true
+        pattern: "^PMID:\\d+$"
+      reason:
+        range: NoPhenotypeReasonEnum
+        required: true
+      note: {}
+
+  CuratorObservation:
+    attributes:
+      kind:
+        range: ObservationKindEnum
+        required: true
+      summary:
+        description: What differs, between which papers, and what the papers themselves say about why.
+        required: true
+      phenotypes:
+        description: MP identifiers the observation is about.
+        multivalued: true
+      references:
+        multivalued: true
+        required: true
+
+enums:
+  CurationStatusEnum:
+    permissible_values:
+      AI_DRAFT:
+        description: "Written by an AI agent and machine-checked; not reviewed by a person."
+      REVIEWED:
+        description: "Read and corrected by someone who works with the strain."
+  PhenotypeStatusEnum:
+    permissible_values:
+      PRESENT:
+        description: "The phenotype was observed."
+      ABSENT:
+        description: "The phenotype was looked for and reported as not found, normal or unchanged."
+  AttributionEnum:
+    permissible_values:
+      MODEL:
+        description: >-
+          Caused by the model's own engineered alleles, alone or after the
+          induction or challenge the model is built for.
+      CONDITIONAL:
+        description: >-
+          The model's floxed allele deleted with a Cre driver that is named
+          in `genotype`: the phenotype of losing the gene in that lineage.
+      DRIVER:
+        description: >-
+          The model's allele is the tool (a Cre or depletion driver) and the
+          phenotype comes from the other allele it acts on, named in `genotype`.
+  SexEnum:
+    permissible_values:
+      male: {}
+      female: {}
+      both: {}
+  NoPhenotypeReasonEnum:
+    permissible_values:
+      REVIEW:
+        description: "A review; primary reports are annotated instead."
+      NO_PHENOTYPE_STATED:
+        description: "The abstract reports no phenotype of the model (methods, resource, molecular detail only)."
+      INTERVENTION_ONLY:
+        description: "Reports only the effect of a treatment or of a second mutation, not the model's own phenotype."
+      DIFFERENT_MODEL:
+        description: "About another allele or model; this one is absent or only mentioned."
+      NO_ABSTRACT:
+        description: "PubMed has no abstract for the record."
+  ObservationKindEnum:
+    permissible_values:
+      DISCORDANCE:
+        description: "Papers report conflicting findings for the same phenotype."
+      BACKGROUND_EFFECT:
+        description: "A paper states the phenotype differs with genetic background or substrain."
+      SEX_EFFECT:
+        description: "A paper states the phenotype differs between sexes."
+      AGE_EFFECT:
+        description: "A paper states the phenotype appears, worsens or disappears with age."
+      DRIFT_OR_COPY_NUMBER:
+        description: "A paper reports the phenotype changing with transgene copy number, colony or generation."
+      CATALOG_MISMATCH:
+        description: "The literature disagrees with what the catalog record says."
+      OTHER: {}

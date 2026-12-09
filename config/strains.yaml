@@ -26,6 +26,9 @@
 #   mgi_alleles    MGI allele identifiers whose curated reference lists are
 #                  harvested. Taken from the catalog; listed here so the run
 #                  is explicit and reviewable.
+#   mgi_allele_symbols  MGI allele symbols ("Sst1<C3HeB/FeJ>") for alleles that
+#                  have no MGI allele identifier in the catalog. Used to pull
+#                  MGI's genotype-level phenotype annotations.
 #   equivalent_stocks  other repository numbers for the same stock, as stated
 #                  in the catalog's "Other Names" field.
 #   disease_area   assigned quickly for the hackathon (partly with AI help);
@@ -145,6 +148,7 @@ models:
     model_type: TOOL_STRAIN
     dismech_entries: [Liver_Cirrhosis]
     mgi_alleles: []
+    mgi_allele_symbols: ["Tg(Lrat-cre)1Rshw"]
     aliases: ["Lrat-Cre", "LratCre"]
     loose_aliases: []
     strains:
@@ -307,6 +311,7 @@ models:
     model_type: SUSCEPTIBILITY_MODEL
     dismech_entries: [Tuberculosis]
     mgi_alleles: []
+    mgi_allele_symbols: ["Sst1<C3HeB/FeJ>"]
     aliases: ["B6.Sst1S", "B6J.C3-Sst1", "B6.C3H-sst1", "B6-sst1S", "sst1S", "sst1-susceptible"]
     loose_aliases: ["Sst1 locus", "C3HeB/FeJ"]
     strains:
@@ -323,6 +328,7 @@ models:
     model_type: DISEASE_MODEL
     dismech_entries: []
     mgi_alleles: []
+    mgi_allele_symbols: ["Tg(APOL1)G0Mrpk"]
     aliases: ["BAC/APOL1", "BAC-APOL1", "APOL1-G0 mice", "APOL1 BAC transgenic", "hAPOL1_G0"]
     loose_aliases: ["APOL1 transgenic mice"]
     strains:
