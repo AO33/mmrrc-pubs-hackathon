@@ -231,6 +231,7 @@ def build_rows(model: Model, catalog: dict[int, dict], ontology: mp.Ontology) ->
 
     # -- catalog: genotype-level table, then the flat list, with MGI detail where it exists
     mgi_rows = pheno_sources.read_mgi(model.id)
+    own_alleles = pheno_sources.model_alleles(model, catalog, online=False)
     catalog_terms: dict[str, set[str]] = defaultdict(set)  # mp id -> stocks listing it
     table_keys: set[tuple] = set()
     for strain in model.strains:
@@ -241,7 +242,7 @@ def build_rows(model: Model, catalog: dict[int, dict], ontology: mp.Ontology) ->
             row = base("catalog", "phenotype table on the catalog page", a["mp_id"], a["mp_label"])
             row.update(stocks=strain.stock_id, genotype=a["allelic_composition"], background=a["genetic_background"],
                        background_basis="as curated by MGI", reference=f"PMID:{a['pmid']}" if a["pmid"] else strain.curie,
-                       attribution="MODEL")  # fmt: skip
+                       attribution=pheno_sources.scope_of(a["allelic_composition"], own_alleles))  # fmt: skip
             row.update(_paper_fields(a["pmid"], papers))
             if not a["pmid"]:
                 row["url"] = record["sds_url"]
@@ -349,7 +350,8 @@ def build_rows(model: Model, catalog: dict[int, dict], ontology: mp.Ontology) ->
         if row["source"] in ("literature", "impc"):
             row["mgi_match"] = _best_relation(row["mp_id"], mgi_terms, ontology)
     order = {"catalog": 0, "mgi": 1, "literature": 2, "impc": 3}
-    rows.sort(key=lambda r: (order[r["source"]], r["systems"], r["mp_label"].lower(), r["year"], r["reference"]))
+    # Rows for one phenotype sit together whatever their source, so that they can be compared.
+    rows.sort(key=lambda r: (r["systems"].split("; ")[0] or "~", r["mp_label"].lower(), order[r["source"]], r["year"], r["reference"]))
     return rows
 
 
@@ -489,6 +491,9 @@ def discordance(model: Model, rows: list[dict], ontology: mp.Ontology) -> list[d
                     "side_b": {"label": "abnormal phenotypes", **_side(abnormal[:60])},
                 }
             )
+    if model is not None:
+        out += _impc_not_significant(model, by_scope.get("MODEL", []), ontology)
+    kept = []
     for item in out:
         a, b = item["side_a"], item["side_b"]
         differs = []
@@ -497,8 +502,79 @@ def discordance(model: Model, rows: list[dict], ontology: mp.Ontology) -> list[d
                 differs.append(name)
         item["sides_differ_in"] = differs
         item["sources"] = sorted(set(a["sources"]) | set(b["sources"]))
+        refs_a, refs_b = {r["reference"] for r in a["rows"]}, {r["reference"] for r in b["rows"]}
+        # One paper reporting both directions in the same mice is two measurements, not a conflict.
+        if item["type"] == "opposite_direction" and refs_a == refs_b and len(refs_a) == 1 and not differs:
+            continue
+        kept.append(item)
+    out = kept
     rank = {"direct": 0, "context": 1, "weak": 2}
     out.sort(key=lambda d: (rank[d["strength"]], d["type"], d["summary"]))
+    return out
+
+
+def _impc_not_significant(model: Model, rows: list[dict], ontology: mp.Ontology) -> list[dict]:
+    """Phenotypes reported for the model that IMPC tested in its knockout of the same gene and did not find.
+
+    IMPC records, for every parameter it measured, the MP terms a significant
+    result would have produced. A parameter with no significant result in any
+    sex is evidence that the phenotype was looked for and not seen: in another
+    allele, on C57BL/6N.
+    """
+    tests = pheno_sources.read_tsv(model.id, "impc_tested.tsv")
+    if not tests:
+        return []
+    by_parameter: dict[tuple, list[dict]] = defaultdict(list)
+    for t in tests:
+        by_parameter[(t["allele_symbol"], t["zygosity"], t["procedure"], t["parameter"])].append(t)
+    negative: dict[str, list[dict]] = defaultdict(list)  # MP id -> tests that could have called it and did not
+    for key, group in by_parameter.items():
+        if any(t["significant"] == "1" for t in group):
+            continue
+        best = min(group, key=lambda t: float(t["p_value"]) if t["p_value"] else 1.0)
+        for option in {o for t in group for o in t["mp_options"].split("|") if o}:
+            negative[ontology.primary(option)].append(best)
+    called = {ontology.primary(c["mp_id"]) for c in pheno_sources.read_tsv(model.id, "impc.tsv")}
+    present: dict[str, list[dict]] = defaultdict(list)
+    for row in rows:
+        # A transgene next to the allele is not a plain allele of the gene IMPC knocked out.
+        if row["status"] == "PRESENT" and row["source"] != "impc" and row["mp_id"] != mp.NO_ABNORMAL and "Tg(" not in row["genotype"]:
+            present[row["mp_id"]].append(row)
+    out = []
+    for term, term_rows in present.items():
+        # The term itself or its direct parent ("abnormal X" for "increased X"): broader options say too little.
+        parents = set((ontology.get(term) or {}).get("parents", []))
+        options = [o for o in negative if o == term or o in parents]
+        # IMPC calling the term, or a narrower or broader one, means it agrees.
+        if not options or any(ontology.relation(c, term) for c in called):
+            continue
+        seen, side = set(), []
+        for option in options:
+            for t in negative[option]:
+                key = (t["allele_symbol"], t["zygosity"], t["parameter"])
+                if key in seen:
+                    continue
+                seen.add(key)
+                row = dict.fromkeys(TABLE_COLUMNS, "")
+                p = f"p={float(t['p_value']):.2g}" if t["p_value"] else ""
+                row.update(
+                    source="impc", mp_id=option, mp_label=ontology.label(option), status="ABSENT",
+                    genotype=f"{t['allele_symbol']} {t['zygosity']}", background=t["background"],
+                    background_basis="IMPC colony background", reference="IMPC:" + t["gene"], authors="IMPC",
+                    note="; ".join(x for x in (t["procedure"], t["parameter"], "not significant", p, t["center"]) if x),
+                )  # fmt: skip
+                side.append(row)
+        out.append(
+            {
+                "type": "impc_not_significant",
+                "strength": "context",
+                "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+                "scope": "MODEL",
+                "summary": f"{ontology.label(term)} reported for the model; not significant in IMPC's knockout of the same gene",
+                "side_a": {"label": f"present: {ontology.label(term)} ({term})", **_side(term_rows)},
+                "side_b": {"label": "IMPC: tested, not significant", **_side(side[:6])},
+            }
+        )
     return out
 
 
@@ -617,6 +693,7 @@ def run(models: list[Model], catalog: dict[int, dict], online: bool = True) -> b
         ok = ok and not n_errors
     for model_id in overview:
         used.update(r["mp_id"] for r in read_table(model_id) if r["mp_id"])
+        used.update(t for o in observations_of(model_id) for t in o.get("phenotypes") or [])
     if ontology.complete:
         mp.write_used(used, ontology)
     order = [m.id for m in models]

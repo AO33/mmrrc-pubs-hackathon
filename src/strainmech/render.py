@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from html import escape as h
 from pathlib import Path
 
-from . import charts, harvest, pathograph, references, validate
+from . import charts, harvest, pathograph, references, render_phenotypes, validate
 from .charts import TIER_GROUPS, fmt
 from .registry import DATA, ROOT, Model, load_models
 
@@ -105,6 +105,7 @@ class Context:
             self.cards[card["id"]] = card
             self.validation[card["id"]] = validate.validate_card(path, online=False)
         self.dismech = {p.stem: json.loads(p.read_text()) for p in sorted((DATA / "dismech_index").glob("*.json"))}
+        self.pheno = render_phenotypes.PhenoContext()
         self.harvested = max((s["harvested"] for s in self.stats.values()), default="")
         self.last_full_year = int(self.harvested[:4]) - 1 if self.harvested else 0
 
@@ -569,10 +570,16 @@ def model_view(model: Model, ctx: Context) -> str:
         f"<h1>{h(model.label)}</h1>"
         f'<div class="chips">{strains}<span class="chip">{fmt(model.orders_3y)} orders in 3 years</span>'
         + ('<span class="chip draft">Mechanism card: AI draft</span>' if card else '<span class="chip">Literature profile only</span>')
+        + "</div>"
+        + '<div class="jump" aria-label="On this page">'
+        + f'<a role="button" tabindex="0" data-goto="pheno-{vid}">Phenotype table</a>'
+        + (f'<a role="button" tabindex="0" data-goto="card-{vid}">Mechanism card</a>' if card else "")
+        + f'<a role="button" tabindex="0" data-goto="lit-{vid}">Literature</a>'
         + "</div></div>"
     )
-    body = [head, catalog_gap(model, card, ctx)]
+    body = [head, catalog_gap(model, card, ctx), render_phenotypes.phenotype_section(model, ctx.pheno, ctx.catalog), '<hr class="rule">']
     if card:
+        body.append(f'<span id="card-{vid}" class="anchor"></span>')
         body.append(card_section(model, card, ctx))
         body.append('<hr class="rule">')
     else:
@@ -580,6 +587,7 @@ def model_view(model: Model, ctx: Context) -> str:
             '<div class="notice plain">No mechanism card has been curated for this model yet. The literature profile below '
             f"is what a curator would start from: <code>strainmech pack {h(model.id)}</code> builds the evidence pack.</div>"
         )
+    body.append(f'<span id="lit-{vid}" class="anchor"></span>')
     body.append(literature_section(model, ctx))
     return f'<section class="view" id="view-{vid}">{"".join(body)}</section>'
 
@@ -644,6 +652,8 @@ def overview_view(ctx: Context) -> str:
         '<th class="num">Named in title or abstract</th><th class="num">All papers, model</th></tr></thead>'
         f'<tbody>{"".join(rows)}</tbody></table></div></div></div>'
     )
+
+    out.append(render_phenotypes.overview_block(models, ctx.pheno))
 
     # identifiability
     blocks = []
@@ -809,8 +819,9 @@ def methods_view(ctx: Context) -> str:
     out = [
         '<section class="view" id="view-methods">',
         '<div class="block"><span class="eyebrow">Methods</span><h1>How the corpus and the cards were built</h1>'
-        f'<p class="lede">Two stages. The first finds and grades every paper tied to a strain; it is fully programmatic. '
-        "The second turns a bounded selection of those papers into a mechanism card; an AI agent writes it and a validator checks it.</p></div>",
+        f'<p class="lede">Three stages. The first finds and grades every paper tied to a strain; it is fully programmatic. '
+        "The second turns a bounded selection of those papers into a mechanism card, and the third into a phenotype table; "
+        "an AI agent writes both and a validator checks them.</p></div>",
         '<div class="block"><h2>Stage 1: find the papers</h2><ol class="steps">'
         "<li><div><h3>Snapshot the catalog</h3><p>Each strain's MMRRC Strain Detail Sheet and its row in the bulk catalog file give the strain name, "
         "RRID, allele identifiers, other repositories' stock numbers, listed references, phenotype terms and the GQC summary.</p></div></li>"
@@ -839,6 +850,7 @@ def methods_view(ctx: Context) -> str:
         "<li><div><h3>Validate</h3><p>Four checks, none of which trusts the agent: the card matches the schema; every quote occurs word for word in the "
         "cited abstract; every ontology identifier exists and carries the stated label; every link points at a node that exists, in the card or in dismech.</p></div></li>"
         "</ol></div>",
+        render_phenotypes.methods_block(),
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a card is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "
@@ -850,6 +862,9 @@ def methods_view(ctx: Context) -> str:
         "strainmech stats              # statistics per model and overall\n"
         "strainmech pack 5xfad         # evidence pack for one model\n"
         "strainmech validate           # check the cards in kb/models/\n"
+        "strainmech gqc                # read the GQC report of every strain\n"
+        "strainmech phenopack 5xfad    # phenotype pack for one model, in parts\n"
+        "strainmech phenotypes         # check kb/phenotypes/ and build the tables\n"
         "strainmech render             # write this report</pre></div>",
         "</section>",
     ]
@@ -909,6 +924,31 @@ def write_findings(ctx: Context) -> None:
                     f"| [{m.label}](kb/models/{m.id}.yaml) | {c['mechanisms']} | {c['phenotypes']} | {c['human_alignment_links']} | "
                     f"{c['modifiers']} | {c['catalog_suggestions']} | {c['evidence_items']} | {ok} |"
                 )
+    overview = ctx.pheno.overview
+    if any(overview.get(m.id, {}).get("literature", {}).get("rows") for m in ctx.models):
+        lines += [
+            "",
+            "Phenotype tables (literature rows are AI drafts, machine-validated, not expert-reviewed). "
+            "\"Both ways\" counts terms reported present and absent, or in opposite directions, within one genotype scope:",
+            "",
+            "| Model | Catalog MP terms | MGI rows beyond the catalog | IMPC rows, same gene | Papers with a phenotype | Literature rows | Terms not in the catalog | Reported absent | Both ways | Validation |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|---:|---|",
+        ]
+        for m in ctx.models:
+            o = overview.get(m.id)
+            if not o:
+                continue
+            lit = o["literature"]
+            direct = sum(v for k, v in o["discordance_candidates"].items() if k.endswith(":direct"))
+            v = o.get("validation", {})
+            state = "passes" if not v.get("errors") else f"{v['errors']} problems"
+            if v.get("parts_not_curated"):
+                state += f", {len(v['parts_not_curated'])} part(s) not curated"
+            lines.append(
+                f"| [{m.label}](data/phenotypes/{m.id}/phenotype_table.tsv) | {o['terms_by_source']['catalog']} | "
+                f"{o['rows_by_source'].get('mgi', 0)} | {o['rows_by_source'].get('impc', 0)} | {lit['papers']} | {lit['rows']} | "
+                f"{lit['terms_not_in_catalog']} | {lit['absent_rows']} | {direct} | {state} |"
+            )
     block = start + "\n" + "\n".join(lines) + "\n" + end
     head, rest = text.split(start, 1)
     readme.write_text(head + block + rest.split(end, 1)[1], encoding="utf-8")

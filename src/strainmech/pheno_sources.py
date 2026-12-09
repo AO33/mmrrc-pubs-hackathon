@@ -87,6 +87,28 @@ def _mgi_reports() -> tuple[dict[str, list[dict]], dict[tuple[str, str], list[tu
     return by_allele, sex
 
 
+def alleles_in(composition: str) -> list[str]:
+    """Allele symbols in an MGI allelic composition (``A<x>/A<+>,Tg(B,C)1Abc/0``), wild type left out."""
+    parts, depth, current = [], 0, ""
+    for char in composition:
+        if char in "<(":
+            depth += 1
+        elif char in ">)":
+            depth = max(depth - 1, 0)
+        if depth == 0 and char in ",/ ":
+            parts.append(current)
+            current = ""
+        else:
+            current += char
+    parts.append(current)
+    return [a for a in dict.fromkeys(x.strip() for x in parts) if a and a not in ("0", "+", "Y") and not a.endswith("<+>")]
+
+
+def scope_of(composition: str, model_alleles: list[str]) -> str:
+    """MODEL when the genotype carries only the model's alleles, COMPOUND when another mutation is present."""
+    return "COMPOUND" if any(a not in model_alleles for a in alleles_in(composition)) else "MODEL"
+
+
 def mgi_annotations(model: Model, catalog: dict[int, dict]) -> list[dict]:
     """MGI phenotype annotations for every genotype that carries one of the model's alleles."""
     alleles = model_alleles(model, catalog)

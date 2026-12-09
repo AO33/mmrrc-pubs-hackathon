@@ -1,0 +1,857 @@
+[
+ {
+  "type": "opposite_direction",
+  "strength": "direct",
+  "relation": "opposite terms",
+  "scope": "MODEL",
+  "summary": "decreased susceptibility to Coronaviridae infection and increased susceptibility to Coronaviridae infection both reported",
+  "side_a": {
+   "label": "decreased susceptibility to Coronaviridae infection (MP:0020950)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0020950",
+     "mp_label": "decreased susceptibility to Coronaviridae infection",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas * BALB/c",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:26867177",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26867177/",
+     "authors": "Channappanavar R et al.",
+     "year": "2016",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas * BALB/c"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "increased susceptibility to Coronaviridae infection (MP:0020949)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0020949",
+     "mp_label": "increased susceptibility to Coronaviridae infection",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:16985170",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16985170/",
+     "authors": "Cervantes-Barragan L et al.",
+     "year": "2007",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "sides_differ_in": [
+   "background"
+  ],
+  "sources": [
+   "MGI"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "abnormal gait reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: abnormal gait (MP:0001406)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0001406",
+     "mp_label": "abnormal gait",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:9696838",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/9696838/",
+     "authors": "Mrkic B et al.",
+     "year": "1998",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0001406",
+     "mp_label": "abnormal gait",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Combined SHIRPA and Dysmorphology; Gait (inc. ataxia); not significant; p=1; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MGI"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "abnormal osteoclast morphology reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: abnormal osteoclast morphology (MP:0004982)",
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0004982",
+     "mp_label": "abnormal osteoclast morphology",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "B6.129S2-Ifnar1<tm1Agt>",
+     "background_basis": "as curated by MGI",
+     "stocks": "032045-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:11961557",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11961557/",
+     "authors": "Takayanagi H et al.",
+     "year": "2002",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "B6.129S2-Ifnar1<tm1Agt>"
+   ],
+   "stocks": [
+    "032045-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0003795",
+     "mp_label": "abnormal bone structure",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Body Composition (DEXA lean/fat); Bone Area; not significant; p=0.16; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MMRRC catalog"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "cornea vascularization reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: cornea vascularization (MP:0005542)",
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0005542",
+     "mp_label": "cornea vascularization",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas",
+     "background_basis": "as curated by MGI",
+     "stocks": "032045-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17051153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17051153/",
+     "authors": "Ambati BK et al.",
+     "year": "2006",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas"
+   ],
+   "stocks": [
+    "032045-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0001312",
+     "mp_label": "abnormal cornea morphology",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Eye Morphology; Cornea; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0005542",
+     "mp_label": "cornea vascularization",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Eye Morphology; Corneal vascularization; not significant; p=1; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MMRRC catalog"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "decreased bone mineral density reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: decreased bone mineral density (MP:0000063)",
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0000063",
+     "mp_label": "decreased bone mineral density",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "B6.129S2-Ifnar1<tm1Agt>",
+     "background_basis": "as curated by MGI",
+     "stocks": "032045-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:11961557",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/11961557/",
+     "authors": "Takayanagi H et al.",
+     "year": "2002",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "B6.129S2-Ifnar1<tm1Agt>"
+   ],
+   "stocks": [
+    "032045-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0010119",
+     "mp_label": "abnormal bone mineral density",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Body Composition (DEXA lean/fat); Bone Mineral Density (excluding skull); not significant; p=0.84; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MMRRC catalog"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "increased CD4-positive, alpha-beta T cell number reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: increased CD4-positive, alpha-beta T cell number (MP:0008074)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0008074",
+     "mp_label": "increased CD4-positive, alpha-beta T cell number",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas * BALB/c",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:26867177",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26867177/",
+     "authors": "Channappanavar R et al.",
+     "year": "2016",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas * BALB/c"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0008074",
+     "mp_label": "increased CD4-positive, alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Mesenteric Lymph Node Immunophenotyping; Total CD4+ T cells - % of ab T cells; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0008074",
+     "mp_label": "increased CD4-positive, alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; CD4+ alpha beta T cell number; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0008074",
+     "mp_label": "increased CD4-positive, alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; CD4+ alpha beta T cell percentage; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0012764",
+     "mp_label": "increased alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; Alpha beta T cell number; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0012764",
+     "mp_label": "increased alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; Alpha beta T cell percentage; not significant; p=1; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MGI"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "increased CD8-positive, alpha-beta T cell number reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: increased CD8-positive, alpha-beta T cell number (MP:0008078)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0008078",
+     "mp_label": "increased CD8-positive, alpha-beta T cell number",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas * BALB/c",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:26867177",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26867177/",
+     "authors": "Channappanavar R et al.",
+     "year": "2016",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas * BALB/c"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0008078",
+     "mp_label": "increased CD8-positive, alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Mesenteric Lymph Node Immunophenotyping; Total CD8+ T cells - % of ab T cells; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0008078",
+     "mp_label": "increased CD8-positive, alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; CD8+ alpha beta T cell number; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0008078",
+     "mp_label": "increased CD8-positive, alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; CD8+ alpha beta T cell percentage; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0012764",
+     "mp_label": "increased alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; Alpha beta T cell number; not significant; p=1; WTSI"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0012764",
+     "mp_label": "increased alpha-beta T cell number",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Whole blood peripheral blood leukocyte immunophenotyping; Alpha beta T cell percentage; not significant; p=1; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MGI"
+  ]
+ },
+ {
+  "type": "impc_not_significant",
+  "strength": "context",
+  "relation": "IMPC measured a parameter that maps to this term and found no significant difference",
+  "scope": "MODEL",
+  "summary": "increased circulating alanine transaminase level reported for the model; not significant in IMPC's knockout of the same gene",
+  "side_a": {
+   "label": "present: increased circulating alanine transaminase level (MP:0002941)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0002941",
+     "mp_label": "increased circulating alanine transaminase level",
+     "status": "PRESENT",
+     "genotype": "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>",
+     "background": "involves: 129S2/SvPas",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:16985170",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16985170/",
+     "authors": "Cervantes-Barragan L et al.",
+     "year": "2007",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S2/SvPas"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm1Agt>/Ifnar1<tm1Agt>"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "IMPC: tested, not significant",
+   "rows": [
+    {
+     "source": "impc",
+     "mp_id": "MP:0002941",
+     "mp_label": "increased circulating alanine transaminase level",
+     "status": "ABSENT",
+     "genotype": "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote",
+     "background": "C57BL/6N",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Ifnar1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Clinical Chemistry; Alanine aminotransferase; not significant; p=0.8; WTSI"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6N"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Ifnar1<tm2a(EUCOMM)Wtsi> homozygote"
+   ],
+   "sources": [
+    "IMPC"
+   ]
+  },
+  "sides_differ_in": [
+   "background",
+   "genotype"
+  ],
+  "sources": [
+   "IMPC",
+   "MGI"
+  ]
+ }
+]

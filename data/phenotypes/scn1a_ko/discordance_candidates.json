@@ -1,0 +1,108 @@
+[
+ {
+  "type": "normal_vs_abnormal",
+  "strength": "context",
+  "relation": "no abnormal phenotype detected in some genotypes or backgrounds",
+  "scope": "MODEL",
+  "summary": "no abnormal phenotype detected in 1 row(s); 2 abnormal terms reported elsewhere",
+  "side_a": {
+   "label": "no abnormal phenotype detected",
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "Scn1a<tm1Kea>/Scn1a<+>",
+     "background": "129S6/SvEvTac-Scn1a<tm1Kea>",
+     "background_basis": "as curated by MGI",
+     "stocks": "037107-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:24152123",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24152123/",
+     "authors": "Miller AR et al.",
+     "year": "2014",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "129S6/SvEvTac-Scn1a<tm1Kea>"
+   ],
+   "stocks": [
+    "037107-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Scn1a<tm1Kea>/Scn1a<+>"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "abnormal phenotypes",
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002064",
+     "mp_label": "seizures",
+     "status": "PRESENT",
+     "genotype": "Scn1a<tm1Kea>/Scn1a<+>",
+     "background": "(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1",
+     "background_basis": "as curated by MGI",
+     "stocks": "037107-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:24152123",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24152123/",
+     "authors": "Miller AR et al.",
+     "year": "2014",
+     "snippet": "",
+     "note": ""
+    },
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002083",
+     "mp_label": "premature death",
+     "status": "PRESENT",
+     "genotype": "Scn1a<tm1Kea>/Scn1a<+>",
+     "background": "(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1",
+     "background_basis": "as curated by MGI",
+     "stocks": "037107-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:24152123",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24152123/",
+     "authors": "Miller AR et al.",
+     "year": "2014",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "(C57BL/6J x 129S6/SvEvTac-Scn1a<tm1Kea>)F1"
+   ],
+   "stocks": [
+    "037107-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Scn1a<tm1Kea>/Scn1a<+>"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "sides_differ_in": [
+   "background"
+  ],
+  "sources": [
+   "MMRRC catalog"
+  ]
+ }
+]

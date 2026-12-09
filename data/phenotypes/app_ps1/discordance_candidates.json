@@ -1,0 +1,85 @@
+[
+ {
+  "type": "opposite_direction",
+  "strength": "direct",
+  "relation": "opposite terms",
+  "scope": "MODEL",
+  "summary": "decreased body weight and increased body weight both reported",
+  "side_a": {
+   "label": "decreased body weight (MP:0001262)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0001262",
+     "mp_label": "decreased body weight",
+     "status": "PRESENT",
+     "genotype": "Tg(APPswe,PSEN1dE9)85Dbo/0",
+     "background": "involves: C3H/HeJ * C57BL/6J",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:18790549",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18790549/",
+     "authors": "Volianskis A et al.",
+     "year": "2010",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: C3H/HeJ * C57BL/6J"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg(APPswe,PSEN1dE9)85Dbo/0"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "increased body weight (MP:0001260)",
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0001260",
+     "mp_label": "increased body weight",
+     "status": "PRESENT",
+     "genotype": "Tg(APPswe,PSEN1dE9)85Dbo/0",
+     "background": "B6;C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17942401",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17942401/",
+     "authors": "Cao D et al.",
+     "year": "2007",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "B6;C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg(APPswe,PSEN1dE9)85Dbo/0"
+   ],
+   "sources": [
+    "MGI"
+   ]
+  },
+  "sides_differ_in": [
+   "background"
+  ],
+  "sources": [
+   "MGI"
+  ]
+ }
+]

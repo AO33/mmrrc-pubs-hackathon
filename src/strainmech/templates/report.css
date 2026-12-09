@@ -185,6 +185,55 @@ svg.pathograph .arrowhead { fill: var(--ink-2); }
 .steps li::before { content: counter(step); font: 600 14px var(--font-mono); color: var(--accent); border: 1px solid var(--line); border-radius: 50%; width: 28px; height: 28px; display: grid; place-items: center; background: var(--surface); }
 .steps li > div { display: flex; flex-direction: column; gap: 4px; }
 pre { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; overflow-x: auto; font: 12.5px/1.5 var(--font-mono); margin: 0; }
+
+/* Phenotype tables */
+.jump { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13.5px; }
+.jump a { color: var(--accent); cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.anchor { display: block; height: 0; scroll-margin-top: 12px; }
+[id^="pheno-"] { scroll-margin-top: 12px; }
+.ptable .filters { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; font-size: 13px; }
+.ptable .filters label, .ptable .filters fieldset { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ptable .filters label.grow { flex: 1 1 220px; }
+.ptable .filters label.check { flex-direction: row; align-items: center; gap: 6px; padding-bottom: 5px; }
+.ptable .filters fieldset { border: 0; padding: 0; margin: 0; flex-direction: row; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.ptable .filters fieldset legend { padding: 0; margin-bottom: 3px; float: left; width: 100%; }
+.ptable .filters fieldset label { flex-direction: row; align-items: center; gap: 5px; }
+.ptable .lbl { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-2); }
+.ptable input[type="search"], .ptable select, .ptable button {
+  font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 5px 8px; max-width: 100%;
+}
+.ptable button { cursor: pointer; }
+.ptable button:hover { background: var(--accent-soft); }
+.ptable .bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; font-size: 13px; }
+.ptable .count { font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.scroll.tall { max-height: min(72vh, 760px); overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+.scroll.tall thead th { position: sticky; top: 0; background: var(--surface); z-index: 1; box-shadow: 0 1px 0 var(--line); }
+.ptable table { min-width: 860px; }
+.ptable th, .ptable td { padding: 7px 8px; }
+.ptable td:first-child { min-width: 168px; max-width: 250px; }
+.ptable td:nth-child(2) { white-space: nowrap; }
+.ptable td:nth-child(3) { min-width: 150px; max-width: 250px; overflow-wrap: anywhere; }
+.ptable td.quote { min-width: 260px; }
+.ptable td.quote q, .obs q { quotes: "“" "”"; font-family: var(--font-display); font-size: 14px; line-height: 1.42; }
+.ptable td:nth-child(5) { min-width: 140px; max-width: 210px; }
+.ptable td .chip { margin-top: 3px; }
+@media (min-width: 1400px) { .ptable { width: min(1320px, calc(100vw - 352px)); } }
+.ptable .geno { overflow-wrap: anywhere; }
+.ptable .bg.inferred { font-style: italic; }
+.ptable .newterm { color: var(--accent); }
+.pstat { font-size: 11.5px; white-space: nowrap; }
+.pstat.absent { font-weight: 600; border: 1px solid var(--crit); border-radius: 4px; padding: 0 5px; margin-right: 2px; }
+table.facts th { width: 38%; font-size: 12.5px; vertical-align: top; }
+table.facts td, table.facts th { padding: 4px 8px 4px 0; }
+table.facts td:first-child, table.facts th:first-child { min-width: 0; }
+table.obs td:first-child { min-width: 150px; }
+table.obs td:nth-child(2) { min-width: 320px; }
+table.obs .terms { margin-top: 5px; }
+.cand h4 { font: 600 13px/1.3 var(--font-body); margin: 0 0 2px; }
+.cand .cols2 > div { min-width: 0; }
+.cand .ev .why, .cand .ev .src { overflow-wrap: anywhere; }
+.cand .ev q { font-size: 14px; }
+.cand .cols2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 #tip { position: fixed; z-index: 20; pointer-events: none; background: var(--ink); color: var(--bg); font-size: 12px; line-height: 1.35; padding: 5px 8px; border-radius: 5px; max-width: 300px; display: none; }
 footer { color: var(--ink-2); font-size: 12.5px; margin-top: 20px; }
 
