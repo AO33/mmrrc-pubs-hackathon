@@ -106,8 +106,12 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 ## Run it
 
 ```bash
-uv venv && uv pip install -e ".[dev]"
+uv sync
 ```
+
+This is a [uv](https://docs.astral.sh/uv/) project: `uv sync` creates `.venv` from
+`uv.lock`, with the test dependencies. Prefix the commands below with `uv run`
+(`uv run strainmech catalog`, `uv run pytest`), or activate `.venv` first.
 
 ```bash
 strainmech catalog        # snapshot the 20 MMRRC records          -> data/catalog/
