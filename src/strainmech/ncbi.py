@@ -4,7 +4,10 @@ Why both databases: PubMed indexes titles, abstracts and MeSH terms; PMC
 indexes the *full text* of ~10 million articles, which is the only place a
 stock number or RRID is ever written.
 
-Set ``NCBI_API_KEY`` to raise the rate limit from 3 to 10 requests per second.
+Set ``NCBI_API_KEY`` to raise the rate limit from 3 to 10 requests per second,
+and ``NCBI_EMAIL`` to a contact address. NCBI asks automated clients for both a
+tool name and an address, and throttles traffic that gives neither more harshly;
+a full harvest is tens of thousands of requests. Neither is committed here.
 """
 
 from __future__ import annotations
@@ -24,6 +27,8 @@ ESEARCH_MAX = 9999
 
 def _params(**extra) -> dict:
     params = {"tool": "strainmech"}
+    if os.environ.get("NCBI_EMAIL"):
+        params["email"] = os.environ["NCBI_EMAIL"]
     if os.environ.get("NCBI_API_KEY"):
         params["api_key"] = os.environ["NCBI_API_KEY"]
     params.update(extra)

@@ -33,6 +33,16 @@
 #   strainmech prompt <slug> | less
 set -euo pipefail
 
+# NCBI_EMAIL and NCBI_API_KEY, if you keep them in a local .env. The file is
+# gitignored on purpose: a contact address belongs in the environment of whoever
+# is running this, not in a repository that may be pushed to a public org.
+if [ -f "$(dirname "$0")/../.env" ]; then
+    set -a
+    # shellcheck disable=SC1091
+    . "$(dirname "$0")/../.env"
+    set +a
+fi
+
 if [ "$#" -lt 3 ]; then
     sed -n '2,20p' "$0" >&2
     exit 2
@@ -51,6 +61,16 @@ mkdir -p "$out_dir"
 rendered="$out_dir/$slug.prompt.md"
 report="$out_dir/$slug-deep-research-$provider.md"
 
+# NCBI asks automated clients for a contact address and throttles traffic that
+# gives none. Reference validation resolves every PMID in the report, so this is
+# not a trivial number of requests.
+email_args=()
+if [ -n "${NCBI_EMAIL:-}" ]; then
+    email_args=(--validation-email "$NCBI_EMAIL")
+else
+    echo "note: NCBI_EMAIL is unset, so reference validation will go out anonymously" >&2
+fi
+
 # Render through the one renderer, so what is sent is what `strainmech prompt`
 # shows. It refuses to leave a placeholder behind, so a bad spec stops here.
 "$repo/.venv/bin/strainmech" prompt "$slug" > "$rendered"
@@ -66,6 +86,7 @@ cd "$dismech"
     --validate-references \
     --validation-cache-dir references_cache \
     --validation-trust-cache \
+    "${email_args[@]}" \
     --ontology-config "$repo/conf/dr_ontologies.yaml" \
     --term-cache-dir terms_cache \
     "$@"

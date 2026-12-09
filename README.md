@@ -127,10 +127,15 @@ strainmech render         # the report                             -> reports/in
 strainmech annotations    # MMRRC and MGI phenotype annotations    -> data/annotations/*.parquet
 ```
 
-Every stage takes model ids (`strainmech harvest scn1a_ko lrat_cre`). The
-first full harvest takes about an hour without an NCBI API key; set
-`NCBI_API_KEY` to go faster. Records are cached per identifier under `.cache/`,
-so a re-run only fetches what is new.
+Every stage takes model ids (`strainmech harvest scn1a_ko lrat_cre`). Records are
+cached per identifier under `.cache/`, so a re-run only fetches what is new.
+
+Copy `.env.example` to `.env`, which is gitignored, before harvesting. NCBI asks
+automated clients for a contact address and throttles traffic that gives none, so
+`NCBI_EMAIL` is sent as the `email` parameter on E-utilities requests and passed
+to reference validation; `NCBI_API_KEY` is optional and raises the rate limit
+from 3 to 10 requests per second, which is the difference between an hour and
+twenty minutes for a full harvest. Neither value is committed.
 
 Curating a card is described in [docs/curation-guide.md](docs/curation-guide.md).
 Two helpers support it: `strainmech find <model> "<regex>"` searches a model's
