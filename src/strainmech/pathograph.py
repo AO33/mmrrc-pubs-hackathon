@@ -8,6 +8,7 @@ alteration on the left, organism-level outcomes on the right.
 from __future__ import annotations
 
 import textwrap
+from collections.abc import Callable
 from html import escape
 
 from grandalf.graphs import Edge, Graph, Vertex
@@ -52,8 +53,20 @@ def _curve(points: list[tuple[float, float]]) -> str:
     return " ".join(d)
 
 
-def build(card: dict, anchor_prefix: str) -> str:
-    """Return the pathograph SVG for one card, or "" when it has no edges."""
+def build(
+    card: dict,
+    anchor_prefix: str,
+    *,
+    marker_id: str | None = None,
+    node_tip: Callable[[str], str] | None = None,
+    edge_tip: Callable[[str, str], str] | None = None,
+) -> str:
+    """Return the pathograph SVG for one card, or "" when it has no edges.
+
+    ``node_tip`` and ``edge_tip`` return extra attributes (a hover card) for a
+    node or an edge. ``marker_id`` must be unique on the page when several
+    graphs share an ``anchor_prefix``.
+    """
     modifiers: dict[str, list[str]] = {}
     for mod in card.get("modifiers") or []:
         for target in mod.get("affects") or []:
@@ -124,7 +137,7 @@ def build(card: dict, anchor_prefix: str) -> str:
     width = max(x for x, _ in placed.values()) + NODE_W / 2 + 6
     height = offset
     # Each graph needs its own marker: one defined inside a hidden view does not draw.
-    marker = f"arrow-{anchor_prefix}"
+    marker = f"arrow-{marker_id or anchor_prefix}"
     # Moderately wide graphs shrink to fit; very wide ones keep their size and scroll.
     fit = ' style="max-width:100%;height:auto"' if width <= 1180 else ""
     out = [
@@ -150,13 +163,17 @@ def build(card: dict, anchor_prefix: str) -> str:
         tip = f"{a} → {b}" + (f": {description}" if description else "") + ("" if has_evidence else " (no edge-specific quote)")
         cls = "edge" if has_evidence else "edge weak"
         out.append(f'<path class="{cls}" d="{d}" marker-end="url(#{marker})"/>')
-        out.append(f'<path class="edge-hit" d="{d}" data-tip="{escape(tip)}"/>')
+        extra = edge_tip(a, b) if edge_tip else ""
+        out.append(f'<path class="edge-hit" d="{d}" ' + (extra or f'data-tip="{escape(tip)}"') + "/>")
     for name, (x, y) in placed.items():
         node = nodes[name]
         h = node["h"]
         x0, y0 = x - NODE_W / 2, y - h / 2
         target = _slug(anchor_prefix, name)
-        out.append(f'<g class="node {node["kind"]}" data-goto="{escape(target)}" tabindex="0" role="link" aria-label="{escape(name)}">')
+        extra = (" " + node_tip(name)).replace(' tabindex="0"', "") if node_tip else ""
+        out.append(
+            f'<g class="node {node["kind"]}" data-goto="{escape(target)}" tabindex="0" role="link" aria-label="{escape(name)}"{extra}>'
+        )
         out.append(f'<rect class="box" x="{x0:.1f}" y="{y0:.1f}" width="{NODE_W}" height="{h:.1f}" rx="6"/>')
         out.append(f'<rect class="stripe" x="{x0:.1f}" y="{y0 + 5:.1f}" width="3" height="{h - 10:.1f}" rx="1.5"/>')
         ty = y0 + PAD_Y + 10
@@ -170,6 +187,28 @@ def build(card: dict, anchor_prefix: str) -> str:
         out.append("</g>")
     out.append("</svg>")
     return "".join(out)
+
+
+def upstream(card: dict, name: str) -> dict:
+    """The part of ``card`` that leads to node ``name``: it and every mechanism with a path to it."""
+    parents: dict[str, set[str]] = {}
+    for m in card.get("mechanisms") or []:
+        for e in m.get("downstream") or []:
+            parents.setdefault(e["target"], set()).add(m["name"])
+    keep, todo = {name}, [name]
+    while todo:
+        for parent in parents.get(todo.pop(), ()):
+            if parent not in keep:
+                keep.add(parent)
+                todo.append(parent)
+    mechanisms = [
+        {**m, "downstream": [e for e in m.get("downstream") or [] if e["target"] in keep]}
+        for m in card.get("mechanisms") or []
+        if m["name"] in keep
+    ]
+    phenotypes = [p for p in card.get("phenotypes") or [] if p["name"] == name]
+    modifiers = [{**x, "affects": [a for a in x.get("affects") or [] if a in keep]} for x in card.get("modifiers") or []]
+    return {"mechanisms": mechanisms, "phenotypes": phenotypes, "modifiers": modifiers}
 
 
 def slug(prefix: str, name: str) -> str:
