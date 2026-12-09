@@ -123,6 +123,7 @@ strainmech pack 5xfad     # evidence pack for one model            -> data/evide
 strainmech validate       # check every card in kb/models/
 strainmech export         # dismech `animal_models` blocks         -> exports/dismech/
 strainmech render         # the report                             -> reports/index.html
+strainmech annotations    # MMRRC and MGI phenotype annotations    -> data/annotations/*.parquet
 ```
 
 Every stage takes model ids (`strainmech harvest scn1a_ko lrat_cre`). The

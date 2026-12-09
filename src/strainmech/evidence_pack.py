@@ -16,7 +16,7 @@ import json
 import re
 from collections import Counter, defaultdict
 
-from . import harvest, ncbi, references
+from . import annotations, harvest, ncbi, references
 from .registry import DATA, Model
 from .stats import CENTRAL, GENERIC_MESH
 
@@ -138,7 +138,7 @@ def build(model: Model, catalog: dict[int, dict], size: int = 120) -> str:
     for strain in model.strains:
         record = catalog[strain.mmrrc_id]
         reference = references.cache_catalog(record)
-        mp = record["bulk"].get("mp_terms", [])
+        mp = annotations.catalog_mp_terms(record)
         lines += [
             f"### {reference} — {record['strain_name']}",
             "",

@@ -17,7 +17,7 @@ from collections import Counter, defaultdict
 from html import escape as h
 from pathlib import Path
 
-from . import charts, harvest, pathograph, references, validate
+from . import annotations, charts, harvest, pathograph, references, validate
 from .charts import TIER_GROUPS, fmt
 from .registry import DATA, ROOT, Model, load_models
 
@@ -341,7 +341,7 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
     rows = []
     for strain in model.strains:
         rec = ctx.catalog[strain.mmrrc_id]
-        mp_n = len(rec["bulk"].get("mp_terms", []))
+        mp_n = len(annotations.catalog_mp_terms(rec))
         ref_n = len(rec.get("catalog_pmids", []))
         cited = s.get("stock", {}).get(str(strain.mmrrc_id), {}).get("papers")
         apps = rec.get("research_applications") or []
@@ -593,7 +593,7 @@ def overview_view(ctx: Context) -> str:
     total_papers = sum(ctx.stats[m.id]["papers_total"] for m in models)
     stock_cited = sum(ctx.stats[m.id]["stock"][str(s.mmrrc_id)]["papers"] for m, s in strains)
     cat_refs = sum(len(ctx.catalog[s.mmrrc_id].get("catalog_pmids", [])) for _, s in strains)
-    no_mp = sum(not ctx.catalog[s.mmrrc_id]["bulk"].get("mp_terms") for _, s in strains)
+    no_mp = sum(not annotations.catalog_mp_terms(ctx.catalog[s.mmrrc_id]) for _, s in strains)
     named = sum(ctx.stats[m.id]["identifiability"]["named_in_pmc_body"] for m in models)
     named_cited = sum(ctx.stats[m.id]["identifiability"]["citing_a_stock"] for m in models)
     out = [
@@ -619,7 +619,7 @@ def overview_view(ctx: Context) -> str:
         st = ctx.stats[m.id]
         rec = ctx.catalog[s.mmrrc_id]
         cited = st["stock"][str(s.mmrrc_id)]["papers"]
-        mp_n = len(rec["bulk"].get("mp_terms", []))
+        mp_n = len(annotations.catalog_mp_terms(rec))
         ref_n = len(rec.get("catalog_pmids", []))
         mgi = st["channel_counts"].get("mgi_curated", 0)
         tiab = st["channel_counts"].get("name_title_abstract", 0)
@@ -873,7 +873,7 @@ def write_findings(ctx: Context) -> None:
     total = sum(ctx.stats[m.id]["papers_total"] for m in models)
     named = sum(ctx.stats[m.id]["identifiability"]["named_in_pmc_body"] for m in models)
     named_cited = sum(ctx.stats[m.id]["identifiability"]["citing_a_stock"] for m in models)
-    no_mp = sum(not ctx.catalog[s.mmrrc_id]["bulk"].get("mp_terms") for _, s in strains)
+    no_mp = sum(not annotations.catalog_mp_terms(ctx.catalog[s.mmrrc_id]) for _, s in strains)
     ver = Counter()
     for m, s in strains:
         ver.update(ctx.stats[m.id]["stock_verification"][str(s.mmrrc_id)])
@@ -895,7 +895,7 @@ def write_findings(ctx: Context) -> None:
         rec = ctx.catalog[s.mmrrc_id]
         lines.append(
             f"| {s.label} (`{s.stock_id}`) | {fmt(s.orders_3y)} | {len(rec.get('catalog_pmids', []))} | "
-            f"{len(rec['bulk'].get('mp_terms', []))} | {fmt(ctx.stats[m.id]['stock'][str(s.mmrrc_id)]['papers'])} | "
+            f"{len(annotations.catalog_mp_terms(rec))} | {fmt(ctx.stats[m.id]['stock'][str(s.mmrrc_id)]['papers'])} | "
             f"{fmt(ctx.stats[m.id]['papers_total'])} |"
         )
     if ctx.cards:

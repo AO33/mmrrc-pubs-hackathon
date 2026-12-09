@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from collections import Counter, defaultdict
 
-from . import harvest
+from . import annotations, harvest
 from .registry import DATA, Model
 
 # MeSH headings that describe the experimental system rather than the topic.
@@ -140,7 +140,7 @@ def model_stats(model: Model, catalog: dict[int, dict]) -> dict:
         ],
         "catalog": {
             "pmids_listed": sorted({p for r in cat_records for p in r.get("catalog_pmids", [])}, key=int),
-            "mp_terms": {str(r["mmrrc_id"]): len(r["bulk"].get("mp_terms", [])) for r in cat_records},
+            "mp_terms": {str(r["mmrrc_id"]): len(annotations.catalog_mp_terms(r)) for r in cat_records},
             "research_applications": sorted({a for r in cat_records for a in r.get("research_applications") or []}),
         },
     }
@@ -191,7 +191,7 @@ def overview(models: list[Model], catalog: dict[int, dict]) -> dict:
                     "stock_cited_papers": st["papers"],
                     "by_kind": st["by_kind"],
                     "catalog_pmids": len(rec.get("catalog_pmids", [])),
-                    "catalog_mp_terms": len(rec["bulk"].get("mp_terms", [])),
+                    "catalog_mp_terms": len(annotations.catalog_mp_terms(rec)),
                     "catalog_research_applications": rec.get("research_applications") or [],
                     "verification": s["stock_verification"][str(strain.mmrrc_id)],
                 }
