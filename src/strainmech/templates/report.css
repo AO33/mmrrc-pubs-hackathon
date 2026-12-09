@@ -197,3 +197,17 @@ footer { color: var(--ink-2); font-size: 12.5px; margin-top: 20px; }
   .hbar { grid-template-columns: minmax(96px, 40%) 1fr 52px; }
 }
 @media (prefers-reduced-motion: no-preference) { .node.flash { transition: box-shadow 0.3s; } }
+
+button.chip.filter { font: inherit; font-size: 12px; color: var(--ink); cursor: pointer; }
+button.chip.filter .n { color: var(--ink-2); font-variant-numeric: tabular-nums; margin-left: 2px; }
+button.chip.filter:hover { border-color: var(--accent); }
+button.chip.filter[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); font-weight: 600; }
+.scroll.tall { max-height: 560px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+.scroll.tall thead th { position: sticky; top: 0; background: var(--surface); z-index: 1; box-shadow: 0 1px 0 var(--line); }
+.phenotable tr[hidden] { display: none; }
+.phenotable .count { font-size: 12.5px; }
+.side nav a i.carded { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--serious); margin: 0 auto 1px 6px; vertical-align: middle; }
+h2.part { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); font-weight: 600; }
+.phenotable .stats-line { color: var(--ink); font-size: 13.5px; }
+.phenotable .stats-line b { font-variant-numeric: tabular-nums; }
+th .help { border-bottom: 1px dotted var(--ink-2); cursor: help; }

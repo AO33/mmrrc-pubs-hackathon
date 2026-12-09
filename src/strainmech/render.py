@@ -4,8 +4,9 @@ One file, three kinds of view switched by the URL hash:
 
 * ``#overview``  the 20 strains side by side: catalog record against literature
 * ``#methods``   how the corpus and the cards were built, with the run's numbers
-* ``#<model>``   one view per model: literature profile and, where a mechanism
-                 card has been curated, the card itself
+* ``#<model>``   one view per model, the same sections for every model: catalog
+                 record, phenotype annotations, mechanism card (or a note that
+                 none has been curated yet) and the literature
 
 Everything shown is read from ``data/`` and ``kb/``; nothing is typed in here.
 """
@@ -182,7 +183,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         return '<div class="notice plain">No literature harvest has been run for this model yet.</div>'
     vid = view_id(model.id)
     tiers = tier_values(s["tier_counts"])
-    out = ['<div class="block">', "<h2>Literature</h2>"]
+    out = ['<div class="block">', '<h2 class="part">Literature</h2>']
     cat_n = len(s["catalog"]["pmids_listed"])
     stock_n = tiers["stock"]
     out.append(
@@ -209,7 +210,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         partial = f" {max(years)} is incomplete (harvested {h(s['harvested'])})." if max(years) > ctx.last_full_year else ""
         out.append(
             figure(
-                "Papers per year, by how specifically they are tied to the model",
+                "Publications by year",
                 f"Publication year, {start}–{max(years)}.{partial}",
                 legend + chart,
                 table,
@@ -239,7 +240,7 @@ def literature_section(model: Model, ctx: Context) -> str:
     )
     blocks.append(
         figure(
-            "Papers that cite the stock by number",
+            "Stock citations",
             ident_text,
             legend
             + '<div class="scroll"><table><thead><tr><th>Stock</th><th class="num">Papers</th><th>How the stock is cited</th>'
@@ -264,7 +265,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         )
         blocks.append(
             figure(
-                "Share of papers naming the model that identify the stock",
+                "Stock identification rate",
                 "Full-text papers in PMC, by publication year. Years with fewer than 10 papers are left out.",
                 chart,
                 table,
@@ -281,7 +282,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         ]
         cols.append(
             figure(
-                "What the papers are about",
+                "Topics",
                 f'Most frequent major MeSH topics among {fmt(s["central_papers"])} indexed papers tied to the model.',
                 charts.hbars(rows, var="--c1"),
             )
@@ -298,7 +299,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         ]
         cols.append(
             figure(
-                "Topics that are growing",
+                "Growing topics",
                 f'Share of papers in {h(s["identifiability"]["recent_window"])} for topics at least twice as common as before.',
                 charts.hbars(rows, var="--c3", unit="%"),
             )
@@ -317,7 +318,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         missing = sum(p["pmid"] not in listed for p in s["top_cited"][:10])
         out.append(
             figure(
-                "Most cited papers tied to the model",
+                "Most cited papers",
                 f"Citations counted from articles in PubMed Central. {missing} of these 10 are not among the catalog's references.",
                 f'<div class="scroll"><table><thead><tr><th>Paper</th><th class="num">Cited by</th><th>Tied to the model by</th></tr></thead><tbody>{rows}</tbody></table></div>',
             )
@@ -367,7 +368,7 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
             f'<td>{h(", ".join(apps)) or "<span class=dim>none</span>"}</td></tr>'
         )
     return (
-        '<div class="figure"><h3>The catalog record today, against what was found</h3>'
+        '<div class="figure"><h3>MMRRC stocks</h3>'
         '<div class="scroll"><table><thead><tr><th>Stock</th><th class="num">Orders, 3 years</th>'
         '<th class="num">References in catalog</th><th class="num">Papers citing the stock</th>'
         '<th class="num">Phenotype terms in catalog</th><th class="num">Phenotype terms proposed</th>'
@@ -377,15 +378,17 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
 
 def phenotype_systems(model: Model, card: dict | None, ctx: Context) -> str:
     """Existing MP annotations (catalog, MGI) next to the card's, rolled up to top-level MP systems."""
-    catalog: set[str] = set()
+    catalog: dict[str, set[str]] = {}  # term -> stock CURIEs listing it
     mgi: dict[str, dict] = {}
     for row in ctx.annotations.get(model.id, []):
         term = row["phenotype_id"]
         if row["source"] == "MMRRC":
-            catalog.add(term)
+            catalog.setdefault(term, set()).add(row["subject_id"])
         elif row["subject_type"] == "genotype":
-            entry = mgi.setdefault(term, {"alone": False, "first": None, "papers": set()})
-            entry["alone"] |= not ctx.crosses.get((model.id, row["subject_id"]), False)
+            entry = mgi.setdefault(term, {"alone": False, "first": None, "papers": set(), "genotypes": {}})
+            cross = ctx.crosses.get((model.id, row["subject_id"]), False)
+            entry["alone"] |= not cross
+            entry["genotypes"][row["subject_id"]] = cross
             if row["publication"]:
                 entry["papers"].add(row["publication"])
             if row["date_assigned"] and (entry["first"] is None or row["date_assigned"] < entry["first"]):
@@ -395,10 +398,14 @@ def phenotype_systems(model: Model, card: dict | None, ctx: Context) -> str:
         term = ((phenotype.get("phenotype_term") or {}).get("term") or {}).get("id", "")
         if term.startswith("MP:"):
             in_card[term] = phenotype["name"]
-    existing = catalog | set(mgi)
+    existing = set(catalog) | set(mgi)
     every = existing | set(in_card)
     if not every:
-        return ""
+        return (
+            '<div class="figure phenotable"><h3>Phenotype annotations</h3><p>Neither the MMRRC catalog nor MGI has a Mammalian '
+            "Phenotype term for this model" + (", and its mechanism card has no phenotype with an MP term." if card else ", and it has no mechanism card yet.")
+            + "</p></div>"
+        )
 
     def label(term: str) -> str:
         return (ctx.terms.get(term) or {}).get("label") or term
@@ -421,10 +428,6 @@ def phenotype_systems(model: Model, card: dict | None, ctx: Context) -> str:
         else:
             relation[term] = ("new", "")
 
-    columns = [("catalog", "MMRRC catalog"), ("alone", "MGI, model's alleles alone"), ("cross", "MGI, crosses only")]
-    if card:
-        columns.append(("card", "Mechanism card"))
-
     def member(term: str) -> dict[str, bool]:
         return {
             "catalog": term in catalog,
@@ -433,79 +436,95 @@ def phenotype_systems(model: Model, card: dict | None, ctx: Context) -> str:
             "card": term in in_card,
         }
 
-    by_system: dict[str, dict[str, int]] = {}
+    sds = {s.curie: ctx.catalog[s.mmrrc_id]["sds_url"] for s in model.strains}
+
+    def stock_link(stock: str) -> str:
+        return f'<a class="mono" href="{h(sds.get(stock, ""))}">{h(stock.removeprefix("MMRRC:"))}</a>'
+
+    def mgi_link(genotype: str, cross: bool) -> str:
+        tip = "genotype with other mutant alleles crossed in" if cross else "genotype with the model's alleles alone"
+        mark = "<sup>×</sup>" if cross else ""
+        return (
+            f'<a class="mono" href="https://www.informatics.jax.org/accession/{h(genotype)}" data-tip="{tip}">'
+            f"{h(genotype)}</a>{mark}"
+        )
+
+    # Filter buttons: one per top-level MP system, largest first.
+    per_system: dict[str, int] = {}
     for term in every:
-        flags = member(term)
         for system in systems(term):
-            counts = by_system.setdefault(system, dict.fromkeys(("catalog", "alone", "cross", "card", "any"), 0))
-            counts["any"] += 1
-            for key, _ in columns:
-                counts[key] += flags[key]
-    totals = {key: sum(member(t)[key] for t in every) for key, _ in columns}
-
-    def be(n: int) -> str:
-        return f"{n} {'is' if n == 1 else 'are'}"
-
-    def cell(n: int) -> str:
-        return f'<td class="num">{fmt(n)}</td>' if n else '<td class="num"><span class="dim">–</span></td>'
-
-    rows = [
-        f"<tr><td>{h(system)}</td>" + "".join(cell(counts[key]) for key, _ in columns) + "</tr>"
-        for system, counts in sorted(by_system.items(), key=lambda kv: (-kv[1]["any"], kv[0]))
+            per_system[system] = per_system.get(system, 0) + 1
+    ordered = sorted(per_system, key=lambda name: (-per_system[name], name))
+    keys = {name: f"s{i}" for i, name in enumerate(ordered)}
+    buttons = [
+        f'<button type="button" class="chip filter" data-system="all" aria-pressed="true">All systems <span class="n">{len(every)}</span></button>'
+    ] + [
+        f'<button type="button" class="chip filter" data-system="{keys[name]}" aria-pressed="false">'
+        f'{h(name.removesuffix(" phenotype"))} <span class="n">{per_system[name]}</span></button>'
+        for name in ordered
     ]
-    rows.append("<tr><td><b>Distinct terms</b></td>" + "".join(cell(totals[key]) for key, _ in columns) + "</tr>")
-    head = "<tr><th>MP system</th>" + "".join(f'<th class="num">{h(name)}</th>' for _, name in columns) + "</tr>"
 
-    detail = []
-    for term in sorted(every, key=lambda t: (systems(t)[0], label(t))):
+    rows = []
+    for term in sorted(every, key=lambda t: label(t).lower()):
         flags = member(term)
         cells = [
-            f'<td><span class="term">{h(label(term))} <span class="mono">{h(term)}</span></span></td>',
-            f"<td>{h('; '.join(systems(term)))}</td>",
-            f"<td>{'listed' if flags['catalog'] else ''}</td>",
+            f'<td>{h(label(term))} <span class="mono dim">{h(term)}</span>'
+            f'<span class="sub">{h("; ".join(n.removesuffix(" phenotype") for n in systems(term)))}</span></td>',
+            "<td>" + (" ".join(stock_link(stock) for stock in sorted(catalog[term])) if term in catalog else '<span class="dim">–</span>') + "</td>",
         ]
         if term in mgi:
             entry = mgi[term]
+            # Genotypes with the model's alleles alone first; crosses after, marked.
+            genotypes = sorted(entry["genotypes"].items(), key=lambda kv: (kv[1], kv[0]))
+            links = [mgi_link(g, cross) for g, cross in genotypes[:4]]
+            if len(genotypes) > 4:
+                links.append(f'<span class="dim">+{len(genotypes) - 4} more</span>')
             note = [f"first annotated {entry['first'].year}"] if entry["first"] else []
             note.append(f"{len(entry['papers'])} paper{'s' if len(entry['papers']) != 1 else ''}")
-            cells.append(
-                f"<td>{'model alone' if entry['alone'] else 'crosses only'}<span class=\"sub\">{h(' · '.join(note))}</span></td>"
-            )
+            cells.append(f'<td>{" ".join(links)}<span class="sub">{h(" · ".join(note))}</span></td>')
         else:
-            cells.append("<td></td>")
-        if card:
-            if term in in_card:
-                kind, note = relation[term]
-                text = {"same": "also annotated elsewhere", "related": note, "new": "not in MGI or the catalog"}[kind]
-                cells.append(f'<td>{h(in_card[term])}<span class="sub">{h(text)}</span></td>')
-            else:
-                cells.append("<td></td>")
-        detail.append("<tr>" + "".join(cells) + "</tr>")
-    detail_head = "<tr><th>Term</th><th>MP system</th><th>MMRRC catalog</th><th>MGI</th>" + ("<th>Mechanism card</th>" if card else "") + "</tr>"
+            cells.append('<td><span class="dim">–</span></td>')
+        if term in in_card:
+            kind, note = relation[term]
+            text = {"same": "also annotated elsewhere", "related": note, "new": "not in MGI or the catalog"}[kind]
+            cells.append(f'<td>{h(in_card[term])}<span class="sub">{h(text)}</span></td>')
+        else:
+            cells.append('<td><span class="dim">–</span></td>')
+        tags = " ".join(keys[name] for name in systems(term))
+        rows.append(f'<tr data-systems="{tags}">' + "".join(cells) + "</tr>")
+    tips = {
+        "MMRRC catalog": "Listed on the stock's MMRRC record. Links open the record.",
+        "MGI": "Annotated by MGI curators to a genotype carrying the model's alleles. Links open the genotype; "
+        "× marks one with other mutant alleles crossed in. A genotype is the mice of one paper, not necessarily an MMRRC stock.",
+        "Mechanism card": "Phenotype in this model's mechanism card, and whether MGI or the catalog has the same, "
+        "a broader or narrower, or no matching term.",
+    }
+    head = "<tr><th>Phenotype</th>" + "".join(
+        f'<th><span class="help" data-tip="{h(tip)}">{h(name)}</span></th>' for name, tip in tips.items()
+    ) + "</tr>"
 
-    parts = [
-        f"The MMRRC catalog lists {fmt(len(catalog))} Mammalian Phenotype term{'s' if len(catalog) != 1 else ''} for this model; "
-        f"MGI curators have annotated {fmt(len(mgi))} to genotypes that carry its alleles"
-    ]
+    # One line of counts; how to read the columns lives in the header tooltips.
+    stats = [f"MMRRC catalog <b>{fmt(len(catalog))}</b>"]
     if mgi:
         alone = sum(e["alone"] for e in mgi.values())
-        parts[0] += f", {fmt(alone)} of them in mice carrying the model's alleles alone and {fmt(len(mgi) - alone)} only in crosses with other alleles"
-    parts[0] += "."
-    if in_card:
+        stats.append(f"MGI <b>{fmt(len(mgi))}</b> <span class=\"dim\">({fmt(alone)} model alone, {fmt(len(mgi) - alone)} crosses only)</span>")
+    else:
+        stats.append("MGI <b>0</b>")
+    if not card:
+        stats.append('Mechanism card <span class="dim">not yet curated</span>')
+    else:
         kinds = [relation[t][0] for t in in_card]
-        parts.append(
-            f"Of the mechanism card's {len(in_card)} terms, {be(kinds.count('same'))} also in MGI or the catalog, "
-            f"{be(kinds.count('related'))} broader or narrower than one that is, and {be(kinds.count('new'))} in neither."
+        detail = (
+            f' <span class="dim">({kinds.count("same")} shared, {kinds.count("related")} broader or narrower, {kinds.count("new")} new)</span>'
+            if in_card
+            else ""
         )
-    parts.append(
-        "Terms are grouped by top-level MP system; a term can belong to more than one, so rows overlap. "
-        "An MGI genotype is the mice of one paper, on that paper's background, and is not necessarily an MMRRC stock."
-    )
+        stats.append(f"Mechanism card <b>{fmt(len(in_card))}</b>{detail}")
     return (
-        f'<div class="figure"><h3>Phenotype annotations by body system</h3><p>{h(" ".join(parts))}</p>'
-        f'<div class="scroll"><table><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
-        f'<details class="datatable"><summary>All {fmt(len(every))} terms</summary><div class="scroll"><table>'
-        f'<thead>{detail_head}</thead><tbody>{"".join(detail)}</tbody></table></div></details></div>'
+        f'<div class="figure phenotable"><h3>Phenotype annotations</h3><p class="stats-line"><span class="dim">MP terms:</span> {" · ".join(stats)}</p>'
+        f'<div class="chips" role="group" aria-label="Filter phenotypes by MP system">{"".join(buttons)}</div>'
+        f'<div class="scroll tall"><table><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table></div>'
+        f'<p class="dim count" aria-live="polite">Showing all {fmt(len(every))} terms.</p></div>'
     )
 
 
@@ -549,7 +568,7 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
             + f'<div class="terms">{chips}</div>{evidence_block(comp.get("evidence"), model, ctx)}</div>'
         )
     if comps:
-        out.append(f'<div class="block"><h2>What was engineered</h2><div class="cards">{"".join(comps)}</div></div>')
+        out.append(f'<div class="block"><h2>Genetic components</h2><div class="cards">{"".join(comps)}</div></div>')
 
     # pathograph
     svg = pathograph.build(card, vid)
@@ -636,7 +655,7 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
                 else ""
             )
             out.append(
-                f'<div class="block"><h2>Against the human disease: {h(idx.get("name", entry).replace("_", " "))}</h2>'
+                f'<div class="block"><h2>Human disease alignment: {h(idx.get("name", entry).replace("_", " "))}</h2>'
                 f'<p>Each row is one mechanism node of the <a href="{h(idx.get("page", "#"))}">dismech entry for {h(idx.get("name", entry).replace("_", " "))}</a>, '
                 "with what the literature says the model does at that node.</p>"
                 '<div class="figure"><div class="scroll"><table><thead><tr><th>Human mechanism node</th><th>Model</th>'
@@ -665,13 +684,13 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
                 f'<p>{h(mod["description"])}</p>{affects}{evidence_block(mod.get("evidence"), model, ctx)}</div>'
             )
         out.append(
-            '<div class="block"><h2>What changes the phenotype</h2>'
+            '<div class="block"><h2>Modifiers</h2>'
             "<p>Factors reported to shift what the model shows. Where a statement is known to apply to one stock, the stock is named.</p>"
             f'<div class="cards">{"".join(items)}</div></div>'
         )
 
     # applications + limitations
-    for key, title in (("applications", "What it is used for"), ("limitations", "What it does not show")):
+    for key, title in (("applications", "Applications"), ("limitations", "Limitations")):
         if card.get(key):
             items = "".join(
                 f'<div class="card"><h3>{h(x["name"])}</h3><p>{h(x["description"])}</p>{evidence_block(x.get("evidence"), model, ctx)}</div>'
@@ -693,7 +712,7 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
                 f'<td>{h(sug["rationale"])}<span class="sub">{support}</span></td></tr>'
             )
         out.append(
-            '<div class="block"><h2>Suggested additions to the catalog record</h2>'
+            '<div class="block"><h2>Catalog suggestions</h2>'
             "<p>Proposals for a curator to accept, edit or reject. None has been applied anywhere.</p>"
             '<div class="figure"><div class="scroll"><table><thead><tr><th>Catalog field</th><th>Proposed</th><th>Why</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div></div></div>'
@@ -711,18 +730,22 @@ def model_view(model: Model, ctx: Context) -> str:
         f'<div class="block"><span class="eyebrow">{h(MODEL_TYPE[model.model_type])} · {h(model.disease_area)}</span>'
         f"<h1>{h(model.label)}</h1>"
         f'<div class="chips">{strains}<span class="chip">{fmt(model.orders_3y)} orders in 3 years</span>'
-        + ('<span class="chip draft">Mechanism card: AI draft</span>' if card else '<span class="chip">Literature profile only</span>')
+        + ('<span class="chip draft">Mechanism card: AI draft</span>' if card else '<span class="chip">Mechanism card: not yet curated</span>')
         + "</div></div>"
     )
-    body = [head, catalog_gap(model, card, ctx), phenotype_systems(model, card, ctx)]
+    body = [head, catalog_gap(model, card, ctx), phenotype_systems(model, card, ctx), '<hr class="rule">']
+    body.append('<div class="block"><h2 class="part">Mechanism card</h2></div>')
     if card:
         body.append(card_section(model, card, ctx))
-        body.append('<hr class="rule">')
     else:
         body.append(
-            '<div class="notice plain">No mechanism card has been curated for this model yet. The literature profile below '
-            f"is what a curator would start from: <code>strainmech pack {h(model.id)}</code> builds the evidence pack.</div>"
+            '<div class="notice plain">Not yet curated. A mechanism card reads a selection of the papers below and records, '
+            "each with quoted evidence: what was engineered, the causal chain from the genetic change to what is observed, the "
+            "phenotypes, how the model lines up with the human disease, what changes the results (background, sex, age, parental "
+            "origin), what the model is used for and cannot show, and suggested additions to the catalog record. "
+            f"<code>strainmech pack {h(model.id)}</code> builds the evidence pack a curator starts from.</div>"
         )
+    body.append('<hr class="rule">')
     body.append(literature_section(model, ctx))
     return f'<section class="view" id="view-{vid}">{"".join(body)}</section>'
 
@@ -1071,13 +1094,11 @@ def run(model_ids: list[str] | None = None) -> Path:
 
     def link(m: Model) -> str:
         n = ctx.stats.get(m.id, {}).get("papers_total")
-        return f'<a href="#{view_id(m.id)}">{h(m.label)}<span class="n">{fmt(n) if n is not None else ""}</span></a>'
+        mark = '<i class="carded" data-tip="Mechanism card (AI draft)"></i>' if m.id in ctx.cards else ""
+        return f'<a href="#{view_id(m.id)}">{h(m.label)}{mark}<span class="n">{fmt(n) if n is not None else ""}</span></a>'
 
     nav = ['<a href="#overview">Overview</a>', '<a href="#methods">How it was built</a>']
-    if curated:
-        nav.append('<span class="group">Mechanism cards</span>' + "".join(link(m) for m in curated))
-    if others:
-        nav.append('<span class="group">Literature profiles</span>' + "".join(link(m) for m in others))
+    nav.append('<span class="group">Models</span>' + "".join(link(m) for m in curated + others))
     views = [overview_view(ctx), methods_view(ctx)] + [model_view(m, ctx) for m in ctx.models]
     title = "MMRRC Strain Evidence Atlas"
     description = (
@@ -1105,5 +1126,5 @@ def run(model_ids: list[str] | None = None) -> Path:
     path = OUT / "index.html"
     path.write_text(html, encoding="utf-8")
     write_findings(ctx)
-    print(f"report -> {path} ({len(html) / 1024:.0f} KB, {len(ctx.cards)} cards, {len(ctx.stats)} literature profiles)")
+    print(f"report -> {path} ({len(html) / 1024:.0f} KB, {len(ctx.models)} models, {len(ctx.cards)} with a mechanism card)")
     return path

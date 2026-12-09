@@ -31,6 +31,27 @@
   });
   document.addEventListener("mouseleave", function () { tip.style.display = "none"; });
 
+  // Phenotype table: one MP-system filter active at a time.
+  document.addEventListener("click", function (e) {
+    var button = e.target.closest ? e.target.closest("button.filter") : null;
+    if (!button) return;
+    var box = button.closest(".phenotable");
+    var key = button.getAttribute("data-system");
+    var rows = box.querySelectorAll("tbody tr");
+    var shown = 0;
+    Array.prototype.forEach.call(box.querySelectorAll("button.filter"), function (b) {
+      b.setAttribute("aria-pressed", b === button ? "true" : "false");
+    });
+    Array.prototype.forEach.call(rows, function (row) {
+      var on = key === "all" || (" " + row.getAttribute("data-systems") + " ").indexOf(" " + key + " ") !== -1;
+      row.hidden = !on;
+      if (on) shown += 1;
+    });
+    box.querySelector(".count").textContent = key === "all"
+      ? "Showing all " + rows.length + " terms."
+      : "Showing " + shown + " of " + rows.length + " terms.";
+  });
+
   function go(el) {
     var target = document.getElementById(el.getAttribute("data-goto"));
     if (!target) return;
