@@ -13,10 +13,21 @@
 # a template with no variables left in it.
 #
 # What dismech's own `just mmrrc-strain-research` adds over a bare provider call,
-# and what this keeps: the report is staged outside research/ until it succeeds,
-# every citation is resolved against references_cache, ontology terms are checked
-# against conf/dr_ontologies.yaml, and the provider that actually answered is
-# reconciled with the one that was asked for.
+# and what this keeps: every citation is resolved against dismech's
+# references_cache, and ontology terms are checked. Two things it does that this
+# does not, because neither applies to a prompt rendered outside dismech: it
+# stamps the template version into the report, and it reconciles the provider
+# that answered with the one that was asked for, which matters only when a
+# fallback provider is configured. No fallback is passed here, so a different
+# provider cannot quietly answer.
+#
+# The ontology config is this repository's, not dismech's: dismech curates human
+# disease and lists HP, while a report about a mouse needs MP, and the stock and
+# allele registries have to be named or every report is flagged for review over
+# its own stock number. See conf/dr_ontologies.yaml.
+#
+# A dry run costs nothing and exercises all of it:
+#   ENABLE_MOCK_PROVIDER=true scripts/run_with_dismech.sh <slug> mock ../dismech
 #
 # The run costs real time and real credit. Print the prompt first and read it:
 #   strainmech prompt <slug> | less
@@ -55,6 +66,6 @@ cd "$dismech"
     --validate-references \
     --validation-cache-dir references_cache \
     --validation-trust-cache \
-    --ontology-config conf/dr_ontologies.yaml \
+    --ontology-config "$repo/conf/dr_ontologies.yaml" \
     --term-cache-dir terms_cache \
     "$@"

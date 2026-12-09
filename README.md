@@ -163,13 +163,27 @@ scripts/run_with_dismech.sh 032050_foxp3_dtr openscientist ../dismech
 ```
 
 That renders the prompt, hands it to `deep-research-client` as a template with
-nothing left to substitute, and keeps what dismech wraps around a run: citations
-resolved against `references_cache`, ontology terms checked, and the report
-staged until it succeeds. Output lands in `research/`, which is not committed. A
-provider slug is any that deep-research-client offers (`openscientist`, `falcon`,
-`asta`, `perplexity`, …); dismech's own `just mmrrc-strain-research
-openscientist <slug>` is the same run driven from that side, against the specs
-committed there.
+nothing left to substitute, and keeps the checks dismech wraps around a run:
+every citation resolved against `references_cache`, every ontology term looked
+up. Output lands in `research/`, which is not committed. The provider slug is any
+that deep-research-client offers and has credentials for — `providers` lists
+them. dismech's own `just mmrrc-strain-research openscientist <slug>` is the same
+run driven from that side, against the specs committed there.
+
+Dry-run it first; it costs nothing and exercises the whole path:
+
+```bash
+ENABLE_MOCK_PROVIDER=true scripts/run_with_dismech.sh 032050_foxp3_dtr mock ../dismech
+```
+
+Term validation uses this repository's [conf/dr_ontologies.yaml](conf/dr_ontologies.yaml)
+rather than dismech's, for two reasons the dry run found. dismech curates human
+disease and so lists HP but not **MP** — and a report about a mouse asked for
+human phenotype terms will either give the wrong vocabulary or none, when every
+phenotype in `kb/models/` carries a Mammalian Phenotype term because that is what
+the catalog records. And the stock registries have to be named: left out, a
+report's own `MMRRC:032050` comes back `NOT_CONFIGURED` and sets `needs_review`,
+so every run would be flagged over the identifier it was asked to carry.
 
 The prompt comes from dismech, where `just mmrrc-strain-research` drives it
 against a provider (branch `research/mmrrc-strain-phenotype-template`, issue
@@ -215,6 +229,7 @@ it lists exists in the indexed entry.
 | `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
 | `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
+| `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
 | `templates/strain_research.md` | The deep-research prompt for one stock, with `{placeholders}` |
 | `templates/strain_research/` | One spec per strain: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
