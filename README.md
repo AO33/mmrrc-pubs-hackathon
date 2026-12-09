@@ -14,8 +14,10 @@ but is a separate project about strains, not diseases.
 > reviewed by someone who works with the strains** (`status: AI_DRAFT`). This repo
 > is standalone and makes no changes to dismech.
 
-**Start with the report:** open `reports/index.html` in a browser. It is one
-self-contained file with an overview, a methods page and a page per model.
+**Start with the report:** <https://monarch-initiative.github.io/mmrrc-pubs-hackathon/>,
+or open `reports/index.html` in a browser. It is one self-contained file with an
+overview, a methods page and a page per model. The site is rebuilt and published
+by GitHub Actions on every push to `main`.
 
 ## What it does
 
