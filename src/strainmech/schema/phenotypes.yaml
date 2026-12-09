@@ -190,6 +190,8 @@ enums:
         description: "A paper states the phenotype differs between sexes."
       AGE_EFFECT:
         description: "A paper states the phenotype appears, worsens or disappears with age."
+      CONDITION_EFFECT:
+        description: "A phenotype that differs with the challenge, assay or disease stage."
       DRIFT_OR_COPY_NUMBER:
         description: "A paper reports the phenotype changing with transgene copy number, colony or generation."
       CATALOG_MISMATCH:

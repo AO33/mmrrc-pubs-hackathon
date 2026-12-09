@@ -100,6 +100,12 @@ def validate_file(path: Path, model: Model, ontology: mp.Ontology, online: bool 
     in_part = {f"PMID:{m['pmid']}" for m in manifest if m["part"] == part}
     stocks = {s.curie for s in model.strains}
     statements = pheno_sources.read_statements(model.id)
+    contexts: dict[str, list[str]] = defaultdict(list)  # the sentence around each stock number, also printed in the pack
+    context_path = harvest.corpus_dir(model.id) / "stock_contexts.tsv"
+    if context_path.exists():
+        with context_path.open(encoding="utf-8", newline="") as handle:
+            for line in csv.DictReader(handle, delimiter="\t"):
+                contexts[line["pmid"]].append(line.get("context") or "")
     seen_rows: set[tuple] = set()
     cited: set[str] = set()
 
@@ -130,7 +136,10 @@ def validate_file(path: Path, model: Model, ontology: mp.Ontology, online: bool 
         else:
             warnings.append(f"term: {where}: no MP term given for '{row.get('mp_label')}'")
         if row.get("background"):
-            source = loaded["text"] + " " + " ".join(s["sentence"] for s in statements.get(ref.split(":")[1], []))
+            key_id = ref.split(":")[1]
+            source = " ".join([loaded["text"], *(s["sentence"] for s in statements.get(key_id, [])), *contexts.get(key_id, [])])
+            # Full texts print "C57BL/6 J" and "129S6/SvEv Tac"; a stray space does not make another strain.
+            source += " " + re.sub(r"(?<=[0-9A-Za-z]) (?=[A-Z][a-z]{0,2}\b)", "", source)
             known = pheno_pack.strain_tokens(source) | BACKGROUND_FILLER
             unknown = sorted(pheno_pack.strain_tokens(str(row["background"])) - known)
             if unknown:

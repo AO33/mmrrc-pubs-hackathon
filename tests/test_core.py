@@ -24,6 +24,7 @@ def test_snippet_parts_must_come_in_order():
     assert references.snippet_in("amyloid plaques ... neuron loss follows", ABSTRACT)
     assert not references.snippet_in("neuron loss follows ... amyloid plaques", ABSTRACT)
     assert references.snippet_in("[The] 5XFAD mice develop", ABSTRACT)  # editorial brackets ignored
+    assert references.snippet_in("on the [129xC57BL/6J]F1 background", "Seizures on the [129xC57BL/6J]F1 background.")  # the source's own brackets
 
 
 def test_stock_number_needs_a_stock_context():

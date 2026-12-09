@@ -1,0 +1,282 @@
+model: f2rl3_ko
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+annotations:
+  # --- Section 1: catalog text, MMRRC:015231-UNC ---
+  - mp_id: MP:0005606
+    mp_label: increased bleeding time
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (PAR4 deficient)"
+    reference: MMRRC:015231-UNC
+    snippet: "PAR4 deficient mice have prolonged bleeding times and are protected in models of thrombosis"
+  - mp_id: MP:0031120
+    mp_label: decreased susceptibility to induced thrombosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (PAR4 deficient)"
+    reference: MMRRC:015231-UNC
+    snippet: "PAR4 deficient mice have prolonged bleeding times and are protected in models of thrombosis"
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous"
+    reference: MMRRC:015231-UNC
+    snippet: "Heterozygous: Same as wild-type"
+    note: "catalog states heterozygotes are indistinguishable from wild-type"
+
+  # --- [1] PMID:11544528 (Nature 2001) ---
+  - mp_id: MP:0006298
+    mp_label: abnormal platelet activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR4-deficient"
+    reference: PMID:11544528
+    snippet: "platelets from PAR4-deficient mice failed to change shape, mobilize calcium, secrete ATP or aggregate in response to thrombin"
+    note: "ex vivo response to thrombin abolished"
+  - mp_id: MP:0005606
+    mp_label: increased bleeding time
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR4-deficient"
+    reference: PMID:11544528
+    snippet: "PAR4-deficient mice had markedly prolonged bleeding times and were protected in a model of arteriolar thrombosis"
+  - mp_id: MP:0031120
+    mp_label: decreased susceptibility to induced thrombosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR4-deficient"
+    condition: "arteriolar thrombosis model"
+    reference: PMID:11544528
+    snippet: "PAR4-deficient mice had markedly prolonged bleeding times and were protected in a model of arteriolar thrombosis"
+
+  # --- [2] PMID:12384423 (Blood 2002) ---
+  - mp_id: MP:0005606
+    mp_label: increased bleeding time
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4(-/-)"
+    reference: PMID:12384423
+    snippet: "Par3(-/-) and Par4(-/-) mice showed similar degrees of protection in these models and similar prolongation of tail bleeding times"
+  - mp_id: MP:0031120
+    mp_label: decreased susceptibility to induced thrombosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4(-/-)"
+    condition: "ferric chloride-induced thrombosis; thromboplastin-induced pulmonary embolism"
+    reference: PMID:12384423
+    snippet: "Par3(-/-) and Par4(-/-) mice showed similar degrees of protection in these models and similar prolongation of tail bleeding times"
+
+  # --- [5] PMID:30655274 (Blood 2019) ---
+  - mp_id: MP:0002658
+    mp_label: abnormal liver regeneration
+    status: ABSENT
+    attribution: MODEL
+    genotype: "PAR4-deficient"
+    condition: "partial hepatectomy"
+    reference: PMID:30655274
+    snippet: "Direct thrombin activation of platelets through protease-activated receptor-4 did not contribute to hepatocyte proliferation after PHx"
+    note: "PAR4/thrombin-platelet signaling dispensable for hepatocyte proliferation after partial hepatectomy"
+
+  # --- [6] PMID:14973136 (J Biol Chem 2004) ---
+  - mp_id: MP:0009549
+    mp_label: decreased platelet aggregation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR-4 homozygous null"
+    reference: PMID:14973136
+    snippet: "platelets isolated from PAR-4 homozygous null mice, failed to aggregate in response to plasmin"
+    note: "ex vivo response to plasmin"
+
+  # --- [7] PMID:26643815 (J Mol Cell Cardiol 2016) ---
+  - mp_id: MP:0003038
+    mp_label: decreased myocardial infarct size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR4 knockout (KO)"
+    condition: "ischemia-reperfusion injury"
+    reference: PMID:26643815
+    snippet: "PAR4 knockout (KO) mice exhibited increased tolerance to injury, which was manifest as reduced infarct size and a more robust functional recovery compared to wild-type mice"
+  - mp_id: MP:0003223
+    mp_label: decreased cardiomyocyte apoptosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR4 knockout (KO)"
+    condition: "ischemia-reperfusion injury"
+    reference: PMID:26643815
+    snippet: "PAR4 KO mice also showed reduced cardiomyocyte apoptosis"
+
+  # --- [8] PMID:25353084 (J Thromb Haemost 2015) ---
+  - mp_id: MP:0010070
+    mp_label: decreased serotonin level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR-4-deficient"
+    background: "C57Bl/6J"
+    condition: "ANIT (alpha-naphthylisothiocyanate)"
+    reference: PMID:25353084
+    snippet: "PAR-4 deficiency reduced plasma serotonin levels, increased serum bile acid concentration, and exacerbated ANIT-induced hepatocellular injury and peribiliary fibrosis"
+  - mp_id: MP:0004789
+    mp_label: increased bile salt level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR-4-deficient"
+    background: "C57Bl/6J"
+    condition: "ANIT (alpha-naphthylisothiocyanate)"
+    reference: PMID:25353084
+    snippet: "PAR-4 deficiency reduced plasma serotonin levels, increased serum bile acid concentration, and exacerbated ANIT-induced hepatocellular injury and peribiliary fibrosis"
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR-4-deficient"
+    background: "C57Bl/6J"
+    condition: "ANIT (alpha-naphthylisothiocyanate)"
+    reference: PMID:25353084
+    snippet: "PAR-4 deficiency reduced plasma serotonin levels, increased serum bile acid concentration, and exacerbated ANIT-induced hepatocellular injury and peribiliary fibrosis"
+    note: "exacerbated peribiliary fibrosis under cholestatic injury"
+
+  # --- [10] PMID:32489148 (Circulation 2020) ---
+  - mp_id: MP:0003038
+    mp_label: decreased myocardial infarct size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-/-"
+    condition: "myocardial infarction, acute phase"
+    reference: PMID:32489148
+    snippet: "Par4-deficient mice showed less myocyte apoptosis, reduced infarct size, and improved functional recovery after acute MI relative to wild-type (WT)"
+  - mp_id: MP:0003223
+    mp_label: decreased cardiomyocyte apoptosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-/-"
+    condition: "myocardial infarction, acute phase"
+    reference: PMID:32489148
+    snippet: "Par4-deficient mice showed less myocyte apoptosis, reduced infarct size, and improved functional recovery after acute MI relative to wild-type (WT)"
+  - mp_label: cardiac rupture
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-/-"
+    condition: "myocardial infarction, chronic phase"
+    reference: PMID:32489148
+    snippet: "Par4-/- mice showed impaired cardiac function, greater rates of myocardial rupture, and increased mortality after chronic MI relative to WT"
+    note: "no MP term found for cardiac/myocardial rupture"
+  - mp_id: MP:0009698
+    mp_label: heart hemorrhage
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-/-"
+    condition: "myocardial infarction, chronic phase"
+    reference: PMID:32489148
+    snippet: "Pathological evaluation of hearts from Par4-/- mice demonstrated a greater infarct expansion, increased cardiac hemorrhage, and delayed neutrophil accumulation"
+  - mp_id: MP:0009763
+    mp_label: increased susceptibility to induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-/-"
+    condition: "myocardial infarction, chronic phase"
+    reference: PMID:32489148
+    snippet: "Par4-/- mice showed impaired cardiac function, greater rates of myocardial rupture, and increased mortality after chronic MI relative to WT"
+
+  # --- [11] PMID:25278288 (ATVB 2014) ---
+  - mp_id: MP:0005606
+    mp_label: increased bleeding time
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-deficient"
+    background: "C57BL6"
+    reference: PMID:25278288
+    snippet: "Ablation of thrombin signaling alone by Par4 deficiency increased blood loss in the tail bleeding assay and impaired occlusive thrombus formation in the carotid occlusion assay"
+    note: "measured as increased blood loss in the tail bleeding assay"
+  - mp_id: MP:0031120
+    mp_label: decreased susceptibility to induced thrombosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Par4-deficient"
+    background: "C57BL6"
+    condition: "FeCl3-induced carotid artery occlusion"
+    reference: PMID:25278288
+    snippet: "Ablation of thrombin signaling alone by Par4 deficiency increased blood loss in the tail bleeding assay and impaired occlusive thrombus formation in the carotid occlusion assay"
+
+  # --- [15] PMID:35700057 (JCI Insight 2022) ---
+  - mp_id: MP:0000260
+    mp_label: abnormal angiogenesis
+    status: ABSENT
+    attribution: MODEL
+    genotype: "PAR4-deficient"
+    background: "C57BL/6N"
+    condition: "hindlimb ischemia"
+    reference: PMID:35700057
+    snippet: "deletion of PAR2 or PAR4 did not impair angiogenesis"
+    note: "PAR4 loss, unlike PAR1 loss, did not impair post-ischemic angiogenesis/reperfusion"
+
+  # --- [17] PMID:42490403 (J Clin Invest 2026) ---
+  - mp_id: MP:0004898
+    mp_label: uterine hemorrhage
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PAR4-deficient (F2rl3-/-)"
+    condition: "pregnancy"
+    reference: PMID:42490403
+    snippet: "Deficiency of PAR4 abolished PMTs and caused excessive bleeding at the implantation site"
+    note: "loss of protective placental microthrombi (PMTs) led to implantation-site bleeding"
+
+no_phenotype:
+  - reference: PMID:17158345
+    reason: REVIEW
+  - reference: PMID:18310501
+    reason: NO_PHENOTYPE_STATED
+    note: "platelet contractile-mechanism study using pharmacologic inhibitors; no PAR4 genetic model"
+  - reference: PMID:26341257
+    reason: DIFFERENT_MODEL
+    note: "about factor V Leiden / activated protein C; PAR4 not studied"
+  - reference: PMID:24888424
+    reason: INTERVENTION_ONLY
+    note: "reports effect of an anti-human-PAR4 antibody (CAN12), not the knockout mouse"
+  - reference: PMID:33158859
+    reason: INTERVENTION_ONLY
+    note: "Par4 deficiency used as a modifier that ameliorates maternal EPCR-deficiency placental abruption; no standalone Par4 phenotype"
+  - reference: PMID:36696221
+    reason: INTERVENTION_ONLY
+    note: "Par4-/- used to rescue Tfpi-/- lethality; phenotypes attributed to platelet TFPIalpha, not Par4"
+  - reference: PMID:35144762
+    reason: NO_PHENOTYPE_STATED
+    note: "endothelial cell / vascular reconstitution biology; no whole-animal PAR4 phenotype"
+  - reference: PMID:24830314
+    reason: NO_PHENOTYPE_STATED
+    note: "resource paper on a (non-functional) PAR1 transgene; PAR4-/- used only as a cross"
+  - reference: PMID:17438064
+    reason: INTERVENTION_ONLY
+    note: "elimination of Par4 from the mother used as a modifier that prevents factor V Leiden-associated fetal loss"
+  - reference: PMID:25890453
+    reason: NO_PHENOTYPE_STATED
+    note: "antibody-generation resource; F2RL3-/- mice used only as immunization hosts"
+  - reference: PMID:24030758
+    reason: NO_PHENOTYPE_STATED
+    note: "PAR4-null platelets used as a reagent to dissect a PAR-independent trypsin signaling pathway"
+  - reference: PMID:25954015
+    reason: INTERVENTION_ONLY
+    note: "Tfpi-/-:Par4-/- double mutant; Par4 loss rescues Tfpi-/- lethality and phenotypes stem from the Tfpi deficiency"
+  - reference: PMID:23325830
+    reason: INTERVENTION_ONLY
+    note: "LMWH treatment of factor V Leiden placental failure; Par4 not named, genetic platelet manipulation is a modifier"
+  - reference: PMID:23516969
+    reason: DIFFERENT_MODEL
+    note: "uses PAR-1-deficient mice; PAR4 not studied"
+
+observations:
+  - kind: OTHER
+    summary: "PAR4 deficiency is cardioprotective in acute cardiac ischemia (reduced myocardial infarct size and cardiomyocyte apoptosis after ischemia-reperfusion and acute MI; PMID:26643815, PMID:32489148) but harmful in chronic MI, where the same loss impairs inflammation resolution and healing, causing cardiac rupture, cardiac hemorrhage and increased mortality (PMID:32489148). The direction of effect reverses with injury phase within one model."
+    phenotypes: [MP:0003038, MP:0003223, MP:0009698, MP:0009763]
+    references: [PMID:26643815, PMID:32489148]
+  - kind: OTHER
+    summary: "Maternal PAR4-driven platelet activation has opposite effects on pregnancy depending on context. In otherwise normal pregnancy PAR4 forms protective placental microthrombi, and its loss causes implantation-site hemorrhage (PMID:42490403). On prothrombotic backgrounds (factor V Leiden mothers, maternal EPCR deficiency), PAR4-dependent platelet activation instead drives fetal loss / placental abruption, and PAR4 loss is protective (PMID:17438064, PMID:33158859). Each side rests largely on single statements."
+    phenotypes: [MP:0004898]
+    references: [PMID:42490403, PMID:17438064, PMID:33158859]
+  - kind: OTHER
+    summary: "PMID:35700057 states its PAR4-deficient line (B6.129S4[FVB]-F2rl3tm1.1Cgh) was maintained on a C57BL/6N background and confirmed to carry the C57BL/6N Nnt allele, whereas MMRRC stock 015231-UNC is congenic on C57BL/6J (the GQC detected both C57BL/6J and C57BL/6NCrl diagnostic alleles). A substrain/background difference (6N vs 6J, Nnt) to note when comparing phenotypes across papers; no phenotype difference is demonstrated here."
+    references: [PMID:35700057, MMRRC:015231-UNC]

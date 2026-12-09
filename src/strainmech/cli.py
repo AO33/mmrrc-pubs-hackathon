@@ -195,7 +195,7 @@ def cmd_mp(args) -> None:
             if term.get("definition"):
                 print(f"  {term['definition']}")
             continue
-        hits = ontology.grep(query, args.limit) if args.grep else ontology.search(query, args.limit)
+        hits = ontology.grep(query, max(args.limit, 40)) if args.grep else ontology.search(query, args.limit)
         for hit in hits:
             print(f"  {hit['id']}\t{hit['label']}\t< {'; '.join(hit['parents'])}")
         if not hits:

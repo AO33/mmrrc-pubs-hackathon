@@ -112,7 +112,7 @@ no_phenotype:
   - reference: PMID:12345678
     reason: REVIEW              # REVIEW | NO_PHENOTYPE_STATED | INTERVENTION_ONLY | DIFFERENT_MODEL | NO_ABSTRACT
 observations:
-  - kind: BACKGROUND_EFFECT     # DISCORDANCE | BACKGROUND_EFFECT | SEX_EFFECT | AGE_EFFECT | DRIFT_OR_COPY_NUMBER | CATALOG_MISMATCH | OTHER
+  - kind: BACKGROUND_EFFECT     # DISCORDANCE | BACKGROUND_EFFECT | SEX_EFFECT | AGE_EFFECT | CONDITION_EFFECT | DRIFT_OR_COPY_NUMBER | CATALOG_MISMATCH | OTHER
     summary: "Seizures and early death in F1 hybrids; no overt phenotype on 129S6 (PMID:24152123)."
     phenotypes: [MP:0002064, MP:0002083]
     references: [PMID:24152123]
@@ -210,15 +210,28 @@ as one paper (or the catalog text) states it.
   control or another line. If nothing states it, leave it out. Never infer the
   background from the model's name, the lab or the stock. The table fills in
   the catalog background of the cited stock by itself and labels it as such.
+  Write it as the source does ("backcrossed to C57BL/6J for 10 generations"
+  is fine); the check only looks at the strain names in it.
 - `sex`: only when the abstract says which sex was studied or affected.
 - `age`: as stated ("4 months", "P21", "by 6 months").
 - `condition`: the induction or challenge the phenotype needs ("tamoxifen",
-  "diphtheria toxin", "Mycobacterium tuberculosis infection", "high-fat diet").
+  "diphtheria toxin", "Mycobacterium tuberculosis infection", "high-fat diet",
+  "ischemia-reperfusion"), including an ex vivo stimulus ("platelets
+  stimulated with thrombin").
 
 ### `no_phenotype`
 
 Every paper of the part is either annotated or listed here. The check enforces
-this, so nothing is skipped silently.
+this, so nothing is skipped silently. Which reason:
+
+| The abstract... | Reason |
+|---|---|
+| is a review | `REVIEW` |
+| reports only what a drug, diet or other treatment did | `INTERVENTION_ONLY` |
+| reports only what crossing the model to another mutant did, or uses the model to rescue or modify another model | `INTERVENTION_ONLY` |
+| is about another allele or another model; this one is absent or only named | `DIFFERENT_MODEL` |
+| uses the model as a tool or reports methods, expression or molecular detail with no phenotype of the mouse | `NO_PHENOTYPE_STATED` |
+| is missing | `NO_ABSTRACT` |
 
 ### `observations`
 
@@ -228,8 +241,13 @@ This is where you record what bears on the research question. Add one when:
   differently: `DISCORDANCE`, or `CATALOG_MISMATCH` when the catalog is one side;
 - a paper itself says the phenotype depends on background, substrain or
   breeding scheme (`BACKGROUND_EFFECT`), on sex (`SEX_EFFECT`), on age
-  (`AGE_EFFECT`), or changes with transgene copy number, colony or generation
-  (`DRIFT_OR_COPY_NUMBER`).
+  (`AGE_EFFECT`), on the challenge, assay or disease stage
+  (`CONDITION_EFFECT`: protective in one injury model, harmful in another), or
+  changes with transgene copy number, colony or generation
+  (`DRIFT_OR_COPY_NUMBER`);
+- a paper used the model on a background other than the catalog's, even if it
+  reports no difference (`BACKGROUND_EFFECT`, and say that it is only a
+  difference in provenance).
 
 Write what differs, between which references, and what the papers say about
 why, in two or three sentences. Give the MP ids and the references. Only

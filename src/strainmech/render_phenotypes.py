@@ -21,6 +21,7 @@ KIND_LABEL = {
     "BACKGROUND_EFFECT": "Depends on background",
     "SEX_EFFECT": "Depends on sex",
     "AGE_EFFECT": "Depends on age",
+    "CONDITION_EFFECT": "Depends on challenge or stage",
     "DRIFT_OR_COPY_NUMBER": "Drift or copy number",
     "CATALOG_MISMATCH": "Differs from the catalog",
     "OTHER": "Other",
