@@ -13,7 +13,7 @@ dependencies = [
   "grandalf>=0.8",
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = ["pytest>=8"]
 
 [project.scripts]
