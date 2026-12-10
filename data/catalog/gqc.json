@@ -70,6 +70,204 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 8.2,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 8.2,
+          "end_mb": 10.74,
+          "a": "C57BL/6J",
+          "b": "129S4/SvJaeJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 10.74,
+          "end_mb": 65.36,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 65.36,
+          "end_mb": 76.11,
+          "a": "C57BL/6J",
+          "b": "129S4/SvJaeJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 76.11,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "8",
+          "mb": 73.49
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 99.5,
+          "ideogram_pct": 99.48
+        },
+        {
+          "background": "C57BL/6J X 129S4/SvJaeJ",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.5,
+          "ideogram_pct": 0.52
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 15231,
     "stock_number": "015231-UNC",
@@ -145,6 +343,7 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": null,
     "report_read": true,
     "mmrrc_id": 16842,
     "stock_number": "016842-UNC",
@@ -216,6 +415,190 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 48.15,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 48.15,
+          "end_mb": 55.83,
+          "a": "C57BL/6J",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 55.83,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "4",
+          "mb": 55.53
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 99.7,
+          "ideogram_pct": 99.7
+        },
+        {
+          "background": "C57BL/6J X 129S6/SvEvTac",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.3,
+          "ideogram_pct": 0.3
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 29877,
     "stock_number": "029877-MU",
@@ -289,6 +672,183 @@
     "constructs_detected": [
       "hTK_pr"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.41,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.14,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 67.11,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 67.11,
+          "end_mb": 98.21,
+          "a": "129S2/SvHsd",
+          "b": "129S2/SvHsd"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.71,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "16",
+          "mb": 91.3
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 98.8,
+          "ideogram_pct": 98.79
+        },
+        {
+          "background": "129S2/SvHsd",
+          "zygosity": "Homozygous",
+          "table_pct": 1.2,
+          "ideogram_pct": 1.21
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 32045,
     "stock_number": "032045-JAX",
@@ -359,6 +919,213 @@
     "constructs_detected": [
       "g_FP"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 125.77,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 125.77,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 80.34,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 80.34,
+          "end_mb": 86.46,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "11",
+          "start_mb": 86.46,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 43.86,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "16",
+          "start_mb": 43.86,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 38.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 38.05,
+          "end_mb": 47.38,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "19",
+          "start_mb": 47.38,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 97.7,
+          "ideogram_pct": 97.67
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 2.3,
+          "ideogram_pct": 2.33
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 32050,
     "stock_number": "032050-JAX",
@@ -421,6 +1188,7 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": null,
     "report_read": true,
     "mmrrc_id": 34829,
     "stock_number": "034829-JAX",
@@ -500,6 +1268,7 @@
     "constructs_detected": [
       "bpA"
     ],
+    "ideogram": null,
     "report_read": true,
     "mmrrc_id": 34830,
     "stock_number": "034830-JAX",
@@ -558,6 +1327,163 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 100.0,
+          "ideogram_pct": 100.0
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 34832,
     "stock_number": "034832-JAX",
@@ -622,6 +1548,7 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": null,
     "report_read": true,
     "mmrrc_id": 34840,
     "stock_number": "034840-JAX",
@@ -734,6 +1661,503 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 24.26,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "1",
+          "start_mb": 24.26,
+          "end_mb": 195.48,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 79.01,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 79.01,
+          "end_mb": 90.36,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 90.36,
+          "end_mb": 144.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 144.21,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 31.87,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 31.87,
+          "end_mb": 92.53,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 92.53,
+          "end_mb": 114.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 114.13,
+          "end_mb": 139.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 139.74,
+          "end_mb": 151.86,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 151.86,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 96.59,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 96.59,
+          "end_mb": 123.2,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 123.2,
+          "end_mb": 156.52,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 35.77,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 35.77,
+          "end_mb": 141.18,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 141.18,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 53.13,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 53.13,
+          "end_mb": 85.93,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 85.93,
+          "end_mb": 106.94,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 106.94,
+          "end_mb": 131.97,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 131.97,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 20.39,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 20.39,
+          "end_mb": 67.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 67.48,
+          "end_mb": 79.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 79.74,
+          "end_mb": 97.24,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 97.24,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 21.62,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 21.62,
+          "end_mb": 109.47,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 109.47,
+          "end_mb": 112.62,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 112.62,
+          "end_mb": 115.32,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 115.32,
+          "end_mb": 122.56,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 122.56,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 40.62,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 40.62,
+          "end_mb": 43.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 43.61,
+          "end_mb": 61.25,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 61.25,
+          "end_mb": 72.07,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 72.07,
+          "end_mb": 86.46,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 86.46,
+          "end_mb": 108.54,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 108.54,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 67.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 67.21,
+          "end_mb": 99.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 99.7,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 33.57,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 33.57,
+          "end_mb": 46.08,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 46.08,
+          "end_mb": 62.88,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 62.88,
+          "end_mb": 95.2,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 95.2,
+          "end_mb": 111.69,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 111.69,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 10.16,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 10.16,
+          "end_mb": 27.69,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 27.69,
+          "end_mb": 53.98,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 53.98,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 68.78,
+          "a": "C57BL/6J or C57BL/6NRj (not resolved)",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 68.78,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 33.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 33.43,
+          "end_mb": 47.87,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 47.87,
+          "end_mb": 51.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 51.12,
+          "end_mb": 61.44,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 43.4,
+          "ideogram_pct": 43.4
+        },
+        {
+          "background": "C57BL/6NRj",
+          "zygosity": "Homozygous",
+          "table_pct": 24.3,
+          "ideogram_pct": 24.29
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NRj",
+          "zygosity": "Heterozygous",
+          "table_pct": 29.8,
+          "ideogram_pct": 29.76
+        },
+        {
+          "background": "(mixed C57BL/6) X C57BL/6NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 2.6,
+          "ideogram_pct": 2.56
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 34843,
     "stock_number": "034843-JAX",
@@ -809,6 +2233,183 @@
     "constructs_detected": [
       "bpA"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 58.36,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 58.36,
+          "end_mb": 91.46,
+          "a": "C57BL/6J",
+          "b": "SJL/J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 91.46,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.6,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 98.7,
+          "ideogram_pct": 98.71
+        },
+        {
+          "background": "C57BL/6J X SJL/J",
+          "zygosity": "Heterozygous",
+          "table_pct": 1.3,
+          "ideogram_pct": 1.29
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 34848,
     "stock_number": "034848-JAX",
@@ -886,6 +2487,211 @@
       "Cre",
       "g_FP"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 142.17,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 142.17,
+          "end_mb": 145.45,
+          "a": "129S1/SvImJ",
+          "b": "129S1/SvImJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.6,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 35.43,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 35.43,
+          "end_mb": 48.74,
+          "a": "129S1/SvImJ",
+          "b": "129S1/SvImJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 48.74,
+          "end_mb": 54.52,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 54.52,
+          "end_mb": 67.72,
+          "a": "129S1/SvImJ",
+          "b": "129S1/SvImJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 67.72,
+          "end_mb": 90.7,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.43,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "7",
+          "mb": 144.88
+        }
+      ],
+      "y": [
+        "C57BL/6NCrl"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6NCrl",
+          "zygosity": "Homozygous",
+          "table_pct": 98.8,
+          "ideogram_pct": 98.84
+        },
+        {
+          "background": "129S1/SvImJ",
+          "zygosity": "Homozygous",
+          "table_pct": 1.2,
+          "ideogram_pct": 1.16
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 36118,
     "stock_number": "036118-UNC",
@@ -959,6 +2765,7 @@
       "bpA",
       "g_FP"
     ],
+    "ideogram": null,
     "report_read": true,
     "mmrrc_id": 36548,
     "stock_number": "036548-UNC",
@@ -1033,6 +2840,7 @@
     "constructs_detected": [
       "bpA"
     ],
+    "ideogram": null,
     "report_read": true,
     "mmrrc_id": 37107,
     "stock_number": "037107-JAX",
@@ -1153,6 +2961,467 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 24.26,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "1",
+          "start_mb": 24.26,
+          "end_mb": 113.97,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "1",
+          "start_mb": 113.97,
+          "end_mb": 195.48,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 31.87,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 31.87,
+          "end_mb": 114.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 114.13,
+          "end_mb": 160.05,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 60.19,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 60.19,
+          "end_mb": 88.03,
+          "a": "C57BL/6J or C57BL/6NRj (not resolved)",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 88.03,
+          "end_mb": 90.97,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 90.97,
+          "end_mb": 123.2,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 123.2,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 35.77,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 35.77,
+          "end_mb": 63.09,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 63.09,
+          "end_mb": 85.73,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 85.73,
+          "end_mb": 141.18,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 141.18,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 62.95,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 62.95,
+          "end_mb": 69.27,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 69.27,
+          "end_mb": 85.93,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 85.93,
+          "end_mb": 106.94,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 106.94,
+          "end_mb": 131.97,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 131.97,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 79.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 79.74,
+          "end_mb": 115.34,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 115.34,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 94.92,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 94.92,
+          "end_mb": 96.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 96.12,
+          "end_mb": 103.58,
+          "a": "C57BL/6J or C57BL/6NRj (not resolved)",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "9",
+          "start_mb": 103.58,
+          "end_mb": 106.41,
+          "a": "129S6/SvEvTac",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "9",
+          "start_mb": 106.41,
+          "end_mb": 106.66,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 106.66,
+          "end_mb": 124.6,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 92.25,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 92.25,
+          "end_mb": 108.54,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 108.54,
+          "end_mb": 122.09,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 99.7,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 99.7,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 41.76,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 41.76,
+          "end_mb": 88.06,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 88.06,
+          "end_mb": 97.44,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 97.44,
+          "end_mb": 107.79,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 107.79,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 79.13,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 79.13,
+          "end_mb": 89.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 89.13,
+          "end_mb": 124.91,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 10.16,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 10.16,
+          "end_mb": 27.69,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 27.69,
+          "end_mb": 94.99,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 56.87,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "18",
+          "start_mb": 56.87,
+          "end_mb": 67.22,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 67.22,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 47.87,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 47.87,
+          "end_mb": 51.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 51.12,
+          "end_mb": 61.43,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "4",
+          "mb": 59.21
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 2.4,
+          "ideogram_pct": 2.43
+        },
+        {
+          "background": "C57BL/6NRj",
+          "zygosity": "Homozygous",
+          "table_pct": 64.0,
+          "ideogram_pct": 64.0
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NRj",
+          "zygosity": "Heterozygous",
+          "table_pct": 32.1,
+          "ideogram_pct": 32.09
+        },
+        {
+          "background": "129S6/SvEvTac",
+          "zygosity": "Homozygous",
+          "table_pct": 0.1,
+          "ideogram_pct": 0.11
+        },
+        {
+          "background": "(mixed C57BL/6) X 129S6/SvEvTac",
+          "zygosity": "Heterozygous",
+          "table_pct": 1.4,
+          "ideogram_pct": 1.37
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 43532,
     "stock_number": "043532-UCD",
@@ -1285,6 +3554,382 @@
     "constructs_detected": [
       "Cre"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 27.38,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 27.38,
+          "end_mb": 69.2,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 69.2,
+          "end_mb": 94.09,
+          "a": "C57BL/6J or C57BL/6NTac (not resolved)",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 94.09,
+          "end_mb": 125.74,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 125.74,
+          "end_mb": 131.84,
+          "a": "129P2/OlaHsd",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "2",
+          "start_mb": 131.84,
+          "end_mb": 134.96,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 134.96,
+          "end_mb": 154.91,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "2",
+          "start_mb": 154.91,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 101.04,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "3",
+          "start_mb": 101.04,
+          "end_mb": 107.25,
+          "a": "129P2/OlaHsd",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "3",
+          "start_mb": 107.25,
+          "end_mb": 139.74,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "3",
+          "start_mb": 139.74,
+          "end_mb": 151.85,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 151.85,
+          "end_mb": 160.05,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 58.25,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 58.25,
+          "end_mb": 74.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 74.91,
+          "end_mb": 123.2,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 123.2,
+          "end_mb": 156.52,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 105.1,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "8",
+          "start_mb": 105.1,
+          "end_mb": 129.4,
+          "a": "129P2/OlaHsd",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 12.65,
+          "a": "C57BL/6J or C57BL/6NTac (not resolved)",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "9",
+          "start_mb": 12.65,
+          "end_mb": 58.37,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 58.37,
+          "end_mb": 97.77,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 97.77,
+          "end_mb": 124.6,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 40.62,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "11",
+          "start_mb": 40.62,
+          "end_mb": 61.25,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 61.25,
+          "end_mb": 122.09,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 41.76,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "13",
+          "start_mb": 41.76,
+          "end_mb": 68.75,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 68.75,
+          "end_mb": 120.43,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 19.81,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "15",
+          "start_mb": 19.81,
+          "end_mb": 59.37,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 59.37,
+          "end_mb": 73.03,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "15",
+          "start_mb": 73.03,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 34.83,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 34.83,
+          "end_mb": 98.21,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.43,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "3",
+          "mb": 102.98
+        }
+      ],
+      "y": [
+        "C57BL/6NTac"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6NTac",
+          "zygosity": "Homozygous",
+          "table_pct": 80.4,
+          "ideogram_pct": 80.39
+        },
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 8.9,
+          "ideogram_pct": 8.88
+        },
+        {
+          "background": "C57BL/6NTac X C57BL/6J",
+          "zygosity": "Heterozygous",
+          "table_pct": 8.0,
+          "ideogram_pct": 7.97
+        },
+        {
+          "background": "129P2/OlaHsd",
+          "zygosity": "Homozygous",
+          "table_pct": 1.4,
+          "ideogram_pct": 1.42
+        },
+        {
+          "background": "(mixed C57BL/6) X 129P2/OlaHsd",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.4,
+          "ideogram_pct": 0.37
+        },
+        {
+          "background": "(mixed C57BL/6) X FVB/NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 1.0,
+          "ideogram_pct": 0.97
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 43604,
     "stock_number": "043604-UNC",
@@ -1388,6 +4033,300 @@
       }
     ],
     "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 71.79,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "1",
+          "start_mb": 71.79,
+          "end_mb": 84.94,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "1",
+          "start_mb": 84.94,
+          "end_mb": 101.07,
+          "a": "C3HeB/FeJ",
+          "b": "C3HeB/FeJ"
+        },
+        {
+          "chr": "1",
+          "start_mb": 101.07,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 151.86,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "3",
+          "start_mb": 151.86,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 74.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 74.91,
+          "end_mb": 90.59,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 90.59,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 20.51,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 20.51,
+          "end_mb": 44.66,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 44.66,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 37.93,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 37.93,
+          "end_mb": 65.02,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 65.02,
+          "end_mb": 73.52,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 73.52,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 108.54,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "11",
+          "start_mb": 108.54,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 12.66,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "12",
+          "start_mb": 12.66,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 105.5,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "13",
+          "start_mb": 105.5,
+          "end_mb": 120.43,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 66.81,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 66.81,
+          "end_mb": 152.79,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 152.79,
+          "end_mb": 171.04,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "1",
+          "mb": 85.52
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 1.4,
+          "ideogram_pct": 1.36
+        },
+        {
+          "background": "C57BL/6NJ",
+          "zygosity": "Homozygous",
+          "table_pct": 7.4,
+          "ideogram_pct": 7.38
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NJ",
+          "zygosity": "Heterozygous",
+          "table_pct": 90.6,
+          "ideogram_pct": 90.64
+        },
+        {
+          "background": "C3HeB/FeJ",
+          "zygosity": "Homozygous",
+          "table_pct": 0.6,
+          "ideogram_pct": 0.63
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 43908,
     "stock_number": "043908-UNC",
@@ -1451,6 +4390,165 @@
       "chlor",
       "Cre"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.41,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.14,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.71,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 100.0,
+          "ideogram_pct": 100.0
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 69595,
     "stock_number": "069595-JAX",
@@ -1537,6 +4635,296 @@
     "constructs_detected": [
       "chlor"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 92.26,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "1",
+          "start_mb": 92.26,
+          "end_mb": 118.21,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "1",
+          "start_mb": 118.21,
+          "end_mb": 195.48,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 20.61,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 20.61,
+          "end_mb": 40.12,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 40.12,
+          "end_mb": 62.64,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 62.64,
+          "end_mb": 80.14,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 80.14,
+          "end_mb": 100.83,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 100.83,
+          "end_mb": 182.12,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 34.2,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 34.2,
+          "end_mb": 60.8,
+          "a": "FVB/NCrl",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "4",
+          "start_mb": 60.8,
+          "end_mb": 156.52,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 29.94,
+          "a": "FVB/NCrl",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "5",
+          "start_mb": 29.94,
+          "end_mb": 151.84,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 82.29,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 82.29,
+          "end_mb": 109.82,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 109.82,
+          "end_mb": 128.88,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 128.88,
+          "end_mb": 135.5,
+          "a": "FVB/NCrl",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 135.5,
+          "end_mb": 145.45,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 101.54,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "12",
+          "start_mb": 101.54,
+          "end_mb": 120.13,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 69.99,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "14",
+          "start_mb": 69.99,
+          "end_mb": 124.91,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 74.93,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "15",
+          "start_mb": 74.93,
+          "end_mb": 104.05,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        }
+      ],
+      "markers": [],
+      "y": [
+        "FVB/NJ"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "FVB/NJ",
+          "zygosity": "Homozygous",
+          "table_pct": 79.2,
+          "ideogram_pct": 79.24
+        },
+        {
+          "background": "FVB/NCrl",
+          "zygosity": "Homozygous",
+          "table_pct": 2.3,
+          "ideogram_pct": 2.34
+        },
+        {
+          "background": "FVB/NJ X FVB/NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 18.4,
+          "ideogram_pct": 18.42
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 69638,
     "stock_number": "069638-UCD",
@@ -1610,6 +4998,183 @@
     "constructs_detected": [
       "Cre"
     ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 15.36,
+          "a": "C57BL/6J",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "2",
+          "start_mb": 15.36,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "2",
+          "mb": 12.21
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 99.5,
+          "ideogram_pct": 99.52
+        },
+        {
+          "background": "C57BL/6J X 129S6/SvEvTac",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.5,
+          "ideogram_pct": 0.48
+        }
+      ]
+    },
     "report_read": true,
     "mmrrc_id": 69930,
     "stock_number": "069930-UNC",

@@ -1,0 +1,629 @@
+model: tg_swdi
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles and abstracts only. Rows whose baseline is stated inside a
+    treatment or second-locus sentence say so in `note`. Papers that report only the
+    Tg-SwDI x Nos2-/- cross (CVN-AD) or the human APOE knock-in crosses are not annotated as
+    rows of this model; what they add is summarised under `observations`. Where the abstract
+    does not name the line and the row rests on the full-text strain statement, `genotype`
+    says so.
+annotations:
+  # ------------------------------------------------------------------ [81] PMID:30341392
+  - mp_id: MP:0005464
+    mp_label: abnormal platelet physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "AD mice (expressing APP with the Swedish-Dutch-Iowa mutations)"
+    condition: "platelets isolated and infused into the brain of healthy wild-type mice; organotypic brain slices cultured for 1 or 14 days"
+    reference: PMID:30341392
+    snippet: "platelets from AD mice severely damaged cortical brain vessels in wildtype mice and entered the brain parenchyma"
+    note: "property of the model's platelets in a transfer assay; the conclusion says AD-derived platelets damage healthy vessels 'more aggressively'"
+
+  # ------------------------------------------------------------------ [82] PMID:24037035
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "3 months (onset)"
+    reference: PMID:24037035
+    snippet: "At 3 months of age, Tg-SwDI mice with onset of cerebral microvascular amyloid were behaviorally impaired"
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "3 months"
+    reference: PMID:24037035
+    snippet: "Cohorts of each line were tested at 3 and 6 months of age to assess the relationship between spatial working memory performance and quantitative pathology. At 3 months of age, Tg-SwDI mice with onset of cerebral microvascular amyloid were behaviorally impaired"
+    note: "Tg-5xFAD mice tested alongside were not impaired at 3 months"
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "6 months"
+    reference: PMID:24037035
+    snippet: "at 6 months of age, behavioral deficits for both groups of transgenic mice were evident"
+
+  # ------------------------------------------------------------------ [84] PMID:26159193
+  - mp_id: MP:0008560
+    mp_label: increased tumor necrosis factor secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "AD mice (3xTg and APP Swedish-Dutch-Iowa; the abstract does not separate the two models)"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from the Jackson Laboratory (strain name as given; no backcross stated)"
+    condition: "isolated monocytes"
+    reference: PMID:26159193
+    snippet: "the monocytes of AD mice and of AD patients were significantly more vulnerable to cell damage (as seen by 7-AAD incorporation in FACS analysis) and displayed an enhanced release of pro-inflammatory cytokines (MIP2 and TNFα)"
+  - mp_id: MP:0008722
+    mp_label: abnormal chemokine secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "AD mice (3xTg and APP Swedish-Dutch-Iowa; the abstract does not separate the two models)"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from the Jackson Laboratory (strain name as given; no backcross stated)"
+    condition: "isolated monocytes"
+    reference: PMID:26159193
+    snippet: "the monocytes of AD mice and of AD patients were significantly more vulnerable to cell damage (as seen by 7-AAD incorporation in FACS analysis) and displayed an enhanced release of pro-inflammatory cytokines (MIP2 and TNFα)"
+    note: "enhanced release of MIP2"
+  - mp_id: MP:0002442
+    mp_label: abnormal leukocyte physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "AD mice (3xTg and APP Swedish-Dutch-Iowa; the abstract does not separate the two models)"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from the Jackson Laboratory (strain name as given; no backcross stated)"
+    condition: "isolated monocytes"
+    reference: PMID:26159193
+    snippet: "the monocytes of AD mice and of AD patients were significantly more vulnerable to cell damage (as seen by 7-AAD incorporation in FACS analysis) and displayed an enhanced release of pro-inflammatory cytokines (MIP2 and TNFα)"
+    note: "monocytes more vulnerable to cell damage; no closer MP term found. The rise in monocytic H4K12 acetylation has no MP term and is not a row"
+
+  # ------------------------------------------------------------------ [85] PMID:32239698
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)"
+    reference: PMID:32239698
+    snippet: "ADMA treatment induced the brain nitrosative stress and inflammation as well as enhanced the brain Aβ deposition and cognitive impairment in Tg-SwDI mice"
+    note: "baseline implied by a treatment sentence ('enhanced'); the abstract calls the line a model of cerebrovascular β-amyloidosis"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)"
+    reference: PMID:32239698
+    snippet: "ADMA treatment induced the brain nitrosative stress and inflammation as well as enhanced the brain Aβ deposition and cognitive impairment in Tg-SwDI mice"
+    note: "baseline implied by a treatment sentence ('enhanced')"
+  - mp_id: MP:0004950
+    mp_label: abnormal brain vasculature morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)"
+    reference: PMID:32239698
+    snippet: "ADMA treatment also exacerbated brain microvascular pathology in Tg-SwDI mice"
+    note: "baseline brain microvascular pathology implied by 'exacerbated'; which of the listed measures is abnormal without ADMA is not said"
+
+  # ------------------------------------------------------------------ [88] PMID:28694463
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwDI"
+    reference: PMID:28694463
+    snippet: "detection of amyloid plaques by Gd-stained MRI in five mouse models of amyloidosis (APPSL/PS1M146L, APP/PS1dE9, APP23, APPSwDI, and 3xTg) presenting with compact, diffuse and intracellular plaques"
+    note: "imaging-method paper; the abstract does not say which plaque type applies to APPSwDI"
+
+  # ------------------------------------------------------------------ [90] PMID:20050683
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI (named in the full-text strain statement; the abstract says transgenic mice)"
+    background: "pure C57BL/6"
+    reference: PMID:20050683
+    snippet: "its activator MT1-MMP is also expressed in reactive astrocytes in regions with amyloid deposits in transgenic mice"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI (named in the full-text strain statement; the abstract says transgenic mice)"
+    background: "pure C57BL/6"
+    reference: PMID:20050683
+    snippet: "its activator MT1-MMP is also expressed in reactive astrocytes in regions with amyloid deposits in transgenic mice"
+
+  # ------------------------------------------------------------------ [93] PMID:20876489
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:20876489
+    snippet: "Tg-SwDI mice recapitulate capillary amyloid deposition and associated neuroinflammation but lack accumulation of perivascular phospho-tau protein."
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "1 year"
+    reference: PMID:20876489
+    snippet: "The absence of nitric oxide synthase 2 gene had no effect on the regional pattern or frequency of capillary cerebral amyloid angiopathy or the numbers of perivascular activated microglia in Tg-SwDI mice."
+    note: "perivascular activated microglia, present with or without Nos2"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:20876489
+    snippet: "Tg-SwDI mice recapitulate capillary amyloid deposition and associated neuroinflammation but lack accumulation of perivascular phospho-tau protein."
+    note: "perivascular phospho-tau; it appears when the line is bred onto Nos2-/- (see observations)"
+
+  # ------------------------------------------------------------------ [95] PMID:34333153
+  - mp_id: MP:0020477
+    mp_label: abnormal locomotor circadian rhythm
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)"
+    reference: PMID:34333153
+    snippet: "We previously reported disrupted circadian locomotor rhythms and neurophysiological output of the suprachiasmatic nucleus (the primary circadian clock) in Tg-SwDI mice with human amyloid-beta precursor protein mutations."
+    note: "restates the laboratory's earlier report"
+  - mp_id: MP:0008428
+    mp_label: abnormal spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)"
+    reference: PMID:34333153
+    snippet: "Tg-SwDI mice failed to show day/night differences in a spatial working memory task, unlike wild-type controls that exhibited enhanced spatial working memory at night."
+    note: "loss of the day/night difference; the abstract does not state a deficit at a given time of day"
+  - mp_id: MP:0002945
+    mp_label: abnormal inhibitory postsynaptic currents
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)"
+    reference: PMID:34333153
+    snippet: "the normal day/night differences in sIPSCs were absent (amplitude) or reversed (inter-event interval) in pyramidal cells from Tg-SwDI mice"
+    note: "hippocampal CA1 pyramidal cells"
+  - mp_id: MP:0004811
+    mp_label: abnormal neuron physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)"
+    reference: PMID:34333153
+    snippet: "current injection into CA1 pyramidal cells produced more firing during the night than during the day, but no day/night difference in excitability was observed in Tg-SwDI mice"
+    note: "loss of the day/night difference in CA1 pyramidal cell excitability"
+
+  # ------------------------------------------------------------------ [97] PMID:32450297
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:32450297
+    snippet: "Isolated capillaries from Tg-SwDI mice contained increased levels of aggregated and oligomeric Aβ compared to WT animals."
+    note: "in isolated brain capillaries"
+  - mp_id: MP:0000249
+    mp_label: abnormal blood vessel physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:32450297
+    snippet: "Impaired Amyloid Beta Clearance and Brain Microvascular Dysfunction are Present in the Tg-SwDI Mouse Model of Alzheimer's Disease."
+    note: "'brain microvascular dysfunction' is the title's wording; the abstract gives lower occludin and P-gp and higher RAGE in capillaries, and increased permeability only in cultured endothelial cells"
+
+  # ------------------------------------------------------------------ [98] PMID:18480287
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI (endogenous mouse Apoe)"
+    reference: PMID:18480287
+    snippet: "transgenic mice (Tg-SwDI) that accumulate human Dutch/Iowa (E22Q/D23N) CAA mutant Abeta in brain, primarily in the form of fibrillar cerebral microvascular amyloid"
+  - mp_id: MP:0000136
+    mp_label: abnormal microglial cell morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI (endogenous mouse Apoe)"
+    reference: PMID:18480287
+    snippet: "The shift from primarily cerebral microvascular amyloid to parenchymal plaque amyloid in Tg-SwDI/hAPOE3/3 and Tg-SwDI/hAPOE4/4 mice resulted in a parallel shift in the association of activated microglia."
+    note: "activated microglia associated with microvascular amyloid in Tg-SwDI, implied by a second-locus sentence; term as MGI curated the same finding for the hAPOE crosses"
+
+  # ------------------------------------------------------------------ [99] PMID:24145381
+  - mp_id: MP:0030659
+    mp_label: decreased glycine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    reference: PMID:24145381
+    snippet: "Cerebral level of vGlut1 is increased and level of glycine is decreased in TgSwDI mice."
+    note: "cerebral glycine"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    age: "9 months"
+    reference: PMID:24145381
+    snippet: "Protein changes were only found in 9-month-old TgSwDI mice with extensive Aβ deposits"
+
+  # ------------------------------------------------------------------ [101] PMID:28450267
+  - mp_id: MP:0001327
+    mp_label: decreased retina photoreceptor cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "young adult"
+    reference: PMID:28450267
+    snippet: "transgenic animals displayed significant cell loss in the photoreceptor layer and inner retina of the young adult animals"
+    note: "cell loss also in the inner retina; compared with age-matched wild type of unstated strain (see observations)"
+  - mp_id: MP:0015017
+    mp_label: decreased cholinergic neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:28450267
+    snippet: "as well as specific cholinergic cell loss, and increased astrocytic gliosis in the middle-aged adult and old adult groups"
+    note: "retinal cholinergic cells; the sentence leaves open at which age"
+  - mp_id: MP:0009392
+    mp_label: retina gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "middle-aged adult and old adult"
+    reference: PMID:28450267
+    snippet: "as well as specific cholinergic cell loss, and increased astrocytic gliosis in the middle-aged adult and old adult groups"
+
+  # ------------------------------------------------------------------ [102] PMID:22635103
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI (endogenous mouse Apoe)"
+    reference: PMID:22635103
+    snippet: "human ApoE4 redistributes fibrillar amyloid deposition from the cerebral microvasculature to parenchymal plaques in Tg-SwDI mice, a model that accumulates human Dutch/Iowa (E22Q/D23N) CAA mutant Aβ in brain"
+    note: "baseline (fibrillar amyloid in the cerebral microvasculature) stated within a second-locus sentence"
+
+  # ------------------------------------------------------------------ [105] PMID:25356424
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)"
+    reference: PMID:25356424
+    snippet: "rescued cognitive deficits in Tg-SwDI mice"
+    note: "baseline stated within a treatment sentence (cilostazol)"
+  - mp_id: MP:0003719
+    mp_label: abnormal pericyte morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)"
+    reference: PMID:25356424
+    snippet: "suppressed degeneration of pericytes and vascular smooth muscle cells"
+    note: "pericyte degeneration; baseline stated within a treatment sentence (cilostazol)"
+  - mp_id: MP:0005592
+    mp_label: abnormal vascular smooth muscle morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)"
+    reference: PMID:25356424
+    snippet: "suppressed degeneration of pericytes and vascular smooth muscle cells"
+    note: "vascular smooth muscle cell degeneration; baseline stated within a treatment sentence (cilostazol)"
+
+  # ------------------------------------------------------------------ [108] PMID:24728903
+  - mp_id: MP:0009435
+    mp_label: abnormal miniature inhibitory postsynaptic currents
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TG-SwDI"
+    reference: PMID:24728903
+    snippet: "patch-clamp recordings from dentate gyrus neurons in hippocampal slices from TG-SwDI mice showed reduced frequency and amplitude of GABAAR-mediated miniature inhibitory postsynaptic currents, and decreased extrasynaptic tonic inhibitory current"
+    note: "reduced frequency and amplitude, dentate gyrus neurons"
+  - mp_id: MP:0004008
+    mp_label: abnormal GABA-mediated receptor currents
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TG-SwDI"
+    reference: PMID:24728903
+    snippet: "patch-clamp recordings from dentate gyrus neurons in hippocampal slices from TG-SwDI mice showed reduced frequency and amplitude of GABAAR-mediated miniature inhibitory postsynaptic currents, and decreased extrasynaptic tonic inhibitory current"
+    note: "decreased extrasynaptic tonic inhibitory current"
+
+  # ------------------------------------------------------------------ [110] PMID:30519973
+  - mp_id: MP:0013821
+    mp_label: abnormal cerebral artery morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "parenchymal vascular amyloid-beta model of AD (not named in the abstract; read as Tg-SwDI, the one line of the three that is neither triple nor double transgenic)"
+    age: "18 months"
+    reference: PMID:30519973
+    snippet: "Rarefaction was minimal and occurred only at 18 months of age in a parenchymal vascular amyloid-beta model of AD."
+    note: "minimal rarefaction (loss of number and diameter) of pial collaterals; the triple and double transgenic models showed it by 8 months"
+  - mp_id: MP:0013821
+    mp_label: abnormal cerebral artery morphology
+    status: ABSENT
+    attribution: MODEL
+    genotype: "parenchymal vascular amyloid-beta model of AD (not named in the abstract; read as Tg-SwDI, the one line of the three that is neither triple nor double transgenic)"
+    age: "before 18 months"
+    reference: PMID:30519973
+    snippet: "Rarefaction was minimal and occurred only at 18 months of age in a parenchymal vascular amyloid-beta model of AD."
+    note: "no pial collateral rarefaction before 18 months; the earlier ages examined are not given for this line"
+
+  # ------------------------------------------------------------------ [112] PMID:25914642
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP_SDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)"
+    age: "9 months"
+    condition: "organotypic brain vibrosections cultured for 2 weeks"
+    reference: PMID:25914642
+    snippet: "plaques were evident in 2 week old cultures from 9 month old transgenic mice"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP_SDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)"
+    age: "9 months"
+    condition: "organotypic brain vibrosections cultured for 2 weeks"
+    reference: PMID:25914642
+    snippet: "These plaques were surrounded by reactive GFAP+ astroglia and Iba1+ microglia."
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP_SDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)"
+    age: "9 months"
+    condition: "organotypic brain vibrosections cultured for 2 weeks"
+    reference: PMID:25914642
+    snippet: "These plaques were surrounded by reactive GFAP+ astroglia and Iba1+ microglia."
+
+  # ------------------------------------------------------------------ [113] PMID:29725295
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP_SweDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)"
+    age: "9 months"
+    condition: "organotypic brain slices cultured for 2 weeks"
+    reference: PMID:29725295
+    snippet: "pTau-S396 was found mainly in nerve fibers and strongly associated with plaques"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP_SweDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)"
+    age: "9 months"
+    condition: "organotypic brain slices cultured for 2 weeks"
+    reference: PMID:29725295
+    snippet: "Our data show that in TG mice with plaques a 50 kDa fragment of tau-S396 was hyperphosphorylated"
+    note: "Western blot of cultured slices, a 50 kDa tau-S396 fragment; the further tau-S199 phosphorylation needed okadaic acid"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APP_SweDI"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)"
+    age: "9 months"
+    condition: "organotypic brain slices cultured for 2 weeks, with or without okadaic acid"
+    reference: PMID:29725295
+    snippet: "Immunohistochemistry showed diffuse increased tau-S396 and tau-T231-like immunoreactivities at the hippocampal level but no formation of NFTs."
+
+  # ------------------------------------------------------------------ [116] PMID:27869115
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:27869115
+    snippet: "isolated microvascular amyloid seeds from Tg-SwDI mice drive assembly of human wild-type Aβ into distinct anti-parallel β-sheet fibrils"
+    note: "microvascular amyloid is the material isolated; the paper's main result concerns the Tg-SwDI x Tg2576 cross"
+
+  # ------------------------------------------------------------------ [119] PMID:32012921
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    reference: PMID:32012921
+    snippet: "Tg-SwDI mice, a transgenic mouse model of CAA that exhibits cognitive/behavioral deficits"
+    note: "description of the model in an enrichment study; the results in the abstract are enrichment effects"
+
+  # ------------------------------------------------------------------ [120] PMID:33577447
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous Tg-SwDI (zygosity from the full-text strain statement)"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)"
+    reference: PMID:33577447
+    snippet: "The transgenic Swedish Dutch Iowa (Tg-SwDI) mouse model develops cerebral microvascular amyloid-β deposits"
+  - mp_id: MP:0031182
+    mp_label: abnormal cerebral blood flow rate
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous Tg-SwDI (zygosity from the full-text strain statement)"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)"
+    reference: PMID:33577447
+    snippet: "Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia (isoflurane or urethane and α-chloralose)"
+    note: "baseline perfusion, followed longitudinally over the course of amyloid deposition"
+  - mp_id: MP:0001613
+    mp_label: abnormal vasodilation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous Tg-SwDI (zygosity from the full-text strain statement)"
+    background: "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)"
+    reference: PMID:33577447
+    snippet: "Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia (isoflurane or urethane and α-chloralose)"
+    note: "cerebrovascular reactivity (perfusion response to a vasodilatory stimulus); MP has no term for cerebrovascular reactivity itself"
+
+no_phenotype:
+  - reference: PMID:25619662
+    reason: INTERVENTION_ONLY
+    note: "APP_SDI organotypic slices (full text) are used for the effect of L-type calcium channel blockers and substance P on angiogenesis; the abstract does not say in which line the plaque-associated expression was mapped."
+  - reference: PMID:33513818
+    reason: INTERVENTION_ONLY
+    note: "Effects of elacridar (P-gp/BCRP inhibition) on the blood-brain barrier, amyloid, CAA and astrogliosis."
+  - reference: PMID:31683487
+    reason: INTERVENTION_ONLY
+    note: "Effects of granisetron."
+  - reference: PMID:32727580
+    reason: NO_PHENOTYPE_STATED
+    note: "Phosphorylated (pSer8) Aβ in plaques and vessels of several transgenic lines; the abstract names none of them."
+  - reference: PMID:24117759
+    reason: DIFFERENT_MODEL
+    note: "3xTg study; TgSwDI is named only for the group's earlier treatment result."
+  - reference: PMID:28869476
+    reason: INTERVENTION_ONLY
+    note: "Pazopanib in TauP301L and in homozygous 3x-AβPP (stock 034843-JAX, about 17 months, full text); only drug effects are given for the latter."
+  - reference: PMID:27521741
+    reason: INTERVENTION_ONLY
+    note: "CVN-AD only (Tg-SwDI bred onto Nos2-/-): hippocampal and fornix atrophy, axonal loss. No Tg-SwDI-alone finding."
+  - reference: PMID:24587158
+    reason: NO_PHENOTYPE_STATED
+    note: "Cerebrovascular proteome at 3 and 9 months; protein-level changes only."
+  - reference: PMID:26852943
+    reason: INTERVENTION_ONLY
+    note: "Brilliant Blue G in APPSwDI/NOS2-/- mice."
+  - reference: PMID:24337465
+    reason: NO_PHENOTYPE_STATED
+    note: "Nilotinib and parkin; the abstract speaks of amyloid expressing and APP transgenic mice without naming a line, and reports molecular changes."
+  - reference: PMID:32291962
+    reason: INTERVENTION_ONLY
+    note: "CVN-AD mice after orthopedic surgery (hypothesis article)."
+  - reference: PMID:35095472
+    reason: INTERVENTION_ONLY
+    note: "Effects of bilateral carotid stenosis in male wild-type and Tg-SwDI mice; no difference between genotypes is stated."
+  - reference: PMID:23565247
+    reason: INTERVENTION_ONLY
+    note: "Effects of a ghrelin agonist and caloric restriction in male APP-SwDI mice."
+  - reference: PMID:23016931
+    reason: INTERVENTION_ONLY
+    note: "Effect of Nos2 deletion (APPSwDI/NOS2-/-) on MMP-9/TIMP-1 and amyloid burden."
+  - reference: PMID:24926425
+    reason: INTERVENTION_ONLY
+    note: "Tg-SwDI/NOS2-/- (CVN) only, compared with 5xFAD and PSAPP."
+  - reference: PMID:17027170
+    reason: NO_PHENOTYPE_STATED
+    note: "Metallothionein-I and -III mRNA expression."
+  - reference: PMID:25003233
+    reason: INTERVENTION_ONLY
+    note: "CVN-AD (APPSwDI+/+ mNos2-/-) and its human NOS2 replacement; no Tg-SwDI-alone finding."
+  - reference: PMID:32776088
+    reason: DIFFERENT_MODEL
+    note: "DDR1 inhibitors in a mouse model challenged with α-synuclein; this model is absent from the abstract."
+  - reference: PMID:30679733
+    reason: INTERVENTION_ONLY
+    note: "Bmi1+/- study; the APP transgene (full text: purchased from The Jackson laboratory, 'in C57BL/6 J background') is used only in the cross."
+
+observations:
+  - kind: DISCORDANCE
+    summary: >-
+      Cerebrovascular function. PMID:33577447 (homozygous mice of stock 034843-JAX, followed
+      longitudinally) finds baseline perfusion and cerebrovascular reactivity equal to
+      wild type with two methods and two anesthesia regimes, and states that this
+      "contradict[s] earlier results obtained in the same model". In this part the other side
+      is PMID:25356424, where cilostazol "maintained cerebral hyperemic and vasodilative
+      responses to hypercapnia and acetylcholine" in Tg-SwDI mice (which implies a loss
+      without the drug, though the abstract does not state it, so there is no row), and the
+      title of PMID:32450297 ("Brain Microvascular Dysfunction"). Both in vivo studies name
+      Jackson Laboratory mice, so the stock does not obviously explain it; PMID:33577447
+      points to age and anesthesia as sources of hemodynamic change.
+    phenotypes: [MP:0001613, MP:0031182, MP:0000249]
+    references: [PMID:33577447, PMID:25356424, PMID:32450297]
+  - kind: DISCORDANCE
+    summary: >-
+      Tau phosphorylation. PMID:20876489 says Tg-SwDI mice "lack accumulation of perivascular
+      phospho-tau protein" (in vivo, immunohistochemistry, originating laboratory), whereas
+      PMID:29725295 reports a hyperphosphorylated 50 kDa tau-S396 fragment in slices from
+      9-month-old mice (mice bought from MMRRC, Western blot of slices cultured for 2 weeks).
+      The preparations and readouts differ, so this may be an assay difference rather than a
+      conflict; neither finds tangles.
+    phenotypes: [MP:0021015, MP:0003214]
+    references: [PMID:20876489, PMID:29725295]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Provenance only; no paper reports a background-dependent phenotype. The catalog gives the
+      background of 034843-JAX as mixed C57BL/6 substrains, with C57BL/6J, C57BL/6NCrl and
+      C57BL/6NRj alleles detected and up to 32.4% of the genome segregating. Papers describe the
+      line's background as "pure C57BL/6" (PMID:20050683), "in C57BL/6 J background"
+      (PMID:30679733) or simply C57BL/6 (PMID:34333153, PMID:32012921). The wild-type controls
+      named in the full-text statements are purchased or separately obtained mice of a single
+      substrain: C57BL/6N (PMID:25619662, PMID:26159193, PMID:25914642, PMID:29725295) or
+      C57BL/6J, some given as Jackson stock 000664 (PMID:32239698, PMID:28869476,
+      PMID:33577447, PMID:24587158, PMID:35095472). A difference from such controls could
+      therefore come from B6 substrain variants as well as from the transgene; no paper tests
+      this. PMID:28450267 (retinal cell loss) does not say which wild type it used; that B6N
+      substrains carry a retinal degeneration allele (Crb1 rd8) is the curator's knowledge and
+      is not in the pack.
+    phenotypes: [MP:0001327]
+    references: [PMID:20050683, PMID:30679733, PMID:34333153, PMID:32012921, PMID:25619662, PMID:26159193, PMID:25914642, PMID:29725295, PMID:32239698, PMID:28869476, PMID:33577447, PMID:24587158, PMID:35095472, PMID:28450267]
+  - kind: AGE_EFFECT
+    summary: >-
+      Spatial working memory is already impaired at 3 months, at the onset of microvascular
+      amyloid, and remains so at 6 months (PMID:24037035). Pial collateral rarefaction is
+      minimal and seen only at 18 months in the line read as Tg-SwDI (PMID:30519973; the
+      abstract does not name it). In the retina, cell loss is reported in young adults and
+      astrocytic gliosis in middle-aged and old mice, with acetylcholine receptor expression
+      up early and down late (PMID:28450267).
+    phenotypes: [MP:0014370, MP:0013821, MP:0001327, MP:0009392]
+    references: [PMID:24037035, PMID:30519973, PMID:28450267]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Time of testing. In PMID:34333153 wild-type mice perform better at night in a spatial
+      working memory task and Tg-SwDI mice do not, so the size of the genotype difference
+      depends on when the animals are tested; the same holds for CA1 inhibitory currents and
+      excitability. Reports of working memory deficits (PMID:24037035) do not give the time of
+      testing in the abstract.
+    phenotypes: [MP:0008428, MP:0002945]
+    references: [PMID:34333153, PMID:24037035]
+  - kind: OTHER
+    summary: >-
+      Second-locus modifiers, not rows of this model. Bred onto Nos2-/- (CVN-AD) the line gains
+      perivascular phospho-tau (PMID:20876489), hyperphosphorylated and insoluble tau and
+      neuron loss (PMID:25003233), hippocampal and fornix atrophy (PMID:27521741) and is
+      grouped with models showing neurodegeneration (PMID:24926425). On the effect of Nos2 loss
+      on amyloid the abstracts differ: no effect on the pattern or frequency of capillary CAA
+      (PMID:20876489) against "increased amyloid burden" (PMID:23016931); the measures are not
+      the same. On a human APOE2/2, APOE3/3 or APOE4/4 knock-in background microvascular amyloid
+      is strongly reduced and extensive parenchymal plaques appear, with neuron loss near the
+      plaques, while total Aβ40 and Aβ42 are unchanged (PMID:18480287, PMID:22635103; MGI lists
+      these crosses as involving 129P2/OlaHsd and C57BL/6).
+    phenotypes: [MP:0021015, MP:0004254, MP:0003329]
+    references: [PMID:20876489, PMID:25003233, PMID:27521741, PMID:24926425, PMID:23016931, PMID:18480287, PMID:22635103]
+  - kind: OTHER
+    summary: >-
+      Zygosity is seldom given in the abstracts. The full-text statements name homozygous mice
+      in PMID:33577447 and PMID:28869476 (both stock 034843-JAX), and PMID:34333153 speaks of
+      "homozygous mutations". In PMID:25003233 a strain hemizygous for the transgene (with human
+      NOS2 on mNos2-/-) is said to mimic the pathology of the homozygous CVN-AD strain. No paper
+      of this part compares hemizygous with homozygous Tg-SwDI mice.
+    references: [PMID:33577447, PMID:28869476, PMID:34333153, PMID:25003233]
+  - kind: OTHER
+    summary: >-
+      How the amyloid is described. The originating laboratory places the fibrillar amyloid of
+      Tg-SwDI mice primarily in the cerebral microvasculature, with extensive fibrillar
+      parenchymal plaques appearing only on a human APOE background (PMID:18480287,
+      PMID:22635103, PMID:20876489). Abstracts from other groups using Jackson or MMRRC mice
+      speak of plaques, stained for beta-amyloid and Thioflavin S in slices from 9-month-old
+      mice (PMID:25914642, PMID:29725295), and PMID:30519973 calls the line a "parenchymal
+      vascular" model. This may be wording only (diffuse parenchymal deposits called plaques);
+      the abstracts do not allow more.
+    phenotypes: [MP:0004254, MP:0003329]
+    references: [PMID:18480287, PMID:22635103, PMID:20876489, PMID:25914642, PMID:29725295, PMID:30519973]

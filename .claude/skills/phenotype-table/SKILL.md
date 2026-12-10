@@ -42,6 +42,10 @@ Run everything from the repository root. `uv sync` once if `.venv/` is missing.
    uv run strainmech phenopack <model>
    ```
 
+   `gqc` reads each stock's Genetic Quality Control report, including the
+   ideogram: `data/catalog/gqc_segments.tsv` has one row per chromosome
+   segment (GRCm38, Mb) with the background of each haplotype.
+
    The pack reuses the papers already selected for the model (no new search)
    and writes `data/phenotype_packs/<model>.partN.md`, about 40 papers a part.
    To curate other papers, add them:
@@ -52,7 +56,11 @@ Run everything from the repository root. `uv sync` once if `.venv/` is missing.
 3. **Curate each part** into `kb/phenotypes/<model>/partN.yaml`, following
    "Curating a part" below. Parts are independent: with subagents available,
    give each part to one agent and run them in parallel. Tell each agent to
-   read this file and name its model and part; nothing else is needed.
+   read this file and name its model and part; nothing else is needed. A part
+   of 40 papers takes an agent about ten minutes and roughly 200,000 tokens,
+   so a large model (three parts) is not free: start with the parts you need.
+   Have each agent write its file early and add to it, so that an interrupted
+   run leaves something behind.
 4. **Validate and build.**
 
    ```bash
@@ -132,12 +140,21 @@ as one paper (or the catalog text) states it.
   abstract says about the untreated model ("5XFAD mice show memory deficits,
   which X rescued": the memory deficit is a row, the rescue is not). If the
   abstract reports only the effect of the treatment or of a second mutation,
-  list the paper under `no_phenotype` with `INTERVENTION_ONLY`.
+  list the paper under `no_phenotype` with `INTERVENTION_ONLY`. A baseline
+  that is only implied ("X reduced seizures") is not stated: no row.
+- **Compound strains.** A paper about the model crossed to another mutant, even
+  one with its own name (Tg-SwDI x Nos2-/- "CVN-AD", a humanised APOE cross), is
+  `INTERVENTION_ONLY` unless it also reports the model alone. A paper about only
+  one of the model's alleles (the Psen1 knock-in parent of 3xTg-AD) may be
+  annotated if `genotype` spells that out, which keeps it apart from the model.
 - **Mouse only.** Not human data, not cell lines, not another model named in
   the same abstract. A paper about another allele is `DIFFERENT_MODEL`.
 - **Reviews** go under `no_phenotype` with `REVIEW`. Annotate a review only
   when it states a phenotype of this model that no primary paper in the part
-  states, and say `note: from a review`.
+  states, and say `note: from a review`. The pack's "review" flag comes from
+  PubMed and is sometimes wrong: go by the abstract.
+- A preprint and its published version are two papers of the pack: annotate
+  both and say `note: preprint of PMID:...` on the preprint's rows.
 - A change in the level of one gene or protein is not a phenotype unless MP
   has a term for it (amyloid beta, tau, cytokines and many others do: search).
 - **The catalog text** (part 1 only, section 1 of the pack): one row per
@@ -156,7 +173,12 @@ as one paper (or the catalog text) states it.
   are what makes conflicts findable, so do not skip them.
 - A general statement that the mice are normal ("no overt phenotype", "viable
   and fertile, indistinguishable from wild type") is
-  `MP:0002169 no abnormal phenotype detected` with `status: PRESENT`.
+  `MP:0002169 no abnormal phenotype detected` with `status: PRESENT`. Use it
+  only when normal is the source's overall verdict for that genotype: "viable
+  and fertile" followed by a list of defects is not.
+- A finding that only a "Strain statement in the full text" line reports can
+  be a row: quote that sentence (or part of it) and say `note: from the full
+  text`. The table marks such rows. Prefer the abstract when both say it.
 
 ### `attribution`
 
@@ -182,15 +204,20 @@ as one paper (or the catalog text) states it.
   `impaired learning`, not `impaired spatial learning`, unless the abstract
   names a spatial task.
 - Prefer the terms the catalog and MGI already use for the same finding (they
-  are printed in section 1 and under each paper), so that the comparison lines up.
+  are printed in section 1 and under each paper), so that the comparison lines
+  up. This holds only where the quote supports their term: if the quote says
+  more, or something else, the quote decides.
+- The catalog sometimes prints an older label for a term. Use the label the
+  check gives you.
 - If nothing fits after two or three searches, leave `mp_id` out and write a
   short plain name in `mp_label`. The check reports it as a warning, which is
   fine; it marks a gap in MP coverage.
 
 ### `snippet`
 
-- Copied word for word from the title or abstract as printed in the pack, or
-  from the catalog text. Do not fix spelling, expand abbreviations or change
+- Copied word for word from the title or abstract as printed in the pack, from
+  one of the full-text sentences printed under the paper, or from the catalog
+  text. Do not fix spelling, expand abbreviations or change
   tense. One unbroken span of at least four words, ideally one sentence or
   clause (under about 50 words). Two spans of the same abstract may be joined
   with ` ... `.
@@ -211,8 +238,16 @@ as one paper (or the catalog text) states it.
   background from the model's name, the lab or the stock. The table fills in
   the catalog background of the cited stock by itself and labels it as such.
   Write it as the source does ("backcrossed to C57BL/6J for 10 generations"
-  is fine); the check only looks at the strain names in it.
-- `sex`: only when the abstract says which sex was studied or affected.
+  is fine, and so is the source's own spelling, "C57-BL6/J"); the check only
+  looks at the strain names in it. A full strain designation the paper prints
+  for its mice ("B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax") is a stated background:
+  copy it as written. MGI's background lines are not: they are MGI's reading.
+- A trait the source itself blames on the background and not on the allele
+  (a tail change "due to the mixed background") stays a `MODEL` row with a
+  `note`, plus a `BACKGROUND_EFFECT` observation.
+- `sex`: only when the source says which sex was studied or affected. Sex and
+  zygosity may be taken from a strain statement line that is plainly about
+  this model's mice; then say so in `note` ("sex from the full text").
 - `age`: as stated ("4 months", "P21", "by 6 months").
 - `condition`: the induction or challenge the phenotype needs ("tamoxifen",
   "diphtheria toxin", "Mycobacterium tuberculosis infection", "high-fat diet",
@@ -231,6 +266,8 @@ this, so nothing is skipped silently. Which reason:
 | reports only what crossing the model to another mutant did, or uses the model to rescue or modify another model | `INTERVENTION_ONLY` |
 | is about another allele or another model; this one is absent or only named | `DIFFERENT_MODEL` |
 | uses the model as a tool or reports methods, expression or molecular detail with no phenotype of the mouse | `NO_PHENOTYPE_STATED` |
+| reports human or cell-culture data only | `NO_PHENOTYPE_STATED` |
+| has nothing to do with the model (a false match on the stock number) | `DIFFERENT_MODEL` |
 | is missing | `NO_ABSTRACT` |
 
 ### `observations`
@@ -247,18 +284,24 @@ This is where you record what bears on the research question. Add one when:
   (`DRIFT_OR_COPY_NUMBER`);
 - a paper used the model on a background other than the catalog's, even if it
   reports no difference (`BACKGROUND_EFFECT`, and say that it is only a
-  difference in provenance).
+  difference in provenance);
+- a paper cites a stock number but states a background that is not that
+  stock's (`CATALOG_MISMATCH`). The catalog text of every stock is printed in
+  section 1 of the part 1 pack only; read it there when curating a later part.
 
 Write what differs, between which references, and what the papers say about
 why, in two or three sentences. Give the MP ids and the references. Only
 report what the texts in the pack support; an observation is a lead for a
-person to check, so say when it rests on one sentence.
+person to check, so say when it rests on one sentence. If you add a lead from
+your own knowledge (a strain known to carry a modifier allele), put it last
+and mark it "(curator's note, not from the pack)".
 
 ## What the check enforces
 
 - the file matches the schema, and `model` / `part` match the path;
-- every quote occurs word for word in the cited record (case, punctuation and
-  spacing are ignored; words are not);
+- every quote occurs word for word in the cited record or in one of its
+  full-text sentences printed in the pack (case, punctuation and spacing are
+  ignored; words are not);
 - every `mp_id` exists, is current, and carries its own label;
 - every reference is a paper of the pack or one of the model's stocks;
 - a `background` names only strains that the abstract, the catalog text or the
@@ -284,10 +327,13 @@ age, zygosity or an induction. The ones that are not, and whose sides differ in
 stock or background, are the cases to take to the GQC report
 (`data/catalog/gqc.json`: strain class, donor chromosomes, percentage of the
 genome segregating, estimated segregating SNPs, substrains and constructs
-detected).
+detected; `data/catalog/gqc_segments.tsv`: where each donor or substrain
+segment lies, in Mb on GRCm38, read from the report's ideogram).
 
-Limits to state when you report: quotes come from titles and abstracts only;
+Limits to state when you report: quotes come from titles and abstracts, plus
+the few full-text sentences that name a strain;
 most papers do not say which stock or background they used; IMPC rows describe
-a different allele of the gene on C57BL/6N; the GQC report gives the donor
-chromosome and the genome fractions as text, while the exact donor intervals
-are only in its ideogram image.
+a different allele of the gene on C57BL/6N; the GQC segments describe the
+few mice the repository genotyped, at the resolution of the MiniMUGA array, and
+reports for crosses and stocks have no ideogram at all, so for those stocks no
+part of the genome can be placed.

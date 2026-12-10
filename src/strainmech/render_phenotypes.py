@@ -10,7 +10,7 @@ import json
 from html import escape as h
 
 from . import gqc as gqc_mod
-from . import mp, phenotypes
+from . import ideogram, mp, phenotypes
 from .charts import fmt
 from .registry import Model
 
@@ -101,7 +101,8 @@ def _context_cell(row: dict) -> str:
 def _quote_cell(row: dict) -> str:
     if row["snippet"]:
         note = f'<span class="sub">{h(row["note"])}</span>' if row["note"] else ""
-        return f"<q>{h(row['snippet'])}</q>{note}"
+        origin = ' <span class="chip">full text</span>' if row["source_detail"] == phenotypes.FULL_TEXT_DETAIL else ""
+        return f"<q>{h(row['snippet'])}</q>{origin}{note}"
     detail = row["source_detail"]
     note = f" {h(row['note'])}." if row["note"] else ""
     return f'<span class="dim small">{h(detail[0].upper() + detail[1:])}.{note}</span>'
@@ -157,6 +158,64 @@ def segregating_text(record: dict) -> str:
     return "; ".join(parts)
 
 
+def _primary_names(record: dict, ideo: dict) -> set[str]:
+    """Backgrounds that make up the primary background: the majority genotype and its substrains."""
+    names = set(ideogram.majority(ideo))
+    for row in record.get("composition") or []:
+        if row["part_of"]:
+            names.update(part.strip() for part in row["background"].split(" X "))
+    return names
+
+
+def segments_block(record: dict) -> str:
+    """Where in the genome the stock is not its majority genotype, read from the ideogram."""
+    ideo = record.get("ideogram")
+    if not ideo:
+        if record.get("report_read"):
+            return (
+                '<p class="small dim">The report draws no ideogram for a cross or a stock: no part of the genome can be '
+                "assumed to be one background.</p>"
+            )
+        return ""
+    if ideo["naming"] == "unresolved":
+        return '<p class="small dim">The ideogram colours could not be matched to the composition table; see the PDF.</p>'
+    main = ideogram.majority(ideo)
+    primary = _primary_names(record, ideo)
+    groups: dict[tuple[str, str], list[dict]] = {}
+    for segment in ideogram.other_segments(ideo):
+        groups.setdefault((segment["a"], segment["b"]), []).append(segment)
+    marker = "; ".join(f"chr {m['chr']} at {m['mb']:.1f} Mb" for m in ideo["markers"])
+    lead = f"Most of the genome is {h(ideogram.genotype_label(*main))}."
+    if marker:
+        lead += f" The allele of interest is marked on {h(marker)}."
+    if not groups:
+        return f'<p class="small">{lead} The ideogram shows no segment of any other genotype.</p>'
+
+    def is_donor(pair):
+        return any(name not in primary and "(not resolved)" not in name for name in pair)
+
+    def total(pair):
+        return sum(s["end_mb"] - s["start_mb"] for s in groups[pair])
+
+    body = ""
+    for pair in sorted(groups, key=lambda p: (not is_donor(p), -total(p))):
+        where = ", ".join(f"chr {s['chr']}: {s['start_mb']:.1f}–{s['end_mb']:.1f}" for s in groups[pair])
+        kind = "donor" if is_donor(pair) else "substrain"
+        body += (
+            f'<tr><td>{h(ideogram.genotype_label(*pair))} <span class="chip">{kind}</span></td>'
+            f'<td>{h(where)}</td><td class="num">{total(pair):.1f}</td></tr>'
+        )
+    count = sum(len(v) for v in groups.values())
+    return (
+        f'<p class="small">{lead}</p>'
+        f'<details class="datatable"><summary>Where the other {count} segment{"s" if count != 1 else ""} lie</summary>'
+        '<div class="scroll"><table><thead><tr><th>Genotype</th><th>Position, Mb (GRCm38)</th><th class="num">Total Mb</th></tr></thead>'
+        f"<tbody>{body}</tbody></table></div>"
+        '<p class="small dim">Read from the vector drawing of the ideogram in the GQC report. Boundaries are as drawn there, '
+        "at the resolution of the genotyping array, for the mice the repository genotyped.</p></details>"
+    )
+
+
 def gqc_block(model: Model, pctx: PhenoContext, catalog: dict[int, dict]) -> str:
     cards = []
     for strain in model.strains:
@@ -196,6 +255,7 @@ def gqc_block(model: Model, pctx: PhenoContext, catalog: dict[int, dict]) -> str
                 '<th>Background</th><th>Zygosity</th><th class="num">Genome</th><th class="num">Est. segregating SNPs</th></tr></thead>'
                 f"<tbody>{body}</tbody></table></div></details>"
             )
+        comp += segments_block(record)
         cards.append(
             f'<div class="card"><h3>{h(strain.label)} <span class="mono dim">{h(strain.stock_id)}</span></h3>'
             f'<table class="facts"><tbody>{rows}</tbody></table>{comp}'

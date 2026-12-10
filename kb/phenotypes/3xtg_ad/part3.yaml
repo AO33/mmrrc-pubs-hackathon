@@ -1,0 +1,1219 @@
+model: 3xtg_ad
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles and abstracts only. Three kinds of row carry a `note` that says so:
+    (1) a phenotype stated as a description of the model in the abstract's introduction rather
+    than as a result of that paper; (2) a baseline deficit or lesion named inside a
+    treatment-effect sentence; (3) a difference between the sexes of the model where the
+    abstract gives no comparison with wild type. `sex` is given only when the abstract states
+    it; where only the full-text sentence printed in the pack gives the sex, it is in `note`.
+    `background` "B6;129 (as in the strain designation)" repeats the strain name the paper gives.
+annotations:
+  # ------------------------------------------------------------------ [81] PMID:26108977
+  - mp_id: MP:0005293
+    mp_label: impaired glucose tolerance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "14 months"
+    reference: PMID:26108977
+    snippet: "female 3xTg-AD mice displayed a significant deterioration in glucose tolerance (AUC, +118% vs. non-Tg mice at 14 mo)"
+    note: "worsened with age (6, 8 and 14 months studied) and was more pronounced in females than in males"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 to 14 months"
+    reference: PMID:26108977
+    snippet: "We found a more pronounced cortical Aβ accumulation (2- and 3.5-fold increase in Aβ42 in the soluble and insoluble protein fractions, respectively) in female 3xTg-AD mice than in the males."
+    note: "cortex; females had 2- to 3.5-fold more Aβ42 than males"
+  - mp_id: MP:0000604
+    mp_label: amyloidosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:26108977
+    snippet: "Pancreatic amyloidopathy was revealed and could underlie the observed deficit in glycemic response in 3xTg-AD mice."
+    note: "in the pancreas; MP has no term for pancreatic amyloid"
+
+  # ------------------------------------------------------------------ [82] PMID:23875003
+  - mp_id: MP:0001900
+    mp_label: impaired synaptic plasticity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "6 and 12 months; more pronounced at 12 months"
+    reference: PMID:23875003
+    snippet: "reversing the impaired synaptic plasticity in the old mice, wherein the impairment of insulin signaling and synaptic plasticity was more pronounced than those in young mice"
+    note: "baseline stated inside a treatment sentence (lipoic acid); input/output and LTP by electrophysiology"
+
+  # ------------------------------------------------------------------ [83] PMID:30503215
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous 3xTg (zygosity from the full text)"
+    background: "B6129S hybrid (C57BL/6J x 129S1/SvImJ), given in the full text as the background shared with the non-transgenic controls"
+    age: "25 weeks"
+    reference: PMID:30503215
+    snippet: "HFD-induced obesity aggravated memory in all mice, lowering certain memory measures of B6129s control mice to the level of 3xTg mice maintained on a CD"
+    note: "lower memory measures of 3xTg on control diet are implied by the comparison; novel object recognition and Morris water maze"
+
+  # ------------------------------------------------------------------ [84] PMID:23932880
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    reference: PMID:23932880
+    snippet: "3xTgAD mice develop progressive widespread accumulation of amyloid β-peptide, and selective hyperphosphorylated tau pathology in hippocampal CA1 neurons, which are associated with cognitive deficits, but independent of overt neuronal degeneration."
+    note: "description of the model in the abstract, not a result of this paper"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    reference: PMID:23932880
+    snippet: "3xTgAD mice develop progressive widespread accumulation of amyloid β-peptide, and selective hyperphosphorylated tau pathology in hippocampal CA1 neurons, which are associated with cognitive deficits, but independent of overt neuronal degeneration."
+    note: "description of the model in the abstract, not a result of this paper; hippocampal CA1 neurons"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    reference: PMID:23932880
+    snippet: "3xTgAD mice develop progressive widespread accumulation of amyloid β-peptide, and selective hyperphosphorylated tau pathology in hippocampal CA1 neurons, which are associated with cognitive deficits, but independent of overt neuronal degeneration."
+    note: "description of the model in the abstract, not a result of this paper"
+  - mp_id: MP:0003224
+    mp_label: neuron degeneration
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    reference: PMID:23932880
+    snippet: "3xTgAD mice develop progressive widespread accumulation of amyloid β-peptide, and selective hyperphosphorylated tau pathology in hippocampal CA1 neurons, which are associated with cognitive deficits, but independent of overt neuronal degeneration."
+    note: "description of the model in the abstract, not a result of this paper: no overt neuronal degeneration"
+  - mp_id: MP:0004811
+    mp_label: abnormal neuron physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    background: "backcrossed to C57BL/6 for 8 generations"
+    age: "age-related; greater in old mice (1 to 26 months studied)"
+    reference: PMID:23932880
+    snippet: "An age-related elevation of L-type Ca(2+) channel current density occurred in CA1 neurons in 3xTgAD mice, but not in wild type mice, with the magnitude being significantly greater in older 3xTgAD mice."
+    note: "increased L-type Ca2+ current density in hippocampal CA1 neurons, not in CA3 or dentate granule neurons; MP has no term for it"
+  - mp_id: MP:0003234
+    mp_label: enhanced NMDA-mediated synaptic currents
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    background: "backcrossed to C57BL/6 for 8 generations"
+    age: "old"
+    reference: PMID:23932880
+    snippet: "The NMDA current was also significantly elevated in CA1 neurons of old 3xTgAD mice compared with in old wild type mice."
+    note: "whole-cell NMDA current in hippocampal CA1 neurons"
+  - mp_id: MP:0002885
+    mp_label: abnormal AMPA-mediated synaptic currents
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    background: "backcrossed to C57BL/6 for 8 generations"
+    age: "any age (young, middle-age and old)"
+    reference: PMID:23932880
+    snippet: "There were no differences in the amplitude of K(+) or AMPA currents in CA1 neurons of 3xTgAD mice compared with wild type mice at any age."
+
+  # ------------------------------------------------------------------ [86] PMID:34201608
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "Cognitive impairment and HPA-axis hyperactivation were salient traits in both 3xTg-AD survivor groups."
+    note: "long-lived survivors"
+  - mp_id: MP:0003367
+    mp_label: increased circulating glucocorticoid level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "Cognitive impairment and HPA-axis hyperactivation were salient traits in both 3xTg-AD survivor groups."
+    note: "the abstract says 'HPA-axis hyperactivation' without naming the hormone; the catalog uses increased circulating corticosterone level (MP:0001745) for this model"
+  - mp_id: MP:0031392
+    mp_label: hypoactivity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "genetic load elicited different anxiety-like profiles, with hypoactive homozygous, while heterozygous resembled controls in some traits and risk assessment"
+    note: "homozygotes only; heterozygotes 'resembled controls in some traits'"
+  - mp_id: MP:0001263
+    mp_label: weight loss
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "Bodyweight loss and splenic, renal, and hepatic histopathological injury scores provided evidence of the systemic features of AD"
+    note: "the sentence does not separate the two genotype groups"
+  - mp_id: MP:0000689
+    mp_label: abnormal spleen morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "Bodyweight loss and splenic, renal, and hepatic histopathological injury scores provided evidence of the systemic features of AD"
+    note: "histopathological injury score; the sentence does not separate the two genotype groups"
+  - mp_id: MP:0002135
+    mp_label: abnormal kidney morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "Bodyweight loss and splenic, renal, and hepatic histopathological injury scores provided evidence of the systemic features of AD"
+    note: "histopathological injury score; the sentence does not separate the two genotype groups"
+  - mp_id: MP:0000598
+    mp_label: abnormal liver morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    background: "C57BL/6 (colony established after embryonic transfer to C57BL/6 strain background)"
+    sex: male
+    age: "19 months"
+    reference: PMID:34201608
+    snippet: "Bodyweight loss and splenic, renal, and hepatic histopathological injury scores provided evidence of the systemic features of AD"
+    note: "histopathological injury score; the sentence does not separate the two genotype groups"
+
+  # ------------------------------------------------------------------ [89] PMID:25261598
+  - mp_id: MP:0015017
+    mp_label: decreased cholinergic neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    sex: female
+    age: "11 months"
+    reference: PMID:25261598
+    snippet: "We observed significant decreases in the number of ChAT-immunoreactive cells in the Meynert nucleus and of fibers in the frontal motor cortex and hippocampal CA1 area in transgenic mice compared with control mice."
+    note: "ChAT-immunoreactive cells in the Meynert nucleus; fewer ChAT fibres in frontal motor cortex and CA1"
+
+  # ------------------------------------------------------------------ [91] PMID:21871538 (review with a statement on this model)
+  - mp_id: MP:0012138
+    mp_label: decreased forebrain size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3XTg-AD"
+    background: "C57Bl/6J and 129S4hybrid background"
+    reference: PMID:21871538
+    snippet: "Classical AD genetic changes incorporated into the 3XTg-AD (APP, Tau, PS1) mouse result in reduced forebrain size, life-long reduced mitochondrial respiration in 3XTg-AD males, and initially elevated respiration and complex I and IV activities in 3XTg-AD females which markedly declines with age."
+    note: "from a review"
+  - mp_id: MP:0006036
+    mp_label: abnormal mitochondrial physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3XTg-AD"
+    background: "C57Bl/6J and 129S4hybrid background"
+    sex: male
+    age: "life-long"
+    reference: PMID:21871538
+    snippet: "Classical AD genetic changes incorporated into the 3XTg-AD (APP, Tau, PS1) mouse result in reduced forebrain size, life-long reduced mitochondrial respiration in 3XTg-AD males, and initially elevated respiration and complex I and IV activities in 3XTg-AD females which markedly declines with age."
+    note: "from a review; reduced mitochondrial respiration in males"
+  - mp_id: MP:0006036
+    mp_label: abnormal mitochondrial physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3XTg-AD"
+    background: "C57Bl/6J and 129S4hybrid background"
+    sex: female
+    reference: PMID:21871538
+    snippet: "Classical AD genetic changes incorporated into the 3XTg-AD (APP, Tau, PS1) mouse result in reduced forebrain size, life-long reduced mitochondrial respiration in 3XTg-AD males, and initially elevated respiration and complex I and IV activities in 3XTg-AD females which markedly declines with age."
+    note: "from a review; in females respiration and complex I and IV activities are initially elevated and decline markedly with age"
+
+  # ------------------------------------------------------------------ [94] PMID:33452442
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6"
+    reference: PMID:33452442
+    snippet: "pharmacologic inhibition of ALK activity with inhibitors reversed the memory impairment and tau accumulation in both 3xTg-AD and tauC3 (caspase-cleaved tau) transgenic mice"
+    note: "baseline stated inside a treatment sentence (ALK inhibitors)"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6"
+    reference: PMID:33452442
+    snippet: "pharmacologic inhibition of ALK activity with inhibitors reversed the memory impairment and tau accumulation in both 3xTg-AD and tauC3 (caspase-cleaved tau) transgenic mice"
+    note: "'tau accumulation'; baseline stated inside a treatment sentence (ALK inhibitors)"
+
+  # ------------------------------------------------------------------ [95] PMID:25008180
+  - mp_id: MP:0005293
+    mp_label: impaired glucose tolerance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:25008180
+    snippet: "We first observed that cerebral expression of human AD transgenes led to peripheral glucose intolerance, associated with pancreatic human Aβ accumulation."
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:25008180
+    snippet: "We first observed that cerebral expression of human AD transgenes led to peripheral glucose intolerance, associated with pancreatic human Aβ accumulation."
+    note: "human Aβ accumulation in the pancreas"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:25008180
+    snippet: "High-fat diet enhanced glucose intolerance, brain soluble Aβ, and memory impairment in 3xTg-AD mice."
+    note: "baseline memory impairment is presupposed by 'enhanced'; the sentence reports the effect of a high-fat diet"
+
+  # ------------------------------------------------------------------ [96] PMID:29559675
+  - mp_id: MP:0014815
+    mp_label: decreased brain gluscose metabolism
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xtg"
+    background: "B6;129 (as in the strain designation)"
+    reference: PMID:29559675
+    snippet: "3xtg mice showed brain hypometabolism typical of pre-demented stage, and lacked the physiological bacterial diversity between caecum and colon seen in controls."
+    note: "the abstract says 'brain hypometabolism' and 'cerebral hypometabolism' without naming the tracer; male mice per the full text"
+  - mp_id: MP:0010377
+    mp_label: abnormal gut flora balance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xtg"
+    background: "B6;129 (as in the strain designation)"
+    reference: PMID:29559675
+    snippet: "3xtg mice showed brain hypometabolism typical of pre-demented stage, and lacked the physiological bacterial diversity between caecum and colon seen in controls."
+    note: "male mice per the full text; controls were B6129SF2/J"
+
+  # ------------------------------------------------------------------ [97] PMID:28865961
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "24 weeks (diet from 8 weeks of age)"
+    condition: "high-fat diet (60% fat) for 16 weeks"
+    reference: PMID:28865961
+    snippet: "Behavioral tests showed a significant memory impairment in 3xTg-AD mice fed with HFD."
+    note: "Morris water maze and Y-maze; the abstract does not give the result for 3xTg-AD mice on normal diet"
+
+  # ------------------------------------------------------------------ [98] PMID:36140732
+  - mp_id: MP:0010377
+    mp_label: abnormal gut flora balance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "B6;129 (as in the strain designation)"
+    reference: PMID:36140732
+    snippet: "we found a significant reduction of the Coprococcus and an increased abundance of Escherichia_Shigella and Barnesiella genera in the AD mice compatible with a pro-inflammatory status and the development of AD-related pathogenetic features"
+    note: "the fungal Dipodascaceae family was also increased; wild-type controls were B6129SF2"
+
+  # ------------------------------------------------------------------ [100] PMID:24374506
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    age: "12 months"
+    reference: PMID:24374506
+    snippet: "3×Tg-AD mice housed in standard control (STD) environment showed significant increase in microglial N v (11.7 %) in CA1 stratum lacunosum moleculare (S.Mol) of the hippocampus at 12 months compared to non-transgenic (non-Tg) animals."
+    note: "increased numerical density of microglia in hippocampal CA1 stratum lacunosum moleculare, standard housing"
+
+  # ------------------------------------------------------------------ [102] PMID:33681678
+  - mp_id: MP:0005370
+    mp_label: liver/biliary system phenotype
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "15 months"
+    reference: PMID:33681678
+    snippet: "We show that the AD triple transgenic mouse model (3xTg-AD) fed a chow diet presents a hepatic phenotype similar to nontransgenic controls (NTg) at 15 months of age."
+    note: "chow diet; the top-level term is used because the abstract says only 'hepatic phenotype'"
+  - mp_id: MP:0031268
+    mp_label: decreased susceptibility to diet-induced hepatic steatosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "15 months"
+    condition: "high-fat diet from 6 to 15 months of age"
+    reference: PMID:33681678
+    snippet: "A high-fat diet (HFD), started at the age of 6 months and continued for 9 months, until sacrifice, induced hepatic steatosis in NTg, but not in 3xTg-AD mice"
+
+  # ------------------------------------------------------------------ [103] PMID:37730113
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg"
+    reference: PMID:37730113
+    snippet: "accompanied by an improvement in learning and memory, decreased in Aβ plaques and neurofibrillary tangles"
+    note: "presence in untreated mice is presupposed by a treatment-effect sentence (semaglutide); hippocampus"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg"
+    reference: PMID:37730113
+    snippet: "accompanied by an improvement in learning and memory, decreased in Aβ plaques and neurofibrillary tangles"
+    note: "presence in untreated mice is presupposed by a treatment-effect sentence (semaglutide); hippocampus"
+
+  # ------------------------------------------------------------------ [104] PMID:37506403
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "about 11.5 months (4 months old at the start of a 7.5-month treatment)"
+    reference: PMID:37506403
+    snippet: "The results indicated that chronic treatment of BBR mitigated cognitive disorders in 3 × Tg-AD model mice."
+    note: "baseline stated inside a treatment sentence (berberine)"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "about 11.5 months (4 months old at the start of a 7.5-month treatment)"
+    reference: PMID:37506403
+    snippet: "Reductions in Aβ plaque, hyperphosphorylated tau protein, neuronal loss, and ferroptosis in the brains of 3 × Tg-AD mice suggested that BBR could alleviate brain injury."
+    note: "presence in untreated mice is presupposed by a treatment-effect sentence (berberine)"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "about 11.5 months (4 months old at the start of a 7.5-month treatment)"
+    reference: PMID:37506403
+    snippet: "Reductions in Aβ plaque, hyperphosphorylated tau protein, neuronal loss, and ferroptosis in the brains of 3 × Tg-AD mice suggested that BBR could alleviate brain injury."
+    note: "presence in untreated mice is presupposed by a treatment-effect sentence (berberine)"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "about 11.5 months (4 months old at the start of a 7.5-month treatment)"
+    reference: PMID:37506403
+    snippet: "Reductions in Aβ plaque, hyperphosphorylated tau protein, neuronal loss, and ferroptosis in the brains of 3 × Tg-AD mice suggested that BBR could alleviate brain injury."
+    note: "'neuronal loss' in untreated mice is presupposed by a treatment-effect sentence (berberine); the comparison group is not named in the abstract"
+
+  # ------------------------------------------------------------------ [105] PMID:35053360
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    age: "6 months"
+    reference: PMID:35053360
+    snippet: "non-exercise six-month-old 3×Tg-AD mice exhibited impaired spatial working memory"
+  - mp_id: MP:0015055
+    mp_label: decreased synapse density
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    age: "6 months"
+    reference: PMID:35053360
+    snippet: "Strengthening structural synaptic plasticity may represent a potential mechanism by which treadmill exercise prevents decline in spatial learning and memory and synapse loss in 3×Tg-AD mice."
+    note: "'synapse loss' stated inside a treatment sentence; exercise restored synapse numbers in hippocampus and prefrontal cortex to the level of non-Tg controls"
+
+  # ------------------------------------------------------------------ [106] PMID:36217178
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    reference: PMID:36217178
+    snippet: "alleviation of cognitive deficits in APP/PS1 and 3xTg-AD mouse models"
+    note: "baseline stated inside a treatment sentence (photobiomodulation); wild-type controls were C57BL/6J per the full text"
+
+  # ------------------------------------------------------------------ [107] PMID:36978970
+  - mp_id: MP:0005331
+    mp_label: insulin resistance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    reference: PMID:36978970
+    snippet: "The results show increased NLRP3 inflammasome activation, elevated insulin resistance, and decreased glucose metabolism in 3×Tg-AD mice."
+    note: "glucose and insulin tolerance tests"
+  - mp_id: MP:0014815
+    mp_label: decreased brain gluscose metabolism
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    reference: PMID:36978970
+    snippet: "The results show increased NLRP3 inflammasome activation, elevated insulin resistance, and decreased glucose metabolism in 3×Tg-AD mice."
+    note: "cerebral glucose metabolism by 18F-FDG PET"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    reference: PMID:36978970
+    snippet: "Moreover, CY-09 helps to improve AD pathology and relieve cognitive impairment in these mice."
+    note: "baseline stated inside a treatment sentence (CY-09); Morris water maze"
+
+  # ------------------------------------------------------------------ [108] PMID:37086707
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    reference: PMID:37086707
+    snippet: "Myr could remarkably improve memory loss, spatial learning ability, Aβ plaque deposition, neuronal and synaptic damage in 3 × Tg-AD mice"
+    note: "'memory loss' stated inside a treatment sentence (myricetin)"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    reference: PMID:37086707
+    snippet: "Myr could remarkably improve memory loss, spatial learning ability, Aβ plaque deposition, neuronal and synaptic damage in 3 × Tg-AD mice"
+    note: "'Aβ plaque deposition' stated inside a treatment sentence (myricetin)"
+
+  # ------------------------------------------------------------------ [109] PMID:36774844
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "14 months (12 months old at the start of an 8-week treatment)"
+    reference: PMID:36774844
+    snippet: "SCP-oil treatment attenuated cognitive dysfunction of 3 × Tg-AD mice."
+    note: "baseline stated inside a treatment sentence; controls were wild-type B6 mice"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "14 months (12 months old at the start of an 8-week treatment)"
+    reference: PMID:36774844
+    snippet: "SCP-oil also ameliorated characteristics pathological of AD, such as pathological changes damage, deposition of Aβ, phosphorylation of Tau, and neuronal loss"
+    note: "presence in untreated mice is presupposed by a treatment-effect sentence"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "14 months (12 months old at the start of an 8-week treatment)"
+    reference: PMID:36774844
+    snippet: "SCP-oil also ameliorated characteristics pathological of AD, such as pathological changes damage, deposition of Aβ, phosphorylation of Tau, and neuronal loss"
+    note: "presence in untreated mice is presupposed by a treatment-effect sentence"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3 × Tg-AD"
+    age: "14 months (12 months old at the start of an 8-week treatment)"
+    reference: PMID:36774844
+    snippet: "SCP-oil also ameliorated characteristics pathological of AD, such as pathological changes damage, deposition of Aβ, phosphorylation of Tau, and neuronal loss"
+    note: "'neuronal loss' in untreated mice is presupposed by a treatment-effect sentence; controls were wild-type B6 mice"
+
+  # ------------------------------------------------------------------ [110] PMID:35645744
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:35645744
+    snippet: "Male and female 3xTg-AD mice (APPSwe, tauP301, Psen1tm1Mpm) which feature progressive amyloid (Aβ) and tau pathology"
+    note: "description of the model in the abstract (of male and female mice together), not a result of this paper; the results are effects of ethanol"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:35645744
+    snippet: "Male and female 3xTg-AD mice (APPSwe, tauP301, Psen1tm1Mpm) which feature progressive amyloid (Aβ) and tau pathology"
+    note: "description of the model in the abstract (of male and female mice together), not a result of this paper; the results are effects of ethanol"
+
+  # ------------------------------------------------------------------ [111] PMID:35031916
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "B6;129 (as in the strain designation)"
+    age: "8 and 12 months"
+    reference: PMID:35031916
+    snippet: "fingolimod reverses deficits in spatial working memory at 8 and 12 months of age as measured by novel object location and Morris water maze tests"
+    note: "baseline stated inside a treatment sentence; male mice and B6129SF2 controls per the full text"
+
+  # ------------------------------------------------------------------ [114] PMID:15294141
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:15294141
+    snippet: "Amyloid-beta (Abeta) plaques and neurofibrillary tangles are the hallmark neuropathological lesions of Alzheimer's disease (AD). Using a triple transgenic model (3xTg-AD) that develops both lesions in AD-relevant brain regions"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:15294141
+    snippet: "Amyloid-beta (Abeta) plaques and neurofibrillary tangles are the hallmark neuropathological lesions of Alzheimer's disease (AD). Using a triple transgenic model (3xTg-AD) that develops both lesions in AD-relevant brain regions"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:15294141
+    snippet: "Abeta immunotherapy reduces not only extracellular Abeta plaques but also intracellular Abeta accumulation and most notably leads to the clearance of early tau pathology"
+    note: "intracellular Abeta accumulation, named inside a treatment sentence; MP has no term for intraneuronal amyloid beta"
+
+  # ------------------------------------------------------------------ [118] PMID:23486975
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "later in its life cycle"
+    reference: PMID:23486975
+    snippet: "The triple transgenic mouse model of AD, which develops plaques and tangles later in its life cycle, was bred with IL-1β(XAT) mice"
+    note: "description of the model in the abstract; the results are effects of IL-1β overexpression in F1 progeny"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "later in its life cycle"
+    reference: PMID:23486975
+    snippet: "The triple transgenic mouse model of AD, which develops plaques and tangles later in its life cycle, was bred with IL-1β(XAT) mice"
+    note: "description of the model in the abstract; the results are effects of IL-1β overexpression in F1 progeny"
+
+  # ------------------------------------------------------------------ [119] PMID:22095718
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:22095718
+    snippet: "chronic dosing of 3xTg-AD mice with an IL-1R blocking Ab significantly alters brain inflammatory responses, alleviates cognitive deficits, markedly attenuates tau pathology, and partly reduces certain fibrillar and oligomeric forms of amyloid-β"
+    note: "baseline stated inside a treatment sentence (IL-1R blocking antibody)"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:22095718
+    snippet: "chronic dosing of 3xTg-AD mice with an IL-1R blocking Ab significantly alters brain inflammatory responses, alleviates cognitive deficits, markedly attenuates tau pathology, and partly reduces certain fibrillar and oligomeric forms of amyloid-β"
+    note: "'tau pathology'; baseline stated inside a treatment sentence (IL-1R blocking antibody)"
+
+  # ------------------------------------------------------------------ [121] PMID:32768866
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTG (homozygous 3xTG/3xTG per the full text)"
+    background: "B6129SF2/J mixed background (C57BL/6J;129)"
+    age: "3-9 months"
+    reference: PMID:32768866
+    snippet: "Nontransgenic and 3xTG transgenic mice, which express mutant transgenes encoding human amyloid precursor protein (hAPP) along with Alzheimer's disease-associated versions of hTau and a presenilin mutation, acquired the Barnes Maze escape task equivalently at 3-9 months of age."
+    note: "Barnes maze acquisition"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTG (homozygous 3xTG/3xTG per the full text)"
+    background: "B6129SF2/J mixed background (C57BL/6J;129)"
+    age: "6 and 9 months"
+    reference: PMID:32768866
+    snippet: "Although nontransgenics retested at 6 and 9 months acquired the escape task more quickly than naïve mice, 3xTG mice did not."
+    note: "no benefit of earlier Barnes maze training on retesting ('retention of spatial memory training' in the title)"
+
+  # ------------------------------------------------------------------ [122] PMID:29341269
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:29341269
+    snippet: "Although the triple-transgenic mouse model of AD (3xTg-AD) expresses Aβ plaques and tau-laden neurofibrillary tangles, as well as synaptic and behavioral deficits, it does not display frank neuronal loss."
+    note: "description of the model in the abstract, not a result of this paper"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:29341269
+    snippet: "Although the triple-transgenic mouse model of AD (3xTg-AD) expresses Aβ plaques and tau-laden neurofibrillary tangles, as well as synaptic and behavioral deficits, it does not display frank neuronal loss."
+    note: "description of the model in the abstract, not a result of this paper"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:29341269
+    snippet: "Although the triple-transgenic mouse model of AD (3xTg-AD) expresses Aβ plaques and tau-laden neurofibrillary tangles, as well as synaptic and behavioral deficits, it does not display frank neuronal loss."
+    note: "description of the model in the abstract, not a result of this paper: no frank neuronal loss"
+  - mp_id: MP:0003224
+    mp_label: neuron degeneration
+    status: ABSENT
+    attribution: MODEL
+    genotype: "heterozygous 3xTg-AD"
+    background: "3xTg-AD bred with SAMP8 or SAMR1 (P8/3xTg-AD and R1/3xTg-AD)"
+    age: "19 months"
+    reference: PMID:29341269
+    snippet: "To probe neuronal degeneration, concentrations of neuronal nuclei (NeuN) were measured, but no differences were detected between groups."
+    note: "NeuN concentration did not differ between 3xTg-AD and non-transgenic mice on either cross"
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous 3xTg-AD"
+    background: "3xTg-AD bred with SAMP8 (P8/3xTg-AD)"
+    age: "19 months"
+    reference: PMID:29341269
+    snippet: "Despite no differences among groups in total latency to escape the Barnes maze, a greater number of errors were noticed before entering the target hole in 19-month-old P8/3xTg-AD mice at day 5, compared to other groups."
+    note: "more Barnes maze errors only with the SAMP8 genotype; escape latency did not differ"
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "heterozygous 3xTg-AD"
+    background: "3xTg-AD bred with SAMR1 (R1/3xTg-AD)"
+    age: "19 months"
+    reference: PMID:29341269
+    snippet: "Despite no differences among groups in total latency to escape the Barnes maze, a greater number of errors were noticed before entering the target hole in 19-month-old P8/3xTg-AD mice at day 5, compared to other groups."
+    note: "read from 'no differences among groups' in latency and errors raised only in P8/3xTg-AD: the transgenes on the SAMR1 cross did not differ from non-transgenic"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous 3xTg-AD"
+    background: "3xTg-AD bred with SAMP8 (P8/3xTg-AD)"
+    sex: female
+    age: "19 months"
+    reference: PMID:29341269
+    snippet: "Postmortem analyses revealed increased cortical levels of phospho-tau (Thr231) in female P8/3xTg-AD mice (+277% vs. R1/3xTg-AD mice), without other tau-related changes."
+    note: "increase is relative to the same transgenes on the SAMR1 cross; females only"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous 3xTg-AD"
+    background: "3xTg-AD bred with SAMP8 (P8/3xTg-AD)"
+    sex: female
+    age: "19 months"
+    reference: PMID:29341269
+    snippet: "Female P8/3xTg-AD mice exhibited higher cortical soluble Aβ40 and Aβ42 concentrations (Aβ40, +85%; Aβ42, +35% vs. R1/3xTg-AD), whereas insoluble forms remained unchanged."
+    note: "increase is relative to the same transgenes on the SAMR1 cross; females only; insoluble forms unchanged"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous 3xTg-AD"
+    background: "3xTg-AD bred with SAMP8 (P8/3xTg-AD)"
+    sex: female
+    age: "19 months"
+    reference: PMID:29341269
+    snippet: "Higher Aβ42 load coincided with increased astroglial activation in female P8/3xTg-AD mice, as measured with glial fibrillary acidic protein (GFAP) (+57% vs. R1/3xTg-AD mice)."
+    note: "GFAP level; increase is relative to the same transgenes on the SAMR1 cross; females only"
+
+  # ------------------------------------------------------------------ [123] PMID:38187539
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: male
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "shorter survival of males than of females of the model; the abstract gives no comparison with wild type"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: female
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "the abstract says 'progressive Alzheimer's neuropathology' and does not itemize the hallmarks"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: male
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "'next to no Alzheimer's neuropathological hallmarks' in males; the abstract does not itemize the hallmarks"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: female
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "the abstract says 'progressive Alzheimer's neuropathology' and does not itemize the hallmarks"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: male
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "'next to no Alzheimer's neuropathological hallmarks' in males; the abstract does not itemize the hallmarks"
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: male
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "progressive with age"
+  - mp_id: MP:0000691
+    mp_label: enlarged spleen
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: male
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+  - mp_id: MP:0014493
+    mp_label: increased circulating cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous per the full text)"
+    background: "B6;129 (as in the strain designation); B6129 controls"
+    sex: male
+    reference: PMID:38187539
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology, while 3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and next to no Alzheimer's neuropathological hallmarks."
+    note: "'circulating inflammatory proteins'; plasma cytokines, chemokines and growth factors were measured"
+
+  # ------------------------------------------------------------------ [124] PMID:37559092
+  - mp_id: MP:0001262
+    mp_label: decreased body weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "apparent by 6-9 months"
+    reference: PMID:37559092
+    snippet: "AD males displayed less weight gain and adiposity, as well as reduced blood glucose levels following a glucose challenge, compared to females."
+    note: "less weight gain than 3xTg-AD females; the abstract gives no comparison with wild type"
+  - mp_id: MP:0010025
+    mp_label: decreased total body fat amount
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "apparent by 6-9 months"
+    reference: PMID:37559092
+    snippet: "AD males displayed less weight gain and adiposity, as well as reduced blood glucose levels following a glucose challenge, compared to females."
+    note: "less adiposity than 3xTg-AD females; the abstract gives no comparison with wild type"
+  - mp_id: MP:0005292
+    mp_label: improved glucose tolerance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "apparent by 6-9 months"
+    reference: PMID:37559092
+    snippet: "AD males displayed less weight gain and adiposity, as well as reduced blood glucose levels following a glucose challenge, compared to females."
+    note: "lower glucose after a glucose challenge than 3xTg-AD females; the abstract gives no comparison with wild type"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "6-9 months"
+    reference: PMID:37559092
+    snippet: "coinciding with increased expression of inflammatory markers (Iba1, GFAP, TNF-α, and IL-1β) in the hypothalamus of AD males"
+    note: "hypothalamus; marker expression (Iba1, GFAP, TNF-α, IL-1β); the abstract gives no comparison with wild type"
+
+  # ------------------------------------------------------------------ [125] PMID:29710702
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "1 year"
+    reference: PMID:29710702
+    snippet: "1-year-old 3xTg-AD males no longer show plaques and tangles"
+    note: "the abstract cites this as the authors' earlier observation"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "1 year"
+    reference: PMID:29710702
+    snippet: "1-year-old 3xTg-AD males no longer show plaques and tangles"
+    note: "the abstract cites this as the authors' earlier observation"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "1 year"
+    reference: PMID:29710702
+    snippet: "females, which exhibit more severe plaque/tangle pathology at 1 year of age"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "1 year"
+    reference: PMID:29710702
+    snippet: "females, which exhibit more severe plaque/tangle pathology at 1 year of age"
+  - mp_id: MP:0002175
+    mp_label: decreased brain weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "3xTg-AD mice had lower brain mass and showed increased levels of soluble Aβ and downregulation of BDNF expression in the cortex"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "3xTg-AD mice had lower brain mass and showed increased levels of soluble Aβ and downregulation of BDNF expression in the cortex"
+    note: "soluble Aβ in the cortex"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "no significant group differences were seen in tau/phospho-tau levels"
+    note: "soluble tau and phospho-tau levels"
+  - mp_id: MP:0000691
+    mp_label: enlarged spleen
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "Splenomegaly, depleted CD+ T-splenocytes, increased autoantibody levels and low hematocrit were more pronounced in 3xTg-AD males than in females."
+    note: "more pronounced in males"
+  - mp_id: MP:0005018
+    mp_label: decreased T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "Splenomegaly, depleted CD+ T-splenocytes, increased autoantibody levels and low hematocrit were more pronounced in 3xTg-AD males than in females."
+    note: "T-splenocytes; more pronounced in males"
+  - mp_id: MP:0003725
+    mp_label: increased autoantibody level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "Splenomegaly, depleted CD+ T-splenocytes, increased autoantibody levels and low hematocrit were more pronounced in 3xTg-AD males than in females."
+    note: "more pronounced in males"
+  - mp_id: MP:0000208
+    mp_label: decreased hematocrit
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "Splenomegaly, depleted CD+ T-splenocytes, increased autoantibody levels and low hematocrit were more pronounced in 3xTg-AD males than in females."
+    note: "more pronounced in males"
+  - mp_id: MP:0001844
+    mp_label: autoimmune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:29710702
+    snippet: "the current 3xTg-AD model is characterized by systemic autoimmunity that is worse in males"
+
+  # ------------------------------------------------------------------ [126] PMID:36968493
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "3-4, 7-8 and 11-12 months"
+    reference: PMID:36968493
+    snippet: "Female 3xTg-AD mice had higher levels of Aβ compared to males, while no p-Tau was found in either group."
+    note: "hippocampal complex; higher than in 3xTg-AD males, no comparison with wild type in the abstract"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "3-4, 7-8 and 11-12 months"
+    reference: PMID:36968493
+    snippet: "Female 3xTg-AD mice had higher levels of Aβ compared to males, while no p-Tau was found in either group."
+    note: "no hyperphosphorylated tau detected in the hippocampal complex of either sex"
+
+no_phenotype:
+  - reference: PMID:30659012
+    reason: NO_PHENOTYPE_STATED
+    note: "Transgene insertion sites of 40 transgenic lines; the abstract states no finding for this model."
+  - reference: PMID:22626981
+    reason: INTERVENTION_ONLY
+    note: "Effects of huprine X and huperzine A in 7-month-old homozygous males; no baseline deficit is stated."
+  - reference: PMID:21741124
+    reason: INTERVENTION_ONLY
+    note: "Effects of Fyn knock-down in 3xTg+/- mice. The sex difference it reports (males delayed in Aβ pathology) is in Fyn+/-;3xTg+/- mice."
+  - reference: PMID:37253603
+    reason: INTERVENTION_ONLY
+    note: "Effects of Shank3a deficiency crossed onto 3xTg-AD."
+  - reference: PMID:28631094
+    reason: NO_PHENOTYPE_STATED
+    note: "RyR2 remodeling and calcium leak in brains of two models; molecular detail, and the rescue is not attributed to one model."
+  - reference: PMID:24655393
+    reason: NO_PHENOTYPE_STATED
+    note: "Redox buffers in cultured neurons depleted of NAD(P)H or GSH; no phenotype of the mouse."
+  - reference: PMID:38257133
+    reason: INTERVENTION_ONLY
+    note: "Effects of a high-fat high-sugar diet and of curcumin within 3xTg-AD mice."
+  - reference: PMID:27875496
+    reason: INTERVENTION_ONLY
+    note: "Effects of a high-fat diet and of treadmill running; all groups are 3xTg-AD."
+  - reference: PMID:35201933
+    reason: INTERVENTION_ONLY
+    note: "Effects of exercise and 40-Hz light flicker from 5 months of age; the baseline deficit is not stated as a finding."
+  - reference: PMID:24012003
+    reason: INTERVENTION_ONLY
+    note: "Effect of mGluR5 antagonism in 'mice expressing familial AD transgenes'; the abstract does not name the model and the full-text sentences in the pack are about APP/PS1."
+  - reference: PMID:20505094
+    reason: INTERVENTION_ONLY
+    note: "Effects of adding a mutant alpha-synuclein transgene to 3xTg-AD."
+  - reference: PMID:16943563
+    reason: INTERVENTION_ONLY
+    note: "Effects of glucocorticoid administration; the abstract does not name the model."
+  - reference: PMID:23994581
+    reason: REVIEW
+  - reference: PMID:22367970
+    reason: NO_PHENOTYPE_STATED
+    note: "Drp1 interaction with phosphorylated tau and GTPase activity in cortical tissue; molecular detail."
+
+observations:
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      Plaque and tangle pathology seems to have been lost in males of current colonies.
+      PMID:29710702 says 1-year-old males "no longer show plaques and tangles" and speaks of "the
+      current 3xTg-AD model"; PMID:38187539, which cites stock 034830-JAX, finds "next to no
+      Alzheimer's neuropathological hallmarks" in males across the lifespan. Earlier abstracts
+      describe a model that develops both lesions without a sex qualifier (PMID:15294141,
+      PMID:23486975). The abstracts give no genetic cause; PMID:29710702 hypothesizes an early
+      autoimmune mechanism in males. "No longer" is the only wording that points to a change over
+      generations.
+    phenotypes: [MP:0003329, MP:0003214, MP:0004250]
+    references: ["PMID:29710702", "PMID:38187539", "PMID:15294141", "PMID:23486975"]
+  - kind: CATALOG_MISMATCH
+    summary: >-
+      The catalog record of 034830-JAX lists amyloid beta deposits, tau protein deposits and
+      neurofibrillary tangles with no sex qualifier. PMID:38187539, which used this stock, reports
+      progressive neuropathology in females only and next to none in males, and PMID:29710702 says
+      1-year-old males show no plaques and tangles.
+    phenotypes: [MP:0003329, MP:0004250, MP:0003214]
+    references: ["MMRRC:034830-JAX", "PMID:38187539", "PMID:29710702"]
+  - kind: CATALOG_MISMATCH
+    summary: >-
+      The catalog term list has neuron degeneration and neurodegeneration (its genotype-level
+      neurodegeneration row is for the genotype Psen1<tm1Mpm>/Psen1<tm1Mpm>, from PMID:9883847).
+      Two abstracts state the opposite for 3xTg-AD: "independent of overt neuronal
+      degeneration" (PMID:23932880) and "does not display frank neuronal loss", with no NeuN
+      difference at 19 months (PMID:29341269). The first is a description of the model, not a
+      result of that paper.
+    phenotypes: [MP:0003224, MP:0002229, MP:0008948]
+    references: ["MMRRC:034830-JAX", "PMID:23932880", "PMID:29341269"]
+  - kind: DISCORDANCE
+    summary: >-
+      Neuron loss. PMID:29341269 (heterozygotes crossed to SAMP8 or SAMR1, 19 months) and
+      PMID:23932880 report no frank neuronal loss, whereas PMID:37506403 (about 11.5 months) and
+      PMID:36774844 (14 months, wild-type B6 controls) list "neuronal loss" among the lesions a
+      treatment reduced, and PMID:25261598 counts fewer ChAT-immunoreactive cells in the Meynert
+      nucleus of 11-month homozygous females. The two "present" reports rest on treatment-effect
+      sentences that do not say how loss was measured; zygosity, region and control strain differ.
+    phenotypes: [MP:0008948, MP:0003224, MP:0015017]
+    references: ["PMID:29341269", "PMID:23932880", "PMID:37506403", "PMID:36774844", "PMID:25261598"]
+  - kind: DISCORDANCE
+    summary: >-
+      Tau pathology. PMID:36968493 found no p-Tau in the hippocampal complex of either sex at 3-4,
+      7-8 or 11-12 months, and PMID:29710702 no group difference in tau or phospho-tau at 6 months.
+      Other abstracts report hyperphosphorylated tau or tangles: PMID:23932880 (in CA1, as a
+      description), PMID:15294141, and as lesions reduced by a treatment in PMID:37506403 (about
+      11.5 months), PMID:36774844 (14 months), PMID:22095718 and PMID:37730113 (ages not in the
+      abstracts). PMID:36968493 concludes the
+      model is useful for sex differences "only in regards to" amyloid. Stock and background are
+      not given in most of these abstracts.
+    phenotypes: [MP:0021015, MP:0004250, MP:0003214]
+    references: ["PMID:36968493", "PMID:29710702", "PMID:23932880", "PMID:15294141", "PMID:37506403", "PMID:36774844", "PMID:22095718", "PMID:37730113"]
+  - kind: DISCORDANCE
+    summary: >-
+      Spatial learning in young and middle-aged mice. PMID:32768866 (homozygotes of 034830-JAX)
+      found Barnes maze acquisition equal to nontransgenic at 3-9 months; only the benefit of
+      earlier training on retesting was missing. PMID:35053360 reports impaired spatial working
+      memory at 6 months, PMID:35031916 deficits at 8 and 12 months (novel object location, Morris
+      water maze), and PMID:30503215 lower memory measures at 25 weeks. Tasks differ. The full text
+      of PMID:32768866 notes that published studies use either C57 or B6129 mice as nontransgenic
+      controls, which may matter. At 19 months, heterozygotes on a SAMR1 cross also showed no
+      Barnes maze deficit (PMID:29341269).
+    phenotypes: [MP:0012307, MP:0014370, MP:0008414, MP:0002063]
+    references: ["PMID:32768866", "PMID:35053360", "PMID:35031916", "PMID:30503215", "PMID:29341269"]
+  - kind: DISCORDANCE
+    summary: >-
+      Liver. PMID:33681678 finds a hepatic phenotype "similar to nontransgenic controls" at 15
+      months on chow (sex not given in the abstract). PMID:34201608 reports hepatic
+      histopathological injury in 19-month males of a colony on C57BL/6, and PMID:38187539
+      progressive hepatic inflammation in males of 034830-JAX. Sex, age and background may explain
+      it; the abstracts do not say.
+    phenotypes: [MP:0005370, MP:0000598, MP:0001860]
+    references: ["PMID:33681678", "PMID:34201608", "PMID:38187539"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:29341269 bred 3xTg-AD with SAMP8 or SAMR1. In heterozygotes at 19 months, Barnes maze
+      errors were raised only with the SAMP8 genotype, and in females cortical phospho-tau
+      (Thr231), soluble Aβ40/Aβ42 and GFAP were higher on the SAMP8 than on the SAMR1 cross.
+      NeuN did not differ between groups. The authors attribute this to the SAMP8 genotype
+      (accelerated senescence); it is one paper.
+    phenotypes: [MP:0001463, MP:0021015, MP:0021150, MP:0003354, MP:0003224]
+    references: ["PMID:29341269"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Provenance only: three papers used 3xTg-AD on a C57BL/6 background, not the catalog's mixed
+      B6;129. PMID:23932880 backcrossed to C57BL/6 for 8 generations, PMID:34201608 used a Spanish
+      colony established by embryo transfer to C57BL/6, and PMID:33452442 lists 3xTg-AD as
+      C57BL/6. None compares backgrounds. The hepatic, splenic and renal injury and weight loss of
+      PMID:34201608 come from this background.
+    phenotypes: [MP:0004811, MP:0014114, MP:0000598, MP:0002063]
+    references: ["PMID:23932880", "PMID:34201608", "PMID:33452442", "MMRRC:034830-JAX"]
+  - kind: OTHER
+    summary: >-
+      Provenance only: papers name the 129 part of the mixed background differently. PMID:30503215
+      gives C57BL/6J x 129S1/SvImJ, PMID:21871538 C57Bl/6J and 129S4, and PMID:37559092
+      C57BL/6;129X1/SvJ;129S1/Sv. The GQC summary of 034830-JAX detects all of these (129S1/SvImJ,
+      129S4/SvJaeJ, 129X1/SvJ, C57BL/6J), so each paper names a subset. No paper reports an effect
+      of it.
+    references: ["PMID:30503215", "PMID:21871538", "PMID:37559092", "MMRRC:034830-JAX"]
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      Zygosity. In 19-month male survivors (PMID:34201608), APP levels rose with genetic load and
+      the title says amyloid burden did too; homozygotes were hypoactive while heterozygotes
+      "resembled controls in some traits and risk assessment". Cognitive impairment and HPA-axis
+      hyperactivation were similar in both groups. One paper, 9 transgenic mice per the full text.
+    phenotypes: [MP:0031392, MP:0014114, MP:0003367]
+    references: ["PMID:34201608"]
+  - kind: OTHER
+    summary: >-
+      Control mice. The full text of PMID:32768866 (sentence in the pack) says 9 of 17 B6129SF2/J
+      controls of its first batch from JAX carried the hAPP transgene and some the hTAU transgene,
+      so the authors used few of them. PMID:36217178 used C57BL/6J and PMID:36774844 "wild-type B6
+      mice" as controls for the mixed-background model. Differences from such controls can come
+      from background or from contaminated controls, not only from the transgenes.
+    references: ["PMID:32768866", "PMID:36217178", "PMID:36774844"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Amyloid is higher in females. Cortical Aβ42 was 2- to 3.5-fold higher in females
+      (PMID:26108977), hippocampal Aβ was higher in females at 3-12 months (PMID:36968493), and
+      plaque/tangle pathology is more severe in females at 1 year (PMID:29710702) and progressive
+      in females only (PMID:38187539). On a SAMP8 cross the aggravation was also female-specific
+      (PMID:29341269).
+    phenotypes: [MP:0021150, MP:0003329, MP:0003214]
+    references: ["PMID:26108977", "PMID:36968493", "PMID:29710702", "PMID:38187539", "PMID:29341269"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Males carry the systemic immune phenotype. Splenomegaly, depleted T-splenocytes,
+      autoantibodies and low hematocrit are more pronounced in males at 6 months (PMID:29710702);
+      males show progressive hepatic inflammation, splenomegaly and circulating inflammatory
+      proteins and die earlier than females (PMID:38187539). PMID:38187539 links the inflammation
+      to the shorter survival of males.
+    phenotypes: [MP:0000691, MP:0003725, MP:0001860, MP:0002083, MP:0001844]
+    references: ["PMID:29710702", "PMID:38187539"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Metabolism. Glucose intolerance was more pronounced in females (PMID:26108977, +118% AUC
+      versus non-Tg at 14 months). Males gained less weight and fat and had lower glucose after a
+      glucose challenge than females by 6-9 months, with more inflammatory markers in the
+      hypothalamus (PMID:37559092). A review reports reduced mitochondrial respiration in males and
+      initially elevated, later declining respiration in females (PMID:21871538).
+    phenotypes: [MP:0005293, MP:0005292, MP:0001262, MP:0010025, MP:0006036]
+    references: ["PMID:26108977", "PMID:37559092", "PMID:21871538"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Response to a challenge: chronic binge ethanol from 5.5 to 9 months increased total and
+      hyperphosphorylated tau and a proinflammatory gene signature at 14 months in females but not
+      in males (PMID:35645744). This is a treatment effect and has no row.
+    phenotypes: [MP:0021015]
+    references: ["PMID:35645744"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Several phenotypes are stated to grow with age: glucose intolerance and cortical amyloid from
+      6 to 14 months (PMID:26108977), impaired synaptic plasticity, more pronounced at 12 than at 6
+      months (PMID:23875003), and L-type Ca2+ current density in CA1 neurons (PMID:23932880).
+    phenotypes: [MP:0005293, MP:0021150, MP:0001900, MP:0004811]
+    references: ["PMID:26108977", "PMID:23875003", "PMID:23932880"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      High-fat diet. It induced hepatic steatosis in nontransgenic but not in 3xTg-AD mice
+      (PMID:33681678), while it enhanced glucose intolerance and memory impairment in 3xTg-AD
+      (PMID:25008180). PMID:28865961 reports memory impairment at 24 weeks in 3xTg-AD mice fed
+      the diet and gives no result for normal diet; in PMID:30503215 the diet lowered memory
+      measures of B6129S controls to the level of 3xTg mice on control diet.
+    phenotypes: [MP:0031268, MP:0005293, MP:0002063]
+    references: ["PMID:33681678", "PMID:25008180", "PMID:28865961", "PMID:30503215"]

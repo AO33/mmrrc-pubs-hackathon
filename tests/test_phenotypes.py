@@ -196,3 +196,79 @@ def test_curated_files_pass_offline():
         for path in phenotypes.files(model_id):
             result = phenotypes.validate_file(path, models[model_id], onto, online=False)
             assert not result["errors"], f"{path}: {result['errors'][:3]}"
+
+
+# ---------------------------------------------------------------- ideogram
+
+
+def _bar(y0, y1, colour, z):
+    return {"y0": y0, "y1": y1, "colour": colour, "z": z}
+
+
+def test_ideogram_later_rectangles_paint_over_earlier_ones():
+    from strainmech import ideogram
+
+    black, red = (0.0, 0.0, 0.0), (1.0, 0.0, 0.0)
+    # A full-width black bar, then a red rectangle over part of the right haplotype.
+    left = [_bar(0, 100, black, 1)]
+    right = [_bar(0, 100, black, 1), _bar(40, 60, red, 2)]
+    runs = ideogram._column_segments(left, right)
+    assert [(lo, hi) for lo, hi, _, _ in runs] == [(0, 40), (40, 60), (60, 100)]
+    assert [(a, b) for _, _, a, b in runs] == [(black, black), (black, red), (black, black)]
+
+
+def test_ideogram_colours_are_named_from_the_composition_table():
+    from strainmech import ideogram
+
+    hatch = "hatch:#000000+#0033ff"
+    drawn = {
+        "segments": [
+            {"chr": "1", "start_mb": 0, "end_mb": 80, "a": "#000000", "b": "#000000"},
+            {"chr": "1", "start_mb": 80, "end_mb": 90, "a": "#0033ff", "b": "#0033ff"},
+            {"chr": "2", "start_mb": 0, "end_mb": 8, "a": "#000000", "b": "#0033ff"},
+            {"chr": "2", "start_mb": 8, "end_mb": 10, "a": hatch, "b": "#ff0000"},
+        ]
+    }
+    legend = [("#000000", "#000000"), ("#0033ff", "#0033ff"), ("#000000", "#0033ff"), ("#ffffff", "#ffffff"), (hatch, "#ff0000")]
+    composition = [
+        {"background": "C57BL/6NTac and C57BL/6J", "zygosity": "N/A", "genome_pct": 98.0},
+        {"background": "C57BL/6NTac", "zygosity": "Homozygous", "genome_pct": 80.0},
+        {"background": "C57BL/6J", "zygosity": "Homozygous", "genome_pct": 10.0},
+        {"background": "C57BL/6NTac X C57BL/6J", "zygosity": "Heterozygous", "genome_pct": 8.0},
+        {"background": "(mixed C57BL/6) X FVB/NCrl", "zygosity": "Heterozygous", "genome_pct": 2.0},
+    ]
+    names, checks, how = ideogram.name_paints(drawn, legend, composition)
+    assert how.startswith("legend order")
+    assert names["#000000"] == "C57BL/6NTac" and names["#0033ff"] == "C57BL/6J" and names["#ff0000"] == "FVB/NCrl"
+    assert names[hatch] == "C57BL/6J or C57BL/6NTac (not resolved)"
+    assert all(abs(c["table_pct"] - c["ideogram_pct"]) < 0.01 for c in checks)
+    # A legend that does not fit the table is not trusted: the genome shares decide.
+    _, _, how = ideogram.name_paints(drawn, legend[:2], composition)
+    assert how == "genome share"
+    # And when the shares do not reproduce the table either, nothing is named.
+    composition[1]["genome_pct"] = 60.0
+    assert ideogram.name_paints(drawn, legend, composition)[2] == "unresolved"
+
+
+def test_committed_ideograms_reproduce_the_reports_own_numbers():
+    """Every stored ideogram ends each chromosome at its length and matches the composition table."""
+    from strainmech import gqc, ideogram
+
+    read = 0
+    for record in gqc.load().values():
+        ideo = record.get("ideogram")
+        if not ideo:
+            assert record["strain_class"] in ("Cross", "Stock")  # the only reports without a drawing
+            continue
+        read += 1
+        assert ideo["naming"] != "unresolved"
+        assert ideo["max_length_deviation_mb"] < 0.5
+        assert {s["chr"] for s in ideo["segments"]} == set(ideogram.CHROMS)
+        for check in ideo["composition_check"]:
+            assert abs(check["table_pct"] - check["ideogram_pct"]) <= 0.1, (record["stock_number"], check)
+        # The allele marker of a congenic lies in a segment that is not the majority genotype.
+        if record["strain_class"] == "Congenic" and ideo["markers"]:
+            marker = ideo["markers"][0]
+            others = [s for s in ideogram.other_segments(ideo) if s["chr"] == marker["chr"]]
+            assert any(s["start_mb"] - 1 <= marker["mb"] <= s["end_mb"] + 1 for s in others), record["stock_number"]
+    assert read >= 14

@@ -145,11 +145,13 @@ def cmd_gqc(args) -> None:
     ids = [s.mmrrc_id for m in _select(args.models) for s in m.strains]
     records = gqc.run(catalog, ids)
     for mmrrc_id in ids:
-        record = records.get(mmrrc_id)
+        record = records.get(str(mmrrc_id))
         if not record:
             print(f"{mmrrc_id}: no GQC report")
             continue
-        print(f"{mmrrc_id}: {record.get('strain_class') or '?'} · {record.get('replicability') or 'replicability not stated'}")
+        ideo = record.get("ideogram")
+        drawn = f"ideogram read, {len(ideo['segments'])} segments ({ideo['naming']})" if ideo else "no ideogram in the report"
+        print(f"{mmrrc_id}: {record.get('strain_class') or '?'} · {record.get('replicability') or 'replicability not stated'} · {drawn}")
 
 
 def cmd_phenopack(args) -> None:

@@ -8,11 +8,12 @@ with an estimate of the SNPs still segregating) and the substrains and
 constructs detected. Both are parsed here, so that a phenotype reported for a
 stock can be read next to what the stock's genome actually is.
 
-What the report does *not* give as text is where on each chromosome the donor
-segments lie: the ideogram is an image. Only the chromosomes named in the
-summary are recovered.
+Where on each chromosome the donor segments lie is drawn in the report's
+ideogram. That drawing is vector graphics, so ``ideogram.parse`` reads the
+segments back out in Mb (GRCm38); crosses and stocks have no ideogram.
 
-Output: ``data/catalog/gqc.json``, one record per MMRRC stock.
+Output: ``data/catalog/gqc.json``, one record per MMRRC stock, and
+``data/catalog/gqc_segments.tsv``, one row per ideogram segment.
 """
 
 from __future__ import annotations
@@ -21,10 +22,15 @@ import io
 import json
 import re
 
-from . import http
+from . import http, ideogram
 from .registry import DATA
 
 OUT = DATA / "catalog" / "gqc.json"
+SEGMENTS = DATA / "catalog" / "gqc_segments.tsv"
+SEGMENT_COLUMNS = [
+    "stock", "chr", "start_mb", "end_mb", "length_mb", "haplotype_a", "haplotype_b", "zygosity",
+    "majority_genotype", "holds_allele_marker",
+]  # fmt: skip
 
 # Strain classes of the GQC process, in the order of the paper's classifier.
 CLASSES = ["Coisogenic", "Congenic", "Incipient congenic", "Cross", "Stock", "Recombinant inbred", "Consomic"]
@@ -190,6 +196,7 @@ def parse_report(pdf: bytes) -> dict:
             substrains.append(entry)
     out["substrains_detected"] = substrains
     out["constructs_detected"] = constructs
+    out["ideogram"] = ideogram.parse(pdf, composition)
     return out
 
 
@@ -232,7 +239,32 @@ def run(catalog: dict[int, dict], mmrrc_ids: list[int]) -> dict:
             existing[str(mmrrc_id)] = parsed
     ordered = dict(sorted(existing.items(), key=lambda kv: int(kv[0])))
     OUT.write_text(json.dumps(ordered, indent=2, ensure_ascii=False) + "\n")
+    write_segments(ordered)
     return ordered
+
+
+def write_segments(records: dict) -> None:
+    """One row per ideogram segment of every stock, for overlap with genes or loci."""
+    lines = ["\t".join(SEGMENT_COLUMNS)]
+    for record in records.values():
+        ideo = record.get("ideogram")
+        if not ideo or ideo["naming"] == "unresolved":
+            continue
+        main = ideogram.majority(ideo)
+        marked = {m["chr"]: m["mb"] for m in ideo["markers"]}
+        for s in ideo["segments"]:
+            holds = s["chr"] in marked and s["start_mb"] <= marked[s["chr"]] <= s["end_mb"]
+            lines.append(
+                "\t".join(
+                    str(v)
+                    for v in (
+                        record["stock_number"], s["chr"], s["start_mb"], s["end_mb"], round(s["end_mb"] - s["start_mb"], 2),
+                        s["a"], s["b"], "homozygous" if s["a"] == s["b"] else "heterozygous",
+                        "yes" if (s["a"], s["b"]) == main else "no", "yes" if holds else "",
+                    )
+                )
+            )
+    SEGMENTS.write_text("\n".join(lines) + "\n")
 
 
 def load() -> dict[int, dict]:

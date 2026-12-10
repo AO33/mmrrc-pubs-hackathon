@@ -85,6 +85,19 @@ def _schema_errors(data: dict) -> list[str]:
     return [f"schema: {r.message}" for r in validate(data, str(SCHEMA), "PhenotypeAnnotationFile").results]
 
 
+FULL_TEXT_DETAIL = "sentence from the full text, curated in this project"
+
+
+def quote_origin(snippet: str, record_text: str, statements: list[dict]) -> str:
+    """Where a quote comes from: the record itself, a full-text sentence of the pack, or nowhere."""
+    if references.snippet_in(snippet, record_text):
+        return "record"
+    # The pack prints these sentences under the paper; each is quoted whole or in part.
+    if any(references.snippet_in(snippet, s["sentence"]) for s in statements):
+        return "full text"
+    return ""
+
+
 def validate_file(path: Path, model: Model, ontology: mp.Ontology, online: bool = True) -> dict:
     """Check one curated file. Returns errors, warnings and counts."""
     data = load_file(path)
@@ -127,7 +140,7 @@ def validate_file(path: Path, model: Model, ontology: mp.Ontology, online: bool 
             continue
         if len(references.normalise(snippet).split()) < 4:
             errors.append(f"evidence: {where}: snippet is too short to check (fewer than 4 words)")
-        elif not references.snippet_in(snippet, loaded["text"]):
+        elif not quote_origin(snippet, loaded["text"], statements.get(ref.removeprefix("PMID:"), [])):
             errors.append(f'evidence: {where}: snippet not found word for word: "{snippet[:90]}..."')
         if row.get("mp_id"):
             problem = ontology.check(row["mp_id"], str(row.get("mp_label", "")))
@@ -336,6 +349,9 @@ def build_rows(model: Model, catalog: dict[int, dict], ontology: mp.Ontology) ->
             else:
                 pmid = ref.split(":")[1]
                 row.update(_paper_fields(pmid, papers))
+                loaded = references.load(ref, online=False)
+                if loaded and quote_origin(row["snippet"], loaded["text"], statements.get(pmid, [])) == "full text":
+                    row["source_detail"] = FULL_TEXT_DETAIL
                 cited = [strain_by_id[s] for s in (papers.get(pmid, {}).get("stock_citations") or {}) if s in strain_by_id]
                 row["stocks"] = "; ".join(s.stock_id for s in cited)
                 if row["background"]:

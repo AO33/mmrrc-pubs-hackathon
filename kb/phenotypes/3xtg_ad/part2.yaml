@@ -1,0 +1,1229 @@
+model: 3xtg_ad
+part: part2
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles and abstracts only. Rows whose baseline is stated inside a
+    treatment sentence, or as a property of the model rather than a result, say so in `note`.
+    `background` is given only where the abstract or a full-text sentence printed in the pack
+    states the background of the 3xTg-AD mice themselves; control-strain statements are not used.
+    `sex` follows the abstract; where only the full text gives it, it is in `note`.
+annotations:
+  # ------------------------------------------------------------------ [41] PMID:35660628 rTMS (treatment paper)
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "hybrid of 129S1/SvIm and C57BL/6"
+    reference: PMID:35660628
+    snippet: "High frequency repetitive transcranial magnetic stimulation alleviates cognitive deficits in 3xTg-AD mice"
+    note: "baseline deficit stated in the title of a treatment paper (Morris water maze); background from the full-text sentence that the wild type has 'the same background'"
+
+  # ------------------------------------------------------------------ [42] PMID:26385257 Clark 2015
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "3 and 8 months"
+    reference: PMID:26385257
+    snippet: "Unexpectedly, the younger (3month old) 3xTg-AD mice were as impaired in the spatial working memory task as the older (8month old) 3xTg-AD mice when compared with age-matched NonTg control animals."
+    note: "8-arm radial maze; homozygosity from the full text"
+  - mp_id: MP:0002207
+    mp_label: abnormal long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "3 months"
+    reference: PMID:26385257
+    snippet: "At 3months of age, the NMDA receptor-dependent component of LTP was reduced in 3xTg-AD mice."
+    note: "ventral hippocampal CA1 slices; the non-NMDA receptor-dependent component was increased"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "3 months"
+    reference: PMID:26385257
+    snippet: "However, the magnitude of the non-NMDA receptor-dependent component of LTP was concomitantly increased, resulting in a similar amount of total LTP in 3xTg-AD and NonTg mice."
+    note: "total LTP not reduced at 3 months, although its NMDA receptor-dependent component was"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "8 months"
+    reference: PMID:26385257
+    snippet: "At 8months of age, the NMDA receptor-dependent LTP was again reduced in 3xTg-AD mice, but now the non-NMDA receptor-dependent component was decreased as well, resulting in a significantly reduced total amount of LTP in 3xTg-AD compared with NonTg mice."
+  - mp_id: MP:0002920
+    mp_label: decreased paired-pulse facilitation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "3 and 8 months"
+    reference: PMID:26385257
+    snippet: "Both 3 and 8month old 3xTg-AD mice exhibited reductions in paired-pulse facilitation and NMDA receptor-dependent LTP that coincided with the deficit in spatial working memory."
+
+  # ------------------------------------------------------------------ [43] PMID:30816415 Chiquita 2019
+  - mp_id: MP:0001392
+    mp_label: abnormal locomotor behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "4, 8 and 16 months"
+    reference: PMID:30816415
+    snippet: "We found altered locomotor activity at months 4/8 and 16 months and recognition memory impairment at all time points."
+    note: "open field; direction of the change not stated"
+  - mp_id: MP:0001458
+    mp_label: abnormal object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "4, 8, 12 and 16 months"
+    reference: PMID:30816415
+    snippet: "We found altered locomotor activity at months 4/8 and 16 months and recognition memory impairment at all time points."
+    note: "novel object recognition test"
+  - mp_id: MP:0020083
+    mp_label: decreased hippocampus volume
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "from 4 months, progressing to 16 months"
+    reference: PMID:30816415
+    snippet: "Substantial early reduction of hippocampal volume started at month 4 and progressed over 8/12 and 16 months."
+  - mp_id: MP:0030636
+    mp_label: decreased taurine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "4, 8 and 16 months"
+    reference: PMID:30816415
+    snippet: "Hippocampal taurine levels were significantly decreased in the hippocampus at months 4/8 and 16."
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:30816415
+    snippet: "3xTg-AD mice showed exploratory and recognition memory impairments, early hippocampal structural loss, increased Aβ and hyperphosphorylated tau and decreased levels of taurine"
+    note: "hippocampal levels"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:30816415
+    snippet: "3xTg-AD mice showed exploratory and recognition memory impairments, early hippocampal structural loss, increased Aβ and hyperphosphorylated tau and decreased levels of taurine"
+    note: "hippocampal levels"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "4 to 16 months"
+    reference: PMID:30816415
+    snippet: "No differences were found for amyloid and neuroinflammation with PET, and BBB was disrupted only at month 16."
+    note: "no difference by 11C-PiB PET only; the same abstract reports increased hippocampal amyloid beta by molecular assay"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "4 to 16 months"
+    reference: PMID:30816415
+    snippet: "No differences were found for amyloid and neuroinflammation with PET, and BBB was disrupted only at month 16."
+    note: "no difference by 11C-PK11195 PET (microglia activation)"
+  - mp_id: MP:0031384
+    mp_label: impaired blood-brain barrier function
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "16 months"
+    reference: PMID:30816415
+    snippet: "No differences were found for amyloid and neuroinflammation with PET, and BBB was disrupted only at month 16."
+  - mp_id: MP:0031384
+    mp_label: impaired blood-brain barrier function
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "4, 8 and 12 months"
+    reference: PMID:30816415
+    snippet: "No differences were found for amyloid and neuroinflammation with PET, and BBB was disrupted only at month 16."
+
+  # ------------------------------------------------------------------ [44] PMID:29473979 triagonist (treatment paper)
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7-month-old at the start of a 30-day treatment"
+    reference: PMID:29473979
+    snippet: "the novel GLP-1/GIP/Gcg triagonist is efficacious in ameliorating cognitive deficits and pathological damages of 3xTg-AD mice"
+    note: "baseline stated inside a treatment sentence"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7-month-old at the start of a 30-day treatment"
+    reference: PMID:29473979
+    snippet: "The triagonist also alleviated the suppression of long-term potentiation (LTP) in the CA1 region of hippocampus."
+    note: "baseline stated inside a treatment sentence; in vivo recording"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7-month-old at the start of a 30-day treatment"
+    reference: PMID:29473979
+    snippet: "the triagonist significantly reduced hippocampal pathological damages, including amyloid-β (Aβ) and phosphorylated tau aggregates"
+    note: "baseline stated inside a treatment sentence"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7-month-old at the start of a 30-day treatment"
+    reference: PMID:29473979
+    snippet: "the triagonist significantly reduced hippocampal pathological damages, including amyloid-β (Aβ) and phosphorylated tau aggregates"
+    note: "baseline stated inside a treatment sentence"
+
+  # ------------------------------------------------------------------ [45] PMID:38909241 Barber 2024 (stock 034830-JAX)
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: male
+    reference: PMID:38909241
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males"
+    note: "relative to 3xTg-AD females; the abstract also says males 'experience higher rates of mortality'"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: female
+    age: "progressive across the lifespan"
+    reference: PMID:38909241
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology"
+    note: "the abstract says 'Alzheimer's neuropathology' / 'neuropathological hallmarks' without itemising; read here as amyloid and tau pathology"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: female
+    age: "progressive across the lifespan"
+    reference: PMID:38909241
+    snippet: "3xTg-AD females significantly outlived 3xTg-AD males and exhibited progressive Alzheimer's neuropathology"
+    note: "the abstract says 'Alzheimer's neuropathology' / 'neuropathological hallmarks' without itemising; read here as amyloid and tau pathology"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: male
+    reference: PMID:38909241
+    snippet: "3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and minimal Alzheimer's neuropathological hallmarks"
+    note: "'minimal', not strictly absent; hallmarks not itemised in the abstract, which also says males 'no longer consistently exhibit standard Alzheimer's neuropathology'"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: male
+    reference: PMID:38909241
+    snippet: "3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and minimal Alzheimer's neuropathological hallmarks"
+    note: "'minimal', not strictly absent; hallmarks not itemised in the abstract, which also says males 'no longer consistently exhibit standard Alzheimer's neuropathology'"
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: male
+    age: "progressive with age"
+    reference: PMID:38909241
+    snippet: "3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and minimal Alzheimer's neuropathological hallmarks"
+  - mp_id: MP:0000691
+    mp_label: enlarged spleen
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: male
+    reference: PMID:38909241
+    snippet: "3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and minimal Alzheimer's neuropathological hallmarks"
+  - mp_id: MP:0014493
+    mp_label: increased circulating cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    sex: male
+    reference: PMID:38909241
+    snippet: "3xTg-AD males demonstrated progressive hepatic inflammation, splenomegaly, circulating inflammatory proteins, and minimal Alzheimer's neuropathological hallmarks"
+    note: "'circulating inflammatory proteins'; the methods name plasma cytokine levels"
+
+  # ------------------------------------------------------------------ [46] PMID:39182227 Chilton 2024
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "by 17-18 months"
+    reference: PMID:39182227
+    snippet: "these microbiome-gut-brain changes preceded AD-related neuropathology, including oxidative stress, tau hyperphosphorylation, memory deficits, and neuromuscular dysfunction, which manifest by 17-18 months"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "by 17-18 months"
+    reference: PMID:39182227
+    snippet: "these microbiome-gut-brain changes preceded AD-related neuropathology, including oxidative stress, tau hyperphosphorylation, memory deficits, and neuromuscular dysfunction, which manifest by 17-18 months"
+  - mp_id: MP:0003674
+    mp_label: oxidative stress
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "by 17-18 months"
+    reference: PMID:39182227
+    snippet: "these microbiome-gut-brain changes preceded AD-related neuropathology, including oxidative stress, tau hyperphosphorylation, memory deficits, and neuromuscular dysfunction, which manifest by 17-18 months"
+  - mp_id: MP:0002066
+    mp_label: abnormal motor capabilities/coordination/movement
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    age: "by 17-18 months"
+    reference: PMID:39182227
+    snippet: "these microbiome-gut-brain changes preceded AD-related neuropathology, including oxidative stress, tau hyperphosphorylation, memory deficits, and neuromuscular dysfunction, which manifest by 17-18 months"
+    note: "'neuromuscular dysfunction'; the test is not named in the abstract"
+
+  # ------------------------------------------------------------------ [49] PMID:19047809 Gimenez-Llort 2008 (brief review plus new data)
+  - mp_id: MP:0001790
+    mp_label: abnormal immune system physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "old"
+    reference: PMID:19047809
+    snippet: "several aspects of the impairment of the neuroimmunoendocrine network that occurs with aging are more evident in the 3xTg-AD mice, especially in males"
+    note: "premature immunosenescence, more marked in males; the paper is flagged as a review but presents new data"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    reference: PMID:19047809
+    snippet: "which was found to be enhanced in the 3xTg-AD males, suggesting that this could also be responsible for the increased morbidity and mortality of these subjects"
+    note: "increased mortality of males is stated as a premise, not as a result of this abstract"
+
+  # ------------------------------------------------------------------ [50] PMID:28980327 Hamilton 2018 (review of the authors' own findings)
+  - mp_id: MP:0012204
+    mp_label: abnormal neuronal stem cell physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:28980327
+    snippet: "Inhibiting the local conversion of saturated to mono-unsaturated fatty acids within the brain was sufficient to counteract the loss of NSC activity in 3xTg-AD mice"
+    note: "from a review; loss of neural stem cell activity (impaired neurogenesis) linked to oleic-acid-rich triglycerides in the forebrain niche"
+
+  # ------------------------------------------------------------------ [53] PMID:29386065 Dai 2018 (tau immunization; naive mice as reference)
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD (homozygous)"
+    background: "mixed C7BL/6;129X1/SvJ;129S1/Sv"
+    age: "18 months"
+    reference: PMID:29386065
+    snippet: "about two-fold greater than that seen in naive 18-month-old 3 × Tg-AD mice; Tau pathology in the latter was thioflavin-S-negative"
+    note: "naive (uninjected) mice; their tau pathology was thioflavin-S-negative; background and zygosity from the full text (spelled 'C7BL/6' there)"
+
+  # ------------------------------------------------------------------ [54] PMID:32993686 Robison 2020 (stock 034830-JAX)
+  - mp_id: MP:0001262
+    mp_label: decreased body weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "On control diet, male 3xTg-AD mice displayed decreased body weight, reduced fat mass, hypoleptinemia, and mild systemic inflammation"
+  - mp_id: MP:0014143
+    mp_label: decreased body fat mass
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "On control diet, male 3xTg-AD mice displayed decreased body weight, reduced fat mass, hypoleptinemia, and mild systemic inflammation"
+  - mp_id: MP:0005668
+    mp_label: decreased circulating leptin level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "On control diet, male 3xTg-AD mice displayed decreased body weight, reduced fat mass, hypoleptinemia, and mild systemic inflammation"
+  - mp_id: MP:0001846
+    mp_label: increased inflammatory response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "On control diet, male 3xTg-AD mice displayed decreased body weight, reduced fat mass, hypoleptinemia, and mild systemic inflammation"
+    note: "mild systemic inflammation"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "as well as increased expression of gliosis- and inflammation-related genes in the hypothalamus (Iba1, GFAP, TNF-α, IL-1β)"
+    note: "hypothalamus, by gene expression only"
+  - mp_id: MP:0001260
+    mp_label: increased body weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "female 3xTg-AD mice on control diet displayed metabolic disturbances opposite that of 3xTg-AD males (increased body and fat mass, impaired glucose tolerance)"
+  - mp_id: MP:0014142
+    mp_label: increased body fat mass
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "female 3xTg-AD mice on control diet displayed metabolic disturbances opposite that of 3xTg-AD males (increased body and fat mass, impaired glucose tolerance)"
+  - mp_id: MP:0005293
+    mp_label: impaired glucose tolerance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    reference: PMID:32993686
+    snippet: "female 3xTg-AD mice on control diet displayed metabolic disturbances opposite that of 3xTg-AD males (increased body and fat mass, impaired glucose tolerance)"
+  - mp_id: MP:0005658
+    mp_label: increased susceptibility to diet-induced obesity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    condition: "high-fat diet (60% fat) from about 3 to 7 months"
+    reference: PMID:32993686
+    snippet: "HF diet resulted in the greatest weight gain, adiposity, and glucose intolerance in 3xTg-AD females"
+
+  # ------------------------------------------------------------------ [55] PMID:29946252 Kane 2018
+  - mp_label: increased frailty index score
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "300-600 days"
+    reference: PMID:29946252
+    snippet: "Male 3xTg-AD mice aged 300-600 days had higher FI scores (Mean FI = 0.21 ± 0.03) than either male WT (Mean FI = 0.15 ± 0.01) or female 3xTg-AD mice (Mean FI = 0.10 ± 0.01)"
+    note: "accumulation of age-related health deficits; no MP term for frailty"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "300-600 days"
+    reference: PMID:29946252
+    snippet: "the elevated frailty scores were accompanied by parallel increases in mortality"
+
+  # ------------------------------------------------------------------ [56] PMID:30967770 Manno 2019 (stock 034830-JAX)
+  - mp_id: MP:0011380
+    mp_label: enlarged brain ventricles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "2 months"
+    reference: PMID:30967770
+    snippet: "Most surprising, ventricular volume in the 3xTg-AD was four times larger than controls."
+    note: "MRI volumetry; female mice according to the full text"
+  - mp_id: MP:0008026
+    mp_label: abnormal brain white matter morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "2 months"
+    reference: PMID:30967770
+    snippet: "Early Stage Alterations in White Matter and Decreased Functional Interhemispheric Hippocampal Connectivity in the 3xTg Mouse Model of Alzheimer's Disease"
+    note: "diffusion tensor imaging: increased fractional anisotropy and decreased radial diffusivity, reported 'in the cortex'; female mice according to the full text"
+  - mp_label: decreased interhemispheric hippocampal functional connectivity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "2 months"
+    reference: PMID:30967770
+    snippet: "Interhemispheric hippocampal connectivity was decreased in the 3xTg-AD while connectivity in the caudate putamen (CPu) was similar to controls."
+    note: "resting-state fMRI; no MP term for functional connectivity; female mice according to the full text"
+
+  # ------------------------------------------------------------------ [57] PMID:33829502 van der Velpen 2021 (stock 034830-JAX)
+  - mp_label: decreased brain kynurenine and increased brain kynurenic acid levels
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    reference: PMID:33829502
+    snippet: "a decrease in kynurenine (Kyn) versus increase in kynurenic acid (KA) levels were observed in both sexes with a significantly higher increment of KA in males"
+    note: "no MP term; full text: 29-32 weeks old, compared with C57BL/6 wild type"
+  - mp_label: decreased brain nicotinamide mononucleotide level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    reference: PMID:33829502
+    snippet: "significantly lower levels of nicotinamide mononucleotide (NMN) were measured in the AD brain of males and females"
+    note: "no MP term; 'AD brain' is the 3xTg mouse brain; full text: 29-32 weeks old, compared with C57BL/6 wild type"
+
+  # ------------------------------------------------------------------ [58] PMID:30454039 Rosenberg 2018 (treatment paper, stock 034830-JAX)
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:30454039
+    snippet: "Using a triple-transgenic mouse model (3xTg-AD) that develops plaques and tangles in the brain similar to human AD"
+    note: "stated as a property of the model in an immunization paper; brains were examined at 20 months"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:30454039
+    snippet: "Using a triple-transgenic mouse model (3xTg-AD) that develops plaques and tangles in the brain similar to human AD"
+    note: "stated as a property of the model in an immunization paper; brains were examined at 20 months"
+
+  # ------------------------------------------------------------------ [61] PMID:27040141 Pardossi-Piquard 2016 (background comparison)
+  - mp_id: MP:0001402
+    mp_label: decreased locomotor activity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    age: "early"
+    reference: PMID:27040141
+    snippet: "these mice also develop an early and consistent apathy-like behavior as evidenced by a drastic decrease in spontaneous activity measured by actimetry"
+    note: "original (non-backcrossed) line; the abstract says a C57BL/6 backcross 'strongly affected' this behavior without giving the direction"
+  - mp_label: intraneuronal accumulation of the APP C-terminal fragment C99
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    age: "early"
+    reference: PMID:27040141
+    snippet: "these mice also display an intraneuronal accumulation of the β-secretase-derived βAPP fragment (C99) appearing early, in absence of Aβ"
+    note: "no MP term; original (non-backcrossed) line"
+  - mp_id: MP:0004859
+    mp_label: abnormal synaptic plasticity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    reference: PMID:27040141
+    snippet: "the apathy-like behavior observed in 3xTgAD mice was temporally associated with C99 accumulation and synaptic alterations"
+    note: "original (non-backcrossed) line; called 'synaptic plasticity alterations' later in the abstract"
+  - mp_label: intraneuronal accumulation of the APP C-terminal fragment C99
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    background: "backcrossed to C57BL/6"
+    reference: PMID:27040141
+    snippet: "We backcrossed 3xTgAD mice to C57BL/6 and found that the genetic background had no influence on either C99 accumulation or synaptic plasticity alterations, but strongly affected the apathy-like behavior."
+    note: "no MP term; unchanged by the backcross"
+  - mp_id: MP:0004859
+    mp_label: abnormal synaptic plasticity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    background: "backcrossed to C57BL/6"
+    reference: PMID:27040141
+    snippet: "We backcrossed 3xTgAD mice to C57BL/6 and found that the genetic background had no influence on either C99 accumulation or synaptic plasticity alterations, but strongly affected the apathy-like behavior."
+    note: "unchanged by the backcross"
+
+  # ------------------------------------------------------------------ [62] PMID:35719714 Hu 2022
+  - mp_label: heightened tameness and accelerated habituation to handling
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    background: "B6;129"
+    age: "2.5, 7 and 11.5 months"
+    reference: PMID:35719714
+    snippet: "These findings collectively point to inherently heightened tameness and accelerated handling-habituation in 3×Tg-AD mice on a B6;129 genetic background."
+    note: "no MP term; hand-staying and hand-boarding assays against B6;129 genetic control mice"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    background: "B6;129"
+    age: "2.5, 7 and 11.5 months"
+    condition: "after complete habituation to handling"
+    reference: PMID:35719714
+    snippet: "Completely handling-habituated mice exhibited comparable anxiety indices in the maze regardless of genotype and age."
+    note: "elevated plus maze"
+
+  # ------------------------------------------------------------------ [64] PMID:32067292 Guell-Bosch 2020
+  - mp_id: MP:0000774
+    mp_label: decreased brain size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "5 to 12 months"
+    reference: PMID:32067292
+    snippet: "Compared with the genetic background, 3xTg-AD mice presented a smaller volume in almost all cerebral regions and ages examined"
+    note: "MRI volumetry"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "12 months"
+    reference: PMID:32067292
+    snippet: "an increase in both the intra and extracellular Aβ1-42 at 12-mo, and an inflammation process at this age, in both the hippocampus (IL-6 and mIns) and cortex (IL-6)"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "12 months"
+    reference: PMID:32067292
+    snippet: "an increase in both the intra and extracellular Aβ1-42 at 12-mo, and an inflammation process at this age, in both the hippocampus (IL-6 and mIns) and cortex (IL-6)"
+    note: "IL-6 and myo-inositol (MR spectroscopy)"
+
+  # ------------------------------------------------------------------ [65] PMID:31607916 Torres-Lista 2019
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    reference: PMID:31607916
+    snippet: "Reduced life expectancy and life span were observed in the 3xTg-AD mice"
+    note: "only males were studied; compared with C57BL/6 x 129Sv non-transgenic mice"
+
+  # ------------------------------------------------------------------ [66] PMID:37730187 Qiu 2023
+  - mp_id: MP:0003871
+    mp_label: abnormal myelin sheath morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "8 months"
+    reference: PMID:37730187
+    snippet: "myelin ultrastructure demonstrated a higher percentage of loose and granulated myelin sheath around axons in the temporal lobe in the AC, as compared with the NC group, along with greater cognitive dysfunction at 8-months of age"
+    note: "AC = sedentary 3xTg-AD, NC = sedentary C57BL/6;129 control"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "8 months"
+    reference: PMID:37730187
+    snippet: "myelin ultrastructure demonstrated a higher percentage of loose and granulated myelin sheath around axons in the temporal lobe in the AC, as compared with the NC group, along with greater cognitive dysfunction at 8-months of age"
+    note: "AC = sedentary 3xTg-AD, NC = sedentary C57BL/6;129 control"
+  - mp_id: MP:0011731
+    mp_label: decreased myelin sheath thickness
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "8 months"
+    reference: PMID:37730187
+    snippet: "there were no significant between-group differences in the G-ratio (the ratio of axon diameter to axon plus myelin sheath diameter)"
+    note: "G-ratio unchanged, so myelin was neither thinner nor thicker"
+  - mp_id: MP:0014318
+    mp_label: abnormal oligodendrocyte differentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "8 months"
+    reference: PMID:37730187
+    snippet: "beneficial effects on myelin lesions, abnormal differentiation of oligodendrocytes and general brain function in the 3xTg-AD mice"
+    note: "baseline stated inside a treatment sentence; rests on more MBP and less NG2 than in controls"
+
+  # ------------------------------------------------------------------ [68] PMID:42737607 Ma 2026 (stock 034830-JAX)
+  - mp_id: MP:0010955
+    mp_label: abnormal respiratory electron transport chain
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "mixed C57BL/6J:129/SvlmJ (B6;129S)"
+    age: "12-15 months"
+    reference: PMID:42737607
+    snippet: "BN and CN-PAGE revealed a marked shift toward larger mSC assemblies in 3xTg-AD mice and a distinct ~650 kDa assembly of complex III absent from controls."
+    note: "difference from B6129SF2/J controls in supercomplex organization, also in heart; the paper attributes it to the 129S-type full-length Cox7a2l variant of the stock, i.e. to background rather than to the AD alleles"
+
+  # ------------------------------------------------------------------ [69] PMID:18486110 Hirata-Fukae 2008
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "9, 16 and 23 months"
+    reference: PMID:18486110
+    snippet: "we found that female 3xTg-AD transgenic mice expressing mutant APP, presenilin-1 and tau have significantly more aggressive Abeta pathology"
+    note: "more aggressive than in males"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "3 to 23 months, progressive"
+    reference: PMID:18486110
+    snippet: "brain Abeta load, intraneuronal oligomeric Abeta distribution and plaque load, in male 3xTg-AD mice at 3, 6, 9, 12, 16, 20 and 23 months of age. These findings confirm progressive Abeta pathology in 3xTg-AD transgenic mice"
+
+  # ------------------------------------------------------------------ [70] PMID:30099679 Yang 2018
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    sex: female
+    age: "12 months"
+    reference: PMID:30099679
+    snippet: "female 3×Tg-AD mice displayed more prominent amyloid plaques, neurofibrillary tangles, neuroinflammation, and spatial cognitive deficits than male 3×Tg-AD mice"
+    note: "more prominent than in males of the same age"
+  - mp_id: MP:0003214
+    mp_label: neurofibrillary tangles
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    sex: female
+    age: "12 months"
+    reference: PMID:30099679
+    snippet: "female 3×Tg-AD mice displayed more prominent amyloid plaques, neurofibrillary tangles, neuroinflammation, and spatial cognitive deficits than male 3×Tg-AD mice"
+    note: "more prominent than in males of the same age"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    sex: female
+    age: "12 months"
+    reference: PMID:30099679
+    snippet: "female 3×Tg-AD mice displayed more prominent amyloid plaques, neurofibrillary tangles, neuroinflammation, and spatial cognitive deficits than male 3×Tg-AD mice"
+    note: "more prominent than in males of the same age"
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3×Tg-AD"
+    sex: female
+    age: "12 months"
+    reference: PMID:30099679
+    snippet: "female 3×Tg-AD mice displayed more prominent amyloid plaques, neurofibrillary tangles, neuroinflammation, and spatial cognitive deficits than male 3×Tg-AD mice"
+    note: "'spatial cognitive deficits', more prominent than in males of the same age"
+
+  # ------------------------------------------------------------------ [71] PMID:35568928 Gannon 2022 (stock 034830-JAX)
+  - mp_label: deficits in activities of daily living
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    reference: PMID:35568928
+    snippet: "In females, but not males, AD or MxD caused deficits in activities of daily living, regardless of diet."
+    note: "test not named in the abstract (the full text mentions a nest building test); AD = sham-operated 3xTg-AD"
+  - mp_label: deficits in activities of daily living
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    reference: PMID:35568928
+    snippet: "In females, but not males, AD or MxD caused deficits in activities of daily living, regardless of diet."
+    note: "test not named in the abstract (the full text mentions a nest building test); AD = sham-operated 3xTg-AD"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    reference: PMID:35568928
+    snippet: "Astrogliosis was more severe in AD and MxD females compared to males."
+    note: "more severe than in males"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    reference: PMID:35568928
+    snippet: "AD/MxD females had more amyloid beta plaques and hippocampal levels of insoluble amyloid beta 40 and 42 than AD/MxD males"
+    note: "more than in males"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: both
+    age: "about 7 months"
+    condition: "high-fat diet (60% fat) from 3 to 7 months"
+    reference: PMID:35568928
+    snippet: "In both sexes, HF-fed AD or MxD mice displayed deficits in spatial memory in the Morris water maze (MWM)."
+    note: "reported for high-fat-fed mice; the abstract does not mention a deficit in mice on control diet"
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: female
+    age: "about 7 months"
+    condition: "high-fat diet (60% fat) from 3 to 7 months"
+    reference: PMID:35568928
+    snippet: "In females, but not males, HF-fed AD and MxD mice also displayed impaired spatial learning in the MWM."
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    background: "C57BL/6;129X1/SvJ;129S1/Sv"
+    sex: male
+    age: "about 7 months"
+    condition: "high-fat diet (60% fat) from 3 to 7 months"
+    reference: PMID:35568928
+    snippet: "In females, but not males, HF-fed AD and MxD mice also displayed impaired spatial learning in the MWM."
+
+  # ------------------------------------------------------------------ [74] PMID:23029404 Bories 2012
+  - mp_id: MP:0021110
+    mp_label: increased social investigation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: male
+    age: "18 months"
+    reference: PMID:23029404
+    snippet: "Social disinhibition was observed in 18 months old 3xTg-AD males compared to age and sex-matched control mice."
+    note: "social disinhibition (enhanced social interactions) in a social interaction paradigm"
+  - mp_id: MP:0021110
+    mp_label: increased social investigation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "12 months"
+    reference: PMID:23029404
+    snippet: "In 3xTg-AD females, social disinhibition was present at 12 months followed by reduced social interactions at 18 months."
+    note: "social disinhibition (enhanced social interactions) in a social interaction paradigm"
+  - mp_id: MP:0021111
+    mp_label: decreased social investigation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: female
+    age: "18 months"
+    reference: PMID:23029404
+    snippet: "In 3xTg-AD females, social disinhibition was present at 12 months followed by reduced social interactions at 18 months."
+    note: "reduced social interactions"
+  - mp_id: MP:0002910
+    mp_label: abnormal excitatory postsynaptic currents
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:23029404
+    snippet: "enhanced social interactions coincided temporally with an increase in both excitatory and inhibitory basal synaptic inputs to layer 2-3 pyramidal neurons in the prefrontal cortex"
+    note: "patch-clamp; increased, at the ages of social disinhibition (males 18 months, females 12 months)"
+  - mp_id: MP:0002945
+    mp_label: abnormal inhibitory postsynaptic currents
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:23029404
+    snippet: "enhanced social interactions coincided temporally with an increase in both excitatory and inhibitory basal synaptic inputs to layer 2-3 pyramidal neurons in the prefrontal cortex"
+    note: "patch-clamp; increased, at the ages of social disinhibition (males 18 months, females 12 months)"
+
+  # ------------------------------------------------------------------ [75] PMID:25486177 Stover 2015
+  - mp_id: MP:0003858
+    mp_label: enhanced coordination
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:25486177
+    snippet: "Compared to wildtype mice, the 3xTg-AD mice had enhanced motor performance on the Rotarod, but worse performance on the grid suspension task."
+    note: "Rotarod; against B6129SF2 wildtype mice"
+  - mp_id: MP:0010053
+    mp_label: decreased grip strength
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:25486177
+    snippet: "Compared to wildtype mice, the 3xTg-AD mice had enhanced motor performance on the Rotarod, but worse performance on the grid suspension task."
+    note: "worse performance on the grid suspension (hanging) task"
+  - mp_id: MP:0010540
+    mp_label: long stride length
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:25486177
+    snippet: "In gait analysis 3xTg-AD mice had a longer stride length and made more foot slips on the balance beam than wildtype mice."
+  - mp_id: MP:0001525
+    mp_label: impaired balance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:25486177
+    snippet: "In gait analysis 3xTg-AD mice had a longer stride length and made more foot slips on the balance beam than wildtype mice."
+    note: "more foot slips on the balance beam"
+  - mp_id: MP:0001402
+    mp_label: decreased locomotor activity
+    status: ABSENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:25486177
+    snippet: "There was no overall difference in voluntary wheel-running activity between genotypes, but there was a disruption in circadian activity rhythm in 3xTg-AD mice."
+    note: "voluntary wheel running; neither decreased nor increased overall"
+  - mp_id: MP:0020477
+    mp_label: abnormal locomotor circadian rhythm
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    sex: both
+    age: "6 months"
+    reference: PMID:25486177
+    snippet: "There was no overall difference in voluntary wheel-running activity between genotypes, but there was a disruption in circadian activity rhythm in 3xTg-AD mice."
+
+  # ------------------------------------------------------------------ [76] PMID:25446741 Canete 2015
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    sex: both
+    age: "4 months"
+    reference: PMID:25446741
+    snippet: "3xTgAD mice present spatial learning/memory deficits and emotional alterations already at the early age of 4 months"
+  - mp_id: MP:0002572
+    mp_label: abnormal emotion/affect behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTgAD"
+    sex: both
+    age: "4 months"
+    reference: PMID:25446741
+    snippet: "3xTgAD mice present spatial learning/memory deficits and emotional alterations already at the early age of 4 months"
+    note: "'emotional alterations'; direction not stated"
+
+  # ------------------------------------------------------------------ [78] PMID:21801442 Olabarria 2011
+  - mp_id: MP:0002182
+    mp_label: abnormal astrocyte morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:21801442
+    snippet: "In the triple transgenic mouse model of AD (3xTg-AD) generalised hippocampal astroglia atrophy precedes a restricted and specific β-amyloid (Aβ) plaque-related astrogliosis."
+    note: "astroglial atrophy in the hippocampus; stated as background from the authors' earlier work"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:21801442
+    snippet: "In the triple transgenic mouse model of AD (3xTg-AD) generalised hippocampal astroglia atrophy precedes a restricted and specific β-amyloid (Aβ) plaque-related astrogliosis."
+    note: "restricted to amyloid plaques, after a phase of astroglial atrophy; stated as background from the authors' earlier work"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    reference: PMID:21801442
+    snippet: "GS-IR Nv changes are directly associated with the presence of Aβ deposits showing a decrease of 47.92% as opposed to 23.47% in areas free of Aβ."
+    note: "hippocampus; animals aged between 9 and 18 months"
+
+  # ------------------------------------------------------------------ [80] PMID:24486380 Revilla 2014 (treatment paper)
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7 months"
+    reference: PMID:24486380
+    snippet: "cognitive deterioration, anxiety and the startle response observed in 7-month-old 3xTg-AD mice were ameliorated after 6 months of free access to a running wheel"
+    note: "baseline stated inside a treatment sentence, from the authors' previous studies"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7 months"
+    reference: PMID:24486380
+    snippet: "cognitive deterioration, anxiety and the startle response observed in 7-month-old 3xTg-AD mice were ameliorated after 6 months of free access to a running wheel"
+    note: "baseline stated inside a treatment sentence, from the authors' previous studies"
+  - mp_id: MP:0001486
+    mp_label: abnormal startle reflex
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7 months"
+    reference: PMID:24486380
+    snippet: "cognitive deterioration, anxiety and the startle response observed in 7-month-old 3xTg-AD mice were ameliorated after 6 months of free access to a running wheel"
+    note: "baseline stated inside a treatment sentence; direction of the startle change not stated"
+  - mp_id: MP:0003635
+    mp_label: abnormal synaptic transmission
+    status: PRESENT
+    attribution: MODEL
+    genotype: "3xTg-AD"
+    age: "7 months"
+    reference: PMID:24486380
+    snippet: "Also, alterations in synaptic response to paired-pulse stimulation were improved."
+    note: "baseline stated inside a treatment sentence; altered response to paired-pulse stimulation"
+no_phenotype:
+  - reference: PMID:31733664
+    reason: INTERVENTION_ONLY
+    note: "flagged as a review but reports a study; the abstract gives only the effects of alcohol drinking"
+  - reference: PMID:33459720
+    reason: REVIEW
+  - reference: PMID:38076543
+    reason: REVIEW
+  - reference: PMID:37022634
+    reason: REVIEW
+  - reference: PMID:31607909
+    reason: INTERVENTION_ONLY
+    note: "effects of the IDO inhibitor DWG-1036; anxiety- and depression-like behaviors are named only as what the drug ameliorated"
+  - reference: PMID:34856352
+    reason: INTERVENTION_ONLY
+    note: "effects of sleep fragmentation in females only"
+  - reference: PMID:42753897
+    reason: INTERVENTION_ONLY
+    note: "response to traumatic brain injury with and without NLRP3 deletion; no comparison with wild type"
+  - reference: PMID:34299250
+    reason: NO_PHENOTYPE_STATED
+    note: "blood transcriptome only"
+  - reference: PMID:24205258
+    reason: INTERVENTION_ONLY
+    note: "effects of high-fat diet in male and female 3xTg-AD mice; no comparison with wild type"
+  - reference: PMID:26348702
+    reason: REVIEW
+  - reference: PMID:21246057
+    reason: INTERVENTION_ONLY
+    note: "effects of neuroprotectin D1, mostly in human cells"
+  - reference: PMID:21803451
+    reason: INTERVENTION_ONLY
+    note: "effects of allopregnanolone; deficits of untreated mice are implied, not stated"
+observations:
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      Loss of the neuropathology in males. PMID:38909241 (2024, homozygotes of stock 034830-JAX)
+      says male 3xTg-AD mice "no longer consistently exhibit standard Alzheimer's neuropathology"
+      and found "minimal Alzheimer's neuropathological hallmarks" in males while females showed
+      progressive neuropathology. PMID:18486110 (2008) had documented progressive Abeta load and
+      plaques in males from 3 to 23 months and equal phosphorylated tau in both sexes. The full text
+      of PMID:34856352 used only females "because the male 3xTg-AD mice have an inconsistent
+      phenotype" (citing the JAX strain page). "No longer" implies a change of the colony over
+      time; none of these texts gives a cause (transgene copy number is not mentioned). The catalog
+      term list gives amyloid beta deposits and neurofibrillary tangles without a sex.
+    phenotypes: [MP:0003329, MP:0004250, MP:0003214]
+    references: ["PMID:38909241", "PMID:18486110", "PMID:34856352", "MMRRC:034830-JAX"]
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      The review PMID:33459720 of sex differences in 3xTg-AD mice (reports through August 2020)
+      finds the results "inconsistent" and names "strain source and differing methodologies" as
+      major contributors to the lack of consensus on the traits of each sex. One sentence of a
+      review abstract; it does not say which colonies differ in what.
+    phenotypes: [MP:0003329, MP:0004250, MP:0002083]
+    references: ["PMID:33459720"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Amyloid pathology is greater in females: "significantly more aggressive Abeta pathology" at
+      9-23 months (PMID:18486110), "more prominent amyloid plaques" at 12 months (PMID:30099679),
+      more plaques and insoluble Abeta 40 and 42 at about 7 months (PMID:35568928); the full text
+      of PMID:30967770 used females "as they have a greater Aβ burden". PMID:18486110 points to
+      higher beta-secretase activity and lower neprilysin in females.
+    phenotypes: [MP:0003329]
+    references: ["PMID:18486110", "PMID:30099679", "PMID:35568928", "PMID:30967770"]
+  - kind: DISCORDANCE
+    summary: >-
+      Is tau pathology sex-dependent? PMID:18486110 states that "gender did not affect the levels
+      of phosphorylated tau" (9, 16 and 23 months), whereas PMID:30099679 reports "more prominent
+      ... neurofibrillary tangles" in 12-month-old females than males. The measures differ
+      (phosphorylated tau levels versus tangles) and neither abstract gives the stock or
+      background, so colony differences cannot be judged from these texts.
+    phenotypes: [MP:0021015, MP:0003214]
+    references: ["PMID:18486110", "PMID:30099679"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Males die earlier and carry systemic inflammation. Females "significantly outlived" males,
+      which showed progressive hepatic inflammation, splenomegaly and circulating inflammatory
+      proteins (PMID:38909241); males aged 300-600 days had higher frailty scores and mortality
+      than wild-type males or 3xTg-AD females (PMID:29946252); reduced life span in males
+      (PMID:31607916); premature immunosenescence "enhanced in the 3xTg-AD males" (PMID:19047809);
+      mild systemic inflammation in males on control diet (PMID:32993686). PMID:38909241 links
+      the inflammation and complement activation to the higher male mortality.
+    phenotypes: [MP:0002083, MP:0001860, MP:0000691, MP:0014493, MP:0001790, MP:0001846]
+    references: ["PMID:38909241", "PMID:29946252", "PMID:31607916", "PMID:19047809", "PMID:32993686"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Opposite metabolic phenotypes by sex on control diet in PMID:32993686 (stock 034830-JAX):
+      males had decreased body weight, fat mass and leptin; females had increased body and fat mass
+      and impaired glucose tolerance. Under high-fat diet the papers do not fully agree on which sex
+      fares worse: greatest weight gain and glucose intolerance in females but diabetes markers
+      and systemic inflammation preferentially in males (PMID:32993686); metabolic consequences
+      more severe than in wild type in females only (PMID:35568928); hyperglycemia and
+      hyperinsulinemia "only in males" (PMID:24205258, no wild-type comparison in the abstract).
+    phenotypes: [MP:0001262, MP:0001260, MP:0014143, MP:0014142, MP:0005293, MP:0005658]
+    references: ["PMID:32993686", "PMID:35568928", "PMID:24205258"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Behaviour differs by sex. Social disinhibition appears at 18 months in males but at 12
+      months in females, which then show reduced social interaction at 18 months (PMID:23029404).
+      Deficits in activities of daily living, and impaired spatial learning under high-fat diet,
+      were seen in females only (PMID:35568928); spatial cognitive deficits were more prominent in
+      12-month-old females (PMID:30099679); PMID:25446741 reports sexual dimorphism in several
+      behavioral variables at 4 months without detail. Brain kynurenic acid rose more in males
+      (PMID:33829502).
+    phenotypes: [MP:0021110, MP:0021111, MP:0012307, MP:0001463]
+    references: ["PMID:23029404", "PMID:35568928", "PMID:30099679", "PMID:25446741", "PMID:33829502"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:27040141 backcrossed 3xTgAD mice to C57BL/6: the background "had no influence on
+      either C99 accumulation or synaptic plasticity alterations, but strongly affected the
+      apathy-like behavior" (the drastic decrease in spontaneous activity of the original line).
+      The abstract does not give the direction of the change, the number of backcross generations
+      or the original background.
+    phenotypes: [MP:0001402, MP:0004859]
+    references: ["PMID:27040141"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      A phenotype of the stock that is due to its background, not its AD alleles. PMID:42737607
+      found larger mitochondrial supercomplex assemblies and a distinct complex III assembly in
+      3xTg-AD mice (034830-JAX) versus B6129SF2/J controls (similar changes in heart), and traced it to
+      Cox7a2l: the stock retained the full-length variant "similar to 129S strains" while the
+      controls "predominantly carried a shortened C57BL/6-associated variant"; AD rat models with
+      matched Cox7a2l showed no such difference. Its full text notes that the mutations are also
+      kept on C57BL/6J (JAX 033930) and 129S4 (JAX 031988) and recommends the 129S4 line for
+      mitochondrial studies.
+    phenotypes: [MP:0010955]
+    references: ["PMID:42737607", "MMRRC:034830-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Locomotor activity. PMID:27040141 reports "a drastic decrease in spontaneous activity
+      measured by actimetry" from an early age, and the catalog lists decreased locomotor
+      activity; PMID:25486177 found "no overall difference in voluntary wheel-running activity
+      between genotypes" at 6 months against B6129SF2 controls; PMID:30816415 reports "altered
+      locomotor activity" in the open field at 4, 8 and 16 months without a direction. The assays
+      differ, and PMID:27040141 itself shows that this behavior depends strongly on background.
+    phenotypes: [MP:0001402, MP:0001392]
+    references: ["PMID:27040141", "PMID:25486177", "PMID:30816415", "MMRRC:034830-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Anxiety. The catalog lists increased anxiety-related response, PMID:24486380 speaks of
+      anxiety "observed in 7-month-old 3xTg-AD mice" and PMID:25446741 of emotional alterations at
+      4 months. PMID:35719714 (B6;129 background, 2.5 to 11.5 months) found that completely
+      handling-habituated mice "exhibited comparable anxiety indices in the maze regardless of
+      genotype and age", and that 3xTg-AD mice are inherently tamer and habituate faster than
+      B6;129 controls, which it warns confounds behavioural comparisons. Its full text cites
+      another study in which 3xTg-AD mice kept on a C57BL/6 background did not differ from
+      non-transgenic littermates in open-arm time at 12-14 months. Handling and background are the
+      explanations these texts offer.
+    phenotypes: [MP:0001363, MP:0002572]
+    references: ["PMID:35719714", "PMID:24486380", "PMID:25446741", "MMRRC:034830-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Age at onset of the cognitive deficit. Spatial working memory was already impaired at 3
+      months, "unexpectedly" (PMID:26385257, stock 034830-JAX); spatial learning/memory deficits
+      at 4 months (PMID:25446741); recognition memory impaired from 4 months (PMID:30816415).
+      Against this, PMID:39182227 (homozygotes of the MMRRC stock) lists memory deficits among
+      changes that "manifest by 17-18 months" (one clause, test not named), PMID:35719714 treats
+      2.5 months as cognitively pre-symptomatic and 7 months as early symptomatic, the full text of
+      PMID:34299250 calls 3-month-old mice pre-symptomatic, and PMID:35568928 reports water-maze
+      deficits at about 7 months only for high-fat-fed mice. Tasks differ between all of these.
+    phenotypes: [MP:0002063, MP:0014370, MP:0012307, MP:0001458, MP:0008414]
+    references: ["PMID:26385257", "PMID:25446741", "PMID:30816415", "PMID:39182227", "PMID:35719714", "PMID:34299250", "PMID:35568928"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Amyloid and neuroinflammation depend on the assay. PMID:30816415 found "no differences ...
+      for amyloid and neuroinflammation with PET" (11C-PiB, 11C-PK11195) from 4 to 16 months
+      although hippocampal Abeta was increased by molecular assay in the same mice. Other papers
+      report plaques by histology (PMID:18486110, PMID:30099679, PMID:35568928) and inflammation
+      at 12 months by IL-6 and MR spectroscopy (PMID:32067292) or as "neuroinflammation"
+      (PMID:30099679). PET sensitivity is the likely reason; the sex of the mice in PMID:30816415
+      is not in its abstract, which matters given the weak pathology of males.
+    phenotypes: [MP:0003329, MP:0001847, MP:0021150]
+    references: ["PMID:30816415", "PMID:32067292", "PMID:30099679", "PMID:18486110", "PMID:35568928"]
+  - kind: CATALOG_MISMATCH
+    summary: >-
+      Neurofibrillary tangles. The catalog lists neurofibrillary tangles, and PMID:30099679
+      (12-month-old females) and PMID:30454039 (a general statement) speak of tangles. PMID:29386065
+      states that tau pathology in naive 18-month-old homozygous mice (JAX 004807, mixed
+      background) "was thioflavin-S-negative"; only pathology seeded with human AD p-Tau was
+      thioflavin-S-positive. That reads as tau deposits without fibrillar tangles at 18 months in
+      that colony. It rests on one sentence and one stain.
+    phenotypes: [MP:0003214, MP:0004250]
+    references: ["PMID:29386065", "PMID:30099679", "PMID:30454039", "MMRRC:034830-JAX"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Within-paper age dependence. Total hippocampal LTP was normal at 3 months (reduced
+      NMDA receptor-dependent component offset by an increased non-NMDA component) and reduced at
+      8 months, while spatial working memory was impaired at both ages (PMID:26385257). The
+      blood-brain barrier was disrupted "only at month 16", while hippocampal volume was reduced
+      from month 4 (PMID:30816415).
+    phenotypes: [MP:0001473, MP:0002207, MP:0031384, MP:0020083]
+    references: ["PMID:26385257", "PMID:30816415"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      The motor phenotype depends on the task. At 6 months 3xTg-AD mice did better than B6129SF2
+      controls on the Rotarod but worse on grid suspension and the balance beam, with a longer
+      stride (PMID:25486177); the authors suggest the P301L transgene explains the Rotarod
+      enhancement and other transgenes the deficits. PMID:39182227 lists "neuromuscular
+      dysfunction" by 17-18 months.
+    phenotypes: [MP:0003858, MP:0010053, MP:0001525, MP:0002066]
+    references: ["PMID:25486177", "PMID:39182227"]
+  - kind: OTHER
+    summary: >-
+      Controls are often not background-matched, so some differences attributed to the transgenes
+      may be strain differences (PMID:42737607 demonstrates one). Full-text sentences in the pack
+      give C57BL/6 wild-type controls in PMID:33829502 and PMID:34299250 (whose authors note the
+      backgrounds are "similar, but not identical"), 129/SvJ controls in PMID:30454039, and
+      separately maintained B6129SF2/J or B6129 controls in most others (PMID:38909241,
+      PMID:39182227, PMID:29946252, PMID:25486177). Papers describe the stock as
+      C57BL/6;129X1/SvJ;129S1/Sv (PMID:32993686, PMID:35568928, PMID:29386065); the GQC summary of
+      034830-JAX additionally detects 129S4/SvJaeJ alleles.
+    references: ["PMID:42737607", "PMID:33829502", "PMID:34299250", "PMID:30454039", "PMID:38909241", "PMID:39182227", "PMID:29946252", "PMID:25486177", "PMID:32993686", "PMID:35568928", "PMID:29386065", "MMRRC:034830-JAX"]

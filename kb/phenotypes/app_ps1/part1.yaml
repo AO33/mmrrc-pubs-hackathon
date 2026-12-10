@@ -1,0 +1,1074 @@
+model: app_ps1
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles, abstracts and the two catalog records only. A baseline deficit
+    that the abstract names only inside a treatment or second-mutation sentence is annotated
+    when the deficit itself is named ("alleviated the impairment of spatial learning"), and
+    the row says so in `note`; a bare treatment effect on a measure ("reduced plaque burden")
+    is not annotated. The catalog's tail phenotype is kept as a trait of the stock although the
+    catalog attributes it to the background, not the transgene (the schema has no attribution
+    value for that). Episodic-like memory, cholinergic markers and hippocampal neurogenesis have
+    no MP term and are given without an identifier.
+annotations:
+  # ------------------------------------------------------------------ catalog text, 034829-JAX (B6J;C3H mixed)
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    age: "by six to seven months"
+    reference: MMRRC:034829-JAX
+    snippet: "The donating investigator reports that transgenic mice develop beta-amyloid deposits in brain by six to seven months of age."
+  - mp_id: MP:0002111
+    mp_label: abnormal tail morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034829-JAX
+    snippet: "These animals also display a slight alteration in their tail phenotype that is believed to be due to the mixed genetic background of the strain and is not related to transgene expression."
+    note: "trait of the stock; the catalog attributes it to the mixed background, not to the transgene"
+  - mp_id: MP:0002064
+    mp_label: seizures
+    status: ABSENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6;C3H (B6C3)"
+    reference: MMRRC:034829-JAX
+    snippet: "APP/PS1 hemizygotes on a C57BL/6;C3H (B6C3) genetic background do not exhibit any seizure phenotype."
+  - mp_id: MP:0002064
+    mp_label: seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6 (B6) background (N9B6)"
+    reference: MMRRC:034829-JAX
+    snippet: "hemizygous mice on a C57BL/6 (B6) background (N9B6) exhibit a high incidence of seizures"
+    note: "statement about the congenic C57BL/6 mice, printed in the record of this hybrid stock"
+
+  # ------------------------------------------------------------------ catalog text, 034832-JAX (congenic C57BL/6J)
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    age: "by six to seven months"
+    reference: MMRRC:034832-JAX
+    snippet: "The donating investigator reports that transgenic mice develop beta-amyloid deposits in brain by six to seven months of age."
+  - mp_id: MP:0002111
+    mp_label: abnormal tail morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034832-JAX
+    snippet: "These animals also display a slight alteration in their tail phenotype that is believed to be due to the mixed genetic background of the strain and is not related to transgene expression."
+    note: "sentence shared with the B6;C3H record; it speaks of a mixed background, which this congenic stock is not, and attributes the trait to background, not transgene"
+  - mp_id: MP:0002064
+    mp_label: seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6 background (N9B6)"
+    age: "3 to 3.5 months (25%); by 4.5 months (55%)"
+    reference: MMRRC:034832-JAX
+    snippet: "Hemizygous mice on the C57BL/6 background (N9B6) exhibit a high incidence of seizures, as detected by video-EEG. 25% of transgenic mice, 3 to 3.5 months in age, exhibit at least 1 seizure. By 4.5 months of age, seizure incidence increases to 55%."
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "transgenic (hemizygous)"
+    background: "congenic (N9) C57BL/6"
+    reference: MMRRC:034832-JAX
+    snippet: "10-15% mortality is reported for transgenic mice on the congenic (N9) C57BL/6 background"
+    note: "catalog citing Minkeviciene et al. 2009"
+  - mp_id: MP:0004994
+    mp_label: abnormal brain wave pattern
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "congenic C57BL/6J background (N13)"
+    age: "17-18 weeks"
+    reference: MMRRC:034832-JAX
+    snippet: "Hemizygous mice, on the congenic C57BL/6J background (N13), 17-18 weeks in age, exhibit epileptiform discharges as detected by video-EEG."
+    note: "epileptiform discharges on video-EEG"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "congenic C57BL/6J background (N13)"
+    age: "17-18 weeks"
+    reference: MMRRC:034832-JAX
+    snippet: "Mortality was 38% (6/16) and some mutant mice experienced spontaneous seizures during the experiments."
+    note: "6 of 16 mice during a video-EEG study (catalog citing Ziyatdinova et al. 2011)"
+  - mp_id: MP:0002064
+    mp_label: seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "congenic C57BL/6J background (N13)"
+    age: "17-18 weeks"
+    reference: MMRRC:034832-JAX
+    snippet: "Mortality was 38% (6/16) and some mutant mice experienced spontaneous seizures during the experiments."
+    note: "spontaneous seizures in some mice during a video-EEG study (catalog citing Ziyatdinova et al. 2011)"
+
+  # ------------------------------------------------------------------ PMID:17029828 Garcia-Alloza 2006
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "by 4 months, increasing up to 12 months"
+    reference: PMID:17029828
+    snippet: "Ex vivo histochemistry showed Abeta deposition by 4 months with a progressive increase in plaque number up to 12 months and a similar increase of Abeta levels."
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "increasing up to 12 months"
+    reference: PMID:17029828
+    snippet: "Ex vivo histochemistry showed Abeta deposition by 4 months with a progressive increase in plaque number up to 12 months and a similar increase of Abeta levels."
+    note: "Abeta levels rise with age"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    reference: PMID:17029828
+    snippet: "In vivo multiphoton microscopy at weekly intervals showed increasing beta-amyloid deposition as CAA and plaques."
+    note: "appears at an early age but progresses more slowly than in Tg2576 mice"
+
+  # ------------------------------------------------------------------ PMID:15755686 Savonenko 2005
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 double-transgenic"
+    age: "6 months"
+    reference: PMID:15755686
+    snippet: "At 6 months of age, APPswe/PS1dE9 double-transgenic mice showed visible plaque deposition"
+    note: "amyloid burdens much higher at 18 months"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 double-transgenic"
+    age: "6 months"
+    reference: PMID:15755686
+    snippet: "all genotypes, including double-transgenic mice, were indistinguishable from nontransgenic animals in all cognitive measures"
+    note: "Morris water maze reference memory; repeated reversal and radial water maze tasks were also normal"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 double-transgenic"
+    age: "6 months"
+    reference: PMID:15755686
+    snippet: "all genotypes, including double-transgenic mice, were indistinguishable from nontransgenic animals in all cognitive measures"
+    note: "general term for 'all cognitive measures', so that it lines up with papers that report unspecified cognitive deficits at this age"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "18 months"
+    reference: PMID:15755686
+    snippet: "APPswe/PS1dE9 mice performed all cognitive tasks less well than mice from all other genotypes."
+    note: "tasks were the Morris water maze (spatial reference memory) and repeated reversal and radial water maze (episodic-like memory)"
+  - mp_label: impaired episodic-like memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "18 months"
+    reference: PMID:15755686
+    snippet: "Factor and correlation analyses defined the strongest correlation as between deficits in episodic-like memory tasks and total Abeta loads in the brain."
+    note: "repeated reversal and radial water maze tasks; MP has no term for episodic-like memory"
+  - mp_label: decreased cholinergic markers in cortex and hippocampus
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "18 months"
+    reference: PMID:15755686
+    snippet: "In the 18-month-old cohorts, amyloid burdens were much higher in APPswe/PS1dE9 mice with statistically significant but mild decreases in cholinergic markers (cortex and hippocampus) and somatostatin levels (cortex)."
+    note: "mild; the abstract does not name the markers, so no MP term is given"
+  - mp_id: MP:0011067
+    mp_label: abnormal somatostatin level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "18 months"
+    reference: PMID:15755686
+    snippet: "In the 18-month-old cohorts, amyloid burdens were much higher in APPswe/PS1dE9 mice with statistically significant but mild decreases in cholinergic markers (cortex and hippocampus) and somatostatin levels (cortex)."
+    note: "mildly decreased in cortex"
+
+  # ------------------------------------------------------------------ PMID:18791173 Perez 2009 (retina)
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9 tg"
+    sex: both
+    age: "12 months"
+    reference: PMID:18791173
+    snippet: "Thioflavine-S positive plaques appeared at 12 months in the retinas of APPswe/PS1DeltaE9 tg mice with the majority of plaques in the outer and inner plexiform layers."
+    note: "in the retina; earlier and in greater numbers in females than in males"
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9 tg"
+    age: "12 to 19 months"
+    reference: PMID:18791173
+    snippet: "Microglial activity was significantly increased in the retinas of APPswe/PS1DeltaE9 tg mice."
+    note: "in the retina"
+  - mp_id: MP:0001326
+    mp_label: retina degeneration
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9 tg"
+    age: "12 to 19 months"
+    reference: PMID:18791173
+    snippet: "Although we did not detect neuronal degeneration in the retina"
+  - mp_id: MP:0012143
+    mp_label: decreased a-wave amplitude
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9 tg"
+    age: "aged (12 to 19 months)"
+    reference: PMID:18791173
+    snippet: "ERG recordings revealed a significant reduction in the amplitudes of a- and b-waves in aged APPswe/PS1DeltaE9 tg compared to ntg littermates"
+    note: "scotopic electroretinogram"
+  - mp_id: MP:0012144
+    mp_label: decreased b-wave amplitude
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9 tg"
+    age: "aged (12 to 19 months)"
+    reference: PMID:18791173
+    snippet: "ERG recordings revealed a significant reduction in the amplitudes of a- and b-waves in aged APPswe/PS1DeltaE9 tg compared to ntg littermates"
+    note: "scotopic electroretinogram"
+
+  # ------------------------------------------------------------------ PMID:24887203 Pedros 2014
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 (APP/PS1)"
+    age: "3 months"
+    reference: PMID:24887203
+    snippet: "Elevated levels of the insoluble Aβ (1-42) were detected in the brain extracts of the transgenic animals as early as 3 months of age, prior to the Aβ plaque formation (pre-plaque stage)."
+    note: "insoluble Aβ(1-42) in brain extracts"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 (APP/PS1)"
+    age: "3 months"
+    reference: PMID:24887203
+    snippet: "Elevated levels of the insoluble Aβ (1-42) were detected in the brain extracts of the transgenic animals as early as 3 months of age, prior to the Aβ plaque formation (pre-plaque stage)."
+    note: "3 months is described as the pre-plaque stage"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 (APP/PS1)"
+    age: "6 months"
+    reference: PMID:24887203
+    snippet: "By the early plaque stage (6 months) both the soluble and insoluble Aβ (1-40) and Aβ (1-42) peptides were detectable."
+    note: "6 months is described as the early plaque stage"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 (APP/PS1)"
+    age: "6 months"
+    reference: PMID:24887203
+    snippet: "6 month-old APP/PS1 mice demonstrated impaired cognitive ability, were glucose intolerant and showed a significant reduction in hippocampal Insr and Irs2 transcripts."
+    note: "the abstract does not name the task"
+  - mp_id: MP:0005293
+    mp_label: impaired glucose tolerance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 (APP/PS1)"
+    age: "6 months"
+    reference: PMID:24887203
+    snippet: "6 month-old APP/PS1 mice demonstrated impaired cognitive ability, were glucose intolerant and showed a significant reduction in hippocampal Insr and Irs2 transcripts."
+
+  # ------------------------------------------------------------------ PMID:25316599 Joshi 2015
+  - mp_id: MP:0008260
+    mp_label: abnormal autophagy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 heterozygous"
+    background: "C57BL/6J"
+    reference: PMID:25316599
+    snippet: "APP/PS1-mediated autophagic dysfunction is also enhanced in Nrf2-deficient mice."
+    note: "baseline named only in a sentence about the Nrf2-deficient cross"
+
+  # ------------------------------------------------------------------ PMID:18790549 Volianskis 2010
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9"
+    reference: PMID:18790549
+    snippet: "The mice have both age related and age-independent deficits in radial arm water maze performance."
+    note: "radial arm water maze; MGI's term for this finding. Ages of the behavioral deficit are not given (slices were studied from 3 to 12 months)"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9"
+    age: "3 to 12 months"
+    reference: PMID:18790549
+    snippet: "transgenic mice have impaired transient LTP and that the degree of impairment is not related to age from 3 to 12 months"
+    note: "transient LTP in hippocampal slices; sustained LTP was not altered"
+  - mp_id: MP:0002206
+    mp_label: abnormal CNS synaptic transmission
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9"
+    age: "3 to 12 months"
+    reference: PMID:18790549
+    snippet: "were not accompanied by an alteration in synaptic transmission or sustained LTP in the in vitro hippocampal slices"
+    note: "glutamatergic transmission in CA1 of hippocampal slices"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9"
+    reference: PMID:18790549
+    snippet: "APPswe/PS1DeltaE9 mice, which produce increasing amounts of Abeta1-42 with age"
+
+  # ------------------------------------------------------------------ PMID:20086049 Hu 2010
+  - mp_label: impaired hippocampal neurogenesis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1DeltaE9"
+    reference: PMID:20086049
+    snippet: "experience in a complex environment rescues a significant impairment of hippocampal neurogenesis in transgenic mice harboring familial AD-linked mutant APPswe/PS1DeltaE9"
+    note: "baseline stated in an intervention sentence; MP has no neurogenesis term"
+
+  # ------------------------------------------------------------------ PMID:24577515 Cheng 2014
+  - mp_id: MP:0021112
+    mp_label: impaired social recognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1∆E9 (APPxPS1)"
+    reference: PMID:24577515
+    snippet: "Vehicle-treated APPxPS1 mice demonstrated impairments in social recognition and novel object recognition compared to wild type-like mice."
+    note: "social preference test"
+  - mp_id: MP:0001458
+    mp_label: abnormal object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1∆E9 (APPxPS1)"
+    reference: PMID:24577515
+    snippet: "Vehicle-treated APPxPS1 mice demonstrated impairments in social recognition and novel object recognition compared to wild type-like mice."
+    note: "novel object recognition task"
+
+  # ------------------------------------------------------------------ PMID:22262260 Kamphuis 2012
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswePS1dE9 transgenic"
+    reference: PMID:22262260
+    snippet: "we conclude that amyloid plaque deposition increases proliferation of microglia around plaques but does not affect the proliferation of cortical oligodendrocyte precursor cells"
+    note: "cortex; proliferating microglia accumulate around plaques"
+  - mp_id: MP:0002183
+    mp_label: gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswePS1dE9 transgenic"
+    reference: PMID:22262260
+    snippet: "In AD mice, the number of proliferating cells increased fourfold, coinciding with plaque appearance and its associated reactive gliosis and activation of microglia."
+    note: "reactive astrocytes were present but did not proliferate"
+  - mp_id: MP:0014325
+    mp_label: abnormal oligodendrocyte progenitor morphology
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswePS1dE9 transgenic"
+    reference: PMID:22262260
+    snippet: "The number of Olig2-positive oligodendrocyte precursor cells was unchanged."
+    note: "number and proliferation of cortical oligodendrocyte precursor cells unchanged; parent of the MP number terms"
+
+  # ------------------------------------------------------------------ PMID:19747158 Ruan 2009
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "4 months, increasing with age"
+    reference: PMID:19747158
+    snippet: "amyloid plaques were present at 4 months of age and increased with age"
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "4 months, increasing with age"
+    reference: PMID:19747158
+    snippet: "CD11b-positive microglia clusters appeared in hippocampus and neocortex at 4 months of age and increased with age."
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "after 6 months, increasing with age"
+    reference: PMID:19747158
+    snippet: "Clustered glial fibrillary acidic protein (GFAP)-positive astrocytes were observed in hippocampus and cortex after 6 months of age and increased with age."
+  - mp_id: MP:0014433
+    mp_label: increased cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "8 months (TNF-alpha); 10 months (IL-1 beta, IL-6, MCP-1)"
+    reference: PMID:19747158
+    snippet: "Expression of TNF-alpha was detected at 8 months of age, while IL-1 beta, IL-6 and MCP-1 at 10 months."
+    note: "in brain, expressed by activated microglia and some activated astrocytes"
+
+  # ------------------------------------------------------------------ PMID:23254930 Heneka 2013
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    reference: PMID:23254930
+    snippet: "Nlrp3(-/-) or Casp1(-/-) mice carrying mutations associated with familial Alzheimer's disease were largely protected from loss of spatial memory"
+    note: "baseline named only as what the Nlrp3- or Casp1-deficient crosses were protected from"
+
+  # ------------------------------------------------------------------ PMID:30742114 Fang 2019
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    reference: PMID:30742114
+    snippet: "prevents cognitive impairment in an APP/PS1 mouse model through microglial phagocytosis of extracellular Aβ plaques and suppression of neuroinflammation"
+    note: "baseline stated in an intervention sentence"
+
+  # ------------------------------------------------------------------ PMID:14645205 Jankowsky 2004
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe co-expressed with FAD-PS1 variants"
+    reference: PMID:14645205
+    snippet: "transgenic mice that co-express the Swedish mutation of APP (APPswe) with two FAD-PS1 variants that differentially accelerate amyloid pathology in the brain"
+    note: "the abstract does not name the PS1 variants or the line; MGI curated amyloid beta deposits for Tg(APPswe,PSEN1dE9)85Dbo from this paper"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe co-expressed with FAD-PS1 variants"
+    reference: PMID:14645205
+    snippet: "the shift in Abeta42 : 40 ratios associated with the expression of FAD-PS1 variants is due to a specific elevation in the steady-state levels of Abeta42, while maintaining a constant level of Abeta40"
+    note: "Abeta42 only, Abeta40 constant; the abstract does not name the PS1 variants or the line"
+
+  # ------------------------------------------------------------------ PMID:18701698 Hickman 2008
+  - mp_id: MP:0003691
+    mp_label: abnormal microglial cell physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PS1-APP"
+    age: "old mice (ages studied: 1.5, 3, 8 and 14 months)"
+    reference: PMID:18701698
+    snippet: "microglia from old PS1-APP mice, but not from younger mice, have a twofold to fivefold decrease in expression of the Abeta-binding scavenger receptors"
+    note: "lower expression of Abeta-binding receptors and Abeta-degrading enzymes in freshly isolated microglia; not in younger mice"
+  - mp_id: MP:0014433
+    mp_label: increased cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "PS1-APP"
+    reference: PMID:18701698
+    snippet: "PS1-APP microglia had a 2.5-fold increase in the proinflammatory cytokines IL-1beta (interleukin-1beta) and tumor necrosis factor alpha (TNFalpha)"
+    note: "expression in freshly isolated microglia, measured by quantitative PCR"
+
+  # ------------------------------------------------------------------ PMID:30936558 Zhang 2019
+  - mp_id: MP:0008007
+    mp_label: abnormal cellular replicative senescence
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 ('AD mouse models' in the abstract)"
+    reference: PMID:30936558
+    snippet: "Aβ plaque-associated Olig2- and NG2-expressing oligodendrocyte progenitor cells (OPCs), but not astrocytes, microglia, or oligodendrocytes, exhibit a senescence-like phenotype"
+    note: "senescence-like phenotype of plaque-associated oligodendrocyte progenitor cells; closest MP term"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 ('AD mice' in the abstract)"
+    reference: PMID:30936558
+    snippet: "Senolytic treatment of AD mice selectively removed senescent cells from the plaque environment, reduced neuroinflammation, lessened Aβ load, and ameliorated cognitive deficits."
+    note: "baseline stated in an intervention sentence; full text: male mice of stock 034832"
+
+  # ------------------------------------------------------------------ PMID:27457264 Mao 2016
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 (APP/PS1); full text says homozygous"
+    background: "B6C3 (strain name B6C3-Tg(APPswe,PSEN1dE9)85Dbo/J in the full text)"
+    age: "4.5 months at the start of 6 weeks of treatment"
+    reference: PMID:27457264
+    snippet: "intranasal insulin improves cognitive deficits, ameliorates defective brain insulin signaling, and strongly reduces β-amyloid (Aβ) production and plaque formation after 6 weeks of treatment in 4.5-month-old APPswe/PS1dE9 (APP/PS1) mice"
+    note: "baseline stated in an intervention sentence; full text: female mice produced at Nanjing University from JAX 004462"
+
+  # ------------------------------------------------------------------ PMID:19428625 O'Leary 2009
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    sex: both
+    age: "16 months"
+    reference: PMID:19428625
+    snippet: "APPswe/PS1dE9 mice showed impaired acquisition learning using measures of latency, distance traveled, errors and hole deviation scores, and were less likely to use the spatial search strategy to locate the escape hole than wild-type mice."
+    note: "Barnes maze"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    sex: both
+    age: "16 months"
+    reference: PMID:19428625
+    snippet: "APPswe/PS1dE9 mice also showed a deficit in memory in probe tests on the Barnes maze relative to wild-type mice."
+  - mp_id: MP:0014115
+    mp_label: cognitive inflexibility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    sex: both
+    age: "16 months"
+    reference: PMID:19428625
+    snippet: "Learning and memory deficits, however, were not found during reversal training and reversal probe tests."
+    note: "reversal learning on the Barnes maze, closest MP term; males had smaller reversal effects than wild-type males, females did not differ"
+
+  # ------------------------------------------------------------------ PMID:25611954 Zhou 2015
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "middle-aged"
+    reference: PMID:25611954
+    snippet: "chronic treatment of SP600125 for 12 weeks potently inhibited JNK activation, which resulted in a marked improvement of behavioral measures of cognitive deficits"
+    note: "baseline stated in an intervention sentence"
+
+  # ------------------------------------------------------------------ PMID:25158693 Francois 2014
+  - mp_id: MP:0014433
+    mp_label: increased cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswePS1dE9 (hemizygous per the full text)"
+    background: "B6C3 (hemizygous B6C3-Tg males bred to B6C3F1 females)"
+    age: "12 months"
+    reference: PMID:25158693
+    snippet: "12-month old APPswePS1dE9 mice had higher levels of IL-1β and TNF-α, a greater inhibition of the mTOR signaling pathway and lower levels of Beclin-1 expression both in cortex and hippocampus"
+    note: "IL-1β and TNF-α by ELISA in cortex and hippocampus"
+  - mp_id: MP:0008260
+    mp_label: abnormal autophagy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswePS1dE9 (hemizygous per the full text)"
+    background: "B6C3 (hemizygous B6C3-Tg males bred to B6C3F1 females)"
+    reference: PMID:25158693
+    snippet: "these transgenic mice displayed a large accumulation of autophagic vesicles within dystrophic neurons in cortex and hippocampus, indicating a terminal failure in the autophagic process"
+
+  # ------------------------------------------------------------------ PMID:23833271 Snellman 2013
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP(swe)-PS1(dE9)"
+    age: "9 months"
+    reference: PMID:23833271
+    snippet: "no increases in (11)C-PIB retention were observed in aging Tg2576 or APP(swe)-PS1(dE9) mice in vivo, although in the latter, extensive Aβ deposition was already observed at 9 mo of age with immunohistochemistry"
+    note: "seen by immunohistochemistry; not detected as increased 11C-PIB retention by PET up to 18-22 months"
+
+  # ------------------------------------------------------------------ PMID:27400725 Minter 2016
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1ΔE9"
+    background: "C57BL/6"
+    age: "9 months"
+    reference: PMID:27400725
+    snippet: "This finding correlated with partial rescue of spatial learning and memory impairments in the Morris water maze in comparison to APPSWE/PS1ΔE9 mice."
+    note: "stated as the comparator of the IFNAR1-/- cross"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1ΔE9"
+    background: "C57BL/6"
+    age: "9 months"
+    reference: PMID:27400725
+    snippet: "This finding correlated with partial rescue of spatial learning and memory impairments in the Morris water maze in comparison to APPSWE/PS1ΔE9 mice."
+    note: "stated as the comparator of the IFNAR1-/- cross"
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1ΔE9"
+    background: "C57BL/6"
+    age: "9 months"
+    reference: PMID:27400725
+    snippet: "immunohistochemistry displayed enhanced astrocyte reactivity but attenuated microgliosis surrounding amyloid plaque deposits in APPSWE/PS1ΔE9 x IFNAR1(-/-) mice in comparison to APPSWE/PS1ΔE9 mice"
+    note: "stated as the comparator of the IFNAR1-/- cross"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1ΔE9"
+    background: "C57BL/6"
+    age: "9 months"
+    reference: PMID:27400725
+    snippet: "immunohistochemistry displayed enhanced astrocyte reactivity but attenuated microgliosis surrounding amyloid plaque deposits in APPSWE/PS1ΔE9 x IFNAR1(-/-) mice in comparison to APPSWE/PS1ΔE9 mice"
+    note: "stated as the comparator of the IFNAR1-/- cross, in which plaque deposition was maintained"
+
+  # ------------------------------------------------------------------ PMID:21788993 Xiong 2011
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    age: "before 6 months"
+    reference: PMID:21788993
+    snippet: "The pre-mature death rate of transgenic mice was approximately 35% before 6-month age"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    age: "before 6 months"
+    reference: PMID:21788993
+    snippet: "high levels of Aβ(1-40) and Aβ(1-42) were detected in these dead mice brains with a ratio of 1:10"
+    note: "in the brains of the mice that died early"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    age: "6 months; worse at 12 months"
+    reference: PMID:21788993
+    snippet: "Behavioral tests showed that transgenic mice had significant memory deficits at 6-month age compared to wild-type controls, and the deficits were exacerbated at 12-month age with more errors."
+    note: "radial arm water maze; term as MGI curated the same task from PMID:18790549"
+  - mp_id: MP:0003674
+    mp_label: oxidative stress
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    reference: PMID:21788993
+    snippet: "8-OHdG, the biomarker of DNA oxidative damage, showed a trend of increase in the blood of transgenic mice, but with no significant difference, as compared with the wild-type mice"
+    note: "blood 8-OHdG only: a trend, not significant"
+
+  # ------------------------------------------------------------------ PMID:27439903 Huang 2016
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "Aged APP/PS1 mice had reference memory deficits as well as anxiety, hyperactivity, and social interaction impairment."
+    note: "abstract says 'reference memory deficits' without naming the task; MP has reference-memory terms only for spatial reference memory"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "Aged APP/PS1 mice had reference memory deficits as well as anxiety, hyperactivity, and social interaction impairment."
+  - mp_id: MP:0001399
+    mp_label: hyperactivity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "Aged APP/PS1 mice had reference memory deficits as well as anxiety, hyperactivity, and social interaction impairment."
+  - mp_id: MP:0002557
+    mp_label: abnormal social/conspecific interaction behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "Aged APP/PS1 mice had reference memory deficits as well as anxiety, hyperactivity, and social interaction impairment."
+    note: "social interaction impairment"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "there was obvious deposition of amyloid plaques in the dorsal hippocampus with decreased expression of insulin-degrading enzyme"
+  - mp_id: MP:0020083
+    mp_label: decreased hippocampus volume
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte atrophy were also observed in aged APP/PS1 mice"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte atrophy were also observed in aged APP/PS1 mice"
+    note: "hippocampus"
+  - mp_id: MP:0002182
+    mp_label: abnormal astrocyte morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwe/PS1dE9 (APP/PS1)"
+    sex: male
+    age: "24 months"
+    reference: PMID:27439903
+    snippet: "decreases in hippocampal volume, neuronal number and synaptophysin expression, and astrocyte atrophy were also observed in aged APP/PS1 mice"
+    note: "astrocyte atrophy in the hippocampus"
+
+  # ------------------------------------------------------------------ PMID:21513747 Zhang 2011
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 double transgenic"
+    age: "12 months"
+    reference: PMID:21513747
+    snippet: "the middle-aged APPswe/PS1dE9 mice exhibited spatial learning and memory deficits in the water maze test and long-term contextual memory deficits in the step-down passive avoidance test"
+    note: "water maze"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 double transgenic"
+    age: "12 months"
+    reference: PMID:21513747
+    snippet: "the middle-aged APPswe/PS1dE9 mice exhibited spatial learning and memory deficits in the water maze test and long-term contextual memory deficits in the step-down passive avoidance test"
+    note: "water maze"
+  - mp_id: MP:0004000
+    mp_label: impaired passive avoidance behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 double transgenic"
+    age: "12 months"
+    reference: PMID:21513747
+    snippet: "the middle-aged APPswe/PS1dE9 mice exhibited spatial learning and memory deficits in the water maze test and long-term contextual memory deficits in the step-down passive avoidance test"
+    note: "step-down passive avoidance (long-term contextual memory)"
+
+  # ------------------------------------------------------------------ PMID:22342520 Zhang 2012
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "2.5 and 3.5 months"
+    reference: PMID:22342520
+    snippet: "We found that only soluble Aβ, not insoluble Aβ, was detected in these preplaque APPswe/PS1dE9 mice."
+    note: "mice described as preplaque; insoluble Aβ not detected"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "2.5 and 3.5 months"
+    reference: PMID:22342520
+    snippet: "We found that only soluble Aβ, not insoluble Aβ, was detected in these preplaque APPswe/PS1dE9 mice."
+    note: "soluble Aβ only"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "2.5 months"
+    reference: PMID:22342520
+    snippet: "APPswe/PS1dE9 mice 2.5 months of age did not show any significant changes in the measures of cognitive function, oxidative stress, and cholinergic function"
+    note: "cognitive function was measured in the Morris water maze"
+  - mp_id: MP:0003674
+    mp_label: oxidative stress
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "2.5 months"
+    reference: PMID:22342520
+    snippet: "APPswe/PS1dE9 mice 2.5 months of age did not show any significant changes in the measures of cognitive function, oxidative stress, and cholinergic function"
+  - mp_id: MP:0021012
+    mp_label: decreased acetylcholine level
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "2.5 months"
+    reference: PMID:22342520
+    snippet: "APPswe/PS1dE9 mice 2.5 months of age did not show any significant changes in the measures of cognitive function, oxidative stress, and cholinergic function"
+    note: "cholinergic function (acetylcholine, choline acetyltransferase) unchanged"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "3.5 months"
+    reference: PMID:22342520
+    snippet: "3.5-month-old APPswe/PS1dE9 mice exhibited spatial memory impairment in the Morris water maze"
+  - mp_id: MP:0003674
+    mp_label: oxidative stress
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "3.5 months"
+    reference: PMID:22342520
+    snippet: "accompanied by significantly decreased acetylcholine (ACh), choline acetyltransferase (ChAT), superoxide dismutase (SOD), and glutathione peroxidase (GSH-px) as well as increased malondialdehyde (MDA) and protein carbonyls"
+    note: "lower SOD and GSH-px, higher MDA and protein carbonyls"
+  - mp_id: MP:0021012
+    mp_label: decreased acetylcholine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    age: "3.5 months"
+    reference: PMID:22342520
+    snippet: "accompanied by significantly decreased acetylcholine (ACh), choline acetyltransferase (ChAT), superoxide dismutase (SOD), and glutathione peroxidase (GSH-px) as well as increased malondialdehyde (MDA) and protein carbonyls"
+    note: "choline acetyltransferase also decreased"
+
+  # ------------------------------------------------------------------ PMID:28430602 Ma 2017
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PSEN1dE9 (APP/PS1)"
+    age: "16 to 17 months"
+    reference: PMID:28430602
+    snippet: "effectively alleviated the impairment of spatial learning ability in middle-aged APP/PS1 mice as evaluated using the Morris water maze"
+    note: "baseline stated in an intervention sentence"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PSEN1dE9 (APP/PS1)"
+    age: "16 to 17 months"
+    reference: PMID:28430602
+    snippet: "FLX delayed the progression of neuronal loss in the hippocampal DG in middle-aged AD mice"
+    note: "hippocampal dentate gyrus; baseline stated in an intervention sentence"
+
+  # ------------------------------------------------------------------ PMID:32109514 Wei 2020
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    reference: PMID:32109514
+    snippet: "AKBA treatment resulted in a significant improvement of learning and memory deficits"
+    note: "baseline stated in an intervention sentence; task not named"
+
+  # ------------------------------------------------------------------ PMID:24445040 Koivisto 2014
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    age: "before 14 months (behavioral testing preceded sacrifice at 14 months)"
+    reference: PMID:24445040
+    snippet: "Transgenic mice, fed with control chow, showed poor spatial learning, hyperactivity in exploring a novel cage and reduced preference to explore novel odors."
+  - mp_id: MP:0001399
+    mp_label: hyperactivity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    age: "before 14 months (behavioral testing preceded sacrifice at 14 months)"
+    reference: PMID:24445040
+    snippet: "Transgenic mice, fed with control chow, showed poor spatial learning, hyperactivity in exploring a novel cage and reduced preference to explore novel odors."
+    note: "in a novel cage"
+  - mp_id: MP:0003462
+    mp_label: abnormal response to novel odor
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    age: "before 14 months (behavioral testing preceded sacrifice at 14 months)"
+    reference: PMID:24445040
+    snippet: "Transgenic mice, fed with control chow, showed poor spatial learning, hyperactivity in exploring a novel cage and reduced preference to explore novel odors."
+    note: "reduced preference to explore novel odors"
+
+no_phenotype:
+  - reference: PMID:11337275
+    reason: NO_PHENOTYPE_STATED
+    note: "Compares strategies for making double-transgenic founders (transgene copy number and expression); no phenotype of the mice."
+  - reference: PMID:28874832
+    reason: INTERVENTION_ONLY
+    note: "Effects of early post-natal antibiotic treatment; male mice of stock 034829 on the hybrid background per the full text."
+  - reference: PMID:30876953
+    reason: INTERVENTION_ONLY
+    note: "Effects of EGCG/ascorbic acid nanoparticles."
+  - reference: PMID:19130883
+    reason: INTERVENTION_ONLY
+    note: "Effects of DHA- and cholesterol-containing diets at 8 and 15 months."
+  - reference: PMID:17596449
+    reason: INTERVENTION_ONLY
+    note: "Effects of hemizygous deletion of Ttr on Abeta levels and deposition."
+  - reference: PMID:27033548
+    reason: NO_PHENOTYPE_STATED
+    note: "The abstract speaks of 'mouse models' without naming this one; findings are on C1q, C3 and CR3 inhibition."
+  - reference: PMID:19779148
+    reason: INTERVENTION_ONLY
+    note: "Effects of sleep deprivation, orexin and an orexin receptor antagonist; the model is not named in the abstract."
+  - reference: PMID:31915375
+    reason: NO_PHENOTYPE_STATED
+    note: "Human cohorts only; mice are not mentioned in the abstract."
+  - reference: PMID:29293211
+    reason: INTERVENTION_ONLY
+    note: "Effects of injected ASC specks, ASC deficiency and an anti-ASC antibody."
+  - reference: PMID:23623698
+    reason: INTERVENTION_ONLY
+    note: "Effects of Cd33 knock-out; stock 034832 on C57BL/6 per the full text."
+  - reference: PMID:23889921
+    reason: INTERVENTION_ONLY
+    note: "Effects of topiramate and levetiracetam; the baseline is named only as 'behavioral deficits'."
+  - reference: PMID:31838720
+    reason: INTERVENTION_ONLY
+    note: "Effects of EGCG in APP/PS1 mice on a high-fat diet; no finding in untreated mice on normal chow."
+
+observations:
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Seizures depend on background according to the catalog itself. The record of the hybrid
+      stock (034829, B6;C3H) says hemizygotes on C57BL/6;C3H (B6C3) "do not exhibit any seizure
+      phenotype", while hemizygotes on congenic C57BL/6 (N9) have a high incidence of seizures
+      (25% at 3 to 3.5 months, 55% by 4.5 months, by video-EEG) with 10-15% mortality, and at
+      N13 on C57BL/6J show epileptiform discharges and 38% mortality (record of 034832). The GQC
+      summaries agree with the two backgrounds (034829 a C57BL/6J x C3H/HeJ cross, 034832
+      coisogenic C57BL/6J). No paper abstract in this part tests the two backgrounds side by side.
+    phenotypes: [MP:0002064, MP:0002083, MP:0004994]
+    references: ["MMRRC:034829-JAX", "MMRRC:034832-JAX"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Both catalog records say the mice show "a slight alteration in their tail phenotype"
+      that is believed to be due to the mixed genetic background and not to the transgene. The
+      sentence is identical in the record of the congenic C57BL/6J stock (034832), which is not
+      a mixed background, so it was probably copied from the hybrid record and may not apply
+      there. Rests on one catalog sentence; no paper in this part mentions the tail.
+    phenotypes: [MP:0002111]
+    references: ["MMRRC:034829-JAX", "MMRRC:034832-JAX"]
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      Early mortality differs between backcross generations and colonies. The 034832 record
+      gives 10-15% mortality at N9 on C57BL/6 and 38% (6 of 16) at N13 on C57BL/6J, the latter
+      during a video-EEG study, so generation, colony and procedure all differ. PMID:21788993
+      reports a premature death rate of about 35% before 6 months without stating the
+      background in the abstract. The hybrid record (034829) mentions no mortality. A lead only:
+      the catalog figures come from two cited papers, not from one comparison.
+    phenotypes: [MP:0002083]
+    references: ["MMRRC:034832-JAX", "MMRRC:034829-JAX", "PMID:21788993"]
+  - kind: CATALOG_MISMATCH
+    summary: >-
+      Onset of amyloid deposition. Both catalog records give beta-amyloid deposits "by six to
+      seven months", whereas PMID:17029828 finds Abeta deposition by 4 months and PMID:19747158
+      plaques at 4 months; PMID:15755686 and PMID:24887203 describe visible or early plaques at
+      6 months, and PMID:22342520 and PMID:24887203 call 2.5 to 3.5 months preplaque. The catalog
+      wording is an upper bound, so this is an earlier onset than the catalog suggests rather
+      than a contradiction. Backgrounds are not stated in these abstracts.
+    phenotypes: [MP:0003329]
+    references: ["MMRRC:034829-JAX", "MMRRC:034832-JAX", "PMID:17029828", "PMID:19747158", "PMID:15755686", "PMID:24887203", "PMID:22342520"]
+  - kind: DISCORDANCE
+    summary: >-
+      Age at which cognitive deficits appear. PMID:15755686 found double-transgenic mice
+      indistinguishable from nontransgenic mice in all cognitive measures (Morris water maze,
+      repeated reversal, radial water maze) at 6 months, with deficits only at 18 months. Other
+      papers report deficits much earlier: spatial memory impairment in the Morris water maze at
+      3.5 months but not 2.5 months (PMID:22342520), radial arm water maze deficits that were
+      partly age-independent in a study of 3- to 12-month-old mice (PMID:18790549), memory
+      deficits in the same task at 6 months (PMID:21788993), impaired cognitive ability at 6
+      months (PMID:24887203), and cognitive deficits in mice treated from 4.5 months
+      (PMID:27457264, mice bred in Nanjing from JAX 004462 and called homozygous). None of the
+      abstracts states the background; tasks and colonies differ.
+    phenotypes: [MP:0008414, MP:0014114]
+    references: ["PMID:15755686", "PMID:22342520", "PMID:18790549", "PMID:21788993", "PMID:24887203", "PMID:27457264"]
+  - kind: DISCORDANCE
+    summary: >-
+      Insoluble Abeta at about 3 months. PMID:24887203 detected elevated insoluble Abeta(1-42)
+      in brain extracts as early as 3 months, before plaques, whereas PMID:22342520 detected
+      only soluble and no insoluble Abeta at 2.5 and 3.5 months. Both call this age preplaque.
+      Extraction methods and backgrounds are not given in the abstracts.
+    phenotypes: [MP:0021150, MP:0003329]
+    references: ["PMID:24887203", "PMID:22342520"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Retinal plaques "appeared earlier and in greater numbers in females than in male tg
+      littermate mice" (PMID:18791173). One sentence of the abstract; ages of onset per sex are
+      not given.
+    phenotypes: [MP:0003329]
+    references: ["PMID:18791173"]
+  - kind: SEX_EFFECT
+    summary: >-
+      On the Barnes maze at 16 months, acquisition and probe deficits were found in both sexes,
+      but in reversal training male APPswe/PS1dE9 mice had smaller reversal effects than male
+      wild-type mice while females of the two genotypes did not differ (PMID:19428625).
+    phenotypes: [MP:0014115, MP:0012307]
+    references: ["PMID:19428625"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Within single papers the cognitive phenotype is age-dependent: absent at 6 and present at
+      18 months (PMID:15755686); absent at 2.5 and present at 3.5 months, together with oxidative
+      stress and reduced acetylcholine (PMID:22342520); present at 6 months and worse at 12 months
+      (PMID:21788993); and partly age-related, partly age-independent (PMID:18790549).
+    phenotypes: [MP:0008414, MP:0003674, MP:0021012]
+    references: ["PMID:15755686", "PMID:22342520", "PMID:21788993", "PMID:18790549"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Inflammation follows plaques in a fixed order in PMID:19747158: plaques and microglial
+      clusters at 4 months, clustered astrocytes after 6 months, TNF-alpha at 8 months and
+      IL-1 beta, IL-6 and MCP-1 at 10 months. PMID:25158693 finds higher IL-1β and TNF-α at 12
+      months, and PMID:18701698 finds reduced expression of Abeta-clearance genes only in
+      microglia of old mice, not of younger ones.
+    phenotypes: [MP:0008918, MP:0003354, MP:0014433, MP:0003691]
+    references: ["PMID:19747158", "PMID:25158693", "PMID:18701698"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Assay-dependent findings. In PMID:18790549 transient LTP was impaired while sustained LTP
+      and basal synaptic transmission in hippocampal slices were unaltered. In PMID:23833271
+      extensive Abeta deposition was seen by immunohistochemistry at 9 months, yet 11C-PIB PET
+      retention did not increase with age, which the authors relate to the structure of the
+      plaques in this model.
+    phenotypes: [MP:0001473, MP:0002206, MP:0003329]
+    references: ["PMID:18790549", "PMID:23833271"]
+  - kind: OTHER
+    summary: >-
+      Provenance and zygosity. The full-text statement of PMID:27457264 calls the mice
+      "Homozygous APPswe/PS1dE9" of JAX stock 004462 (B6C3) and says the females studied were
+      produced by the Model Animal Research Center of Nanjing University; both catalog records
+      give homozygotes as "Not evaluated". Whether these mice were truly homozygous, and on
+      which background the Nanjing colony is kept, cannot be told from the pack.
+    phenotypes: [MP:0014114]
+    references: ["PMID:27457264", "MMRRC:034829-JAX"]
+  - kind: OTHER
+    summary: >-
+      Astrocytes: clustered GFAP-positive astrocytes and reactive gliosis around plaques from
+      about 6 months (PMID:19747158, PMID:22262260), but "astrocyte atrophy" in the hippocampus
+      of 24-month-old males (PMID:27439903). Different ages and measures; noted because the
+      table will show astrocytosis next to abnormal astrocyte morphology.
+    phenotypes: [MP:0003354, MP:0002183, MP:0002182]
+    references: ["PMID:19747158", "PMID:22262260", "PMID:27439903"]
+  - kind: OTHER
+    summary: >-
+      Catalog cross-reference. The record of 034829 refers the reader to "MMRRC 034828" for the
+      seizure-prone C57BL/6 congenic, but the congenic stock of this model in the pack is
+      034832; the number in the text may be a typing error or an older stock number.
+    phenotypes: [MP:0002064]
+    references: ["MMRRC:034829-JAX"]
