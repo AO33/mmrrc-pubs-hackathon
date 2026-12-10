@@ -14,6 +14,13 @@ DATA = ROOT / "data"
 
 @dataclass
 class Strain:
+    """An allele (or allele set) on one genetic background, as the MMRRC uses the word.
+
+    The alleles are the model's; the strain adds the ``background`` and the
+    stock number (``mmrrc_id`` and ``center``) the catalog distributes it under.
+    Two strains of one model carry the same alleles on different backgrounds.
+    """
+
     mmrrc_id: int
     center: str
     label: str

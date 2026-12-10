@@ -5,11 +5,11 @@
 <!--
 Rendered by `strainmech prompt <slug>` from a spec in
 templates/strain_research/ that names a `model` and no `stock`. The sibling of
-templates/strain_research.md: that prompt asks about one stock on one
-background and treats the other backgrounds as comparators; this one asks about
-the allele set on every background it has been studied on, and treats the
-background as the variable. Sections 2, 5, 6 and 8, the intervention block and
-the "everything else" block are the stock template's text; keep them in step
+templates/strain_research.md: that prompt asks about one strain — the allele
+set on one background — and treats the other strains as comparators; this one
+asks about every strain that carries the allele set, and treats the background
+as the variable. Sections 2, 5, 6 and 8, the intervention block and
+the "everything else" block are the strain template's text; keep them in step
 when either changes.
 -->
 
@@ -17,20 +17,27 @@ when either changes.
 - **Genotype:** {genotype}
 - **Alleles and how they were made:** {allele_notes}
 
-The MMRRC distributes this genotype as:
+**Terms.** In the MMRRC's usage, and throughout this prompt, a **strain** is an
+allele (or allele set) on a genetic background. **Genotype** here means the
+allele set alone, with no background implied: this genotype on two backgrounds
+is two strains. A **stock number** is the catalogue number under which a
+repository distributes one strain. The **common name** names the genotype and
+does not say which strain a paper used.
 
-{stocks_and_backgrounds}
+The MMRRC distributes this genotype as the following strains:
+
+{distributed_strains}
 
 ## Target question
 
 dismech records animal models and links each one to the mechanism nodes of a
-human disease it informs. A phenotype belongs to a genotype *on a background*:
-the same alleles carried on a different strain background are a different
-animal, and can differ in the onset, severity or presence of what they show.
+human disease it informs. A phenotype belongs to a strain — a genotype *on a
+background*: the same alleles carried on a different background are a different
+strain, and can differ in the onset, severity or presence of what they show.
 
-This report is about **every mouse that carries this genotype, on whatever
-background** — the distributed stocks listed above, and any backcross or
-intercross made in an individual laboratory. Report **what has been observed in
+This report is about **every strain that carries this genotype** — the
+distributed strains listed above, and any strain made by backcross or intercross
+in an individual laboratory. Report **what has been observed in
 carriers of this genotype, on which background, at what age, in which sex, and
 with what reproducibility**, so that a reader can see which findings travel with
 the genotype and which belong to one background. Report separately **what has
@@ -49,22 +56,23 @@ MMRRC catalogue, a vendor datasheet) rather than on a paper, say which record an
 do not present it as literature.
 
 Where the literature is empty, write that it is empty. Do not fill a gap with a
-plausible finding from a related line.
+plausible finding from a different genotype.
 
 ---
 
-### 1. Which background is each paper on?
+### 1. Which strain is each paper about?
 
 This is the first question and it governs every answer after it. Most papers
 name this model by its common name and say nothing else; a finding from such a
-paper is a finding about the genotype on an unknown background, and must be
-carried through the report as that.
+paper is a finding about the genotype on an unknown background — a strain that
+cannot be identified — and must be carried through the report as that.
 
-Place every paper you use on a background, and say how:
+The genotype is fixed, so placing a paper on a background identifies its
+strain. Place every paper you use on a background, and say how:
 
 - `stock number` — the paper cites an MMRRC number, an RRID, or the equivalent
   stock number at another repository. Quote the sentence. This places the paper
-  on that stock's background as distributed.
+  on the strain that stock number is distributed as.
 - `nomenclature` — the paper gives the full strain name.
 - `stated` — the paper describes the background in words ("congenic on",
   "backcrossed N generations to", "maintained on a mixed"). Quote it, with the
@@ -75,8 +83,8 @@ Place every paper you use on a background, and say how:
 
 Then report:
 
-- Every distinct background this genotype has been studied on, with the papers
-  on each. Include backgrounds no repository distributes — a laboratory's own
+- Every distinct strain — every background this genotype has been studied on —
+  with the papers on each. Include strains no repository distributes — a laboratory's own
   backcross to another inbred strain, an F1 or F2 cross, a collaborative-cross
   or diversity panel.
 - The papers that study the genotype on **more than one background in the same
@@ -86,7 +94,7 @@ Then report:
   congenic stock number described as mixed, or the reverse). Report the
   disagreement; do not resolve it silently.
 - The originating publication for the allele, the background it was made and
-  first characterised on, and how each distributed stock was derived from it.
+  first characterised on, and how each distributed strain was derived from it.
 - The MGI allele identifier for each allele. Give an identifier only if you
   read it from MGI; otherwise say it was not found.
 
@@ -120,7 +128,7 @@ different genotype. Report them only in section 6, and say what the cross added.
 
 {intervention_required}
 
-Where the line needs an intervention — a toxin, a tamoxifen course, a driver
+Where the genotype needs an intervention — a toxin, a tamoxifen course, a driver
 cross, an injury model, an infection, a diet — that intervention is part of
 every phenotype it has, and a phenotype reported without it is a different
 claim. Report, with citations:
@@ -138,15 +146,15 @@ claim. Report, with citations:
   non-carrier littermate is the control that matters, and a reported effect of
   the agent alone belongs here.
 - Where the intervention is reported to be lethal, toxic or to need a reduced
-  dose, say so: that is the practical limit on what the line can be asked.
+  dose, say so: that is the practical limit on what the genotype can be asked.
 
-Keep the line's own phenotype apart from the consequence of the intervention.
+Keep the genotype's own phenotype apart from the consequence of the intervention.
 An unmanipulated carrier may be entirely normal; that is a finding, and it is
 not the same finding as what happens after the intervention.
 
 #### What each background brings
 
-For each background from section 1, report what it contributes independently of
+For each strain from section 1, report what its background contributes independently of
 this genotype. Keep three things apart, because they are different claims:
 
 - **The background changes what the genotype does** — onset, severity or
@@ -175,7 +183,7 @@ background difference.
 Cover each of the following too, and say where the literature is silent:
 
 - **Zygosity.** Which findings are homozygous, which heterozygous, which
-  hemizygous for a transgene? Where the line is maintained hemizygous, what is
+  hemizygous for a transgene? Where the genotype is maintained hemizygous, what is
   the reported phenotype of homozygotes?
 - **Background variants.** The comparison between backgrounds is reported above; here,
   name, for each background, any passenger mutation or segregating variant it carries that
@@ -188,20 +196,20 @@ Cover each of the following too, and say where the literature is silent:
   progressive, give the earliest age at which it is detectable and the age at
   which it is reported as established.
 - **Drift and copy-number loss.** Is there published or vendor-documented genetic
-  drift, transgene silencing, or copy-number loss in this line over passages or
+  drift, transgene silencing, or copy-number loss in carriers of this genotype over passages or
   between colonies? Does the literature report a change in phenotype severity
   attributed to it?
 - **Husbandry and environment.** Diet, housing, handling, pathogen status,
   microbiome, breeding scheme, or anaesthesia reported to change a readout in
-  this line.
+  carriers of this genotype.
 - **Penetrance and variability.** Where reported, give penetrance and
   between-animal variability, and the cohort sizes behind the main findings.
 
-### 4. The phenotype catalogue, by background
+### 4. The phenotype catalogue, by strain
 
 This is the body of the report. Give one block per distinct phenotype, grouped
-by organ system or domain, and within each block one row per background on
-which it was measured — including a row for `unplaced` papers:
+by organ system or domain, and within each block one row per strain — per
+background on which it was measured — including a row for `unplaced` papers:
 
 | field | content |
 |---|---|
@@ -214,7 +222,7 @@ which it was measured — including a row for `unplaced` papers:
 | age | age or age range at measurement |
 | sex | sexes studied |
 | zygosity | homozygous, heterozygous or hemizygous, as the paper states it |
-| control | non-carrier littermates, or purchased or separately bred wild-type of a named strain |
+| control | non-carrier littermates, or purchased or separately bred wild-type of a named inbred strain |
 | intervention | the protocol from section 3 that this result required, with dose and timing, or `none` where the phenotype is constitutive |
 | reference | PMID or DOI |
 | quote | the verbatim sentence carrying the result |
@@ -250,18 +258,18 @@ observation it is, and say whether any publication supports it.
 ### 5. What was looked for and not found
 
 - Phenotypes explicitly reported as absent, unchanged, or not detected in this
-  line, with the background they were looked for on, the assay used and its
+  genotype, with the background they were looked for on, the assay used and its
   sensitivity where stated. A phenotype absent on one background and present on
   another belongs in section 4 as `differs by background`, not here.
-- Phenotypes of the human disease that this line is reported **not** to
+- Phenotypes of the human disease that this genotype is reported **not** to
   reproduce.
-- Published failures to replicate a phenotype previously reported in this line,
+- Published failures to replicate a phenotype previously reported in this genotype,
   and any stated explanation.
 
 ### 6. Interventions and rescue
 
 - Treatments, genetic crosses, dietary or environmental manipulations tested in
-  this line, and what each changed. Give the direction and the timing of
+  carriers of this genotype, and what each changed. Give the direction and the timing of
   initiation.
 - Where a treatment effective in humans was tested, say whether it worked here.
   Where a treatment that worked here failed in humans, say that too.
@@ -280,8 +288,8 @@ The mechanism nodes a link may target:
 
 For each node, report what this genotype shows that bears on it, **and on which
 backgrounds that was shown**, and then propose the link field by field using the
-definitions below. A link is curated against a stock, so say for each proposed
-link whether the evidence supports it for every distributed stock, for one of
+definitions below. A link is curated against a strain, so say for each proposed
+link whether the evidence supports it for every distributed strain, for one of
 them only, or only for animals whose background could not be placed. Where this genotype bears on
 no node in that list, say so rather than stretching one to fit. Where it bears
 on a mechanism the list does not contain, describe the mechanism in words — do
@@ -296,8 +304,8 @@ not invent a node name.
 Beyond those, name what the genotype structurally cannot show: compartments the
 mouse lacks, human-specific biology absent from it, quantities the readouts
 stand in for rather than measure, and features the organism could express that
-this line simply does not. Keep those two apart — an organism that cannot have
-the feature and a line that merely does not show it are different claims and are
+this genotype simply does not. Keep those two apart — an organism that cannot have
+the feature and a genotype that merely does not show it are different claims and are
 recorded differently.
 
 ### 9. Assessment
@@ -307,7 +315,7 @@ recorded differently.
   evidence for.
 - The findings that travel with the genotype, the findings that belong to a
   background, and the findings that cannot yet be told apart. Three lists.
-- For each distributed stock: what a curator may claim about that stock
+- For each distributed strain: what a curator may claim about that strain
   specifically, and what they may claim only about the genotype.
 - The comparison between backgrounds that has not been made and most needs to
   be.

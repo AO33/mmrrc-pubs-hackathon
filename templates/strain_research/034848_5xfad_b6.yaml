@@ -36,9 +36,10 @@ allele_notes: >-
 anchors_to_avoid: |-
   Three confusions to rule out explicitly, and to report as ruled out:
 
-  - **034840, the mixed B6;SJL stock of the same transgene.** This is the single
-    most likely source of a wrong attribution, because much of the published
-    5XFAD work predates or ignores the congenic line. Any paper you cannot place
+  - **034840, the same transgene on a mixed B6;SJL background — a different
+    strain.** This is the single most likely source of a wrong attribution,
+    because much of the published 5XFAD work predates or ignores the congenic
+    strain. Any paper you cannot place
     on one background or the other must be reported as unplaced, not assigned.
   - **Other amyloid or amyloid-plus-tau lines in the same catalogue family** —
     3xTg-AD (MMRRC 034830) and APP/PS1 85Dbo (034829, 034832). Findings from
@@ -47,8 +48,8 @@ anchors_to_avoid: |-
     background, or crossed to a tau line. A cross is a different model; report
     it separately and say what the cross added.
 
-  Do not treat "5XFAD" in a paper's title as evidence about this stock. Quote
-  the sentence that names the stock, the nomenclature or the background.
+  Do not treat "5XFAD" in a paper's title as evidence about this strain. Quote
+  the sentence that names the stock number, the nomenclature or the background.
 
 intervention_required: |-
   None. The phenotype of this line is constitutive and age-driven: a hemizygous
@@ -62,11 +63,11 @@ intervention_required: |-
     depends on it.
 
 background_and_confounds: |-
-  The background is the point of this stock's existence, so treat it as a
+  The background is what makes this strain a strain of its own, so treat it as a
   finding rather than as metadata.
 
   - Report any published comparison of this congenic line against the mixed
-    B6;SJL stock, on any readout.
+    B6;SJL strain, on any readout.
   - SJL carries a retinal degeneration allele at Pde6b. Report whether the
     literature discusses vision loss as a confound for the visual and
     spatial-learning tasks used to phenotype 5XFAD, and whether moving to the

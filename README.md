@@ -38,7 +38,9 @@ keeps the provenance of every hit:
 | Catalog reference | Listed on the MMRRC Strain Detail Sheet | What the catalog already has |
 
 Two units are kept apart on purpose. A **model** is an allele set under its
-common name ("5XFAD"); a **strain** is one MMRRC stock on one background. The
+common name ("5XFAD"); a **strain**, in the MMRRC's usage, is an allele (or
+allele set) on a genetic background, which the catalog distributes under one
+stock number. The same alleles on two backgrounds are two strains. The
 literature is harvested per model, because that is how papers name things. Only
 a stock citation resolves a paper to a strain.
 
@@ -150,9 +152,9 @@ ontology terms.
 A card is curated from abstracts, so the ages, effect sizes, cohort sizes and
 negative results that live only in full text are the gap in every one of them.
 `strainmech prompt <slug>` renders a deep-research prompt that asks for exactly
-those, for **one stock** rather than one model, and asks the identity question
-first: which publications are about this stock rather than about a sibling line
-sharing its name.
+those, for **one strain** rather than one model, and asks the identity question
+first: which publications are about this strain rather than about another strain
+sharing its common name.
 
 ```bash
 uv run strainmech prompt                        # the strains a prompt exists for
@@ -161,14 +163,14 @@ uv run strainmech prompt 034848_5xfad_b6 --vars # the variables, as JSON
 uv run strainmech prompt 5xfad_genotype         # the same transgene on every background
 ```
 
-A spec that names a model and no stock renders the **genotype-level** prompt
-instead. It asks what the allele set shows on every background it has been
-studied on — both distributed stocks, and any laboratory's own backcross — and
-makes placing each paper on a background the first question. Its phenotype
-catalogue has a row per background and closes each phenotype with a verdict:
+A spec that names a model and no stock number renders the **genotype-level**
+prompt instead. It asks what the allele set shows in every strain that carries
+it — the distributed strains, and any strain made by a laboratory's own
+backcross — and makes identifying each paper's strain the first question. Its
+phenotype catalogue has a row per strain and closes each phenotype with a verdict:
 consistent across backgrounds, differs by background, one background only, or
 background unknown. Use it to learn which findings travel with the genotype, and
-the stock-level prompt to learn what may be claimed about one orderable stock.
+the strain-level prompt to learn what may be claimed about one orderable strain.
 
 ### Making a strain promptable
 
@@ -275,9 +277,9 @@ with (`anchors_to_avoid`), what has to be done to the animal before anything is
 seen (`intervention_required`), which background confounds bear on its readouts,
 which nodes are worth testing against, and what the strain cannot show.
 
-Three stock-level specs are committed, as three shapes rather than three
+Three strain-level specs are committed, as three shapes rather than three
 examples, and one genotype-level spec, `5xfad_genotype`, for the model whose two
-stocks differ only in background:
+strains differ only in background:
 
 | Spec | Shape | Target | Expected link |
 |---|---|---|---|
@@ -305,9 +307,9 @@ it lists exists in the indexed entry.
 | `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
 | `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
-| `templates/strain_research.md` | The deep-research prompt for one stock, with `{placeholders}` |
-| `templates/genotype_research.md` | The deep-research prompt for one genotype on every background |
-| `templates/strain_research/` | One spec per stock or per genotype: the judgement the prompt cannot derive |
+| `templates/strain_research.md` | The deep-research prompt for one strain, with `{placeholders}` |
+| `templates/genotype_research.md` | The deep-research prompt for one genotype across every strain that carries it |
+| `templates/strain_research/` | One spec per strain or per genotype: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
 | `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `stock_contexts.tsv` (the sentence around each stock number), `harvest.json` (queries and counts), `stats.json` |
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |

@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Send one strain's research prompt to a deep-research provider.
+# Send one research prompt to a deep-research provider: for one strain (an
+# allele on a genetic background, named by its stock number), or for one
+# genotype across every strain that carries it.
 #
 # Usage: scripts/run_research.sh <slug> <provider> [extra client args...]
 #   e.g. scripts/run_research.sh 032050_foxp3_dtr openscientist

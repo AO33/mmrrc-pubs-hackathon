@@ -2,9 +2,11 @@
 
 An evidence pack (``strainmech pack``) hands a curator about 120 abstracts and
 asks for a card. This prompt asks a different question of a different worker: it
-sends a deep-research provider at the whole literature of one *stock*, starting
-from the question the pack cannot answer from abstracts — which publications are
-about this stock rather than about a sibling line sharing its name — and comes
+sends a deep-research provider at the whole literature of one *strain* — in the
+MMRRC's usage, an allele (or allele set) on a genetic background, which the
+catalog distributes under one stock number — starting from the question the
+pack cannot answer from abstracts: which publications are about this strain
+rather than about another strain sharing its common name — and comes
 back with the ages, sexes, backgrounds and negative results that a card needs and
 that abstracts under-report.
 
@@ -19,9 +21,9 @@ places, kept apart so that each is checkable:
 
 ``DERIVED``
     Read from what the pipeline already has. ``config/strains.yaml`` and the
-    catalog snapshot give the stock's identifiers, nomenclature and holding
+    catalog snapshot give the strain's identifiers, nomenclature and holding
     centre; ``data/corpus/`` gives ``harvest_findings``, the counts this
-    repository's own harvest found for that stock. A spec that restated any of
+    repository's own harvest found for that strain. A spec that restated any of
     them could disagree with the run's own evidence, so a spec cannot set them.
 
 ``GENERATED``
@@ -32,10 +34,10 @@ places, kept apart so that each is checkable:
     describe the same object the same way.
 
 A spec that names a ``model`` and no ``stock`` asks the other question: not what
-one stock shows, but what the allele set shows on every background it has been
-studied on. It renders ``templates/genotype_research.md``, in which the
+one strain shows, but what the allele set shows in every strain that carries it,
+on every background it has been studied on. It renders ``templates/genotype_research.md``, in which the
 background is the variable rather than the thing held fixed, and its derived
-values describe every stock of the model instead of one.
+values describe every strain of the model instead of one.
 
 Rendering is plain ``{name}`` substitution and refuses to leave a placeholder
 behind, because a provider handed a template with ``{candidate_nodes}`` still in
@@ -78,15 +80,16 @@ DERIVED = (
     "mmrrc_url",
     "harvest_findings",
 )
-# What the genotype-level prompt derives instead: no single stock, so no single
-# nomenclature, centre or URL, but the alleles and every stock that carries them.
+# What the genotype-level prompt derives instead: no single strain, so no single
+# nomenclature, centre or URL, but the alleles and every strain that carries them.
 GENOTYPE_DERIVED = (
     "genotype",
-    "stocks_and_backgrounds",
+    "distributed_strains",
     "harvest_findings",
 )
 GENERATED = ("link_slot_definitions",)
-# `stock` is deliberately not here: a spec without one is a genotype-level spec.
+# `stock`, the stock number that picks out one strain, is deliberately not here:
+# a spec without one is a genotype-level spec.
 REQUIRED = ("model", "entry", *HAND_WRITTEN)
 
 CATALOGUE = "https://www.mmrrc.org/catalog/sds.php?mmrrc_id={}"
@@ -150,7 +153,7 @@ def load_spec(slug: str) -> dict:
 
 
 def is_genotype_level(spec: dict) -> bool:
-    """A spec with no ``stock`` is about the allele set on every background."""
+    """A spec with no ``stock`` is about the allele set in every strain that carries it."""
     return not spec.get("stock")
 
 
@@ -159,20 +162,20 @@ def template_for(spec: dict) -> Path:
 
 
 def resolve_strain(spec: dict) -> tuple[Model, Strain]:
-    """The model and the one stock a spec is about, from config/strains.yaml."""
+    """The model and the one strain a spec is about, from config/strains.yaml."""
     model = get_model(str(spec["model"]))
     if is_genotype_level(spec):
-        raise SystemExit(f"the spec for model {model.id!r} names no stock: it is genotype-level")
+        raise SystemExit(f"the spec for model {model.id!r} names no stock number: it is genotype-level")
     wanted = str(spec["stock"])
     for strain in model.strains:
         if wanted in (strain.curie, strain.stock_id, str(strain.mmrrc_id)):
             return model, strain
     offered = ", ".join(s.curie for s in model.strains)
-    raise SystemExit(f"stock {wanted!r} is not a strain of model {model.id!r}. Has: {offered}")
+    raise SystemExit(f"stock number {wanted!r} is not a strain of model {model.id!r}. Has: {offered}")
 
 
 def mmrrc_url(strain: Strain) -> str:
-    """The catalog page for a stock.
+    """The catalog page for a strain.
 
     The catalog keys on the bare number without its leading zeros or its
     holding-centre suffix, so the URL is composed from the number rather than
@@ -212,9 +215,9 @@ def _dismech_index(entry: str) -> dict:
 
 
 def harvest_findings(model: Model, strain: Strain) -> str:
-    """What this repository's own harvest found for this stock.
+    """What this repository's own harvest found for this strain.
 
-    The prompt's first section asks which publications are about this stock. The
+    The prompt's first section asks which publications are about this strain. The
     harvest has already answered part of that mechanically, by reading full text
     around each stock-number mention, and a run that is not told so will either
     repeat the work or contradict it. These counts are also a floor the run's own
@@ -237,16 +240,16 @@ def harvest_findings(model: Model, strain: Strain) -> str:
     lines = [
         "### What this repository's harvest already found",
         "",
-        "A programmatic harvest of this stock and this model ran on "
+        "A programmatic harvest of this strain and this model ran on "
         f"{stats.get('harvested', 'an unrecorded date')}, searching PubMed by name, "
-        "PubMed Central full text for the stock number and for the RRID, and MGI's "
+        "PubMed Central full text for the strain's stock number and RRID, and MGI's "
         "curated reference list for the allele. Its counts are a floor rather than an "
         "answer: full-text search reaches PubMed Central only, so a paper outside it "
-        "that cites the stock was never seen. Take them as the starting point for "
+        "that cites the stock number was never seen. Take them as the starting point for "
         "section 1 and report what you find beyond them. Where your own count is "
         "lower, say which papers you excluded and why.",
         "",
-        f"- **{_plural(stock.get('papers', 0), 'paper')} cite this stock** "
+        f"- **{_plural(stock.get('papers', 0), 'paper')} cite this strain's stock number** "
         f"({strain.curie}, {strain.rrid}), found as: {found_as}.",
         f"- **{stats.get('papers_total', 0):,} papers are tied to the model "
         f"{model.label} in some way** — by name, by MGI curation or by a stock "
@@ -257,10 +260,10 @@ def harvest_findings(model: Model, strain: Strain) -> str:
     for sibling in siblings:
         other = (stats.get("stock") or {}).get(str(sibling.mmrrc_id)) or {}
         lines.append(
-            f"- The same model is also distributed as {sibling.curie} — "
+            f"- The same allele is also distributed as a different strain, {sibling.curie} — "
             f"{sibling.label}, background {sibling.background or 'unstated'} — which "
             f"{_plural(other.get('papers', 0), 'paper')} cite. Papers citing that stock "
-            "are not evidence about this one, and a paper citing neither is unplaced."
+            "number are not evidence about this strain, and a paper citing neither is unplaced."
         )
 
     identifiability = stats.get("identifiability") or {}
@@ -270,7 +273,7 @@ def harvest_findings(model: Model, strain: Strain) -> str:
         lines.append(
             f"- Of the {named:,} full-text papers that name this model, {citing:,} "
             f"({round(100 * citing / named)}%) give any stock number or RRID at all. "
-            "For the rest neither the stock nor the background can be recovered from "
+            "For the rest the strain cannot be identified: the background is not in "
             "the text, which is why section 1 comes first."
         )
 
@@ -279,13 +282,13 @@ def harvest_findings(model: Model, strain: Strain) -> str:
         sentence = (
             "- Verification read the sentence around "
             f"{_plural(verification['candidates'], 'candidate mention')} of this "
-            "stock's number in full text"
+            "strain's stock number in full text"
         )
         rejected, unresolved = verification.get("rejected", 0), verification.get("strict_unverifiable", 0)
         if rejected:
             sentence += (
                 f", and rejected {rejected:,} where the number turned out to be a grant, "
-                "an accession or a page rather than a stock"
+                "an accession or a page rather than a stock number"
             )
         if unresolved:
             sentence += f", leaving {unresolved:,} it could not resolve either way"
@@ -301,7 +304,7 @@ def harvest_findings(model: Model, strain: Strain) -> str:
             "- Names shared with other alleles of the same gene were counted but "
             f"deliberately not harvested: {counted}. Those counts are context, not this "
             "line's literature — a paper found only under one of those names has not "
-            "been placed on this allele, let alone on this stock. If you use such a "
+            "been placed on this allele, let alone on this strain. If you use such a "
             "paper, say which allele it studied."
         )
 
@@ -324,7 +327,7 @@ def harvest_findings(model: Model, strain: Strain) -> str:
 
 
 def genotype(model: Model) -> str:
-    """The alleles every stock of the model carries, as the catalog names them.
+    """The alleles every strain of the model carries, as the catalog names them.
 
     Read from the catalog records rather than cut out of a strain name: the
     part of a designation before the hyphen is the background, but where that
@@ -336,7 +339,7 @@ def genotype(model: Model) -> str:
             if allele.get("symbol"):
                 alleles.setdefault(allele["symbol"], allele)
     if not alleles:
-        raise SystemExit(f"the catalog snapshot lists no allele for any stock of {model.id}")
+        raise SystemExit(f"the catalog snapshot lists no allele for any strain of {model.id}")
     parts = []
     for symbol, allele in alleles.items():
         detail = ", ".join(x for x in (allele.get("id"), allele.get("name")) if x)
@@ -344,33 +347,33 @@ def genotype(model: Model) -> str:
     return "; ".join(parts)
 
 
-def stocks_and_backgrounds(model: Model) -> str:
-    """Every stock of the model, with the background that tells them apart."""
+def distributed_strains(model: Model) -> str:
+    """Every strain of the model: one allele set, and the background that tells them apart."""
     lines = []
     for strain in model.strains:
         record = _catalog_record(strain)
         equivalents = ", ".join(f"{e['repository']}:{e['stock']}" for e in strain.equivalent_stocks)
         lines.append(
-            f"- **{strain.curie}** — `{record.get('strain_name') or strain.label}`\n"
+            f"- **Stock number {strain.curie}** — `{record.get('strain_name') or strain.label}`\n"
             f"  - Background: {strain.background or 'unstated'}\n"
             f"  - Holding centre: {CENTRES.get(strain.center, strain.center)}\n"
-            + (f"  - Equivalent stock: {equivalents}\n" if equivalents else "")
+            + (f"  - Equivalent stock number: {equivalents}\n" if equivalents else "")
             + f"  - Catalogue record: {mmrrc_url(strain)}"
         )
     if len(model.strains) == 1:
         lines.append(
-            "\nOnly one stock is distributed. Any other background in the literature "
-            "is a laboratory's own cross, and can be placed only by what the paper says."
+            "\nOnly one strain is distributed. Any other background in the literature "
+            "is a strain made in a laboratory, and can be placed only by what the paper says."
         )
     return "\n".join(lines)
 
 
 def papers_citing_several_stocks(model: Model) -> list[dict]:
-    """Papers whose full text cites more than one stock of the model.
+    """Papers whose full text cites the stock numbers of more than one strain of the model.
 
     These are where a comparison of the same genotype on two backgrounds in one
     study is most likely to be, though a review or a methods list that names
-    both stocks is counted here too.
+    both strains is counted here too.
     """
     corpus = DATA / "corpus" / model.id
     contexts, papers = corpus / "stock_contexts.tsv", corpus / "papers.tsv"
@@ -387,7 +390,7 @@ def papers_citing_several_stocks(model: Model) -> list[dict]:
 
 
 def genotype_harvest_findings(model: Model) -> str:
-    """What the harvest found for the model as a whole, stock by stock.
+    """What the harvest found for the model as a whole, strain by strain.
 
     The harvest is already organised by allele set, so the genotype-level prompt
     can be told how much of that literature is placed on a background by a stock
@@ -400,7 +403,7 @@ def genotype_harvest_findings(model: Model) -> str:
         "",
         f"A programmatic harvest of this model ran on {stats.get('harvested', 'an unrecorded date')}, "
         "searching PubMed by the model's names, PubMed Central full text for each "
-        "stock's number and RRID, and MGI's curated reference list for the allele. "
+        "strain's stock number and RRID, and MGI's curated reference list for the allele. "
         "It did not search for the allele symbol as text, and its full-text search "
         "reaches PubMed Central only, so its counts are a floor rather than an answer. "
         "Take them as the starting point for section 1 and report what you find beyond them.",
@@ -412,15 +415,15 @@ def genotype_harvest_findings(model: Model) -> str:
     for strain in model.strains:
         stock = (stats.get("stock") or {}).get(str(strain.mmrrc_id)) or {}
         lines.append(
-            f"- **{_plural(stock.get('papers', 0), 'paper')} cite {strain.curie}** "
-            f"— background: {strain.background or 'unstated'}. A stock citation is the "
-            "only thing the harvest treats as placing a paper on a background."
+            f"- **{_plural(stock.get('papers', 0), 'paper')} cite {strain.curie}**, the "
+            f"strain on {strain.background or 'an unstated background'}. A stock citation is "
+            "the only thing the harvest treats as identifying a paper's strain."
         )
     several = papers_citing_several_stocks(model)
     if several:
         lines.append(
-            f"- **{_plural(len(several), 'paper')} cite more than one of these stocks.** "
-            "Read these first: a study that used the genotype on two backgrounds is "
+            f"- **{_plural(len(several), 'paper')} cite the stock numbers of more than one of these strains.** "
+            "Read these first: a study that used two strains of this genotype is "
             "among them, and so are reviews and methods lists that merely name both. "
             "Say which is which."
         )
@@ -455,7 +458,7 @@ def genotype_harvest_findings(model: Model) -> str:
         )
     lines += [
         "",
-        f"Every paper, with the channel it was found through and the stocks it cites, "
+        f"Every paper, with the channel it was found through and the stock numbers it cites, "
         f"is in this repository at `data/corpus/{model.id}/papers.tsv`; the sentence "
         f"around each stock citation is in `data/corpus/{model.id}/stock_contexts.tsv`; "
         f"and a ranked selection of abstracts is at `data/evidence_packs/{model.id}.md`. "
@@ -466,12 +469,12 @@ def genotype_harvest_findings(model: Model) -> str:
 
 
 def genotype_variables(spec: dict) -> dict[str, str]:
-    """Every template variable for a spec that names a model and no stock."""
+    """Every template variable for a spec that names a model and no stock number."""
     model = get_model(str(spec["model"]))
     _dismech_index(str(spec["entry"]))  # fail here rather than after a provider call
     values = {k: str(spec[k]).rstrip() for k in HAND_WRITTEN}
     values["genotype"] = genotype(model)
-    values["stocks_and_backgrounds"] = stocks_and_backgrounds(model)
+    values["distributed_strains"] = distributed_strains(model)
     values["harvest_findings"] = genotype_harvest_findings(model)
     values["link_slot_definitions"] = link_slot_definitions()
     return values

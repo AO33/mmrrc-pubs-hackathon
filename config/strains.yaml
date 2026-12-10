@@ -5,9 +5,10 @@
 #
 # The unit of *literature harvesting and mechanism curation* is the MODEL: one
 # allele (or allele set) under one widely used name. The unit of the *catalog*
-# is the STRAIN: one MMRRC stock on one genetic background. A model can have
-# several strains (5XFAD and APP/PS1 are each offered on two backgrounds), and
-# the literature can only tell them apart when a paper cites a stock number.
+# is the STRAIN: in the MMRRC's usage, an allele (or allele set) on a genetic
+# background, distributed under one stock number. A model can have several
+# strains (5XFAD and APP/PS1 are each offered on two backgrounds), and the
+# literature can only tell them apart when a paper cites a stock number.
 #
 # Fields
 #   aliases        names that, in a paper, almost always mean this allele set.

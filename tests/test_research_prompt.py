@@ -30,10 +30,12 @@ data/dismech_schema/, so the prompt describes the object a dismech curator has t
 fill in dismech's words. A paraphrase would be a second definition of every slot,
 free to drift from the first.
 
-A spec with no `stock` is genotype-level: it renders
-templates/genotype_research.md, about the allele set on every background, and
-its derived values describe all of the model's stocks. The checks that are about
-one stock run over the stock-level specs only; the rest run over both.
+A strain, in the MMRRC's usage, is an allele (or allele set) on a genetic
+background, and `stock` is the stock number that picks one out. A spec with no
+`stock` is genotype-level: it renders templates/genotype_research.md, about the
+allele set in every strain that carries it, and its derived values describe all
+of the model's strains. The checks that are about one strain run over the
+strain-level specs only; the rest run over both.
 
 One consequence for whoever writes the next spec: inside `candidate_nodes`,
 list-items are node names and nothing else. Put commentary about the nodes in a
@@ -124,15 +126,15 @@ def test_spec_renders_the_template_for_its_level(slug):
 
 
 @pytest.mark.parametrize("slug", GENOTYPE_SPECS)
-def test_genotype_prompt_names_every_stock_and_its_background(slug):
+def test_genotype_prompt_names_every_strain_by_stock_number_and_background(slug):
     spec = research.load_spec(slug)
     model = research.get_model(spec["model"])
     stats = json.loads((DATA / "corpus" / model.id / "stats.json").read_text())
     values = research.variables(spec)
     for strain in model.strains:
-        assert strain.curie in values["stocks_and_backgrounds"]
-        assert strain.background in values["stocks_and_backgrounds"]
-        assert research.mmrrc_url(strain) in values["stocks_and_backgrounds"]
+        assert strain.curie in values["distributed_strains"]
+        assert strain.background in values["distributed_strains"]
+        assert research.mmrrc_url(strain) in values["distributed_strains"]
         assert f"{stats['stock'][str(strain.mmrrc_id)]['papers']:,} " in values["harvest_findings"]
     for allele in model.mgi_alleles:
         assert allele in values["genotype"]
@@ -225,12 +227,12 @@ def test_spec_overriding_a_derived_value_is_refused(tmp_path, monkeypatch):
     monkeypatch.setattr(research, "SPECS", tmp_path)
     spec = {k: "x" for k in research.REQUIRED}
     spec |= {"model": "5xfad", "stock": "MMRRC:034848-JAX", "harvest_findings": "none to speak of"}
-    spec["stocks_and_backgrounds"] = "just the one"
+    spec["distributed_strains"] = "just the one"
     (tmp_path / "overriding.yaml").write_text(yaml.safe_dump(spec))
     with pytest.raises(SystemExit) as excinfo:
         research.load_spec("overriding")
     assert "harvest_findings" in str(excinfo.value)
-    assert "stocks_and_backgrounds" in str(excinfo.value)
+    assert "distributed_strains" in str(excinfo.value)
 
 
 def test_a_stock_that_is_not_a_strain_of_the_model_is_refused():

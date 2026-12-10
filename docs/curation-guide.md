@@ -153,14 +153,15 @@ boundary rather than of the literature. `uv run strainmech prompt <slug>` render
 deep-research prompt that asks a provider for what abstracts do not carry: the
 ages and sexes behind each phenotype, the background each finding is on, the
 cohort sizes, the things looked for and not found, and the published failures to
-replicate. It asks about **one stock**, not one model, and it asks the identity
+replicate. It asks about **one strain** — an allele on a genetic background, named by its
+stock number — not one model, and it asks the identity
 question first, which is the one a name-based pack cannot answer.
 
-Where the question is about the genotype rather than one stock — what the same
-alleles show on each background they have been studied on — write a spec with no
+Where the question is about the genotype rather than one strain — what the same
+alleles show in each strain that carries them — write a spec with no
 `stock`. It renders `templates/genotype_research.md`, which asks first which
-background each paper is on, catalogues each phenotype with a row per
-background, and closes each with a verdict on whether it travels with the
+strain each paper is about, catalogues each phenotype with a row per
+strain, and closes each with a verdict on whether it travels with the
 genotype. A head-to-head comparison in one study is treated as evidence of a
 background effect; two papers set side by side are treated as a lead.
 
@@ -186,7 +187,7 @@ curator's judgement:
 | Key | What it is |
 |---|---|
 | `model` | A model id in `config/strains.yaml` |
-| `stock` | One of that model's stocks, as `MMRRC:034848-JAX`. Omit it for a genotype-level spec, which covers every stock of the model and is named `<model>_genotype` |
+| `stock` | The stock number of one of that model's strains, as `MMRRC:034848-JAX`. Omit it for a genotype-level spec, which covers every strain of the model and is named `<model>_genotype` |
 | `entry` | A dismech entry indexed in `data/dismech_index/` |
 | `common_name` | What the line is called in papers, with the background if it distinguishes it |
 | `allele_notes` | The alleles, and what the run must establish about them from the originating publication rather than from memory |
@@ -199,7 +200,7 @@ curator's judgement:
 
 Everything else is derived and a spec may not set it: the nomenclature, holding
 centre and catalog URL (for a genotype-level spec, the alleles and the list of
-stocks with their backgrounds) come from the catalog snapshot, the harvest counts in
+strains with their backgrounds) come from the catalog snapshot, the harvest counts in
 section 1 from `data/corpus/`, and the definition of the link object from
 dismech's schema. `uv run pytest tests/test_research_prompt.py` checks that the stock
 belongs to the model, that the catalog URL carries that stock's own number, and

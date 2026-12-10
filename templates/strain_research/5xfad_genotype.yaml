@@ -34,7 +34,7 @@ allele_notes: >-
 anchors_to_avoid: |-
   What is and is not this genotype:
 
-  - **In scope: Tg6799 on any background.** The two distributed stocks, older
+  - **In scope: Tg6799 on any background.** The two distributed strains, older
     work from the originating laboratory before either was deposited, and any
     laboratory's own backcross of the transgene onto another inbred strain. The
     background is what you are asked to report, not a reason to exclude.
@@ -53,7 +53,7 @@ anchors_to_avoid: |-
     well.
 
   Do not treat "5XFAD" in a paper's title as evidence of a background. Quote the
-  sentence that names the stock, the nomenclature or the background, or record
+  sentence that names the stock number, the nomenclature or the background, or record
   the paper as unplaced.
 
 intervention_required: |-
@@ -77,13 +77,13 @@ background_and_confounds: |-
     congenic as on the B6SJL hybrid. Find any published head-to-head comparison
     of plaque burden, onset, gliosis, neuron loss or behaviour between the two,
     and report the size of the difference at each age it was measured.
-  - **Pde6b rd1.** The mixed stock's record says it segregates for the retinal
+  - **Pde6b rd1.** The mixed strain's record says it segregates for the retinal
     degeneration allele; the congenic's record says it does not carry it. Report
     which studies on the mixed background genotyped for rd1 or excluded
     homozygotes, and which visual, spatial-learning or retinal findings were
     made without doing so.
-  - **Trem2 S148E.** The mixed stock's record says the SJL background carries
-    this variant, that it segregates because the stock is bred to B6SJLF1 every
+  - **Trem2 S148E.** The mixed strain's record says the SJL background carries
+    this variant, that it segregates because the strain is bred to B6SJLF1 every
     generation, and that the congenic does not carry it. Report any study of
     whether it changes microglial or plaque phenotypes in 5XFAD carriers.
   - **Other SJL-derived alleles.** Report any other segregating variant the
