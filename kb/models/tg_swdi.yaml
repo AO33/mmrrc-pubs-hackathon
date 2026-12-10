@@ -12,7 +12,7 @@ summary: >-
   microinfarcts and Barnes-maze deficits; it is sold and used as a model of CAA and Alzheimer's disease.
   The caveats a buyer most needs: deposition is capillary/microvascular-predominant (CAA type 1) rather
   than the arteriolar-predominant pattern of human sporadic CAA; on its own the line lacks tau pathology
-  and overt neuron loss; cerebrovascular-reactivity findings conflict between laboratories; and the stock
+  and overt neuron loss; cerebrovascular-reactivity findings conflict between laboratories; and the strain
   segregates up to 32.4% of its genome across three C57BL/6 substrains, so the background is not fully
   replicable.
 
@@ -21,7 +21,7 @@ strains:
     rrid: RRID:MMRRC_034843-JAX
     strain_designation: "B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax"
     background: "C57BL/6 (mixed B6J;B6NCrl;B6NRj substrains)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:007027"
     gqc_summary: >-
       Congenic strain carrying a APPSwDutIowa transgene under the Thy1 promoter on mixed C57BL/6
@@ -32,7 +32,7 @@ strains:
       GQC Report
     gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/34843/34843_GQC_Report.pdf?access=public"
     notes: >-
-      Also listed as Tg-SwDI/B, APPSwDI, Jax Stock #007027, and C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax.
+      Also listed as Tg-SwDI/B, APPSwDI, JAX 007027, and C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax.
       MGI allele on the catalog page: MGI:3721992. ~90 orders over three years. May be maintained as a
       homozygous colony.
 
@@ -446,7 +446,7 @@ mechanisms:
     description: >-
       Cerebral blood-flow responses to whisker stimulation, endothelium-dependent vasodilators and
       hypercapnia were reported reduced from 3 months and markedly reduced by 18-24 months (oxidative
-      stress early, structural change late) in one line of work; a later study using the stock reported
+      stress early, structural change late) in one line of work; a later study using the strain reported
       preserved baseline perfusion and reactivity, directly contradicting the earlier findings.
     biological_scale: TISSUE
     downstream:
@@ -467,7 +467,7 @@ mechanisms:
           Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as
           age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia
           (isoflurane or urethane and α-chloralose).
-        explanation: A stock-citing study found preserved perfusion and reactivity, contradicting impaired reactivity.
+        explanation: A strain-citing study found preserved perfusion and reactivity, contradicting impaired reactivity.
 
   - name: "Cerebral microhemorrhage and microinfarction"
     description: >-
@@ -652,7 +652,7 @@ phenotypes:
         label: "decreased vasodilation"
     description: >-
       Reduced cerebral blood-flow responses to endothelium-dependent vasodilators, whisker stimulation and
-      hypercapnia were reported; a stock-citing study instead found preserved reactivity (disagreement).
+      hypercapnia were reported; a strain-citing study instead found preserved reactivity (disagreement).
     evidence:
       - reference: PMID:24781082
         supports: SUPPORT
@@ -663,7 +663,7 @@ phenotypes:
         supports: REFUTE
         evidence_source: MODEL_ORGANISM
         snippet: "Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia (isoflurane or urethane and α-chloralose)."
-        explanation: A later stock-citing study found preserved reactivity.
+        explanation: A later strain-citing study found preserved reactivity.
 
   - name: "Abnormal locomotor circadian rhythm"
     phenotype_term:
@@ -779,7 +779,7 @@ human_alignment:
     fidelity: LOW
     description: >-
       Reduced cerebral blood-flow responses to vasodilatory stimuli were reported from 3 months and worsen
-      with age in one body of work, but an independent stock-citing study found preserved perfusion and
+      with age in one body of work, but an independent strain-citing study found preserved perfusion and
       reactivity, so the alignment is uncertain.
     limitations: >-
       Findings conflict between laboratories: impaired reactivity (PMID:24781082) versus preserved perfusion
@@ -1056,7 +1056,7 @@ modifiers:
   - name: "Mixed C57BL/6 substrain background is not fully replicable"
     modifier_type: GENETIC_BACKGROUND
     description: >-
-      The distributed stock segregates up to 32.4% of its genome across three C57BL/6 substrains
+      The distributed strain segregates up to 32.4% of its genome across three C57BL/6 substrains
       (B6J, B6NCrl, B6NRj), so the background is not fully replicable between colonies.
     strains:
       - MMRRC:034843-JAX
@@ -1191,7 +1191,7 @@ limitations:
 
   - name: "Cerebrovascular-reactivity findings conflict between laboratories"
     description: >-
-      Whether the model shows impaired cerebrovascular reactivity is disputed; a stock-citing study found
+      Whether the model shows impaired cerebrovascular reactivity is disputed; a strain-citing study found
       preserved perfusion and reactivity, contradicting earlier reports.
     evidence:
       - reference: PMID:33577447
@@ -1275,11 +1275,11 @@ catalog_suggestions:
 
   - field: DISEASE_ANNOTATION
     suggestion: >-
-      Annotate the stock for cerebral amyloid angiopathy (MONDO:0005620) in addition to Alzheimer's disease
+      Annotate the strain for cerebral amyloid angiopathy (MONDO:0005620) in addition to Alzheimer's disease
       (MONDO:0004975); the line is primarily a microvascular CAA model.
     rationale: >-
       Research applications list only "Models for Human Disease, Neurobiology" with no specific disease term,
-      understating the stock's principal use as a CAA model.
+      understating the strain's principal use as a CAA model.
     strains:
       - MMRRC:034843-JAX
     terms:
@@ -1303,7 +1303,7 @@ catalog_suggestions:
       reactivity is disputed between laboratories; and (5) the background segregates up to 32.4% of the
       genome across three C57BL/6 substrains, limiting replicability.
     rationale: >-
-      These caveats determine whether the stock fits a given study and are not captured in the current
+      These caveats determine whether the strain fits a given study and are not captured in the current
       phenotype text.
     strains:
       - MMRRC:034843-JAX
@@ -1348,7 +1348,7 @@ catalog_suggestions:
       microvascular amyloidosis modelling, blood-brain-barrier and Abeta-clearance studies, and preclinical
       testing of anti-amyloid and anti-inflammatory therapeutics.
     rationale: >-
-      The current applications are generic and do not reflect the stock's specific, well-established uses.
+      The current applications are generic and do not reflect the strain's specific, well-established uses.
     strains:
       - MMRRC:034843-JAX
     supported_by:

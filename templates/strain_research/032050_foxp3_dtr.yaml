@@ -15,14 +15,14 @@
 # nodes that are exactly that causal chain and no animal model of any kind, so
 # this strain has something to say there that no other strain in this tranche can.
 #
-# The thing to keep hold of while reading its literature: the stock's 24 citing
+# The thing to keep hold of while reading its literature: the strain's 24 citing
 # papers are overwhelmingly not about this mouse. They deplete Tregs in a tumour,
 # a stroke, a demyelination or a bone model and report what happened to that
 # disease. Those are phenotypes of Treg depletion in another model, not
 # phenotypes of this strain, and a report that lists them as the strain's own
 # would be worse than empty.
 model: foxp3_dtr
-stock: MMRRC:032050-JAX
+strain: MMRRC:032050-JAX
 entry: IPEX_Syndrome
 
 common_name: DEREG (depletion of regulatory T cell) mice
@@ -51,7 +51,7 @@ anchors_to_avoid: |-
     more completely and its consequences are more severe. Findings in it are not
     findings in DEREG, and the difference between the two is itself a finding
     worth reporting. Every paper you use must be placed on one line or the other,
-    by nomenclature, by citation of the originating paper, or by stock number; a
+    by nomenclature, by citation of the originating paper, or by MMRRC number; a
     paper you cannot place must be reported as unplaced.
   - **Scurfy (Foxp3^sf) and other Foxp3-mutant mice.** These are genetic loss of
     Foxp3. DEREG is the depletion experiment that was run to ask whether losing
@@ -126,7 +126,7 @@ background_and_confounds: |-
     plainly that a 2.3% segregating fraction is a reason to expect colony-to-colony
     variation in an autoimmunity readout. Where the host background is a
     susceptibility background in its own right — NOD, for instance — that is a
-    cross, not this stock.
+    cross, not this strain.
 
   Then the usual axes, each with a citation or an explicit silence:
 

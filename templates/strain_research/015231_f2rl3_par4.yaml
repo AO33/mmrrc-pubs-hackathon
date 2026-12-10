@@ -15,13 +15,13 @@
 # The target node must live in the module file, because a modeled_mechanisms
 # target resolves within one file only.
 #
-# `model` and `stock` name one stock of one model in config/strains.yaml, which
+# `model` and `strain` name one strain of one model in config/strains.yaml, which
 # is where the nomenclature, the holding centre, the catalog URL and the harvest
 # counts in section 1 are then read from. config/strains.yaml still calls this
 # model a DISEASE_MODEL with no dismech entry; this spec is the correction, and
 # the harvest it draws on is the same one either way.
 model: f2rl3_ko
-stock: MMRRC:015231-UNC
+strain: MMRRC:015231-UNC
 entry: thrombogenesis
 
 common_name: F2rl3 / PAR4 knockout

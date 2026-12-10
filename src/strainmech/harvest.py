@@ -126,8 +126,8 @@ def stock_queries(strain: Strain, context: list[str]) -> list[dict]:
         {"target": target, "strictness": "strict", "query": ncbi.any_of(strict_mmrrc)},
         {"target": target, "strictness": "loose", "query": loose},
     ]
-    for stock in strain.equivalent_stocks:
-        number, repo = stock["stock"], stock["repository"]
+    for other in strain.equivalent_strains:
+        number, repo = other["number"], other["repository"]
         short = number.lstrip("0")
         strict = f'("IMSR_{repo}:{number}" OR "{repo}:{number}" OR ("{number}" AND (Jackson OR JAX)))'
         loose = f'("{number}" OR "{short}") AND (Jackson OR JAX)' + (f" AND {ctx}" if ctx else "")
@@ -426,7 +426,7 @@ def write_corpus(model_id: str, rows: list[dict], contexts: list[dict], provenan
             for flag in ("in_pmc", "name_in_body", "is_open_access", "is_review", "is_preprint"):
                 row[flag] = int(bool(p.get(flag)))
             writer.writerow(row)
-    with (out / "stock_contexts.tsv").open("w", newline="", encoding="utf-8") as handle:
+    with (out / "strain_contexts.tsv").open("w", newline="", encoding="utf-8") as handle:
         columns = ["key", "pmid", "pmcid", "year", "strain", "matched", "kind", "context"]
         writer = csv.DictWriter(handle, columns, delimiter="\t")
         writer.writeheader()

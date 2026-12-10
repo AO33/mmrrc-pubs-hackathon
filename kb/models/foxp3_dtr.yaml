@@ -27,7 +27,7 @@ strains:
     notes: >-
       Also listed as C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax. The literature almost never prints the
       official HBEGF symbol: it writes the MGI synonym Tg(Foxp3-DTR/EGFP)23.2Spar, and the founder
-      designation 23.2Spar places roughly 2.6 times as many papers on this allele as every stock-number,
+      designation 23.2Spar places roughly 2.6 times as many papers on this allele as every MMRRC-number,
       RRID and official-symbol channel together. The bare number 032050 is also printed in the literature
       for TREDT960I, an unrelated myotonic dystrophy line, so a five-digit number must not be trusted
       without its sentence. The allele is on a genetic background different from the one on which it was
@@ -495,7 +495,7 @@ phenotypes:
         label: "insulitis"
     description: >-
       Islet infiltration and destruction at day 21 after neonatal depletion. Blood glucose, insulin and
-      C-peptide were never measured in this stock, so insulitis here is islet autoimmunity and not overt
+      C-peptide were never measured in this strain, so insulitis here is islet autoimmunity and not overt
       diabetes.
     intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
     onset: "postnatal day 21"
@@ -772,9 +772,9 @@ human_alignment:
       weeks of birth.
     limitations: >-
       Insulitis is not type 1 diabetes. No blood glucose, insulin, C-peptide or diabetes incidence was
-      measured in this stock, so overt diabetes is neither shown nor excluded. The only quantitative
+      measured in this strain, so overt diabetes is neither shown nor excluded. The only quantitative
       diabetes result in this literature, 71.4 percent hyperglycaemia, belongs to NOD.DEREG after twelve
-      backcross generations onto a susceptibility background, and must not be attributed to this stock.
+      backcross generations onto a susceptibility background, and must not be attributed to this strain.
     model_mechanisms:
       - "Insulitis after neonatal depletion"
     evidence:
@@ -793,7 +793,7 @@ human_alignment:
           to precipitate severe insulitis and persistent hyperglycemia within 5 days after DT administration.
         explanation: >-
           Overt hyperglycaemia needs the NOD background. Cited here to bound the link, not to claim the
-          result for this stock.
+          result for this strain.
 
 modifiers:
   - name: "Age at injection decides whether a phenotype appears at all"
@@ -1047,7 +1047,7 @@ catalog_suggestions:
       fraction of the relevant literature.
     rationale: >-
       The founder designation 23.2Spar places roughly 2.6 times as many papers on this allele as every
-      stock-number, RRID and official-symbol channel together, and only one of those papers contains the
+      MMRRC-number, RRID and official-symbol channel together, and only one of those papers contains the
       string "MMRRC".
     strains: ["MMRRC:032050-JAX"]
 

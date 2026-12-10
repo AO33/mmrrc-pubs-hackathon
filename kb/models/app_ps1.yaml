@@ -9,10 +9,10 @@ summary: >-
   is an amyloidosis model: mice develop progressive beta-amyloid plaques and cerebral amyloid
   angiopathy from ~4 months, with plaque-associated gliosis, neuroinflammation, synapse loss, impaired
   LTP and age-related spatial-memory deficits, but little or no neurofibrillary tangle pathology. MMRRC
-  distributes two stocks that share the transgene but differ in background and, critically, in
-  excitability: the congenic C57BL/6J stock (034832-JAX) is seizure-prone with substantial mortality,
-  whereas the mixed B6;C3H stock (034829-JAX) shows no seizure phenotype. Sex strongly modifies
-  pathology (females generally show earlier/greater amyloid), and the mixed-background stock's genome
+  distributes two strains that share the transgene but differ in background and, critically, in
+  excitability: the congenic C57BL/6J strain (034832-JAX) is seizure-prone with substantial mortality,
+  whereas the mixed B6;C3H strain (034829-JAX) shows no seizure phenotype. Sex strongly modifies
+  pathology (females generally show earlier/greater amyloid), and the mixed-background strain's genome
   is not replicable.
 
 strains:
@@ -20,7 +20,7 @@ strains:
     rrid: RRID:MMRRC_034829-JAX
     strain_designation: "B6J;C3H-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
     background: "B6J;C3H (mixed C57BL/6J and C3H/HeJ)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:004462"
     gqc_summary: >-
       Cross strain carrying the APPswe and PSEN1dE9 transgenes on mixed C57BL/6J and C3H/HeJ
@@ -30,7 +30,7 @@ strains:
       in 2025. MMRRC Strain GQC Report
     gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/34829/34829_GQC_Report.pdf?access=public"
     notes: >-
-      Mixed B6C3 background stock, maintained hemizygous by crossing to B6C3F1/J. Formerly JAX stock
+      Mixed B6C3 background strain, maintained hemizygous by crossing to B6C3F1/J. Formerly JAX strain
       4462; also B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax. MGI allele MGI:3524957. ~270 orders in 3 years.
       Per the catalog, APP/PS1 hemizygotes on this B6;C3H background do not exhibit any seizure
       phenotype, and show a slight tail-phenotype alteration attributed to the mixed background (not
@@ -40,7 +40,7 @@ strains:
     rrid: RRID:MMRRC_034832-JAX
     strain_designation: "B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
     background: "C57BL/6J (congenic; backcrossed to C57BL/6J for at least 8 generations)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:005864"
     gqc_summary: >-
       Coisogenic strain carrying the APPswe and PSEN1dE9 transgenes on C57BL/6J background. C57BL/6J
@@ -50,10 +50,10 @@ strains:
       GQC Report
     gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/34832/34832_GQC_Report.pdf?access=public"
     notes: >-
-      Congenic C57BL/6J background stock (APPswe/PS1dE9 line 85 congenics). Formerly JAX stock 5864.
+      Congenic C57BL/6J background strain (APPswe/PS1dE9 line 85 congenics). Formerly JAX strain 5864.
       MGI allele MGI:3524957. ~174 orders in 3 years. Per the catalog, hemizygotes on this congenic
       C57BL/6 background show a high incidence of seizures and substantial mortality (Minkeviciene et
-      al. 2009; Ziyatdinova et al. 2011); this is the seizure-prone stock.
+      al. 2009; Ziyatdinova et al. 2011); this is the seizure-prone strain.
 
 genetic_components:
   - name: "Mo/HuAPP695swe transgene"
@@ -598,14 +598,14 @@ phenotypes:
       On the congenic C57BL/6 background, mice have a high incidence of unprovoked seizures by 3-4.5
       months; absent on the mixed B6;C3H background.
     onset: "3-4.5 months"
-    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo, congenic C57BL/6 (N9B6); stock MMRRC:034832-JAX"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo, congenic C57BL/6 (N9B6); MMRRC:034832-JAX"
     evidence:
       - reference: MMRRC:034832-JAX
         supports: SUPPORT
         evidence_source: OTHER
         snippet: >-
           Hemizygous mice on the C57BL/6 background (N9B6) exhibit a high incidence of seizures, as detected by video-EEG. 25% of transgenic mice, 3 to 3.5 months in age, exhibit at least 1 seizure. By 4.5 months of age, seizure incidence increases to 55%.
-        explanation: Catalog documents the congenic-background seizure phenotype for this stock.
+        explanation: Catalog documents the congenic-background seizure phenotype for this strain.
       - reference: PMID:19295151
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -623,7 +623,7 @@ phenotypes:
       Video-EEG shows spontaneous epileptiform discharges on the congenic C57BL/6J background (N13);
       sodium-channel-blocking antiepileptic drugs reduce their frequency.
     onset: "17-18 weeks"
-    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo, congenic C57BL/6J (N13); stock MMRRC:034832-JAX"
+    genotype: "hemizygous Tg(APPswe,PSEN1dE9)85Dbo, congenic C57BL/6J (N13); MMRRC:034832-JAX"
     evidence:
       - reference: MMRRC:034832-JAX
         supports: SUPPORT
@@ -653,7 +653,7 @@ phenotypes:
         evidence_source: OTHER
         snippet: >-
           10-15% mortality is reported for transgenic mice on the congenic (N9) C57BL/6 background (Minkeviciene et al. J Neurosci. 2009).
-        explanation: Catalog reports mortality on the congenic background of this stock.
+        explanation: Catalog reports mortality on the congenic background of this strain.
       - reference: PMID:21788993
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -1058,7 +1058,7 @@ modifiers:
   - name: "Genetic background sets seizure susceptibility and mortality (congenic B6 vs mixed B6;C3H)"
     modifier_type: GENETIC_BACKGROUND
     description: >-
-      The single biggest difference between the two MMRRC stocks: on the congenic C57BL/6 background
+      The single biggest difference between the two MMRRC strains: on the congenic C57BL/6 background
       (034832-JAX) mice have a high incidence of unprovoked seizures (25% by 3-3.5 months, 55% by 4.5
       months), epileptiform EEG and 10-38% mortality, whereas on the mixed B6;C3H background
       (034829-JAX) they show no seizure phenotype. A seizure-prone DBA/2J background is even more lethal
@@ -1078,13 +1078,13 @@ modifiers:
         evidence_source: OTHER
         snippet: >-
           APP/PS1 hemizygotes on a C57BL/6;C3H (B6C3) genetic background do not exhibit any seizure phenotype. Please note that hemizygous mice on a C57BL/6 (B6) background (N9B6) exhibit a high incidence of seizures (see MMRRC 034828).
-        explanation: Catalog states the mixed-background stock has no seizures while the B6 background does.
+        explanation: Catalog states the mixed-background strain has no seizures while the B6 background does.
       - reference: MMRRC:034832-JAX
         supports: SUPPORT
         evidence_source: OTHER
         snippet: >-
           Hemizygous mice on the C57BL/6 background (N9B6) exhibit a high incidence of seizures, as detected by video-EEG. 25% of transgenic mice, 3 to 3.5 months in age, exhibit at least 1 seizure. By 4.5 months of age, seizure incidence increases to 55%.
-        explanation: Catalog documents the congenic-background seizure phenotype of this stock.
+        explanation: Catalog documents the congenic-background seizure phenotype of this strain.
       - reference: PMID:25933409
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -1095,7 +1095,7 @@ modifiers:
   - name: "Genetic background shapes amyloid and glial pathology"
     modifier_type: GENETIC_BACKGROUND
     description: >-
-      Both distributed stocks carry the same transgene but on different backgrounds; reviews of the
+      Both distributed strains carry the same transgene but on different backgrounds; reviews of the
       line specifically flag the effect of genetic background on Abeta pathology, and spatial-memory
       and locomotor deficits reported for the line are noted to depend on sex and background.
     affects:
@@ -1110,7 +1110,7 @@ modifiers:
         evidence_source: OTHER
         snippet: >-
           We first give an overview of the model; that is, how it was generated, which cells express the transgenes, and the effect of its genetic background on Aβ pathology.
-        explanation: Review (citing both stocks) highlights background effects on amyloid pathology.
+        explanation: Review (citing both strains) highlights background effects on amyloid pathology.
       - reference: PMID:23419740
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -1176,7 +1176,7 @@ modifiers:
     description: >-
       High-fat diet worsens amyloid, inflammation and behavior; perturbing the gut microbiome
       (antibiotics) reduces brain Abeta; environmental enrichment lowers tau/oligomeric Abeta and
-      rescues neurogenesis. These are robust, reproducible modifiers across both stocks' citing papers.
+      rescues neurogenesis. These are robust, reproducible modifiers across both strains' citing papers.
     affects:
       - "Progressive amyloid plaque deposition"
       - "Impaired spatial learning and memory"
@@ -1202,7 +1202,7 @@ modifiers:
   - name: "Zygosity: distributed and maintained as hemizygote"
     modifier_type: ZYGOSITY
     description: >-
-      Both stocks are maintained hemizygous (bred to wildtype siblings or B6C3F1/J); the homozygous
+      Both strains are maintained hemizygous (bred to wildtype siblings or B6C3F1/J); the homozygous
       state has not been evaluated.
     affects:
       - "Transgene-driven expression of APPswe and PS1-dE9 in CNS neurons"
@@ -1320,11 +1320,11 @@ limitations:
           Latency to locate the platform and swim path length were longer in the transgenic group; however, these appeared to be more related to increased floating and thigmotactic behavior and only partially related to a cognitive impairment.
         explanation: Water-maze deficits partly reflect non-cognitive behaviors.
 
-  - name: "Mixed-background stock (034829) has a non-replicable genome"
+  - name: "Mixed-background strain (034829) has a non-replicable genome"
     description: >-
-      The B6;C3H stock's genome is not replicable (neither parental background reaches 80%), and it
+      The B6;C3H strain's genome is not replicable (neither parental background reaches 80%), and it
       shows a mixed-background tail phenotype; results may be less reproducible than for the congenic
-      stock.
+      strain.
     evidence:
       - reference: MMRRC:034829-JAX
         supports: SUPPORT
@@ -1337,13 +1337,13 @@ limitations:
         evidence_source: OTHER
         snippet: >-
           These animals also display a slight alteration in their tail phenotype that is believed to be due to the mixed genetic background of the strain and is not related to transgene expression.
-        explanation: Mixed-background tail phenotype noted for this stock.
+        explanation: Mixed-background tail phenotype noted for this strain.
 
   - name: "Retinal and peripheral phenotypes reported only in aged mice; background not resolved"
     description: >-
       Retinal amyloid/degeneration and metabolic phenotypes are reported in aged mice and attributed to
-      Abeta; the abstracts do not resolve whether these differ between the mixed and congenic stocks or
-      reflect background-strain alleles, so the pack cannot assign them to one stock.
+      Abeta; the abstracts do not resolve whether these differ between the mixed and congenic strains or
+      reflect background-strain alleles, so the pack cannot assign them to one strain.
     evidence:
       - reference: PMID:18566467
         supports: SUPPORT
@@ -1354,7 +1354,7 @@ limitations:
 catalog_suggestions:
   - field: PHENOTYPE_TERMS
     suggestion: >-
-      Both stocks list zero Mammalian Phenotype terms. Add shared terms: amyloid beta deposits
+      Both strains list zero Mammalian Phenotype terms. Add shared terms: amyloid beta deposits
       (MP:0003329), cerebral amyloid angiopathy (MP:0004254), astrocytosis (MP:0003354), microgliosis
       (MP:0008918), reduced long-term potentiation (MP:0001473), impaired spatial learning
       (MP:0012307) and abnormal object recognition memory (MP:0001458).
@@ -1400,12 +1400,12 @@ catalog_suggestions:
 
   - field: PHENOTYPE_TERMS
     suggestion: >-
-      For the congenic C57BL/6J stock (034832-JAX) only, add seizures (MP:0002064), abnormal brain wave
-      pattern (MP:0004994) and premature death (MP:0002083); do not add these to the mixed B6;C3H stock
+      For the congenic C57BL/6J strain (034832-JAX) only, add seizures (MP:0002064), abnormal brain wave
+      pattern (MP:0004994) and premature death (MP:0002083); do not add these to the mixed B6;C3H strain
       (034829-JAX), which the record states has no seizure phenotype.
     rationale: >-
       The seizure/epilepsy/mortality phenotype is specific to the congenic background and is a key
-      distinction between the two stocks.
+      distinction between the two strains.
     strains:
       - MMRRC:034832-JAX
     terms:
@@ -1432,7 +1432,7 @@ catalog_suggestions:
       inflammation time course), PMID:15755686 (cognition/amyloidosis), PMID:19295151 and PMID:21300523
       (seizures/epileptiform EEG, congenic), and PMID:27033548/PMID:28566429 (complement-mediated
       synapse/neuron loss).
-    rationale: "The records do not represent the model's well-characterized pathology or its stock-specific seizure literature."
+    rationale: "The records do not represent the model's well-characterized pathology or its strain-specific seizure literature."
     strains:
       - MMRRC:034829-JAX
       - MMRRC:034832-JAX
@@ -1445,11 +1445,11 @@ catalog_suggestions:
 
   - field: SPECIAL_CONSIDERATIONS
     suggestion: >-
-      State the stock-distinguishing caveat prominently: the congenic C57BL/6 stock (034832-JAX) is
-      seizure-prone with 10-38% mortality, while the mixed B6;C3H stock (034829-JAX) has no seizure
+      State the strain-distinguishing caveat prominently: the congenic C57BL/6 strain (034832-JAX) is
+      seizure-prone with 10-38% mortality, while the mixed B6;C3H strain (034829-JAX) has no seizure
       phenotype; other backgrounds (e.g. DBA/2J) further modify both seizures and amyloid. Investigators
-      should choose the stock accordingly and report background.
-    rationale: "The background-dependent excitability difference is the most decision-relevant distinction between the two stocks."
+      should choose the strain accordingly and report background.
+    rationale: "The background-dependent excitability difference is the most decision-relevant distinction between the two strains."
     strains:
       - MMRRC:034829-JAX
       - MMRRC:034832-JAX
@@ -1459,7 +1459,7 @@ catalog_suggestions:
 
   - field: DISEASE_ANNOTATION
     suggestion: >-
-      Annotate both stocks to Alzheimer disease (MONDO:0004975) as a familial early-onset amyloidosis
+      Annotate both strains to Alzheimer disease (MONDO:0004975) as a familial early-onset amyloidosis
       model (models the amyloid aspect; does not reproduce neurofibrillary tangles).
     rationale: "The records list only generic 'Models for Human Disease'; a specific disease annotation aids discovery."
     strains:
@@ -1491,7 +1491,7 @@ catalog_suggestions:
   - field: SUGGESTED_CONTROLS
     suggestion: >-
       Beyond 'littermates of all relevant genotypes', recommend sex-balanced and age-matched cohorts
-      given strong sex and age effects on amyloid and behavior, and for the mixed B6;C3H stock
+      given strong sex and age effects on amyloid and behavior, and for the mixed B6;C3H strain
       (034829-JAX) note the non-replicable background when comparing cohorts.
     rationale: "Strong sex/age/background effects mean genotype-matched littermates alone are insufficient for reproducible comparisons."
     strains:

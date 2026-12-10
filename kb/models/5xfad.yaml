@@ -8,10 +8,10 @@ summary: >-
   intraneuronal Abeta42 by 1.5 months, amyloid plaques and gliosis from 2 months,
   layer-5/subiculum neuron loss and memory deficits. It reproduces amyloid
   plaque formation, neuroinflammation and synaptic/neuronal loss but does not
-  develop neurofibrillary tangles. The two MMRRC stocks differ in background: the
-  congenic C57BL/6J stock (MMRRC:034848-JAX) has had the Pde6b rd1 retinal
+  develop neurofibrillary tangles. The two MMRRC strains differ in background: the
+  congenic C57BL/6J strain (MMRRC:034848-JAX) has had the Pde6b rd1 retinal
   degeneration allele bred out and gives a less robust phenotype than the B6SJL
-  hybrid stock (MMRRC:034840-JAX), which segregates Pde6b rd1 and the SJL Trem2
+  hybrid strain (MMRRC:034840-JAX), which segregates Pde6b rd1 and the SJL Trem2
   S148E variant; parental origin and sex of the transgene also shift plaque burden.
 
 strains:
@@ -19,7 +19,7 @@ strains:
     rrid: RRID:MMRRC_034848-JAX
     strain_designation: B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax
     background: C57BL/6J (congenic)
-    equivalent_stocks:
+    equivalent_strains:
       - JAX:008730
     gqc_summary: >-
       Double congenic carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy promoter on C57BL/6J background. The two donor backgrounds (SJL/J and C57BL/6J) are present on chromosome 3. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 1.3% of the genome is segregating for the donor background.
@@ -32,7 +32,7 @@ strains:
     rrid: RRID:MMRRC_034840-JAX
     strain_designation: B6;SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax
     background: B6;SJL (mixed)
-    equivalent_stocks:
+    equivalent_strains:
       - JAX:006554
     gqc_summary: >-
       Cross strain carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy1 promoter on mixed C57BL/6J and SJL/J background. Neither parental background contributes at least 80% of the genome in homozygosity. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not replicable.
@@ -5574,7 +5574,7 @@ human_alignment:
     fidelity: MODERATE
     description: >-
       5XFAD mice show ferroptosis-related oxidative markers including increased lipid
-      peroxidation and reduced Gpx4; evidence comes from stock MMRRC:034848.
+      peroxidation and reduced Gpx4; evidence comes from strain MMRRC:034848.
     limitations: >-
       Documented mainly through lipid-peroxidation/ferroptosis markers rather than a
       comprehensive accounting of reactive oxygen species detoxification.
@@ -5843,7 +5843,7 @@ modifiers:
     description: >-
       On the B6SJL hybrid background (MMRRC:034840) intraneuronal Abeta-42 starts at
       1.5 months with deposition/gliosis from 2 months; the MMRRC reports the
-      congenic C57BL/6J stock (MMRRC:034848) phenotype is not as robust. Both
+      congenic C57BL/6J strain (MMRRC:034848) phenotype is not as robust. Both
       genetic background and the transgene strongly affect the brain proteome, and
       C57BL/6J has been described as protective for vascular/BBB phenotypes.
     affects:
@@ -5871,11 +5871,11 @@ modifiers:
         snippet: >-
           This variation is often attributed to the previously documented protective nature of the C57BL/6J background and loss of genetic background diversity.
         explanation: Notes C57BL/6J is considered protective, affecting vascular reproducibility.
-  - name: Pde6b rd1 retinal degeneration passenger allele (B6SJL stock)
+  - name: Pde6b rd1 retinal degeneration passenger allele (B6SJL strain)
     modifier_type: PASSENGER_VARIANT
     description: >-
-      The congenic C57BL/6J stock (MMRRC:034848) has had Pde6b rd1 bred out, while the
-      B6SJL stock (MMRRC:034840) segregates the allele; rd1 confounds retinal readouts
+      The congenic C57BL/6J strain (MMRRC:034848) has had Pde6b rd1 bred out, while the
+      B6SJL strain (MMRRC:034840) segregates the allele; rd1 confounds retinal readouts
       and worsens Morris water maze performance, so retinal/visual studies must
       genotype for it.
     affects:
@@ -5889,7 +5889,7 @@ modifiers:
         evidence_source: OTHER
         snippet: >-
           This strain is segregating heterozygous/wildtype for the retinal degeneration allele Pde6b rd1 .
-        explanation: Catalog states the B6SJL stock segregates Pde6b rd1.
+        explanation: Catalog states the B6SJL strain segregates Pde6b rd1.
       - reference: PMID:34366774
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -5902,11 +5902,11 @@ modifiers:
         snippet: >-
           Presence of the rd1 allele worsened MWM performance in 5xFAD mice at all ages but did not alter the rate of learning or probe trial outcomes.
         explanation: rd1 independently worsens water-maze performance.
-  - name: SJL Trem2 S148E passenger variant (B6SJL stock)
+  - name: SJL Trem2 S148E passenger variant (B6SJL strain)
     modifier_type: PASSENGER_VARIANT
     description: >-
       The SJL background of MMRRC:034840 carries the naturally occurring Trem2 S148E
-      variant, which segregates in progeny; the congenic C57BL/6J stock does not carry
+      variant, which segregates in progeny; the congenic C57BL/6J strain does not carry
       it. This is relevant to studies of TREM2 in AD.
     affects:
       - Microglial activation and disease-associated microglia
@@ -5918,7 +5918,7 @@ modifiers:
         evidence_source: OTHER
         snippet: >-
           It should be noted that the SJL genetic background contains the Trem2 S148E allele - a naturally occurring variant at position 48351151-48351152 on Chr 17 ( rs108080490 and rs107649577 ; Ensembl GRCm38.p6).
-        explanation: Catalog documents the segregating SJL Trem2 S148E variant on the B6SJL stock.
+        explanation: Catalog documents the segregating SJL Trem2 S148E variant on the B6SJL strain.
   - name: Dysf im and albinism passenger alleles (SJL background)
     modifier_type: PASSENGER_VARIANT
     description: >-
@@ -6043,7 +6043,7 @@ modifiers:
     description: >-
       The 5xFAD gut microbiome differs by genotype, sex, age and cage, and the
       transgenes alter gut function; microbiome variation is a controllable source of
-      phenotypic variability. Evidence partly from stock MMRRC:034848.
+      phenotypic variability. Evidence partly from strain MMRRC:034848.
     affects:
       - Innate immune cGAS-STING neuroinflammation
     strains:
@@ -6494,7 +6494,7 @@ catalog_suggestions:
       (MP:0009974), reduced long-term potentiation (MP:0001473), impaired spatial
       working memory (MP:0014370), and decreased body weight (MP:0001262).
     rationale: >-
-      Both stocks currently list 0 Mammalian Phenotype terms despite extensive
+      Both strains currently list 0 Mammalian Phenotype terms despite extensive
       published characterization; these terms are directly supported by the primary
       and characterization literature.
     terms:
@@ -6543,7 +6543,7 @@ catalog_suggestions:
       for albinism in behavioral and ophthalmic studies.
     rationale: >-
       Several studies show these segregating background alleles independently affect
-      phenotypes commonly measured in this model; the C57BL/6J congenic stock
+      phenotypes commonly measured in this model; the C57BL/6J congenic strain
       (MMRRC:034848) has had rd1 bred out.
     strains:
       - MMRRC:034840-JAX
@@ -6559,7 +6559,7 @@ catalog_suggestions:
     rationale: >-
       A recent study found inheritance direction is a major, under-reported
       determinant of plaque burden; the catalog already references it and could flag
-      it as a special consideration for both stocks.
+      it as a special consideration for both strains.
     supported_by:
       - PMID:39837326
   - field: SPECIAL_CONSIDERATIONS
@@ -6576,10 +6576,10 @@ catalog_suggestions:
   - field: SPECIAL_CONSIDERATIONS
     suggestion: >-
       Note that genetic background modifies phenotype robustness and reproducibility:
-      the C57BL/6J congenic stock gives a less robust phenotype than the B6SJL hybrid
+      the C57BL/6J congenic strain gives a less robust phenotype than the B6SJL hybrid
       and C57BL/6J is considered protective for vascular/BBB readouts.
     rationale: >-
-      Background-dependent robustness is central to choosing between the two stocks and
+      Background-dependent robustness is central to choosing between the two strains and
       is supported by catalog observations and proteomic/vascular studies.
     strains:
       - MMRRC:034848-JAX

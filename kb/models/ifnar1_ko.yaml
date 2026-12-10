@@ -12,7 +12,7 @@ summary: >-
   immunocompetent mice, making the strain a workhorse for vaccine and antiviral efficacy testing. It
   reproduces host permissiveness rather than the human viral interferon-antagonism mechanism (in humans
   ZIKV NS5 degrades STAT2; this mouse simply lacks the receptor), and outcome depends strongly on age,
-  challenge route/dose, sex and genetic background. A key buyer caveat: this stock is the C57BL/6J
+  challenge route/dose, sex and genetic background. A key buyer caveat: this strain is the C57BL/6J
   congenic line, whereas much of the canonical "A129" Zika literature used the 129-background parent
   strain, and type I IFN responses differ between those backgrounds.
 
@@ -21,7 +21,7 @@ strains:
     rrid: RRID:MMRRC_032045-JAX
     strain_designation: "B6J.129S2-Ifnar1tm1Agt/Mmjax"
     background: "C57BL/6J (congenic; allele region 129S2/SvHsd)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:010830"
     gqc_summary: >-
       Congenic strain carrying the tm1Agt allele of the Ifnar1 gene on C57BL/6J background. The allele of
@@ -34,7 +34,7 @@ strains:
       allele MGI:1930950. 114 orders in three years. Targeting construct (neomycin resistance + HSV
       thymidine kinase) was electroporated into 129S2/SvPas-derived D3 ES cells; mice were backcrossed to
       C57BL/6 for at least 5 generations. Much of the published "A129" literature used the 129-background
-      parent line, not this C57BL/6J congenic stock.
+      parent line, not this C57BL/6J congenic strain.
 
 genetic_components:
   - name: "Ifnar1tm1Agt (type I interferon receptor alpha-chain knockout)"
@@ -540,7 +540,7 @@ phenotypes:
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: "ZIKV infection caused 100% death of the A129 mice with decreasing body weight, worsening health score, shrugging fur, and paralysis. The viral replication was detected in multiple organs."
-        explanation: Stock-citing paper reports 100% ZIKV mortality with multi-organ replication.
+        explanation: Strain-citing paper reports 100% ZIKV mortality with multi-organ replication.
 
   - name: "Pathogen-dependent, bidirectional susceptibility to infection"
     phenotype_term:
@@ -624,12 +624,12 @@ human_alignment:
     fidelity: MODERATE
     description: >-
       In pregnant Ifnar1-/- dams ZIKV crosses to the fetal compartment: placental type I IFN controls
-      placental viral replication and transmission to the fetus (shown with this stock for viral
+      placental viral replication and transmission to the fetus (shown with this strain for viral
       infection generally), and ZIKV vaccines are tested for fetal protection in A129 pregnancies. The
       seeding is demonstrable but depends on maternal receptor loss.
     limitations: >-
       Fetal seeding requires maternal type I IFN receptor loss; the abstracts do not establish fetal
-      neural-progenitor cytopathy/microcephaly (Congenital Zika Syndrome) for this stock.
+      neural-progenitor cytopathy/microcephaly (Congenital Zika Syndrome) for this strain.
     model_mechanisms:
       - "Permissive high-titer viral replication, altered tropism and systemic dissemination"
     evidence:
@@ -637,7 +637,7 @@ human_alignment:
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: "Placental IFN was also an important regulator of viral replication in placental tissue and significantly affected viral transmission to the fetus."
-        explanation: Stock-citing paper shows placental type I IFN governs viral transmission to the fetus.
+        explanation: Strain-citing paper shows placental type I IFN governs viral transmission to the fetus.
       - reference: PMID:33946611
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -650,10 +650,10 @@ human_alignment:
         explanation: Confirms robust maternal ZIKV infection with fetal consequences in the knockout.
 
 modifiers:
-  - name: "Genetic background: C57BL/6J congenic stock vs 129-background A129 literature"
+  - name: "Genetic background: C57BL/6J congenic strain vs 129-background A129 literature"
     modifier_type: GENETIC_BACKGROUND
     description: >-
-      This stock is C57BL/6J congenic (backcrossed to C57BL/6 for at least 5 generations), whereas the
+      This strain is C57BL/6J congenic (backcrossed to C57BL/6 for at least 5 generations), whereas the
       canonical "A129" literature often used the 129-background parent strain; 129 and B6 differ in
       plasmacytoid DC frequency and type I IFN production, so disease severity and immune readouts can
       differ between the two lines.
@@ -666,7 +666,7 @@ modifiers:
         supports: SUPPORT
         evidence_source: OTHER
         snippet: "The mice were backcrossed to C57BL/6 for at least 5 generations, as reported by the donating investigator."
-        explanation: Establishes that this stock is the C57BL/6J congenic line.
+        explanation: Establishes that this strain is the C57BL/6J congenic line.
       - reference: PMID:27149521
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -682,7 +682,7 @@ modifiers:
     modifier_type: AGE
     description: >-
       ZIKV outcome is age-dependent: 3-week-old mice uniformly succumb while 11-week-old mice recover;
-      most stock-citing ZIKV studies use juvenile (3-4 week) animals.
+      most strain-citing ZIKV studies use juvenile (3-4 week) animals.
     affects:
       - "Increased morbidity and mortality from viral infection"
     evidence:
@@ -763,7 +763,7 @@ modifiers:
     modifier_type: OTHER
     description: >-
       Loss of the receptor is whole-body, so a phenotype is the sum across all cell types; conditional
-      (cell-type-specific) IFNAR strains - which this stock is not - are required to attribute effects to
+      (cell-type-specific) IFNAR strains - which this strain is not - are required to attribute effects to
       a particular cell, as shown where myeloid- versus lymphocyte-specific IFNAR ablation give opposite
       outcomes.
     affects:
@@ -874,7 +874,7 @@ limitations:
   - name: "Whole-body knockout cannot attribute effects to a cell type"
     description: >-
       All cells lack the receptor, so phenotypes cannot be localised to a specific cell; conditional
-      IFNAR strains (not this stock) are required, and these can reveal opposite cell-specific effects.
+      IFNAR strains (not this strain) are required, and these can reveal opposite cell-specific effects.
     evidence:
       - reference: PMID:18424188
         supports: SUPPORT
@@ -882,9 +882,9 @@ limitations:
         snippet: "absence of IFNAR on myeloid cells led to severe disease with an enhanced effector phase and increased lethality, indicating a distinct protective function of type I IFNs during autoimmune inflammation of the CNS."
         explanation: Cell-specific IFNAR effects (here myeloid vs lymphocyte) are undetectable in a whole-body knockout.
 
-  - name: "\"A129\" in the literature is often the 129-background parent, not this congenic stock"
+  - name: "\"A129\" in the literature is often the 129-background parent, not this congenic strain"
     description: >-
-      Much published "A129" work used the 129 inbred background; this MMRRC stock is the C57BL/6J
+      Much published "A129" work used the 129 inbred background; this MMRRC strain is the C57BL/6J
       congenic version, and because 129 and B6 differ in type I IFN responses, results may not transfer
       directly.
     evidence:
@@ -892,7 +892,7 @@ limitations:
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: "Our report has studied the effect of ZIKV infection in type-I interferon receptor deficient (A129) mice and the parent strain (129Sv/Ev) after subcutaneous challenge in the lower leg to mimic a mosquito bite."
-        explanation: Shows the canonical "A129" line used on the 129Sv/Ev background, distinct from this B6 congenic stock.
+        explanation: Shows the canonical "A129" line used on the 129Sv/Ev background, distinct from this B6 congenic strain.
 
   - name: "Direction of susceptibility is pathogen-dependent"
     description: >-
@@ -922,7 +922,7 @@ catalog_suggestions:
   - field: REFERENCES
     suggestion: >-
       Add the Zika susceptible-host characterisation papers (PMID:27149521, PMID:27022155, PMID:28672028)
-      and recent stock-citing studies (PMID:36226984, PMID:28264970, PMID:38029747, PMID:28846084). The
+      and recent strain-citing studies (PMID:36226984, PMID:28264970, PMID:38029747, PMID:28846084). The
       record's references end around 2013 and omit the ZIKV model literature that drives current demand.
     rationale: >-
       The listed references predate the Zika era entirely; the strain's main modern use (susceptible
@@ -946,7 +946,7 @@ catalog_suggestions:
       Nile), used as a challenge host for vaccine and antiviral efficacy testing, and as a tool to dissect
       type I IFN biology (NK cells, dendritic cells, CD8 T cells, bone, tumour immunity).
     rationale: >-
-      The strain's documented use is far broader than Zika; capturing it helps researchers find the stock.
+      The strain's documented use is far broader than Zika; capturing it helps researchers find the strain.
     strains:
       - MMRRC:032045-JAX
     supported_by:
@@ -961,7 +961,7 @@ catalog_suggestions:
       Note two caveats: (1) this is the C57BL/6J congenic line, whereas much published "A129" Zika work
       used the 129-background parent strain, and type I IFN responses differ between backgrounds; (2) the
       allele is a whole-body knockout, so cell-type-specific questions require conditional IFNAR strains,
-      not this stock.
+      not this strain.
     rationale: >-
       Current special considerations cover only breeding/SPF housing; the background/line ambiguity and
       whole-body nature are central to correct interpretation.
@@ -975,7 +975,7 @@ catalog_suggestions:
   - field: SUGGESTED_CONTROLS
     suggestion: >-
       In addition to littermates of all relevant genotypes, specify background-matched wild-type controls
-      (C57BL/6J for this congenic stock; 129Sv/Ev for 129-line comparisons) and age- and sex-matched
+      (C57BL/6J for this congenic strain; 129Sv/Ev for 129-line comparisons) and age- and sex-matched
       animals, given strong age and sex effects on infection outcome.
     rationale: >-
       The present "littermates of all relevant genotypes" does not address the background, age and sex
@@ -989,7 +989,7 @@ catalog_suggestions:
 
   - field: DISEASE_ANNOTATION
     suggestion: >-
-      Annotate the stock as a susceptible host for Zika virus infectious disease (MONDO:0018661) rather
+      Annotate the strain as a susceptible host for Zika virus infectious disease (MONDO:0018661) rather
       than a disease model, reflecting that it models host permissiveness (loss of type I IFN) rather than
       the human ZIKV mechanism.
     rationale: >-

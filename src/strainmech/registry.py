@@ -18,8 +18,9 @@ class Strain:
     center: str
     label: str
     background: str = ""
+    strain_type: str = ""
     orders_3y: int = 0
-    equivalent_stocks: list[dict] = field(default_factory=list)
+    equivalent_strains: list[dict] = field(default_factory=list)
 
     @property
     def stock_id(self) -> str:

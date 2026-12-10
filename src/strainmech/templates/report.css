@@ -399,3 +399,11 @@ table.model-table tbody tr:hover td { background: var(--accent-soft); }
   header.top { position: static; }
   header.top .top-search { margin-left: 0; }
 }
+
+/* strain type */
+.chip.stype { text-transform: none; }
+.stype-tag { font-family: var(--font-body); font-size: .78em; color: var(--ink-2); margin-left: .25em; }
+.chip .stype-tag { color: inherit; opacity: .75; }
+dl.glossary { display: grid; grid-template-columns: max-content 1fr; gap: .45rem 1.2rem; margin: 0 0 1rem; }
+dl.glossary dt { font-weight: 600; }
+dl.glossary dd { margin: 0; }

@@ -2,9 +2,9 @@
 
 An evidence pack (``strainmech pack``) hands a curator about 120 abstracts and
 asks for a card. This prompt asks a different question of a different worker: it
-sends a deep-research provider at the whole literature of one *stock*, starting
+sends a deep-research provider at the whole literature of one *strain*, starting
 from the question the pack cannot answer from abstracts — which publications are
-about this stock rather than about a sibling line sharing its name — and comes
+about this strain rather than about a sibling line sharing its name — and comes
 back with the ages, sexes, backgrounds and negative results that a card needs and
 that abstracts under-report.
 
@@ -19,9 +19,9 @@ places, kept apart so that each is checkable:
 
 ``DERIVED``
     Read from what the pipeline already has. ``config/strains.yaml`` and the
-    catalog snapshot give the stock's identifiers, nomenclature and holding
+    catalog snapshot give the strain's identifiers, nomenclature and holding
     centre; ``data/corpus/`` gives ``harvest_findings``, the counts this
-    repository's own harvest found for that stock. A spec that restated any of
+    repository's own harvest found for that strain. A spec that restated any of
     them could disagree with the run's own evidence, so a spec cannot set them.
 
 ``GENERATED``
@@ -71,7 +71,7 @@ DERIVED = (
     "harvest_findings",
 )
 GENERATED = ("link_slot_definitions",)
-REQUIRED = ("model", "stock", "entry", *HAND_WRITTEN)
+REQUIRED = ("model", "strain", "entry", *HAND_WRITTEN)
 
 CATALOGUE = "https://www.mmrrc.org/catalog/sds.php?mmrrc_id={}"
 
@@ -84,14 +84,14 @@ CENTRES = {
     "UCD": "University of California, Davis (UCD)",
 }
 
-# How a stock citation was recognised in full text, worst evidence last. The
+# How a strain citation was recognised in full text, worst evidence last. The
 # wording is the prompt's, not the harvester's: a run is being told what kind of
 # sentence each count rests on.
 CITATION_KINDS = {
     "rrid": "an RRID",
-    "repository_id": "an MMRRC stock number in a stock context",
-    "vendor_number": "the equivalent stock number at the originating repository",
-    "unverified_strict": "a bare number that could not be confirmed as a stock number",
+    "repository_id": "an MMRRC MMRRC number in a strain context",
+    "vendor_number": "the equivalent MMRRC number at the originating repository",
+    "unverified_strict": "a bare number that could not be confirmed as a MMRRC number",
 }
 
 
@@ -134,18 +134,18 @@ def load_spec(slug: str) -> dict:
 
 
 def resolve_strain(spec: dict) -> tuple[Model, Strain]:
-    """The model and the one stock a spec is about, from config/strains.yaml."""
+    """The model and the one strain a spec is about, from config/strains.yaml."""
     model = get_model(str(spec["model"]))
-    wanted = str(spec["stock"])
+    wanted = str(spec["strain"])
     for strain in model.strains:
         if wanted in (strain.curie, strain.stock_id, str(strain.mmrrc_id)):
             return model, strain
     offered = ", ".join(s.curie for s in model.strains)
-    raise SystemExit(f"stock {wanted!r} is not a strain of model {model.id!r}. Has: {offered}")
+    raise SystemExit(f"strain {wanted!r} is not a strain of model {model.id!r}. Has: {offered}")
 
 
 def mmrrc_url(strain: Strain) -> str:
-    """The catalog page for a stock.
+    """The catalog page for a strain.
 
     The catalog keys on the bare number without its leading zeros or its
     holding-centre suffix, so the URL is composed from the number rather than
@@ -185,20 +185,20 @@ def _dismech_index(entry: str) -> dict:
 
 
 def harvest_findings(model: Model, strain: Strain) -> str:
-    """What this repository's own harvest found for this stock.
+    """What this repository's own harvest found for this strain.
 
-    The prompt's first section asks which publications are about this stock. The
+    The prompt's first section asks which publications are about this strain. The
     harvest has already answered part of that mechanically, by reading full text
-    around each stock-number mention, and a run that is not told so will either
+    around each strain-number mention, and a run that is not told so will either
     repeat the work or contradict it. These counts are also a floor the run's own
     answer can be checked against: PubMed Central is the only full text searched,
-    so a run reporting fewer stock-citing papers than this has missed some.
+    so a run reporting fewer strain-citing papers than this has missed some.
     """
     stats = _model_stats(model)
     record = _catalog_record(strain)
     sid = str(strain.mmrrc_id)
-    stock = (stats.get("stock") or {}).get(sid) or {}
-    by_kind = stock.get("by_kind") or {}
+    citations = (stats.get("stock") or {}).get(sid) or {}
+    by_kind = citations.get("by_kind") or {}
 
     found_as = (
         "; ".join(
@@ -210,19 +210,19 @@ def harvest_findings(model: Model, strain: Strain) -> str:
     lines = [
         "### What this repository's harvest already found",
         "",
-        "A programmatic harvest of this stock and this model ran on "
+        "A programmatic harvest of this strain and this model ran on "
         f"{stats.get('harvested', 'an unrecorded date')}, searching PubMed by name, "
-        "PubMed Central full text for the stock number and for the RRID, and MGI's "
+        "PubMed Central full text for the MMRRC number and for the RRID, and MGI's "
         "curated reference list for the allele. Its counts are a floor rather than an "
         "answer: full-text search reaches PubMed Central only, so a paper outside it "
-        "that cites the stock was never seen. Take them as the starting point for "
+        "that cites the strain was never seen. Take them as the starting point for "
         "section 1 and report what you find beyond them. Where your own count is "
         "lower, say which papers you excluded and why.",
         "",
-        f"- **{_plural(stock.get('papers', 0), 'paper')} cite this stock** "
+        f"- **{_plural(citations.get('papers', 0), 'paper')} cite this strain** "
         f"({strain.curie}, {strain.rrid}), found as: {found_as}.",
         f"- **{stats.get('papers_total', 0):,} papers are tied to the model "
-        f"{model.label} in some way** — by name, by MGI curation or by a stock "
+        f"{model.label} in some way** — by name, by MGI curation or by a strain "
         f"citation — published {stats.get('first_year', '?')}–{stats.get('last_year', '?')}.",
     ]
 
@@ -232,7 +232,7 @@ def harvest_findings(model: Model, strain: Strain) -> str:
         lines.append(
             f"- The same model is also distributed as {sibling.curie} — "
             f"{sibling.label}, background {sibling.background or 'unstated'} — which "
-            f"{_plural(other.get('papers', 0), 'paper')} cite. Papers citing that stock "
+            f"{_plural(other.get('papers', 0), 'paper')} cite. Papers citing that strain "
             "are not evidence about this one, and a paper citing neither is unplaced."
         )
 
@@ -242,8 +242,8 @@ def harvest_findings(model: Model, strain: Strain) -> str:
         citing = identifiability.get("citing_a_stock", 0)
         lines.append(
             f"- Of the {named:,} full-text papers that name this model, {citing:,} "
-            f"({round(100 * citing / named)}%) give any stock number or RRID at all. "
-            "For the rest neither the stock nor the background can be recovered from "
+            f"({round(100 * citing / named)}%) give any MMRRC number or RRID at all. "
+            "For the rest neither the strain nor the background can be recovered from "
             "the text, which is why section 1 comes first."
         )
 
@@ -252,18 +252,18 @@ def harvest_findings(model: Model, strain: Strain) -> str:
         sentence = (
             "- Verification read the sentence around "
             f"{_plural(verification['candidates'], 'candidate mention')} of this "
-            "stock's number in full text"
+            "strain's number in full text"
         )
         rejected, unresolved = verification.get("rejected", 0), verification.get("strict_unverifiable", 0)
         if rejected:
             sentence += (
                 f", and rejected {rejected:,} where the number turned out to be a grant, "
-                "an accession or a page rather than a stock"
+                "an accession or a page rather than a strain"
             )
         if unresolved:
             sentence += f", leaving {unresolved:,} it could not resolve either way"
         lines.append(
-            sentence + ". Do not count a bare number as a stock citation without "
+            sentence + ". Do not count a bare number as a strain citation without "
             "reading its sentence."
         )
 
@@ -274,7 +274,7 @@ def harvest_findings(model: Model, strain: Strain) -> str:
             "- Names shared with other alleles of the same gene were counted but "
             f"deliberately not harvested: {counted}. Those counts are context, not this "
             "line's literature — a paper found only under one of those names has not "
-            "been placed on this allele, let alone on this stock. If you use such a "
+            "been placed on this allele, let alone on this strain. If you use such a "
             "paper, say which allele it studied."
         )
 

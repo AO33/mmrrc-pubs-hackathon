@@ -14,7 +14,7 @@ from html import escape
 
 # Tier groups used in every figure, most to least specific. Ordinal blue ramp.
 TIER_GROUPS = [
-    ("stock", "Cites the stock by number", "--t1", ("catalog", "stock_cited")),
+    ("stock", "Cites the strain by MMRRC number", "--t1", ("catalog", "stock_cited")),
     ("mgi", "Curated to the allele by MGI", "--t2", ("mgi_curated",)),
     ("tiab", "Names the model in title or abstract", "--t3", ("name_title_abstract",)),
     ("body", "Names the model in full text only", "--t4", ("name_fulltext",)),

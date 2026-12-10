@@ -5,9 +5,10 @@
 #
 # The unit of *literature harvesting and mechanism curation* is the MODEL: one
 # allele (or allele set) under one widely used name. The unit of the *catalog*
-# is the STRAIN: one MMRRC stock on one genetic background. A model can have
-# several strains (5XFAD and APP/PS1 are each offered on two backgrounds), and
-# the literature can only tell them apart when a paper cites a stock number.
+# is the STRAIN: the model's gene and allele on one genetic background. A model
+# can have several strains (5XFAD and APP/PS1 are each offered on two
+# backgrounds), and the literature can only tell them apart when a paper cites
+# an MMRRC number.
 #
 # Fields
 #   aliases        names that, in a paper, almost always mean this allele set.
@@ -26,7 +27,10 @@
 #   mgi_alleles    MGI allele identifiers whose curated reference lists are
 #                  harvested. Taken from the catalog; listed here so the run
 #                  is explicit and reviewable.
-#   equivalent_stocks  other repository numbers for the same stock, as stated
+#   strain_type    how the background was made (StrainTypeEnum in the schema:
+#                  COISOGENIC, CONGENIC, INCIPIENT_CONGENIC, CROSS, STOCK, ...),
+#                  read from the strain designation in the catalog.
+#   equivalent_strains  other repository numbers for the same strain, as stated
 #                  in the catalog's "Other Names" field.
 #   disease_area   assigned quickly for the hackathon (partly with AI help);
 #                  a starting point, not a curated annotation.
@@ -66,13 +70,15 @@ models:
         orders_3y: 1141
         label: 5XFAD, C57BL/6J congenic
         background: C57BL/6J (congenic)
-        equivalent_stocks: [{repository: JAX, stock: "008730"}]
+        strain_type: CONGENIC
+        equivalent_strains: [{repository: JAX, number: "008730"}]
       - mmrrc_id: 34840
         center: JAX
         orders_3y: 562
         label: 5XFAD, B6;SJL mixed
         background: B6;SJL (mixed)
-        equivalent_stocks: [{repository: JAX, stock: "006554"}]
+        strain_type: CROSS
+        equivalent_strains: [{repository: JAX, number: "006554"}]
 
   - id: 3xtg_ad
     label: 3xTg-AD
@@ -93,8 +99,9 @@ models:
         center: JAX
         orders_3y: 341
         label: 3xTg-AD
-        background: mixed B6;129 (STOCK)
-        equivalent_stocks: [{repository: JAX, stock: "004807"}]
+        background: mixed B6;129
+        strain_type: STOCK
+        equivalent_strains: [{repository: JAX, number: "004807"}]
 
   - id: app_ps1
     label: APP/PS1 (APPswe/PS1dE9, line 85)
@@ -111,13 +118,15 @@ models:
         orders_3y: 270
         label: APP/PS1, B6;C3H mixed
         background: B6J;C3H (mixed)
-        equivalent_stocks: [{repository: JAX, stock: "004462"}]
+        strain_type: CROSS
+        equivalent_strains: [{repository: JAX, number: "004462"}]
       - mmrrc_id: 34832
         center: JAX
         orders_3y: 174
         label: APP/PS1, C57BL/6J congenic
         background: C57BL/6J (congenic)
-        equivalent_stocks: [{repository: JAX, stock: "005864"}]
+        strain_type: CONGENIC
+        equivalent_strains: [{repository: JAX, number: "005864"}]
 
   - id: ifnar1_ko
     label: Ifnar1 knockout (tm1Agt)
@@ -133,7 +142,8 @@ models:
         orders_3y: 114
         label: Ifnar1 KO, C57BL/6J congenic
         background: C57BL/6J (congenic; allele region 129S2)
-        equivalent_stocks: [{repository: JAX, stock: "010830"}]
+        strain_type: CONGENIC
+        equivalent_strains: [{repository: JAX, number: "010830"}]
 
   - id: tg_swdi
     label: Tg-SwDI
@@ -149,7 +159,8 @@ models:
         orders_3y: 90
         label: Tg-SwDI
         background: C57BL/6 (mixed B6 substrains)
-        equivalent_stocks: [{repository: JAX, stock: "007027"}]
+        strain_type: CONGENIC
+        equivalent_strains: [{repository: JAX, number: "007027"}]
 
   - id: lrat_cre
     label: Lrat-cre
@@ -165,7 +176,8 @@ models:
         orders_3y: 62
         label: Lrat-cre
         background: C57BL/6J
-        equivalent_stocks: []
+        strain_type: COISOGENIC
+        equivalent_strains: []
 
   - id: scn1a_ko
     label: Scn1a knockout (tm1Kea)
@@ -181,7 +193,8 @@ models:
         orders_3y: 60
         label: Scn1a KO, 129S
         background: 129S1;129S6 (mixed 129S)
-        equivalent_stocks: []
+        strain_type: CROSS
+        equivalent_strains: []
 
   - id: twist1_flox
     label: Twist1 flox (tm2Bhr)
@@ -197,7 +210,8 @@ models:
         orders_3y: 47
         label: Twist1 flox
         background: B6;129S7 (mixed)
-        equivalent_stocks: []
+        strain_type: CROSS
+        equivalent_strains: []
 
   - id: smarca4_flox
     label: Smarca4 (Brg1) flox
@@ -212,8 +226,9 @@ models:
         center: UNC
         orders_3y: 18
         label: Smarca4 flox
-        background: mixed (STOCK)
-        equivalent_stocks: []
+        background: mixed (undefined)
+        strain_type: STOCK
+        equivalent_strains: []
 
   - id: itga8_creert2
     label: Itga8-CreERT2
@@ -229,7 +244,8 @@ models:
         orders_3y: 18
         label: Itga8-CreERT2
         background: C57BL/6J (congenic; allele region 129S6)
-        equivalent_stocks: []
+        strain_type: CONGENIC
+        equivalent_strains: []
 
   - id: foxp3_dtr
     label: Foxp3-DTR (DEREG)
@@ -249,7 +265,8 @@ models:
         orders_3y: 17
         label: Foxp3-DTR (DEREG)
         background: C57BL/6J (incipient congenic)
-        equivalent_stocks: []
+        strain_type: INCIPIENT_CONGENIC
+        equivalent_strains: []
 
   - id: mrgprd_cre
     label: Mrgprd-cre
@@ -265,7 +282,8 @@ models:
         orders_3y: 12
         label: Mrgprd-cre
         background: C57BL/6N (incipient congenic)
-        equivalent_stocks: []
+        strain_type: INCIPIENT_CONGENIC
+        equivalent_strains: []
 
   - id: nras_q61r
     label: Nras Q61R + Tyr-creERT2
@@ -281,7 +299,8 @@ models:
         orders_3y: 12
         label: Nras Q61R + Tyr-creERT2
         background: C57BL/6 (incipient congenic)
-        equivalent_stocks: []
+        strain_type: INCIPIENT_CONGENIC
+        equivalent_strains: []
 
   - id: f2rl3_ko
     label: F2rl3 (PAR4) knockout
@@ -298,7 +317,8 @@ models:
         orders_3y: 10
         label: F2rl3 KO
         background: C57BL/6J (congenic; allele region 129S4)
-        equivalent_stocks: []
+        strain_type: CONGENIC
+        equivalent_strains: []
 
   - id: klf4_flox
     label: Klf4 flox (tm1Khk)
@@ -314,7 +334,8 @@ models:
         orders_3y: 8
         label: Klf4 flox
         background: C57BL/6J (congenic; allele region 129S6)
-        equivalent_stocks: []
+        strain_type: CONGENIC
+        equivalent_strains: []
 
   - id: sst1_congenic
     label: Sst1 congenic (B6.Sst1-S)
@@ -330,7 +351,8 @@ models:
         orders_3y: 8
         label: Sst1 congenic
         background: C57BL/6 (congenic; Sst1 region C3HeB/FeJ)
-        equivalent_stocks: []
+        strain_type: CONGENIC
+        equivalent_strains: []
 
   - id: apol1_g0
     label: human APOL1 G0 transgene
@@ -346,7 +368,8 @@ models:
         orders_3y: 8
         label: APOL1 G0 transgene
         background: FVB/N
-        equivalent_stocks: []
+        strain_type: COISOGENIC
+        equivalent_strains: []
 
   - id: ugcg_flox
     label: Ugcg flox (tm4Rlp)
@@ -362,4 +385,5 @@ models:
         orders_3y: 6
         label: Ugcg flox
         background: C57BL/6 (incipient congenic; allele region 129S6)
-        equivalent_stocks: []
+        strain_type: INCIPIENT_CONGENIC
+        equivalent_strains: []
