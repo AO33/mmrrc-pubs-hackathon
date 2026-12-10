@@ -1,0 +1,553 @@
+model: twist1_flox
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+  notes: >-
+    Twist1<tm2Bhr> is a floxed (conditional) allele. The floxed allele itself is
+    wild-type-like; phenotypes arise on Cre-mediated deletion, so they are
+    attributed CONDITIONAL with the Cre driver named in genotype. Papers using
+    the conventional Twist1+/- null allele (a different allele) are listed under
+    no_phenotype as DIFFERENT_MODEL. Deletion crossed into a genetic cancer
+    model (Kras/PyMT/KPC) is INTERVENTION_ONLY; deletion followed by a surgical,
+    chemical or transplant challenge is annotated CONDITIONAL with that challenge
+    in `condition`. For papers where deleting Twist1 attenuates an induced
+    disease (renal fibrosis, pulmonary hypertension), the disease term is marked
+    ABSENT (largely prevented in the mutant) with a note on direction.
+annotations:
+  # ---- Section 1: catalog text (MMRRC:016842-UNC) ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Twist1 tm2Bhr/tm2Bhr), no Cre"
+    reference: MMRRC:016842-UNC
+    snippet: "Homozygous: Same as wild-type."
+    note: "Floxed allele without Cre; catalog verdict."
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous (Twist1 tm2Bhr/+), no Cre"
+    reference: MMRRC:016842-UNC
+    snippet: "Heterozygous: Same as wild-type."
+    note: "Floxed allele without Cre; catalog verdict."
+
+  # ---- [2] PMID:17868088 ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Twist1 conditional null allele (tm2Bhr), no Cre"
+    reference: PMID:17868088
+    snippet: "a Twist1 conditional null allele in mice that functions like a wild-type allele but can be converted to a null allele upon Cre-mediated recombination"
+    note: "Un-recombined floxed allele is wild-type-like."
+
+  # ---- [4] PMID:26236991 ----
+  - mp_id: MP:0003215
+    mp_label: renal interstitial fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Twist1 in proximal tubular epithelial cells"
+    age: "adult"
+    condition: "experimentally induced renal fibrosis"
+    reference: PMID:26236991
+    snippet: "conditional deletion of Twist1 or Snai1 in proximal TECs resulted in inhibition of the EMT program and the maintenance of TEC integrity, while also restoring cell proliferation, dedifferentiation-associated repair and regeneration of the kidney parenchyma and attenuating interstitial fibrosis"
+    note: "Interstitial fibrosis attenuated by Twist1 deletion (Twist1 is profibrotic here)."
+
+  # ---- [5] PMID:25575080 ----
+  - mp_id: MP:0010285
+    mp_label: decreased skin tumor incidence
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Twist1 deletion (skin epithelium)"
+    condition: "skin carcinogenesis"
+    reference: PMID:25575080
+    snippet: "we show that Twist1 is required for skin tumor initiation and progression in a gene-dosage-dependent manner"
+    note: "Twist1 deletion impairs tumor initiation; gene-dosage dependent."
+
+  # ---- [8] PMID:32518142 ----
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional deletion in VE-cadherin+ or Tie1+ endothelial cells"
+    condition: "kidney injury/fibrosis models"
+    reference: PMID:32518142
+    snippet: "Conditional deletion of Twist1 (which encodes Twist) or Snai1 (which encodes Snail) in VE-cadherin+ or Tie1+ endothelial cells inhibited the emergence of EndMT and improved kidney fibrosis in two different kidney injury/fibrosis mouse models"
+    note: "Kidney fibrosis improved by endothelial Twist1 deletion."
+
+  # ---- [9] PMID:27245171 ----
+  - mp_id: MP:0005341
+    mp_label: decreased susceptibility to atherosclerosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "endothelial cell-specific Twist1 deletion"
+    condition: "atherosclerosis model"
+    reference: PMID:27245171
+    snippet: "EC-specific genetic deletion in mice demonstrated that TWIST1 promoted atherosclerosis by inducing inflammation and enhancing EC proliferation associated with vascular leakiness"
+    note: "TWIST1 promotes atherosclerosis; EC deletion is protective."
+
+  # ---- [13] PMID:37730988 ----
+  - mp_id: MP:0000081
+    mp_label: premature cranial suture closure
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ctsk-Cre; Twist1fl/fl (CTSK+ calvarial stem cells)"
+    reference: PMID:37730988
+    snippet: "Deletion of Twist1, a gene associated with craniosynostosis in humans2,3, solely in CTSK+ CSCs is sufficient to drive craniosynostosis in mice"
+
+  # ---- [15] PMID:37917195 ----
+  - mp_label: increased intracranial pressure
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional craniosynostosis model (Sm22a-cre or Sox2-cre)"
+    reference: PMID:37917195
+    snippet: "raised intracranial pressure and diminished CSF flow in craniosynostosis mouse models"
+    note: "No MP term for intracranial pressure."
+  - mp_id: MP:0013907
+    mp_label: abnormal cerebrospinal fluid flow
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional craniosynostosis model (Sm22a-cre or Sox2-cre)"
+    reference: PMID:37917195
+    snippet: "raised intracranial pressure and diminished CSF flow in craniosynostosis mouse models"
+  - mp_id: MP:0001879
+    mp_label: abnormal lymphatic vessel morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional craniosynostosis model (Sm22a-cre or Sox2-cre)"
+    reference: PMID:37917195
+    snippet: "pathological changes to meningeal lymphatic vessels that affect their sprouting, expansion, and long-term maintenance"
+    note: "Meningeal lymphatic vessels."
+
+  # ---- [16] PMID:35664054 ----
+  - mp_id: MP:0003215
+    mp_label: renal interstitial fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "PEPCK-Cre; Twist1 flox/flox (proximal tubule)"
+    background: "B6; 129S7-Twist1tm2Bhr/Mmnc"
+    condition: "renal ischemia-reperfusion or unilateral ureteral obstruction"
+    reference: PMID:35664054
+    snippet: "Twist1 knockout mice with renal injury had increased expression of PGC-1α, which restored FAO and obstructed progression of TIF"
+    note: "Tubulointerstitial fibrosis progression obstructed by Twist1 deletion."
+
+  # ---- [17] PMID:38416830 ----
+  - mp_id: MP:0003447
+    mp_label: decreased tumor growth/size
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Cdh5-CreERT2; Twist1fl/fl (endothelial)"
+    condition: "tamoxifen; glioblastoma"
+    reference: PMID:38416830
+    snippet: "Genetic or pharmacological ablation of Twist1 reverses Mφ-mediated immunosuppression and enhances T cell infiltration and activation, leading to reduced GBM growth and extended mouse survival"
+    note: "Endothelial Twist1 ablation reduces GBM growth."
+
+  # ---- [19] PMID:23906809 ----
+  - mp_id: MP:0000628
+    mp_label: abnormal mammary gland development
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    sex: female
+    age: "knockout at 6 weeks"
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "Twist1 knockout in 6-week-old female mice did not affect mammary gland morphogenesis and function during pregnancy and lactation"
+  - mp_id: MP:0001259
+    mp_label: abnormal body weight
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    sex: both
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "the knockout did not influence body weight gain, heart rate, or total lean and fat components"
+  - mp_id: MP:0001629
+    mp_label: abnormal heart rate
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    sex: both
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "the knockout did not influence body weight gain, heart rate, or total lean and fat components"
+  - mp_id: MP:0005451
+    mp_label: abnormal body composition
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    sex: both
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "the knockout did not influence body weight gain, heart rate, or total lean and fat components"
+    note: "Total lean and fat components unchanged."
+  - mp_id: MP:0000230
+    mp_label: abnormal systemic arterial blood pressure
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    sex: male
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "The knockout also did not alter blood pressure in males, although it slightly reduced blood pressure in females"
+  - mp_id: MP:0002843
+    mp_label: decreased systemic arterial blood pressure
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    sex: female
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "The knockout also did not alter blood pressure in males, although it slightly reduced blood pressure in females"
+  - mp_id: MP:0010137
+    mp_label: delayed exit from anagen phase
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Twist1 knockout"
+    age: "postnatal day 13"
+    condition: "tamoxifen"
+    reference: PMID:23906809
+    snippet: "knockout of Twist1 at postnatal day 13 (when hair follicles have developed) drastically extended the anagen phase and accelerated hair growth"
+    note: "Extended anagen phase and accelerated hair growth."
+
+  # ---- [20] PMID:35944701 ----
+  - mp_id: MP:0005247
+    mp_label: abnormal extraocular muscle morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional knock-out; Twist2-cre or Pdgfrb-cre (cranial mesenchyme)"
+    reference: PMID:35944701
+    snippet: "Conditional inactivation of Twist1 using these drivers leads to disorganized extraocular muscles that cannot be reliably identified as specific muscles"
+  - mp_id: MP:0005503
+    mp_label: abnormal tendon morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional knock-out; Twist2-cre or Pdgfrb-cre (cranial mesenchyme)"
+    reference: PMID:35944701
+    snippet: "Tendons do not form normally at the insertion and origin of these dysplastic muscles"
+  - mp_id: MP:0000940
+    mp_label: abnormal motor neuron innervation pattern
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional knock-out; Twist2-cre or Pdgfrb-cre (cranial mesenchyme)"
+    reference: PMID:35944701
+    snippet: "developing motor neurons, which do not express Twist1, display abnormal axonal trajectories in the orbit in the presence of dysplastic extraocular muscles"
+    note: "Secondary to dysplastic muscles; motor neurons do not express Twist1."
+  - mp_id: MP:0005247
+    mp_label: abnormal extraocular muscle morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional knock-out; scleraxis-cre (tendon precursors)"
+    reference: PMID:35944701
+    snippet: "Knock-out of Twist1 expression in tendon precursors, using scleraxis-cre, however, does not alter EOM organization"
+
+  # ---- [21] PMID:31505764 ----
+  - mp_id: MP:0005605
+    mp_label: increased bone mass
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Dmp1-Cre; Twist1 flox (late osteoblasts/osteocytes)"
+    sex: both
+    reference: PMID:31505764
+    snippet: "Conditional Twist1 deletion was associated with a mild but significant increase in bone mass, as assessed by dual energy x-ray absorptiometry (DXA) and microCT (µCT) for many endpoints in both male and female mice"
+  - mp_id: MP:0001542
+    mp_label: abnormal bone strength
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Dmp1-Cre; Twist1 flox (late osteoblasts/osteocytes)"
+    reference: PMID:31505764
+    snippet: "Biomechanical properties of the femur were not affected by conditional mutation of Twist1"
+
+  # ---- [24] PMID:28179498 ----
+  - mp_id: MP:0006050
+    mp_label: pulmonary fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 deletion in COL1A2+ (collagen-producing) cells"
+    condition: "bleomycin"
+    reference: PMID:28179498
+    snippet: "loss of Twist1 in collagen-producing cells led to increased bleomycin-induced pulmonary fibrosis, which is mediated by increased expression of CXCL12"
+    note: "Opposite direction to renal fibrosis papers: Twist1 loss worsens lung fibrosis."
+
+  # ---- [25] PMID:22411303 ----
+  - mp_id: MP:0004592
+    mp_label: small mandible
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Hand2-Cre; Twist1 (mandibular arch neural crest cells)"
+    reference: PMID:22411303
+    snippet: "the mutant mice exhibited a spectrum of craniofacial anomalies, including mandibular hypoplasia, altered middle ear development, and cleft palate"
+  - mp_id: MP:0000049
+    mp_label: abnormal middle ear morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Hand2-Cre; Twist1 (mandibular arch neural crest cells)"
+    reference: PMID:22411303
+    snippet: "the mutant mice exhibited a spectrum of craniofacial anomalies, including mandibular hypoplasia, altered middle ear development, and cleft palate"
+  - mp_id: MP:0000111
+    mp_label: cleft palate
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Hand2-Cre; Twist1 (mandibular arch neural crest cells)"
+    reference: PMID:22411303
+    snippet: "the mutant mice exhibited a spectrum of craniofacial anomalies, including mandibular hypoplasia, altered middle ear development, and cleft palate"
+  - mp_id: MP:0002689
+    mp_label: abnormal molar morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Hand2-Cre; Twist1 (mandibular arch neural crest cells)"
+    reference: PMID:22411303
+    snippet: "Twist1 plays a role in molar development and cusp formation by participating in the reciprocal signaling needed for the formation of the enamel knot"
+
+  # ---- [27] PMID:39707586 ----
+  - mp_id: MP:0003869
+    mp_label: ectopic cartilage
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1fl/fl;Wnt1-Cre (premigratory cranial neural crest)"
+    age: "E10.5 onward"
+    reference: PMID:39707586
+    snippet: "subsequently developed Meckel's cartilage-like cartilage rods bilaterally at the maxillary region"
+    note: "Homeotic shift toward mandibular identity in maxillary region."
+
+  # ---- [28] PMID:32278689 ----
+  - mp_id: MP:0002376
+    mp_label: abnormal dendritic cell physiology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditionally depleted in dendritic cells"
+    reference: PMID:32278689
+    snippet: "Twist1-deficiency in DCs did not affect the DCs and T cell homeostasis under steady-state conditions"
+    note: "DC and T cell homeostasis normal at steady state."
+  - mp_id: MP:0005018
+    mp_label: decreased T cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditionally depleted in dendritic cells"
+    condition: "melanoma"
+    reference: PMID:32278689
+    snippet: "a decreased ratio and number of tumor-infiltrating cDCs were observed, which reduced the recruitment of tumor-infiltrating T cells"
+    note: "Tumor-infiltrating T cells reduced."
+  - mp_id: MP:0008567
+    mp_label: decreased interferon-gamma secretion
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditionally depleted in dendritic cells"
+    condition: "melanoma"
+    reference: PMID:32278689
+    snippet: "production of IFN-γ, a crucial antitumor factor, by T cells, was dramatically decreased"
+
+  # ---- [30] PMID:24893291 ----
+  - mp_id: MP:0009743
+    mp_label: preaxial polydactyly
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ubc-CreERT2; Twist1 (limb bud)"
+    age: "Cre induced at E9.5"
+    condition: "tamoxifen"
+    reference: PMID:24893291
+    snippet: "A novel forelimb phenotype of supernumerary pre-axial digits and enlargement or partial duplication of the distal radius was observed when Cre activity was induced at E9.5"
+  - mp_id: MP:0000552
+    mp_label: abnormal radius morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ubc-CreERT2; Twist1 (limb bud)"
+    age: "Cre induced at E9.5"
+    condition: "tamoxifen"
+    reference: PMID:24893291
+    snippet: "A novel forelimb phenotype of supernumerary pre-axial digits and enlargement or partial duplication of the distal radius was observed when Cre activity was induced at E9.5"
+    note: "Enlargement/partial duplication of the distal radius."
+
+  # ---- [32] PMID:35182235 ----
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 ablation in macrophages (Lyz2-Cre)"
+    background: "B6; 129S7-Twist1tm2Bhr/Mmnc"
+    condition: "unilateral ureteral obstruction"
+    reference: PMID:35182235
+    snippet: "Ablation of Twist1 in macrophages markedly alleviated renal tubular injury and renal fibrosis in UUO mice, accompanied by a lower extent of macrophage infiltration and M2 polarization in the kidney"
+    note: "Renal fibrosis alleviated by macrophage Twist1 deletion."
+
+  # ---- [34] PMID:34908123 ----
+  - mp_id: MP:0001879
+    mp_label: abnormal lymphatic vessel morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 craniosynostosis model"
+    reference: PMID:34908123
+    snippet: "the growth and expansion of meningeal lymphatics are perturbed in Twist1 craniosynostosis models"
+    note: "Driver not stated in abstract; MGI-curated to the conditional allele."
+  - mp_id: MP:0003659
+    mp_label: abnormal lymph circulation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 craniosynostosis model"
+    reference: PMID:34908123
+    snippet: "Injecting a molecular tracer into cerebrospinal fluid reveals significantly less drainage to the deep cervical lymph nodes, which is indicative of impaired lymphatic function"
+    note: "Reduced CSF drainage to deep cervical lymph nodes."
+
+  # ---- [35] PMID:37590085 ----
+  - mp_id: MP:0000788
+    mp_label: abnormal cerebral cortex morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 inactivated in the primitive meninges"
+    reference: PMID:37590085
+    snippet: "We show that inactivating Twist1 in the primitive meninges causes cortical folding in mice"
+    note: "Cortical folding (gyrification); driver not stated in abstract; full text not available."
+
+  # ---- [36] PMID:28915063 ----
+  - mp_id: MP:0003548
+    mp_label: pulmonary hypertension
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Tie2-specific Twist1 conditional knockout"
+    condition: "hypoxia"
+    reference: PMID:28915063
+    snippet: "Hypoxia-induced accumulation of α-smooth muscle actin-positive cells in the pulmonary arterioles is attenuated in Tie2-specific Twist1 conditional knockout mice in vivo"
+    note: "Hypoxic pulmonary arteriole muscularization attenuated by endothelial Twist1 deletion."
+
+  # ---- [37] PMID:19414008 ----
+  - mp_id: MP:0000107
+    mp_label: abnormal frontal bone morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional deletion in neural crest cells"
+    reference: PMID:19414008
+    snippet: "Loss of Twist1 in neural crest cells and their derivatives impairs skeletogenic differentiation and leads to the loss of bones of the snout, upper face and skull vault"
+    note: "Loss of snout, upper face and skull vault bones; neural crest Cre (not named in abstract)."
+  - mp_id: MP:0004539
+    mp_label: absent maxilla
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional deletion in neural crest cells"
+    reference: PMID:19414008
+    snippet: "While no anatomically recognizable maxilla is formed, a malformed mandible is present"
+  - mp_id: MP:0000458
+    mp_label: abnormal mandible morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional deletion in neural crest cells"
+    reference: PMID:19414008
+    snippet: "While no anatomically recognizable maxilla is formed, a malformed mandible is present"
+  - mp_id: MP:0000109
+    mp_label: abnormal parietal bone morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional deletion in neural crest cells"
+    reference: PMID:19414008
+    snippet: "the predominantly mesoderm-derived parietal and interparietal bones are also affected"
+  - mp_id: MP:0005269
+    mp_label: abnormal occipital bone morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 conditional deletion in neural crest cells"
+    reference: PMID:19414008
+    snippet: "the formation of other mesodermal skeletal derivatives such as the occipital bones and most of the chondrocranium are not affected by the loss of Twist1 in the neural crest cells"
+
+  # ---- [38] PMID:23095887 ----
+  - mp_id: MP:0003869
+    mp_label: ectopic cartilage
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Twist1 deletion (skull bone progenitors)"
+    reference: PMID:23095887
+    snippet: "removal of β-catenin from skull bone progenitors results in the near complete transformation of the skull bones to cartilage ... conditional Twist1 deletion partially phenocopied the absence of β-catenin"
+    note: "Twist1 deletion partially transforms skull bone to cartilage."
+
+  # ---- [39] PMID:23555309 ----
+  - mp_id: MP:0011723
+    mp_label: ectopic neuron
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 ablation (cardiac neural crest)"
+    reference: PMID:23555309
+    snippet: "Twist1 ablation or mutation of the Twist-box causes differentiation of ectopic neuronal cells, which molecularly resemble sympathetic ganglia, in the cardiac outflow tract"
+    note: "Ectopic sympathetic ganglia-like neurons in the cardiac outflow tract."
+
+no_phenotype:
+  - reference: PMID:17050674
+    reason: NO_PHENOTYPE_STATED
+    note: "Loss-/gain-of-function described only as favoring chondrocyte maturation; no discrete mouse phenotype of this allele."
+  - reference: PMID:26560028
+    reason: INTERVENTION_ONLY
+    note: "Twist deletion within a genetic PDAC (Kras) model; tumor behavior only."
+  - reference: PMID:28611395
+    reason: NO_PHENOTYPE_STATED
+    note: "About Snail; cultured EC and en face staining, no Twist1 mouse phenotype."
+  - reference: PMID:33417861
+    reason: DIFFERENT_MODEL
+    note: "Uses Twist1+/- constitutive heterozygous null, not the floxed conditional allele."
+  - reference: PMID:30069061
+    reason: NO_PHENOTYPE_STATED
+    note: "Mechanism/overexpression (PFL activation) produces fibrotic nodules; no stated deletion phenotype. FSP1-Cre;Twist1fl/fl backcrossed to Balb/c (see observations)."
+  - reference: PMID:29073077
+    reason: INTERVENTION_ONLY
+    note: "Tumor-cell-specific Twist1 KO in an oncogene-induced mammary tumor model."
+  - reference: PMID:23898200
+    reason: DIFFERENT_MODEL
+    note: "Huntingtin polyglutamine study; unrelated to Twist1 (false match)."
+  - reference: PMID:30375332
+    reason: INTERVENTION_ONLY
+    note: "Combinatorial Twist1/Tcf12 loss for coronal suture; no Twist1-alone phenotype stated."
+  - reference: PMID:33482080
+    reason: INTERVENTION_ONLY
+    note: "Twist1fl/+ used to rescue the Osr2-Cre;Runx2fl/fl soft-palate phenotype."
+  - reference: PMID:25486906
+    reason: NO_PHENOTYPE_STATED
+    note: "miR-148a/Bim in cultured Th1 cells; molecular only."
+  - reference: PMID:29920276
+    reason: INTERVENTION_ONLY
+    note: "Twist1 overexpression (different allele) and inactivation within genetic KPC cachexia model."
+  - reference: PMID:31131995
+    reason: NO_PHENOTYPE_STATED
+    note: "Ex vivo T helper cell survival/FAO; molecular only."
+  - reference: PMID:22685315
+    reason: NO_PHENOTYPE_STATED
+    note: "Twist1-Runx3 regulation of Ifng in Th1 cells; molecular mechanism only."
+  - reference: PMID:29296200
+    reason: NO_PHENOTYPE_STATED
+    note: "Twist1 deleted in cultured NPCs then transplanted; cell tumorigenicity, plus a constitutive-Cre off-target caveat."
+  - reference: PMID:35781329
+    reason: NO_PHENOTYPE_STATED
+    note: "Floxed loss gives molecular change only; structural defects attributed to a phosphorylation-dead allele (different model)."
+  - reference: PMID:27546376
+    reason: NO_PHENOTYPE_STATED
+    note: "Transcriptional targets/ChIP-seq; the morphological phenotype is from prior work."
+
+observations:
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Conditional Twist1 deletion attenuates fibrosis in kidney injury models
+      (proximal-tubule, endothelial and macrophage drivers) but worsens
+      bleomycin-induced lung fibrosis in COL1A2+ mesenchyme, so the direction of
+      the EMT/fibrosis effect depends on organ and injury model.
+    phenotypes: [MP:0003985, MP:0003215, MP:0006050]
+    references: [PMID:26236991, PMID:32518142, PMID:35664054, PMID:35182235, PMID:28179498]
+  - kind: SEX_EFFECT
+    summary: >-
+      Inducible Twist1 knockout did not alter blood pressure in males but
+      slightly reduced it in females (PMID:23906809).
+    phenotypes: [MP:0000230, MP:0002843]
+    references: [PMID:23906809]
+  - kind: AGE_EFFECT
+    summary: >-
+      Timed limb-bud deletion gives stage-specific skeletal phenotypes: deletion
+      at E9.5 causes supernumerary pre-axial digits and distal radius
+      duplication, differing from other Twist1 conditional limb mutants
+      (PMID:24893291).
+    phenotypes: [MP:0009743, MP:0000552]
+    references: [PMID:24893291]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      FSP1-Cre;Twist1fl/fl mice were backcrossed ten generations to a congenic
+      BALB/c background, differing from the catalog stock's B6;129S7 mixed
+      background. A provenance difference only; the paper reports no phenotype of
+      the model alone (PMID:30069061).
+    references: [PMID:30069061]
+
