@@ -322,13 +322,6 @@
       "share_earlier": 0.125
     },
     {
-      "term": "Cannabidiol",
-      "papers": 5,
-      "share": 0.0794,
-      "share_recent": 0.0645,
-      "share_earlier": 0.125
-    },
-    {
       "term": "Anticonvulsants",
       "papers": 5,
       "share": 0.0794,
@@ -336,17 +329,24 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Neurons",
-      "papers": 4,
-      "share": 0.0635,
+      "term": "Cannabidiol",
+      "papers": 5,
+      "share": 0.0794,
       "share_recent": 0.0645,
-      "share_earlier": 0.0417
+      "share_earlier": 0.125
     },
     {
       "term": "Action Potentials",
       "papers": 4,
       "share": 0.0635,
       "share_recent": 0.0968,
+      "share_earlier": 0.0417
+    },
+    {
+      "term": "Neurons",
+      "papers": 4,
+      "share": 0.0635,
+      "share_recent": 0.0645,
       "share_earlier": 0.0417
     },
     {
@@ -364,13 +364,6 @@
       "share_earlier": 0.0
     },
     {
-      "term": "Sudden Unexpected Death in Epilepsy",
-      "papers": 3,
-      "share": 0.0476,
-      "share_recent": 0.0645,
-      "share_earlier": 0.0417
-    },
-    {
       "term": "Receptors, GABA-A",
       "papers": 3,
       "share": 0.0476,
@@ -378,28 +371,14 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Genes, Modifier",
-      "papers": 2,
-      "share": 0.0317,
-      "share_recent": 0.0,
-      "share_earlier": 0.0833
-    },
-    {
-      "term": "Dronabinol",
-      "papers": 2,
-      "share": 0.0317,
-      "share_recent": 0.0323,
+      "term": "Sudden Unexpected Death in Epilepsy",
+      "papers": 3,
+      "share": 0.0476,
+      "share_recent": 0.0645,
       "share_earlier": 0.0417
     },
     {
-      "term": "GABAergic Neurons",
-      "papers": 2,
-      "share": 0.0317,
-      "share_recent": 0.0645,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Serotonin",
+      "term": "Dronabinol",
       "papers": 2,
       "share": 0.0317,
       "share_recent": 0.0323,
@@ -413,11 +392,18 @@
       "share_earlier": 0.0417
     },
     {
-      "term": "Seizures, Febrile",
+      "term": "GABAergic Neurons",
       "papers": 2,
       "share": 0.0317,
       "share_recent": 0.0645,
       "share_earlier": 0.0
+    },
+    {
+      "term": "Genes, Modifier",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
     },
     {
       "term": "NAV1.6 Voltage-Gated Sodium Channel",
@@ -434,6 +420,20 @@
       "share_earlier": 0.0833
     },
     {
+      "term": "Seizures, Febrile",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0645,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Serotonin",
+      "papers": 2,
+      "share": 0.0317,
+      "share_recent": 0.0323,
+      "share_earlier": 0.0417
+    },
+    {
       "term": "Triazoles",
       "papers": 2,
       "share": 0.0317,
@@ -441,25 +441,25 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Penetrance",
+      "term": "Acetanilides",
       "papers": 1,
       "share": 0.0159,
       "share_recent": 0.0,
       "share_earlier": 0.0417
     },
     {
-      "term": "Hippocampus",
+      "term": "Autism Spectrum Disorder",
       "papers": 1,
       "share": 0.0159,
-      "share_recent": 0.0,
-      "share_earlier": 0.0417
+      "share_recent": 0.0323,
+      "share_earlier": 0.0
     },
     {
-      "term": "Membrane Potentials",
+      "term": "Autistic Disorder",
       "papers": 1,
       "share": 0.0159,
-      "share_recent": 0.0,
-      "share_earlier": 0.0417
+      "share_recent": 0.0323,
+      "share_earlier": 0.0
     }
   ],
   "mesh_rising": [],

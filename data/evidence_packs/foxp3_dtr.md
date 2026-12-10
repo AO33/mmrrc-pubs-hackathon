@@ -1,6 +1,6 @@
 # Evidence pack: Foxp3-DTR (DEREG)
 
-Model id `foxp3_dtr` · literature harvested 2026-12-08 · 597 papers in the corpus · 120 abstracts selected below.
+Model id `foxp3_dtr` · literature harvested 2026-12-09 · 598 papers in the corpus · 120 abstracts selected below.
 
 Quote abstracts exactly as printed here. Cite as `PMID:<n>`; catalog text as `MMRRC:<stock id>`.
 
@@ -31,6 +31,14 @@ Quote abstracts exactly as printed here. Cite as `PMID:<n>`; catalog text as `MM
 **Strain development.** This modified BAC transgene was microinjected into the pronuclei of fertilized C57BL/6NCrl oocytes. Transgenic mice were identified and bred to C57BL/6J wild-type mice to establish the high transgene expressing founder line 23.2. These "depletion of regulatory T cell" (DEREG) mice were subsequently maintained by breeding transgenic mice with wild-type C57BL/6J or wild-type siblings for many generations prior to arrival at MMRRC. Upon arrival, mice were bred to C57BL/6J inbred mice for at least one generation to establish the colony. The allele in this mutant line is on a genetic background different from that on which the allele was first characterized.
 
 **Special considerations.** When maintaining a live colony, hemizygous mice may be bred to wildtype (noncarrier) siblings or to C57BL/6J inbred mice. The donating investigator reports that while homozygous females breed fine, homozygous males seem infertile.
+
+## 2. Human disease mechanism nodes in dismech (alignment targets)
+
+### `IPEX_Syndrome` — IPEX Syndrome (MONDO:0010580)
+
+- **FOXP3 Loss and Regulatory T Cell Deficiency** — Loss-of-function mutations in FOXP3 (scurfin), the lineage-defining forkhead transcription factor of regulatory T cells, impair the development and suppressive function of CD4+CD25+FOXP3+ Tregs. Most human mutations cluster in the forkhead (FKH) DNA-binding do
+- **Loss of Peripheral Immune Tolerance** — Without functional Tregs, dominant peripheral tolerance fails and autoreactive CD4+ effector T cells proliferate uncontrolled. Patient T cells show marked skewing toward the Th2 phenotype, driving the allergic arm (eczema, elevated IgE, eosinophilia).
+- **Multi-Organ Autoimmune Attack** — Autoreactive lymphocytes and autoantibodies target the intestine, pancreatic islets, skin, thyroid, kidney, liver, and blood cells, producing the enteropathy-endocrinopathy-dermatitis triad plus autoimmune cytopenias. Organ-specific autoantibodies (anti-entero
 
 ## 3. Selected abstracts
 

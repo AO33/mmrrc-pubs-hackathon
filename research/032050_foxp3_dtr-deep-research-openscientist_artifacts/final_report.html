@@ -1,0 +1,1819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>OpenScientist Report</title>
+  <style>
+/* OpenScientist Report: print-ready CSS */
+
+/* Page setup */
+@page {
+  size: letter;
+  margin: 2.5cm 2cm 2.5cm 2cm;
+
+  @bottom-center {
+    content: counter(page);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    color: #999;
+  }
+
+  @top-right {
+    content: "OpenScientist Report";
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    color: #999;
+  }
+}
+
+/* Title page: no headers/footers */
+@page title {
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+
+/* Body */
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 11pt;
+  line-height: 1.6;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.report {
+  padding: 0;
+}
+
+/* Headings */
+h1 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 24pt;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+  page: title;
+  border-bottom: 3px solid #2c3e50;
+  padding-bottom: 0.3em;
+}
+
+h2 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16pt;
+  font-weight: 600;
+  color: #34495e;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.2em;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 13pt;
+  font-weight: 600;
+  color: #5d6d7e;
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+  page-break-after: avoid;
+}
+
+h4 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 600;
+  color: #5d6d7e;
+  margin-top: 1em;
+  margin-bottom: 0.3em;
+}
+
+/* Paragraphs */
+p {
+  margin: 0.6em 0;
+  text-align: justify;
+  orphans: 3;
+  widows: 3;
+}
+
+/* Links */
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Bold and italic */
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+/* Lists */
+ul, ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.3em;
+}
+
+/* Figures, auto-numbered */
+figure {
+  margin: 1.5em auto;
+  text-align: center;
+  page-break-inside: avoid;
+  max-width: 100%;
+  counter-increment: figure;
+}
+
+/* Graphviz diagrams carry no caption, so they take no figure number. */
+figure.diagram {
+  counter-increment: none;
+}
+
+figure.diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+figure.diagram-failed pre {
+  text-align: left;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+figcaption {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9.5pt;
+  color: #555;
+  margin-top: 0.5em;
+  font-style: italic;
+  text-align: center;
+}
+
+figcaption::before {
+  content: "Figure " counter(figure) ". ";
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 10pt;
+  page-break-inside: avoid;
+}
+
+thead th {
+  background-color: #34495e;
+  color: white;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 2px solid #2c3e50;
+}
+
+tbody td {
+  padding: 6px 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+  background-color: #eef2f7;
+}
+
+/* Code */
+code {
+  font-family: "DejaVu Sans Mono", "Courier New", monospace;
+  font-size: 9.5pt;
+  background-color: #f5f5f5;
+  padding: 1px 4px;
+  border-radius: 3px;
+  border: 1px solid #e0e0e0;
+}
+
+pre {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 9pt;
+  line-height: 1.4;
+  page-break-inside: avoid;
+}
+
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 4px solid #2980b9;
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  color: #555;
+  background-color: #f8f9fa;
+}
+
+/* Horizontal rules */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 2em 0;
+}
+
+/* PubMed badges */
+.pubmed-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px 1px 4px;
+  margin: 0 2px;
+  background-color: #e8f4f8;
+  border: 1px solid #326599;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #326599;
+  font-size: 0.85em;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.pubmed-icon {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+  margin-right: 3px;
+}
+
+/* Attribution footer */
+.attribution {
+  margin-top: 3em;
+  padding-top: 1em;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9pt;
+  font-style: italic;
+  color: #95a5a6;
+}
+
+  </style>
+</head>
+<body>
+  <article class="report">
+<h1 id="mmrrc032050-jax-dereg-b6jb6ncrl-tgfoxp3-hbegfegfp232sparmmjax">MMRRC:032050-JAX, DEREG, <code>B6J.B6NCrl-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax</code></h1>
+<p>Strain phenotype report for curation into the dismech entry MONDO:0010580 (IPEX syndrome).</p>
+<h2 id="how-to-read-the-sourcing">How to read the sourcing</h2>
+<p>Three markers are used throughout and they mean different things.</p>
+<ul>
+<li><strong>[abstract]</strong> The quoted sentence is in the PubMed abstract, re-fetched verbatim from NCBI efetch.</li>
+<li><strong>[full text]</strong> The quoted sentence is in the body of the paper, retrieved through NCBI efetch <code>db=pmc</code>. It is not in the abstract, so it cannot be validated against a stored abstract, and it is marked as such everywhere it appears.</li>
+<li><strong>[database record]</strong> The statement comes from MGI, the MMRRC catalogue page or the MMRRC genetic quality control summary. It is a database record and is not presented as literature.</li>
+</ul>
+<p>The evidence pack and corpus named in the research template (<code>data/evidence_packs/foxp3_dtr.md</code>, <code>data/corpus/foxp3_dtr/papers.tsv</code>) were not present: the job's <code>data/</code> directory is empty. The corpus behind this report was rebuilt from PubMed, Europe PMC full text, NCBI PMC, MGI report files, EBI OLS4 and HGNC. Every ontology term below was looked up during the run. Concepts for which no term was found are left without a CURIE. Where the literature is empty, this report says it is empty.</p>
+<hr />
+<h2 id="summary">Summary</h2>
+<p><strong>MMRRC:032050-JAX has no phenotype of its own.</strong> The transgene Tg(Foxp3-HBEGF/EGFP)23.2Spar, MGI:3849080, is a reporter plus a toxin receptor with no reported functional consequence. An untreated hemizygous carrier has normal Treg frequency and number, normal Foxp3 protein per cell, normal CD4, CD8, B220 and CD11c compartments, and normal in vitro suppression, and differs from a non-carrier by eGFP. All 13 Mammalian Phenotype terms that MGI annotates to this transgene trace to one paper, <a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a>, and every one of them required diphtheria toxin. The MMRRC catalogue record carries 0 MP terms and that same single reference. A curator who reads "decreased regulatory T cell number" or "insulitis" off MGI without attaching the toxin protocol would misstate what the animal is.</p>
+<p><strong>Age at injection, not genotype, decides whether an IPEX-like phenotype appears.</strong> Toxin on days 1 and 7 after birth gives scurfy-like multi-organ disease by day 21: splenomegaly, lymphadenopathy, epidermal hyperplasia with dermal infiltrate, peribronchial and perivascular lung infiltrate, insulitis. The same toxin in an adult, 1 µg per day for four to six days, depletes up to 90 to 95 percent of Foxp3+ cells and causes no autoimmunity, because a DTR-negative Foxp3+ population appears by day 4, refills the niche, and resists further toxin. Two crosses exist to work around this: DEREG × Foxp3^GFP, which cripples the rebound and so converts adult depletion into autoimmunity, and NOD.DEREG, which supplies a susceptible host and so converts a two-day depletion into 71.4 percent hyperglycaemia (15/21, p &lt; 0.001). Neither cross is this stock. The toxin is itself pathogenic in non-carriers, with nearly 100 percent mortality in both wild-type and DEREG mice treated during chronic viral infection, and repeated long-term dosing raises a neutralising anti-DT antibody response.</p>
+<p><strong>Seven of the twelve IPEX nodes support a first link, none above PARTIALLY_RECAPITULATES.</strong> Three pathophysiology nodes take PERTURBS or PARTIALLY_RECAPITULATES at MODERATE fidelity; four phenotype nodes (splenomegaly, lymphadenopathy, dermatitis, type 1 diabetes) take PARTIALLY_RECAPITULATES at LOW fidelity, each resting on one descriptive histology experiment "representative of 1 out of 10 independently analyzed mice". Five nodes support no link, and in every case the reason is that nobody took the measurement in this line. A second result bears on curation before any phenotype is read: the founder designation <code>23.2Spar</code> places 41 papers on the allele, 2.6 times what every stock-number, RRID and official-symbol channel finds together, while the bare number 032050 is printed in the literature for two different mice.</p>
+<figure><img alt="Left: the 13 Mammalian Phenotype terms MGI annotates to Tg(Foxp3-HBEGF/EGFP)23.2Spar, all from &lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/17200412/&quot; rel=&quot;noopener noreferrer&quot; title=&quot;Visit PubMed page for PMID 17200412&quot; class=&quot;pubmed-badge&quot; style=&quot;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;&quot;&gt;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;14&quot; height=&quot;14&quot; class=&quot;pubmed-icon&quot; style=&quot;display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;&quot;&gt;&lt;rect x=&quot;1&quot; y=&quot;1&quot; width=&quot;14&quot; height=&quot;14&quot; rx=&quot;2&quot; fill=&quot;#326599&quot;/&gt;&lt;text x=&quot;8&quot; y=&quot;12&quot; text-anchor=&quot;middle&quot; font-size=&quot;11px&quot; font-weight=&quot;bold&quot; font-family=&quot;Arial,sans-serif&quot; fill=&quot;white&quot;&gt;P&lt;/text&gt;&lt;/svg&gt;17200412&lt;/a&gt; and all requiring diphtheria toxin. Right: the depleted window in an adult, with the DTR-negative Foxp3+ rebound population appearing from day 4 and resisting further toxin." src="file:///agent/jobs/c7ed155a-5356-4c91-885d-070a9e952a47/provenance/plot_1.png" /><figcaption>Left: the 13 Mammalian Phenotype terms MGI annotates to Tg(Foxp3-HBEGF/EGFP)23.2Spar, all from <a href="https://pubmed.ncbi.nlm.nih.gov/17200412/" rel="noopener noreferrer" title="Visit PubMed page for PMID 17200412" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>17200412</a> and all requiring diphtheria toxin. Right: the depleted window in an adult, with the DTR-negative Foxp3+ rebound population appearing from day 4 and resisting further toxin.</figcaption>
+</figure>
+<hr />
+<h2 id="key-findings">Key findings</h2>
+<h3 id="every-database-phenotype-for-this-line-is-a-phenotype-of-a-toxin-protocol">Every database phenotype for this line is a phenotype of a toxin protocol</h3>
+<p>The MGI allele report for <code>Tg(Foxp3-HBEGF/EGFP)23.2Spar</code>, retrieved 2026-12-10, gives MGI:3849080, allele type Transgenic, attribute "Inserted expressed sequence", chromosome "UN" (integration site not determined), and synonyms DEREG, Foxp3-IRES-DTR-GFP BAC-Tg, Tg(Foxp3-DTR/EGFP)1Ebe, Tg(Foxp3-DTR/EGFP)23.2Spar [database record]. <code>MGI_PhenoGenoMP.rpt</code> contains exactly 13 rows for this allele. All 13 are for genotype MGI:4421415, hemizygous (Tg/0), background "involves: C57BL/6NCrl", and all 13 carry one reference, <a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a> [database record]. MGI lists no human disease model for the allele.</p>
+<p>Twelve of the 13 terms are the neonatal depletion phenotype. The thirteenth, MP:0005617 (increased susceptibility to type IV hypersensitivity reaction), is an adult result and also required toxin. The originating paper states the neonatal outcome in one sentence [abstract]:</p>
+<blockquote>
+<p>"Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation." (<a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a>)</p>
+</blockquote>
+<p>The number that matters for a curator is 13 of 13: no annotated phenotype in this line exists without the toxin, and the untreated carrier is normal on every measure the originating paper reports.</p>
+<h3 id="neonatal-and-adult-toxin-courses-give-opposite-outcomes-and-the-rebound-explains-why">Neonatal and adult toxin courses give opposite outcomes, and the rebound explains why</h3>
+<p>In adults the depletion is near-complete and temporary. The originating paper reports "The daily dose of 1 µg DT depleted up to 90% of Foxp3+ T reg cells after 7 d" and "within 2 wk after the last DT injection, we observed a significant rebound of Foxp3+ T reg cells in adult but not neonatal DEREG mice" [full text]. An independent group timed the rebound to day 4 [abstract]:</p>
+<blockquote>
+<p>"However, by day 4 post-DT administration, a GFP(-) Foxp3(+) Treg population emerged that lacked expression of the DTR transgene and was resistant to further depletion by additional DT treatment." (<a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">PMID: 24642426</a>)</p>
+</blockquote>
+<p>The originating laboratory later gave the ceiling and the adult negative result in the same abstract [abstract]:</p>
+<blockquote>
+<p>"Around 95% of Foxp3(+) Treg cells can be specifically depleted in bacterial artifical chromosome (BAC)-transgenic Depletion of REGulatory T cells (DEREG) mice through diphtheria toxin (DT) treatment." and "However, Treg-cell depletion fails to cause autoimmunity in adult DEREG mice for unclear reasons." (<a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a>)</p>
+</blockquote>
+<p>The refilling cells were named diTregs and characterised in <a href="https://pubmed.ncbi.nlm.nih.gov/25050936/">PMID: 25050936</a>: "the Treg niche is rapidly refilled by a population of DT-insensitive Tregs (diTregs)", carrying slightly higher Nrp-1 and Helios than eGFP+ Tregs [full text]. The operational consequence is blunt. The depleted window in an adult runs from the first injection to about day 4, and a finding made two weeks later is a finding in a mouse that has Tregs, of a kind that cannot be depleted a second time.</p>
+<h3 id="the-toxin-is-pathogenic-on-its-own-and-long-dosing-is-neutralised">The toxin is pathogenic on its own, and long dosing is neutralised</h3>
+<p><i class="fa-triangle-exclamation"></i> Any phenotype reported in this line without a toxin-treated non-carrier arm is uninterpretable [abstract]:</p>
+<blockquote>
+<p>"Furthermore, following a chronic systemic viral infection, DT treatment resulted in nearly 100% mortality in both WT and DEREG mice while the PBS-treated controls survived." (<a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">PMID: 24642426</a>)</p>
+<p>"highlights the critical need to include DT-treated WT mice when using DTR models to control for DT-mediated toxicity." (<a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">PMID: 24642426</a>)</p>
+</blockquote>
+<p>The originating laboratory makes the same point in its own methods review [abstract]:</p>
+<blockquote>
+<p>"We here provide a detailed overview about important considerations such as DT toxicity, which affects any mouse strain treated with DT, and Treg rebound after depletion." (<a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a>)</p>
+</blockquote>
+<p>That paper adds in full text that toxin alone causes weight loss and transient proteinuria, that toxin batches differ in toxicity, that combining toxin with pertussis toxin, complete Freund's adjuvant or CpG-ODN raises it, and that chronically LCMV-infected wild-type C57BL/6 mice needed dose titration [full text]. Repeated dosing raises an antibody that inactivates the toxin [abstract]:</p>
+<blockquote>
+<p>"We here provide a detailed overview about an important consideration that long-term administration of DT induces a humoral immune response with an appropriate production of anti-DT antibodies that can inactivate DT and thus abrogate its effect in the DEREG mouse." (<a href="https://pubmed.ncbi.nlm.nih.gov/28074191/">PMID: 28074191</a>)</p>
+</blockquote>
+<h3 id="two-crosses-defeat-the-stocks-limits-and-neither-is-this-stock">Two crosses defeat the stock's limits, and neither is this stock</h3>
+<p>DEREG × Foxp3^GFP defeats the rebound [abstract]:</p>
+<blockquote>
+<p>"Strikingly, DT treatment of DEREG × Foxp3(GFP) mice rapidly causes autoimmunity characterized by blepharitis, tissue damage, and autoantibody production." and "is caused by defective Treg-cell homeostasis, preventing few DT-insensitive Treg cells from repopulating the niche after Treg-cell depletion" (<a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a>)</p>
+</blockquote>
+<p>NOD.DEREG supplies the susceptible host [abstract]:</p>
+<blockquote>
+<p>"We show that the transient loss of Foxp3+ Treg cells in prediabetic NOD.DEREG mice is sufficient to precipitate severe insulitis and persistent hyperglycemia within 5 days after DT administration." (<a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">PMID: 34447385</a>)</p>
+</blockquote>
+<p>The quantitative incidence in that literature, 71.4 percent hyperglycaemia (15/21 across three experiments, log-rank p &lt; 0.001, against 6 toxin-treated transgene-negative NOD controls that all stayed normoglycaemic), comes from <a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a> full text and belongs to NOD.DEREG after 12 backcross generations. It is the only penetrance figure anywhere in this literature, and it is not a figure for this stock.</p>
+<h3 id="the-founder-designation-is-the-search-key-and-the-stock-number-collides">The founder designation is the search key, and the stock number collides</h3>
+<p>Europe PMC full-text search, run 2026-12-10. The official allele symbol, the RRID and every stock-number form together place 16 papers. The founder designation <code>23.2Spar</code> alone places 41, because the field writes the MGI synonym <code>Tg(Foxp3-DTR/EGFP)23.2Spar</code> and almost never the official <code>Tg(Foxp3-HBEGF/EGFP)23.2Spar</code>. Exactly 1 of the 41 contains the string "MMRRC".</p>
+<figure><img alt="Sensitivity of each channel for placing a paper on this allele. The founder designation 23.2Spar returns 41 papers, 2.6 times the union of every stock-number, RRID and official-symbol channel, and the bare number 032050 is printed in the literature for two different mice." src="file:///agent/jobs/c7ed155a-5356-4c91-885d-070a9e952a47/provenance/plot_3.png" /><figcaption>Sensitivity of each channel for placing a paper on this allele. The founder designation 23.2Spar returns 41 papers, 2.6 times the union of every stock-number, RRID and official-symbol channel, and the bare number 032050 is printed in the literature for two different mice.</figcaption>
+</figure>
+<p>The collision is documented in print. <a href="https://pubmed.ncbi.nlm.nih.gov/35148827/">PMID: 35148827</a> writes "C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax (DTR-Foxp3-GFP) The Jackson Laboratory Stock No: 032050" [full text], while <a href="https://pubmed.ncbi.nlm.nih.gov/33497365/">PMID: 33497365</a> writes "The TREDT960I mice are available from The Jackson Laboratory (stock no. 032050)." and <a href="https://pubmed.ncbi.nlm.nih.gov/39932794/">PMID: 39932794</a> writes "TREDT960I mice (stock no. 032050) were obtained from The Jackson Laboratory" [both full text], for a CUG-repeat myotonic dystrophy line.</p>
+<h3 id="tripling-the-corpus-adds-no-ipex-relevant-readout">Tripling the corpus adds no IPEX-relevant readout</h3>
+<p>Reading the strain-provenance sentence in 23 of the 41 <code>23.2Spar</code> papers gives their subjects: myeloma and bone marrow transplant, graft-versus-host disease, vaccination, interleukin-6 biology, obesity and adipose tissue, chronic lymphocytic leukaemia, melanoma, drug hypersensitivity, experimental autoimmune encephalomyelitis, male fertility, 15-lipoxygenase biology, anxiety and depression-like behaviour, blast traumatic brain injury. None measures enteropathy, glycaemia, serum IgE, eosinophil count or thyroid histology. A representative case [abstract]:</p>
+<blockquote>
+<p>"depletion of Foxp3-expressing cells causally promotes transient anxiety- and depression-like behaviors associated with inflammasome activation in "depletion of regulatory T cell" (DEREG) mice" (<a href="https://pubmed.ncbi.nlm.nih.gov/37614669/">PMID: 37614669</a>)</p>
+</blockquote>
+<p>The line is a reagent for asking what Tregs do inside some other disease model. That is why the evidence is deep on depletion efficiency and rebound and thin and single-sourced on everything resembling IPEX.</p>
+<hr />
+<h2 id="1-is-the-published-work-actually-about-this-stock">1. Is the published work actually about this stock?</h2>
+<h3 id="11-identifiers-each-read-from-a-database">1.1 Identifiers, each read from a database</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Identifier</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stock</td>
+<td>MMRRC:032050-JAX</td>
+<td>MMRRC catalogue record [database record]</td>
+</tr>
+<tr>
+<td>RRID</td>
+<td>RRID:MMRRC_032050-JAX</td>
+<td>MMRRC catalogue record [database record]</td>
+</tr>
+<tr>
+<td>Transgene allele</td>
+<td>MGI:3849080, <code>Tg(Foxp3-HBEGF/EGFP)23.2Spar</code></td>
+<td>MGI allele report, 2026-12-10</td>
+</tr>
+<tr>
+<td>Genotype</td>
+<td>MGI:4421415, <code>Tg(Foxp3-HBEGF/EGFP)23.2Spar/0</code>, "involves: C57BL/6NCrl"</td>
+<td>MGI_PhenoGenoMP.rpt</td>
+</tr>
+<tr>
+<td>Chromosome</td>
+<td>UN (integration site not determined)</td>
+<td>MGI allele report</td>
+</tr>
+<tr>
+<td>Mouse gene</td>
+<td>MGI:1891436 (Foxp3)</td>
+<td>MGI</td>
+</tr>
+<tr>
+<td>Human gene</td>
+<td>HGNC:6106 (FOXP3)</td>
+<td>HGNC REST</td>
+</tr>
+<tr>
+<td>Human disease model in MGI</td>
+<td>none listed for MGI:3849080</td>
+<td>MGI allele report</td>
+</tr>
+</tbody>
+</table>
+<p>Comparator alleles, read from MGI so a curator can keep them apart: MGI:3698131 <code>Foxp3&lt;tm3(HBEGF/GFP)Ayr&gt;</code>, the knock-in Foxp3-DTR; MGI:1857034 <code>Foxp3&lt;sf&gt;</code>, scurfy, which MGI does annotate to human disease models for IPEX and Wiskott-Aldrich; MGI:3574964 <code>Foxp3&lt;tm2Ayr&gt;</code>, a reporter carrying "No functional change" with "no abnormal phenotype observed".</p>
+<h3 id="12-which-channel-finds-which-papers">1.2 Which channel finds which papers</h3>
+<table>
+<thead>
+<tr>
+<th>Channel</th>
+<th>Hits</th>
+<th>PMIDs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>"MMRRC:032050"</code></td>
+<td><strong>0</strong></td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>"MMRRC 032050"</code></td>
+<td><strong>0</strong></td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>"MMRRC_032050"</code> (the RRID)</td>
+<td>3</td>
+<td>38877170, 28877454, 36705564</td>
+</tr>
+<tr>
+<td><code>"Tg(Foxp3-HBEGF/EGFP)23.2Spar"</code> (official symbol)</td>
+<td>3</td>
+<td>40478534, 39755583, 40100295</td>
+</tr>
+<tr>
+<td><code>"032050-JAX"</code></td>
+<td>5</td>
+<td>40478534, 38226620, 41034192, 36803990, 30446387</td>
+</tr>
+<tr>
+<td><code>"32050-JAX"</code></td>
+<td>6</td>
+<td>39707532, 32939327, 36002185, 34726065, 32028334, 30446387</td>
+</tr>
+<tr>
+<td>union of all number, RRID and official-symbol channels</td>
+<td><strong>16</strong></td>
+<td>the above plus 35148827</td>
+</tr>
+<tr>
+<td><strong><code>"23.2Spar"</code> (founder designation)</strong></td>
+<td><strong>41</strong></td>
+<td>see 1.6</td>
+</tr>
+<tr>
+<td><code>"23.2Spar" AND "Mmjax"</code></td>
+<td>36</td>
+<td>see 1.6</td>
+</tr>
+</tbody>
+</table>
+<p>Sentences that name this stock, quoted:</p>
+<blockquote>
+<p>"Seventeen-week-old genetically modified mice [C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2 Spar/Mmjax] in which Foxp3 + Tregs are fluorescently labeled were used in the study." (<a href="https://pubmed.ncbi.nlm.nih.gov/40478534/">PMID: 40478534</a>) [abstract]</p>
+<p>"Female C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax (032050-JAX, Foxp3-DTR mice) and male C57BL/6 WT mice were acquired from Jackson Laboratory" (<a href="https://pubmed.ncbi.nlm.nih.gov/41034192/">PMID: 41034192</a>) [full text]</p>
+<p>"C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax (DTR-Foxp3-GFP) The Jackson Laboratory Stock No: 032050" (<a href="https://pubmed.ncbi.nlm.nih.gov/35148827/">PMID: 35148827</a>) [full text]</p>
+</blockquote>
+<h3 id="13-the-originating-publication-and-the-deposited-line">1.3 The originating publication and the deposited line</h3>
+<p>The originating publication is <em>Selective depletion of Foxp3+ regulatory T cells induces a scurfy-like disease</em>, <a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a> [abstract]:</p>
+<blockquote>
+<p>"We describe the generation of bacterial artificial chromosome-transgenic mice termed "depletion of regulatory T cell" (DEREG) mice expressing a diphtheria toxin (DT) receptor-enhanced green fluorescent protein fusion protein under the control of the foxp3 gene locus, allowing selective and efficient depletion of Foxp3+ T reg cells by DT injection."</p>
+</blockquote>
+<p>There is no separate publication describing the line as deposited. The MMRRC catalogue record is the only description of the deposited animal, and it is a database record. The originating paper cites no stock number, because the deposit postdates it.</p>
+<h3 id="14-lines-that-must-be-kept-apart">1.4 Lines that must be kept apart</h3>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>What distinguishes it</th>
+<th>Status here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Foxp3^DTR knock-in, MGI:3698131 <code>Foxp3&lt;tm3(HBEGF/GFP)Ayr&gt;</code></td>
+<td>DTR knocked into the endogenous locus, not carried on a BAC. Reported in <a href="https://pubmed.ncbi.nlm.nih.gov/17136045/">PMID: 17136045</a></td>
+<td>Different line. No finding below is taken from it</td>
+</tr>
+<tr>
+<td>Scurfy, MGI:1857034 <code>Foxp3&lt;sf&gt;</code></td>
+<td>Genetic loss of Foxp3</td>
+<td>Comparator only. "Scurfy-like" in DEREG is a comparison, not a scurfy result</td>
+</tr>
+<tr>
+<td>Foxp3-GFP and Foxp3-RFP reporters, for example MGI:3574964 <code>Foxp3&lt;tm2Ayr&gt;</code></td>
+<td>Labelling without DTR, so no depletion is possible</td>
+<td>Never used as a depletion source here</td>
+</tr>
+<tr>
+<td>Anti-CD25 (PC61) depletion</td>
+<td>Different target cell set, different completeness. Present in the same papers, for instance <a href="https://pubmed.ncbi.nlm.nih.gov/24210095/">PMID: 24210095</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/23182710/">PMID: 23182710</a></td>
+<td>Separated from transgene results throughout</td>
+</tr>
+<tr>
+<td>DEREG × Foxp3^GFP</td>
+<td>Cross made to defeat the rebound (<a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/25050936/">PMID: 25050936</a>)</td>
+<td>Different model, reported separately in section 6</td>
+</tr>
+<tr>
+<td>NOD.DEREG</td>
+<td>12 to 13 backcross generations onto NOD, a susceptibility background (<a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">PMID: 34447385</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a>)</td>
+<td>Different model, reported separately</td>
+</tr>
+<tr>
+<td>BALB/c DEREG and C.DEREG</td>
+<td>Different background colonies, for instance <a href="https://pubmed.ncbi.nlm.nih.gov/31729760/">PMID: 31729760</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/34584204/">PMID: 34584204</a></td>
+<td>Excluded from this stock's count</td>
+</tr>
+</tbody>
+</table>
+<h3 id="15-unplaced-papers">1.5 Unplaced papers</h3>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/18390696/">PMID: 18390696</a> challenged the Foxp3-promoter specificity of this class of model by reporting FoxP3 transcription in epithelial cells. The reply, <a href="https://pubmed.ncbi.nlm.nih.gov/19923467/">PMID: 19923467</a>, covers "two independent mouse models" together [abstract], so the specific allele behind each experiment cannot be separated from the abstract alone. It is reported here as covering both DEREG and the knock-in, and no finding rests on it alone.</p>
+<p>A second class of unplaced paper is the large set that writes only "DEREG mice" with a citation to <a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a> and gives no nomenclature, no background statement and no stock. These are placed on the allele by citation and are not placed on this stock. The repository's own harvest found the same thing: of 487 full-text papers naming this model, 21 (4 percent) give any stock number or RRID.</p>
+<h3 id="16-reconciliation-with-the-repository-harvest">1.6 Reconciliation with the repository harvest</h3>
+<p>The harvest counted 24 papers citing this stock. My stock-number, RRID and official-symbol channels give 16. The difference is the channel mix: the harvest counted 12 by the originating repository's stock number, 7 by an MMRRC stock number in a stock context, 4 by an RRID and 1 by an unconfirmed bare number, and it verified 31 candidate mentions of which it rejected 7 and left 1 unresolved. My counts are lower because I read sentence context before counting, I excluded five papers that name the allele on a colony that is not this stock, and I refused to count any bare five-digit number without its sentence, which is how the myotonic dystrophy collision was caught.</p>
+<p>The founder designation is what the field actually prints. "C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax" appears in <a href="https://pubmed.ncbi.nlm.nih.gov/30425092/">PMID: 30425092</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/37676910/">PMID: 37676910</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/31336883/">PMID: 31336883</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/38177096/">PMID: 38177096</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/37817276/">PMID: 37817276</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/37092551/">PMID: 37092551</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40113758/">PMID: 40113758</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/37614669/">PMID: 37614669</a> [all full text]. Only three papers in the whole corpus use the official HBEGF form.</p>
+<p><strong>What I excluded and why.</strong> Five of the 41 name the allele on a colony that is not this stock:</p>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/31729760/">PMID: 31729760</a>, BALB/c Tg(Foxp3DTR/EGFP)23.2Spar, Instituto Gulbenkian colony.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/34584204/">PMID: 34584204</a>, C.B6-Tg(Foxp3-DTR/EGFP)23.2Spar, C.DEREG on BALB/c.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/40820379/">PMID: 40820379</a>, C57BL/6 Tg(Foxp3DTR/EGFP)23.2Spar from TWINCORE, the donating investigator's own colony.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/40352719/">PMID: 40352719</a>, cites MGI:3849080 and a University of Duisburg-Essen colony, with no stock.</li>
+<li>The myotonic dystrophy papers found by the bare number, <a href="https://pubmed.ncbi.nlm.nih.gov/33497365/">PMID: 33497365</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/39932794/">PMID: 39932794</a>, are a different animal.</li>
+</ul>
+<p><strong>A nomenclature contradiction.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/34675812/">PMID: 34675812</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/36761723/">PMID: 36761723</a> both print "C.B6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax" [full text], a BALB/c congenic prefix attached to the suffix of a C57BL/6 deposit, and <a href="https://pubmed.ncbi.nlm.nih.gov/34675812/">PMID: 34675812</a> then calls the animal "B6-DEREG". The printed background is the authors' claim and is not verified provenance.</p>
+<p><strong>An unresolved stock number.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/37734370/">PMID: 37734370</a> lists "C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax Jackson Laboratories JAX #011003" [full text]. The MMRRC catalogue record carries no JAX stock number at all, and the JAX strain API returned HTTP 404 for 011003 and for 032050. This cannot be reconciled from the records available and is reported unresolved.</p>
+<p><strong>Recommendation.</strong> Harvest this line on <code>23.2Spar</code>, filter on <code>Mmjax</code>, and use the five-digit number only to confirm. Harvesting on the number alone misses most placeable literature and admits an unrelated strain.</p>
+<hr />
+<h2 id="2-what-the-allele-does">2. What the allele does</h2>
+<p><strong>Construction.</strong> BAC RP23-267C15 carrying the complete mouse foxp3 locus, about 150 kb. Twenty-four base pairs of exon I were replaced by DTR-eGFP with 1 kb 5' and 3' homology arms and an SV40 polyadenylation signal, then injected into pronuclei of fertilised C57BL/6 oocytes. Two high-expressing lines were established, 16.1 and 23.2 [PMID: 17200412, full text]. Founder 23.2 is the one deposited.</p>
+<p><strong>The BAC's own Foxp3 and the other genes it carries.</strong> The MMRRC catalogue record states that the BAC contains at least ten mouse genes, that "none of the other loci on the BAC were mutated", and that "transcription/translation from the BAC Foxp3 locus is disabled" [database record]. No publication examined the other BAC genes for an expression effect. That literature is empty.</p>
+<p><strong>Why the system is selective.</strong> The receptor is the simian HBEGF ortholog. The mouse ortholog does not bind diphtheria toxin, so only transgene-bearing cells die. The toxin comes from NCBITaxon:1717 (Corynebacterium diphtheriae); the host is NCBITaxon:10090 (Mus musculus).</p>
+<p><strong>Copy number and insertion site.</strong> Not reported. MGI gives chromosome "UN" [database record]. The MMRRC record gives no copy number. That literature is empty.</p>
+<p><strong>Functional class.</strong> Reporter plus toxin receptor, with no reported functional consequence. The originating paper reports similar frequencies and total numbers of CD25+CD4+ Treg cells in DEREG and wild type, Foxp3 levels comparable to wild type, "ruling out the possibility that the BAC transgene influences regulation of the endogenous foxp3 locus", no gross alteration in CD4+, CD8+, B220+ or CD11c+ numbers in lymph node and spleen, and similar in vitro suppressive capacity [full text]. DTR-eGFP was absent from thymic epithelium, B220+ and CD8+ cells [full text].</p>
+<p><strong>What the untreated carrier is.</strong> Viable, fertile, immunologically normal on every measure above, and distinguishable from a non-carrier by eGFP. That is a finding in its own right, and it is not the same finding as what happens after toxin.</p>
+<p><strong>What the tool is for.</strong> Timed, acute ablation of CL:0000815 (regulatory T cell) in a living neonate or adult, to ask what that population is doing at a chosen moment. The MP terms in MGI are consequences of using the tool.</p>
+<hr />
+<h2 id="3-zygosity-background-and-what-moves-the-result">3. Zygosity, background and what moves the result</h2>
+<h3 id="31-the-toxin-protocol">3.1 The toxin protocol</h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Dose</th>
+<th>Route</th>
+<th>Schedule</th>
+<th>Age at start</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Neonatal, scurfy-like disease</td>
+<td>500 ng, or 100 ng</td>
+<td>i.p., or s.c. for the 100 ng arm</td>
+<td>days 1 and 7 after birth, analysed day 21</td>
+<td>day 1</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a> [full text]</td>
+</tr>
+<tr>
+<td>Adult depletion</td>
+<td>1 µg per animal per day</td>
+<td>i.p.</td>
+<td>4 to 6 consecutive days</td>
+<td>6 weeks</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a> [full text]</td>
+</tr>
+<tr>
+<td>NOD.DEREG diabetes (a cross)</td>
+<td>0.5 µg</td>
+<td>i.p.</td>
+<td>days 0, 1, 7, 8</td>
+<td>15 to 18 weeks</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a> [full text]</td>
+</tr>
+<tr>
+<td>NOD.DEREG diabetes (a cross)</td>
+<td>0.5 µg</td>
+<td>i.p.</td>
+<td>two consecutive days</td>
+<td>prediabetic</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">PMID: 34447385</a> [full text]</td>
+</tr>
+<tr>
+<td>Wild-type toxicity control, influenza</td>
+<td>1 µg</td>
+<td>i.p.</td>
+<td>days 4 and 5 after 0.1 LD50 intranasal H1N1 PR8</td>
+<td>adult</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a> [full text]</td>
+</tr>
+</tbody>
+</table>
+<p>The 10-fold spread between the neonatal 100 ng subcutaneous arm and the adult 1 µg daily arm is a dose spread across ages. Findings in the neonatal row are the scurfy-like disease; findings in the adult row are depletion without autoimmunity.</p>
+<h3 id="32-depletion-efficiency-measured-and-the-tissues-never-measured">3.2 Depletion efficiency, measured, and the tissues never measured</h3>
+<p>Measured in UBERON:0002106 (spleen) and UBERON:0000029 (lymph node), with thymus and Peyer's patches described as similar: "almost complete obliteration" of Foxp3+CD4+ cells after six days of 1 µg in 6-week-old mice, and "up to 90% of Foxp3+ T reg cells after 7 d" [PMID: 17200412, full text]. The later figure from the same laboratory is around 95 percent [PMID: 25042334, abstract]. <a href="https://pubmed.ncbi.nlm.nih.gov/35898604/">PMID: 35898604</a> reports efficient depletion in spleen, lymph nodes and aorta in a hypercholesterolaemic cross [abstract].</p>
+<p>Never measured in this line: the intestinal lamina propria Treg compartment as a depletion-efficiency readout, UBERON:0002097 (skin of body), thyroid, UBERON:0000006 (islet of Langerhans) and bone marrow. What counts the cells also matters: eGFP fluorescence counts transgene-expressing cells, Foxp3 antibody staining counts Foxp3+ cells, and after day 4 the two differ by exactly the population that decides the outcome.</p>
+<h3 id="33-the-rebound">3.3 The rebound</h3>
+<p>A GFP-negative Foxp3+ population by day 4 after toxin, resistant to further toxin [PMID: 24642426, abstract]; a significant rebound within two weeks of the last injection in adults but not neonates [PMID: 17200412, full text]. <a href="https://pubmed.ncbi.nlm.nih.gov/25050936/">PMID: 25050936</a> names them diTregs and reports slightly higher Nrp-1 and Helios than eGFP+ Tregs [full text], consistent with a pre-existing DTR-negative subset expanding, and the paper does not settle the question. In NOD.DEREG, repeated toxin rounds at 5-day intervals accumulated DT-resistant CD25+ DTR/GFP-negative Treg cells while depletion efficiency of the GFP+ compartment fell [PMID: 34447385, full text].</p>
+<p><strong>Which findings are inside the window.</strong> The neonatal day-21 histology is 14 days after the second injection, and the rebound is reported as absent in neonates, so that histology sits inside a sustained depletion. Every adult result collected more than about 4 days after the last injection is a result in a mouse with Tregs.</p>
+<h3 id="34-what-the-toxin-does-on-its-own">3.4 What the toxin does on its own</h3>
+<p>Covered above. A toxin-treated non-carrier arm is present in <a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">PMID: 24642426</a> (where the mortality was seen), in <a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a> and in the NOD.DEREG transgene-negative control group. <a href="https://pubmed.ncbi.nlm.nih.gov/35790742/">PMID: 35790742</a> makes the same point for a different DTR line, that motor deficits attributed to cell ablation can be non-specific damage from high-dose toxin. The originating paper's neonatal histology does include wild-type toxin-treated controls, and the number of control animals per organ is not separately stated.</p>
+<h3 id="35-the-practical-ceiling">3.5 The practical ceiling</h3>
+<p>In LCMV clone 13, low-dose toxin spared expanded GFP-negative Foxp3+ cells, gave only a 50 to 60 percent overall reduction in Foxp3+ cells, and still produced 100 percent mortality [PMID: 25505550, full text]. In a chronically infected adult the protocol cannot deplete fully and cannot be escalated.</p>
+<h3 id="36-positional-and-variegated-expression">3.6 Positional and variegated expression</h3>
+<p>The transgene is a BAC at an unmapped site with unknown copy number, so expression is positional in principle. The published evidence of incomplete DTR expression across Foxp3+ cells is the DTR-negative population itself (<a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">PMID: 24642426</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/25050936/">PMID: 25050936</a>). No paper measured the fraction of Foxp3+ cells that are eGFP-negative in an untreated animal tissue by tissue, which is the measurement that would separate pre-existing from induced.</p>
+<h3 id="37-background">3.7 Background</h3>
+<p>The MMRRC genetic quality control summary calls this an incipient congenic on C57BL/6J with the C57BL/6NCrl donor still present on other chromosomes, states that "the genome of this strain is not fully replicable because up to 2.3% of the genome is segregating for the donor background", and records MiniMUGA G3 2024 genotyping of 2 samples in 2025. The record also states that the allele is on a genetic background different from the one on which it was first characterised [all database record]. MGI annotates the originating phenotype work as "involves: C57BL/6NCrl" [database record].</p>
+<p><i class="fa-triangle-exclamation"></i> A 2.3 percent segregating fraction is a reason to expect colony-to-colony variation in an autoimmunity readout. No published study in this line attributes a finding to background or compares colonies. That literature is empty. The one study addressing husbandry variance at all, <a href="https://pubmed.ncbi.nlm.nih.gov/31755554/">PMID: 31755554</a>, reports that "the variables cage, breeding and experiment number were associated with differences in the gut microbiota composition and these variables should be respected in murine studies" [abstract].</p>
+<h3 id="38-zygosity-sex-age-housing-penetrance">3.8 Zygosity, sex, age, housing, penetrance</h3>
+<ul>
+<li><strong>Zygosity.</strong> Maintained hemizygous. The MMRRC record states that homozygous females breed normally while homozygous males appear infertile, attributed to the donating investigator with no literature citation [database record]. The literature does not address homozygotes. Every MGI annotation is Tg/0.</li>
+<li><strong>Sex.</strong> The originating paper does not state the sexes used in the neonatal experiments. The NOD.DEREG diabetes work used females [PMID: 25505550, full text]. <a href="https://pubmed.ncbi.nlm.nih.gov/40478534/">PMID: 40478534</a> used 17-week-old animals and <a href="https://pubmed.ncbi.nlm.nih.gov/41034192/">PMID: 41034192</a> used females [full text]. One paper reports a sex effect in a Treg-depletion model: "Disease occurred predominantly in females" [PMID: 42826480, abstract]. No sex comparison exists for the scurfy-like phenotype itself.</li>
+<li><strong>Age.</strong> Kept separate throughout: neonatal (days 1 and 7, read at day 21) and adult (6 weeks and older).</li>
+<li><strong>Microbiome and housing.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/31755554/">PMID: 31755554</a> shows the depletion itself moves the microbiome: "Treg cell depletion in DEREG mice was accompanied by an increase in the relative abundance of the phylum Firmicutes and by intestinal inflammation in DEREG mice 20 days after Treg cell depletion" [abstract]. No paper reports a facility, diet or antibiotic effect on the scurfy-like phenotype.</li>
+<li><strong>Penetrance and cohort size.</strong> The neonatal histology is "Data are representative of 1 out of 10 independently analyzed mice in which a total of 12 organs each ... was evaluated" [PMID: 17200412, full text]. No affected fraction is given for any organ.</li>
+</ul>
+<h3 id="39-drift-and-copy-number-loss">3.9 Drift and copy-number loss</h3>
+<p>No published or vendor-documented report of transgene silencing, copy-number loss or a change in phenotype severity attributed to drift. That literature is empty. The 2025 MiniMUGA genotyping of 2 samples is the only genetic monitoring on record [database record].</p>
+<hr />
+<h2 id="4-the-phenotype-catalogue">4. The phenotype catalogue</h2>
+<p>Every row required diphtheria toxin, except the final block, which is what the untreated carrier is.</p>
+<h3 id="41-haematopoietic-and-lymphoid">4.1 Haematopoietic and lymphoid</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Splenomegaly, MP:0000691 (enlarged spleen)</td>
+<td>gross organ inspection and histology of UBERON:0002106 (spleen)</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>500 ng DT i.p. or 100 ng s.c. on days 1 and 7</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>"Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation." [abstract]</td>
+</tr>
+<tr>
+<td>Increased spleen red pulp, MP:0008476</td>
+<td>spleen histology</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Increased spleen white pulp, MP:0008478</td>
+<td>spleen histology</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Lymphadenopathy, MP:0000702 (enlarged lymph nodes)</td>
+<td>gross inspection of UBERON:0000029 (lymph node) and cellularity</td>
+<td>increased</td>
+<td>not quantified in the abstract</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>same sentence as above [abstract]</td>
+</tr>
+<tr>
+<td>Lymph node hyperplasia, MP:0008102</td>
+<td>lymph node histology</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Increased inflammatory response, MP:0001846</td>
+<td>histology across 12 organs</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Decreased regulatory T cell number, MP:0004974</td>
+<td>flow cytometry of CD4+Foxp3+ and eGFP+ cells, spleen and lymph node</td>
+<td>decreased</td>
+<td>up to 90 percent at 7 days; around 95 percent in the later report</td>
+<td>6 weeks</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>1 µg DT i.p. daily, 4 to 6 days</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a></td>
+<td>"The daily dose of 1 µg DT depleted up to 90% of Foxp3+ T reg cells after 7 d." [full text]; "Around 95% of Foxp3(+) Treg cells can be specifically depleted..." [abstract]</td>
+</tr>
+<tr>
+<td>DTR-negative Foxp3+ rebound population</td>
+<td>flow cytometry, GFP versus Foxp3</td>
+<td>increased</td>
+<td>emerges by day 4</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT, dose per the cited infection protocol</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">PMID: 24642426</a></td>
+<td>"by day 4 post-DT administration, a GFP(-) Foxp3(+) Treg population emerged that lacked expression of the DTR transgene and was resistant to further depletion" [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="42-skin">4.2 Skin</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Severe skin inflammation, MP:0004947</td>
+<td>ear skin histology, dense dermal lymphocyte infiltrate</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>500 ng DT days 1 and 7</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>"...and severe skin inflammation." [abstract]</td>
+</tr>
+<tr>
+<td>Epidermal hyperplasia, MP:0001222</td>
+<td>ear skin histology</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Increased susceptibility to type IV hypersensitivity, MP:0005617</td>
+<td>contact hypersensitivity ear swelling</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT before sensitisation</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Contact hypersensitivity suppression is Treg-dependent</td>
+<td>contact hypersensitivity with adoptive transfer and depletion</td>
+<td>abolished by depletion</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29045819/">PMID: 29045819</a></td>
+<td>"This was due to the induction of antigen-specific Treg, as demonstrated in adoptive transfer and depletion experiments utilizing DEREG mice." [abstract]</td>
+</tr>
+<tr>
+<td>Skin blistering, epidermolysis bullosa acquisita, in a resistant background</td>
+<td>COL7 immunisation plus depletion, blistering score</td>
+<td>increased</td>
+<td>predominantly female; not quantified in the abstract</td>
+<td>adult</td>
+<td>both, effect in females</td>
+<td>Tg/0, H2b</td>
+<td>transient DT depletion before immunisation</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/42826480/">PMID: 42826480</a></td>
+<td>"we show that transient Treg depletion breaks tolerance and induces skin blistering in otherwise PD-resistant H2b mice. Disease occurred predominantly in females" [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="43-lung">4.3 Lung</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lung inflammation, MP:0001861</td>
+<td>histology of UBERON:0002048 (lung), peribronchial and perivascular infiltrate</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>500 ng DT days 1 and 7</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Abnormal pulmonary alveolus morphology, MP:0002270</td>
+<td>lung histology</td>
+<td>altered</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>as above</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>MGI annotation from this reference [database record]</td>
+</tr>
+<tr>
+<td>Aggravated allergic airway inflammation</td>
+<td>bronchoalveolar lavage differential, serum IgE and IgG1, lymph node cytokines, lung histology</td>
+<td>increased</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT during the sensitisation phase, OVA model</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/20544727/">PMID: 20544727</a></td>
+<td>"we observed that depletion of Treg during the priming phase of an active immune response led to a dramatic exacerbation of allergic airway inflammation in mice" [abstract]</td>
+</tr>
+<tr>
+<td>Increased airway resistance and lung tissue destruction</td>
+<td>airway resistance, elastase-induced emphysema</td>
+<td>increased</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT, elastase</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41645247/">PMID: 41645247</a></td>
+<td>"Treg deficient DEREG mice exhibited increased airway resistance at baseline and had greater lung tissue destruction post elastase treatment." [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="44-pancreas-and-endocrine">4.4 Pancreas and endocrine</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Insulitis, MP:0004031</td>
+<td>pancreas histology, islet infiltration and destruction, UBERON:0000006 (islet of Langerhans)</td>
+<td>increased</td>
+<td>not quantified</td>
+<td>day 21</td>
+<td>not stated</td>
+<td>Tg/0, involves C57BL/6NCrl</td>
+<td>500 ng DT days 1 and 7</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>"...with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation." [abstract]</td>
+</tr>
+<tr>
+<td>Hyperglycaemia <strong>in the NOD cross, not this stock</strong></td>
+<td>blood glucose, diabetes called at &gt;200 mg/dl twice or one &gt;400 mg/dl</td>
+<td>increased</td>
+<td>71.4 percent (15/21) within 2 weeks, p &lt; 0.001 against 6 toxin-treated transgene-negative controls</td>
+<td>15 to 18 weeks</td>
+<td>female</td>
+<td>Tg/0 on NOD, 12 backcross generations</td>
+<td>0.5 µg DT i.p. days 0, 1, 7, 8</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a> [full text], <a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">PMID: 34447385</a></td>
+<td>"the transient loss of Foxp3+ Treg cells in prediabetic NOD.DEREG mice is sufficient to precipitate severe insulitis and persistent hyperglycemia within 5 days after DT administration." [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="45-gastrointestinal-liver-and-pancreas-as-a-non-ipex-readout">4.5 Gastrointestinal, liver and pancreas as a non-IPEX readout</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intestinal inflammation with a shift in gut microbiota</td>
+<td>16S rRNA V3/V4 sequencing of stool, histology</td>
+<td>increased Firmicutes, intestinal inflammation</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT, read at day 20</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/31755554/">PMID: 31755554</a></td>
+<td>"Treg cell depletion in DEREG mice was accompanied by an increase in the relative abundance of the phylum Firmicutes and by intestinal inflammation in DEREG mice 20 days after Treg cell depletion" [abstract]</td>
+</tr>
+<tr>
+<td>Pathological condition of the liver during colitis</td>
+<td>DSS colitis plus depletion, liver histology and Th17 counts</td>
+<td>increased</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT during DSS colitis</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30446566/">PMID: 30446566</a></td>
+<td>"upon depletion of Treg in DEREG mice, DSS colitis promotes accumulation of Th17 cells and a pathological condition of the liver" [abstract]</td>
+</tr>
+<tr>
+<td>Reduced bacterial translocation in acute pancreatitis</td>
+<td>16S sequencing, flow cytometry of lamina propria and intraepithelial lymphocytes</td>
+<td>decreased translocation</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT i.p. before duct ligation</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36631247/">PMID: 36631247</a></td>
+<td>"Treg depleted animals developed less bacterial translocation to the pancreas." [abstract]</td>
+</tr>
+<tr>
+<td>Pancreatic fibrosis and weight loss in chronic pancreatitis</td>
+<td>stroma deposition, exocrine function, body weight</td>
+<td>increased fibrosis, decreased weight</td>
+<td>weight loss from day 14</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35922425/">PMID: 35922425</a></td>
+<td>"the induction of CP results in a significantly increased stroma deposition, the development of exocrine insufficiency and significant weight loss starting from day 14 after disease onset." [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="46-reproductive">4.6 Reproductive</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spontaneous autoimmune orchitis and anti-LDH3 antibody</td>
+<td>testis histology, antibody titre</td>
+<td>increased</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>male</td>
+<td>Tg/0</td>
+<td>DT</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35693780/">PMID: 35693780</a></td>
+<td>"Treg-depletion in the DEREG mice that express diphtheria toxin receptor on the Foxp3 promoter results in spontaneous experimental autoimmune orchitis (EAO) and Ab to LDH3." [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="47-nervous-system-and-vasculature-which-are-not-ipex-readouts">4.7 Nervous system and vasculature, which are not IPEX readouts</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Smaller infarct and better neurological score after stroke</td>
+<td>infarct volume, neurological scoring, 17.6 T MRI</td>
+<td>reduced damage when Tregs are depleted</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT before ischaemia</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/23160472/">PMID: 23160472</a></td>
+<td>"Selective depletion of Tregs in the DEREG mouse model dramatically reduced infarct size and improved neurologic function 24 hours after stroke" [abstract]</td>
+</tr>
+<tr>
+<td>Increased mechanical pain hypersensitivity after nerve injury</td>
+<td>von Frey mechanical threshold, serum cytokines</td>
+<td>increased, transient</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25461400/">PMID: 25461400</a></td>
+<td>"we observed a transient, though significant, increase in pain hypersensitivity for Treg-depleted DEREG mice compared to non-Treg-depleted mice" [abstract]</td>
+</tr>
+<tr>
+<td>Anxiety and depression-like behaviour</td>
+<td>behavioural testing, inflammasome markers</td>
+<td>increased, transient</td>
+<td>not quantified in the abstract</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>DT</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/37614669/">PMID: 37614669</a></td>
+<td>"depletion of Foxp3-expressing cells causally promotes transient anxiety- and depression-like behaviors associated with inflammasome activation" [abstract]</td>
+</tr>
+<tr>
+<td>Visual deficits after blast trauma</td>
+<td>visual testing in a blast trauma model</td>
+<td>altered</td>
+<td>not quantified in the abstract</td>
+<td>17 weeks</td>
+<td>not stated</td>
+<td>Tg/0, named as <code>C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2 Spar/Mmjax</code></td>
+<td>DT</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40478534/">PMID: 40478534</a></td>
+<td>"Seventeen-week-old genetically modified mice [C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2 Spar/Mmjax] in which Foxp3 + Tregs are fluorescently labeled were used in the study." [abstract]</td>
+</tr>
+</tbody>
+</table>
+<h3 id="48-the-untreated-carrier">4.8 The untreated carrier</h3>
+<table>
+<thead>
+<tr>
+<th>phenotype</th>
+<th>readout / assay</th>
+<th>direction</th>
+<th>value</th>
+<th>age</th>
+<th>sex</th>
+<th>zygosity and background</th>
+<th>intervention</th>
+<th>reference</th>
+<th>quote</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normal Treg frequency and number</td>
+<td>flow cytometry CD25+CD4+, Foxp3 level per cell</td>
+<td>unchanged</td>
+<td>similar frequencies and totals</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>none</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>"ruling out the possibility that the BAC transgene influences regulation of the endogenous foxp3 locus" [full text]</td>
+</tr>
+<tr>
+<td>Normal major leukocyte compartments</td>
+<td>flow cytometry CD4, CD8, B220, CD11c in spleen and lymph node</td>
+<td>unchanged</td>
+<td>no gross alteration</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>none</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>full text, Figure 1</td>
+</tr>
+<tr>
+<td>Normal in vitro suppression</td>
+<td>in vitro suppression assay</td>
+<td>unchanged</td>
+<td>similar suppressive capacity</td>
+<td>adult</td>
+<td>not stated</td>
+<td>Tg/0</td>
+<td>none</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a></td>
+<td>full text</td>
+</tr>
+</tbody>
+</table>
+<h3 id="49-reported-only-in-a-database-record-with-no-primary-citation">4.9 Reported only in a database record, with no primary citation</h3>
+<ul>
+<li>Homozygous females breed normally and homozygous males appear infertile. MMRRC catalogue record for 032050-JAX, attributed to the donating investigator [database record]. No publication addresses this.</li>
+<li>"None of the other loci on the BAC were mutated" and "transcription/translation from the BAC Foxp3 locus is disabled". MMRRC catalogue record [database record].</li>
+<li>Incipient congenic status and the 2.3 percent segregating fraction. MMRRC genetic quality control summary [database record].</li>
+</ul>
+<hr />
+<h2 id="5-what-was-looked-for-and-not-found">5. What was looked for and not found</h2>
+<p><i class="fa-circle-xmark"></i> <strong>Adult depletion does not cause autoimmunity.</strong> The central negative result in the line, reported by the originating laboratory [abstract]:</p>
+<blockquote>
+<p>"However, Treg-cell depletion fails to cause autoimmunity in adult DEREG mice for unclear reasons." (<a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a>)</p>
+</blockquote>
+<p><i class="fa-circle-xmark"></i> <strong>Depletion does not alter Theiler virus encephalitis in a resistant background.</strong> "DEREG mice that are on a C57BL/6 background were resistant to TMEV infection and cleared the virus within days of infection, regardless of the presence or absence of Tregs", and the increased frequency of IFN-gamma-producing T cells "neither led to an augmented antiviral response nor enhanced inflammation-mediated tissue damage" [PMID: 25391297, abstract].</p>
+<p><i class="fa-circle-xmark"></i> <strong>Depletion does not change pain sensitivity in oxaliplatin neuropathy.</strong> "conditional depletion of T-reg cells in OXA-treated transgenic DEREG mice had no additional effect on pain sensitivity" [PMID: 28125674, abstract].</p>
+<p><i class="fa-circle-xmark"></i> <strong>Depletion does not change cytokine levels or the course of late-phase sepsis.</strong> "Treg cell depletion before secondary infection with P. aeruginosa 1 week after caecal ligation and puncture does not influence cytokine levels or the course of secondary infection" [PMID: 26059660, abstract], with the authors noting that a moderate Treg recurrence may interfere with the reading. The rebound is the stated reason the experiment may be unreadable.</p>
+<p><i class="fa-circle-xmark"></i> <strong>Depletion at the onset of Heligmosomoides infection does not alter Th2 quality or parasite control</strong> in BALB/c DEREG, a different colony: "transient Treg depletion at the onset of infection neither altered the quality of the Th2 effector response nor the extent of TFH and IgG1+ B cell responses, nor the control of parasite fitness" [PMID: 42459657, abstract].</p>
+<p><i class="fa-circle-xmark"></i> <strong>Depletion does not change IFN-gamma induction by alpha-galactosylceramide.</strong> "Since no profound effects on IFNγ induction were observed in DEREG mice, deficient in FoxP3(+) Tregs, our results indicate that the anti-CD25 antibody acts directly on CD25(+) effector cells" [PMID: 23182710, abstract]. This is also the clearest demonstration in the corpus that anti-CD25 and this transgene are not interchangeable.</p>
+<p><i class="fa-circle-xmark"></i> <strong>Foxp3 is not expressed in epithelial cells of these models, and toxin does not break epithelial integrity.</strong> "By using genetic, cellular, and immunohistochemical approaches, we do not find evidence for Foxp3-expression in nonhematopoietic cells. DT injection does not lead to a loss of epithelial integrity in our Foxp3-DTR models." [PMID: 19923467, abstract]. This answers the challenge in <a href="https://pubmed.ncbi.nlm.nih.gov/18390696/">PMID: 18390696</a> and covers two models together, so it is unplaced in the sense of section 1.5.</p>
+<p><strong>IPEX features never looked for in this line.</strong> Serum IgE after depletion alone, blood eosinophil count, thyroid histology or thyroid autoantibody, growth curves or body weight as a failure-to-thrive readout, and secretory diarrhoea or stool output. That literature is empty. These are absences of measurement and are not reports that the animal is normal.</p>
+<p><strong>Published failures to replicate.</strong> None found. No paper in the corpus reports an attempt and failure to reproduce the scurfy-like neonatal phenotype.</p>
+<hr />
+<h2 id="6-interventions-and-rescue">6. Interventions and rescue</h2>
+<table>
+<thead>
+<tr>
+<th>Intervention</th>
+<th>Timing</th>
+<th>What it changed</th>
+<th>Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adoptive transfer of Tregs into depleted hosts</td>
+<td>after depletion</td>
+<td>reversed autoimmunity</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19923467/">PMID: 19923467</a>: "Autoimmunity can be reversed by the adoptive transfer of Tregs into depleted hosts" [abstract]</td>
+</tr>
+<tr>
+<td>Cross to Foxp3^GFP</td>
+<td>genetic</td>
+<td>cripples the rebound, so adult depletion now causes autoimmunity</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a> [abstract]</td>
+</tr>
+<tr>
+<td>Backcross to NOD</td>
+<td>genetic, 12 to 13 generations</td>
+<td>converts a two-day depletion into 71.4 percent hyperglycaemia</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">PMID: 25505550</a> [full text], <a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">PMID: 34447385</a></td>
+</tr>
+<tr>
+<td>Anti-CD3 monoclonal antibody</td>
+<td>after toxin, in NOD.DEREG</td>
+<td>interfered with progression to overt diabetes</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">PMID: 34447385</a> [abstract]</td>
+</tr>
+<tr>
+<td>Propionate</td>
+<td>dietary, in an aneurysm model</td>
+<td>expanded colonic Tregs and protected, in a Treg-dependent way</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36317128/">PMID: 36317128</a> [abstract]</td>
+</tr>
+<tr>
+<td>IL-33 injection</td>
+<td>before sensitisation</td>
+<td>inhibited contact hypersensitivity and induced Tregs</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29045819/">PMID: 29045819</a> [abstract]</td>
+</tr>
+<tr>
+<td>In vitro activated Treg transfer</td>
+<td>after ischaemia-reperfusion</td>
+<td>suppressed injury through CD39</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25558978/">PMID: 25558978</a> [abstract]</td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-circle-check"></i> The rescue that bears on IPEX is the Treg transfer in <a href="https://pubmed.ncbi.nlm.nih.gov/19923467/">PMID: 19923467</a>. It is a mechanistic claim that the missing cells, and not an off-target effect of the toxin or the transgene, are the load-bearing step. The paper covers two Foxp3-DTR models together and does not separate them in the abstract, so the claim is placed on the model class and not on this stock alone.</p>
+<p>Anti-CD3 in NOD.DEREG is the closest thing in this literature to a human therapy tested in the model, and it moved in the same direction as teplizumab in human type 1 diabetes trials. That comparison belongs to a cross, not to this stock.</p>
+<hr />
+<h2 id="7-mechanism-links-into-ipex-syndrome-mondo0010580-ipex-syndrome">7. Mechanism links into IPEX syndrome, MONDO:0010580 (IPEX syndrome)</h2>
+<p>The entry carries no model today, so each of these is a first link. The scope mismatch stated plainly: IPEX is a congenital, constitutive, cell-intrinsic defect in HGNC:6106 (FOXP3). This line has an intact, normally regulated endogenous Foxp3, MGI:1891436, and normal Tregs until a toxin removes them, acutely and reversibly, at an age the experimenter chooses. What that buys is the originating paper's claim that losing the cells is sufficient for the phenotype, which a Foxp3 mutant cannot establish on its own, because in a mutant the cells and the factor are lost together. What it costs is everything in sections 3 and 5.</p>
+<figure><img alt="The twelve IPEX nodes mapped onto the readouts this line reports. Seven support a first link, three upstream and four downstream, and five are empty because the measurement was never taken in this line." src="file:///agent/jobs/c7ed155a-5356-4c91-885d-070a9e952a47/provenance/plot_2.png" /><figcaption>The twelve IPEX nodes mapped onto the readouts this line reports. Seven support a first link, three upstream and four downstream, and five are empty because the measurement was never taken in this line.</figcaption>
+</figure>
+<h3 id="link-1-foxp3-loss-and-regulatory-t-cell-deficiency">Link 1. FOXP3 Loss and Regulatory T Cell Deficiency</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PERTURBS</code></li>
+<li><strong>description:</strong> Diphtheria toxin given to a carrier ablates Foxp3+ CL:0000815 (regulatory T cell) by up to 90 to 95 percent in spleen and lymph node, producing the Treg-deficiency half of this node on demand. It does not produce the FOXP3-loss half: the endogenous Foxp3 locus is intact, normally regulated, and expressed at wild-type levels in the cells that remain.</li>
+<li><strong>readouts:</strong></li>
+<li>target: FOXP3 Loss and Regulatory T Cell Deficiency; readout: Foxp3+CD4+ cell frequency in spleen and lymph node by flow cytometry; direction: <code>DECREASED</code>; interpretation: 90 to 95 percent ablation inside the depleted window establishes the cellular deficiency, and the residual 5 to 10 percent is the DTR-negative fraction that drives the rebound.</li>
+<li>target: FOXP3 Loss and Regulatory T Cell Deficiency; readout: Foxp3 protein level per Treg in an untreated carrier; direction: <code>UNCHANGED</code>; interpretation: the transgene does not perturb endogenous Foxp3, so the FOXP3-loss arm of this node is explicitly not modelled.</li>
+<li><strong>fidelity:</strong> <code>MODERATE</code></li>
+<li><strong>limitations:</strong> The node names two things and this model produces only the second. The deficiency is partial (5 to 10 percent residual), reversible from day 4 in adults, and cannot be re-imposed because the refilling cells lack the receptor. The toxin is pathogenic in non-carriers, so the deficiency cannot be imposed in isolation.</li>
+<li><strong>model_scale:</strong> <code>CELLULAR</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: the human lesion is a germline loss-of-function variant in FOXP3; here the Treg deficiency is imposed by a toxin acting on a transgenic receptor, and no variant in the animal's own genome causes it. materiality: <code>QUALIFYING</code></li>
+<li><code>TEMPORAL_SCOPE</code>, description: the human deficiency runs from conception; here it lasts days and in adults reverses from day 4 by DTR-negative diTregs. materiality: <code>QUALIFYING</code></li>
+<li><code>SPECIES_MISMATCH</code>, description: mouse Foxp3 and mouse Treg biology stand in for human FOXP3 and human Tregs, and the receptor is a simian ortholog introduced for toxin sensitivity. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="link-2-loss-of-peripheral-immune-tolerance">Link 2. Loss of Peripheral Immune Tolerance</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PERTURBS</code></li>
+<li><strong>description:</strong> Removing Tregs releases self-reactive and allergen-reactive effector responses. Depletion during sensitisation aggravates allergic airway inflammation; depletion in an otherwise resistant C57BL/6 H2b background breaks tolerance to type VII collagen and produces blistering disease; depletion produces spontaneous autoimmune orchitis against a normally tolerated antigen.</li>
+<li><strong>readouts:</strong></li>
+<li>target: Loss of Peripheral Immune Tolerance; readout: bronchoalveolar lavage infiltrate, serum IgE and IgG1, draining lymph node cytokines after OVA sensitisation under depletion; direction: <code>INCREASED</code>; interpretation: tolerance to an inhaled antigen fails when Tregs are absent at priming.</li>
+<li>target: Loss of Peripheral Immune Tolerance; readout: skin blistering and anti-COL7 response in H2b mice after transient depletion; direction: <code>INCREASED</code>; interpretation: a resistant genotype becomes susceptible, a direct test of Treg-maintained peripheral tolerance.</li>
+<li>target: Loss of Peripheral Immune Tolerance; readout: experimental autoimmune orchitis with anti-LDH3 antibody; direction: <code>INCREASED</code>; interpretation: tolerance to an exposed tissue antigen requires continuous Treg presence.</li>
+<li><strong>fidelity:</strong> <code>MODERATE</code></li>
+<li><strong>limitations:</strong> Each demonstration needs an added challenge (immunisation, allergen, adjuvant) on top of depletion, so the model shows that Tregs are required for tolerance under challenge. In the unchallenged adult, tolerance holds, which is the negative result in <a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a>.</li>
+<li><strong>model_scale:</strong> <code>ORGANISM</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: tolerance fails because the cells were killed by a toxin, not because a transcription factor is defective. materiality: <code>QUALIFYING</code></li>
+<li><code>TEMPORAL_SCOPE</code>, description: tolerance is tested over days, against a human disease in which tolerance has never been established. materiality: <code>QUALIFYING</code></li>
+<li><code>POPULATION_MISMATCH</code>, description: the readouts are experimental autoimmunities chosen for the mouse (COL7 immunisation, OVA sensitisation, orchitis), not the organ set that defines IPEX. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="link-3-multi-organ-autoimmune-attack">Link 3. Multi-Organ Autoimmune Attack</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PARTIALLY_RECAPITULATES</code></li>
+<li><strong>description:</strong> Toxin on days 1 and 7 after birth produces, by day 21, simultaneous inflammatory disease in skin, lung, pancreatic islets, spleen and lymph node, which the originating paper calls scurfy-like. This is the single experiment in which this line produces a multi-organ autoimmune phenotype.</li>
+<li><strong>readouts:</strong></li>
+<li>target: Multi-Organ Autoimmune Attack; readout: histology of 12 organs at day 21 after neonatal depletion; direction: <code>INCREASED</code>; interpretation: inflammation in several organs at once, from one perturbation, is the facet of the node that is reproduced.</li>
+<li>target: Multi-Organ Autoimmune Attack; readout: the same protocol applied to a 6-week-old adult; direction: <code>UNCHANGED</code>; interpretation: the attack does not occur in adults, so the node is reproduced only in a neonatal window.</li>
+<li><strong>fidelity:</strong> <code>MODERATE</code></li>
+<li><strong>limitations:</strong> One descriptive experiment, "representative of 1 out of 10 independently analyzed mice", with no penetrance fraction, no severity scoring and no statistics. The organ set is not the human one: no enteropathy readout, no thyroid readout. The adult result is the opposite result.</li>
+<li><strong>model_scale:</strong> <code>ORGANISM</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>INCOMPLETE_PHENOTYPE</code>, description: enteropathy, thyroiditis, eosinophilia, raised IgE and failure to thrive were never measured in this line, and a mouse could express all of them. materiality: <code>QUALIFYING</code></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: the attack follows toxin-mediated cell killing, and the toxin alone has systemic effects that were not quantified per organ in this experiment. materiality: <code>QUALIFYING</code></li>
+<li><code>TEMPORAL_SCOPE</code>, description: the window is days 1 to 21 of life, read once; the human disease runs for years under treatment. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="link-4-splenomegaly">Link 4. Splenomegaly</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PARTIALLY_RECAPITULATES</code></li>
+<li><strong>description:</strong> Enlarged spleen with increased red pulp and increased white pulp at day 21 after neonatal depletion, annotated as MP:0000691 (enlarged spleen), MP:0008476 and MP:0008478. The human node is HP:0001744 (Splenomegaly).</li>
+<li><strong>readouts:</strong></li>
+<li>target: Splenomegaly; readout: gross spleen size and histology of UBERON:0002106 (spleen) at day 21; direction: <code>INCREASED</code>; interpretation: organ enlargement accompanies the lymphoproliferation that follows loss of Treg restraint.</li>
+<li><strong>fidelity:</strong> <code>LOW</code></li>
+<li><strong>limitations:</strong> No spleen weight, no spleen-to-body-weight ratio and no cell count are reported, so the magnitude is unknown. Lymphoproliferative splenomegaly in a 21-day-old mouse is a different thing from the splenomegaly of an infant with IPEX, which accompanies a different systemic course.</li>
+<li><strong>model_scale:</strong> <code>TISSUE</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>PROXY_QUANTITY</code>, description: gross organ enlargement stands in for a clinical finding assessed differently and in a different systemic context. materiality: <code>QUALIFYING</code></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: the enlargement follows acute toxin-induced cell ablation. materiality: <code>QUALIFYING</code></li>
+<li><code>INCOMPLETE_PHENOTYPE</code>, description: no quantitative organ measure was reported, so the comparison cannot be graded. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="link-5-lymphadenopathy">Link 5. Lymphadenopathy</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PARTIALLY_RECAPITULATES</code></li>
+<li><strong>description:</strong> Enlarged lymph nodes with increased cellularity and nodal hyperplasia at day 21 after neonatal depletion, MP:0000702 (enlarged lymph nodes) and MP:0008102. The human node is HP:0002716 (Lymphadenopathy).</li>
+<li><strong>readouts:</strong></li>
+<li>target: Lymphadenopathy; readout: gross size and cellularity of UBERON:0000029 (lymph node) at day 21; direction: <code>INCREASED</code>; interpretation: nodal expansion of CL:0000624 (CD4-positive, alpha-beta T cell) effectors follows removal of Treg restraint.</li>
+<li><strong>fidelity:</strong> <code>LOW</code></li>
+<li><strong>limitations:</strong> No cell count value is given, and the full text reports the finding descriptively. The lymphoproliferation here is a 20-day consequence of acute ablation, against a chronic human finding.</li>
+<li><strong>model_scale:</strong> <code>TISSUE</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: nodal expansion follows toxin ablation rather than a FOXP3 variant. materiality: <code>QUALIFYING</code></li>
+<li><code>INCOMPLETE_PHENOTYPE</code>, description: the readout is reported without quantification or penetrance. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="link-6-eczematous-dermatitis">Link 6. Eczematous Dermatitis</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PARTIALLY_RECAPITULATES</code></li>
+<li><strong>description:</strong> Severe skin inflammation with epidermal hyperplasia and a dense dermal lymphocyte infiltrate at day 21 after neonatal depletion, MP:0004947 and MP:0001222, in UBERON:0002097 (skin of body). The human node is HP:0000964 (Eczematoid dermatitis).</li>
+<li><strong>readouts:</strong></li>
+<li>target: Eczematous Dermatitis; readout: ear skin histology, epidermal thickness and dermal infiltrate at day 21; direction: <code>INCREASED</code>; interpretation: loss of Tregs in the neonate permits T cell-driven skin inflammation.</li>
+<li><strong>fidelity:</strong> <code>LOW</code></li>
+<li><strong>limitations:</strong> <i class="fa-triangle-exclamation"></i> Skin inflammation in a 21-day-old mouse is a different thing from eczematous dermatitis. There is no barrier-function measurement, no transepidermal water loss, no pruritus readout, no IgE and no clinical eczema scoring, and the histological pattern is reported without scoring.</li>
+<li><strong>model_scale:</strong> <code>TISSUE</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>PROXY_QUANTITY</code>, description: histological epidermal hyperplasia with infiltrate stands in for a clinical dermatitis defined by lesion morphology, distribution, itch and chronicity. materiality: <code>QUALIFYING</code></li>
+<li><code>INCOMPLETE_PHENOTYPE</code>, description: serum IgE and eosinophils, which accompany the human feature, were never measured in this line. materiality: <code>QUALIFYING</code></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: the lesion follows acute toxin-mediated Treg ablation. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="link-7-type-1-diabetes-mellitus">Link 7. Type 1 Diabetes Mellitus</h3>
+<ul>
+<li><strong>relationship:</strong> <code>PARTIALLY_RECAPITULATES</code></li>
+<li><strong>description:</strong> Insulitis with islet infiltration and destruction at day 21 after neonatal depletion, MP:0004031, in UBERON:0000006 (islet of Langerhans). The human node is MONDO:0005147 (type 1 diabetes mellitus).</li>
+<li><strong>readouts:</strong></li>
+<li>target: Type 1 Diabetes Mellitus; readout: pancreas histology at day 21 showing islet infiltration and destruction; direction: <code>INCREASED</code>; interpretation: loss of Tregs permits autoimmune attack on islets within three weeks of birth.</li>
+<li>target: Type 1 Diabetes Mellitus; readout: blood glucose in this stock; direction: <code>UNKNOWN</code>; interpretation: never measured after neonatal depletion in this line, so overt diabetes is neither shown nor excluded.</li>
+<li><strong>fidelity:</strong> <code>LOW</code></li>
+<li><strong>limitations:</strong> <i class="fa-triangle-exclamation"></i> Insulitis is not type 1 diabetes. No blood glucose, no insulin, no C-peptide and no diabetes incidence was measured in this stock. The 71.4 percent hyperglycaemia figure belongs to NOD.DEREG after 12 backcross generations, a different model with a susceptibility background, and must not be attributed here.</li>
+<li><strong>model_scale:</strong> <code>TISSUE</code></li>
+<li><strong>divergences:</strong></li>
+<li><code>PROXY_QUANTITY</code>, description: histological insulitis stands in for a disease defined clinically by hyperglycaemia and insulin dependence, and the glycaemic endpoint was never measured here. materiality: <code>INVALIDATING</code> for any claim about overt diabetes, <code>QUALIFYING</code> for a claim about islet autoimmunity.</li>
+<li><code>POPULATION_MISMATCH</code>, description: the only quantitative diabetes result in this literature comes from a NOD background carrying its own susceptibility loci. materiality: <code>QUALIFYING</code></li>
+<li><code>CAUSE_UNREPRESENTED</code>, description: islet attack follows toxin-mediated Treg ablation rather than a FOXP3 variant. materiality: <code>QUALIFYING</code></li>
+</ul>
+<h3 id="nodes-that-support-no-link">Nodes that support no link</h3>
+<table>
+<thead>
+<tr>
+<th>Node</th>
+<th>Human term</th>
+<th>Why there is no link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Autoimmune Enteropathy with Secretory Diarrhea</td>
+<td>HP:0002028 (Diarrhea)</td>
+<td>Never measured in this line. The nearest readouts (<a href="https://pubmed.ncbi.nlm.nih.gov/31755554/">PMID: 31755554</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/30446566/">PMID: 30446566</a>) use added injury or report microbial composition, not spontaneous secretory diarrhoea after depletion. The defining human feature of IPEX has no counterpart measurement here</td>
+</tr>
+<tr>
+<td>Autoimmune Thyroiditis</td>
+<td>HP:0100646 (Thyroiditis)</td>
+<td>No thyroid histology or thyroid autoantibody anywhere in the corpus</td>
+</tr>
+<tr>
+<td>Failure to Thrive</td>
+<td>HP:0001508 (Failure to thrive)</td>
+<td>No growth curve or body weight after neonatal depletion. The one weight readout in the corpus is weight loss in a chronic pancreatitis model from day 14 (<a href="https://pubmed.ncbi.nlm.nih.gov/35922425/">PMID: 35922425</a>), a different perturbation</td>
+</tr>
+<tr>
+<td>Increased IgE</td>
+<td>HP:0003212</td>
+<td>Serum IgE is measured in the allergic airway model (<a href="https://pubmed.ncbi.nlm.nih.gov/20544727/">PMID: 20544727</a>) under OVA sensitisation, an allergen challenge. Never measured after depletion alone</td>
+</tr>
+<tr>
+<td>Eosinophilia</td>
+<td>HP:0001880 (Increased total eosinophil count)</td>
+<td>No blood eosinophil count after depletion</td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-triangle-exclamation"></i> In all five, the reason is that nobody took the measurement. None is a case of the mouse being tested and found normal, and none should be recorded as <code>FAILS_TO_RECAPITULATE</code>.</p>
+<p>The process GO:0045066 (regulatory T cell differentiation) is the biology the transgene reports on. It is not an entry node and no link is proposed to it.</p>
+<hr />
+<h2 id="8-what-this-strain-does-not-model">8. What this strain does not model</h2>
+<p><strong>The human genetics.</strong> There is no FOXP3 variant here, and no variant of any kind in the animal's own genome causes the phenotype. The transgene is a BAC-borne reporter and toxin receptor whose own Foxp3 copy is disabled [database record], and the endogenous locus is normally regulated [PMID: 17200412, full text]. A model of the genetic lesion would carry a loss-of-function or hypomorphic change in the animal's own Foxp3, MGI:1891436, expressed from conception and cell-intrinsic to the Treg lineage. MGI:1857034 (<code>Foxp3&lt;sf&gt;</code>) is that model, and MGI annotates it to IPEX; this allele carries no human disease model annotation at all [database record].</p>
+<p><strong>A constitutive, lifelong deficiency.</strong> The depletion lasts days and reverses from day 4 in adults. A transient absence cannot show what cumulative lifelong loss of peripheral tolerance does: it cannot show disease progression, the organ sequence over years, the effect of chronic inflammation on growth, or relapse after partial treatment. It can show sufficiency, which is what the neonatal experiment claims.</p>
+<p><strong>Cell-intrinsic FOXP3 dysfunction.</strong> Where a human variant leaves Tregs present but defective, this line is silent by construction, because it removes the cells. Nothing in the corpus addresses a present-but-defective Treg state here.</p>
+<p><strong>The clinical syndrome.</strong> No paper in this corpus models the infant presentation, the course under immunosuppression, or haematopoietic transplant outcome. The one transfer experiment, Treg transfer reversing autoimmunity in <a href="https://pubmed.ncbi.nlm.nih.gov/19923467/">PMID: 19923467</a>, licenses the claim that restoring the cells restores tolerance. It does not license a claim about human haematopoietic stem cell transplantation, since it transfers a purified mature cell population into an otherwise genetically normal host with an intact thymus.</p>
+<p><strong>Anything that requires the toxin to be harmless.</strong> Two statements must be kept apart. "The strain does not show it" applies to adult autoimmunity after depletion (<a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a>). "The protocol prevented it being seen" applies to any long-duration readout, because the toxin kills, the antibody response neutralises it, and the rebound restores the cells.</p>
+<p><strong>What the organism structurally cannot show.</strong> A mouse does not carry the human FOXP3 gene, so the allelic series of human IPEX variants cannot be expressed here. Mouse Treg biology, mouse skin and mouse gut immunology differ from human, and the receptor used is a simian ortholog introduced because the mouse one is insensitive. These are SPECIES_MISMATCH gaps and will not close in this organism.</p>
+<p><strong>What this line does not show, though a mouse could.</strong> Enteropathy with secretory diarrhoea, thyroiditis, eosinophilia, raised IgE and failure to thrive. A mouse can express all five. They are absent here because no one measured them, which is an INCOMPLETE_PHENOTYPE gap and could close with an assay.</p>
+<hr />
+<h2 id="9-assessment">9. Assessment</h2>
+<p>This strain is good evidence for one proposition: acutely removing Foxp3+ regulatory T cells from a newborn mouse is sufficient to produce simultaneous inflammation of skin, lung, pancreatic islets and lymphoid organs within three weeks, which no Foxp3-mutant mouse can establish on its own, because in a mutant the cells and the factor are lost together. It is good evidence that Tregs are required continuously to hold peripheral tolerance under challenge, shown in three independent challenge systems. It is weak evidence for any individual IPEX clinical feature, because every organ-level phenotype comes from one descriptive histology experiment, "representative of 1 out of 10 independently analyzed mice", with no penetrance, no severity score and no statistics, and because the readouts are histological proxies for clinical features. It is no evidence at all for the genetics of IPEX, for cell-intrinsic FOXP3 dysfunction, for the chronic course of the disease, for enteropathy, thyroiditis, eosinophilia, raised IgE or failure to thrive, and no evidence about overt diabetes in this stock, since blood glucose was never measured here. The caveats a curator must attach to any link are four: the phenotype belongs to the toxin protocol and not to the allele, so dose, route, schedule and age at injection belong inside the link; the depletion is 90 to 95 percent and reverses from day 4 in adults through a DTR-negative Foxp3+ population that further toxin cannot touch, so the age at injection decides whether a phenotype appears at all; the toxin alone is pathogenic in non-carriers, with nearly 100 percent mortality under chronic viral infection, so a toxin-treated non-carrier arm is required before any finding is attributable to Treg loss; and the deposited stock is an incipient congenic with up to 2.3 percent of the genome segregating, on a background different from the one the phenotype was characterised on, so colony-to-colony variation in an autoimmunity readout should be expected and has never been tested.</p>
+<p><strong>The single most important thing a curator would get wrong by reading the common name.</strong> "Depletion of regulatory T cell mice" reads as a mouse that lacks Tregs. It is a mouse with a completely normal Treg compartment that can be emptied for a few days by a toxin that is itself harmful, after which the compartment refills with cells the toxin can no longer reach. Attributing the scurfy-like disease to the strain, instead of to a two-dose neonatal toxin protocol applied to it, is the error that the catalogue record's silence on phenotype makes easy.</p>
+<p><strong>A second thing a curator would get wrong</strong>, before reading a single phenotype, is the search. Harvesting this line on its stock number finds 16 papers and admits an unrelated myotonic dystrophy strain that shares Jackson number 032050. Harvesting on the founder designation <code>23.2Spar</code> finds 41 and excludes the Foxp3-DTR knock-in, scurfy and the DTR-free reporters by construction, because the field writes the MGI synonym <code>Tg(Foxp3-DTR/EGFP)23.2Spar</code> and almost never the official HBEGF symbol or the repository number.</p>
+<hr />
+<h2 id="mechanistic-model">Mechanistic model</h2>
+<p>The causal chain this line instantiates, with the branch points that decide every reported outcome.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" width="1656pt" height="227pt" viewBox="0.00 0.00 1656.00 226.50">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 222.5)">
+<title>dereg</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-222.5 1652,-222.5 1652,4 -4,4" />
+
+<g id="node1" class="node">
+<title>bac</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M232,-179C232,-179 12,-179 12,-179 6,-179 0,-173 0,-167 0,-167 0,-153 0,-153 0,-147 6,-141 12,-141 12,-141 232,-141 232,-141 238,-141 244,-147 244,-153 244,-153 244,-167 244,-167 244,-173 238,-179 232,-179" />
+<text text-anchor="middle" x="122" y="-163.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">BAC Tg(Foxp3-HBEGF/EGFP)23.2Spar</text>
+<text text-anchor="middle" x="122" y="-150.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">MGI:3849080</text>
+</g>
+
+<g id="node2" class="node">
+<title>dtr</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M439,-179C439,-179 288,-179 288,-179 282,-179 276,-173 276,-167 276,-167 276,-153 276,-153 276,-147 282,-141 288,-141 288,-141 439,-141 439,-141 445,-141 451,-147 451,-153 451,-153 451,-167 451,-167 451,-173 445,-179 439,-179" />
+<text text-anchor="middle" x="363.5" y="-163.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">DTR-eGFP in Foxp3+ cells</text>
+<text text-anchor="middle" x="363.5" y="-150.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">endogenous Foxp3 intact</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>bac-&gt;dtr</title>
+<path fill="none" stroke="#5d6d7e" d="M244.15,-160C251.32,-160 258.49,-160 265.55,-160" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="265.79,-163.5 275.79,-160 265.79,-156.5 265.79,-163.5" />
+</g>
+
+<g id="node3" class="node">
+<title>untreated</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M619,-218.5C619,-218.5 495,-218.5 495,-218.5 489,-218.5 483,-212.5 483,-206.5 483,-206.5 483,-179.5 483,-179.5 483,-173.5 489,-167.5 495,-167.5 495,-167.5 619,-167.5 619,-167.5 625,-167.5 631,-173.5 631,-179.5 631,-179.5 631,-206.5 631,-206.5 631,-212.5 625,-218.5 619,-218.5" />
+<text text-anchor="middle" x="557" y="-202.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Untreated carrier:</text>
+<text text-anchor="middle" x="557" y="-189.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">normal Treg number,</text>
+<text text-anchor="middle" x="557" y="-176.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">normal suppression</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>dtr-&gt;untreated</title>
+<path fill="none" stroke="#5d6d7e" d="M451.01,-174.91C458.13,-176.13 465.33,-177.37 472.43,-178.6" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="472.3,-182.13 482.75,-180.38 473.49,-175.23 472.3,-182.13" />
+</g>
+
+<g id="node4" class="node">
+<title>dt</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M603.5,-145C603.5,-145 510.5,-145 510.5,-145 504.5,-145 498.5,-139 498.5,-133 498.5,-133 498.5,-121 498.5,-121 498.5,-115 504.5,-109 510.5,-109 510.5,-109 603.5,-109 603.5,-109 609.5,-109 615.5,-115 615.5,-121 615.5,-121 615.5,-133 615.5,-133 615.5,-139 609.5,-145 603.5,-145" />
+<text text-anchor="middle" x="557" y="-123.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Diphtheria toxin</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>dtr-&gt;dt</title>
+<path fill="none" stroke="#5d6d7e" d="M451.01,-145.09C463.55,-142.93 476.31,-140.73 488.41,-138.65" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="489.14,-142.07 498.4,-136.93 487.95,-135.18 489.14,-142.07" />
+</g>
+
+<g id="node5" class="node">
+<title>tox</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M843,-186.5C843,-186.5 675,-186.5 675,-186.5 669,-186.5 663,-180.5 663,-174.5 663,-174.5 663,-147.5 663,-147.5 663,-141.5 669,-135.5 675,-135.5 675,-135.5 843,-135.5 843,-135.5 849,-135.5 855,-141.5 855,-147.5 855,-147.5 855,-174.5 855,-174.5 855,-180.5 849,-186.5 843,-186.5" />
+<text text-anchor="middle" x="759" y="-170.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Toxin toxicity in non-carriers:</text>
+<text text-anchor="middle" x="759" y="-157.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">weight loss, proteinuria,</text>
+<text text-anchor="middle" x="759" y="-144.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">~100% mortality if infected</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>dt-&gt;tox</title>
+<path fill="none" stroke="#5d6d7e" d="M615.58,-136.79C627.24,-138.77 639.83,-140.91 652.55,-143.07" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="652.31,-146.58 662.76,-144.81 653.49,-139.68 652.31,-146.58" />
+</g>
+
+<g id="node6" class="node">
+<title>abl</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M821.5,-113C821.5,-113 696.5,-113 696.5,-113 690.5,-113 684.5,-107 684.5,-101 684.5,-101 684.5,-87 684.5,-87 684.5,-81 690.5,-75 696.5,-75 696.5,-75 821.5,-75 821.5,-75 827.5,-75 833.5,-81 833.5,-87 833.5,-87 833.5,-101 833.5,-101 833.5,-107 827.5,-113 821.5,-113" />
+<text text-anchor="middle" x="759" y="-97.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">90-95% Treg ablation</text>
+<text text-anchor="middle" x="759" y="-84.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">spleen, lymph node</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>dt-&gt;abl</title>
+<path fill="none" stroke="#5d6d7e" d="M615.58,-117.5C633.94,-114.47 654.65,-111.05 674.46,-107.78" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="675.12,-111.22 684.42,-106.14 673.98,-104.32 675.12,-111.22" />
+</g>
+
+<g id="node7" class="node">
+<title>neo</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M996,-203C996,-203 899,-203 899,-203 893,-203 887,-197 887,-191 887,-191 887,-177 887,-177 887,-171 893,-165 899,-165 899,-165 996,-165 996,-165 1002,-165 1008,-171 1008,-177 1008,-177 1008,-191 1008,-191 1008,-197 1002,-203 996,-203" />
+<text text-anchor="middle" x="947.5" y="-187.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Neonatal course</text>
+<text text-anchor="middle" x="947.5" y="-174.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">days 1 and 7</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>abl-&gt;neo</title>
+<path fill="none" stroke="#5d6d7e" d="M825.77,-113.01C835.73,-116.59 845.76,-120.6 855,-125 874.91,-134.47 895.68,-147.57 912.39,-159.01" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="910.52,-161.98 920.73,-164.82 914.52,-156.23 910.52,-161.98" />
+</g>
+
+<g id="node8" class="node">
+<title>adult</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M995,-113C995,-113 900,-113 900,-113 894,-113 888,-107 888,-101 888,-101 888,-87 888,-87 888,-81 894,-75 900,-75 900,-75 995,-75 995,-75 1001,-75 1007,-81 1007,-87 1007,-87 1007,-101 1007,-101 1007,-107 1001,-113 995,-113" />
+<text text-anchor="middle" x="947.5" y="-97.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Adult course</text>
+<text text-anchor="middle" x="947.5" y="-84.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">1 ug/day x 4-6 d</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>abl-&gt;adult</title>
+<path fill="none" stroke="#5d6d7e" d="M833.71,-94C848.21,-94 863.37,-94 877.71,-94" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="877.97,-97.5 887.97,-94 877.97,-90.5 877.97,-97.5" />
+</g>
+
+<g id="node16" class="node">
+<title>up</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M987,-53C987,-53 908,-53 908,-53 902,-53 896,-47 896,-41 896,-41 896,-27 896,-27 896,-21 902,-15 908,-15 908,-15 987,-15 987,-15 993,-15 999,-21 999,-27 999,-27 999,-41 999,-41 999,-47 993,-53 987,-53" />
+<text text-anchor="middle" x="947.5" y="-37.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">IPEX links 1-2</text>
+<text text-anchor="middle" x="947.5" y="-24.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">PERTURBS</text>
+</g>
+
+<g id="edge15" class="edge">
+<title>abl-&gt;up</title>
+<path fill="none" stroke="#5d6d7e" d="M819.27,-74.93C840.63,-68.06 864.76,-60.3 886.21,-53.4" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="887.41,-56.69 895.86,-50.29 885.27,-50.02 887.41,-56.69" />
+</g>
+
+<g id="node9" class="node">
+<title>scurfy</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1214,-210C1214,-210 1052,-210 1052,-210 1046,-210 1040,-204 1040,-198 1040,-198 1040,-184 1040,-184 1040,-178 1046,-172 1052,-172 1052,-172 1214,-172 1214,-172 1220,-172 1226,-178 1226,-184 1226,-184 1226,-198 1226,-198 1226,-204 1220,-210 1214,-210" />
+<text text-anchor="middle" x="1133" y="-194.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Scurfy-like disease at d21:</text>
+<text text-anchor="middle" x="1133" y="-181.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">spleen, LN, skin, lung, islets</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>neo-&gt;scurfy</title>
+<path fill="none" stroke="#5d6d7e" d="M1008.08,-186.27C1015.06,-186.54 1022.32,-186.82 1029.67,-187.1" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1029.62,-190.6 1039.74,-187.48 1029.88,-183.6 1029.62,-190.6" />
+</g>
+
+<g id="node10" class="node">
+<title>reb</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1202,-113C1202,-113 1064,-113 1064,-113 1058,-113 1052,-107 1052,-101 1052,-101 1052,-87 1052,-87 1052,-81 1058,-75 1064,-75 1064,-75 1202,-75 1202,-75 1208,-75 1214,-81 1214,-87 1214,-87 1214,-101 1214,-101 1214,-107 1208,-113 1202,-113" />
+<text text-anchor="middle" x="1133" y="-97.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">diTreg rebound from d4</text>
+<text text-anchor="middle" x="1133" y="-84.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">DTR-negative, Foxp3+</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>adult-&gt;reb</title>
+<path fill="none" stroke="#5d6d7e" d="M1007.07,-94C1018.1,-94 1029.87,-94 1041.61,-94" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1041.91,-97.5 1051.91,-94 1041.91,-90.5 1041.91,-97.5" />
+</g>
+
+<g id="node14" class="node">
+<title>nod</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1183.5,-53C1183.5,-53 1082.5,-53 1082.5,-53 1076.5,-53 1070.5,-47 1070.5,-41 1070.5,-41 1070.5,-27 1070.5,-27 1070.5,-21 1076.5,-15 1082.5,-15 1082.5,-15 1183.5,-15 1183.5,-15 1189.5,-15 1195.5,-21 1195.5,-27 1195.5,-27 1195.5,-41 1195.5,-41 1195.5,-47 1189.5,-53 1183.5,-53" />
+<text text-anchor="middle" x="1133" y="-37.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">NOD background</text>
+<text text-anchor="middle" x="1133" y="-24.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">0.5 ug x 2-4</text>
+</g>
+
+<g id="edge13" class="edge">
+<title>adult-&gt;nod</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M1006.58,-74.94C1017.67,-71.31 1029.2,-67.53 1040,-64 1047.72,-61.48 1055.8,-58.84 1063.84,-56.21" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1065.17,-59.46 1073.59,-53.03 1063,-52.8 1065.17,-59.46" />
+</g>
+
+<g id="node17" class="node">
+<title>down</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1433,-218C1433,-218 1270,-218 1270,-218 1264,-218 1258,-212 1258,-206 1258,-206 1258,-192 1258,-192 1258,-186 1264,-180 1270,-180 1270,-180 1433,-180 1433,-180 1439,-180 1445,-186 1445,-192 1445,-192 1445,-206 1445,-206 1445,-212 1439,-218 1433,-218" />
+<text text-anchor="middle" x="1351.5" y="-202.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">IPEX links 3-7</text>
+<text text-anchor="middle" x="1351.5" y="-189.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">PARTIALLY_RECAPITULATES</text>
+</g>
+
+<g id="edge16" class="edge">
+<title>scurfy-&gt;down</title>
+<path fill="none" stroke="#5d6d7e" d="M1226.13,-194.4C1233.17,-194.66 1240.3,-194.93 1247.4,-195.19" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1247.64,-198.7 1257.76,-195.57 1247.9,-191.71 1247.64,-198.7" />
+</g>
+
+<g id="node11" class="node">
+<title>noauto</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1402.5,-158C1402.5,-158 1300.5,-158 1300.5,-158 1294.5,-158 1288.5,-152 1288.5,-146 1288.5,-146 1288.5,-132 1288.5,-132 1288.5,-126 1294.5,-120 1300.5,-120 1300.5,-120 1402.5,-120 1402.5,-120 1408.5,-120 1414.5,-126 1414.5,-132 1414.5,-132 1414.5,-146 1414.5,-146 1414.5,-152 1408.5,-158 1402.5,-158" />
+<text text-anchor="middle" x="1351.5" y="-142.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">No autoimmunity</text>
+<text text-anchor="middle" x="1351.5" y="-129.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">in the adult</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>reb-&gt;noauto</title>
+<path fill="none" stroke="#5d6d7e" d="M1214,-110.63C1235.12,-115.02 1257.78,-119.73 1278.45,-124.02" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1277.92,-127.49 1288.42,-126.1 1279.34,-120.63 1277.92,-127.49" />
+</g>
+
+<g id="node12" class="node">
+<title>gfpx</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1411.5,-98C1411.5,-98 1291.5,-98 1291.5,-98 1285.5,-98 1279.5,-92 1279.5,-86 1279.5,-86 1279.5,-72 1279.5,-72 1279.5,-66 1285.5,-60 1291.5,-60 1291.5,-60 1411.5,-60 1411.5,-60 1417.5,-60 1423.5,-66 1423.5,-72 1423.5,-72 1423.5,-86 1423.5,-86 1423.5,-92 1417.5,-98 1411.5,-98" />
+<text text-anchor="middle" x="1351.5" y="-82.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Cross to Foxp3-GFP</text>
+<text text-anchor="middle" x="1351.5" y="-69.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">defeats the rebound</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>reb-&gt;gfpx</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M1214,-88.46C1232.01,-87.21 1251.14,-85.88 1269.2,-84.63" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1269.66,-88.11 1279.4,-83.93 1269.18,-81.13 1269.66,-88.11" />
+</g>
+
+<g id="node13" class="node">
+<title>autox</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1636,-98C1636,-98 1489,-98 1489,-98 1483,-98 1477,-92 1477,-86 1477,-86 1477,-72 1477,-72 1477,-66 1483,-60 1489,-60 1489,-60 1636,-60 1636,-60 1642,-60 1648,-66 1648,-72 1648,-72 1648,-86 1648,-86 1648,-92 1642,-98 1636,-98" />
+<text text-anchor="middle" x="1562.5" y="-82.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Adult autoimmunity:</text>
+<text text-anchor="middle" x="1562.5" y="-69.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">blepharitis, autoantibody</text>
+</g>
+
+<g id="edge12" class="edge">
+<title>gfpx-&gt;autox</title>
+<path fill="none" stroke="#5d6d7e" d="M1423.55,-79C1437.49,-79 1452.32,-79 1466.89,-79" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1466.92,-82.5 1476.92,-79 1466.92,-75.5 1466.92,-82.5" />
+</g>
+
+<g id="node15" class="node">
+<title>diab</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M1419,-38C1419,-38 1284,-38 1284,-38 1278,-38 1272,-32 1272,-26 1272,-26 1272,-12 1272,-12 1272,-6 1278,0 1284,0 1284,0 1419,0 1419,0 1425,0 1431,-6 1431,-12 1431,-12 1431,-26 1431,-26 1431,-32 1425,-38 1419,-38" />
+<text text-anchor="middle" x="1351.5" y="-22.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">71.4% hyperglycaemia</text>
+<text text-anchor="middle" x="1351.5" y="-9.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">15/21, p&lt;0.001</text>
+</g>
+
+<g id="edge14" class="edge">
+<title>nod-&gt;diab</title>
+<path fill="none" stroke="#5d6d7e" d="M1195.75,-29.72C1216.24,-28.3 1239.46,-26.69 1261.58,-25.16" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="1261.91,-28.65 1271.65,-24.46 1261.43,-21.66 1261.91,-28.65" />
+</g>
+</g>
+</svg></figure>
+<p>Three departures from IPEX are structural. The toxin arm means the Treg deficiency can never be imposed cleanly. The rebound arm means the deficiency is a window and not a state. The two dashed crosses mean that the phenotypes most often attributed to "DEREG" in a curator's reading, adult autoimmunity and diabetes, belong to animals that are not this stock.</p>
+<table>
+<thead>
+<tr>
+<th>What the model has</th>
+<th>What IPEX has</th>
+<th>Consequence for a link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Intact, normally regulated Foxp3</td>
+<td>Germline FOXP3 loss of function</td>
+<td><code>CAUSE_UNREPRESENTED</code> on every link</td>
+</tr>
+<tr>
+<td>Tregs absent for days</td>
+<td>Tregs deficient or defective for life</td>
+<td><code>TEMPORAL_SCOPE</code> on every link</td>
+</tr>
+<tr>
+<td>Cells removed</td>
+<td>Cells present but defective, in some variants</td>
+<td>The model is silent on that class</td>
+</tr>
+<tr>
+<td>Histology of skin, lung, islets</td>
+<td>Clinical eczema, enteropathy, diabetes</td>
+<td><code>PROXY_QUANTITY</code> on the phenotype links</td>
+</tr>
+<tr>
+<td>Neonatal window only</td>
+<td>Onset in infancy, lifelong course</td>
+<td>The adult result is the opposite result</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="evidence-base">Evidence base</h2>
+<table>
+<thead>
+<tr>
+<th>PMID</th>
+<th>What it contributes</th>
+<th>Supports or challenges</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">17200412</a></td>
+<td>Originating publication. Construct, founder 23.2, untreated carrier normality, both toxin protocols, 90 percent depletion, the scurfy-like neonatal disease, the adult rebound. Sole reference behind all 13 MGI MP terms</td>
+<td>Supports the first two key findings and links 1, 3, 4, 5, 6, 7</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24642426/">24642426</a></td>
+<td>Independent group. Day-4 GFP-negative Foxp3+ rebound resistant to further toxin; nearly 100 percent mortality in both wild-type and carrier under chronic viral infection; explicit call for toxin-treated wild-type controls</td>
+<td>Supports the rebound and toxicity findings, and caps every link's fidelity</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">25042334</a></td>
+<td>Around 95 percent depletion; adult depletion fails to cause autoimmunity; the Foxp3^GFP cross causes autoimmunity by defeating the rebound</td>
+<td>The central negative result in section 5, and the mechanism behind it</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25050936/">25050936</a></td>
+<td>Names the diTreg population and its Nrp-1/Helios phenotype; impaired rebound improves pathogen control at the cost of autoimmune inflammation</td>
+<td>Supports the rebound mechanism. Its stored abstract is truncated, so quotes from it are marked [full text] and are not used as validated citation snippets</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25505550/">25505550</a></td>
+<td>The originating laboratory's own account of the model's limits: genotype-independent toxin toxicity, batch variability, the NOD.DEREG protocol with the 15/21 figure, the LCMV dose ceiling</td>
+<td>Supports the toxicity finding, the crosses finding and section 3.5</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/28074191/">28074191</a></td>
+<td>Neutralising anti-DT antibody after long-term dosing, which inactivates the toxin</td>
+<td>Limits any protocol longer than a few doses</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34447385/">34447385</a></td>
+<td>NOD.DEREG: transient depletion precipitates insulitis and persistent hyperglycaemia within 5 days; anti-CD3 interferes with progression; repeated rounds accumulate DT-resistant Tregs</td>
+<td>Supports the crosses finding and section 6. Challenges any attribution of diabetes to this stock</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19923467/">19923467</a></td>
+<td>Foxp3 is Treg-specific in these models; toxin does not break epithelial integrity; Treg transfer reverses autoimmunity</td>
+<td>Supports section 5 and the one rescue relevant to IPEX. Unplaced between two models</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/18390696/">18390696</a></td>
+<td>Reports FoxP3 locus transcription in epithelial cells and cautions against interpreting fatal inflammation after Foxp3+ cell depletion</td>
+<td>Challenges the specificity premise. Answered by 19923467</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17136045/">17136045</a></td>
+<td>The Foxp3^DTR knock-in, acute ablation in neonatal and adult mice</td>
+<td>Comparator line, kept separate throughout</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/31755554/">31755554</a></td>
+<td>Depletion shifts gut microbiota toward Firmicutes with intestinal inflammation at day 20; cage, breeding and experiment number affect microbiota</td>
+<td>Nearest gut readout; supports the husbandry caveat in 3.7</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/20544727/">20544727</a></td>
+<td>Depletion during sensitisation dramatically exacerbates allergic airway inflammation; measures IgE and IgG1 under OVA</td>
+<td>Supports link 2. The only IgE measurement in this corpus, and it is under allergen challenge</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/42826480/">42826480</a></td>
+<td>Transient depletion breaks tolerance to COL7 in resistant H2b mice; disease predominantly in females</td>
+<td>Supports link 2 and the only sex effect in the corpus</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35693780/">35693780</a></td>
+<td>Depletion causes spontaneous autoimmune orchitis with anti-LDH3 antibody</td>
+<td>Supports link 2</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24210095/">24210095</a></td>
+<td>Depletion by anti-CD25 in C57BL/6 and by toxin in DEREG, side by side, in HSV-2 flank infection</td>
+<td>Used to keep the two depletion methods apart</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/23182710/">23182710</a></td>
+<td>No effect of depletion on alpha-GalCer-induced IFN-gamma, while anti-CD25 does act</td>
+<td>Negative result showing anti-CD25 and the transgene are not interchangeable</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25391297/">25391297</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/28125674/">28125674</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/26059660/">26059660</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/42459657/">42459657</a></td>
+<td>Four independent negative results after depletion</td>
+<td>Section 5</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35790742/">35790742</a></td>
+<td>Motor deficits in a DTR ablation model attributable to high-dose toxin</td>
+<td>Supports the toxicity caveat, in a different DTR line</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40478534/">40478534</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/41034192/">41034192</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/35148827/">35148827</a></td>
+<td>Name this stock explicitly by nomenclature and number</td>
+<td>Section 1.2</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/33497365/">33497365</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/39932794/">39932794</a></td>
+<td>Cite Jackson stock 032050 for the TREDT960I myotonic dystrophy line</td>
+<td>The number collision</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/37734370/">37734370</a></td>
+<td>Cites JAX #011003 for this nomenclature</td>
+<td>The unresolved discrepancy in 1.6</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/31729760/">31729760</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/34584204/">34584204</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40820379/">40820379</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/40352719/">40352719</a></td>
+<td>Name the allele on a colony that is not this stock</td>
+<td>The exclusions in 1.6</td>
+</tr>
+</tbody>
+</table>
+<p>Database records used, and not presented as literature: the MGI allele report for MGI:3849080, <code>MGI_PhenoGenoMP.rpt</code> and <code>VOC_MammalianPhenotype.rpt</code> (retrieved 2026-12-10), the MGI allele reports for MGI:3698131, MGI:1857034 and MGI:3574964, the MMRRC catalogue record for 032050-JAX and its genetic quality control summary, HGNC for HGNC:6106 (FOXP3), and EBI OLS4 for every MONDO, HP, CL, UBERON, GO and NCBITaxon term used above.</p>
+<hr />
+<h2 id="limitations-and-knowledge-gaps">Limitations and knowledge gaps</h2>
+<p><i class="fa-triangle-exclamation"></i> The evidence pack and corpus named in the template were absent, so the corpus was rebuilt by search. The <code>23.2Spar</code> channel raises coverage to 41 allele-placeable papers, and it still reaches Europe PMC full text only, so a paper outside that index that names the line was not seen.</p>
+<p><i class="fa-triangle-exclamation"></i> Sentence context was read for 23 of the 41 <code>23.2Spar</code> papers. The remaining 18 are counted on co-occurrence of <code>23.2Spar</code> and <code>Mmjax</code> in the same full text, which the 23 verified cases support and do not prove for each of the 18.</p>
+<p><i class="fa-triangle-exclamation"></i> Everything in section 4 that bears on IPEX rests on a single 2007 paper, and that paper used the donating investigator's colony rather than the MMRRC colony. The deposited animal has since been backcrossed to C57BL/6J and is an incipient congenic. No published work compares the two.</p>
+<p><i class="fa-triangle-exclamation"></i> Quotes taken from full text cannot be validated against a stored abstract, and the stored abstract for <a href="https://pubmed.ncbi.nlm.nih.gov/25050936/">PMID: 25050936</a> is truncated. Full-text quotes are marked throughout and are never used as validated citation snippets.</p>
+<p><i class="fa-triangle-exclamation"></i> The JAX #011003 discrepancy is unresolved. The MMRRC record carries no JAX stock number, and the JAX strain API returned HTTP 404 for both numbers tried.</p>
+<p><i class="fa-circle-question"></i> Copy number and integration site are unknown, so positional and dosage effects cannot be assessed. The fraction of Foxp3+ cells that are eGFP-negative in an untreated animal, tissue by tissue, has never been reported, so whether the diTreg population is pre-existing or induced is open.</p>
+<p><i class="fa-circle-question"></i> Homozygotes have never been studied in print. The MMRRC statement that homozygous males appear infertile has no literature behind it.</p>
+<hr />
+<h2 id="proposed-follow-up-actions">Proposed follow-up actions</h2>
+<p><i class="fa-arrow-right"></i> <strong>For the MMRRC catalogue curator.</strong> Add the 13 MP terms from <a href="https://pubmed.ncbi.nlm.nih.gov/17200412/">PMID: 17200412</a> to the 032050-JAX record, each with the toxin protocol attached as an intervention qualifier, and add the adult negative result from <a href="https://pubmed.ncbi.nlm.nih.gov/25042334/">PMID: 25042334</a> as an explicit note. A record showing 0 MP terms and a record showing 13 unqualified MP terms are both misleading; the qualified version is the one a user needs.</p>
+<p><i class="fa-arrow-right"></i> <strong>For the harvest pipeline.</strong> Change the primary key from the stock number to the founder designation <code>23.2Spar</code>, filter on <code>Mmjax</code>, and treat the five-digit number as confirmatory only. Add a collision guard, so that a bare <code>032050</code> co-occurring with <code>TREDT960I</code> or <code>CUG</code> is not counted as this strain.</p>
+<p><i class="fa-arrow-right"></i> <strong>For the dismech entry.</strong> Enter the seven links as written in section 7, and record the five empty nodes as explicit coverage gaps rather than leaving them unmentioned, so a later curator can tell "never measured" from "measured and normal".</p>
+<p><i class="fa-flask"></i> <strong>The single experiment that would most improve the entry.</strong> Run the neonatal protocol exactly as published, days 1 and 7, and take the five never-measured IPEX readouts at day 21: stool output with small-intestinal histology, blood glucose, serum IgE, blood eosinophil count and thyroid histology, with body weight from day 1. With a toxin-treated non-carrier arm and n sufficient to report penetrance per organ, this converts five absent nodes into either links or <code>FAILS_TO_RECAPITULATE</code> claims, and attaches a penetrance fraction to the four existing phenotype links.</p>
+<p><i class="fa-flask"></i> <strong>The experiment that would resolve the rebound.</strong> Quantify the eGFP-negative fraction of Foxp3+ cells, tissue by tissue, in untreated carriers of this stock, and compare it with the diTreg fraction after toxin. If the untreated fraction matches, the population is pre-existing and the ceiling on this model is fixed by the BAC. If it does not, the population is induced, and a different dosing schedule might reach it.</p>
+<p><i class="fa-dna"></i> <strong>Genetic monitoring.</strong> The 2.3 percent segregating fraction has never been tested against a phenotype. Running the neonatal protocol on animals genotyped by MiniMUGA, and testing whether disease severity tracks donor-background segments, would tell a curator whether colony-to-colony variation in this line is a real risk or a theoretical one.</p>
+  </article>
+  <footer class="attribution">
+    Generated by OpenScientist (Scientific Hypothesis Agent for Novel Discovery)
+
+    <br>Run environment: OpenScientist 5f342907 built 2026-12-04T13:21:51Z · Claude Code 2.1.228 · container dc5346eebc33
+
+  </footer>
+</body>
+</html>

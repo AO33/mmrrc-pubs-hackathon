@@ -309,6 +309,13 @@
       "share_earlier": 0.0714
     },
     {
+      "term": "Epithelial Cells",
+      "papers": 6,
+      "share": 0.0492,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
       "term": "Gene Expression Regulation, Developmental",
       "papers": 6,
       "share": 0.0492,
@@ -330,41 +337,6 @@
       "share_earlier": 0.051
     },
     {
-      "term": "Epithelial Cells",
-      "papers": 6,
-      "share": 0.0492,
-      "share_recent": 0.0,
-      "share_earlier": 0.051
-    },
-    {
-      "term": "Transcription Factors",
-      "papers": 5,
-      "share": 0.041,
-      "share_recent": 0.0,
-      "share_earlier": 0.051
-    },
-    {
-      "term": "Dendritic Cells",
-      "papers": 5,
-      "share": 0.041,
-      "share_recent": 0.05,
-      "share_earlier": 0.0306
-    },
-    {
-      "term": "Macrophages",
-      "papers": 5,
-      "share": 0.041,
-      "share_recent": 0.05,
-      "share_earlier": 0.0408
-    },
-    {
-      "term": "Kruppel-Like Factor 4",
-      "papers": 5,
-      "share": 0.041,
-      "share_recent": 0.25,
-      "share_earlier": 0.0
-    },
-    {
       "term": "Cell Proliferation",
       "papers": 5,
       "share": 0.041,
@@ -379,6 +351,13 @@
       "share_earlier": 0.051
     },
     {
+      "term": "Dendritic Cells",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.05,
+      "share_earlier": 0.0306
+    },
+    {
       "term": "Epithelium, Corneal",
       "papers": 5,
       "share": 0.041,
@@ -386,14 +365,35 @@
       "share_earlier": 0.051
     },
     {
-      "term": "Gene Deletion",
-      "papers": 4,
-      "share": 0.0328,
-      "share_recent": 0.0,
+      "term": "Kruppel-Like Factor 4",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.25,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Macrophages",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.05,
       "share_earlier": 0.0408
     },
     {
+      "term": "Transcription Factors",
+      "papers": 5,
+      "share": 0.041,
+      "share_recent": 0.0,
+      "share_earlier": 0.051
+    },
+    {
       "term": "Atherosclerosis",
+      "papers": 4,
+      "share": 0.0328,
+      "share_recent": 0.05,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "Conjunctiva",
       "papers": 4,
       "share": 0.0328,
       "share_recent": 0.05,
@@ -407,11 +407,11 @@
       "share_earlier": 0.0408
     },
     {
-      "term": "Conjunctiva",
+      "term": "Gene Deletion",
       "papers": 4,
       "share": 0.0328,
-      "share_recent": 0.05,
-      "share_earlier": 0.0306
+      "share_recent": 0.0,
+      "share_earlier": 0.0408
     },
     {
       "term": "Neoplastic Stem Cells",
@@ -421,6 +421,20 @@
       "share_earlier": 0.0408
     },
     {
+      "term": "B-Lymphocytes",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.0,
+      "share_earlier": 0.0306
+    },
+    {
+      "term": "CD8-Positive T-Lymphocytes",
+      "papers": 3,
+      "share": 0.0246,
+      "share_recent": 0.05,
+      "share_earlier": 0.0204
+    },
+    {
       "term": "DNA-Binding Proteins",
       "papers": 3,
       "share": 0.0246,
@@ -428,21 +442,7 @@
       "share_earlier": 0.0306
     },
     {
-      "term": "Precancerous Conditions",
-      "papers": 3,
-      "share": 0.0246,
-      "share_recent": 0.0,
-      "share_earlier": 0.0306
-    },
-    {
-      "term": "Mutation",
-      "papers": 3,
-      "share": 0.0246,
-      "share_recent": 0.0,
-      "share_earlier": 0.0306
-    },
-    {
-      "term": "B-Lymphocytes",
+      "term": "Homeostasis",
       "papers": 3,
       "share": 0.0246,
       "share_recent": 0.0,

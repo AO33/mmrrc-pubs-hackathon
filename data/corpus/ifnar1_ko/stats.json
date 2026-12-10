@@ -572,11 +572,11 @@
       "share_earlier": 0.0307
     },
     {
-      "term": "Receptors, Interferon",
+      "term": "B-Lymphocytes",
       "papers": 43,
       "share": 0.0322,
-      "share_recent": 0.0119,
-      "share_earlier": 0.0384
+      "share_recent": 0.0278,
+      "share_earlier": 0.0346
     },
     {
       "term": "Orthomyxoviridae Infections",
@@ -586,11 +586,11 @@
       "share_earlier": 0.0298
     },
     {
-      "term": "B-Lymphocytes",
+      "term": "Receptors, Interferon",
       "papers": 43,
       "share": 0.0322,
-      "share_recent": 0.0278,
-      "share_earlier": 0.0346
+      "share_recent": 0.0119,
+      "share_earlier": 0.0384
     },
     {
       "term": "Interferons",
@@ -628,11 +628,11 @@
       "share_earlier": 0.0269
     },
     {
-      "term": "Lymphocytic choriomeningitis virus",
+      "term": "Antibodies, Viral",
       "papers": 32,
       "share": 0.024,
-      "share_recent": 0.0119,
-      "share_earlier": 0.0269
+      "share_recent": 0.0357,
+      "share_earlier": 0.0192
     },
     {
       "term": "Antiviral Agents",
@@ -642,11 +642,11 @@
       "share_earlier": 0.0221
     },
     {
-      "term": "Antibodies, Viral",
+      "term": "Dengue",
       "papers": 32,
       "share": 0.024,
-      "share_recent": 0.0357,
-      "share_earlier": 0.0192
+      "share_recent": 0.0198,
+      "share_earlier": 0.024
     }
   ],
   "mesh_rising": [

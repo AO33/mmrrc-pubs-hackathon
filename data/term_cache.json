@@ -59,6 +59,10 @@
     "label": "pericyte",
     "obsolete": false
   },
+  "CL:0000815": {
+    "label": "regulatory T cell",
+    "obsolete": false
+  },
   "CL:0002410": {
     "label": "pancreatic stellate cell",
     "obsolete": false
@@ -101,6 +105,10 @@
   },
   "GO:0001774": {
     "label": "microglial cell activation",
+    "obsolete": false
+  },
+  "GO:0002507": {
+    "label": "tolerance induction",
     "obsolete": false
   },
   "GO:0003031": {
@@ -193,6 +201,10 @@
   },
   "MGI:1891259": {
     "label": "Lrat",
+    "obsolete": false
+  },
+  "MGI:1891436": {
+    "label": "Foxp3",
     "obsolete": false
   },
   "MGI:1930937": {
@@ -299,6 +311,10 @@
     "label": "cerebral amyloid angiopathy",
     "obsolete": false
   },
+  "MONDO:0010580": {
+    "label": "immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome",
+    "obsolete": false
+  },
   "MONDO:0015140": {
     "label": "early-onset autosomal dominant Alzheimer disease",
     "obsolete": false
@@ -317,6 +333,14 @@
   },
   "MP:0000136": {
     "label": "abnormal microglial cell morphology",
+    "obsolete": false
+  },
+  "MP:0000691": {
+    "label": "enlarged spleen",
+    "obsolete": false
+  },
+  "MP:0000702": {
+    "label": "enlarged lymph nodes",
     "obsolete": false
   },
   "MP:0000745": {
@@ -379,6 +403,10 @@
     "label": "abnormal susceptibility to infection",
     "obsolete": false
   },
+  "MP:0001861": {
+    "label": "lung inflammation",
+    "obsolete": false
+  },
   "MP:0001916": {
     "label": "intracerebral hemorrhage",
     "obsolete": false
@@ -431,12 +459,24 @@
     "label": "astrocytosis",
     "obsolete": false
   },
+  "MP:0004031": {
+    "label": "insulitis",
+    "obsolete": false
+  },
   "MP:0004250": {
     "label": "tau protein deposits",
     "obsolete": false
   },
   "MP:0004254": {
     "label": "cerebral amyloid angiopathy",
+    "obsolete": false
+  },
+  "MP:0004947": {
+    "label": "skin inflammation",
+    "obsolete": false
+  },
+  "MP:0004974": {
+    "label": "decreased regulatory T cell number",
     "obsolete": false
   },
   "MP:0004982": {
@@ -537,6 +577,10 @@
   },
   "MP:0031185": {
     "label": "sudden unexpected death in epilepsy",
+    "obsolete": false
+  },
+  "UBERON:0000029": {
+    "label": "lymph node",
     "obsolete": false
   },
   "UBERON:0000473": {

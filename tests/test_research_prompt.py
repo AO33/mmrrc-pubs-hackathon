@@ -1,0 +1,191 @@
+"""A strain research spec must fill every placeholder its template has.
+
+Ported from dismech's tests/test_mmrrc_strain_specs.py, which guards the same
+prompt where it is driven by `just mmrrc-strain-research`. The reason the checks
+exist is the same: substitution leaves any placeholder it was not handed a value
+for in place, so a spec missing `candidate_nodes` would send a provider a
+template with the literal text `{candidate_nodes}` where the nodes should be. The
+run still costs a provider call and real minutes, and the report it returns looks
+like a report. `render()` refuses that outright; these tests find it before a
+command is even typed.
+
+Three of the checks are about this repository rather than about the template.
+
+A spec names a `model` and a `stock` instead of restating the strain's
+nomenclature and holding centre, because `config/strains.yaml` and the catalog
+snapshot already carry them. So the spec has to resolve against the registry: a
+stock that is not one of that model's strains is a spec pointed at another mouse,
+which is the one error here that would look right while being wrong.
+
+`candidate_nodes` must name nodes that exist. The prompt asks a run to propose
+`modeled_mechanisms` links against that list, and in dismech a link's `target`
+resolves against bare node names within one file. A spec naming a node the
+destination entry does not carry asks for a link nobody can curate, and wastes
+the run's whole section 7. Non-resolving bullets fail here, in milliseconds,
+rather than after a provider call.
+
+The link definitions must be dismech's. They are generated from dismech's own
+emitter by scripts/build_dismech_index.py and committed under
+data/dismech_schema/, so the prompt describes the object a dismech curator has to
+fill in dismech's words. A paraphrase would be a second definition of every slot,
+free to drift from the first.
+
+One consequence for whoever writes the next spec: inside `candidate_nodes`,
+list-items are node names and nothing else. Put commentary about the nodes in a
+paragraph under the list, as the committed specs do.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+
+import pytest
+import yaml
+
+from strainmech import research
+from strainmech.registry import DATA
+
+SPECS = research.spec_slugs()
+
+# e.g. MMRRC:034848-JAX. The holding-centre suffix is part of the identifier the
+# MMRRC publishes and the form the Monarch KG carries.
+STOCK_ID = re.compile(r"^MMRRC:\d{4,6}-[A-Za-z]+$")
+
+
+def read_spec(slug: str) -> dict:
+    return yaml.safe_load((research.SPECS / f"{slug}.yaml").read_text(encoding="utf-8"))
+
+
+def listed_nodes(candidate_nodes: str) -> list[str]:
+    return [line.strip()[2:].strip() for line in candidate_nodes.splitlines() if line.strip().startswith("- ")]
+
+
+def test_at_least_one_spec_is_committed():
+    """A passing sweep over zero specs would prove nothing."""
+    assert SPECS
+
+
+def test_the_template_and_the_module_agree_on_every_variable():
+    """Every placeholder must be collected by one of the three tuples.
+
+    If the template gains a placeholder nothing collects, every run goes out with
+    that placeholder unsubstituted.
+    """
+    collected = {*research.HAND_WRITTEN, *research.DERIVED, *research.GENERATED}
+    in_template = set(research.PLACEHOLDER.findall(research.TEMPLATE.read_text()))
+    assert collected == in_template
+
+
+def test_the_three_variable_kinds_do_not_overlap():
+    """A spec must not be able to override a derived or generated value."""
+    hand, derived, generated = (set(research.HAND_WRITTEN), set(research.DERIVED), set(research.GENERATED))
+    assert not hand & derived
+    assert not hand & generated
+    assert not derived & generated
+
+
+def test_link_definitions_are_dismechs_own_and_name_the_commit():
+    rendered = research.link_slot_definitions()
+    for value in ("RECAPITULATES", "PARTIALLY_RECAPITULATES", "PERTURBS", "MEASURES"):
+        assert f"`{value}`" in rendered, f"a run cannot pick {value} if it is never shown it"
+    source = json.loads((DATA / "dismech_schema" / "source.json").read_text())
+    assert source["class"] == "ModelMechanismLink"
+    assert re.fullmatch(r"[0-9a-f]{40}", source["dismech_commit"])
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_spec_renders_with_no_placeholder_left(slug):
+    assert research.render(research.variables(research.load_spec(slug)))
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_stock_is_a_real_identifier_and_a_strain_of_the_model(slug):
+    spec = read_spec(slug)
+    assert STOCK_ID.match(str(spec["stock"])), f"{spec['stock']!r} is not of the form MMRRC:034848-JAX"
+    model, strain = research.resolve_strain(spec)
+    assert strain.curie == spec["stock"]
+    assert strain in model.strains
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_catalogue_url_carries_this_strains_own_number(slug):
+    """A URL built from the wrong number links to another strain and looks right."""
+    _, strain = research.resolve_strain(read_spec(slug))
+    url = research.mmrrc_url(strain)
+    assert url.endswith(f"mmrrc_id={strain.mmrrc_id}")
+    record = research._catalog_record(strain)
+    assert record["sds_url"] == url, "the catalog snapshot disagrees with the composed URL"
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_every_candidate_node_resolves_in_the_indexed_entry(slug):
+    """A proposed link's target has to exist in the entry it would be written to."""
+    spec = read_spec(slug)
+    index = research._dismech_index(str(spec["entry"]))
+    available = {n["name"] for n in index["pathophysiology"]} | set(index.get("phenotypes") or [])
+    listed = listed_nodes(str(spec["candidate_nodes"]))
+    assert listed, f"{slug}: candidate_nodes lists no nodes"
+    unresolved = [node for node in listed if node not in available]
+    assert not unresolved, f"{slug}: not a node of {spec['entry']}: {'; '.join(unresolved)}"
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_harvest_findings_quote_the_harvest_and_not_the_spec(slug):
+    """Section 1's counts must come from data/corpus, which the spec cannot set."""
+    spec = research.load_spec(slug)
+    model, strain = research.resolve_strain(spec)
+    stats = json.loads((DATA / "corpus" / model.id / "stats.json").read_text())
+    findings = research.harvest_findings(model, strain)
+    assert strain.curie in findings and strain.rrid in findings
+    assert str(stats["stock"][str(strain.mmrrc_id)]["papers"]) in findings
+    assert stats["harvested"] in findings
+
+
+def test_unknown_slug_is_refused_and_names_the_available_ones():
+    with pytest.raises(SystemExit) as excinfo:
+        research.load_spec("no_such_slug")
+    message = str(excinfo.value)
+    assert "no_such_slug" in message
+    for slug in SPECS:
+        assert slug in message
+
+
+def test_spec_missing_a_field_is_refused(tmp_path, monkeypatch):
+    """A partly filled spec must fail rather than render a holed prompt."""
+    monkeypatch.setattr(research, "SPECS", tmp_path)
+    (tmp_path / "incomplete.yaml").write_text(
+        "model: 5xfad\nstock: MMRRC:034848-JAX\nentry: Alzheimer_Disease\ncommon_name: x\n"
+    )
+    with pytest.raises(SystemExit) as excinfo:
+        research.load_spec("incomplete")
+    assert "candidate_nodes" in str(excinfo.value)
+
+
+def test_spec_overriding_a_derived_value_is_refused(tmp_path, monkeypatch):
+    """Including the harvest counts, which a spec could otherwise contradict."""
+    monkeypatch.setattr(research, "SPECS", tmp_path)
+    spec = {k: "x" for k in research.REQUIRED}
+    spec |= {"model": "5xfad", "stock": "MMRRC:034848-JAX", "harvest_findings": "none to speak of"}
+    (tmp_path / "overriding.yaml").write_text(yaml.safe_dump(spec))
+    with pytest.raises(SystemExit) as excinfo:
+        research.load_spec("overriding")
+    assert "harvest_findings" in str(excinfo.value)
+
+
+def test_a_stock_that_is_not_a_strain_of_the_model_is_refused():
+    with pytest.raises(SystemExit) as excinfo:
+        research.resolve_strain({"model": "5xfad", "stock": "MMRRC:015231-UNC"})
+    assert "MMRRC:034848-JAX" in str(excinfo.value), "the message should offer the stocks it does have"
+
+
+def test_an_unindexed_dismech_entry_is_refused_before_a_run():
+    with pytest.raises(SystemExit) as excinfo:
+        research._dismech_index("Not_An_Entry")
+    assert "build_dismech_index" in str(excinfo.value)
+
+
+def test_render_refuses_to_leave_a_placeholder_behind():
+    with pytest.raises(SystemExit) as excinfo:
+        research.render({"a": "1"}, template="{a} and {candidate_nodes}")
+    assert "candidate_nodes" in str(excinfo.value)

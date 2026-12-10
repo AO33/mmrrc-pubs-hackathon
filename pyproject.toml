@@ -11,11 +11,19 @@ dependencies = [
   "beautifulsoup4>=4.12",
   "linkml>=1.8",
   "grandalf>=0.8",
+  "duckdb>=1.1",
+  "oaklib>=0.7.5",
   "pypdf>=7.3.1",
 ]
 
 [dependency-groups]
 dev = ["pytest>=8"]
+# Only scripts/run_research.sh needs this, and only to send a prompt to a
+# provider. Everything else -- harvest, pack, prompt, validate, render -- works
+# without it, so it stays out of the default install.
+# The client needs 3.12; this project supports 3.11, and a group is locked
+# even when it is not installed, so the marker keeps `uv sync` solvable there.
+research = ["deep-research-client[terms,validation]>=0.2.17; python_version >= '3.12'"]
 
 [project.scripts]
 strainmech = "strainmech.cli:main"

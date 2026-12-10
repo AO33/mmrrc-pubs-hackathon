@@ -1,0 +1,52 @@
+# Ontologies a strain research report is asked to cite terms from, and how each
+# is looked up when the report is checked. Passed to deep-research-client as
+# --ontology-config by scripts/run_with_dismech.sh.
+#
+# The config does two things: it appends a section to the prompt asking for
+# `PREFIX:ID (term label)` CURIEs from these ontologies only, and it limits term
+# validation to them. A CURIE from any other ontology is reported as
+# NOT_CONFIGURED, without a lookup.
+#
+# This is dismech's conf/dr_ontologies.yaml with one addition that matters here.
+# dismech curates human diseases, so its list carries HP and not MP. A report
+# about a mouse that is asked for human phenotype terms will either give the
+# wrong vocabulary or give none: every phenotype in kb/models/ carries a
+# Mammalian Phenotype term, because that is what the MMRRC catalogue records and
+# what a catalogue curator can act on. So MP is listed first.
+#
+# HP stays, for the one job it has in these reports: section 7 asks what the
+# strain does and does not show about a *human* disease, and the human feature a
+# mouse readout stands in for is an HP term. Keeping both is what lets a report
+# say "MP:0001402 decreased locomotor activity" and "HP:0002370 the human
+# feature it is a proxy for" without conflating them.
+#
+# An empty value uses the default adapter (ols:). `""` names the prefix in the
+# prompt without checking it, so its CURIEs are reported as unverifiable. HGNC is
+# listed that way because gene CURIEs resolve unreliably through both OLS and
+# sqlite:obo, which is dismech's finding and not re-tested here.
+#
+# The stock and allele registries are listed with `""` rather than left out, and
+# the reason is worth recording because the obvious alternative does not work.
+# These are not ontology terms, and the prompt asks for them by name: a report
+# about MMRRC:032050-JAX will quote its own stock number, its RRID and an MGI
+# allele. Left out of this file they come back as NOT_CONFIGURED, which sets
+# `needs_review` on the report — so every single run would be flagged over the
+# identifier it was asked to carry, and a flag that is always on is a flag nobody
+# reads. The client's --term-skip-prefix does not help: it reports a *configured*
+# prefix as unverifiable instead of resolving it, and never sees a prefix the
+# config omits. Listing them here with no adapter is the mechanism that fits.
+ontology_adapters:
+  MP:
+  MONDO:
+  HP:
+  GO:
+  CL:
+  UBERON:
+  CHEBI:
+  NCIT:
+  NCBITaxon:
+  HGNC: ""
+  MMRRC: ""
+  MGI: ""
+  RRID: ""
+  JAX: ""

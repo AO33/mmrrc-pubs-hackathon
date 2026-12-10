@@ -6,3 +6,8 @@ __pycache__/
 *.egg-info/
 data/term_cache.*.tmp
 dist/
+# research/ is committed: a report is the evidence behind what a card claims,
+# and in a web session committing it is the only way it survives. Only the
+# provider's own artifact bundles are too big to keep.
+research/**/artifacts/
+.env

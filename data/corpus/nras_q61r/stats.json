@@ -330,20 +330,6 @@
       "share_earlier": 0.0677
     },
     {
-      "term": "T-Lymphocytes",
-      "papers": 7,
-      "share": 0.0352,
-      "share_recent": 0.0,
-      "share_earlier": 0.0526
-    },
-    {
-      "term": "PTEN Phosphohydrolase",
-      "papers": 7,
-      "share": 0.0352,
-      "share_recent": 0.0,
-      "share_earlier": 0.0526
-    },
-    {
       "term": "Antineoplastic Agents",
       "papers": 7,
       "share": 0.0352,
@@ -358,17 +344,24 @@
       "share_earlier": 0.0301
     },
     {
+      "term": "PTEN Phosphohydrolase",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0,
+      "share_earlier": 0.0526
+    },
+    {
+      "term": "T-Lymphocytes",
+      "papers": 7,
+      "share": 0.0352,
+      "share_recent": 0.0,
+      "share_earlier": 0.0526
+    },
+    {
       "term": "Tumor Microenvironment",
       "papers": 7,
       "share": 0.0352,
       "share_recent": 0.0172,
-      "share_earlier": 0.0376
-    },
-    {
-      "term": "Integrases",
-      "papers": 6,
-      "share": 0.0302,
-      "share_recent": 0.0,
       "share_earlier": 0.0376
     },
     {
@@ -377,6 +370,13 @@
       "share": 0.0302,
       "share_recent": 0.0517,
       "share_earlier": 0.0226
+    },
+    {
+      "term": "Integrases",
+      "papers": 6,
+      "share": 0.0302,
+      "share_recent": 0.0,
+      "share_earlier": 0.0376
     },
     {
       "term": "Protein Kinase Inhibitors",
@@ -393,11 +393,25 @@
       "share_earlier": 0.0301
     },
     {
+      "term": "Cell Proliferation",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0172,
+      "share_earlier": 0.0301
+    },
+    {
       "term": "Dendritic Cells",
       "papers": 5,
       "share": 0.0251,
       "share_recent": 0.0345,
       "share_earlier": 0.0226
+    },
+    {
+      "term": "Gene Expression Regulation, Neoplastic",
+      "papers": 5,
+      "share": 0.0251,
+      "share_recent": 0.0,
+      "share_earlier": 0.0376
     },
     {
       "term": "Lung Neoplasms",
@@ -407,21 +421,7 @@
       "share_earlier": 0.0376
     },
     {
-      "term": "Cell Proliferation",
-      "papers": 5,
-      "share": 0.0251,
-      "share_recent": 0.0172,
-      "share_earlier": 0.0301
-    },
-    {
       "term": "SOXE Transcription Factors",
-      "papers": 5,
-      "share": 0.0251,
-      "share_recent": 0.0,
-      "share_earlier": 0.0376
-    },
-    {
-      "term": "Gene Expression Regulation, Neoplastic",
       "papers": 5,
       "share": 0.0251,
       "share_recent": 0.0,

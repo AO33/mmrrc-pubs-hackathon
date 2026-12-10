@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from collections import Counter, defaultdict
 
-from . import harvest
+from . import annotations, harvest
 from .registry import DATA, Model
 
 # MeSH headings that describe the experimental system rather than the topic.
@@ -18,6 +18,19 @@ GENERIC_MESH = {
 }  # fmt: skip
 CENTRAL = {"catalog", "stock_cited", "mgi_curated", "name_title_abstract"}
 RECENT_YEARS = 5
+
+
+def _ranked(counter: Counter) -> list[tuple[str, int]]:
+    """Most frequent first, ties broken by name.
+
+    ``Counter.most_common`` leaves ties in insertion order, and these counters
+    are filled by iterating a ``set`` of MeSH terms, whose order varies between
+    processes with string hash randomisation. So two runs over identical input
+    ranked equal-count terms differently, and re-running ``strainmech stats``
+    rewrote committed files with no change in the data behind them. Ranking is
+    cheap; a diff that means nothing is not.
+    """
+    return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
 
 
 def _year(paper: dict) -> int | None:
@@ -80,7 +93,7 @@ def model_stats(model: Model, catalog: dict[int, dict]) -> dict:
     mesh_old = Counter(m for p in old for m in set(p["mesh_major"]))
     mesh_new = Counter(m for p in new for m in set(p["mesh_major"]))
     mesh_top = []
-    for term, n in mesh.most_common(25):
+    for term, n in _ranked(mesh)[:25]:
         mesh_top.append(
             {
                 "term": term,
@@ -100,7 +113,7 @@ def model_stats(model: Model, catalog: dict[int, dict]) -> dict:
                 rising.append(
                     {"term": term, "recent_papers": n, "share_recent": round(share_new, 4), "share_earlier": round(share_old, 4)}
                 )
-        rising.sort(key=lambda r: -r["recent_papers"])
+        rising.sort(key=lambda r: (-r["recent_papers"], r["term"]))
 
     journals = Counter(p["journal"] for p in papers if set(p["channels"]) & CENTRAL and p["journal"])
     top_cited = sorted(
@@ -140,7 +153,7 @@ def model_stats(model: Model, catalog: dict[int, dict]) -> dict:
         ],
         "catalog": {
             "pmids_listed": sorted({p for r in cat_records for p in r.get("catalog_pmids", [])}, key=int),
-            "mp_terms": {str(r["mmrrc_id"]): len(r["bulk"].get("mp_terms", [])) for r in cat_records},
+            "mp_terms": {str(r["mmrrc_id"]): len(annotations.catalog_mp_terms(r)) for r in cat_records},
             "research_applications": sorted({a for r in cat_records for a in r.get("research_applications") or []}),
         },
     }
@@ -191,7 +204,7 @@ def overview(models: list[Model], catalog: dict[int, dict]) -> dict:
                     "stock_cited_papers": st["papers"],
                     "by_kind": st["by_kind"],
                     "catalog_pmids": len(rec.get("catalog_pmids", [])),
-                    "catalog_mp_terms": len(rec["bulk"].get("mp_terms", [])),
+                    "catalog_mp_terms": len(annotations.catalog_mp_terms(rec)),
                     "catalog_research_applications": rec.get("research_applications") or [],
                     "verification": s["stock_verification"][str(strain.mmrrc_id)],
                 }

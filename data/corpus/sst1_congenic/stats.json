@@ -323,14 +323,14 @@
       "share_earlier": 0.3333
     },
     {
-      "term": "Immunity, Innate",
+      "term": "Genetic Predisposition to Disease",
       "papers": 4,
       "share": 0.16,
       "share_recent": 0.0,
       "share_earlier": 0.3333
     },
     {
-      "term": "Genetic Predisposition to Disease",
+      "term": "Immunity, Innate",
       "papers": 4,
       "share": 0.16,
       "share_recent": 0.0,
@@ -358,13 +358,6 @@
       "share_earlier": 0.25
     },
     {
-      "term": "Trans-Activators",
-      "papers": 2,
-      "share": 0.08,
-      "share_recent": 0.0,
-      "share_earlier": 0.1667
-    },
-    {
       "term": "Interferon Type I",
       "papers": 2,
       "share": 0.08,
@@ -372,21 +365,14 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Lung Neoplasms",
-      "papers": 1,
-      "share": 0.04,
+      "term": "Trans-Activators",
+      "papers": 2,
+      "share": 0.08,
       "share_recent": 0.0,
-      "share_earlier": 0.0833
+      "share_earlier": 0.1667
     },
     {
-      "term": "Carcinoma, Squamous Cell",
-      "papers": 1,
-      "share": 0.04,
-      "share_recent": 0.0,
-      "share_earlier": 0.0833
-    },
-    {
-      "term": "T-Lymphocyte Subsets",
+      "term": "Animal Nutritional Physiological Phenomena",
       "papers": 1,
       "share": 0.04,
       "share_recent": 0.0,
@@ -400,14 +386,49 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Genome-Wide Association Study",
+      "term": "BCG Vaccine",
       "papers": 1,
       "share": 0.04,
       "share_recent": 0.0,
       "share_earlier": 0.0833
     },
     {
-      "term": "Gene Expression Regulation, Bacterial",
+      "term": "Bacterial Proteins",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Carcinoma, Squamous Cell",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Cell Movement",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
+    },
+    {
+      "term": "Cellular Microenvironment",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.1,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Cellular Senescence",
+      "papers": 1,
+      "share": 0.04,
+      "share_recent": 0.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Chlamydophila Infections",
       "papers": 1,
       "share": 0.04,
       "share_recent": 0.0,
@@ -421,14 +442,14 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Pneumonia, Bacterial",
+      "term": "Fluorescent Dyes",
       "papers": 1,
       "share": 0.04,
-      "share_recent": 0.0,
-      "share_earlier": 0.0833
+      "share_recent": 0.1,
+      "share_earlier": 0.0
     },
     {
-      "term": "Macrophages, Alveolar",
+      "term": "Gene Expression Regulation, Bacterial",
       "papers": 1,
       "share": 0.04,
       "share_recent": 0.0,
@@ -442,39 +463,18 @@
       "share_earlier": 0.0833
     },
     {
-      "term": "Chlamydophila Infections",
+      "term": "Genetic Variation",
       "papers": 1,
       "share": 0.04,
       "share_recent": 0.0,
       "share_earlier": 0.0833
     },
     {
-      "term": "Mycobacterium Infections, Nontuberculous",
+      "term": "Genome-Wide Association Study",
       "papers": 1,
       "share": 0.04,
-      "share_recent": 0.1,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Mycobacterium abscessus",
-      "papers": 1,
-      "share": 0.04,
-      "share_recent": 0.1,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Lipid Peroxidation",
-      "papers": 1,
-      "share": 0.04,
-      "share_recent": 0.1,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Macrophage Activation",
-      "papers": 1,
-      "share": 0.04,
-      "share_recent": 0.1,
-      "share_earlier": 0.0
+      "share_recent": 0.0,
+      "share_earlier": 0.0833
     }
   ],
   "mesh_rising": [],

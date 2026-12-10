@@ -517,7 +517,7 @@ def overview_block(models: list[Model], pctx: PhenoContext) -> str:
 
 def methods_block() -> str:
     return (
-        '<div class="block"><h2>Stage 3: the phenotype table</h2><ol class="steps">'
+        '<div class="block"><h2>Stage 4: the phenotype table</h2><ol class="steps">'
         "<li><div><h3>Gather what exists</h3><p>The catalog record's phenotype terms and its genotype-level table; MGI's phenotype annotations "
         "for the model's alleles, which add the genotype, background and paper behind each term; IMPC's calls for a knockout of the same gene "
         "(another allele, on C57BL/6N, one fixed pipeline); and the MMRRC Genetic Quality Control report of each stock, including the "

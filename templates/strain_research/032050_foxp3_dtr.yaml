@@ -1,0 +1,234 @@
+# MMRRC 032050-JAX: DEREG, the Foxp3-DTR BAC transgenic.
+#
+# The third shape, and the one the template was extended for. 5XFAD ages into its
+# phenotype and F2rl3 is injured into its phenotype; DEREG has almost no phenotype
+# at all until diphtheria toxin is given, and then it has a severe one. So the
+# protocol is not a method detail here, it is the independent variable, and
+# `intervention_required` is the field that carries the report.
+#
+# dismech issue #19899 triaged this strain as a tool line, which is right about
+# what it is and understates what it can support. The line was built to answer a
+# question about a human disease -- its primary paper is titled "Selective
+# depletion of Foxp3+ regulatory T cells induces a scurfy-like disease", and its
+# argument is that the absence of Tregs is *sufficient* for the scurfy phenotype,
+# the mouse counterpart of IPEX. IPEX_Syndrome.yaml carries three pathophysiology
+# nodes that are exactly that causal chain and no animal model of any kind, so
+# this strain has something to say there that no other strain in this tranche can.
+#
+# The thing to keep hold of while reading its literature: the stock's 24 citing
+# papers are overwhelmingly not about this mouse. They deplete Tregs in a tumour,
+# a stroke, a demyelination or a bone model and report what happened to that
+# disease. Those are phenotypes of Treg depletion in another model, not
+# phenotypes of this strain, and a report that lists them as the strain's own
+# would be worse than empty.
+model: foxp3_dtr
+stock: MMRRC:032050-JAX
+entry: IPEX_Syndrome
+
+common_name: DEREG (depletion of regulatory T cell) mice
+
+allele_notes: >-
+  A bacterial artificial chromosome transgene, Tg(Foxp3-HBEGF/EGFP)23.2Spar,
+  carrying a simian diphtheria toxin receptor (HBEGF) fused to eGFP targeted into
+  the first exon of the Foxp3 locus on the BAC, so that DTR-eGFP is expressed
+  under Foxp3's own promoter and enhancers. Establish from the originating
+  publication rather than from the catalogue: that the BAC's own Foxp3 is
+  disabled and the transgene therefore does not make the animal a Foxp3 mutant;
+  which other genes the BAC carries and whether any was reported to be affected;
+  the founder line (23.2) and why it was selected; copy number and integration
+  site if either is known; and whether the mouse DTR ortholog's insensitivity to
+  diphtheria toxin is what makes the system selective. Report the MGI allele
+  identifier. Say explicitly what the untreated carrier is: viable, fertile, and
+  distinguishable from a non-carrier only by eGFP, or something more than that.
+
+anchors_to_avoid: |-
+  This line's name is shared with a genetically different mouse, which is the
+  single most likely source of a wrong attribution here:
+
+  - **The Foxp3^DTR knock-in (Foxp3-DTR, Foxp3^DTR-GFP, allele tm3Ayr).** A
+    separate line, made by knocking the DTR into the endogenous Foxp3 locus
+    rather than onto a BAC, and routinely called "Foxp3-DTR" in print. It depletes
+    more completely and its consequences are more severe. Findings in it are not
+    findings in DEREG, and the difference between the two is itself a finding
+    worth reporting. Every paper you use must be placed on one line or the other,
+    by nomenclature, by citation of the originating paper, or by stock number; a
+    paper you cannot place must be reported as unplaced.
+  - **Scurfy (Foxp3^sf) and other Foxp3-mutant mice.** These are genetic loss of
+    Foxp3. DEREG is the depletion experiment that was run to ask whether losing
+    the cells is sufficient for that phenotype. Keep the two apart: a scurfy
+    phenotype is the comparator, not a DEREG result.
+  - **Foxp3-GFP and Foxp3-RFP reporter lines with no DTR.** They share the
+    labelling but cannot deplete, so they carry no depletion phenotype.
+  - **Anti-CD25 (PC61) and other antibody depletion of Tregs.** A large
+    literature, frequently in the same papers and often the method actually used
+    where an abstract says only "Treg depletion". It depletes a different cell
+    set with different completeness. Do not report it as this line.
+  - **DEREG crosses.** DEREG × Foxp3^GFP, DEREG on a NOD or other susceptible
+    background, DEREG crossed to a TCR-transgenic or tumour model. A cross is a
+    different model; report it separately and say what the cross was for, because
+    in at least one case the cross exists specifically to defeat the rebound
+    described below.
+
+  Do not land this strain on a node that merely shares a word with "regulatory T
+  cell" or "autoimmunity". The entry's nodes are listed below; nothing outside
+  that list is a target.
+
+intervention_required: |-
+  Diphtheria toxin, and nothing happens without it. This is the field to spend
+  the most care on, because essentially every phenotype attributed to this line
+  is a phenotype of a DT protocol applied to it, and the protocols differ in ways
+  that change the answer.
+
+  - **The protocol.** Report dose (per animal or per gram), route, number of
+    injections and interval, and the age at which the course began. Separate the
+    neonatal protocol from the adult one: the originating paper's scurfy-like
+    disease followed depletion in newborns, and adult depletion is reported to
+    give something different. Where papers disagree on dose, give the range and
+    say which findings came from which.
+  - **How complete the depletion was, measured.** Report the efficiency by
+    tissue — blood, spleen, lymph node, and any organ examined — and name the
+    tissues in which it was never measured. Report what was used to measure it,
+    since eGFP and Foxp3 staining do not count the same cells.
+  - **The rebound, which is the central limitation of this line.** The literature
+    reports that the Treg compartment refills, and that the cells that refill it
+    are Foxp3+ but DTR-negative and so cannot be depleted again. Report the time
+    course, where those cells are held to come from, whether further DT has any
+    effect, and — this is the part that decides how a reader should treat every
+    other result — which findings were made inside the depleted window and which
+    after it had closed. A finding made after rebound is a finding in a mouse
+    with Tregs.
+  - **What DT does on its own.** DT is reported to be toxic to mice irrespective
+    of genotype, with at least one report of high mortality in DT-treated
+    wild-type animals under infection. Report the DT-treated non-carrier control
+    for every finding, and say where a paper did not run one. Report also the
+    neutralising anti-DT antibody response described after repeated long-term
+    administration, and what it does to the depletion.
+  - **The practical ceiling.** Where a protocol is reported as lethal, as needing
+    a reduced dose, or as not achievable in a particular setting, say so plainly:
+    that is the limit on what can be asked of this line, and a curator choosing
+    it needs it.
+
+background_and_confounds: |-
+  Two confounds here are unusual and both bear on whether a claim transfers.
+
+  - **The transgene is a BAC, not a targeted allele.** Expression is positional
+    and copy-number dependent, so report any published evidence of variegated or
+    incomplete DTR expression across Foxp3+ cells, and across tissues, in this
+    founder line. The DTR-negative Foxp3+ population that drives the rebound is
+    the clearest consequence; say whether the literature treats it as pre-existing
+    or as induced.
+  - **The background is not fully fixed.** The MMRRC's own GQC report calls this
+    an incipient congenic: the C57BL/6NCrl donor background is still present on
+    other chromosomes and up to 2.3% of the genome is segregating, so the catalogue
+    states the genome is not fully replicable. The catalogue also records that the
+    allele is on a different background from the one it was first characterised on.
+    Report whether any published finding is attributed to background, and say
+    plainly that a 2.3% segregating fraction is a reason to expect colony-to-colony
+    variation in an autoimmunity readout. Where the host background is a
+    susceptibility background in its own right — NOD, for instance — that is a
+    cross, not this stock.
+
+  Then the usual axes, each with a citation or an explicit silence:
+
+  - **Zygosity.** The line is maintained hemizygous. The catalogue records that
+    homozygous females breed normally while homozygous males appear infertile;
+    report whether the literature addresses that at all, and whether any finding
+    is in homozygotes.
+  - **Sex.** Autoimmune readouts are frequently sex-dependent. Report the sexes
+    used and any difference in onset, severity or penetrance.
+  - **Age.** Keep neonatal, juvenile and adult depletion separate throughout.
+  - **Microbiome, housing and pathogen status.** For an autoimmunity and
+    intestinal-inflammation readout this is not a footnote. Report any published
+    effect of facility, diet, antibiotics or co-housing, and say where it is
+    unaddressed.
+  - **Penetrance and cohort size.** Give the cohort sizes behind the severe
+    phenotypes, and the fraction of animals affected where it is reported.
+
+dismech_target: |-
+  IPEX syndrome (MONDO:0010580), dismech kb/disorders/IPEX_Syndrome.yaml. Its
+  nodes are indexed in this repository at data/dismech_index/IPEX_Syndrome.json.
+
+  The entry is the human disease caused by germline FOXP3 loss of function:
+  regulatory T cell deficiency, failure of peripheral tolerance, and multi-organ
+  autoimmune attack presenting in infancy as enteropathy, early diabetes and
+  dermatitis. It carries no animal, experimental or computational model today, so
+  every link proposed here is a first link and will be read as the entry's account
+  of what a mouse can show about this disease.
+
+  The scope mismatch is the point and must be stated rather than smoothed over.
+  IPEX is a congenital, constitutive, cell-intrinsic defect in FOXP3 itself.
+  DEREG has an intact endogenous Foxp3 and normal Tregs until a toxin removes
+  them, acutely and reversibly, at an age the experimenter chooses. So this line
+  is evidence about the *consequence* of lacking the cells, not about the genetic
+  lesion that causes the human disease, and it is evidence about an acute absence
+  rather than a lifelong one. Say what that buys — the originating paper's claim
+  that losing the cells is sufficient for the phenotype, which no Foxp3-mutant
+  mouse can establish on its own, since in a mutant the cells and the factor are
+  lost together — and what it costs.
+
+  Expect PERTURBS for the upstream node and, at most, PARTIALLY_RECAPITULATES
+  downstream with limitations stated. Do not propose RECAPITULATES for a
+  depletion protocol. If a finding supports MEASURES or RESCUES instead — a
+  Treg transfer that corrects the phenotype would be a RESCUES claim — say which
+  finding supports it.
+
+candidate_nodes: |-
+  Pathophysiology nodes in the entry, in cascade order:
+
+  - FOXP3 Loss and Regulatory T Cell Deficiency
+  - Loss of Peripheral Immune Tolerance
+  - Multi-Organ Autoimmune Attack
+
+  Phenotype nodes in the entry that this line's reported readouts may bear on:
+
+  - Autoimmune Enteropathy with Secretory Diarrhea
+  - Type 1 Diabetes Mellitus
+  - Eczematous Dermatitis
+  - Lymphadenopathy
+  - Splenomegaly
+  - Autoimmune Thyroiditis
+  - Failure to Thrive
+  - Increased IgE
+  - Eosinophilia
+
+  The upstream node is where the care is needed. It names two things at once —
+  FOXP3 loss and Treg deficiency — and this line produces the second without the
+  first. Say so explicitly in the link's description and its divergences rather
+  than letting the node's name carry the claim.
+
+  For the phenotype nodes, the discipline is that a mouse readout and a human
+  clinical feature are not the same observation: insulitis is not type 1
+  diabetes, skin inflammation in a neonatal mouse is not eczematous dermatitis,
+  and splenomegaly in a lymphoproliferative mouse is not the splenomegaly of an
+  infant with IPEX. Propose a link only where the mouse readout is reported, name
+  the readout, and say in `limitations` what the gap to the human feature is.
+  Where a phenotype node has no mouse counterpart in this line, leave it out:
+  nine candidates do not mean nine links.
+
+does_not_model: |-
+  State the position on each explicitly, with a citation or with an explicit
+  statement that the literature does not address it:
+
+  - The human genetics. There is no FOXP3 variant here, and no variant of any
+    kind in the animal's own genome that causes the phenotype. Name what a model
+    of the genetic lesion would have to carry.
+  - A constitutive, lifelong deficiency, against an acute depletion that the
+    rebound then partly reverses. Say what a transient absence cannot show about a
+    disease whose course runs from birth.
+  - Cell-intrinsic FOXP3 dysfunction, as distinct from the cells' absence. Where
+    the human disease is caused by a Treg that is present but defective, this line
+    is silent, and some human variants are of that kind.
+  - The clinical syndrome: the infant presentation, the course under
+    immunosuppression, and the outcome after haematopoietic transplant. Where the
+    literature reports Treg transfer or transplant in this line, report it, and
+    say what it does and does not license.
+  - Anything that requires the toxin to be harmless. Report what DT alone does,
+    and keep "this strain does not show it" apart from "the protocol prevented it
+    being seen".
+
+  Then name what the strain structurally cannot show: compartments the mouse
+  lacks, human-specific immune biology absent from it, quantities the readouts
+  stand in for rather than measure, and features the organism could express that
+  this line simply does not. Keep the last two apart — an organism that cannot
+  have the feature and a line that merely does not show it are different claims
+  and are recorded differently.

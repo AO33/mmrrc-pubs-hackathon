@@ -1,21 +1,21 @@
 {
   "model": "foxp3_dtr",
   "label": "Foxp3-DTR (DEREG)",
-  "harvested": "2026-12-08",
-  "papers_total": 597,
+  "harvested": "2026-12-09",
+  "papers_total": 598,
   "tier_counts": {
     "catalog": 1,
     "stock_cited": 24,
     "mgi_curated": 196,
     "name_title_abstract": 49,
-    "name_fulltext": 327
+    "name_fulltext": 328
   },
   "channel_counts": {
     "catalog": 1,
     "stock_cited": 24,
     "mgi_curated": 213,
     "name_title_abstract": 87,
-    "name_fulltext": 431
+    "name_fulltext": 432
   },
   "first_year": 2007,
   "last_year": 2026,
@@ -124,7 +124,7 @@
       "stock_cited": 2,
       "mgi_curated": 4,
       "name_title_abstract": 4,
-      "name_fulltext": 16
+      "name_fulltext": 17
     }
   },
   "channel_overlap": [
@@ -132,7 +132,7 @@
       "channels": [
         "name_fulltext"
       ],
-      "papers": 327
+      "papers": 328
     },
     {
       "channels": [
@@ -225,7 +225,7 @@
   },
   "papers_citing_more_than_one_stock": 0,
   "identifiability": {
-    "named_in_pmc_body": 486,
+    "named_in_pmc_body": 487,
     "citing_a_stock": 21,
     "by_year": {
       "2007": {
@@ -305,7 +305,7 @@
         "cited": 2
       },
       "2026": {
-        "named": 22,
+        "named": 23,
         "cited": 1
       }
     },
@@ -325,13 +325,13 @@
   "loose_alias_counts": [
     {
       "alias": "Foxp3-DTR",
-      "pmc_body_hits": 535,
-      "pubmed_title_abstract_hits": 80
+      "pmc_body_hits": 536,
+      "pubmed_title_abstract_hits": 81
     },
     {
       "alias": "Foxp3DTR",
       "pmc_body_hits": 569,
-      "pubmed_title_abstract_hits": 69
+      "pubmed_title_abstract_hits": 70
     }
   ],
   "names_searched": [
@@ -348,7 +348,7 @@
   "central_papers": 254,
   "reviews": 1,
   "preprints": 3,
-  "in_pmc": 503,
+  "in_pmc": 504,
   "mesh_top": [
     {
       "term": "T-Lymphocytes, Regulatory",
@@ -414,17 +414,17 @@
       "share_earlier": 0.0374
     },
     {
-      "term": "Th2 Cells",
-      "papers": 8,
-      "share": 0.0315,
-      "share_recent": 0.0,
-      "share_earlier": 0.0374
-    },
-    {
       "term": "Interleukin-10",
       "papers": 8,
       "share": 0.0315,
       "share_recent": 0.0169,
+      "share_earlier": 0.0374
+    },
+    {
+      "term": "Th2 Cells",
+      "papers": 8,
+      "share": 0.0315,
+      "share_recent": 0.0,
       "share_earlier": 0.0374
     },
     {
@@ -435,6 +435,13 @@
       "share_earlier": 0.0321
     },
     {
+      "term": "Macrophages",
+      "papers": 7,
+      "share": 0.0276,
+      "share_recent": 0.0,
+      "share_earlier": 0.0374
+    },
+    {
       "term": "Melanoma, Experimental",
       "papers": 7,
       "share": 0.0276,
@@ -442,11 +449,11 @@
       "share_earlier": 0.0267
     },
     {
-      "term": "Macrophages",
-      "papers": 7,
-      "share": 0.0276,
-      "share_recent": 0.0,
-      "share_earlier": 0.0374
+      "term": "Autoimmune Diseases",
+      "papers": 6,
+      "share": 0.0236,
+      "share_recent": 0.0169,
+      "share_earlier": 0.0267
     },
     {
       "term": "Encephalomyelitis, Autoimmune, Experimental",
@@ -461,13 +468,6 @@
       "share": 0.0236,
       "share_recent": 0.0,
       "share_earlier": 0.0321
-    },
-    {
-      "term": "Autoimmune Diseases",
-      "papers": 6,
-      "share": 0.0236,
-      "share_recent": 0.0169,
-      "share_earlier": 0.0267
     },
     {
       "term": "Neoplasms",
@@ -491,6 +491,13 @@
       "share_earlier": 0.0321
     },
     {
+      "term": "Autoantigens",
+      "papers": 5,
+      "share": 0.0197,
+      "share_recent": 0.0,
+      "share_earlier": 0.0267
+    },
+    {
       "term": "B-Lymphocytes",
       "papers": 5,
       "share": 0.0197,
@@ -498,28 +505,21 @@
       "share_earlier": 0.0107
     },
     {
-      "term": "T-Lymphocytes, Cytotoxic",
+      "term": "Cell Differentiation",
       "papers": 5,
       "share": 0.0197,
-      "share_recent": 0.0339,
-      "share_earlier": 0.016
+      "share_recent": 0.0169,
+      "share_earlier": 0.0214
     },
     {
-      "term": "Neoplasms, Experimental",
+      "term": "Colitis",
       "papers": 5,
       "share": 0.0197,
       "share_recent": 0.0,
       "share_earlier": 0.0267
     },
     {
-      "term": "Lung",
-      "papers": 5,
-      "share": 0.0197,
-      "share_recent": 0.0,
-      "share_earlier": 0.0214
-    },
-    {
-      "term": "Autoantigens",
+      "term": "Graft Rejection",
       "papers": 5,
       "share": 0.0197,
       "share_recent": 0.0,

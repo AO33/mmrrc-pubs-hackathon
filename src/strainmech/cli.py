@@ -6,9 +6,11 @@ Stages run in order; each reads what the previous one wrote under ``data/``.
     harvest    build the literature corpus per model
     stats      corpus statistics
     pack       evidence pack for curation (ranked abstracts)
+    prompt     deep-research prompt for one strain (templates/strain_research/)
     validate   check curated mechanism cards
     render     HTML reports
     export     cards as dismech `animal_models` blocks
+    annotations  MMRRC and MGI phenotype annotations, as parquet
 
 Phenotype tables (see `.claude/skills/phenotype-table/SKILL.md`):
 
@@ -95,6 +97,19 @@ def cmd_pack(args) -> None:
     for model in _select(args.models):
         path = evidence_pack.build(model, catalog, size=args.size)
         print(f"[{model.id}] evidence pack -> {path}")
+
+
+def cmd_prompt(args) -> None:
+    from . import research
+
+    if not args.slug:
+        print("\n".join(research.spec_slugs()) or "no strain specs in templates/strain_research/")
+        return
+    values = research.variables(research.load_spec(args.slug))
+    if args.vars:
+        print(json.dumps(values, indent=2, ensure_ascii=False))
+    else:
+        print(research.render(values))
 
 
 def cmd_validate(args) -> None:
@@ -218,6 +233,13 @@ def cmd_export(args) -> None:
             print(f"dismech animal_models block -> {written}")
 
 
+def cmd_annotations(args) -> None:
+    from . import annotations
+
+    summary = annotations.build(load_models())
+    print(f"annotation tables -> {annotations.OUT}: {summary['tables']}")
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="strainmech", description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="stage", required=True)
@@ -234,10 +256,16 @@ def main(argv: list[str] | None = None) -> None:
     stage("stats", cmd_stats, "corpus statistics")
     p = stage("pack", cmd_pack, "evidence pack for curation")
     p.add_argument("--size", type=int, default=120, help="number of abstracts in the pack")
+    p = sub.add_parser("prompt", help="deep-research prompt for one strain")
+    p.add_argument("slug", nargs="?", help="strain spec in templates/strain_research/ (default: list them)")
+    p.add_argument("--vars", action="store_true", help="print the variables as JSON instead of the prompt")
+    p.set_defaults(func=cmd_prompt)
     p = stage("validate", cmd_validate, "validate curated mechanism cards")
     p.add_argument("--offline", action="store_true", help="use cached references and terms only")
     stage("render", cmd_render, "render HTML reports")
     stage("export", cmd_export, "export cards as dismech animal_models blocks")
+    p = sub.add_parser("annotations", help="MMRRC and MGI phenotype annotations, as parquet (all models)")
+    p.set_defaults(func=cmd_annotations)
 
     stage("gqc", cmd_gqc, "read the MMRRC Genetic Quality Control reports")
     p = stage("phenopack", cmd_phenopack, "phenotype pack for curation")

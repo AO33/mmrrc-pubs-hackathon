@@ -159,6 +159,13 @@
       "share_earlier": 0.6667
     },
     {
+      "term": "Axons",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 0.0,
+      "share_earlier": 0.3333
+    },
+    {
       "term": "Brain",
       "papers": 1,
       "share": 0.25,
@@ -166,14 +173,21 @@
       "share_earlier": 0.3333
     },
     {
-      "term": "Recombination, Genetic",
+      "term": "Disease Progression",
       "papers": 1,
       "share": 0.25,
       "share_recent": 0.0,
       "share_earlier": 0.3333
     },
     {
-      "term": "Disease Progression",
+      "term": "Killer Cells, Natural",
+      "papers": 1,
+      "share": 0.25,
+      "share_recent": 1.0,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Myelin Sheath",
       "papers": 1,
       "share": 0.25,
       "share_recent": 0.0,
@@ -194,25 +208,11 @@
       "share_earlier": 0.3333
     },
     {
-      "term": "Axons",
+      "term": "Recombination, Genetic",
       "papers": 1,
       "share": 0.25,
       "share_recent": 0.0,
       "share_earlier": 0.3333
-    },
-    {
-      "term": "Myelin Sheath",
-      "papers": 1,
-      "share": 0.25,
-      "share_recent": 0.0,
-      "share_earlier": 0.3333
-    },
-    {
-      "term": "Killer Cells, Natural",
-      "papers": 1,
-      "share": 0.25,
-      "share_recent": 1.0,
-      "share_earlier": 0.0
     },
     {
       "term": "T-Lymphocytes, Cytotoxic",

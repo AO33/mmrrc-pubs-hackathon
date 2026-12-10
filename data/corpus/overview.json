@@ -452,37 +452,37 @@
         32050
       ],
       "orders_3y": 17,
-      "papers_total": 597,
+      "papers_total": 598,
       "tier_counts": {
         "catalog": 1,
         "stock_cited": 24,
         "mgi_curated": 196,
         "name_title_abstract": 49,
-        "name_fulltext": 327
+        "name_fulltext": 328
       },
       "channel_counts": {
         "catalog": 1,
         "stock_cited": 24,
         "mgi_curated": 213,
         "name_title_abstract": 87,
-        "name_fulltext": 431
+        "name_fulltext": 432
       },
       "catalog_pmids": 1,
       "mgi_references": 213,
-      "named_in_pmc_body": 486,
+      "named_in_pmc_body": 487,
       "citing_a_stock": 21,
       "first_year": 2007,
       "peak_year": 2014,
       "loose_alias_counts": [
         {
           "alias": "Foxp3-DTR",
-          "pmc_body_hits": 535,
-          "pubmed_title_abstract_hits": 80
+          "pmc_body_hits": 536,
+          "pubmed_title_abstract_hits": 81
         },
         {
           "alias": "Foxp3DTR",
           "pmc_body_hits": 569,
-          "pubmed_title_abstract_hits": 69
+          "pubmed_title_abstract_hits": 70
         }
       ]
     },

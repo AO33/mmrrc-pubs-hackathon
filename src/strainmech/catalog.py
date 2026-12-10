@@ -242,6 +242,7 @@ def load_bulk(mmrrc_ids: list[int]) -> dict[int, dict]:
             wanted[number],
             {
                 "stock_id": row["STRAIN/STOCK_ID"],
+                "designation": row["STRAIN/STOCK_DESIGNATION"],
                 "strain_type": row["STRAIN_TYPE"],
                 "state": row["STATE"],
                 "accepted_date": row["ACCEPTED_DATE"],
