@@ -75,6 +75,8 @@ HAND_WRITTEN = (
 )
 DERIVED = (
     "stock_id",
+    "rrid",
+    "equivalent_stocks",
     "strain_nomenclature",
     "holding_centre",
     "mmrrc_url",
@@ -172,6 +174,23 @@ def resolve_strain(spec: dict) -> tuple[Model, Strain]:
             return model, strain
     offered = ", ".join(s.curie for s in model.strains)
     raise SystemExit(f"stock number {wanted!r} is not a strain of model {model.id!r}. Has: {offered}")
+
+
+def equivalent_stocks(strain: Strain) -> str:
+    """The same strain's stock numbers at other repositories, as a paper would cite them.
+
+    Most papers that cite a JAX-held strain give the JAX number rather than the
+    MMRRC one, so a run that knows only the MMRRC identifier misses them. The
+    RRID is given for JAX, whose form the catalog itself uses; for any other
+    repository only the number is, rather than a guessed RRID.
+    """
+    out = []
+    for e in strain.equivalent_stocks:
+        text = f"{e['repository']}:{e['stock']}"
+        if e["repository"] == "JAX":
+            text += f" (RRID:IMSR_JAX:{e['stock']})"
+        out.append(text)
+    return ", ".join(out)
 
 
 def mmrrc_url(strain: Strain) -> str:
@@ -352,9 +371,10 @@ def distributed_strains(model: Model) -> str:
     lines = []
     for strain in model.strains:
         record = _catalog_record(strain)
-        equivalents = ", ".join(f"{e['repository']}:{e['stock']}" for e in strain.equivalent_stocks)
+        equivalents = equivalent_stocks(strain)
         lines.append(
             f"- **Stock number {strain.curie}** — `{record.get('strain_name') or strain.label}`\n"
+            f"  - RRID: {strain.rrid}\n"
             f"  - Background: {strain.background or 'unstated'}\n"
             f"  - Holding centre: {CENTRES.get(strain.center, strain.center)}\n"
             + (f"  - Equivalent stock number: {equivalents}\n" if equivalents else "")
@@ -489,6 +509,8 @@ def variables(spec: dict) -> dict[str, str]:
     record = _catalog_record(strain)
     values = {k: str(spec[k]).rstrip() for k in HAND_WRITTEN}
     values["stock_id"] = strain.curie
+    values["rrid"] = strain.rrid
+    values["equivalent_stocks"] = equivalent_stocks(strain) or "none listed in the catalog"
     values["strain_nomenclature"] = record.get("strain_name") or strain.label
     values["holding_centre"] = CENTRES.get(strain.center, strain.center)
     values["mmrrc_url"] = mmrrc_url(strain)

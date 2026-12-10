@@ -13,6 +13,8 @@ own pipeline rather than written by hand.
 
 
 - **MMRRC stock number:** {stock_id}
+- **RRID:** {rrid}
+- **Equivalent stock numbers at other repositories:** {equivalent_stocks}
 - **Common name:** {common_name}
 - **Full strain nomenclature:** `{strain_nomenclature}`
 - **Holding centre:** {holding_centre}
@@ -62,8 +64,8 @@ name is routinely applied to strains that differ in background, in transgene cop
 number, in which alleles are present, or in whether a floxed allele has been
 crossed to a driver.
 
-- Which publications name this strain's stock number, its MMRRC identifier, or its
-  exact nomenclature? Quote the sentence in which they do.
+- Which publications name this strain's stock number, its RRID, an equivalent
+  stock number listed above, or its exact nomenclature? Quote the sentence in which they do.
 - Which publications study the same allele(s) but **cannot** be shown to use this
   strain? List them separately, and say what distinguishes them — a different
   background, a different sub-line, a different donating investigator, a
