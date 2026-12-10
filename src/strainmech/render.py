@@ -976,7 +976,7 @@ def overview_view(ctx: Context) -> str:
     out = [
         '<section class="view" id="view-overview">',
         '<div class="block"><span class="eyebrow">MMRRC · 20 most-ordered strains with a released GQC report</span>'
-        "<h1>What the literature says about each strain, next to what the catalog says</h1>"
+        "<h1>Catalog vs Literature</h1>"
         f'<p class="lede">The catalog records for these {len(strains)} strains list {fmt(cat_refs)} references between them. '
         f"A programmatic search of PubMed, PubMed Central and MGI found {fmt(stock_cited)} papers that cite one of the "
         f"stocks by number, and {fmt(total_papers)} papers tied to the {len(models)} underlying models in some way. "
@@ -1008,7 +1008,7 @@ def overview_view(ctx: Context) -> str:
     if rows:
         blocks.append(
             figure(
-                "How often a paper that names the model also identifies the stock",
+                "Stock Identification Rate by Model",
                 "Share of full-text papers in PMC naming the model that give an MMRRC number, RRID or equivalent stock number. Models with at least 30 such papers.",
                 charts.hbars(rows, var="--c1", unit="%", max_value=100),
             )
@@ -1034,14 +1034,14 @@ def overview_view(ctx: Context) -> str:
         partial = f" {last} is incomplete." if last > ctx.last_full_year else ""
         blocks.append(
             figure(
-                "How stocks are cited, by year",
+                "Stock Citations Over Time",
                 f"Papers citing any of the 20 stocks, by the most specific identifier they give.{partial}",
                 charts.legend([(s[1], s[2]) for s in series]) + chart,
                 table,
             )
         )
     out.append(
-        '<div class="block"><h2>Can a paper be traced to a stock?</h2>'
+        '<div class="block"><h2>Stock Traceability</h2>'
         "<p>A strain is an allele on a background. Most papers name the allele and leave out the stock, so the "
         "background and the repository cannot be recovered from the text. Only a stock number or RRID ties a result to one catalog record.</p>"
         f'<div class="cols2">{"".join(blocks)}</div></div>'
@@ -1057,7 +1057,7 @@ def overview_view(ctx: Context) -> str:
             f'<td class="num">{fmt(ctx.stats[m.id]["papers_total"])}</td></tr>'
         )
     out.append(
-        '<div class="block"><h2>Where each model\'s papers come from</h2>'
+        '<div class="block"><h2>Sources of Evidence by Model</h2>'
         "<p>Each paper is placed in the most specific group it qualifies for. Bars show the mix; the number is the total.</p>"
         f'<div class="figure">{charts.legend([(label, var) for _, label, var, _ in TIER_GROUPS])}'
         '<div class="scroll"><table><thead><tr><th>Model</th><th>Mix of evidence</th><th class="num">Papers</th></tr></thead>'
@@ -1112,7 +1112,7 @@ def overview_view(ctx: Context) -> str:
         )
     if tabs:
         out.append(
-            '<div class="block"><h2>Models against the human disease</h2>'
+            '<div class="block"><h2>Disease Mechanism Coverage</h2>'
             "<p>For each human disease with a curated model, which of its mechanisms each model reproduces. Hover a mark for "
             "the caveat. This is the view a researcher choosing between strains needs.</p>"
             f'<div class="figure dz-tabs"><div class="chips" role="tablist" aria-label="Human disease">{"".join(tabs)}</div>'
