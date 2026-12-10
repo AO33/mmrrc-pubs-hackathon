@@ -100,9 +100,14 @@ def terms(groups: list[tuple[str, list[dict]]]) -> str:
 
 def node_card(kind: str, title: str, *, description: str = "", facts: list[str] | None = None,
               term_groups: list[tuple[str, list[dict]]] | None = None, items: list[dict] | None = None,
-              papers: dict[str, dict] | None = None, note: str = "") -> str:  # fmt: skip
-    """A hover card: kind, title, description, facts, terms, evidence."""
+              papers: dict[str, dict] | None = None, note: str = "", intervention: str = "") -> str:  # fmt: skip
+    """A hover card: kind, title, what the animal needs done to it, description, facts, terms, evidence."""
     parts = [f'<div class="kind">{h(kind)}</div><div class="title">{h(title)}</div>']
+    if intervention:
+        # Before the description, not among the facts: for a depletion or
+        # Cre-dependent line this is the difference between the phenotype and
+        # nothing at all, and a reader who skims the dim line misses it.
+        parts.append(f'<div class="requires"><span>Requires</span> {h(intervention)}</div>')
     if description:
         parts.append(f'<div class="desc">{h(description)}</div>')
     if facts:

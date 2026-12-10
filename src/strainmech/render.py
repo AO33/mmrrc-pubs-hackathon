@@ -442,6 +442,7 @@ def node_tip(model: Model, card: dict, ctx: Context, name: str) -> str:
                 tips.node_card(
                     "Phenotype", name, description=p.get("description", ""), facts=facts, term_groups=groups,
                     items=p.get("evidence"), papers=papers, note=("Varies with: " + "; ".join(varies)) if varies else "",
+                    intervention=p.get("intervention") or "",
                 )  # fmt: skip
             )
     return ""
@@ -580,7 +581,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
                 facts.insert(0, f'records the more specific {term.get("label", "")}')
             parts.append(
                 tips.node_card("Curated from the literature", p["name"], description=p.get("description", ""), facts=facts,
-                               items=p.get("evidence"), papers=papers)  # fmt: skip
+                               items=p.get("evidence"), papers=papers, intervention=p.get("intervention") or "")  # fmt: skip
             )
         return "<hr>".join(parts) + f'<div class="more">{h(tips.AI_NOTE)}</div>'
 
@@ -848,16 +849,32 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
         for entry, links in by_entry.items():
             idx = ctx.dismech.get(entry, {})
             order = {n["name"]: i for i, n in enumerate(idx.get("pathophysiology", []))}
-            links.sort(key=lambda link: order.get(link["target"], 999))
+            # Phenotype nodes of the entry are linkable too; they follow the
+            # cascade, in the entry's own order, rather than sorting as unknown.
+            pheno_order = {name: i for i, name in enumerate(idx.get("phenotypes") or [])}
+            links.sort(key=lambda link: (
+                (0, order[link["target"]]) if link["target"] in order
+                else (1, pheno_order.get(link["target"], 999))
+            ))  # fmt: skip
             rows = []
             for link in links:
                 label, glyph = REL_LABEL[link["relationship"]]
                 fid = f' <span class="dim small">fidelity {h(link["fidelity"].lower())}</span>' if link.get("fidelity") else ""
                 lim = f'<span class="sub"><b>Caveat.</b> {h(link["limitations"])}</span>' if link.get("limitations") else ""
+                req = (
+                    f'<div class="requires"><span>Requires</span> {h(link["intervention"])}</div>'
+                    if link.get("intervention")
+                    else ""
+                )
+                kind = (
+                    '<div class="dim small">phenotype node</div>'
+                    if link["target"] not in order
+                    else ""
+                )
                 rows.append(
-                    f'<tr><td><b>{h(link["target"])}</b></td>'
+                    f'<tr><td><b>{h(link["target"])}</b>{kind}</td>'
                     f'<td><span class="status"><span class="glyph {h(link["relationship"])}">{glyph}</span>{h(label)}</span>{fid}</td>'
-                    f'<td>{h(link["description"])}{lim}{evidence_block(link.get("evidence"), model, ctx)}</td></tr>'
+                    f'<td>{req}{h(link["description"])}{lim}{evidence_block(link.get("evidence"), model, ctx)}</td></tr>'
                 )
             assessed = {link["target"] for link in links}
             unassessed = [n["name"] for n in idx.get("pathophysiology", []) if n["name"] not in assessed]
@@ -1277,7 +1294,8 @@ def methods_view(ctx: Context) -> str:
         f"{n_specs} strain{'s have' if n_specs != 1 else ' has'} a prompt today, and "
         f"{n_reports} report{'s' if n_reports != 1 else ''} "
         f"{'sit' if n_reports != 1 else 'sits'} in <code>research/</code>. "
-        "No curation has yet been rewritten from one.</p></div>",
+        "Foxp3-DTR is the curation built from one, and it is the reason a phenotype on this site can now "
+        "carry what has to be done to the animal before it is seen.</p></div>",
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a curation is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "

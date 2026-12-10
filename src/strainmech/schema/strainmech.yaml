@@ -241,6 +241,15 @@ classes:
         description: Mammalian Phenotype (MP) term.
         range: TermDescriptor
       description: {}
+      intervention:
+        description: >-
+          What has to be done to the animal before this phenotype is seen, in
+          the protocol's own terms: the agent or challenge, the dose, the route,
+          the schedule and the age at which it starts. Required where the
+          phenotype does not occur in the untreated animal, which for a
+          depletion or Cre-dependent line is every phenotype it has. Omit it
+          only for a phenotype of the untreated animal, where its absence is
+          the claim that none is needed.
       onset:
         description: Age at first report, in the paper's units.
       genotype:
@@ -262,7 +271,9 @@ classes:
         description: dismech disorder file stem.
         required: true
       target:
-        description: Exact `name` of a pathophysiology node in that dismech entry.
+        description: >-
+          Exact `name` of a pathophysiology node or a phenotype node in that
+          dismech entry.
         required: true
       relationship:
         range: ModelMechanismRelationshipEnum
@@ -271,6 +282,12 @@ classes:
         range: ModelFidelityEnum
       description:
         required: true
+      intervention:
+        description: >-
+          What has to be done to the animal for this link to hold. A link whose
+          evidence comes only from a treated animal is a statement about the
+          protocol as much as about the allele, and a reader who takes the
+          relationship without it will overstate what the model shows.
       limitations:
         description: >-
           The specific translational caveat. Required for
