@@ -160,6 +160,36 @@ uv run strainmech prompt 034848_5xfad_b6        # print it; pipe it to a provide
 uv run strainmech prompt 034848_5xfad_b6 --vars # the variables, as JSON
 ```
 
+### Making a strain promptable
+
+A prompt exists for a strain only once someone has written it a spec, and a spec
+can only target a dismech entry this repository has indexed. Nothing about a
+strain makes it ineligible; the gate is the index, which holds nine of dismech's
+4,500-odd disorders and modules because it grows an entry at a time.
+
+1. **Choose the dismech entry the strain informs.** Depth is not the thing to
+   optimise: `IPEX_Syndrome` is the thinnest entry indexed, at three
+   pathophysiology nodes, and a run against it still produced seven links. What
+   decides a run's worth is whether the entry is the right biology — a tool line
+   aimed at a disease it merely reports on yields a report that obliges.
+2. **Register the entry in `config/strains.yaml`**, as `dismech_entries` on the
+   model, or in top-level `extra_dismech_entries` where only a research spec
+   targets it. Naming an entry on the indexer's command line writes it too, but
+   an unregistered entry is dropped from every later no-argument run and from
+   `--all`, so it silently falls out of maintenance.
+3. **Index it**, which pins it to one dismech commit:
+   `uv run python scripts/build_dismech_index.py ../dismech --rev origin/main`
+4. **Write the spec** in `templates/strain_research/<stock number>_<short name>.yaml`.
+   Three keys tie it to this repository (`model`, `stock`, `entry`) and eight are
+   judgement. Write the three, run `uv run strainmech prompt <slug>`, and the
+   refusal lists the eight still owed — the authoring checklist, free.
+   [docs/curation-guide.md](docs/curation-guide.md) describes each field.
+5. **Check it before paying for a run:** `uv run pytest tests/test_research_prompt.py`
+   verifies the stock belongs to the model, the catalog URL carries that stock's
+   own number, and every node in `candidate_nodes` exists in the indexed entry.
+   Cheaper than learning from a finished report that section 7 targeted nothing.
+6. **Render and read it**, then dry-run it, then spend the run.
+
 Print it before spending a run — the prompt is the whole experiment. To send it:
 
 ```bash
@@ -300,7 +330,7 @@ What is copied in from dismech is copied at one commit and committed here, so
 this repository needs no dismech clone to run:
 
 ```bash
-python scripts/build_dismech_index.py ../dismech --rev origin/main
+uv run python scripts/build_dismech_index.py ../dismech --rev origin/main
 ```
 
 That writes `data/dismech_index/<entry>.json` for each entry named in
