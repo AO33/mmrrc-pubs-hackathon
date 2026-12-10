@@ -1,18 +1,151 @@
 (function () {
   var views = Array.prototype.slice.call(document.querySelectorAll(".view"));
-  var links = Array.prototype.slice.call(document.querySelectorAll(".side nav a"));
-  function show() {
-    var name = (location.hash || "#overview").slice(1);
-    if (!document.getElementById("view-" + name)) name = "overview";
-    views.forEach(function (v) { v.classList.toggle("on", v.id === "view-" + name); });
-    links.forEach(function (a) {
-      if (a.getAttribute("href") === "#" + name) a.setAttribute("aria-current", "page");
-      else a.removeAttribute("aria-current");
-    });
-    window.scrollTo(0, 0);
+  var siteLinks = Array.prototype.slice.call(document.querySelectorAll("header.top nav a"));
+  var toc = document.querySelector(".side .toc");
+  var current = null, headings = [];
+
+  // Routes: #view, or #view:section for a heading inside it.
+  function route() {
+    var parts = (location.hash || "#overview").slice(1).split(":");
+    var name = document.getElementById("view-" + parts[0]) ? parts[0] : "overview";
+    return { view: name, section: parts[1] || "" };
   }
+  function slugify(text) {
+    return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 48) || "section";
+  }
+  // The sidebar lists the headings of the page on show: parts, sections and figures.
+  function buildToc(view, name) {
+    headings = [];
+    var used = {};
+    var html = "", underH2 = false;
+    Array.prototype.forEach.call(view.querySelectorAll("h1, h2, .figure > h3"), function (el) {
+      var text = el.textContent.trim();
+      if (!text) return;
+      if (!el.id) {
+        var key = slugify(text), id = key, i = 2;
+        while (used[id]) id = key + "-" + i++;
+        used[id] = true;
+        el.id = name + "--" + id;
+      }
+      // A figure heading is indented only under a section heading, not directly under the title or a part.
+      var level = el.tagName === "H1" ? "top" : el.classList.contains("part") ? "part" : el.tagName === "H2" ? "h2" : underH2 ? "h3" : "h2";
+      underH2 = level === "h2" && el.tagName === "H2" ? true : level === "top" || level === "part" ? false : underH2;
+      headings.push(el);
+      html += '<a class="' + level + '" href="#' + name + ":" + el.id.slice(name.length + 2) + '" data-target="' + el.id + '">' +
+        text.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</a>";
+    });
+    toc.innerHTML = (name !== "overview" && name !== "models" && name !== "methods"
+      ? '<a class="back" href="#models">‹ All models</a>' : "") + '<span class="group">On this page</span>' + html;
+    spy();
+  }
+  function show() {
+    var r = route();
+    if (r.view !== current) {
+      current = r.view;
+      views.forEach(function (v) { v.classList.toggle("on", v.id === "view-" + r.view); });
+      siteLinks.forEach(function (a) {
+        var on = a.getAttribute("href") === "#" + r.view || (a.getAttribute("href") === "#models" && !/^(overview|methods)$/.test(r.view));
+        if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      });
+      buildToc(document.getElementById("view-" + r.view), r.view);
+      if (!r.section) window.scrollTo(0, 0);
+    }
+    if (r.section) {
+      var target = document.getElementById(r.view + "--" + r.section);
+      if (target) target.scrollIntoView({ block: "start" });
+    }
+  }
+  // Scrollspy: the current section is the last heading above the top fifth of the window.
+  function spy() {
+    var line = window.innerHeight * 0.2, active = headings[0];
+    headings.forEach(function (el) { if (el.getBoundingClientRect().top <= line) active = el; });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = headings[headings.length - 1];
+    Array.prototype.forEach.call(toc.querySelectorAll("a[data-target]"), function (a) {
+      var on = active && a.getAttribute("data-target") === active.id;
+      if (on) {
+        a.setAttribute("aria-current", "location");
+        var box = toc.parentNode, top = a.offsetTop, bottom = top + a.offsetHeight;
+        if (top < box.scrollTop || bottom > box.scrollTop + box.clientHeight) box.scrollTop = top - box.clientHeight / 3;
+      } else a.removeAttribute("aria-current");
+    });
+  }
+  var spying = false;
+  window.addEventListener("scroll", function () {
+    if (spying) return;
+    spying = true;
+    requestAnimationFrame(function () { spying = false; spy(); });
+  }, { passive: true });
+  // Sidebar links scroll to their heading and record it in the address without a history entry each.
+  toc.addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-target]");
+    if (!a) return;
+    e.preventDefault();
+    history.replaceState(null, "", a.getAttribute("href"));
+    document.getElementById(a.getAttribute("data-target")).scrollIntoView({ block: "start" });
+  });
+  // The header is sticky: keep the sidebar and heading offsets below it.
+  var header = document.querySelector("header.top");
+  function measure() { document.documentElement.style.setProperty("--header-h", header.offsetHeight + "px"); }
+  window.addEventListener("resize", measure);
+  measure();
   window.addEventListener("hashchange", show);
   show();
+
+  // Models page: search, filters and sortable columns.
+  var browse = document.querySelector(".modelbrowse");
+  function filterModels() {
+    if (!browse) return;
+    var q = browse.querySelector(".model-search").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var want = {};
+    Array.prototype.forEach.call(browse.querySelectorAll('button.filter[aria-pressed="true"]'), function (b) {
+      want[b.getAttribute("data-group")] = b.getAttribute("data-value");
+    });
+    var rows = browse.querySelectorAll("tbody tr"), shown = 0;
+    Array.prototype.forEach.call(rows, function (row) {
+      var text = row.getAttribute("data-search");
+      var on = q.every(function (w) { return text.indexOf(w) !== -1; }) &&
+        (!want.curation || want.curation === "all" || row.getAttribute("data-curated") === want.curation) &&
+        (!want.type || want.type === "all" || row.getAttribute("data-type") === want.type);
+      row.hidden = !on;
+      if (on) shown++;
+    });
+    browse.querySelector(".count").textContent = shown === rows.length ? "Showing all " + rows.length + " models."
+      : shown === 0 ? "No models match." : "Showing " + shown + " of " + rows.length + " models.";
+  }
+  if (browse) {
+    var modelSearch = browse.querySelector(".model-search");
+    modelSearch.addEventListener("input", filterModels);
+    var sortBy = function (th) {
+      var ths = Array.prototype.slice.call(th.parentNode.children), col = ths.indexOf(th);
+      var dir = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+      ths.forEach(function (t) { t.setAttribute("aria-sort", "none"); });
+      th.setAttribute("aria-sort", dir);
+      var numeric = th.classList.contains("num"), body = browse.querySelector("tbody");
+      Array.prototype.slice.call(body.rows).sort(function (a, b) {
+        var x = a.cells[col].getAttribute("data-sort"), y = b.cells[col].getAttribute("data-sort");
+        var c = numeric ? (+x) - (+y) : x.localeCompare(y);
+        return dir === "ascending" ? c : -c;
+      }).forEach(function (r) { body.appendChild(r); });
+    };
+    Array.prototype.forEach.call(browse.querySelectorAll("th.sortable"), function (th) {
+      th.addEventListener("click", function () { sortBy(th); });
+      th.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sortBy(th); } });
+    });
+  }
+  // The search box in the top bar opens the Models page and searches there.
+  var topSearch = document.querySelector(".top-search");
+  if (topSearch && browse) {
+    topSearch.addEventListener("input", function () {
+      if (route().view !== "models") location.hash = "#models";
+      browse.querySelector(".model-search").value = topSearch.value;
+      filterModels();
+    });
+    topSearch.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      var first = browse.querySelector("tbody tr:not([hidden]) a");
+      if (first) { topSearch.value = ""; location.hash = first.getAttribute("href"); }
+    });
+  }
 
   // Plain tooltips (data-tip): short text that follows the pointer.
   var tip = document.getElementById("tip");
@@ -139,7 +272,7 @@
   document.addEventListener("click", function (e) {
     var button = e.target.closest ? e.target.closest("button.filter") : null;
     if (button) {
-      var box = button.closest(".phenotable");
+      var box = button.closest(".phenotable, .modelbrowse");
       var group = button.getAttribute("data-group");
       // Clicking the active filter again turns it off: the group goes back to "all".
       var off = button.getAttribute("aria-pressed") === "true" && button.getAttribute("data-value") !== "all";
@@ -147,7 +280,7 @@
         var on = off ? b.getAttribute("data-value") === "all" : b === button;
         b.setAttribute("aria-pressed", on ? "true" : "false");
       });
-      applyFilters(box);
+      if (box.classList.contains("modelbrowse")) filterModels(); else applyFilters(box);
       return;
     }
     var turn = e.target.closest ? e.target.closest(".page-prev, .page-next") : null;
