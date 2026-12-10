@@ -1,0 +1,290 @@
+{
+  "model": "chd8_v986x",
+  "label": "Chd8 haploinsufficiency (V986*, em1Mjz)",
+  "harvested": "2026-12-10",
+  "papers_total": 6,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 0,
+    "mgi_curated": 1,
+    "name_title_abstract": 1,
+    "name_fulltext": 2
+  },
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 0,
+    "mgi_curated": 3,
+    "name_title_abstract": 4,
+    "name_fulltext": 2
+  },
+  "first_year": 2020,
+  "last_year": 2026,
+  "peak_year": 2021,
+  "by_year": {
+    "2020": {
+      "catalog": 1
+    },
+    "2021": {
+      "catalog": 1,
+      "name_fulltext": 1
+    },
+    "2022": {
+      "mgi_curated": 1
+    },
+    "2023": {
+      "name_fulltext": 1
+    },
+    "2026": {
+      "name_title_abstract": 1
+    }
+  },
+  "channel_overlap": [
+    {
+      "channels": [
+        "catalog",
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "name_fulltext"
+      ],
+      "papers": 2
+    },
+    {
+      "channels": [
+        "mgi_curated",
+        "name_title_abstract"
+      ],
+      "papers": 1
+    },
+    {
+      "channels": [
+        "name_title_abstract"
+      ],
+      "papers": 1
+    }
+  ],
+  "stock": {
+    "69641": {
+      "label": "Chd8 V986*, C57BL/6J coisogenic",
+      "rrid": "RRID:MMRRC_069641-UNC",
+      "orders_3y": 0,
+      "papers": 0,
+      "by_kind": {},
+      "by_year": {}
+    }
+  },
+  "papers_citing_more_than_one_stock": 0,
+  "identifiability": {
+    "named_in_pmc_body": 6,
+    "citing_a_stock": 0,
+    "by_year": {
+      "2020": {
+        "named": 1,
+        "cited": 0
+      },
+      "2021": {
+        "named": 2,
+        "cited": 0
+      },
+      "2022": {
+        "named": 1,
+        "cited": 0
+      },
+      "2023": {
+        "named": 1,
+        "cited": 0
+      },
+      "2026": {
+        "named": 1,
+        "cited": 0
+      }
+    },
+    "recent_window": "2021-2025",
+    "recent_named": 4,
+    "recent_cited": 0
+  },
+  "stock_verification": {
+    "69641": {
+      "candidates": 0,
+      "verified": 0,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "loose_alias_counts": [
+    {
+      "alias": "Chd8+/-",
+      "pmc_body_hits": 2627,
+      "pubmed_title_abstract_hits": 363
+    },
+    {
+      "alias": "Chd8 heterozygous mice",
+      "pmc_body_hits": 22,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Chd8 haploinsufficient mice",
+      "pmc_body_hits": 32,
+      "pubmed_title_abstract_hits": 11
+    },
+    {
+      "alias": "Chd8 haploinsufficiency",
+      "pmc_body_hits": 105,
+      "pubmed_title_abstract_hits": 39
+    },
+    {
+      "alias": "Chd8L+/-",
+      "pmc_body_hits": 11,
+      "pubmed_title_abstract_hits": 2
+    }
+  ],
+  "names_searched": [
+    "Chd8 V986*",
+    "Chd8 V986X",
+    "Chd8 em1Mjz",
+    "Chd8V986*",
+    "Chd8em1Mjz"
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:7492290",
+      "references": 3
+    }
+  ],
+  "central_papers": 3,
+  "reviews": 1,
+  "preprints": 1,
+  "in_pmc": 6,
+  "mesh_top": [
+    {
+      "term": "Autism Spectrum Disorder",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.5,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Autistic Disorder",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.5,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Brain",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.0,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "DNA-Binding Proteins",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.0,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "Haploinsufficiency",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.0,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "Neurodevelopmental Disorders",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.5,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Proteostasis",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.0,
+      "share_earlier": 1.0
+    },
+    {
+      "term": "Pyrethrins",
+      "papers": 1,
+      "share": 0.3333,
+      "share_recent": 0.5,
+      "share_earlier": 0.0
+    }
+  ],
+  "mesh_rising": [],
+  "journals_top": [
+    {
+      "journal": "J Neurodev Disord",
+      "papers": 1
+    },
+    {
+      "journal": "Mol Autism",
+      "papers": 1
+    },
+    {
+      "journal": "Sci Rep",
+      "papers": 1
+    },
+    {
+      "journal": "bioRxiv",
+      "papers": 1
+    }
+  ],
+  "top_cited": [
+    {
+      "pmid": "33397279",
+      "title": "Controlling litter effects to enhance rigor and reproducibility with rodent models of neurodevelopmental disorders.",
+      "authors": "Jiménez JA et al.",
+      "journal": "J Neurodev Disord",
+      "year": "2021",
+      "cited_in_pmc": 61,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "33023670",
+      "title": "Chd8 haploinsufficiency impairs early brain development and protein homeostasis later in life.",
+      "authors": "Jiménez JA et al.",
+      "journal": "Mol Autism",
+      "year": "2020",
+      "cited_in_pmc": 32,
+      "tier": "catalog"
+    },
+    {
+      "pmid": "35365720",
+      "title": "Developmental pyrethroid exposure and age influence phenotypes in a Chd8 haploinsufficient autism mouse model.",
+      "authors": "Jiménez JA et al.",
+      "journal": "Sci Rep",
+      "year": "2022",
+      "cited_in_pmc": 16,
+      "tier": "mgi_curated"
+    },
+    {
+      "pmid": "41846948",
+      "title": "Chd8 haploinsufficiency leads to molecular layer heterotopias and age-dependent cortical expansion.",
+      "authors": "Kyere FA et al.",
+      "journal": "bioRxiv",
+      "year": "2026",
+      "cited_in_pmc": 1,
+      "tier": "name_title_abstract"
+    }
+  ],
+  "catalog": {
+    "pmids_listed": [
+      "33023670",
+      "33397279"
+    ],
+    "mp_terms": {
+      "69641": 0
+    },
+    "research_applications": [
+      "Neurobiology"
+    ]
+  }
+}

@@ -5,11 +5,12 @@ every paper tied to a strain, grade how specifically it is tied, and turn that
 body of work into a mechanism card that a catalog curator can check line by line.
 
 Built as a prototype for the 20 most-ordered MMRRC strains that have a released
-Genetic Quality Control (GQC) report. It borrows its data model and its
+Genetic Quality Control (GQC) report, plus any strain curated on request (one so
+far, `069641-UNC`). It borrows its data model and its
 evidence discipline from [dismech](https://github.com/monarch-initiative/dismech)
 but is a separate project about strains, not diseases.
 
-> **Status.** Hackathon prototype. The seven mechanism cards are AI-drafted and
+> **Status.** Hackathon prototype. The nine mechanism cards are AI-drafted and
 > machine-validated (every quote and ontology term is checked) but **not yet
 > reviewed by someone who works with the strains** (`status: AI_DRAFT`). This repo
 > is standalone and makes no changes to dismech.
@@ -64,9 +65,9 @@ See `reports/index.html` for the figures. The numbers below are filled in by
 the run; `data/corpus/overview.json` holds them in machine-readable form.
 
 <!-- findings:start -->
-- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,180** papers tied to the 18 models in some way (harvested 2026-12-08 to 2026-12-09).
-- Of 23,502 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
-- 10 of 20 strains have no Mammalian Phenotype terms in the catalog.
+- The catalog records of the 21 strains list **53** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,186** papers tied to the 19 models in some way (harvested 2026-12-08 to 2026-12-10).
+- Of 23,508 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
+- 11 of 21 strains have no Mammalian Phenotype terms in the catalog.
 - Stock-number verification read 2,364 full texts and rejected 206 (9%) where the number was not a stock number.
 
 | Strain | Orders, 3 y | Catalog refs | Catalog MP terms | Papers citing the stock | Papers, model |
@@ -91,6 +92,7 @@ the run; `data/corpus/overview.json` holds them in machine-readable form.
 | Sst1 congenic (`043908-UNC`) | 8 | 5 | 0 | 9 | 88 |
 | APOL1 G0 transgene (`069638-UCD`) | 8 | 1 | 0 | 0 | 29 |
 | Ugcg flox (`043532-UCD`) | 6 | 1 | 4 | 0 | 5 |
+| Chd8 V986*, C57BL/6J coisogenic (`069641-UNC`) | 0 | 2 | 0 | 0 | 6 |
 
 Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 
@@ -104,6 +106,7 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
 | [Foxp3-DTR (DEREG)](kb/models/foxp3_dtr.yaml) | 7 | 12 | 7 | 7 | 5 | 52 | passes |
+| [Chd8 haploinsufficiency (V986*, em1Mjz)](kb/models/chd8_v986x.yaml) | 7 | 6 | 6 | 4 | 8 | 53 | passes |
 <!-- findings:end -->
 
 ## Run it
@@ -117,7 +120,7 @@ This is a [uv](https://docs.astral.sh/uv/) project: `uv sync` creates `.venv` fr
 (`uv run strainmech catalog`, `uv run pytest`), or activate `.venv` first.
 
 ```bash
-strainmech catalog        # snapshot the 20 MMRRC records          -> data/catalog/
+strainmech catalog        # snapshot the 21 MMRRC records          -> data/catalog/
 strainmech harvest        # build the corpus for every model       -> data/corpus/<model>/
 strainmech stats          # per-model and overall statistics       -> stats.json, overview.json
 strainmech pack 5xfad     # evidence pack for one model            -> data/evidence_packs/
@@ -255,7 +258,7 @@ it lists exists in the indexed entry.
 
 | Path | Contents |
 |---|---|
-| `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
+| `config/strains.yaml` | The 21 strains grouped into 19 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
 | `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
 | `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |

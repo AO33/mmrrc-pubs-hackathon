@@ -1,0 +1,112 @@
+{
+  "model": "chd8_v986x",
+  "harvested": "2026-12-10",
+  "sources": {
+    "pubmed": "NCBI E-utilities, db=pubmed (title, abstract, MeSH)",
+    "pmc": "NCBI E-utilities, db=pmc (full text)",
+    "mgi": "https://www.informatics.jax.org/reference/allele/<MGI id>",
+    "mmrrc": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=<id>"
+  },
+  "queries": [
+    {
+      "channel": "name_title_abstract",
+      "database": "pubmed",
+      "query": "(\"chd8 v986\"[tiab:~0] OR \"chd8 v986x\"[tiab:~0] OR \"chd8 em1mjz\"[tiab:~0] OR chd8v986[tiab] OR chd8em1mjz[tiab])",
+      "hits": 4
+    },
+    {
+      "channel": "name_fulltext",
+      "database": "pmc",
+      "query": "(\"Chd8 V986*\"[body] OR \"Chd8 V986X\"[body] OR \"Chd8 em1Mjz\"[body] OR \"Chd8V986*\"[body] OR \"Chd8em1Mjz\"[body])",
+      "hits": 6
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69641,
+      "target": "MMRRC:069641-UNC",
+      "strictness": "strict",
+      "query": "(\"MMRRC_069641\" OR \"MMRRC_69641\" OR \"MMRRC 069641\" OR \"MMRRC 69641\" OR \"069641-UNC\" OR \"69641-UNC\" OR \"MMRRC stock 069641\" OR \"MMRRC stock 69641\" OR \"MMRRC strain 069641\" OR \"MMRRC strain 69641\")",
+      "hits": 0
+    },
+    {
+      "channel": "stock_cited",
+      "database": "pmc",
+      "strain": 69641,
+      "target": "MMRRC:069641-UNC",
+      "strictness": "loose",
+      "query": "(\"069641\" OR \"69641\") AND (MMRRC OR \"Mutant Mouse\") AND (\"Chd8\" OR \"Chd8 V986*\" OR \"Chd8 V986X\" OR \"Chd8 haploinsufficiency\" OR \"Chd8 haploinsufficient mice\" OR \"Chd8 heterozygous mice\" OR \"Chd8+/-\" OR \"Chd8L+/-\" OR \"Chd8V986*\")",
+      "hits": 0
+    }
+  ],
+  "channel_counts": {
+    "catalog": 2,
+    "stock_cited": 0,
+    "mgi_curated": 3,
+    "name_title_abstract": 4,
+    "name_fulltext": 2
+  },
+  "names_searched": [
+    "Chd8 V986*",
+    "Chd8 V986X",
+    "Chd8 em1Mjz",
+    "Chd8V986*",
+    "Chd8em1Mjz"
+  ],
+  "loose_alias_counts": [
+    {
+      "alias": "Chd8+/-",
+      "pmc_body_hits": 2627,
+      "pubmed_title_abstract_hits": 363
+    },
+    {
+      "alias": "Chd8 heterozygous mice",
+      "pmc_body_hits": 22,
+      "pubmed_title_abstract_hits": 3
+    },
+    {
+      "alias": "Chd8 haploinsufficient mice",
+      "pmc_body_hits": 32,
+      "pubmed_title_abstract_hits": 11
+    },
+    {
+      "alias": "Chd8 haploinsufficiency",
+      "pmc_body_hits": 105,
+      "pubmed_title_abstract_hits": 39
+    },
+    {
+      "alias": "Chd8L+/-",
+      "pmc_body_hits": 11,
+      "pubmed_title_abstract_hits": 2
+    }
+  ],
+  "mgi": [
+    {
+      "allele": "MGI:7492290",
+      "references": 3
+    }
+  ],
+  "catalog_pmids": [
+    "33023670",
+    "33397279"
+  ],
+  "stock_verification": {
+    "69641": {
+      "candidates": 0,
+      "verified": 0,
+      "rejected": 0,
+      "strict_unverifiable": 0,
+      "loose_unverifiable": 0
+    }
+  },
+  "dropped_before_first_report": 0,
+  "tier_counts": {
+    "catalog": 2,
+    "stock_cited": 0,
+    "mgi_curated": 1,
+    "name_title_abstract": 1,
+    "name_fulltext": 2
+  },
+  "papers_total": 6,
+  "name_in_pmc_body": 6
+}

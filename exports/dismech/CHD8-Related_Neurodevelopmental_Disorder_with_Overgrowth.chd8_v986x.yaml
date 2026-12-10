@@ -1,0 +1,182 @@
+# For dismech kb/disorders/CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth.yaml: an `animal_models` entry generated from
+# kb/models/chd8_v986x.yaml. Review before use; the source card is an AI draft.
+animal_models:
+- name: Chd8 haploinsufficiency (V986*, em1Mjz)
+  species: Mouse
+  genotype: Chd8<em1Mjz> (V986*) nonsense allele
+  background: C57BL/6J (coisogenic) (RRID:MMRRC_069641-UNC)
+  alleles:
+  - Chd8<em1Mjz> (MGI:7492290)
+  genes:
+  - preferred_term: mouse Chd8 (chromodomain helicase DNA binding protein 8)
+    term:
+      id: MGI:1915022
+      label: Chd8
+  description: 'MMRRC:069641-UNC (C57BL/6J-Chd8em1Mjz/Mmnc, "Chd8V986*/+") carries a CRISPR-introduced
+    nonsense mutation at valine 986 of the mouse Chd8 gene, giving haploinsufficiency for a high-confidence
+    autism risk gene on a coisogenic C57BL/6J background. Heterozygotes show macrocephaly and postnatal
+    brain overgrowth, embryonic molecular layer heterotopias in frontal cortex, reduced rearing and reduced
+    centre time in the open field, altered sociability, and age-dependent cortical transcriptional changes
+    that include reduced unfolded protein response and ER stress genes by 12 months. Two features govern
+    how it should be used: the behavioural phenotypes are mild and strongest at a year of age rather than
+    in young adults, and litter-to-litter variation accounts for 30-60% of variance in the phenotypes
+    most often measured and has been shown to mask a phenotype in this very line, so cohorts must be drawn
+    from several litters. Almost all of the primary phenotyping comes from the donating laboratory, and
+    the published literature on this stock is small: the name "Chd8+/-" in print usually means one of
+    the other Chd8 haploinsufficient lines, not this allele.'
+  associated_phenotypes:
+  - Macrocephaly and postnatal brain overgrowth
+  - Molecular layer heterotopias in frontal cortex
+  - Reduced rearing in the open field
+  - 'Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype'
+  - Altered sociability and enhanced social novelty preference
+  - Reduced pup survival when the mutant parent is the dam
+  modeled_mechanisms:
+  - target: CHD8 Haploinsufficiency
+    relationship: PERTURBS
+    fidelity: HIGH
+    description: The allele is the perturbation this node names. A heterozygous truncating mutation reduces
+      functional CHD8 dosage, which is the node's own definition of the principal mechanism, and the catalog
+      states the consequence as haploinsufficiency.
+    evidence:
+    - reference: MMRRC:069641-UNC
+      supports: SUPPORT
+      evidence_source: OTHER
+      snippet: predicting the change of valine 986 to a stop codon in the mouse Chd8 gene, resulting in
+        early termination of the sequence and Chd8 haploinsufficiency
+      explanation: The stock is a heterozygous truncating allele, the class of allele the node describes.
+    - reference: PMID:33023670
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We generated a mutant mouse line with an ASD-linked loss-of-function mutation in Chd8 (V986*;
+        stop codon mutation).
+      explanation: The originating report states the loss-of-function nature of the allele.
+  - target: Reduced Aged-Cortex Proteostasis Response Signature
+    relationship: MEASURES
+    fidelity: MODERATE
+    description: 'This node was curated in dismech from this allele''s own primary report, so the stock
+      is the instrument the node is measured with: unfolded protein response, ER stress and chaperone-mediated
+      folding genes are reduced in mutant cortex at 12 months. It is a transcriptional signature and not
+      a measurement of proteostasis itself, and the report says so.'
+    evidence:
+    - reference: PMID:33023670
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: At 12 months of age, expression of genes associated with endoplasmic reticulum (ER) stress,
+        chaperone-mediated protein folding, and the unfolded protein response (UPR) were reduced in Chd8V986*/+
+        mice, whereas genes associated with the c-MET signaling pathway were increased in expression.
+      explanation: The measurement the dismech node rests on, made in this allele.
+    - reference: PMID:33023670
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: It is unclear whether the transcriptional changes observed with age in Chd8V986*/+ mice
+        reflect a direct effect of CHD8-regulated gene expression, or if CHD8 indirectly affects the expression
+        of UPR/ER stress genes in adult mice as a consequence of neurodevelopmental abnormalities.
+      explanation: Why the relationship is MEASURES rather than RECAPITULATES - the cause is unresolved.
+  - target: Brain Overgrowth and Megalencephaly
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Heterozygotes are macrocephalic, and imaging across development places the overgrowth
+      after birth rather than before, driven by an expansion of oligodendrocytes and microglia.
+    limitations: The human node covers increased brain or head size without settling its cause; the mouse
+      gives the timing and the cell types but is a brain measurement, and brain enlargement in this line
+      is not shown to produce its behavioural phenotype. Head size itself is not reported in the abstracts,
+      only brain overgrowth and macrocephaly.
+    evidence:
+    - reference: PMID:33023670
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Chd8V986*/+ mutant mice displayed macrocephaly, reduced rearing responses and reduced center
+        time in the open field, and enhanced social novelty preference.
+      explanation: Macrocephaly is reported in this allele.
+    - reference: PMID:41846948
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: While mouse models of Chd8 haploinsufficiency recapitulate brain overgrowth, the specific
+        cellular mechanisms and developmental timing that lead to these anatomical abnormalities remain
+        poorly understood.
+      explanation: States that the overgrowth is the recapitulated feature and what was still unknown.
+    - reference: PMID:41846948
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We found that brain overgrowth occurs postnatally, driven by an expansion of oligodendrocytes
+        and microglia.
+      explanation: Resolves the timing and the cellular driver in this allele.
+  - target: Increased Gliogenesis
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: The cells that expand in the overgrown mutant brain are glial - oligodendrocytes and
+      microglia - which is the mouse counterpart of a node otherwise carried by primate and slice data.
+    limitations: The abstract reports an expansion of oligodendrocyte and microglial populations, not
+      gliogenesis measured directly; microglia are not progeny of the neural progenitors the node's primate
+      evidence concerns, and astrocytes, which that evidence names, are not mentioned for this line.
+    evidence:
+    - reference: PMID:41846948
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: We found that brain overgrowth occurs postnatally, driven by an expansion of oligodendrocytes
+        and microglia.
+      explanation: Glial expansion in this allele, the mouse evidence for the node.
+    - reference: PMID:35365720
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Moreover, oligodendrocyte and neurodegenerative transcriptional phenotypes were apparent
+        in 12 and 18 month old Chd8V986*/+ mice.
+      explanation: An independent, transcriptional line of evidence for oligodendrocyte involvement.
+  - target: Dysregulation of Neurodevelopmental Gene Networks
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    description: Mutant embryonic cortex has reduced expression of synaptic, neuronal projection and sodium
+      channel pathways, and a recurrently affected gene set carries CHD8 at its 5' regions, which is the
+      direct arm of the network dysregulation the node describes.
+    limitations: The node is curated from human neural progenitor knockdown; this is mouse cortex at four
+      ages, and the embryonic deficit does not persist - the pathways equalize with wild-type after birth,
+      so the dysregulation is developmental-stage specific rather than a standing feature.
+    evidence:
+    - reference: PMID:33023670
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Transcriptomic analyses indicated that pathways associated with synaptic and neuronal projections
+        and sodium channel activity were reduced in the cortex of embryonic Chd8V986*/+ mice and then
+        equalized relative to wild-type mice in the postnatal period.
+      explanation: The network dysregulation and its stage specificity in this allele.
+    - reference: PMID:35365720
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: A core set of genes was altered in Chd8V986*/+ mice at multiple ages, including Usp11,
+        Wars2, Crlf2, and Eglf6, and proximity ligation data indicated direct binding of CHD8 to the 5'
+        region of these genes.
+      explanation: Direct CHD8 binding at affected genes, the node's direct-effect arm.
+  - target: Abnormal Neural Development
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    description: 'The line carries both a structural and a behavioural counterpart of this node: molecular
+      layer heterotopias in frontal cortex from embryonic development, a lesion also found in post-mortem
+      brains of people with autism, together with reduced rearing, reduced centre time and altered sociability.'
+    limitations: The behavioural changes are mild, strongest at a year of age, and not in the expected
+      direction - social novelty preference is enhanced, not reduced - so they do not reproduce the human
+      developmental and cognitive dysfunction the node describes. Mouse behavioural tests do not establish
+      a human autism diagnosis, and the node itself states that no experiment identifies a unique pathway
+      to each clinical feature.
+    evidence:
+    - reference: PMID:41846948
+      supports: SUPPORT
+      evidence_source: HUMAN_CLINICAL
+      snippet: Molecular layer heterotopias were previously identified in post-mortem brains from individuals
+        with autism and other neurodevelopmental disorders, suggesting functional significance in human
+        patients.
+      explanation: The mouse lesion corresponds to one found in human brains with these disorders.
+    - reference: PMID:41846948
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Unexpectedly, we identified prevalent molecular layer heterotopias within the frontal cortex
+        of Chd8 V986*/+ mice appearing during embryonic development and persisting throughout life.
+      explanation: The structural abnormality in this allele.
+    - reference: PMID:35365720
+      supports: SUPPORT
+      evidence_source: MODEL_ORGANISM
+      snippet: Vehicle-exposed Chd8V986*/+ mice displayed ASD-associated phenotypes, including anxiety-like
+        behavior and altered sociability, replicating a previous study with this mouse line.
+      explanation: The behavioural counterpart, in a second cohort of this line.
+  notes: Exported from the strainmech card "chd8_v986x" (AI_DRAFT, 2026-12-10). Distributed by the MMRRC
+    as MMRRC:069641-UNC.

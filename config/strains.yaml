@@ -1,7 +1,8 @@
 # Strain registry for the MMRRC hackathon demo set.
 #
-# The 20 strains are the most-ordered MMRRC mutant strains (orders over the
-# last three years) that have a released Genetic Quality Control (GQC) report.
+# The first 20 strains are the most-ordered MMRRC mutant strains (orders over
+# the last three years) that have a released Genetic Quality Control (GQC)
+# report. Strains added after them were curated on request and say so.
 #
 # The unit of *literature harvesting and mechanism curation* is the MODEL: one
 # allele (or allele set) under one widely used name. The unit of the *catalog*
@@ -362,4 +363,46 @@ models:
         orders_3y: 6
         label: Ugcg flox
         background: C57BL/6 (incipient congenic; allele region 129S6)
+        equivalent_stocks: []
+
+  # Not one of the 20 most-ordered strains; curated on request. Order counts
+  # are not published for it, so orders_3y is 0 rather than guessed.
+  #
+  # The isoform question belongs here rather than in a card. This allele is a
+  # nonsense mutation at codon 986, in a region both CHD8 isoforms share, so it
+  # is a combined-isoform (whole-gene) haploinsufficiency line. The
+  # long-isoform-only line (`Chd8L+/-`, exons 11 to 13 deleted, short isoform
+  # intact) and the all-exon knockout from the same 2016 report are RIKEN BRC
+  # stocks RBRC09759 and RBRC09758, and are NOT held by the MMRRC. They share
+  # the name "Chd8+/-" in print, which is why it is a loose alias here.
+  - id: chd8_v986x
+    label: Chd8 haploinsufficiency (V986*, em1Mjz)
+    disease_area: autism spectrum disorder / neurodevelopment
+    model_type: DISEASE_MODEL
+    # dismech curates this gene's own disorder, with a 29-node pathophysiology, and
+    # already carries this allele as the animal model "Chd8 p.Val986* lifespan
+    # mouse" (PMID:33023670) and the RIKEN isoform pair as "Chd8 long-isoform and
+    # combined-isoform heterozygous mice" (PMID:27602517). Neither entry there
+    # carries a stock number, which is what this repository adds.
+    dismech_entries: [CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth]
+    mgi_alleles: ["MGI:7492290"]
+    # The asterisk is dropped by the tokenizer, so "Chd8V986*" is searched as
+    # the single term chd8v986 and "Chd8 V986*" as the two words side by side.
+    aliases: ["Chd8V986*", "Chd8 V986*", "Chd8 V986X"]
+    first_report_year: 2020
+    # Every one of these is shared with the other Chd8 haploinsufficient lines
+    # (em1(IMPC)Mbp, em3.1Lutzy, the RIKEN isoform pair, the Sanders/Talkowski
+    # alleles), so they are counted for context and never harvested.
+    loose_aliases:
+      - "Chd8+/-"
+      - "Chd8 heterozygous mice"
+      - "Chd8 haploinsufficient mice"
+      - "Chd8 haploinsufficiency"
+      - "Chd8L+/-"
+    strains:
+      - mmrrc_id: 69641
+        center: UNC
+        orders_3y: 0
+        label: Chd8 V986*, C57BL/6J coisogenic
+        background: C57BL/6J (coisogenic)
         equivalent_stocks: []
