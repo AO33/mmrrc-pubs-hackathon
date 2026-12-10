@@ -238,6 +238,68 @@ def test_harvest_findings_quote_the_harvest_and_not_the_spec(slug):
     assert stats["harvested"] in findings
 
 
+# ---------------------------------------------------------------- scopes
+#
+# A run's cost is in the number of literature questions it is asked, not in the
+# length of the text asking them, so a spec can drop blocks that send a provider
+# after a literature the report is not about. The machinery is two optional spec
+# keys and `<!-- scope:NAME -->` markers in the template. What these checks
+# guard is the failure that would be invisible: a marker left in the rendered
+# text goes to a provider as if it were part of the prompt, and a block dropped
+# with a cross-reference still pointing at it sends the run to a section that is
+# no longer there.
+
+
+@pytest.mark.parametrize("template", [research.TEMPLATE, research.GENOTYPE_TEMPLATE])
+def test_every_scope_marker_is_known_and_balanced(template):
+    text = template.read_text()
+    assert not set(research.SCOPE_BLOCK.findall(text)) - set(research.SCOPES)
+    assert len(research.SCOPE_BLOCK.findall(text)) == text.count("<!-- /scope -->")
+    assert len(research.SCOPE_SPAN.findall(text)) == text.count("<!-- /scope -->")
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_no_scope_marker_reaches_the_rendered_prompt(slug):
+    """A leaked marker is sent to the provider as part of the prompt."""
+    rendered = research.prompt(slug)
+    assert "<!-- scope:" not in rendered
+    assert "<!-- /scope -->" not in rendered
+
+
+@pytest.mark.parametrize("slug", SPECS)
+def test_every_numbered_section_survives_whatever_a_spec_drops(slug):
+    """Specs and template cross-refer to sections by number, so none may vanish."""
+    rendered = research.prompt(slug)
+    for n in range(1, 10):
+        assert re.search(rf"^#+ {n}\. ", rendered, re.M), f"section {n} is missing"
+
+
+def test_a_spec_that_sets_neither_key_keeps_every_block():
+    assert research.active_scopes({}) == set(research.SCOPES)
+
+
+def test_focus_drops_the_link_apparatus_and_intervention_drops_the_protocol():
+    full = research.drop_scopes(research.GENOTYPE_TEMPLATE.read_text(), set(research.SCOPES))
+    focused = research.drop_scopes(
+        research.GENOTYPE_TEMPLATE.read_text(),
+        research.active_scopes({"focus": "background_contrast", "intervention": "none"}),
+    )
+    assert "{link_slot_definitions}" in full and "{link_slot_definitions}" not in focused
+    assert "depletion efficiency" in full and "depletion efficiency" not in focused
+    # The spec's own statements are not in a dropped block.
+    for kept in ("{intervention_required}", "{does_not_model}", "{background_and_confounds}"):
+        assert kept in focused
+    assert len(focused.split()) < len(full.split())
+
+
+@pytest.mark.parametrize("key,value", [("focus", "background-contrast"), ("intervention", "None")])
+def test_a_scope_key_with_an_unknown_value_is_refused(key, value):
+    """Silently keeping the block would make the spec read as if it had dropped it."""
+    with pytest.raises(SystemExit) as excinfo:
+        research.active_scopes({key: value})
+    assert key in str(excinfo.value)
+
+
 def test_unknown_slug_is_refused_and_names_the_available_ones():
     with pytest.raises(SystemExit) as excinfo:
         research.load_spec("no_such_slug")

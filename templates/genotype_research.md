@@ -127,9 +127,11 @@ different genotype. Report them only in section 6, and say what the cross added.
 - For a transgene: insertion site if known, copy number, and the promoter driving
   it. For a conditional allele: which driver lines it has been used with, and the
   reported recombination efficiency and off-target recombination in each.
+<!-- scope:curation -->
 - For a driver or reporter line: what it is *for*. A Cre or DTR line is a tool,
   and the phenotypes reported in it are often driver artefacts rather than models
   of anything.
+<!-- /scope -->
 - Does the allele itself carry a phenotype in the absence of any cross — Cre
   toxicity, transgene insertional disruption, reporter overexpression?
 
@@ -139,6 +141,7 @@ different genotype. Report them only in section 6, and say what the cross added.
 
 {intervention_required}
 
+<!-- scope:intervention -->
 Where the genotype needs an intervention — a toxin, a tamoxifen course, a driver
 cross, an injury model, an infection, a diet — that intervention is part of
 every phenotype it has, and a phenotype reported without it is a different
@@ -162,6 +165,7 @@ claim. Report, with citations:
 Keep the genotype's own phenotype apart from the consequence of the intervention.
 An unmanipulated carrier may be entirely normal; that is a finding, and it is
 not the same finding as what happens after the intervention.
+<!-- /scope -->
 
 #### What each background brings
 
@@ -206,6 +210,7 @@ Cover each of the following too, and say where the literature is silent:
 - **Age.** Give an age or age range for every phenotype. Where a phenotype is
   progressive, give the earliest age at which it is detectable and the age at
   which it is reported as established.
+<!-- scope:curation -->
 - **Drift and copy-number loss.** Is there published or vendor-documented genetic
   drift, transgene silencing, or copy-number loss in carriers of this genotype over passages or
   between colonies? Does the literature report a change in phenotype severity
@@ -213,6 +218,7 @@ Cover each of the following too, and say where the literature is silent:
 - **Husbandry and environment.** Diet, housing, handling, pathogen status,
   microbiome, breeding scheme, or anaesthesia reported to change a readout in
   carriers of this genotype.
+<!-- /scope -->
 - **Penetrance and variability.** Where reported, give penetrance and
   between-animal variability, and the cohort sizes behind the main findings.
 
@@ -299,6 +305,14 @@ observation it is, and say whether any publication supports it.
 
 ### 6. Interventions and rescue
 
+A cross to another mutant allele, a drug, a diet, an immunisation or an injury
+model makes a different animal. Those findings do not belong in the phenotype
+catalogue, and the earlier sections send them here. List them, with references,
+and keep them out of the matrix.
+
+<!-- scope:curation -->
+Then, for each:
+
 - Treatments, genetic crosses, dietary or environmental manipulations tested in
   carriers of this genotype, and what each changed. Give the direction and the timing of
   initiation.
@@ -306,6 +320,7 @@ observation it is, and say whether any publication supports it.
   Where a treatment that worked here failed in humans, say that too.
 - A rescue is a mechanistic claim about which step is load-bearing; report what
   was rescued and what was not.
+<!-- /scope -->
 
 ### 7. Mechanism links
 
@@ -377,6 +392,7 @@ Then read the matrix as a cascade and say:
 - The nodes where the strains have never been compared. Say which comparison
   would be most informative and which readout it would need.
 
+<!-- scope:curation -->
 #### Proposing the links
 
 For each node, report what this genotype shows that bears on it, **and on which
@@ -389,17 +405,20 @@ on a mechanism the list does not contain, describe the mechanism in words — do
 not invent a node name.
 
 {link_slot_definitions}
+<!-- /scope -->
 
 ### 8. What this genotype does not model
 
 {does_not_model}
 
+<!-- scope:curation -->
 Beyond those, name what the genotype structurally cannot show: compartments the
 mouse lacks, human-specific biology absent from it, quantities the readouts
 stand in for rather than measure, and features the organism could express that
 this genotype simply does not. Keep those two apart — an organism that cannot have
 the feature and a genotype that merely does not show it are different claims and are
 recorded differently.
+<!-- /scope -->
 
 ### 9. Assessment
 

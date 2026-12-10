@@ -61,6 +61,21 @@ LINK_DEFINITIONS = DATA / "dismech_schema" / "link_slot_definitions.md"
 # The template is plain text with {name} placeholders, not a Jinja template.
 PLACEHOLDER = re.compile(r"\{([a-z_]+)\}")
 
+# Blocks a spec can drop, written in the template as
+# ``<!-- scope:curation -->`` ... ``<!-- /scope -->``. A comment, so the
+# template still reads as markdown with every block in place.
+SCOPES = ("curation", "intervention")
+SCOPE_SPAN = re.compile(
+    r"[ \t]*<!-- scope:(?P<name>[a-z_]+) -->\n(?P<body>.*?)[ \t]*<!-- /scope -->\n",
+    re.DOTALL,
+)
+SCOPE_BLOCK = re.compile(r"<!-- scope:([a-z_]+) -->")
+# The optional spec key that drops each scope, and the one value it takes.
+SCOPE_KEYS = {
+    "focus": ("background_contrast", "curation"),
+    "intervention": ("none", "intervention"),
+}
+
 HAND_WRITTEN = (
     "common_name",
     "allele_notes",
@@ -597,9 +612,48 @@ def link_slot_definitions() -> str:
     return LINK_DEFINITIONS.read_text(encoding="utf-8").rstrip()
 
 
-def render(values: dict[str, str], template: str | None = None) -> str:
+def active_scopes(spec: dict) -> set[str]:
+    """Which optional blocks of the template this spec keeps.
+
+    A run's cost is in the number of questions it is asked, not in the length
+    of the text asking them, so the blocks worth dropping are the ones that
+    send a provider after a literature that is not this report's subject. Two
+    optional spec keys drop one each; both default to keeping the block, so a
+    spec that sets neither renders the whole template as before.
+    """
+    scopes = set(SCOPES)
+    for key, (value, scope) in SCOPE_KEYS.items():
+        given = spec.get(key)
+        if given is None:
+            continue
+        if str(given) != value:
+            raise SystemExit(f"{key}: {given!r} is not a value this prompt knows. Use {value!r}, or leave the key out.")
+        scopes.discard(scope)
+    return scopes
+
+
+def drop_scopes(text: str, keep: set[str]) -> str:
+    """Remove the optional blocks not in ``keep``, and unwrap those that are.
+
+    Runs before substitution, so a placeholder inside a dropped block goes with
+    it rather than being reported as unsubstituted.
+    """
+    unknown = sorted(set(SCOPE_BLOCK.findall(text)) - set(SCOPES))
+    if unknown:
+        raise SystemExit(f"the template marks a block with an unknown scope: {', '.join(unknown)}")
+
+    def replace(match: re.Match) -> str:
+        return match.group("body") if match.group("name") in keep else ""
+
+    text = SCOPE_SPAN.sub(replace, text)
+    # Dropping a block leaves the blank line on each side of it, so collapse.
+    return re.sub(r"\n{3,}", "\n\n", text)
+
+
+def render(values: dict[str, str], template: str | None = None, keep: set[str] | None = None) -> str:
     """Substitute every placeholder, and refuse to leave one behind."""
     text = template if template is not None else TEMPLATE.read_text(encoding="utf-8")
+    text = drop_scopes(text, set(SCOPES) if keep is None else keep)
     for name, value in values.items():
         text = text.replace("{" + name + "}", value)
     leftover = sorted(set(PLACEHOLDER.findall(text)))
@@ -610,4 +664,8 @@ def render(values: dict[str, str], template: str | None = None) -> str:
 
 def prompt(slug: str) -> str:
     spec = load_spec(slug)
-    return render(variables(spec), template_for(spec).read_text(encoding="utf-8"))
+    return render(
+        variables(spec),
+        template_for(spec).read_text(encoding="utf-8"),
+        keep=active_scopes(spec),
+    )

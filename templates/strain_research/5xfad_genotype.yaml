@@ -25,6 +25,24 @@
 model: 5xfad
 entry: Early-Onset_Autosomal_Dominant_Alzheimer_Disease
 
+# Two optional keys that drop blocks of the template a run of this spec does not
+# need, because what a run costs is the number of literature questions it is
+# asked rather than the length of the text asking them.
+#
+#   focus: background_contrast  drops the dismech link-slot definitions and the
+#     link proposal, the rescue and treatment section, and the generic
+#     model-fidelity prose. The report then stops at the cascade matrix, which
+#     is what this spec exists to produce; a curator proposes the links from the
+#     finished matrix without a second provider call.
+#   intervention: none  drops the protocol questions — dose, route, schedule,
+#     depletion efficiency. This genotype's phenotype is constitutive and
+#     age-driven, so every one of them searches for something that is not there.
+#
+# Leave both out and the whole template renders, which is what the other specs
+# do.
+focus: background_contrast
+intervention: none
+
 common_name: 5XFAD (Tg6799), on any background
 
 allele_notes: >-
