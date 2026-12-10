@@ -180,6 +180,10 @@ mechanisms:
     downstream:
       - target: Intraneuronal Abeta42 accumulation
         description: Overproduced Abeta42 accumulates within neurons before plaques form.
+      - target: increased amyloid beta protein level
+        description: Nearly exclusive Abeta42 generation by the five FAD mutations raises cerebral amyloid beta peptide levels directly.
+      - target: cerebral amyloid angiopathy
+        description: Excess secreted Abeta42 also deposits in and around cerebral vessel walls, giving vascular amyloid on bridging veins and in plaque cores. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:17021169
         supports: SUPPORT
@@ -204,6 +208,14 @@ mechanisms:
         description: Intraneuronal Abeta precedes and may seed extracellular plaques.
       - target: Caspase-3 activation and neuron loss
         description: Intraneuronal Abeta42 is associated with caspase-3 activation and subsequent neuron loss.
+      - target: increased tau protein phosphorylation
+        description: Intraneuronal Abeta42 activates tau kinases, raising Ser396 and Thr181 phospho-tau in 5xFAD neurons. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: tau protein deposits
+        description: Sustained Abeta42-driven tau hyperphosphorylation allows thioflavin-S-positive phospho-tau aggregates to form. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal neuron physiology
+        description: Abeta42 accumulating inside neurons from 1.5 months perturbs membrane and receptor function, shifting intrinsic excitability and firing before plaques appear. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal neuron morphology
+        description: Neurons loaded with aggregated Abeta42 in soma and neurites become morphologically abnormal with age. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:17021169
         supports: SUPPORT
@@ -237,6 +249,8 @@ mechanisms:
       - target: Microglial activation and disease-associated microglia
       - target: Reactive astrogliosis
       - target: amyloid beta deposits
+      - target: increased brain zinc level
+        description: Amyloid plaques bind and sequester zinc, raising total brain zinc content. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:17021169
         supports: SUPPORT
@@ -258,6 +272,10 @@ mechanisms:
     downstream:
       - target: Additive Abeta42 overproduction
         description: Peri-plaque BACE1 elevation increases APP cleavage and Abeta generation.
+      - target: abnormal olfactory nerve morphology
+        description: The abnormal olfactory nerve terminals in 5xFAD glomeruli are BACE1/APP-immunoreactive dystrophic presynaptic profiles.
+      - target: abnormal olfactory bulb glomerular layer morphology
+        description: Accumulation of BACE1-positive dystrophic olfactory nerve terminals in the glomeruli shrinks glomerular area. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:26993139
         supports: SUPPORT
@@ -284,6 +302,14 @@ mechanisms:
     downstream:
       - target: Innate immune cGAS-STING neuroinflammation
       - target: microgliosis
+      - target: increased microglial cell activation
+        description: Plaque-driven microglial activation is directly observed as increased activated microglia in subiculum, hippocampus and cortex.
+      - target: abnormal microglial cell morphology
+        description: Activated and DAM-program microglia change shape, becoming hyper-ramified or denser and more reactive.
+      - target: abnormal microglial cell chemotaxis
+        description: Microglia committed to a plaque-associated activated state respond less well to a new chemotactic stimulus such as a laser lesion. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: increased brain glucose metabolism
+        description: Activated microglia are highly glycolytic, so their accumulation raises regional FDG uptake in older 5xFAD mice. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:25213090
         supports: SUPPORT
@@ -320,6 +346,8 @@ mechanisms:
           label: astrocyte activation
     downstream:
       - target: astrocytosis
+      - target: abnormal glial cell physiology
+        description: Reactive astrocytes show altered calcium signalling, with more frequent spontaneous transients and blunted AMPA-evoked responses. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:40494355
         supports: SUPPORT
@@ -358,6 +386,32 @@ mechanisms:
     downstream:
       - target: Hippocampal synaptic transmission and LTP deficits
       - target: impaired spatial working memory
+      - target: decreased dendritic spine density
+        description: This phenotype is the direct structural readout of the microglia-dependent spine loss described by the mechanism.
+      - target: abnormal dendritic spine density
+        description: Age-dependent alteration of CA1 and dentate spine density is the structural expression of 5xFAD spine loss.
+      - target: decreased synapse density
+        description: Progressive loss of excitatory synapses is the mechanism measured as reduced synapses per volume in cortex.
+      - target: abnormal synapse morphology
+        description: Decline of synaptic marker proteins such as spinophilin accompanies the loss of dendritic synapses in 5xFAD hippocampus.
+      - target: abnormal postsynaptic density morphology
+        description: Spines that are being lost or destabilised show altered postsynaptic density structure. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal dendrite morphology
+        description: Synapse and spine loss is accompanied by remodelling of the dendritic compartment that carries those spines. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal dendrite arborization pattern
+        description: Loss of spines and synaptic contacts destabilises dendritic branches, altering arborization in CA1, dentate gyrus and cortex. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal miniature excitatory postsynaptic currents
+        description: Fewer excitatory synapses onto a neuron reduce its spontaneous miniature excitatory input. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal miniature inhibitory postsynaptic currents
+        description: The general decline in synaptic markers includes inhibitory contacts, reducing spontaneous miniature inhibitory input. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: decreased miniature excitatory postsynaptic current frequency
+        description: mEPSC frequency scales with the number of excitatory synapses, and the same prefrontal L5 neurons show reduced spine density.
+      - target: decreased miniature excitatory postsynaptic current amplitude
+        description: Remaining synapses on spine-depleted neurons carry fewer receptors, lowering miniature event amplitude. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: impaired cued conditioning behavior
+        description: Cued and trace fear conditioning depend on amygdalar and cortical synapses that are lost along with hippocampal ones in 5xFAD mice. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal cognition
+        description: Widespread loss of synapses and spines in cortex and hippocampus degrades decision-making and behavioural flexibility as well as memory. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:17021169
         supports: SUPPORT
@@ -389,6 +443,34 @@ mechanisms:
     downstream:
       - target: reduced long-term potentiation
       - target: impaired contextual conditioning behavior
+      - target: abnormal learning/memory/conditioning
+        description: Reduced CA1 synaptic transmission and LTP degrade hippocampal encoding and consolidation, producing the broad learning, memory and conditioning deficits seen from about 3 months.
+      - target: impaired spatial learning
+        description: Loss of Schaffer collateral-CA1 potentiation removes the plasticity needed to learn a hidden platform location, so 5xFAD mice acquire the Morris water maze poorly.
+      - target: abnormal spatial learning
+        description: The same CA1 transmission and LTP failure underlies the abnormal spatial learning reported in water maze and path-integration assays.
+      - target: abnormal spatial reference memory
+        description: Without hippocampal LTP the spatial representation is not retained, so probe-trial reference memory is impaired.
+      - target: abnormal long-term spatial reference memory
+        description: Hippocampal LTP is the substrate of long-term spatial reference memory, and its loss leaves 5xFAD mice unable to retain the learned location.
+      - target: abnormal contextual conditioning behavior
+        description: Contextual fear memory depends on hippocampal potentiation, which is deficient in 5xFAD mice, so the contextual association decays abnormally fast.
+      - target: abnormal object recognition memory
+        description: Impaired hippocampal synaptic transmission and plasticity weaken the familiarity/recognition trace tested by novel object recognition. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal long-term object recognition memory
+        description: Long-delay object recognition requires hippocampal consolidation, which fails when CA1 transmission and LTP are deficient. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: impaired social recognition
+        description: Social recognition memory is hippocampus-dependent, so the 5xFAD hippocampal transmission and plasticity deficit leaves conspecifics treated as novel. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal CNS synaptic transmission
+        description: 'This phenotype is the direct electrophysiological readout of the mechanism: reduced basal fEPSPs and deficient inhibitory monosynaptic transmission in hippocampus, cortex and subiculum.'
+      - target: impaired synaptic plasticity
+        description: The mechanism is a plasticity failure at Schaffer collateral-CA1 synapses, which is what the impaired basal and activity-dependent plasticity measures.
+      - target: abnormal brain wave pattern
+        description: Hippocampal and cortical network oscillations depend on intact excitatory-inhibitory synaptic transmission, so the 5xFAD transmission deficit shifts spectral power and disrupts phase-amplitude coupling and sharp-wave ripples. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal brain theta wave pattern
+        description: Theta is generated by rhythmic CA1 synaptic drive, so degraded hippocampal synaptic transmission lowers theta power and peak frequency. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal habituation to a new environment
+        description: Habituation to a novel environment requires a hippocampal memory of prior exposure, which the transmission and LTP deficit prevents forming. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:19026746
         supports: SUPPORT
@@ -415,6 +497,18 @@ mechanisms:
           label: neuron apoptotic process
     downstream:
       - target: decreased cerebral cortex pyramidal cell number
+      - target: decreased neuron number
+        description: Caspase-3-dependent apoptosis of pyramidal neurons reduces neuron number and density in cortex and hippocampus by 6-12 months.
+      - target: increased neuron apoptosis
+        description: Elevated cleaved caspase-3 and apoptotic neurons are the direct readout of this apoptotic mechanism.
+      - target: loss of GABAergic neurons
+        description: The same amyloid-driven apoptotic neurodegeneration also removes parvalbumin-positive GABAergic interneurons from cortex and hippocampus. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: decreased dopaminergic neuron number
+        description: Amyloid-associated neurodegeneration extends beyond cortex to midbrain, reducing TH-positive neurons in VTA and substantia nigra. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: decreased thalamus cell number
+        description: Neuron loss in this model includes thalamic relay neurons, reducing thalamocortical cell bodies in the dLGN. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: small thalamus
+        description: Loss of thalamic neurons and their processes reduces thalamic grey matter volume on MRI in aged 5xFAD mice. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:23316765
         supports: SUPPORT
@@ -441,6 +535,26 @@ mechanisms:
           label: axonal transport
     downstream:
       - target: axon degeneration
+      - target: neurite dystrophy
+        description: Dystrophic, BACE1-positive bulb-like neurites and swollen boutons in brain and spinal cord are the defining lesion of this axonopathy.
+      - target: axonal spheroids
+        description: Proximal swellings of dopaminergic axons near plaques are the spheroid form of 5xFAD axonal dystrophy.
+      - target: abnormal motor capabilities/coordination/movement
+        description: The age-dependent axonopathy, including spinal cord pathology, degrades motor output in 5xFAD mice.
+      - target: impaired coordination
+        description: Axonal degeneration in motor pathways and spinal cord reduces rotarod performance in aged 5xFAD mice. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: impaired balance
+        description: Degenerating axons in spinal motor and sensory pathways cause slower, less sure beam crossing with more foot slips. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: impaired fine motor coordination
+        description: Axonopathy of corticospinal and spinal motor pathways degrades skilled single-pellet reaching. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal spinal cord ventral horn morphology
+        description: The spinal cord axonopathy that accompanies the motor phenotype is paralleled by reduced NeuN immunoreactivity in the ventral horn. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal synaptic dopamine release
+        description: Dystrophic swellings along mesolimbic dopaminergic axons impair transmitter delivery, lowering dopamine release in nucleus accumbens. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal nerve conduction
+        description: Axonal pathology extends to peripheral motor axons, reducing the sciatic compound nerve action potential. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: impaired skeletal muscle contractility
+        description: Torque was elicited by nerve stimulation, so failing motor axons reduce the muscle force that can be recruited. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:20619937
         supports: SUPPORT
@@ -471,6 +585,21 @@ mechanisms:
         snippet: >-
           We discovered progressive alterations in mitochondrial dynamics (biogenesis, fission, fusion, and mitophagy) and function (O2 consumption, ATP generation, and Ca2+ import) in the hippocampus of 5xFAD mice in both sexes as early as 2 months of age.
         explanation: Documents early hippocampal mitochondrial dynamics and function defects.
+    downstream:
+      - target: abnormal mitochondrial physiology
+        description: Impaired bioenergetics and reduced oxygen consumption in hippocampal and synaptic mitochondria are the direct readout of this mechanism.
+      - target: abnormal mitochondrial morphology
+        description: The altered mitochondrial dynamics and mitophagy of this mechanism leave disrupted mitochondrial ultrastructure, most marked in hippocampus.
+      - target: oxidative stress
+        description: Dysfunctional respiratory chains leak reactive oxygen species, raising 4-HNE and 3-nitrotyrosine and depleting SOD-2. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: decreased brain gluscose metabolism
+        description: Failing neuronal mitochondria reduce oxidative glucose utilisation, seen as lower 13C-glucose flux and reduced FDG uptake. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal brain glucose metabolism
+        description: Regionally altered FDG uptake follows the early mitochondrial and bioenergetic impairment of 5xFAD neurons. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: decreased brain N-acetyl-L-aspartic acid level
+        description: NAA is synthesised in neuronal mitochondria, so impaired mitochondrial function lowers the brain NAA signal on MRS. The link is the accepted biology of this model rather than a claim of the cited papers.
+      - target: abnormal brain N-acetyl-L-aspartic acid level
+        description: Altered regional NAA on HRMAS-MRS reflects the mitochondrial origin of NAA synthesis in compromised 5xFAD neurons. The link is the accepted biology of this model rather than a claim of the cited papers.
   - name: Early myelin deficits
     description: >-
       Myelin abnormalities (including increased g-ratio) appear in
@@ -488,6 +617,12 @@ mechanisms:
           label: myelination
     downstream:
       - target: demyelination
+      - target: abnormal myelin sheath morphology
+        description: Ultrastructural myelin disruption in the hippocampal alveus is the structural form of the early myelin abnormality.
+      - target: abnormal myelination
+        description: The myelin deficits that appear from 1 month in cognition-associated regions are reported as abnormal myelination.
+      - target: abnormal action potential
+        description: Disrupted myelin in hippocampal white matter raises the rate of action potential failure in those axons. The link is the accepted biology of this model rather than a claim of the cited papers.
     evidence:
       - reference: PMID:29288735
         supports: SUPPORT
@@ -1849,6 +1984,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: HFD caused profound changes in gut microbiome compositions, though no difference between genotype was detected.
         explanation: Gut microbiome composition did not differ between 5xFAD and WT mice (diet, not genotype, drove the changes).
+    intervention: Aged in a conventional (non-SOPF) animal facility. The genotype difference in faecal microbiota composition at 6 months appears only under conventional housing and is absent in a specific-opportunistic-pathogen-free facility; housing SOPF-born mice in a conventional facility for 18 weeks is enough to make it reappear.
   - name: abnormal CNS synaptic transmission
     phenotype_term:
       preferred_term: abnormal CNS synaptic transmission
@@ -2454,6 +2590,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: 5×FAD mice showed no differences in open-field locomotion at any age, but exhibited a significantly greater passive clinging duration at 12 months compared to wild-type controls (p < 0.001).
         explanation: Open-field locomotion of 5xFAD mice did not differ from wild-type at 3, 6 or 12 months.
+    intervention: Continuous home-cage activity recording (LABORAS) during the dark phase. The reduction in total distance is a dark-phase home-cage measure; open-field locomotion in the same model is reported as unchanged, so the recording condition is load-bearing.
   - name: abnormal brain vasculature morphology
     phenotype_term:
       preferred_term: abnormal brain vasculature morphology
@@ -2691,6 +2828,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: hypothalamic orexin A level and sleep architecture disturbance at 4.5 months
         explanation: Compared with WT, 5xFAD mice showed disturbed sleep architecture at 4.5 months. (4.5 months)
+    intervention: 'Housed and recorded on a standard light-dark cycle, with sleep-wake state scored by phase: the hyperarousal and impaired brain-state transitions at 2 months are specific to the dark (active) phase and are not a 24 h average.'
   - name: decreased locomotor activity
     phenotype_term:
       preferred_term: decreased locomotor activity
@@ -2811,6 +2949,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: As with 3xTg mice, 7-month-old female 5xFAD mice re-entrained more rapidly than controls, demonstrating that mutant tau is not necessary for the re-entrainment phenotype.
         explanation: Female 5xFAD mice re-entrained to a shifted light-dark cycle more rapidly than controls. (7 months; female)
+    intervention: 'A "jet lag" paradigm: a 6 h advance of the light:dark cycle, with wheel-running activity recorded before and after the shift. Without a phase shift there is no re-entrainment rate to measure.'
   - name: abnormal behavior
     phenotype_term:
       preferred_term: abnormal behavior
@@ -3090,6 +3229,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: In females, the 5XFAD mice also showed 12% less total sleep than WT (p<0.01).
         explanation: Female 5XFAD mice slept 12% less in total than WT littermates. (4-6.5 months; female)
+    intervention: Non-invasive home-cage sleep scoring restricted to the dark (active) phase of a standard light-dark cycle; the reduced sleep and increased wake time are reported for the dark cycle, not for the full day.
   - name: increased brain glucose metabolism
     phenotype_term:
       preferred_term: increased brain glucose metabolism
@@ -3412,6 +3552,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Two-photon vital microscopy demonstrated normal morphology and resting motility of microglia but strongly diminished number of microglial cells that migrated to the photolesion site in 5xFAD mice.
         explanation: Fewer microglia migrated toward a laser lesion in 3- to 4-month-old 5xFAD mice than in controls. (3-4 months)
+    intervention: A focal cortical photolesion made under two-photon vital microscopy, with microglial migration to the lesion site counted afterwards. Resting microglial morphology and motility were normal; the deficit exists only as a response to the induced lesion.
   - name: abnormal intestinal peristalsis
     phenotype_term:
       preferred_term: abnormal intestinal peristalsis
@@ -3527,6 +3668,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: 'Isoflurane + N₂O: WT mice showed a marked CBV increase (+10.8% from baseline; 17.25 ± 0.12), while 5XFAD mice demonstrated no significant changes.'
         explanation: 12-month-old 5XFAD mice did not show the N2O-induced CBV increase seen in WT mice. (12 months)
+    intervention: Anaesthesia with 2% isoflurane followed by an isoflurane + nitrous oxide vasodilatory challenge, with cerebral blood volume measured by functional ultrasound power Doppler; the absent dilatory response is defined relative to the N2O challenge phase.
   - name: abnormal excitatory postsynaptic currents
     phenotype_term:
       preferred_term: abnormal excitatory postsynaptic currents
@@ -4597,6 +4739,7 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: but both hypoxic and hypercapnic ventilatory responses were impaired in 5XFAD mice.
         explanation: 5XFAD mice of both sexes had impaired (blunted) hypoxic and hypercapnic ventilatory responses vs WT; no MP term for hypercapnic ventilatory response was found. (both)
+    intervention: Acute hypoxic (and hypercapnic) gas challenge during whole-body plethysmography; the blunted ventilatory response is defined by the challenge and is not present as a resting measurement (basal ventilation and air convection requirement while awake were unchanged).
   - name: ocular hypertension
     phenotype_term:
       preferred_term: ocular hypertension
@@ -5935,6 +6078,365 @@ modifiers:
           phosphorylation of the translation initiation factor eIF2α, an important mediator of BACE1 elevation, was dramatically increased (∼9-fold) in 15-18-month-old 5XFAD mice and remained highly upregulated (∼6-fold) in age-matched BACE1(+/-)·5XFAD mice.
         explanation: Age-dependent eIF2alpha-driven BACE1 elevation in 5XFAD.
 
+  - name: Environment / high-fat Western diet
+    modifier_type: ENVIRONMENT
+    description: Ten weeks of a high-fat diet enhances cerebrovascular amyloid deposition, hippocampal oxidative stress and cognitive impairment in 5XFAD mice but not in wild-type littermates, and does so independently of the usual metabolic consequences of the diet. 5xFAD mice are also more susceptible than wild type to high-fat-diet-induced metabolic dysregulation, which raises apoptotic, microglial and amyloidogenic gene expression in hippocampus. Diet composition and fat content must therefore be reported and matched across cohorts.
+    affects:
+      - cerebral amyloid angiopathy
+      - oxidative stress
+      - abnormal learning/memory/conditioning
+      - Extracellular amyloid plaque deposition
+    evidence:
+      - reference: PMID:27412896
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: High-fat diet significantly enhanced cerebrovascular β-amyloid (Aβ) deposition (P<0.05) and impaired cognitive function (P<0.05) in 5XFAD mice, but not in wild-type mice. ... High-fat diet enhanced hippocampal oxidative stress (P<0.05) and NADPH oxidase subunits, gp91(phox) (P<0.01) and p22(phox) (P<0.01) in 5XFAD mice, but not in wild-type mice.
+        explanation: High-fat diet increases cerebrovascular amyloid, cognitive impairment and oxidative stress in 5XFAD but not WT.
+  - name: Environment / ketogenic diet and medium-chain triglycerides
+    modifier_type: ENVIRONMENT
+    description: Four months of a high-fat, low-carbohydrate ketogenic diet improves spatial and working memory, restores neuron and synapse number and reduces plaque load and microglial activation in 5XFAD mice; a two-month diet is weaker and a diet started at 9 months has no effect, so start age and duration are load-bearing. Ketogenic diet and medium-chain triglyceride supplementation both reshape the gut microbiome, and long-term ketogenic diet raises the Firmicutes/Bacteroidota ratio and body weight in 5xFAD but not wild-type mice.
+    affects:
+      - Extracellular amyloid plaque deposition
+      - Microglial activation and disease-associated microglia
+      - impaired spatial learning
+      - abnormal gut flora balance
+      - decreased dendritic spine density
+    evidence:
+      - reference: PMID:34889516
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Four months of a ketogenic diet improved spatial learning, spatial memory and working memory in 5XFAD mice. ... Ketogenic diet treatment also reduced amyloid plaque deposition and microglial activation, resulting in reduced neuroinflammation. ... Ketogenic diet initiated at late stage of AD (9 months of age) displayed no effect on cognitive improvement.
+        explanation: Ketogenic diet reduces plaques, microglial activation and cognitive deficits, and the effect depends on start age and duration.
+      - reference: PMID:41354833
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Administration of MCT or KD for 1-month increased microbiome diversity, restoring the levels of more than 50% of the bacteria altered in AD mice and inducing novel alterations. ... Interestingly, longer term administration of KD increased the obesity-associated Firmicutes/Bacteroidota ratio and bodyweight in AD but not WT mice, suggesting that AD-associated metabolic defects should be considered when designing such intervention.
+        explanation: Ketogenic diet and MCT change the 5xFAD gut microbiome, with a genotype-specific obesity-associated shift on long-term KD.
+  - name: Environment / dietary fibre and short-chain fatty acid supply
+    modifier_type: ENVIRONMENT
+    description: Fibre content of the chow changes 5xFAD pathology. A fibre-free diet accelerates memory deficits and impairs adult hippocampal neurogenesis, while high-acetate/high-butyrate (HAMSAB) or fibre-plus diets delay cognitive decline, reduce amyloid-beta deposition and microglial activation, and lower the Abeta42/Abeta40 ratio. The dam's fibre intake during pregnancy and lactation also changes offspring cognition and microglial transcriptome, so breeder diet matters as well as test-cohort diet.
+    affects:
+      - abnormal learning/memory/conditioning
+      - Extracellular amyloid plaque deposition
+      - Microglial activation and disease-associated microglia
+      - abnormal gut flora balance
+      - abnormal neuron differentiation
+    evidence:
+      - reference: PMID:37596052
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Lack of fiber/SCFAs accelerated a memory deficit, whereas diets supplemented with high acetate and butyrate (HAMSAB) delayed cognitive decline in 5xFAD mice. ... Finally, maternal dietary fiber intake significantly affects offspring's cognitive functions in 5xFAD mice and microglial transcriptome in both WT and 5xFAD mice, suggesting that SCFAs may exert their effect during pregnancy and lactation.
+        explanation: Lack of dietary fibre accelerates memory deficits; SCFA-rich diet delays decline; maternal fibre intake affects offspring.
+      - reference: PMID:41298902
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Male mice were fed either fiber-free (FF) or fiber-plus (FP; 1% cellulose, 2% pectin, 2% inulin) diets for five months, ... Functionally, FP-fed AD mice exhibited reduced amyloid-beta (Aβ) deposition, lower microglial activation, improved microglial morphology, and a decreased cortical and hippocampal Aβ42/Aβ40 ratio.
+        explanation: A defined fibre-plus diet for five months reduces amyloid deposition and microglial activation in 5xFAD mice.
+  - name: Environment / feeding schedule and time of food access
+    modifier_type: ENVIRONMENT
+    description: When the animals eat, not only what, changes the model. Intermittent fasting and time-restricted feeding improve cognition and reduce amyloid-beta burden and glial activation in 5xFAD mice, through remodelling of the gut microbiota and its metabolites. Restricting food access to the light rather than the dark phase alters vigilance-state amounts and rhythms and, in females, changes spatial memory, so ad libitum versus scheduled feeding and the phase of feeding should be stated for any sleep or cognition experiment.
+    affects:
+      - abnormal learning/memory/conditioning
+      - amyloid beta deposits
+      - abnormal gut flora balance
+      - abnormal non-rapid eye movement sleep pattern
+      - abnormal paradoxical sleep pattern
+      - abnormal spatial reference memory
+    evidence:
+      - reference: PMID:37118092
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Here, we show that intermittent fasting (IF) improves cognitive functions and AD-like pathology in a transgenic AD mouse model (5XFAD).
+        explanation: Intermittent fasting improves cognition and AD-like pathology in 5XFAD mice.
+      - reference: PMID:40236783
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Experiments in 5xFAD mice corroborated the gut microbiota-dependent effect of TRF on mitigating cognitive dysfunction, amyloid-beta deposition, and neuroinflammation.
+        explanation: Time-restricted feeding reduces cognitive dysfunction, amyloid deposition and neuroinflammation via the microbiota.
+      - reference: PMID:39144714
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Food access was restricted each day to either the 12-h light phase (light-fed groups) or the 12-h dark phase (dark-fed groups). ... 5xFAD mice display poorer spatial memory that, in female mice, is curtailed by dark phase feeding.
+        explanation: Phase of food access is an experimental variable that changes sleep state amounts and female spatial memory.
+  - name: Environment / germ-free housing and antibiotic microbiota depletion
+    modifier_type: ENVIRONMENT
+    description: Removing the microbiota attenuates the model. Germ-free and antibiotic-treated 5xFAD mice develop less hippocampal amyloid-beta pathology and neuronal loss and delayed memory deficits, with unchanged Abeta production but altered microglial phagocytic gene programmes; germ-free and antibiotic routes are not equivalent. Germ-free 5xFAD mice also show enhanced amyloid-beta uptake specifically by perivascular macrophages. Antibiotic treatment alone improves nest building and lowers hippocampal plaque load.
+    affects:
+      - Extracellular amyloid plaque deposition
+      - Microglial activation and disease-associated microglia
+      - decreased neuron number
+      - abnormal learning/memory/conditioning
+      - abnormal nest building behavior
+    evidence:
+      - reference: PMID:32727612
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In this study, we show that GF and ABX-treated 5x familial AD (5xFAD) mice developed attenuated hippocampal Aβ pathology and associated neuronal loss, and thereby delayed disease-related memory deficits. ... RNA-sequencing of hippocampal microglia from SPF, GF and ABX-treated 5xFAD mice revealed distinct microbiota-dependent gene expression profiles associated with phagocytosis and altered microglial activation states.
+        explanation: Germ-free or antibiotic-treated 5xFAD mice have attenuated amyloid pathology, neuronal loss and memory deficits.
+      - reference: PMID:34622466
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: We further assessed CAMs in a more chronic pathological state in 5xFAD mice, a model for Alzheimer's disease, and found enhanced amyloid beta uptake exclusively by perivascular macrophages in germ-free 5xFAD mice.
+        explanation: Germ-free status changes amyloid-beta uptake by perivascular macrophages in 5xFAD mice.
+      - reference: PMID:33924322
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Nesting score, however, was only improved in antibiotics-treated mice. These animals additionally displayed reduced plaque load in the hippocampus.
+        explanation: A 14-week antibiotic course improves nest building and reduces hippocampal plaque load.
+  - name: Environment / animal facility sanitary status (conventional vs SOPF)
+    modifier_type: ENVIRONMENT
+    description: The sanitary grade of the facility determines whether 5XFAD shows a microbiome phenotype at all. Mice aged in a conventional facility had a fecal microbiota that differed markedly from wild-type littermates and developed more amyloid pathology, while the same comparison in a specific-opportunistic-pathogen-free facility showed no microbiota difference; moving SOPF-born mice into a conventional facility for 18 weeks restored the genotype difference. Microbiota transferred from conventionally bred 5XFAD mice impaired recognition memory in recipients, whereas microbiota from SOPF-housed mice did not.
+    affects:
+      - abnormal gut flora balance
+      - Extracellular amyloid plaque deposition
+      - abnormal object recognition memory
+    evidence:
+      - reference: PMID:40243365
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: The composition of the microbiota of 5XFAD mice after aging in conventional facility showed marked differences compared to WT littermates that were not observed when the mice were bred in SOPF facility. ... The development of amyloid pathology was also enhanced by conventional housing.
+        explanation: The gut-microbiome phenotype and enhanced amyloid pathology appear only under conventional housing.
+      - reference: PMID:40243365
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Mice transplanted with microbiota from conventionally bred 5XFAD mice showed impaired memory performance, whereas FMT from mice housed in SOPF facility did not induce memory deficits in transplanted mice.
+        explanation: Only microbiota from conventionally housed 5XFAD mice is sufficient to transfer memory impairment.
+  - name: Environment / colonisation by specific gut microbes and donor age
+    modifier_type: ENVIRONMENT
+    description: Individual commensals, not just overall community structure, change the model. Intestinal Escherichia coli colonisation is sufficient to worsen cognitive decline and amyloid pathology in 5xFAD mice, acting through a distinct brain myeloid activation state. A single faecal transfer from middle-aged rather than age-matched wild-type donors raises plaque load in prefrontal cortex and dentate gyrus, so donor identity and donor age are variables in any microbiota transfer experiment.
+    affects:
+      - amyloid beta deposits
+      - abnormal learning/memory/conditioning
+      - Microglial activation and disease-associated microglia
+      - abnormal gut flora balance
+    evidence:
+      - reference: PMID:41638211
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Finally, E. coli-exposed 5xFAD mice displayed exacerbated cognitive decline and amyloid pathology, demonstrating the sufficiency of intestinal E. coli to worsen Alzheimer's disease-relevant outcomes.
+        explanation: Intestinal E. coli alone worsens cognition and amyloid pathology in 5xFAD mice.
+      - reference: PMID:34946148
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: While behavioral deficits were not accelerated, single brain regions (prefrontal cortex and dentate gyrus) showed higher plaque load after transfer of material from older animals.
+        explanation: Donor age in cecal material transfer changes regional plaque load.
+  - name: Environment / enriched housing and voluntary exercise
+    modifier_type: ENVIRONMENT
+    description: Results are genuinely split and depend on the readout, the sex and the duration. Enriched housing improved cognition to wild-type level with reduced beta-CTF and tau phosphorylation in one study, preserved retrosplenial parvalbumin interneurons and cognition in female 5xFAD mice in another, and prevented seeded amyloid-beta deposition via phagocytic microglia; long-term voluntary wheel running reversed cognitive impairment without changing plaque load. Against this, 11 months of enriched housing gave no benefit on memory, plaque load or inflammation, and 24 weeks of voluntary running in females produced earlier hindlimb clasping and more anxiety with no change in insoluble Abeta or microglia. Enrichment and running wheels are therefore not neutral husbandry and should be reported.
+    affects:
+      - abnormal learning/memory/conditioning
+      - Extracellular amyloid plaque deposition
+      - Microglial activation and disease-associated microglia
+      - loss of GABAergic neurons
+      - increased tau protein phosphorylation
+      - limb grasping
+      - increased anxiety-related response
+    evidence:
+      - reference: PMID:30158856
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: We found a better cognitive performance on EE vs. Control (Ct) 5xFAD mice, until being similar to Wild-Type (Wt) mice group.
+        explanation: Enriched housing restored 5xFAD cognitive performance to wild-type level.
+      - reference: PMID:41633836
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Enriched housing conditions improved cognitive performance in female 5xFAD mice. These changes in cognitive performance coincided with restored functional connectivity of the RSC and preserved PV-IN density within this region.
+        explanation: Enriched housing preserves retrosplenial parvalbumin interneurons and cognition in female 5xFAD mice.
+      - reference: PMID:29229786
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Notably, environmental enrichment and voluntary exercise not only revives adult neurogenesis and reverses memory deficits but, most importantly, prevents Aβ seeding by activated, phagocytic microglia cells.
+        explanation: Enrichment plus exercise restores neurogenesis and prevents seeded amyloid-beta deposition through microglia.
+      - reference: PMID:32933545
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Long-term voluntary physical exercise reversed cognitive impairment in 7-month-old 5xFAD mice without affecting neurogenesis, neuronal loss, Aβ plaque deposition, or microglia activation.
+        explanation: Free access to a running wheel from 1.5 to 7 months reverses cognitive impairment without altering plaque load.
+      - reference: PMID:27734334
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Although 11 months of enriched housing led to an improved survival rate and a partial rescue of motor performance, no beneficial effects in terms of anxiety phenotype, working memory performance, Aβ plaque load, Aβ1-42 levels, endogenous APP processing and inflammatory status were observed in 5XFAD mice.
+        explanation: 'Counter-evidence: lifelong enrichment gave no benefit on memory, plaque load or inflammation in 5XFAD.'
+      - reference: PMID:31992814
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Running mice developed hindlimb clasping earlier (p = 0.009) compared to sedentary controls. ... Taken together, our findings suggest that voluntary wheel running is not a beneficial intervention to halt disease progression in 5xFAD mice.
+        explanation: 'Counter-evidence: voluntary running worsened clasping and anxiety and did not change insoluble Abeta or microglia.'
+  - name: Environment / social isolation and chronic psychosocial stress
+    modifier_type: ENVIRONMENT
+    description: Single housing is an active exposure in this model. Two or three months of isolation from 2 months of age significantly increased hippocampal plaque number and, at three months, hippocampal BACE1 expression, and produced a contextual fear-conditioning deficit; neither a running wheel nor an enriched environment during isolation prevented these effects. Ten days of chronic social isolation-unpredictable stress was enough to bring on cognitive deficits and raise amyloid-beta in medial prefrontal cortex, hippocampus and entorhinal cortex at 4 months, an age at which unstressed 5xFAD mice were still cognitively intact, while identically stressed wild-type littermates were unaffected. Conversely, extra social interaction reduced synaptic loss and improved cognition without altering amyloid progression.
+    affects:
+      - Extracellular amyloid plaque deposition
+      - BACE1 accumulation in peri-plaque dystrophic neurites
+      - impaired contextual conditioning behavior
+      - abnormal learning/memory/conditioning
+      - Synaptic and dendritic spine loss
+    evidence:
+      - reference: PMID:31743728
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Both two and three months of isolation stress significantly increased the number of plaques in the hippocampus of 5xFAD + mice, and three months of isolation increased hippocampal BACE1 expression. ... Furthermore, neither exercise nor an enriched environment were able to prevent these isolation-induced effects.
+        explanation: Isolation housing increases plaque number and BACE1 and is not rescued by wheels or enrichment.
+      - reference: PMID:40467855
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Furthermore, after 10 days of chronic social isolation-unpredictable stress, 4-month-old 5xFAD mice exhibited cognitive deficits, accompanied by increased Aβ accumulation in the medial prefrontal cortex, hippocampus, and entorhinal cortex. ... In contrast, age- and sex-matched wild-type littermate controls subjected to the same stress paradigm showed no significant cognitive changes.
+        explanation: Ten days of isolation-unpredictable stress advances cognitive deficits and raises Abeta in 5xFAD but not wild-type mice.
+      - reference: PMID:40057101
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: increased social interaction did not significantly alter Aβ pathology progression but reduced synaptic loss, thereby improving cognitive function.
+        explanation: Extra social interaction protects synapses and cognition without changing amyloid pathology.
+  - name: Environment / sleep deprivation and sleep fragmentation
+    modifier_type: ENVIRONMENT
+    description: Chronic sleep deprivation increases TREM2-dependent amyloid-beta plaque deposition and induces microglial reactivity independently of parenchymal plaques, and it degrades spatial memory reconsolidation and produces cortical morphological change in 5xFAD mice. Experimental sleep fragmentation that mimics intermittent awakening generally accelerates disease progression and alters AQP4 and glymphatic function in an age-dependent way. Cage changes, handling schedules and any fragmentation protocol are therefore a source of amyloid-level variation.
+    affects:
+      - Extracellular amyloid plaque deposition
+      - Microglial activation and disease-associated microglia
+      - abnormal spatial reference memory
+      - abnormal cerebrospinal fluid flow
+    evidence:
+      - reference: PMID:37099634
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Sleep deprivation not only enhanced TREM2-dependent Aβ plaque deposition compared with 5xFAD mice with normal sleeping patterns but also induced microglial reactivity that was independent of the presence of parenchymal Aβ plaques.
+        explanation: Chronic sleep deprivation raises plaque deposition and induces microglial reactivity even without plaques.
+      - reference: PMID:36653878
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: We noticed that sleep fragmentation induces a general acceleration of AD progression in 5xFAD mice, while in wild type mice it affects cognitive behaviors in particular learning and memory.
+        explanation: Sleep fragmentation accelerates disease progression in 5xFAD mice.
+      - reference: PMID:37489355
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: The studies carried out revealed that chronic sleep deprivation negatively affects the processes of spatial memory reconsolidation in 5xFAD mice.
+        explanation: Chronic sleep deprivation impairs spatial memory reconsolidation in 5xFAD mice.
+  - name: Environment / light-dark cycle and circadian disruption
+    modifier_type: ENVIRONMENT
+    description: The lighting schedule of the room changes plaque load. 5xFAD mice aged in constant darkness accumulated less total plaque than those kept on a 12:12 light-dark cycle, and the effect of deleting the clock gene Bmal1 in SCN GABAergic neurons was gated by the presence of a light-dark cycle, being absent in constant darkness. The photoperiod the colony is kept on is therefore a variable in amyloid and peri-plaque tau phosphorylation measurements, not a background constant.
+    affects:
+      - Extracellular amyloid plaque deposition
+      - increased tau protein phosphorylation
+      - abnormal circardian behavior entrainment
+    evidence:
+      - reference: PMID:40236233
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: To examine the role of the light-dark cycle in this process, we aged these mice in either regular 12:12 light-dark (LD) or constant darkness (DD) conditions. ... Total plaque accumulation was also reduced in control 5xFAD mice kept in DD as compared to LD, suggesting a general effect of light-dark cycle on amyloid aggregation.
+        explanation: Light-dark versus constant-darkness housing changes total plaque accumulation in 5xFAD mice.
+  - name: Environment / chronic intermittent hypoxia (sleep-apnoea exposure)
+    modifier_type: ENVIRONMENT
+    description: Chronic intermittent hypoxia modelling obstructive sleep apnoea (20 hypoxic episodes per hour, 12 h/day, from 4 months of age for 4-6 months) did not change amyloid burden or astrocyte number but slightly reduced cortical microglia and produced a distinct, male-biased microglial transcriptome in 5XFAD mice, with enrichment of oxidative-phosphorylation and respiration pathways. Acute/chronic intermittent hypoxia and amyloid-beta additively impair aversive memory and hippocampal network activity and its cholinergic modulation.
+    affects:
+      - Microglial activation and disease-associated microglia
+      - abnormal learning/memory/conditioning
+      - abnormal neuron physiology
+      - Early mitochondrial dysfunction
+    evidence:
+      - reference: PMID:41254458
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: To investigate the potential interaction between amyloidosis and intermittent hypoxia (IH), a hallmark of OSA, starting at 4 months of age 5XFAD mice were exposed to chronic IH (CIH) consisting of 20 episodes per hour of hypoxia for 12 h/day, daily for 4 months (males) or 6 months (females). ... These changes indicate that CIH has a more robust effect on the microglial transcriptome in 5XFAD mice than in WT mice, suggesting that the synergy between AD and OSA pathologies may be driven by metabolic changes in the microglial transcriptome.
+        explanation: A defined chronic intermittent hypoxia protocol reshapes the 5XFAD microglial transcriptome more than the wild-type one.
+      - reference: PMID:40495777
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: We found that cIH and Aβ similarly affect spatial memory and additively impact aversive memory (sparing recognition memory). ... Although cIH and Aβ share some pathological effects on hippocampal activity and its modulation by cholinomimetics, when combined, they produce an additive inhibition at the population and single-cell levels more evident in the presence of nicotine.
+        explanation: Intermittent hypoxia and amyloid-beta additively impair aversive memory and hippocampal activity.
+  - name: Environment / antenatal hypoxia and fetal stress
+    modifier_type: ENVIRONMENT
+    description: Hypoxia experienced in utero accelerates onset in the offspring. Antenatal hypoxia exacerbated cognitive decline in 5xFAD offspring in Y-maze, novel object recognition and open field relative to normoxia controls, caused cortical synapse loss without neuronal death, and exacerbated microgliosis and astrogliosis at the early stage of disease, all without changing intraneuronal soluble Abeta oligomer levels. Breeding-room oxygenation and any gestational insult are therefore relevant metadata for onset-age comparisons.
+    affects:
+      - abnormal learning/memory/conditioning
+      - Synaptic and dendritic spine loss
+      - Reactive astrogliosis
+      - Microglial activation and disease-associated microglia
+    evidence:
+      - reference: PMID:32973487
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Using spontaneous Y-maze, novel object recognition (NOR), and open field (OF) tasks, we found that antenatal hypoxia exacerbated cognitive decline in offspring of 5xFAD compared with normoxia control. ... Moreover, antenatal hypoxia resulted in an exacerbated increase of microgliosis and astrogliosis in the early stage of AD in 5xFAD offspring.
+        explanation: Antenatal hypoxia accelerates cognitive decline and glial activation in 5xFAD offspring.
+  - name: Environment / early-life stress (maternal separation)
+    modifier_type: ENVIRONMENT
+    description: Separating pups from the dam for 3 h/day on postnatal days 2-14 raises amyloid-beta immunoreactivity in anterior cingulate cortex and basolateral amygdala by 6 weeks of age, with increased intraneuronal amyloid-beta and altered microglial density and morphology, and the effect is sex-specific (strongest in females for amyloid, in males for hippocampal cytokines). A second study using the same protocol found exacerbated amyloid-beta deposition in 5xFAD mice, again particularly in females. Weaning and handling protocols should be recorded.
+    affects:
+      - Intraneuronal Abeta42 accumulation
+      - amyloid beta deposits
+      - Microglial activation and disease-associated microglia
+      - abnormal microglial cell morphology
+    evidence:
+      - reference: PMID:37503358
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: To model ELS, we separated pups from their dams for 3 h per day from postnatal day 2-14. ... Around 6 weeks of age, we found that maternally separated (MS) 5xFAD mice, particularly female mice, displayed increased amyloid-β-immunoreactivity in the anterior cingulate cortex (ACC) and basolateral amygdala (BLA).
+        explanation: A defined maternal-separation protocol raises amyloid-beta immunoreactivity in 6-week-old 5xFAD mice.
+      - reference: PMID:35705972
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In 5xFAD mice specifically, MS exacerbated amyloid-beta deposition, particularly in females.
+        explanation: Maternal separation exacerbates amyloid-beta deposition in 5xFAD mice, especially females.
+      - reference: PMID:38812977
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In the present study, we found that late adolescent social isolation combined with the experience of pregnancy and delivery accelerates the onset of cognitive deficits in 5xFAD dams, particularly affecting their ability to recognize novelty.
+        explanation: Adolescent isolation plus pregnancy accelerates novelty-recognition deficits in 5xFAD dams.
+  - name: Environment / systemic infection and pathogen status
+    modifier_type: ENVIRONMENT
+    description: Infection history shifts the model in both directions, so pathogen status is not a nuisance variable. Prior intranasal influenza A (H1N1)pdm infection at 2 months changed affective, exploratory and social behaviour and gave the strongest astrocytic and microglial activation in infected 5xFAD mice; latent HSV-1 increased hippocampal CA1 plaque staining in heterozygous 5XFAD mice; and polymicrobial abdominal sepsis synergised with early amyloid pathology to worsen conditioned fear and puzzle-box cognition. In the other direction, chronic Toxoplasma gondii infection reduced plaque burden by expanding homeostatic microglia.
+    affects:
+      - Microglial activation and disease-associated microglia
+      - Reactive astrogliosis
+      - amyloid beta deposits
+      - abnormal learning/memory/conditioning
+      - abnormal social/conspecific interaction behavior
+    evidence:
+      - reference: PMID:42922925
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Prior H1N1pdm infection modulated these phenotypes, resulting in increased depressive-like behavior in the tail suspension test and alterations in exploratory and social activity. ... Both amyloid pathology and infection were associated with increased astrocytic and microglial activation, with the strongest neuroinflammatory response detected in infected 5xFAD mice.
+        explanation: Prior influenza A infection changes behaviour and gives the strongest neuroinflammation in 5xFAD mice.
+      - reference: PMID:42929814
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: There was significantly more amyloid plaque staining in the hippocampal CA1 region in Het/HSV+/NHS mice than in Het/HSV-/NHS mice.
+        explanation: Latent HSV-1 infection increases CA1 plaque staining in heterozygous 5XFAD mice.
+      - reference: PMID:42592254
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: 5xFAD CLP mice demonstrated generalized conditioned fear response and impaired cognition in the puzzle box task.
+        explanation: Polymicrobial sepsis produces fear and cognitive impairment on the early-amyloid background.
+      - reference: PMID:33803262
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In the AD + Toxo group, amyloid plaque burden significantly decreased compared with the AD group; conversely, homeostatic microglial proliferation, and number of plaque-associated microglia significantly increased.
+        explanation: Chronic Toxoplasma gondii infection reduces plaque burden, the opposite direction to the other pathogens.
+  - name: Environment / repeated heat stress
+    modifier_type: ENVIRONMENT
+    description: Only one incidental finding addresses ambient thermal challenge in this corpus. In an HSV-1 latency experiment, repeated heat stress by itself impaired memory at 30 days post-inoculation across genotypes and impaired cognitive flexibility at 60 days in heterozygous 5XFAD mice, an effect the authors attribute to recency of the stress rather than to lasting pathology. Treat heat stress as an acute confound for cognitive testing rather than as an established pathology modifier.
+    affects:
+      - abnormal learning/memory/conditioning
+      - cognitive inflexibility
+    evidence:
+      - reference: PMID:42929814
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Heat stress alone impaired memory at 30 dpi across genotypes and cognitive flexibility at 60 dpi in Het mice, but this appeared to be due to the recency of the stress.
+        explanation: Repeated heat stress alone changes memory and, in 5XFAD heterozygotes, cognitive flexibility.
+  - name: Environment / multiparity (reproductive history of the dam)
+    modifier_type: ENVIRONMENT
+    description: Breeding history of the female itself changes pathology. Female 5xFAD mice put through four consecutive gestation cycles from 2 months of age had greater amyloid-beta plaque burden, raised BACE1, synaptic loss and activated senescence pathways at 6.4 months than nulliparous controls, mechanistically linked to hormone-driven FOSB upregulation. Voluntary running in nulliparous females reduced amyloid-beta deposition, FOSB-positive neurons and microglial activation. Parity should be recorded when female cohorts are drawn from a breeding colony.
+    affects:
+      - Extracellular amyloid plaque deposition
+      - BACE1 accumulation in peri-plaque dystrophic neurites
+      - Synaptic and dendritic spine loss
+      - Microglial activation and disease-associated microglia
+    evidence:
+      - reference: PMID:41906135
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Multiparous 5xFAD mice showed increased Aβ plaque burden, elevated BACE1 expression, synaptic loss, and activated senescence pathways compared to nulliparous controls. ... In nulliparous female 5xFAD mice, voluntary running from 2 to 6 months of age reduced Aβ deposition, fewer FOSB+ neurons, and microglial activation compared with those in the sedentary controls.
+        explanation: Four gestation cycles increase plaque burden, BACE1 and senescence relative to nulliparous 5xFAD females.
 applications:
   - name: Preclinical testing of amyloid-targeted and anti-inflammatory therapeutics
     description: >-
@@ -6113,4 +6615,4 @@ curation:
   corpus_harvested: "2026-12-08"
   dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1
   notes: >-
-    Drafted from the 5xfad evidence pack (120 abstracts) plus targeted corpus searches for background/SJL, Pde6b rd1, parental origin, sex, gene dosage and tau. Quotes are verbatim from abstracts or catalog text. Phenotypes extended to 242 papers by an AI phenotype-extraction pass over the 1,119 primary abstracts (citing the strain, MGI-linked, or naming 5xFAD in title or abstract) that compare 5xFAD with controls; each quote checked against its abstract, each MP id against the ontology, and each preprint folded onto its journal version.
+    Drafted from the 5xfad evidence pack (120 abstracts) plus targeted corpus searches for background/SJL, Pde6b rd1, parental origin, sex, gene dosage and tau. Quotes are verbatim from abstracts or catalog text. Phenotypes extended to 242 papers by an AI phenotype-extraction pass over the 1,119 primary abstracts (citing the strain, MGI-linked, or naming 5xFAD in title or abstract) that compare 5xFAD with controls; each quote checked against its abstract, each MP id against the ontology, and each preprint folded onto its journal version. 67 of the added phenotypes were then attached to the mechanisms that cause them; the rest wait on mechanisms this curation does not yet have, which are listed in docs/5xfad-missing-mechanisms.md.
