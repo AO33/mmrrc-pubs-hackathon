@@ -1,0 +1,338 @@
+{
+  "entry": "CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth",
+  "kind": "disorder",
+  "name": "CHD8-Related Neurodevelopmental Disorder with Overgrowth",
+  "disease_term": {
+    "id": "MONDO:0014017",
+    "label": "intellectual developmental disorder with autism and macrocephaly"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/e305393700fa90a565c11e37bbdaba488edc9ba1/kb/disorders/CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth.html",
+  "dismech_commit": "e305393700fa90a565c11e37bbdaba488edc9ba1",
+  "animal_models_curated": 14,
+  "pathophysiology": [
+    {
+      "name": "CHD8 Haploinsufficiency",
+      "description": "Heterozygous truncating, splice-disrupting and deletion alleles reduce functional CHD8 dosage. Approximately half-normal protein is measured in several engineered models, rather than in every patient. Haploinsufficiency is the principal mechanism; selected missense alleles can alter function without the same remodeling defect.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Dysregulation of Neurodevelopmental Gene Networks",
+        "Abnormal Neural Development",
+        "Reduced Vagal Neural Crest Cell Pool",
+        "Altered Intestinal Epithelial Differentiation",
+        "Developmental Glial Sleep Regulation Defect",
+        "Reduced Neuronal Chromatin Accessibility",
+        "Premature Ventral Progenitor Differentiation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Reduced Neuronal Chromatin Accessibility",
+      "description": "Conditional CHD8 deletion in human stem-cell-derived excitatory neurons reduces accessibility at CHD8-bound promoters, especially ETS-motif-containing sites. The strong genome-wide result is from homozygous deletion; heterozygous changes are modest and not statistically significant at the highlighted sites. This supplies experimental support for a chromatin-accessibility mechanism without equating binding maps with remodeling failure in patients.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Dysregulation of Neurodevelopmental Gene Networks"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Dysregulation of Neurodevelopmental Gene Networks",
+      "description": "Human neural progenitor knockdown changes expression of chromatin regulators and a secondary network enriched for neurodevelopmental genes. Sugathan et al. reported 1,756 nominally significant genes, of which 369 passed false-discovery correction. Control-cell binding maps identified 7,324 sites, but most expression changes lacked a nearby CHD8-binding site. These results support direct and indirect regulation; pathway enrichment does not itself demonstrate reduced synapse assembly or axon guidance.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Impaired Wnt/beta-Catenin Signal Transduction",
+        "REST-Mediated Repression of Neuronal Genes",
+        "Increased Neural Progenitor Proliferation",
+        "Excitatory-Inhibitory Neuronal Trajectory Imbalance",
+        "Increased Gliogenesis",
+        "Aberrant Long-Range Functional Connectivity",
+        "Striatal Circuit Dysfunction",
+        "Shortened Neural Progenitor G1 Phase",
+        "Impaired Myelination",
+        "Reduced Aged-Cortex Proteostasis Response Signature",
+        "Delayed Cortical Spine Development"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Impaired Wnt/beta-Catenin Signal Transduction",
+      "description": "In embryonic mouse cortical knockdown, CHD8 supports expression of Wnt transducers and Wnt reporter activity. Stabilized beta-catenin rescues progenitor and selected adult neuronal/behavioral abnormalities. This direction is context-specific: knockdown in HEK293T cells and adult striatal transcriptomes do not show the same response.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Reduced Cortical Progenitor Proliferation",
+        "Premature Neuronal Differentiation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Reduced Cortical Progenitor Proliferation",
+      "description": "E13 cortical Chd8 knockdown reduces progenitor proliferation by E16. This is the opposite of the increased proliferation observed in some other CHD8 models and cannot be used as evidence for progenitor expansion.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Premature Neuronal Differentiation",
+      "description": "In the same cortical knockdown experiment, early cell-cycle exit and neuronal differentiation increase. CHD8 depletion also reduces PRC2 components, providing a candidate route to neuronal-gene derepression. This premature differentiation must be distinguished from delayed excitatory-neuron production in other models.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "REST-Mediated Repression of Neuronal Genes",
+      "description": "Reduced CHD8 is associated with enhanced REST-mediated repression in the Katayama mouse model, most prominently around E14.5. Neurodevelopmental gene-set timing is delayed in that model. REST activity has not been shown to explain every CHD8 allele or all human manifestations.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Shortened Neural Progenitor G1 Phase",
+      "description": "In one H9 embryonic-stem-cell-derived neural progenitor clone with heterozygous CHD8 disruption, live-cell FUCCI imaging shows a shorter G1 phase without an overt S/G2/M change. Increased cyclin-E expression and ERK phosphorylation accompany the change, but their necessity was not tested by rescue. Progenitor expansion and delayed differentiation are proposed consequences rather than directly measured fate outcomes. Other cerebral organoid experiments found increased proliferation without changed cell-cycle length.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Increased Neural Progenitor Proliferation"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Increased Neural Progenitor Proliferation",
+      "description": "Progenitor proliferation increases in engineered human cerebral organoids and zebrafish morphants. In the Hurley mouse allelic series, increased TBR2-positive basal progenitor proliferation occurs in mild hypomorphs with approximately 36% residual protein, but was not detected in approximately 50% heterozygotes. More severe depletion instead produces apoptosis and brain hypoplasia; the response is not monotonic.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Brain Overgrowth and Megalencephaly"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Premature Ventral Progenitor Differentiation",
+      "description": "Midfetal induction of Chd8 heterozygous deletion in mouse neural stem cells accelerates ventral progenitor cell-cycle exit and differentiation toward interneuron and oligodendrocyte lineages. The corresponding dorsal cortical measures are unchanged. Genetic restoration in Olig1-expressing ventral progenitors normalizes differentiation and ameliorates behavioral abnormalities, supporting a developmental contribution in this mouse model.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Excitatory-Inhibitory Neuronal Trajectory Imbalance",
+      "description": "Engineered female H9 embryonic-stem-cell cerebral organoids show earlier inhibitory-neuron production and delayed excitatory-neuron production around day 60, followed by excitatory expansion at day 120. These are transient lineage-proportion changes, not a measured functional excitation/inhibition ratio. The S62X allele, affecting only the long isoform, does not reproduce the enlargement of the other tested alleles.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Increased Gliogenesis",
+      "description": "CHD8-disrupted cynomolgus monkey brains have increased astrocytic and oligodendroglial markers, and engineered newborn brain slices show enhanced glial proliferation. The embryo-edited series includes one aborted fetus, one stillborn animal and one surviving male. Different alleles, very small animal numbers and uncertain brain editing in the surviving animal limit inference about human disease.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "White Matter Expansion"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "White Matter Expansion",
+      "description": "Primate tissue and longitudinal imaging suggest altered white-matter growth, including an increased white-to-gray matter ratio in the surviving edited monkey. This is distinct from proving that glial excess is the principal cause of macrocephaly in people with CHD8 variants.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Brain Overgrowth and Megalencephaly"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Brain Overgrowth and Megalencephaly",
+      "description": "Increased brain or head size recurs across several animal models; selected human cerebral organoids also enlarge. Progenitor expansion and altered gliogenesis are candidate contributions. Brain enlargement does not demonstrate that macrocephaly causes autism or intellectual disability. A 2025 mouse preprint found increased cortical volume without increased total neuron number or soma size, so enlargement cannot be assumed to reflect excess neurons.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Macrocephaly"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Aberrant Long-Range Functional Connectivity",
+      "description": "Resting-state fMRI in the exon-3 Chd8 heterozygous mouse shows increased synchronized activity in specific cortico-hippocampal and auditory-parietal networks. The result is a model observation, not an established human diagnostic signature. Organoid lineage proportions and transcriptional enrichment do not directly establish its cause. A separate awake Olig1-Cre mouse imaging study found regional microstructural differences and exploratory connectivity changes; the connectivity comparisons did not survive multiple-testing correction, and that cohort did not reproduce increased social-contact time. Neither result establishes a universal direction of connectivity change.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Striatal Circuit Dysfunction",
+      "description": "Nucleus accumbens slices from Chd8 heterozygous mice show increased spontaneous excitatory currents and reduced miniature inhibitory-current amplitude, with unchanged miniature excitatory currents. Adult accumbens perturbation enhances acquired rotarod learning; this does not model impaired developmental motor milestones.",
+      "biological_scale": "TISSUE",
+      "downstream": [],
+      "evidence_items": 3
+    },
+    {
+      "name": "Abnormal Neural Development",
+      "description": "Human CHD8 disease causes variable developmental, cognitive and behavioral dysfunction. Cellular and animal experiments identify several plausible developmental and circuit routes, but none establishes a unique pathway to each clinical feature. Motor, seizure and tone manifestations likewise have unresolved cellular intermediates.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Global Developmental Delay",
+        "Delayed Speech and Language Development",
+        "Motor Delay",
+        "Intellectual Disability",
+        "Autism Spectrum Disorder",
+        "Hypotonia",
+        "Seizures",
+        "Anxiety",
+        "Attention Deficit Hyperactivity Disorder",
+        "Self-Injurious Behavior",
+        "Behavioral Abnormality",
+        "Developmental Regression",
+        "Dystonia",
+        "Aggressive Behavior"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Reduced Vagal Neural Crest Cell Pool",
+      "description": "Stable heterozygous p.Glu223* zebrafish have fewer vagal neural crest cells leaving the neural tube at 24 hours and an early migration delay. Later migration speed and arrival at the distal gut are preserved; a persistent failure of migration is not demonstrated.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Reduced Enteric Neuron Abundance"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Reduced Enteric Neuron Abundance",
+      "description": "CHD8-disrupted zebrafish have fewer enteric neurons. The 2014 morpholino study reports an approximately halved count; the stable 2022 heterozygous mutant has a smaller reduction. Serotonergic enteric neurons and non-neuronal enterochromaffin cells are also reduced in the stable mutant. Human enteric-neuron depletion has not been demonstrated.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Gastrointestinal Dysmotility"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Gastrointestinal Dysmotility",
+      "description": "Zebrafish morphants show delayed intestinal transit alongside reduced innervation. This supplies a candidate mechanism for human constipation. The Chatterjee mouse model has increased permeability without a change in measured stool transit, so dysmotility and barrier impairment are distinct readouts.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Constipation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Altered Intestinal Epithelial Differentiation",
+      "description": "Mouse Chd8L haploinsufficiency changes intestinal epithelial transcription and reduces selected tuft and goblet cell populations. Small-intestinal goblet loss and colonic mucus thinning are anatomically distinct findings. Stable zebrafish mutants also show epithelial changes, with several adult findings strongest in homozygotes.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Intestinal Barrier Impairment"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Intestinal Barrier Impairment",
+      "description": "Increased tracer permeability is measured in male Chd8L heterozygous mice. The fish study suggests barrier disturbance from morphology and inflammatory changes without directly measuring permeability. Neither result establishes a corresponding permeability defect or inflammatory bowel disease in human CHD8-NDD.",
+      "biological_scale": "TISSUE",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Developmental Glial Sleep Regulation Defect",
+      "description": "Developmental knockdown of fly kismet in glia, including subperineurial blood-brain-barrier glia, disrupts adult sleep. Adult-only knockdown does not reproduce the phenotype. Kismet is shared by the CHD7 and CHD8 families, limiting gene-specific human interpretation.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Developmental Serotonin Excess"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Developmental Serotonin Excess",
+      "description": "Kismet-deficient flies show increased serotonin during development. Developmental pharmacologic reduction improves later sleep fragmentation, whereas adult treatment does not. Serotonin direction is tissue- and species-dependent: the stable chd8 zebrafish gut instead has fewer serotonin-producing cells.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Sleep Fragmentation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Sleep Fragmentation",
+      "description": "Kismet mutants show fragmented sleep and reduced total sleep time with preserved sleep latency. Adult sleep restriction improves sleep efficiency and fragmentation but not total sleep duration. CHD8 patient questionnaires independently identify both onset and maintenance difficulties; the precise human mechanism remains unresolved.",
+      "biological_scale": "ORGANISM",
+      "downstream": [
+        "Sleep Disturbance"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Impaired Myelination",
+      "description": "Mouse Chd8 haploinsufficiency and Olig1-lineage heterozygous deletion impair myelination. This differs from increased glial markers or greater white-matter volume in primate models. Olig1-Cre also marks ventral interneuron progenitors, so behavioral changes cannot be assigned exclusively to mature oligodendrocytes.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Slowed Axonal Conduction"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Slowed Axonal Conduction",
+      "description": "Reduced action-potential propagation in Chd8-mutant mouse white matter accompanies myelination defects. Effects on human symptoms and individual functional-connectivity differences remain unresolved.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Aberrant Long-Range Functional Connectivity"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Reduced Aged-Cortex Proteostasis Response Signature",
+      "description": "Twelve-month-old male Chd8 p.Val986* heterozygous mice have reduced expression of unfolded-protein-response and chaperone pathways, accompanied by lower phospho-S6 staining. Whether these changes reflect impaired proteostasis, lower stress, or a blunted response remains unresolved. Most effects are small, selected individual genes are only nominal trends, and human progressive neurodegeneration is not established.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Delayed Cortical Spine Development",
+      "description": "A 2025 preprint reports lower dendritic spine density and increased spine formation in adolescent constitutive Chd8 heterozygous mice. Adult spine density and dynamics are normal. This is a transient structural phenotype and does not establish persistent synapse loss in patients.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Abnormal Neural Development"
+      ],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Macrocephaly",
+    "Tall Stature",
+    "Overweight",
+    "Global Developmental Delay",
+    "Delayed Speech and Language Development",
+    "Motor Delay",
+    "Intellectual Disability",
+    "Autism Spectrum Disorder",
+    "Sleep Disturbance",
+    "Constipation",
+    "Diarrhea",
+    "Hypotonia",
+    "Seizures",
+    "Dystonia",
+    "Chiari Type I Malformation",
+    "Anxiety",
+    "Attention Deficit Hyperactivity Disorder",
+    "Self-Injurious Behavior",
+    "Hypertelorism",
+    "Broad Forehead",
+    "Prominent Supraorbital Ridges",
+    "Depressed Nasal Bridge",
+    "Long Philtrum",
+    "Large Ears",
+    "Downslanted Palpebral Fissures",
+    "Pointed Chin",
+    "Behavioral Abnormality",
+    "Developmental Regression",
+    "Musculoskeletal Abnormality",
+    "Aggressive Behavior",
+    "Pes Planus",
+    "Scoliosis",
+    "Fifth-Finger Clinodactyly",
+    "Hyperbilirubinemia",
+    "Genitourinary Abnormality",
+    "Respiratory Distress"
+  ]
+}

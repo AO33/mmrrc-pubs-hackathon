@@ -106,7 +106,7 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
 | [Foxp3-DTR (DEREG)](kb/models/foxp3_dtr.yaml) | 7 | 12 | 7 | 7 | 5 | 52 | passes |
-| [Chd8 haploinsufficiency (V986*, em1Mjz)](kb/models/chd8_v986x.yaml) | 7 | 6 | 0 | 4 | 8 | 39 | passes |
+| [Chd8 haploinsufficiency (V986*, em1Mjz)](kb/models/chd8_v986x.yaml) | 7 | 6 | 6 | 4 | 8 | 53 | passes |
 <!-- findings:end -->
 
 ## Run it

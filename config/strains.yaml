@@ -379,7 +379,12 @@ models:
     label: Chd8 haploinsufficiency (V986*, em1Mjz)
     disease_area: autism spectrum disorder / neurodevelopment
     model_type: DISEASE_MODEL
-    dismech_entries: []
+    # dismech curates this gene's own disorder, with a 29-node pathophysiology, and
+    # already carries this allele as the animal model "Chd8 p.Val986* lifespan
+    # mouse" (PMID:33023670) and the RIKEN isoform pair as "Chd8 long-isoform and
+    # combined-isoform heterozygous mice" (PMID:27602517). Neither entry there
+    # carries a stock number, which is what this repository adds.
+    dismech_entries: [CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth]
     mgi_alleles: ["MGI:7492290"]
     # The asterisk is dropped by the tokenizer, so "Chd8V986*" is searched as
     # the single term chd8v986 and "Chd8 V986*" as the two words side by side.
