@@ -1,5 +1,6 @@
 WARNING - agentapi not found in PATH
-Error: 1 validation error for OpenScientistParams
-timeout
-  Input should be less than or equal to 7200 [type=less_than_equal, input_value=10800, input_type=int]
-    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal
+Warning: Quote not found in PMID:40478534: 'Seventeen-week-old genetically modified mice [C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2 Spar/Mmjax] in which Foxp3 + Tregs are fl'
+Warning: Quote not found in PMID:41034192: 'Female C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax (032050-JAX, Foxp3-DTR mice) and male C57BL/6 WT mice were acquired from'
+Warning: Quote not found in PMID:35148827: 'C57BL/6-Tg(Foxp3-DTR/EGFP)23.2Spar/Mmjax (DTR-Foxp3-GFP) The Jackson Laboratory Stock No: 032050'
+Warning: Quote not found in PMID:17200412: 'up to 90% of Foxp3+ T reg cells after 7 d'
+Warning: Quote not found in PMID:17200412: 'Data are representative of 1 out of 10 independently analyzed mice in which a total of 12 organs each ... was evaluated'
