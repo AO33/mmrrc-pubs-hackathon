@@ -962,7 +962,7 @@ def model_view(model: Model, ctx: Context) -> str:
         + ('<span class="chip draft">Curated: AI draft</span>' if card else '<span class="chip">Not yet curated</span>')
         + "</div></div>"
     )
-    body = [head, catalog_gap(model, card, ctx), phenotype_table(model, card, ctx), mgi_alignment(model, ctx), '<hr class="rule">']
+    body = [head, catalog_gap(model, card, ctx), mgi_alignment(model, ctx), phenotype_table(model, card, ctx), '<hr class="rule">']
     body.append('<div class="block"><h2 class="part">Mechanism</h2></div>')
     if card:
         body.append(card_section(model, card, ctx))
