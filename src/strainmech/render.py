@@ -976,7 +976,7 @@ def overview_view(ctx: Context) -> str:
     out = [
         '<section class="view" id="view-overview">',
         '<div class="block"><span class="eyebrow">MMRRC · 20 most-ordered strains with a released GQC report</span>'
-        "<h1>What the literature says about each strain, next to what the catalog says</h1>"
+        "<h1>Catalog vs Literature</h1>"
         f'<p class="lede">The catalog records for these {len(strains)} strains list {fmt(cat_refs)} references between them. '
         f"A programmatic search of PubMed, PubMed Central and MGI found {fmt(stock_cited)} papers that cite one of the "
         f"stocks by number, and {fmt(total_papers)} papers tied to the {len(models)} underlying models in some way. "
@@ -988,39 +988,6 @@ def overview_view(ctx: Context) -> str:
         f'<div class="tile"><b>{no_mp} of {len(strains)}</b><span>strains have no Mammalian Phenotype terms in the catalog</span></div>'
         "</div>",
     ]
-
-    # main table
-    top = max(ctx.stats[m.id]["stock"][str(s.mmrrc_id)]["papers"] for m, s in strains) or 1
-    rows = []
-    for m, s in sorted(strains, key=lambda ms: -ms[1].orders_3y):
-        st = ctx.stats[m.id]
-        rec = ctx.catalog[s.mmrrc_id]
-        cited = st["stock"][str(s.mmrrc_id)]["papers"]
-        mp_n = len(annotations.catalog_mp_terms(rec))
-        ref_n = len(rec.get("catalog_pmids", []))
-        mgi = st["channel_counts"].get("mgi_curated", 0)
-        tiab = st["channel_counts"].get("name_title_abstract", 0)
-        card = '<span class="chip draft">curated</span>' if m.id in ctx.cards else ""
-        fill = f'<i style="flex:{cited / top:.4f};background:var(--t1)"></i>' if cited else ""
-        bar = f'<span class="stack" style="width:110px;display:inline-flex;vertical-align:middle;margin-right:8px">{fill}<i style="flex:{1 - cited / top:.4f};background:transparent;min-width:0"></i></span>'
-        rows.append(
-            f'<tr><td><a href="#{view_id(m.id)}">{h(s.label)}</a> {card}<span class="sub mono">{h(s.stock_id)}</span></td>'
-            f'<td class="num">{fmt(s.orders_3y)}</td><td class="num">{fmt(ref_n)}</td>'
-            f'<td class="num{" flag" if not mp_n else ""}">{fmt(mp_n)}</td>'
-            f'<td class="num" data-tip="{h(s.label)}: {fmt(cited)} papers cite this stock by number">{bar}{fmt(cited)}</td>'
-            f'<td class="num">{fmt(mgi) if mgi else "–"}</td><td class="num">{fmt(tiab) if tiab else "–"}</td>'
-            f'<td class="num">{fmt(st["papers_total"])}</td></tr>'
-        )
-    out.append(
-        '<div class="block"><h2>Strain by strain</h2>'
-        "<p>The first three number columns are the catalog record. The rest is what the harvest found. Counts to the right of "
-        "the bar are for the model (the allele under its common name), which several stocks can share.</p>"
-        '<div class="figure"><div class="scroll"><table><thead><tr><th>Strain</th><th class="num">Orders, 3 years</th>'
-        '<th class="num">Catalog references</th><th class="num">Catalog phenotype terms</th>'
-        '<th class="num">Papers citing this stock</th><th class="num">MGI-curated papers</th>'
-        '<th class="num">Named in title or abstract</th><th class="num">All papers, model</th></tr></thead>'
-        f'<tbody>{"".join(rows)}</tbody></table></div></div></div>'
-    )
 
     # identifiability
     blocks = []
@@ -1041,7 +1008,7 @@ def overview_view(ctx: Context) -> str:
     if rows:
         blocks.append(
             figure(
-                "How often a paper that names the model also identifies the stock",
+                "Stock Identification Rate by Model",
                 "Share of full-text papers in PMC naming the model that give an MMRRC number, RRID or equivalent stock number. Models with at least 30 such papers.",
                 charts.hbars(rows, var="--c1", unit="%", max_value=100),
             )
@@ -1067,14 +1034,14 @@ def overview_view(ctx: Context) -> str:
         partial = f" {last} is incomplete." if last > ctx.last_full_year else ""
         blocks.append(
             figure(
-                "How stocks are cited, by year",
+                "Stock Citations Over Time",
                 f"Papers citing any of the 20 stocks, by the most specific identifier they give.{partial}",
                 charts.legend([(s[1], s[2]) for s in series]) + chart,
                 table,
             )
         )
     out.append(
-        '<div class="block"><h2>Can a paper be traced to a stock?</h2>'
+        '<div class="block"><h2>Stock Traceability</h2>'
         "<p>A strain is an allele on a background. Most papers name the allele and leave out the stock, so the "
         "background and the repository cannot be recovered from the text. Only a stock number or RRID ties a result to one catalog record.</p>"
         f'<div class="cols2">{"".join(blocks)}</div></div>'
@@ -1090,7 +1057,7 @@ def overview_view(ctx: Context) -> str:
             f'<td class="num">{fmt(ctx.stats[m.id]["papers_total"])}</td></tr>'
         )
     out.append(
-        '<div class="block"><h2>Where each model\'s papers come from</h2>'
+        '<div class="block"><h2>Sources of Evidence by Model</h2>'
         "<p>Each paper is placed in the most specific group it qualifies for. Bars show the mix; the number is the total.</p>"
         f'<div class="figure">{charts.legend([(label, var) for _, label, var, _ in TIER_GROUPS])}'
         '<div class="scroll"><table><thead><tr><th>Model</th><th>Mix of evidence</th><th class="num">Papers</th></tr></thead>'
@@ -1103,10 +1070,13 @@ def overview_view(ctx: Context) -> str:
         card = ctx.cards.get(m.id)
         for entry in {link["dismech_entry"] for link in (card or {}).get("human_alignment") or []}:
             by_entry[entry].append((m, card))
+    tabs, panels = [], []
     for entry, pairs in by_entry.items():
         idx = ctx.dismech.get(entry)
         if not idx:
             continue
+        n = len(tabs)
+        name = idx["name"].replace("_", " ")
         head = "".join(f'<th class="model"><a href="#{view_id(m.id)}">{h(m.label)}</a></th>' for m, _ in pairs)
         rows = []
         for node in idx["pathophysiology"]:
@@ -1127,38 +1097,28 @@ def overview_view(ctx: Context) -> str:
         key = "".join(
             f'<span class="status"><span class="glyph {k}">{g}</span>{h(label)}</span>' for k, (label, g) in REL_LABEL.items()
         ) + '<span class="status"><span class="glyph none">·</span>Not assessed</span>'
-        out.append(
-            f'<div class="block"><h2>Models against the human disease: {h(idx["name"].replace("_", " "))}</h2>'
-            f'<p>Rows are the mechanism nodes of the <a href="{h(idx["page"])}">dismech entry</a>; columns are the curated models. '
-            "Hover a mark for the caveat. This is the view a researcher choosing between strains needs."
+        tabs.append(
+            f'<button type="button" role="tab" class="chip filter" id="dz-tab-{n}" aria-controls="dz-panel-{n}" '
+            f'aria-selected="{"true" if n == 0 else "false"}" aria-pressed="{"true" if n == 0 else "false"}" tabindex="{0 if n == 0 else -1}">'
+            f'{h(name)} <span class="n">{len(pairs)}</span></button>'
+        )
+        panels.append(
+            f'<div role="tabpanel" id="dz-panel-{n}" aria-labelledby="dz-tab-{n}"{" hidden" if n else ""}>'
+            f'<p class="small">Rows are the mechanism nodes of the <a href="{h(idx["page"])}">dismech entry for {h(name)}</a>; '
+            f"columns are the curated models of it ({len(pairs)})."
             + (f" {skipped} nodes that no curated model assesses are left out." if skipped else "")
-            + f'</p><div class="figure"><div class="chips">{key}</div><div class="scroll"><table class="matrix"><thead><tr><th>Human mechanism node</th>{head}</tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div></div></div>'
+            + f'</p><div class="scroll"><table class="matrix"><thead><tr><th>Human mechanism node</th>{head}</tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div></div>'
+        )
+    if tabs:
+        out.append(
+            '<div class="block"><h2>Disease Mechanism Coverage</h2>'
+            "<p>For each human disease with a curated model, which of its mechanisms each model reproduces. Hover a mark for "
+            "the caveat. This is the view a researcher choosing between strains needs.</p>"
+            f'<div class="figure dz-tabs"><div class="chips" role="tablist" aria-label="Human disease">{"".join(tabs)}</div>'
+            f'<div class="chips">{key}</div>{"".join(panels)}</div></div>'
         )
 
-    # cards at a glance
-    if ctx.cards:
-        rows = []
-        for m in ctx.models:
-            if m.id not in ctx.cards:
-                continue
-            c = ctx.validation[m.id]["counts"]
-            ok = not ctx.validation[m.id]["errors"]
-            rows.append(
-                f'<tr><td><a href="#{view_id(m.id)}">{h(m.label)}</a></td><td class="num">{c["mechanisms"]}</td><td class="num">{c["phenotypes"]}</td>'
-                f'<td class="num">{c["causal_edges"]}</td><td class="num">{c["human_alignment_links"]}</td><td class="num">{c["modifiers"]}</td>'
-                f'<td class="num">{c["catalog_suggestions"]}</td><td class="num">{c["evidence_items"]}</td><td class="num">{c["distinct_references"]}</td>'
-                f'<td>{"All checks pass" if ok else str(len(ctx.validation[m.id]["errors"])) + " problems"}</td></tr>'
-            )
-        out.append(
-            '<div class="block"><h2>Curated models</h2>'
-            "<p>Each is an AI draft: curated by an agent from a bounded evidence pack, then machine-checked. Every quote is "
-            "verified word for word against the cited abstract. None has been reviewed by a domain expert.</p>"
-            '<div class="figure"><div class="scroll"><table><thead><tr><th>Model</th><th class="num">Mechanisms</th><th class="num">Phenotypes</th>'
-            '<th class="num">Causal links</th><th class="num">Human-disease links</th><th class="num">Modifiers</th>'
-            '<th class="num">Catalog suggestions</th><th class="num">Quotes</th><th class="num">Papers quoted</th><th>Validation</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div></div></div>'
-        )
     out.append("</section>")
     return "".join(out)
 
@@ -1186,10 +1146,19 @@ def models_view(ctx: Context) -> str:
             [m.label, m.id, m.disease_area, MODEL_TYPE[m.model_type], *m.aliases, *alleles, *allele_ids]
             + [x for s in m.strains for x in (s.stock_id, s.rrid, s.label, s.background)]
         ).lower()
-        curation = (
-            f'<span class="chip draft" data-tip="{len(card.get("mechanisms") or [])} mechanisms, {len(card.get("phenotypes") or [])} phenotypes">Curated</span>'
-            if card else '<span class="dim small">not yet</span>'
-        )  # fmt: skip
+        if card:
+            c = ctx.validation[m.id]["counts"]
+            problems = len(ctx.validation[m.id]["errors"])
+            tip = (
+                f'{c["mechanisms"]} mechanisms, {c["phenotypes"]} phenotypes, {c["causal_edges"]} causal links, '
+                f'{c["human_alignment_links"]} human-disease links, {c["modifiers"]} modifiers, {c["catalog_suggestions"]} catalog suggestions; '
+                f'{c["evidence_items"]} quotes from {c["distinct_references"]} papers. '
+                + ("All validation checks pass." if not problems else f"{problems} validation problems.")
+                + " AI draft, not expert-reviewed."
+            )
+            curation = f'<span class="chip draft" data-tip="{h(tip)}">Curated</span><span class="sub">{c["mechanisms"]} mech · {c["phenotypes"]} phen</span>'
+        else:
+            curation = '<span class="dim small">not yet</span>'
         rows.append(
             f'<tr data-search="{h(search)}" data-curated="{"yes" if card else "no"}" data-type="{h(m.model_type)}">'
             f'<td data-sort="{h(m.label.lower())}"><a href="#{view_id(m.id)}"><b>{h(m.label)}</b></a>'
@@ -1227,7 +1196,9 @@ def models_view(ctx: Context) -> str:
         '<section class="view" id="view-models">'
         '<div class="block"><span class="eyebrow">Browse</span><h1>Models</h1>'
         f"<p class=\"lede\">{n} mouse models behind the 20 most-ordered MMRRC strains. Search by name, alias, allele, gene, "
-        "stock number, RRID or disease, or filter by curation and model type. Select a column heading to sort.</p></div>"
+        "stock number, RRID or disease, or filter by curation and model type. Select a column heading to sort.</p>"
+        "<p class=\"small dim\">Curations are AI drafts: written by an agent from a bounded evidence pack, then machine-checked, with every "
+        "quote verified word for word against the cited abstract. None has been reviewed by a domain expert. Hover “Curated” for the counts.</p></div>"
         '<div class="figure modelbrowse"><h3>All models</h3>'
         '<input type="search" class="model-search" placeholder="Search models, alleles, stocks, diseases…" aria-label="Search models">'
         + group(buttons, "Filter by curation") + group(type_buttons, "Filter by model type")

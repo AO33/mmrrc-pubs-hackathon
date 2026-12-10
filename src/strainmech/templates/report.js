@@ -132,6 +132,30 @@
       th.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sortBy(th); } });
     });
   }
+  // Tabs (human-disease matrices on the overview): one panel at a time; arrow keys move between tabs.
+  Array.prototype.forEach.call(document.querySelectorAll('[role="tablist"]'), function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function select(tab) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", on ? "true" : "false");
+        t.setAttribute("aria-pressed", on ? "true" : "false");
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    list.addEventListener("click", function (e) {
+      var tab = e.target.closest('[role="tab"]');
+      if (tab) { e.stopPropagation(); select(tab); }
+    });
+    list.addEventListener("keydown", function (e) {
+      var i = tabs.indexOf(document.activeElement);
+      if (i < 0 || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+      var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+      select(next); next.focus(); e.preventDefault();
+    });
+  });
+
   // The search box in the top bar opens the Models page and searches there.
   var topSearch = document.querySelector(".top-search");
   if (topSearch && browse) {
