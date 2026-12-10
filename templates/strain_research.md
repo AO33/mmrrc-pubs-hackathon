@@ -12,7 +12,7 @@ own pipeline rather than written by hand.
 -->
 
 
-- **MMRRC stock:** {stock_id}
+- **MMRRC strain:** {stock_id}
 - **Common name:** {common_name}
 - **Full strain nomenclature:** `{strain_nomenclature}`
 - **Holding centre:** {holding_centre}
@@ -48,17 +48,17 @@ plausible finding from a related line.
 
 ---
 
-### 1. Is the published work actually about this stock?
+### 1. Is the published work actually about this strain?
 
 This is the first question and it governs every answer after it. The same common
 name is routinely applied to lines that differ in background, in transgene copy
 number, in which alleles are present, or in whether a floxed allele has been
 crossed to a driver.
 
-- Which publications name this stock number, this MMRRC identifier, or this exact
+- Which publications name this MMRRC number, this MMRRC identifier, or this exact
   nomenclature? Quote the sentence in which they do.
 - Which publications study the same allele(s) but **cannot** be shown to use this
-  stock? List them separately, and say what distinguishes them — a different
+  strain? List them separately, and say what distinguishes them — a different
   background, a different sub-line, a different donating investigator, a
   different copy number, a different driver.
 - Name the originating publication for the allele, and the publication that

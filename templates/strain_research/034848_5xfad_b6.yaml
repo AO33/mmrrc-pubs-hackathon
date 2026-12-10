@@ -3,7 +3,7 @@
 # The first of the seven strains that dismech issue #19899 triaged as worth
 # curating, and the one that most needs the identity question asked first: 5XFAD
 # is one of the most-used amyloid lines in the field, it exists as both a B6
-# congenic stock (this one) and a mixed B6;SJL stock (034840), and the published
+# congenic strain (this one) and a mixed B6;SJL strain (034840), and the published
 # work rarely says which. The two differ in a way that bears directly on the
 # behavioural readouts, so a report that merges them is worse than no report.
 #
@@ -12,14 +12,14 @@
 # Early-Onset_Autosomal_Dominant_Alzheimer_Disease, which carries no model block
 # of any kind, so this would be its first.
 #
-# `model` and `stock` name one stock of one model in config/strains.yaml, which
+# `model` and `strain` name one strain of one model in config/strains.yaml, which
 # is where the nomenclature, the holding centre, the catalog URL and the harvest
 # counts in section 1 are then read from. Note that the card in
 # kb/models/5xfad.yaml is aligned to Alzheimer_Disease, not to this entry: the
-# card covers both stocks of the model, and a run from this spec covers one
-# stock against the narrower entry.
+# card covers both strains of the model, and a run from this spec covers one
+# strain against the narrower entry.
 model: 5xfad
-stock: MMRRC:034848-JAX
+strain: MMRRC:034848-JAX
 entry: Early-Onset_Autosomal_Dominant_Alzheimer_Disease
 
 common_name: 5XFAD, B6 congenic
@@ -36,7 +36,7 @@ allele_notes: >-
 anchors_to_avoid: |-
   Three confusions to rule out explicitly, and to report as ruled out:
 
-  - **034840, the mixed B6;SJL stock of the same transgene.** This is the single
+  - **034840, the mixed B6;SJL strain of the same transgene.** This is the single
     most likely source of a wrong attribution, because much of the published
     5XFAD work predates or ignores the congenic line. Any paper you cannot place
     on one background or the other must be reported as unplaced, not assigned.
@@ -47,8 +47,8 @@ anchors_to_avoid: |-
     background, or crossed to a tau line. A cross is a different model; report
     it separately and say what the cross added.
 
-  Do not treat "5XFAD" in a paper's title as evidence about this stock. Quote
-  the sentence that names the stock, the nomenclature or the background.
+  Do not treat "5XFAD" in a paper's title as evidence about this strain. Quote
+  the sentence that names the strain, the nomenclature or the background.
 
 intervention_required: |-
   None. The phenotype of this line is constitutive and age-driven: a hemizygous
@@ -62,11 +62,11 @@ intervention_required: |-
     depends on it.
 
 background_and_confounds: |-
-  The background is the point of this stock's existence, so treat it as a
+  The background is the point of this strain's existence, so treat it as a
   finding rather than as metadata.
 
   - Report any published comparison of this congenic line against the mixed
-    B6;SJL stock, on any readout.
+    B6;SJL strain, on any readout.
   - SJL carries a retinal degeneration allele at Pde6b. Report whether the
     literature discusses vision loss as a confound for the visual and
     spatial-learning tasks used to phenotype 5XFAD, and whether moving to the

@@ -26,19 +26,19 @@
     "counts": {
       "mechanisms": 14,
       "phenotypes": 223,
-      "causal_edges": 19,
+      "causal_edges": 86,
       "human_alignment_links": 17,
-      "modifiers": 10,
+      "modifiers": 27,
       "catalog_suggestions": 8,
-      "evidence_items": 612,
-      "distinct_references": 296,
+      "evidence_items": 652,
+      "distinct_references": 331,
       "ontology_terms": 253
     },
     "evidence_by_corpus_tier": {
       "catalog": 2,
-      "mgi_curated": 106,
-      "name_title_abstract": 88,
-      "stock_cited": 98
+      "mgi_curated": 123,
+      "name_title_abstract": 95,
+      "stock_cited": 109
     }
   },
   {

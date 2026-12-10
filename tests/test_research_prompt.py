@@ -102,9 +102,9 @@ def test_spec_renders_with_no_placeholder_left(slug):
 @pytest.mark.parametrize("slug", SPECS)
 def test_stock_is_a_real_identifier_and_a_strain_of_the_model(slug):
     spec = read_spec(slug)
-    assert STOCK_ID.match(str(spec["stock"])), f"{spec['stock']!r} is not of the form MMRRC:034848-JAX"
+    assert STOCK_ID.match(str(spec["strain"])), f"{spec['strain']!r} is not of the form MMRRC:034848-JAX"
     model, strain = research.resolve_strain(spec)
-    assert strain.curie == spec["stock"]
+    assert strain.curie == spec["strain"]
     assert strain in model.strains
 
 
@@ -155,7 +155,7 @@ def test_spec_missing_a_field_is_refused(tmp_path, monkeypatch):
     """A partly filled spec must fail rather than render a holed prompt."""
     monkeypatch.setattr(research, "SPECS", tmp_path)
     (tmp_path / "incomplete.yaml").write_text(
-        "model: 5xfad\nstock: MMRRC:034848-JAX\nentry: Alzheimer_Disease\ncommon_name: x\n"
+        "model: 5xfad\nstrain: MMRRC:034848-JAX\nentry: Alzheimer_Disease\ncommon_name: x\n"
     )
     with pytest.raises(SystemExit) as excinfo:
         research.load_spec("incomplete")
@@ -166,7 +166,7 @@ def test_spec_overriding_a_derived_value_is_refused(tmp_path, monkeypatch):
     """Including the harvest counts, which a spec could otherwise contradict."""
     monkeypatch.setattr(research, "SPECS", tmp_path)
     spec = {k: "x" for k in research.REQUIRED}
-    spec |= {"model": "5xfad", "stock": "MMRRC:034848-JAX", "harvest_findings": "none to speak of"}
+    spec |= {"model": "5xfad", "strain": "MMRRC:034848-JAX", "harvest_findings": "none to speak of"}
     (tmp_path / "overriding.yaml").write_text(yaml.safe_dump(spec))
     with pytest.raises(SystemExit) as excinfo:
         research.load_spec("overriding")
@@ -175,7 +175,7 @@ def test_spec_overriding_a_derived_value_is_refused(tmp_path, monkeypatch):
 
 def test_a_stock_that_is_not_a_strain_of_the_model_is_refused():
     with pytest.raises(SystemExit) as excinfo:
-        research.resolve_strain({"model": "5xfad", "stock": "MMRRC:015231-UNC"})
+        research.resolve_strain({"model": "5xfad", "strain": "MMRRC:015231-UNC"})
     assert "MMRRC:034848-JAX" in str(excinfo.value), "the message should offer the stocks it does have"
 
 

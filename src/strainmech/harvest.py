@@ -426,7 +426,7 @@ def write_corpus(model_id: str, rows: list[dict], contexts: list[dict], provenan
             for flag in ("in_pmc", "name_in_body", "is_open_access", "is_review", "is_preprint"):
                 row[flag] = int(bool(p.get(flag)))
             writer.writerow(row)
-    with (out / "stock_contexts.tsv").open("w", newline="", encoding="utf-8") as handle:
+    with (out / "strain_contexts.tsv").open("w", newline="", encoding="utf-8") as handle:
         columns = ["key", "pmid", "pmcid", "year", "strain", "matched", "kind", "context"]
         writer = csv.DictWriter(handle, columns, delimiter="\t")
         writer.writeheader()

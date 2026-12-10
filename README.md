@@ -31,16 +31,16 @@ keeps the provenance of every hit:
 
 | Group | How a paper gets in | What it tells you |
 |---|---|---|
-| Cites the stock | The MMRRC number, the RRID, or the equivalent stock number at another repository appears in PubMed Central full text, confirmed by reading the sentence around it | This paper used this stock, on this background |
+| Cites the strain | The MMRRC number, the RRID, or the equivalent MMRRC number at another repository appears in PubMed Central full text, confirmed by reading the sentence around it | This paper used this strain, on this background |
 | MGI-curated | MGI curators attached the paper to the allele | About the allele, background unknown |
 | Named in title or abstract | The model's name is in the PubMed title or abstract | About the model |
 | Named in full text only | The name appears somewhere in the PMC body | Uses or mentions the model |
 | Catalog reference | Listed on the MMRRC Strain Detail Sheet | What the catalog already has |
 
 Two units are kept apart on purpose. A **model** is an allele set under its
-common name ("5XFAD"); a **strain** is one MMRRC stock on one background. The
+common name ("5XFAD"); a **strain** is one MMRRC strain on one background. The
 literature is harvested per model, because that is how papers name things. Only
-a stock citation resolves a paper to a strain.
+a strain citation resolves a paper to a strain.
 
 **Stage 2, AI-curated and machine-checked.** A rule-based selection of about 120
 abstracts (the evidence pack) goes to a curator, human or AI agent, who writes a
@@ -150,8 +150,8 @@ ontology terms.
 A card is curated from abstracts, so the ages, effect sizes, cohort sizes and
 negative results that live only in full text are the gap in every one of them.
 `strainmech prompt <slug>` renders a deep-research prompt that asks for exactly
-those, for **one stock** rather than one model, and asks the identity question
-first: which publications are about this stock rather than about a sibling line
+those, for **one strain** rather than one model, and asks the identity question
+first: which publications are about this strain rather than about a sibling line
 sharing its name.
 
 ```bash
@@ -179,13 +179,13 @@ strain makes it ineligible; the gate is the index, which holds nine of dismech's
    `--all`, so it silently falls out of maintenance.
 3. **Index it**, which pins it to one dismech commit:
    `uv run python scripts/build_dismech_index.py ../dismech --rev origin/main`
-4. **Write the spec** in `templates/strain_research/<stock number>_<short name>.yaml`.
-   Three keys tie it to this repository (`model`, `stock`, `entry`) and eight are
+4. **Write the spec** in `templates/strain_research/<MMRRC number>_<short name>.yaml`.
+   Three keys tie it to this repository (`model`, `strain`, `entry`) and eight are
    judgement. Write the three, run `uv run strainmech prompt <slug>`, and the
    refusal lists the eight still owed — the authoring checklist, free.
    [docs/curation-guide.md](docs/curation-guide.md) describes each field.
 5. **Check it before paying for a run:** `uv run pytest tests/test_research_prompt.py`
-   verifies the stock belongs to the model, the catalog URL carries that stock's
+   verifies the strain belongs to the model, the catalog URL carries that strain's
    own number, and every node in `candidate_nodes` exists in the indexed entry.
    Cheaper than learning from a finished report that section 7 targeted nothing.
 6. **Render and read it**, then dry-run it, then spend the run.
@@ -243,20 +243,20 @@ rather than dismech's, for two reasons the dry run found. dismech curates human
 disease and so lists HP but not **MP** — and a report about a mouse asked for
 human phenotype terms will either give the wrong vocabulary or none, when every
 phenotype in `kb/models/` carries a Mammalian Phenotype term because that is what
-the catalog records. And the stock registries have to be named: left out, a
+the catalog records. And the strain registries have to be named: left out, a
 report's own `MMRRC:032050` comes back `NOT_CONFIGURED` and sets `needs_review`,
 so every run would be flagged over the identifier it was asked to carry.
 
 The prompt comes from dismech, where `just mmrrc-strain-research` drives it
 against a provider (branch `research/mmrrc-strain-phenotype-template`, issue
 [#19899](https://github.com/monarch-initiative/dismech/issues/19899)). What this
-repository adds is that most of it is no longer typed: the stock's nomenclature,
+repository adds is that most of it is no longer typed: the strain's nomenclature,
 holding centre and catalog URL come from `data/catalog/`, the mechanism nodes a
 link may target from `data/dismech_index/`, the definition of the link itself
 from dismech's own schema, and section 1 carries what the harvest here already
-found — how many papers cite this stock and by what kind of citation, how many
+found — how many papers cite this strain and by what kind of citation, how many
 name the model without placing it, how many candidate numbers were rejected, and
-how many papers cite the sibling stock instead.
+how many papers cite the sibling strain instead.
 
 What stays hand-written is the judgement a run cannot be given any other way, in
 `templates/strain_research/<slug>.yaml`: which sub-lines the strain is confused
@@ -280,22 +280,22 @@ part of every phenotype the line has. The phenotype table carries an
 `intervention` column for the same reason.
 
 `strainmech prompt` refuses to render a prompt with a placeholder left in it, and
-`pytest` checks every committed spec: that its stock is one of that model's
-stocks, that its catalog URL carries that stock's own number, and that every node
+`pytest` checks every committed spec: that its strain is one of that model's
+strains, that its catalog URL carries that strain's own number, and that every node
 it lists exists in the indexed entry.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
-| `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
+| `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent MMRRC numbers, dismech entries. The one file a curator edits to change what is harvested |
 | `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
 | `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
-| `templates/strain_research.md` | The deep-research prompt for one stock, with `{placeholders}` |
+| `templates/strain_research.md` | The deep-research prompt for one strain, with `{placeholders}` |
 | `templates/strain_research/` | One spec per strain: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
-| `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `stock_contexts.tsv` (the sentence around each stock number), `harvest.json` (queries and counts), `stats.json` |
+| `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `strain_contexts.tsv` (the sentence around each MMRRC number), `harvest.json` (queries and counts), `stats.json` |
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |
 | `data/dismech_index/` | The human-disease mechanism nodes cards align to, with the dismech commit they were read from |
 | `data/dismech_schema/` | dismech's definition of a model-to-mechanism link, slot by slot, generated from its schema by its own emitter |
@@ -311,10 +311,10 @@ it lists exists in the indexed entry.
   run yet, so no card has been improved by one.
 - Name searches depend on the alias lists in `config/strains.yaml`. Names shared
   with other alleles (`Ifnar1-/-`, `Klf4 flox`) are counted but not harvested,
-  so those models rest on stock citations and MGI curation.
+  so those models rest on strain citations and MGI curation.
 - Full-text search covers PubMed Central only, roughly the open and
-  funder-deposited literature. Stock-citation counts are a floor.
-- A paper that cites a stock number bought the mice there or says so; it does
+  funder-deposited literature. Strain-citation counts are a floor.
+- A paper that cites a MMRRC number bought the mice there or says so; it does
   not prove the colony was still on the catalog background when the work was done.
 - Disease areas and dismech links in the config were assigned quickly and are a
   starting point.
