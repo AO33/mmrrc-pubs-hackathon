@@ -1,0 +1,605 @@
+model: klf4_flox
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+  notes: "Klf4 tm1Khk is a floxed (conditional) allele; its phenotypes are those of Cre-mediated deletion (attribution CONDITIONAL, driver named in genotype). The origin paper PMID:12015290 describes the constitutive/germline null (attribution MODEL). MGI background lines are not used as stated backgrounds."
+annotations:
+  # ---- Section 1: catalog text (MMRRC:029877-MU) ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous and heterozygous floxed, no Cre"
+    reference: MMRRC:029877-MU
+    snippet: "Homozygous: none in the absence of Cre Heterozygous: none in the absence of Cre"
+    note: "The floxed allele alone (no Cre) is overtly normal."
+
+  # ---- [1] PMID:12015290 Katz 2002 (germline Klf4-/-) ----
+  - mp_id: MP:0014222
+    mp_label: decreased colon goblet cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Klf4(-/-) (germline/constitutive null)"
+    reference: PMID:12015290
+    snippet: "Klf4(-/-) mice demonstrate a 90% decrease in the number of goblet cells in the colon"
+    note: "Constitutive null described in the allele's origin paper, not a Cre-conditional deletion."
+  - mp_id: MP:0003449
+    mp_label: abnormal intestine goblet cell morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Klf4(-/-) (germline/constitutive null)"
+    reference: PMID:12015290
+    snippet: "lack normal goblet cell morphology by ultrastructural analysis"
+  - mp_id: MP:0000351
+    mp_label: increased cell proliferation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "Klf4(-/-) (germline/constitutive null)"
+    age: "postnatal day 1"
+    reference: PMID:12015290
+    snippet: "Klf4(-/-) mice exhibit normal cell proliferation and cell death rates in the colon on postnatal day 1"
+    note: "Colon epithelial proliferation normal at P1, unlike stomach/esophageal conditional KOs where it is increased."
+
+  # ---- [2] PMID:15825076 Katz 2005 (Foxa3-Cre gastric) ----
+  - mp_id: MP:0000471
+    mp_label: abnormal stomach epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Foxa3-Cre (gastric epithelium)"
+    reference: PMID:15825076
+    snippet: "show increased proliferation and altered differentiation of their gastric epithelia"
+  - mp_id: MP:0000351
+    mp_label: increased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Foxa3-Cre (gastric epithelium)"
+    reference: PMID:15825076
+    snippet: "show increased proliferation and altered differentiation of their gastric epithelia"
+  - mp_id: MP:0002009
+    mp_label: preneoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Foxa3-Cre (gastric epithelium)"
+    age: "up to 1 year"
+    reference: PMID:15825076
+    snippet: "findings characteristic of premalignant conditions"
+    note: "No inflammation, intestinal metaplasia, dysplasia or cancer up to 1 year."
+
+  # ---- [3] PMID:25985364 Shankman 2015 (Myh11-CreERT2 SMC, atherosclerosis) ----
+  - mp_id: MP:0005341
+    mp_label: decreased susceptibility to atherosclerosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Myh11-CreERT2; Apoe-/- (SMC-specific)"
+    condition: "atherosclerosis (Apoe-/-); tamoxifen"
+    reference: PMID:25985364
+    snippet: "a marked reduction in lesion size, and increases in multiple indices of plaque stability, including an increase in fibrous cap thickness as compared to wild-type controls"
+
+  # ---- [4] PMID:21670502 Liao 2011 (myeloid Klf4) ----
+  - mp_id: MP:0001792
+    mp_label: impaired wound healing
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "myeloid-specific Klf4 deletion (Klf4 fl/fl)"
+    reference: PMID:21670502
+    snippet: "mice bearing myeloid-specific deletion of KLF4 exhibited delayed wound healing and were predisposed to developing diet-induced obesity, glucose intolerance, and insulin resistance"
+  - mp_id: MP:0001260
+    mp_label: increased body weight
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "myeloid-specific Klf4 deletion (Klf4 fl/fl)"
+    condition: "high-fat diet (diet-induced)"
+    reference: PMID:21670502
+    snippet: "mice bearing myeloid-specific deletion of KLF4 exhibited delayed wound healing and were predisposed to developing diet-induced obesity, glucose intolerance, and insulin resistance"
+  - mp_id: MP:0005293
+    mp_label: impaired glucose tolerance
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "myeloid-specific Klf4 deletion (Klf4 fl/fl)"
+    condition: "high-fat diet (diet-induced)"
+    reference: PMID:21670502
+    snippet: "mice bearing myeloid-specific deletion of KLF4 exhibited delayed wound healing and were predisposed to developing diet-induced obesity, glucose intolerance, and insulin resistance"
+  - mp_id: MP:0005331
+    mp_label: insulin resistance
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "myeloid-specific Klf4 deletion (Klf4 fl/fl)"
+    condition: "high-fat diet (diet-induced)"
+    reference: PMID:21670502
+    snippet: "mice bearing myeloid-specific deletion of KLF4 exhibited delayed wound healing and were predisposed to developing diet-induced obesity, glucose intolerance, and insulin resistance"
+
+  # ---- [5] PMID:19815778 Moore 2009 (RGC Klf4, axon regeneration) ----
+  - mp_id: MP:0030013
+    mp_label: enhanced central nervous system regeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 deleted in retinal ganglion cells"
+    condition: "optic nerve injury"
+    reference: PMID:19815778
+    snippet: "RGCs lacking KLF4 showed increased axon growth both in vitro and after optic nerve injury in vivo"
+
+  # ---- [6] PMID:32674599 Alencar 2020 (SMC Klf4, atherosclerosis plasticity) ----
+  - mp_label: "decreased Lgals3+ chondrocyte-like smooth muscle cell-derived population in atherosclerotic lesions"
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "SMC-specific Klf4 knockout (Myh11 lineage); Apoe-/-"
+    condition: "atherosclerosis"
+    reference: PMID:32674599
+    snippet: "SMC contributed to a Myh11-, Lgals3+ population with a chondrocyte-like gene signature that was markedly reduced with SMC-Klf4 knockout"
+    note: "Descriptive cell-population change; MP has no matching term."
+
+  # ---- [7] PMID:25992862 Tussiwand 2015 (Itgax-cre cDC, Th2) ----
+  - mp_id: MP:0008122
+    mp_label: decreased myeloid dendritic cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Itgax-cre (CD11c-Cre; cDC)"
+    reference: PMID:25992862
+    snippet: "resulted in selective loss of IRF4-expressing cDCs subsets in several tissues"
+  - mp_label: "impaired T helper 2 cell response"
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Itgax-cre (CD11c-Cre; cDC)"
+    condition: "Schistosoma mansoni infection / SEA immunization / house dust mite challenge"
+    reference: PMID:25992862
+    snippet: "impaired Th2 cell responses during Schistosoma mansoni infection, Schistosoma egg antigen (SEA) immunization, and house dust mite (HDM) challenge"
+    note: "CTL, Th1 and Th17 responses unaffected; no MP term for an impaired Th2 response."
+
+  # ---- [8] PMID:21238454 Pellegrinet 2011 (Vil-Cre-ERT2 adult intestine) ----
+  - mp_label: "abnormal intestinal goblet cell differentiation"
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Vil-Cre-ERT2 (inducible, gut-specific)"
+    age: "adult"
+    condition: "tamoxifen"
+    reference: PMID:21238454
+    snippet: "Klf4 inactivation did not interfere with goblet cell differentiation in adult wild-type or in Notch pathway-deficient gut"
+    note: "Klf4 dispensable for goblet cell differentiation in adult gut, unlike the neonatal germline null (PMID:12015290)."
+
+  # ---- [11] PMID:28920957 Murgai 2017 (perivascular Klf4, metastasis) ----
+  - mp_id: MP:0001273
+    mp_label: decreased metastatic potential
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 inactivated in perivascular cells"
+    condition: "tumor metastasis model"
+    reference: PMID:28920957
+    snippet: "Genetic inactivation of Klf4 in perivascular cells decreased formation of a pre-metastatic niche and metastasis"
+
+  # ---- [12] PMID:28239661 Sangwung 2017 (endothelial Klf2/Klf4) ----
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; endothelial-specific Cre (Klf2 wild-type)"
+    reference: PMID:28239661
+    snippet: "a single allele of either gene is sufficient for survival"
+    note: "Endothelial Klf4 deletion alone is compatible with survival; the lethal phenotype requires combined endothelial Klf2 and Klf4 deletion (EC-DKO)."
+
+  # ---- [13] PMID:36827419 Rodrigues 2023 (CD11c-Cre, pDC-like) ----
+  - mp_id: MP:0008122
+    mp_label: decreased myeloid dendritic cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; CD11c-Cre (Klf4-cKO)"
+    reference: PMID:36827419
+    snippet: "Development of pre-DC2 into CX3CR1+ ESAM- cDC2b but not CX3CR1- ESAM+ cDC2a requires the transcription factor KLF4"
+    note: "KLF4 required for cDC2b development."
+
+  # ---- [14] PMID:30279176 Briseno 2018 (CD11c-Cre, GC/Tfh) ----
+  - mp_id: MP:0010185
+    mp_label: abnormal T follicular helper cell number
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; CD11c-Cre (Klf4∆11c)"
+    condition: "sheep red blood cell / inactivated Listeria immunization"
+    reference: PMID:30279176
+    snippet: "We identified a requirement for Notch2-dependent cDC2s, but not Batf3-dependent cDC1s or Klf4-dependent cDC2s, in promoting TFH and GC B cell formation"
+  - mp_id: MP:0013680
+    mp_label: abnormal germinal center B cell number
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; CD11c-Cre (Klf4∆11c)"
+    condition: "sheep red blood cell / inactivated Listeria immunization"
+    reference: PMID:30279176
+    snippet: "We identified a requirement for Notch2-dependent cDC2s, but not Batf3-dependent cDC1s or Klf4-dependent cDC2s, in promoting TFH and GC B cell formation"
+
+  # ---- [17] PMID:27277677 Yu 2016 (Rosa-Cre/Lgr5-Cre gastric) ----
+  - mp_id: MP:0000351
+    mp_label: increased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Rosa-CreERT2 or Lgr5-Cre (gastric/antral)"
+    condition: "tamoxifen"
+    reference: PMID:27277677
+    snippet: "KLF4 deletion resulted in increased proliferating cells and decreased pit mucous cells"
+  - mp_id: MP:0004137
+    mp_label: abnormal gastric surface mucous cell morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Rosa-CreERT2 or Lgr5-Cre (gastric/antral)"
+    condition: "tamoxifen"
+    reference: PMID:27277677
+    snippet: "KLF4 deletion resulted in increased proliferating cells and decreased pit mucous cells"
+  - mp_id: MP:0003892
+    mp_label: abnormal gastric gland morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Rosa-CreERT2 or Lgr5-Cre (gastric/antral)"
+    condition: "tamoxifen"
+    reference: PMID:27277677
+    snippet: "the intestinal goblet cell marker, MUC2, which is not expressed in normal gastric tissues, was strongly induced at the base of the KLF4-deleted antral glands"
+    note: "Ectopic intestinal (MUC2) marker in antral glands."
+
+  # ---- [18] PMID:25417726 Shi 2014 (MDSC Klf4, metastasis) ----
+  - mp_id: MP:0001273
+    mp_label: decreased metastatic potential
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Rosa26CreER (inducible) / FSP-1-Cre"
+    background: "C57BL/6"
+    condition: "melanoma / breast cancer lung metastasis model; tamoxifen"
+    reference: PMID:25417726
+    snippet: "KLF4 knockout was associated with significantly reduced pulmonary metastasis, which was accompanied by decreased populations of MDSCs, fibrocytes and myofibroblasts in the lung"
+    note: "Rosa26CreER model on C57BL/6; a parallel FSP-1-Cre spontaneous-KO model was on BalB/c."
+
+  # ---- [19] PMID:37823339 Luo 2023 (Foxd1-Cre stromal, kidney) ----
+  - mp_id: MP:0005592
+    mp_label: abnormal vascular smooth muscle morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Foxd1-Cre (stromal progenitor)"
+    reference: PMID:37823339
+    snippet: "Stromal Klf4 deletion similarly resulted in decreased smooth muscle coverage and arterial branching without, however, the disruption of renal artery patterning and perfusion seen in Ntn1SPKO"
+  - mp_id: MP:0003227
+    mp_label: abnormal vascular branching morphogenesis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Foxd1-Cre (stromal progenitor)"
+    reference: PMID:37823339
+    snippet: "Stromal Klf4 deletion similarly resulted in decreased smooth muscle coverage and arterial branching without, however, the disruption of renal artery patterning and perfusion seen in Ntn1SPKO"
+  - mp_id: MP:0000530
+    mp_label: abnormal kidney vasculature morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Foxd1-Cre (stromal progenitor)"
+    reference: PMID:37823339
+    snippet: "Stromal Klf4 deletion similarly resulted in decreased smooth muscle coverage and arterial branching without, however, the disruption of renal artery patterning and perfusion seen in Ntn1SPKO"
+    note: "Renal artery patterning and perfusion preserved, unlike the stromal Ntn1 knockout."
+
+  # ---- [20] PMID:29324844 Barakat 2018 (Lys-Cre myeloid, prostate cancer) ----
+  - mp_id: MP:0003447
+    mp_label: decreased tumor growth/size
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4(f/f); Lys-Cre (myeloid)"
+    background: "C57BL/6"
+    condition: "subcutaneous Hi-Myc prostate tumor inoculation"
+    reference: PMID:29324844
+    snippet: "a Hi-Myc C57BL/6 prostate cancer line grows more slowly in syngeneic Klf4(f/f);Lys-Cre compared with Klf4(f/f) mice when inoculated subcutaneously"
+  - mp_id: MP:0008078
+    mp_label: increased CD8-positive, alpha-beta T cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4(f/f); Lys-Cre (myeloid)"
+    background: "C57BL/6"
+    condition: "subcutaneous Hi-Myc prostate tumor inoculation"
+    reference: PMID:29324844
+    snippet: "Analysis of tumor-infiltrating lymphocytes (TILs) demonstrated markedly increased activated CD8 T cell numbers"
+
+  # ---- [22] PMID:22345706 Park 2012 (inducible/lineage Klf4, NK/DC) ----
+  - mp_id: MP:0008045
+    mp_label: decreased NK cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 deleted (inducible and lineage-specific Cre)"
+    reference: PMID:22345706
+    snippet: "a significant reduction of NK cells (NK1.1(+) TCR-β(-)) in the blood and spleen but not in the BM, liver, or LNs"
+    note: "Reduced in blood and spleen, not in bone marrow, liver or lymph nodes."
+  - mp_id: MP:0006042
+    mp_label: increased apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 deleted (inducible and lineage-specific Cre)"
+    reference: PMID:22345706
+    snippet: "increased apoptosis of CD27(+/-) CD11b(+) NK cells in the spleen"
+    note: "Splenic NK cells."
+  - mp_id: MP:0008127
+    mp_label: decreased dendritic cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 deleted (inducible and lineage-specific Cre)"
+    reference: PMID:22345706
+    snippet: "The number of CD11c(hi) DCs, which are known to support NK cell survival, was reduced significantly in the spleen"
+
+  # ---- [25] PMID:29925693 Estrada 2018 (podocyte Klf4, GEC) ----
+  - mp_id: MP:0002743
+    mp_label: glomerulonephritis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "podocyte-specific Klf4 deletion (Klf4 fl/fl)"
+    background: "C57BL/6J"
+    condition: "nephrotoxic serum"
+    reference: PMID:29925693
+    snippet: "podocyte-specific knockdown of Klf4 (C57BL/6J) increased STAT3 signaling and exacerbated crescent formation after nephrotoxic serum treatment"
+  - mp_id: MP:0005264
+    mp_label: glomerulosclerosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "podocyte-specific Klf4 deletion (Klf4 fl/fl)"
+    background: "FVB/N"
+    reference: PMID:29925693
+    snippet: "podocyte-specific knockdown of Klf4 in the FVB/N background alone was sufficient to activate STAT3 signaling, resulting in FSGS with extracapillary proliferation, as well as renal failure and reduced survival"
+  - mp_id: MP:0003606
+    mp_label: kidney failure
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "podocyte-specific Klf4 deletion (Klf4 fl/fl)"
+    background: "FVB/N"
+    reference: PMID:29925693
+    snippet: "podocyte-specific knockdown of Klf4 in the FVB/N background alone was sufficient to activate STAT3 signaling, resulting in FSGS with extracapillary proliferation, as well as renal failure and reduced survival"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "podocyte-specific Klf4 deletion (Klf4 fl/fl)"
+    background: "FVB/N"
+    reference: PMID:29925693
+    snippet: "podocyte-specific knockdown of Klf4 in the FVB/N background alone was sufficient to activate STAT3 signaling, resulting in FSGS with extracapillary proliferation, as well as renal failure and reduced survival"
+
+  # ---- [26] PMID:31515251 Park 2019 (Klf4, CML stem cells) ----
+  - mp_label: "impaired survival and self-renewal of BCR-ABL1+ leukemic stem cells"
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 deleted; BCR-ABL1(p210)-induced CML"
+    condition: "BCR-ABL1(p210)-induced chronic myeloid leukemia"
+    reference: PMID:31515251
+    snippet: "Deletion of the Klf4 gene severely abrogated the maintenance of BCR-ABL1(p210)-induced CML by impairing survival and self-renewal in BCR-ABL1+ CD150+ lineage-negative Sca-1+ c-Kit+ leukemic cells"
+    note: "Disease-model (leukemic stem cell) phenotype; no matching MP term."
+
+  # ---- [27] PMID:18243172 Godmann 2008 (AMH-Cre Sertoli) ----
+  - mp_id: MP:0011750
+    mp_label: abnormal seminiferous tubule epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; AMH-Cre (Sertoli cell)"
+    age: "postnatal day 18"
+    reference: PMID:18243172
+    snippet: "around postnatal day 18, a critical period of terminal Sertoli cell differentiation, mutant seminiferous tubules exhibited a disorganized germinal epithelium and delayed lumen formation"
+  - mp_id: MP:0002782
+    mp_label: abnormal testes secretion
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; AMH-Cre (Sertoli cell)"
+    reference: PMID:18243172
+    snippet: "suggest impaired apical secretion of the Sertoli cell"
+  - mp_id: MP:0002780
+    mp_label: decreased circulating testosterone level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; AMH-Cre (Sertoli cell)"
+    age: "adult"
+    reference: PMID:18243172
+    snippet: "adult mutant mice are fertile and show normal testicular morphology, although the testosterone levels are decreased"
+  - mp_id: MP:0001146
+    mp_label: abnormal testis morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; AMH-Cre (Sertoli cell)"
+    age: "adult"
+    reference: PMID:18243172
+    snippet: "adult mutant mice are fertile and show normal testicular morphology, although the testosterone levels are decreased"
+    note: "Early (P18) seminiferous defects; adult testicular morphology normal and mice fertile."
+
+  # ---- [29] PMID:34589087 Herta 2021 (LysM-Cre myeloid, pneumonia) ----
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; LysM-Cre (myeloid; mKLF4 KO)"
+    background: "C57BL/6J"
+    condition: "Streptococcus pneumoniae infection"
+    reference: PMID:34589087
+    snippet: "an impaired bacterial clearance from the lungs 24 hours after infection with S. pneumoniae"
+  - mp_id: MP:0008660
+    mp_label: increased interleukin-10 secretion
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; LysM-Cre (myeloid; mKLF4 KO)"
+    background: "C57BL/6J"
+    condition: "Streptococcus pneumoniae infection"
+    reference: PMID:34589087
+    snippet: "reduced levels of pro-inflammatory cytokines and increased levels of the anti-inflammatory cytokine interleukin (IL) 10 in bronchoalveolar lavage fluid and plasma"
+  - mp_id: MP:0014434
+    mp_label: decreased cytokine level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; LysM-Cre (myeloid; mKLF4 KO)"
+    background: "C57BL/6J"
+    condition: "Streptococcus pneumoniae infection"
+    reference: PMID:34589087
+    snippet: "reduced levels of pro-inflammatory cytokines and increased levels of the anti-inflammatory cytokine interleukin (IL) 10 in bronchoalveolar lavage fluid and plasma"
+    note: "Reduced pro-inflammatory cytokines."
+  - mp_id: MP:0009788
+    mp_label: increased susceptibility to bacterial infection induced morbidity/mortality
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; LysM-Cre (myeloid; mKLF4 KO)"
+    background: "C57BL/6J"
+    condition: "Streptococcus pneumoniae infection"
+    reference: PMID:34589087
+    snippet: "This results in higher rates of bacteremia, increased lung tissue damage, more severe symptoms of infection and reduced survival"
+
+  # ---- [31] PMID:20347813 Tetreault 2010 (ED-L2-Cre esophagus) ----
+  - mp_id: MP:0009583
+    mp_label: increased keratinocyte proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; ED-L2-Cre (squamous epithelium)"
+    reference: PMID:20347813
+    snippet: "Tissue-specific Klf4 knockout mice had increased basal cell proliferation and a delay in cellular maturation"
+  - mp_id: MP:0002656
+    mp_label: abnormal keratinocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; ED-L2-Cre (squamous epithelium)"
+    reference: PMID:20347813
+    snippet: "Tissue-specific Klf4 knockout mice had increased basal cell proliferation and a delay in cellular maturation"
+  - mp_id: MP:0000466
+    mp_label: esophageal epithelium hyperplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; ED-L2-Cre (squamous epithelium)"
+    age: "by 6 months"
+    reference: PMID:20347813
+    snippet: "these mice developed epithelial hypertrophy and subsequent dysplasia by 6 months of age"
+  - mp_id: MP:0002009
+    mp_label: preneoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; ED-L2-Cre (squamous epithelium)"
+    age: "by 6 months"
+    reference: PMID:20347813
+    snippet: "these mice developed epithelial hypertrophy and subsequent dysplasia by 6 months of age"
+    note: "Esophageal squamous dysplasia."
+
+  # ---- [34] PMID:38145289 Ritter 2024 (Agrp-Cre) ----
+  - mp_id: MP:0004889
+    mp_label: increased energy expenditure
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Agrp-Cre (Klf4Agrp-KO)"
+    reference: PMID:38145289
+    snippet: "Conditional deletion of Klf4 from Agrp-expressing cells (Klf4Agrp-KO mice) reduced Agrp mRNA and increased energy expenditure but had no effects on food intake or the relative abundance of Agrp isoforms in the ARC"
+  - mp_id: MP:0005449
+    mp_label: abnormal food intake
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Agrp-Cre (Klf4Agrp-KO)"
+    reference: PMID:38145289
+    snippet: "Conditional deletion of Klf4 from Agrp-expressing cells (Klf4Agrp-KO mice) reduced Agrp mRNA and increased energy expenditure but had no effects on food intake or the relative abundance of Agrp isoforms in the ARC"
+
+  # ---- [36] PMID:35852857 Penke 2022 (fibroblast Klf4, lung fibrosis) ----
+  - mp_id: MP:0006050
+    mp_label: pulmonary fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; fibroblast-specific Cre"
+    condition: "bleomycin-induced (transient) pulmonary fibrosis"
+    reference: PMID:35852857
+    snippet: "Conditional deletion of KLF4 from fibroblasts potentiated the peak degree of pulmonary fibrosis and abrogated the subsequent spontaneous resolution in a model of transient fibrosis"
+
+  # ---- [37] PMID:34750102 Malaab 2022 (fibroblast Klf4, SSc) ----
+  - mp_id: MP:0009932
+    mp_label: skin fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "fibroblast-specific Klf4 conditional knockout"
+    reference: PMID:34750102
+    snippet: "its conditional knockout in fibroblasts promotes a fibrotic phenotype"
+    note: "Abstract states a fibrotic phenotype generally, in a dermal-fibroblast/systemic-sclerosis context."
+
+  # ---- [39] PMID:36425528 Mastej 2022 (Cdh5-CreERT2 endothelial) ----
+  - mp_label: "endothelial-to-mesenchymal transition (EndMT)"
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Cdh5-CreERT2 (endothelial)"
+    condition: "tamoxifen"
+    reference: PMID:36425528
+    snippet: "Loss of EC-Klf4 in Rosa mT/mG ::Klf4 fl/fl ::Cdh5 CreERT2 engineered mice, increased Klf2 levels and these cells underwent EndMT"
+  - mp_id: MP:0001861
+    mp_label: lung inflammation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Cdh5-CreERT2 (endothelial)"
+    condition: "tamoxifen"
+    reference: PMID:36425528
+    snippet: "these mice harboring EndMT was also accompanied by lung inflammation, disruption of lung alveolar architecture, and pulmonary fibrosis"
+  - mp_id: MP:0001175
+    mp_label: abnormal lung morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Cdh5-CreERT2 (endothelial)"
+    condition: "tamoxifen"
+    reference: PMID:36425528
+    snippet: "these mice harboring EndMT was also accompanied by lung inflammation, disruption of lung alveolar architecture, and pulmonary fibrosis"
+  - mp_id: MP:0006050
+    mp_label: pulmonary fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4 fl/fl; Cdh5-CreERT2 (endothelial)"
+    condition: "tamoxifen"
+    reference: PMID:36425528
+    snippet: "these mice harboring EndMT was also accompanied by lung inflammation, disruption of lung alveolar architecture, and pulmonary fibrosis"
+
+no_phenotype:
+  - reference: PMID:27027284
+    reason: INTERVENTION_ONLY
+    note: "Endothelial Klf4 deletion prevents/rescues Krit1-driven cerebral cavernous malformations; no Klf4-alone phenotype reported."
+  - reference: PMID:31638600
+    reason: NO_PHENOTYPE_STATED
+    note: "Klf4 reported as a downstream mediator of hedgehog-driven TAM M2 polarization; no Klf4-deletion mouse phenotype stated."
+  - reference: PMID:37615937
+    reason: NO_PHENOTYPE_STATED
+    note: "KLF4 described as mediating MERTK/efferocytosis in trained alveolar macrophages; no stated Klf4-knockout phenotype."
+  - reference: PMID:33448926
+    reason: INTERVENTION_ONLY
+    note: "Only the combined Klf2+Klf4 block in limb mesenchyme is reported (double mutant); Klf4 alone not reported."
+  - reference: PMID:26670825
+    reason: NO_PHENOTYPE_STATED
+    note: "Reports Slurp1 gene-expression regulation by Klf4 in cornea; no organ-level phenotype with an MP term."
+  - reference: PMID:21531817
+    reason: NO_PHENOTYPE_STATED
+    note: "Mouse result is IFITM3 overexpression in colon mucosa of Villin-Cre;Klf4fl/fl; a molecular change with no MP term; remainder is human/cell data."
+  - reference: PMID:21600198
+    reason: INTERVENTION_ONLY
+    note: "Primarily a Klf5 study; Klf4 appears only in the Klf4;Klf5 co-ablation (double mutant), not reported alone."
+  - reference: PMID:40815670
+    reason: INTERVENTION_ONLY
+    note: "Reports effects of Flt3L + CD40-agonist treatment in pancreatic cancer; KLF4flox used only as a cDC2-ablation tool."
+  - reference: PMID:26977883
+    reason: INTERVENTION_ONLY
+    note: "Klf4 ablation modifies KrasG12D-driven pancreatic neoplasia; no Klf4-alone phenotype reported."
+  - reference: PMID:37490341
+    reason: NO_PHENOTYPE_STATED
+    note: "A Smad4 study; Klf4 is a downstream effector with no Klf4-deletion phenotype stated."
+  - reference: PMID:28910443
+    reason: DIFFERENT_MODEL
+    note: "About Klf5 corneal ablation; Klf4 appears only in an in vitro promoter assay."
+  - reference: PMID:36427304
+    reason: NO_PHENOTYPE_STATED
+    note: "Enforced/overexpressed KLF4 in CD8 T cells and expression correlations; no loss-of-function phenotype of the floxed model."
+  - reference: PMID:35735018
+    reason: DIFFERENT_MODEL
+    note: "Reports phenotypes of smooth-muscle MCP1 (Ccl2) deletion, a different gene; Klf4 not phenotyped in the abstract."
+  - reference: PMID:40072341
+    reason: NO_PHENOTYPE_STATED
+    note: "Abstract reports KLF2 (serous-cavity macrophage) phenotypes; a role for KLF4 in alveolar macrophages is only suggested."
+
+observations:
+  - kind: DISCORDANCE
+    summary: "Colon goblet cells: the constitutive germline null (PMID:12015290) shows a 90% decrease in colonic goblet cells at birth, whereas inducible intestinal deletion in adult gut (Vil-Cre-ERT2, PMID:21238454) finds Klf4 dispensable for goblet cell differentiation. The difference tracks developmental timing and germline-vs-adult deletion rather than a true contradiction."
+    phenotypes: [MP:0014222, MP:0003449]
+    references: [PMID:12015290, PMID:21238454]
+  - kind: BACKGROUND_EFFECT
+    summary: "Podocyte Klf4 deletion (PMID:29925693) causes spontaneous FSGS, renal failure and reduced survival on FVB/N, but on C57BL/6J produces disease only after a nephrotoxic-serum challenge (exacerbated crescents). The paper states this background dependence directly."
+    phenotypes: [MP:0005264, MP:0002743, MP:0003606, MP:0002083]
+    references: [PMID:29925693]
+  - kind: BACKGROUND_EFFECT
+    summary: "Both an inducible Rosa26CreER;Klf4fl/fl model on C57BL/6 and a spontaneous FSP-1-Cre;Klf4fl/fl model on BalB/c reduced tumor pulmonary metastasis (PMID:25417726). This is a difference in strain provenance (BalB/c is not the catalog C57BL/6J background), not a reported phenotypic difference."
+    phenotypes: [MP:0001273]
+    references: [PMID:25417726]
+  - kind: AGE_EFFECT
+    summary: "Sertoli-cell Klf4 deletion (AMH-Cre, PMID:18243172) disorganizes the seminiferous epithelium and delays lumen formation around postnatal day 18, but adult mutants have normal testicular morphology and are fertile; only decreased testosterone persists into adulthood."
+    phenotypes: [MP:0011750, MP:0001146, MP:0002780]
+    references: [PMID:18243172]
+  - kind: CONDITION_EFFECT
+    summary: "In Agrp-cell Klf4 deletion (PMID:38145289) the increased energy expenditure seen in chow-fed mice is masked by chronic high-fat-diet feeding, a context-dependent effect the paper notes explicitly."
+    phenotypes: [MP:0004889]
+    references: [PMID:38145289]
+  - kind: CATALOG_MISMATCH
+    summary: "Several ocular Mammalian Phenotype terms the catalog lists for this stock (e.g. decreased cornea stroma thickness MP:0003092, absent conjunctiva goblet cells MP:0013527, eyelids fail to open MP:0005176) derive, per PMID:21600198, from compound Klf4;Klf5;Pax6-cre double-mutant mice rather than Klf4 deletion alone, so they overstate the single-gene ocular phenotype."
+    phenotypes: [MP:0003092, MP:0013527, MP:0005176]
+    references: [PMID:21600198, MMRRC:029877-MU]
