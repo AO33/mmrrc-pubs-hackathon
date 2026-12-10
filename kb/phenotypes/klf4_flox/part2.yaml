@@ -1,0 +1,616 @@
+model: klf4_flox
+part: part2
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # [41] PMID:35483525 - endothelial-specific Klf4 deletion (Klf4ΔEC)
+  - mp_id: MP:0005325
+    mp_label: abnormal renal glomerulus morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4ΔEC (endothelial-specific Klf4 deletion)"
+    condition: "endothelial injury (eNOS knockout, aging, or Shiga-toxin 2)"
+    reference: PMID:35483525
+    snippet: "increases the susceptibility to glomerular endothelial injury and microangiopathy ... histologic features consistent with subacute TMA"
+    note: "glomerular microangiopathy/TMA appears only on a challenge"
+  # [43] PMID:37180153 - TEC-specific Klf4 deletion (Psmb11-iCre)
+  - mp_id: MP:0000703
+    mp_label: abnormal thymus morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)"
+    sex: female
+    reference: PMID:37180153
+    snippet: "Under steady-state conditions, Klf4 deletion had a minimal effect on TEC subsets and did not affect thymic architecture"
+    note: "steady state"
+  - mp_id: MP:0001824
+    mp_label: abnormal thymus involution
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)"
+    sex: female
+    condition: "late pregnancy"
+    reference: PMID:37180153
+    snippet: "pregnancy-induced thymic involution was much more pronounced in pregnant females lacking Klf4 expression in TECs"
+  - mp_id: MP:0009544
+    mp_label: abnormal thymus epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)"
+    sex: female
+    condition: "late pregnancy"
+    reference: PMID:37180153
+    snippet: "These mice displayed a substantial ablation of TECs with a more pronounced loss of thymocytes"
+  - mp_id: MP:0000715
+    mp_label: decreased thymocyte number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)"
+    sex: female
+    condition: "late pregnancy"
+    reference: PMID:37180153
+    snippet: "These mice displayed a substantial ablation of TECs with a more pronounced loss of thymocytes"
+  # [44] PMID:36584722 - Sp7-Cre; Klf4f/+ haploinsufficiency
+  - mp_id: MP:0004592
+    mp_label: small mandible
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Sp7-Cre; Klf4f/+ (haploinsufficiency)"
+    reference: PMID:36584722
+    snippet: "the Sp7-Cre; Klf4f/+ mice exhibited underdeveloped mandibles and insufficient elongation of the mandibular incisor when compared with Klf4f/+ and Sp7-Cre mice"
+  - mp_id: MP:0004830
+    mp_label: short incisors
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Sp7-Cre; Klf4f/+ (haploinsufficiency)"
+    reference: PMID:36584722
+    snippet: "underdeveloped mandibles and insufficient elongation of the mandibular incisor when compared with Klf4f/+ and Sp7-Cre mice"
+  - mp_id: MP:0004016
+    mp_label: decreased bone mass
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Sp7-Cre; Klf4f/+ (haploinsufficiency)"
+    reference: PMID:36584722
+    snippet: "the alveolar bone mass was significantly decreased in KLF4 deficient mice"
+  - mp_id: MP:0004985
+    mp_label: decreased osteoclast cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Sp7-Cre; Klf4f/+ (haploinsufficiency)"
+    reference: PMID:36584722
+    snippet: "the osteoclastogenesis in the alveolar bone of KLF4 deficient mice was attenuated, which was demonstrated by a diminished number of tartrate-resistant acid phosphatase positive (TRAP+), matrix metallopeptidase 9 positive (MMP9+), and cathepsin K positive (CTSK+) multinucleated osteoclasts"
+  # [45] PMID:18483411 - conditional SMC Klf4 ablation, carotid injury
+  - mp_id: MP:0004883
+    mp_label: abnormal vascular wound healing
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4-deficient (conditional gene ablation, smooth muscle)"
+    condition: "carotid artery injury"
+    reference: PMID:18483411
+    snippet: "Klf4 mutant mice exhibited enhanced neointimal formation in response to vascular injury caused by increased cellular proliferation in the media"
+  - mp_id: MP:0031510
+    mp_label: increased vascular smooth muscle cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4-deficient (conditional gene ablation, smooth muscle)"
+    condition: "carotid artery injury"
+    reference: PMID:18483411
+    snippet: "enhanced neointimal formation in response to vascular injury caused by increased cellular proliferation in the media but not an altered apoptotic rate"
+  # [47] PMID:21070761 - intestine-specific Klf4 deletion
+  - mp_id: MP:0000351
+    mp_label: increased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "intestine-specific Klf4 deletion (Klf4fl/fl)"
+    background: "C57BL/6"
+    reference: PMID:21070761
+    snippet: "both the rates of proliferation and migration of epithelial cells were increased in the small intestine of mutant mice"
+  - mp_id: MP:0011804
+    mp_label: increased cell migration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "intestine-specific Klf4 deletion (Klf4fl/fl)"
+    background: "C57BL/6"
+    reference: PMID:21070761
+    snippet: "both the rates of proliferation and migration of epithelial cells were increased in the small intestine of mutant mice"
+  - mp_id: MP:0014077
+    mp_label: ectopic Paneth cells
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "intestine-specific Klf4 deletion (Klf4fl/fl)"
+    background: "C57BL/6"
+    reference: PMID:21070761
+    snippet: "resulting in mispositioning of Paneth cells to the upper crypt region"
+  - mp_id: MP:0003449
+    mp_label: abnormal intestine goblet cell morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "intestine-specific Klf4 deletion (Klf4fl/fl)"
+    background: "C57BL/6"
+    reference: PMID:21070761
+    snippet: "failure of differentiation of goblet cells"
+    note: "colon"
+  # [49] PMID:17060454 - Klf4CN (Klf4-LoxP; Le-Cre), ocular
+  - mp_id: MP:0006000
+    mp_label: abnormal cornea epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4-LoxP; Le-Cre)"
+    reference: PMID:17060454
+    snippet: "the Klf4CN cornea consisted of three to four epithelial cell layers; swollen, vacuolated basal epithelial and endothelial cells; and edematous stroma"
+  - mp_id: MP:0005301
+    mp_label: abnormal cornea endothelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4-LoxP; Le-Cre)"
+    reference: PMID:17060454
+    snippet: "swollen, vacuolated basal epithelial and endothelial cells; and edematous stroma"
+  - mp_id: MP:0005300
+    mp_label: abnormal cornea stroma morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4-LoxP; Le-Cre)"
+    reference: PMID:17060454
+    snippet: "swollen, vacuolated basal epithelial and endothelial cells; and edematous stroma"
+  - mp_id: MP:0013527
+    mp_label: absent conjunctiva goblet cells
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4-LoxP; Le-Cre)"
+    reference: PMID:17060454
+    snippet: "The conjunctiva lacked goblet cells, and the anterior cortical lens was vacuolated in Klf4CN mice"
+  - mp_id: MP:0011697
+    mp_label: lens vacuoles
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4-LoxP; Le-Cre)"
+    reference: PMID:17060454
+    snippet: "the anterior cortical lens was vacuolated in Klf4CN mice"
+  - mp_id: MP:0020862
+    mp_label: increased cornea fragility
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4-LoxP; Le-Cre)"
+    reference: PMID:17060454
+    snippet: "Conditional deletion of the mouse Klf4 gene results in corneal epithelial fragility, stromal edema, and loss of conjunctival goblet cells"
+  # [51] PMID:24681655 - Villin-Cre; Klf4fl/fl, DSS colitis
+  - mp_id: MP:0008539
+    mp_label: decreased susceptibility to induced colitis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Villin-Cre; Klf4fl/fl (intestine-specific deletion)"
+    background: "C57BL/6"
+    condition: "dextran sodium sulfate (DSS)"
+    reference: PMID:24681655
+    snippet: "Compared with DSS-treated Klf4 mice, DSS-treated Klf4 mice were significantly less sensitive to DSS-induced colitis"
+  - mp_id: MP:0000351
+    mp_label: increased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Villin-Cre; Klf4fl/fl (intestine-specific deletion)"
+    background: "C57BL/6"
+    condition: "dextran sodium sulfate (DSS)"
+    reference: PMID:24681655
+    snippet: "DSS-treated Klf4 mice had increased proliferation relative to DSS-treated control mice"
+  # [52] PMID:25414097 - Klf4(ΔIS) intestinal deletion, gamma-irradiation
+  - mp_id: MP:0001658
+    mp_label: increased mortality induced by gamma-irradiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4(ΔIS) (intestinal epithelium-specific deletion)"
+    condition: "total-body γ-radiation"
+    reference: PMID:25414097
+    snippet: "Following irradiation, the Klf4(ΔIS) mice had significantly increased mortality compared with irradiated Klf4(fl/fl) mice"
+  - mp_id: MP:0000352
+    mp_label: decreased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4(ΔIS) (intestinal epithelium-specific deletion)"
+    condition: "total-body γ-radiation"
+    reference: PMID:25414097
+    snippet: "with the control mice having a higher proliferative activity than the Klf4(ΔIS) group"
+  - mp_id: MP:0006042
+    mp_label: increased apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4(ΔIS) (intestinal epithelium-specific deletion)"
+    condition: "total-body γ-radiation"
+    reference: PMID:25414097
+    snippet: "the irradiated Klf4(ΔIS) mice had a significantly higher number of crypt cells positive for apoptosis, p53, and p21 compared with irradiated Klf4(fl/fl) mice"
+  # [54] PMID:21398290 - Klf4CN conjunctiva, P14
+  - mp_id: MP:0013527
+    mp_label: absent conjunctiva goblet cells
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4CN (Klf4 conditional null)"
+    age: "postnatal day 14"
+    reference: PMID:21398290
+    snippet: "PN14 Klf4-conditional null (Klf4CN) mice, in which goblet cells are absent"
+  # [56] PMID:29631369 - SMC-specific Klf4 knockout, baseline
+  - mp_id: MP:0004937
+    mp_label: dilated heart
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "SMC-specific Klf4 knockout"
+    reference: PMID:29631369
+    snippet: "we observed a significant cardiac dilation in SMC Klf4 knockout mice before IRI as well as a reduction in peripheral resistance"
+    note: "baseline, before ischemia-reperfusion injury"
+  - mp_id: MP:0004879
+    mp_label: decreased systemic vascular resistance
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "SMC-specific Klf4 knockout"
+    reference: PMID:29631369
+    snippet: "a significant cardiac dilation in SMC Klf4 knockout mice before IRI as well as a reduction in peripheral resistance"
+    note: "baseline"
+  - mp_id: MP:0003070
+    mp_label: increased vascular permeability
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "SMC-specific Klf4 knockout"
+    reference: PMID:29631369
+    snippet: "microvascular tissue beds in SMC Klf4 knockout mice had gaps in lineage-traced SMC coverage along the resistance arteries and exhibited increased permeability"
+  - mp_id: MP:0005592
+    mp_label: abnormal vascular smooth muscle morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "SMC-specific Klf4 knockout"
+    reference: PMID:29631369
+    snippet: "gaps in lineage-traced SMC coverage along the resistance arteries"
+    note: "loss of SMC coverage of resistance arteries"
+  # [58] PMID:28589954 - KLF4 loss mimics WNT10A differentiation defect
+  - mp_id: MP:0002656
+    mp_label: abnormal keratinocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "KLF4 loss"
+    reference: PMID:28589954
+    snippet: "Human and mouse WNT10A mutant palmoplantar and tongue epithelia also display specific differentiation defects that are mimicked by loss of the transcription factor KLF4"
+    note: "KLF4 loss reproduces the palmoplantar/tongue epithelial differentiation defect of WNT10A mutants"
+  # [59] PMID:22384261 - tamoxifen-inducible Klf4 depletion (Klf4-CreERT)
+  - mp_id: MP:0014790
+    mp_label: increased intestine goblet cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Klf4 depletion (Klf4-CreERT)"
+    condition: "tamoxifen"
+    reference: PMID:22384261
+    snippet: "We found a significant increase in the number of goblet cells in the KLF4-deleted small intestine"
+  - mp_id: MP:0014077
+    mp_label: ectopic Paneth cells
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Klf4 depletion (Klf4-CreERT)"
+    condition: "tamoxifen"
+    reference: PMID:22384261
+    snippet: "The number and position of Paneth cells also changed"
+  - mp_id: MP:0000488
+    mp_label: abnormal intestinal epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-inducible Klf4 depletion (Klf4-CreERT)"
+    condition: "tamoxifen"
+    reference: PMID:22384261
+    snippet: "we found KLF4 depletion altered the morphology and polarity of the intestinal epithelial cells"
+  # [60] PMID:28549095 - Klf4Δ/ΔCE (Krt12-rtTA; Tet-O-Cre), doxycycline
+  - mp_id: MP:0006000
+    mp_label: abnormal cornea epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4Δ/ΔCE (Klf4LoxP/LoxP; Krt12-rtTA; Tet-O-Cre)"
+    condition: "doxycycline; corneal wounding"
+    reference: PMID:28549095
+    snippet: "the Klf4Δ/ΔCE cells that filled the gap failed to regain epithelial characteristics, as they displayed abnormal stratification"
+  - mp_id: MP:0012193
+    mp_label: increased keratinocyte migration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4Δ/ΔCE (Klf4LoxP/LoxP; Krt12-rtTA; Tet-O-Cre)"
+    condition: "doxycycline"
+    reference: PMID:28549095
+    snippet: "The Klf4Δ/ΔCE cells migrated faster, filling 93% of the debrided area within 16 hours compared with 61% in the WT"
+  - mp_id: MP:0009583
+    mp_label: increased keratinocyte proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4Δ/ΔCE (Klf4LoxP/LoxP; Krt12-rtTA; Tet-O-Cre)"
+    condition: "doxycycline; corneal wounding"
+    reference: PMID:28549095
+    snippet: "a 2.5-fold increase in the number of proliferative Ki67+ cells"
+  # [61] PMID:19412182 - Klf4-deficient, CD8 T cells
+  - mp_id: MP:0010838
+    mp_label: increased CD8-positive, alpha-beta memory T cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4-deficient"
+    reference: PMID:19412182
+    snippet: "Elf4- and Klf4-deficient mice accumulated CD8(+)CD44(hi) T cells during steady-state conditions"
+    note: "driver not named in abstract"
+  - mp_id: MP:0008049
+    mp_label: increased memory T cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4-deficient"
+    condition: "immunization"
+    reference: PMID:19412182
+    snippet: "and generated more memory T cells after immunization"
+  # [62] PMID:18375530 - B cell-specific Klf4 deletion
+  - mp_id: MP:0002459
+    mp_label: abnormal B cell physiology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "B cell-specific Klf4 deletion"
+    reference: PMID:18375530
+    snippet: "These mice exhibited normal B cell development and function with no evidence of a lowered activation threshold"
+  # [64] PMID:31337692 - myeloid/macrophage-specific Klf4 deletion, CKD models
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "myeloid/macrophage-specific Klf4 deletion"
+    condition: "nephrotoxic serum nephritis / unilateral ureteral obstruction"
+    reference: PMID:31337692
+    snippet: "macrophage-specific KLF4 deletion also exacerbated kidney fibrosis, with increased levels of collagen 1 and α-smooth muscle actin in the injured kidney"
+  - mp_id: MP:0002135
+    mp_label: abnormal kidney morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "myeloid/macrophage-specific Klf4 deletion"
+    condition: "nephrotoxic serum nephritis / unilateral ureteral obstruction"
+    reference: PMID:31337692
+    snippet: "exacerbated glomerular matrix deposition and tubular epithelial damage"
+  # [65] PMID:34893592 - alpha-SMA+ cell Klf4 reduction, lung fibrosis
+  - mp_id: MP:0006050
+    mp_label: pulmonary fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "α-SMA+ cell Klf4 reduction"
+    condition: "lung fibrogenesis"
+    reference: PMID:34893592
+    snippet: "KLF4 reduction in α-smooth muscle actin (SMA)+ cells non-cell autonomously exacerbates lung fibrosis by inducing macrophage accumulation"
+  # [69] PMID:24129709 - KLF4 deletion in retinal ganglion cells
+  - mp_id: MP:0030013
+    mp_label: enhanced central nervous system regeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "KLF4 deletion (retinal ganglion cells)"
+    reference: PMID:24129709
+    snippet: "The deletion of KLF4 in vivo induces axon regeneration of adult retinal ganglion cells (RGCs) via Janus kinase (JAK)-STAT3 signalling"
+  # [70] PMID:26241060 - cardiac-specific Klf4 deficiency
+  - mp_id: MP:0002082
+    mp_label: postnatal lethality
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "cardiac-specific, embryonic Klf4 deletion"
+    reference: PMID:26241060
+    snippet: "cardiac-specific, embryonic Klf4 deletion resulted in postnatal premature mortality, impaired mitochondrial biogenesis, and altered mitochondrial maturation"
+  - mp_id: MP:0014343
+    mp_label: abnormal myocardial fiber mitochondrial morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "cardiac-specific Klf4 deficiency"
+    condition: "aging or pressure overload"
+    reference: PMID:26241060
+    snippet: "marked alterations in mitochondrial shape, size, ultrastructure, and alignment"
+  # [71] PMID:24030402 - SM-specific Klf4 knockout, aortic aneurysm models
+  - mp_id: MP:0031273
+    mp_label: decreased susceptibility to induced aneurysm formation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "SM-specific Klf4 knockout (MYHCre; flx/flx)"
+    condition: "aortic elastase perfusion (also angiotensin II)"
+    reference: PMID:24030402
+    snippet: "SM-specific loss of 1 and 2 KLF4 alleles resulted in progressively greater protection using novel transgenic mice (MYHCre+ flx/flx, flx/wt, and wt/wt) in the elastase AAA model compared with control"
+  # [72] PMID:24812666 - podocyte-specific Klf4 deletion, adriamycin
+  - mp_id: MP:0002962
+    mp_label: increased urine protein level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "podocyte-specific Klf4 deletion"
+    condition: "adriamycin"
+    reference: PMID:24812666
+    snippet: "In mice harboring podocyte-specific deletion of Klf4, adriamycin-induced proteinuria was substantially exacerbated, although these animals displayed minimal phenotypical changes prior to adriamycin administration"
+    note: "near-normal before adriamycin"
+  # [74] PMID:20433848 - cardiomyocyte-specific Klf4 deletion (CM-K4KO), TAC
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "CM-K4KO (cardiomyocyte-specific Klf4 deletion)"
+    condition: "transverse aortic constriction (TAC)"
+    reference: PMID:20433848
+    snippet: "mice with cardiomyocyte-specific deletion of KLF4 (CM-K4KO) are highly sensitized to transverse aortic constriction (TAC) and exhibit high rates of mortality"
+  - mp_id: MP:0001625
+    mp_label: cardiac hypertrophy
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "CM-K4KO (cardiomyocyte-specific Klf4 deletion)"
+    condition: "transverse aortic constriction (TAC)"
+    reference: PMID:20433848
+    snippet: "CM-K4KO mice that survive TAC display severe pathologic cardiac hypertrophy characterized by increased cardiac mass"
+  - mp_id: MP:0005140
+    mp_label: decreased cardiac muscle contractility
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "CM-K4KO (cardiomyocyte-specific Klf4 deletion)"
+    condition: "transverse aortic constriction (TAC)"
+    reference: PMID:20433848
+    snippet: "severe pathologic cardiac hypertrophy characterized by increased cardiac mass, depressed LV systolic function, pulmonary congestion, cavity dilation and attenuated LV wall thickening"
+  - mp_id: MP:0004937
+    mp_label: dilated heart
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "CM-K4KO (cardiomyocyte-specific Klf4 deletion)"
+    condition: "transverse aortic constriction (TAC)"
+    reference: PMID:20433848
+    snippet: "depressed LV systolic function, pulmonary congestion, cavity dilation and attenuated LV wall thickening"
+  - mp_id: MP:0003141
+    mp_label: cardiac fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "CM-K4KO (cardiomyocyte-specific Klf4 deletion)"
+    condition: "transverse aortic constriction (TAC)"
+    reference: PMID:20433848
+    snippet: "CM-K4KO mice develop increased myocardial fibrosis and apoptotic cell death after TAC"
+  # [75] PMID:28167653 - Klf4-deficient embryos, lymphatic development
+  - mp_id: MP:0008778
+    mp_label: abnormal lymphangiogenesis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Klf4-deficient (embryos)"
+    age: "embryo"
+    reference: PMID:28167653
+    snippet: "mouse embryos deficient in Orai1, Klf2, or Klf4 showed a significantly reduced lymphatic density and impaired lymphatic development"
+  # [76] PMID:22155367 - Villin-Cre; Klf4(fl/fl), gastric antrum tumors
+  - mp_id: MP:0002009
+    mp_label: preneoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Villin-Cre(+); Klf4(fl/fl)"
+    background: "C57BL/6"
+    age: "35 to 80 weeks"
+    reference: PMID:22155367
+    snippet: "Preneoplasia formed progressively in the antrum in 35- to 80-week-old Villin-Cre(+);Klf4(fl/fl) mice"
+  - mp_id: MP:0010301
+    mp_label: increased stomach tumor incidence
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Villin-Cre(+); Klf4(fl/fl)"
+    background: "C57BL/6"
+    age: "80 weeks"
+    reference: PMID:22155367
+    snippet: "Gastric tumors developed in 29% of 80-week-old Villin-Cre(+);Klf4(fl/fl) mice, which were located exclusively in the lesser curvature of the antrum"
+  - mp_id: MP:0004499
+    mp_label: increased incidence of tumors by chemical induction
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Villin-Cre(+); Klf4(fl/fl)"
+    background: "C57BL/6"
+    condition: "N-methyl-N-nitrosourea (MNU)"
+    reference: PMID:22155367
+    snippet: "N-methyl-N-nitrosourea accelerated tumor formation, and tumors developed significantly more frequently in Villin-Cre(+);Klf4(fl/fl) mice than in control mice"
+  # [77] PMID:26113043 - tamoxifen-induced Klf4 knockout, lung
+  - mp_id: MP:0008014
+    mp_label: increased lung tumor incidence
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-induced Klf4 knockout"
+    condition: "tamoxifen"
+    reference: PMID:26113043
+    snippet: "Although Klf4 deletion alone or K-ras mutation alone can trigger lung tumor formation, Klf4 deletion combined with K-ras mutation significantly enhanced lung tumor formation"
+    note: "Klf4 deletion alone triggers lung tumors; K-ras compound not annotated"
+  - mp_id: MP:0001176
+    mp_label: abnormal lung development
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "tamoxifen-induced Klf4 knockout"
+    condition: "tamoxifen"
+    reference: PMID:26113043
+    snippet: "depletion of Klf4 altered the differentiation pattern in the developing lung"
+  # [79] PMID:28882480 - cardiac-specific KLF4 deficient, pressure overload
+  - mp_id: MP:0006138
+    mp_label: congestive heart failure
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "cardiac-specific KLF4 deficient"
+    condition: "pressure overload"
+    reference: PMID:28882480
+    snippet: "short-term administration of Nicotinamide Mononucleotide (NMN) successfully protected the mutant mice from pressure overload-induced heart failure"
+    note: "untreated model's phenotype; NMN rescue not annotated"
+  # [80] PMID:26471129 - Tek-Cre; Klf4 floxed (endothelial cKO), renal IRI
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tek-Cre; Klf4 floxed (endothelial Klf4 cKO)"
+    reference: PMID:26471129
+    snippet: "Klf4 cKO mice were phenotypically normal before surgery"
+    note: "baseline, before ischemia-reperfusion injury"
+  - mp_id: MP:0004041
+    mp_label: increased susceptibility to kidney reperfusion injury
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tek-Cre; Klf4 floxed (endothelial Klf4 cKO)"
+    condition: "renal ischemia-reperfusion injury"
+    reference: PMID:26471129
+    snippet: "after renal ischemia-reperfusion injury, Klf4 cKO mice exhibited elevated serum levels of urea nitrogen and creatinine and aggravated renal histology compared with those of Klf4 floxed controls"
+  - mp_id: MP:0005553
+    mp_label: increased circulating creatinine level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tek-Cre; Klf4 floxed (endothelial Klf4 cKO)"
+    condition: "renal ischemia-reperfusion injury"
+    reference: PMID:26471129
+    snippet: "Klf4 cKO mice exhibited elevated serum levels of urea nitrogen and creatinine and aggravated renal histology"
+  - mp_id: MP:0005565
+    mp_label: increased blood urea nitrogen level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tek-Cre; Klf4 floxed (endothelial Klf4 cKO)"
+    condition: "renal ischemia-reperfusion injury"
+    reference: PMID:26471129
+    snippet: "Klf4 cKO mice exhibited elevated serum levels of urea nitrogen and creatinine and aggravated renal histology"
+no_phenotype:
+  - reference: PMID:37128911
+    reason: INTERVENTION_ONLY
+    note: "SMC Klf4 deletion studied only on the Marfan (Fbn1C1041G/+) background; Klf4 deletion did not alter aneurysm growth or SMC phenotype modulation, and no Klf4-alone phenotype is reported."
+  - reference: PMID:23160196
+    reason: NO_PHENOTYPE_STATED
+    note: "In vivo EC overexpression and knockdown; abstract reports a mechanistic antiadhesive/antithrombotic role (p300 competition) but no concrete observed phenotype of the Klf4-deficient mouse."
+  - reference: PMID:27814941
+    reason: DIFFERENT_MODEL
+    note: "Abstract concerns an Nr4a1 super-enhancer deletion; MGI curated decreased Ly6Clow monocyte number (MP:0013026) for Klf4;Lyz2-cre from the full text, which the abstract does not state."
+  - reference: PMID:18469187
+    reason: NO_PHENOTYPE_STATED
+    note: "Microarray identification of Klf4 corneal target genes; corneal phenotype referenced from prior work, the data reported are molecular."
+  - reference: PMID:29056552
+    reason: DIFFERENT_MODEL
+    note: "Abstract is about endocardial Klf2 (not Klf4) and the KLF2-WNT9B axis in heart valve development."
+  - reference: PMID:26446956
+    reason: NO_PHENOTYPE_STATED
+    note: "Reports KLF4 expression in SMC progenitors in hypoxic pulmonary hypertension and that KLF4 is required for muscularization; no stated phenotype of a Klf4-deficient mouse."
+  - reference: PMID:27834190
+    reason: NO_PHENOTYPE_STATED
+    note: "Klf4 required for SMC reprogramming to AdvSca1 progenitors (lineage tracing/in vitro); no organismal phenotype of a Klf4-deficient mouse stated."
+  - reference: PMID:42481649
+    reason: DIFFERENT_MODEL
+    note: "Abstract is about Notch2 deficiency in CD11c cells (Notch2cKO) and dysbiosis-driven autoimmunity; Klf4fl/fl CD11cCre appears only in the methods strain list."
+  - reference: PMID:32243809
+    reason: NO_PHENOTYPE_STATED
+    note: "Abstract reports SMC-specific Tgfbr2 ablation causing aortic aneurysm on Apoe-/- background; Klf4 appears only within a compound strain (TGFβR2;KLF4iSMC-Apoe) in the methods."
+  - reference: PMID:26612856
+    reason: INTERVENTION_ONLY
+    note: "Endothelial Ccm1/Klf4 double knockout; Klf4 deletion reduces CCM lesions and mortality caused by Ccm1 loss (rescue of another model); no Klf4-alone phenotype."
+  - reference: PMID:27923814
+    reason: NO_PHENOTYPE_STATED
+    note: "Kawasaki disease EndoMT studied mainly in HUVECs/patient sera (KLF4-miR-483-CTGF axis); no stated organismal phenotype of a Klf4-deficient mouse."
+  - reference: PMID:27872905
+    reason: NO_PHENOTYPE_STATED
+    note: "Abstract concerns type I interferon-driven B cell depletion during chronic LCMV infection; Klf4 is not mentioned in the abstract."
+  - reference: PMID:26880805
+    reason: NO_PHENOTYPE_STATED
+    note: "Klf4 ablated in pancreatic cancer cells isolated from Klf4(flox/flox) mice; findings are cancer-cell stemness/CD44 and metastasis (in vitro/xenograft), not an organismal phenotype."
+observations:
+  - kind: CONDITION_EFFECT
+    summary: "Klf4 loss in vascular smooth muscle is harmful or protective depending on the vascular insult: conditional/SM-specific Klf4 deletion worsens neointima after carotid injury (PMID:18483411) yet protects against elastase/angiotensin-II aortic aneurysm (PMID:24030402), while baseline SMC Klf4 knockout causes resistance-artery and cardiac dysfunction (PMID:29631369). Direction depends on the injury model, not a single stock."
+    phenotypes: [MP:0004883, MP:0031273, MP:0005592]
+    references: [PMID:18483411, PMID:24030402, PMID:29631369]
+  - kind: DISCORDANCE
+    summary: "Intestinal goblet-cell response to Klf4 loss differs by segment and deletion scheme: villin-Cre full deletion gives failure of goblet-cell differentiation in the colon (PMID:21070761), whereas partial tamoxifen-inducible Klf4-CreERT depletion increases goblet-cell number in the small intestine (PMID:22384261). Likely explained by intestinal region and extent of deletion rather than a true conflict."
+    phenotypes: [MP:0003449, MP:0014790]
+    references: [PMID:21070761, PMID:22384261]
+  - kind: CONDITION_EFFECT
+    summary: "Cardiomyocyte/cardiac-specific Klf4 deletion leaves the heart largely normal until stressed, then sensitizes it: pressure overload or aging drives dysfunction and abnormal mitochondria (PMID:26241060), transverse aortic constriction drives hypertrophy, fibrosis and mortality (PMID:20433848), and pressure overload drives heart failure that NMN rescues (PMID:28882480)."
+    phenotypes: [MP:0001625, MP:0003141, MP:0006138]
+    references: [PMID:26241060, PMID:20433848, PMID:28882480]
+  - kind: CONDITION_EFFECT
+    summary: "Endothelial-specific Klf4 deletion causes glomerular endothelial injury and thrombotic microangiopathy only upon a challenge (eNOS knockout, aging to 52 weeks, or Shiga-toxin 2); the mice are otherwise unremarkable (PMID:35483525). Consistent with endothelial Klf4 cKO being normal at baseline but worse after renal ischemia-reperfusion (PMID:26471129)."
+    phenotypes: [MP:0005325, MP:0004041]
+    references: [PMID:35483525, PMID:26471129]
+  - kind: OTHER
+    summary: "Within one lung-fibrosis study Klf4 has opposing effects by mesenchymal cell type: KLF4 in PDGFR-β+ cells promotes fibrosis, whereas KLF4 loss in α-SMA+ cells exacerbates fibrosis (PMID:34893592). A cell-type-dependent effect to keep in mind when reading SMC-lineage Klf4 phenotypes."
+    phenotypes: [MP:0006050]
+    references: [PMID:34893592]
+
