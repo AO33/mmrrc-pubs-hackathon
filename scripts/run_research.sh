@@ -21,6 +21,13 @@
 #
 # A dry run costs nothing and exercises the whole path:
 #   ENABLE_MOCK_PROVIDER=true scripts/run_research.sh 032050_foxp3_dtr mock
+
+# Two knobs, both with a default that assumes you would rather have a report
+# than the most thorough run that never returns one:
+#   DR_MAX_ITERATIONS  research iterations (default 2; the provider's own
+#                      default is 5, and 5 does not finish inside DR_TIMEOUT)
+#   DR_TIMEOUT         seconds to wait for the provider (default 7200, its max)
+# Passing --param max_iterations=N or --timeout N yourself overrides either.
 #
 # Set DISMECH_DIR to a dismech checkout to reuse its reference and term caches,
 # which are large and already resolve most of the literature these reports cite.
@@ -120,17 +127,44 @@ case " $* " in
     *) timeout_args=(--timeout "${DR_TIMEOUT:-7200}") ;;
 esac
 
+# And the iteration count, which is the lever the paragraph above points at.
+# OpenScientist's own default is 5. No run of this template has ever survived
+# that many: the one that completed used 2 and took 135 minutes, which is
+# already past the ceiling above. Since the client cancels the provider's job
+# when its timeout expires, and a cancelled job leaves no partial report,
+# launching at 5 is usually launching for nothing.
+#
+# Only where the provider takes the parameter at all. The mock provider refuses
+# an unknown parameter outright ("Extra inputs are not permitted"), and the free
+# dry run documented at the top of this file goes through the same code path.
+iteration_args=()
+case " $* " in
+    *max_iterations*) ;;
+    *)
+        if "${client[@]}" providers --provider "$provider" --show-params 2>/dev/null |
+                grep -q max_iterations; then
+            iteration_args=(--param "max_iterations=${DR_MAX_ITERATIONS:-2}")
+        fi
+        ;;
+esac
+
 "$strainmech" prompt "$slug" > "$rendered"
 echo "prompt  -> $rendered"
 echo "report  -> $report"
 echo "caches  -> $ref_cache, $term_cache"
 echo "log     -> $report.log"
 [ "${#timeout_args[@]}" -gt 0 ] && echo "timeout -> ${timeout_args[1]}s"
+[ "${#iteration_args[@]}" -gt 0 ] && echo "iters   -> ${iteration_args[1]#max_iterations=}"
 
 # The ontology config is this repository's: a report about a mouse needs MP,
 # which dismech's own config does not list, and the stock registries have to be
 # named or every report comes back flagged over its own stock number. See
 # conf/dr_ontologies.yaml.
+# The optional arrays are expanded with ${a[@]+...} because macOS ships bash
+# 3.2, where "${empty[@]}" under `set -u` aborts the script rather than
+# expanding to nothing. Each of them is empty in an ordinary run: the dry run
+# documented above has no NCBI_EMAIL and a provider that takes no iteration
+# count, and it died here before this was written.
 "${client[@]}" research \
     --template "$rendered" \
     --provider "$provider" \
@@ -139,8 +173,9 @@ echo "log     -> $report.log"
     --validate-references \
     --validation-cache-dir "$ref_cache" \
     --validation-trust-cache \
-    "${email_args[@]}" \
+    ${email_args[@]+"${email_args[@]}"} \
     --ontology-config "$repo/conf/dr_ontologies.yaml" \
     --term-cache-dir "$term_cache" \
-    "${timeout_args[@]}" \
+    ${timeout_args[@]+"${timeout_args[@]}"} \
+    ${iteration_args[@]+"${iteration_args[@]}"} \
     "$@" 2>&1 | tee "$report.log"
