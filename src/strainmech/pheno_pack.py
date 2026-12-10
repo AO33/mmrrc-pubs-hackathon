@@ -73,7 +73,7 @@ def select(model: Model, stock_cited: int = 0, add_pmids: list[str] | None = Non
     return chosen
 
 
-def _catalog_block(model: Model, catalog: dict[int, dict], gqc: dict[int, dict], full: bool) -> list[str]:
+def _catalog_block(model: Model, catalog: dict[int, dict], gqc: dict[int, dict], full: bool, ontology=None) -> list[str]:
     lines = ["## 1. What the catalog says today", ""]
     for strain in model.strains:
         record = catalog[strain.mmrrc_id]
@@ -88,7 +88,9 @@ def _catalog_block(model: Model, catalog: dict[int, dict], gqc: dict[int, dict],
             lines.append(f"- GQC summary: {gqc[strain.mmrrc_id]['summary']}")
         lines.append(
             f"- Mammalian Phenotype terms in the catalog ({len(terms)}): "
-            + ("; ".join(f"{t['label']} ({t['id']})" for t in terms) if terms else "none")
+            # The catalog's bulk export pairs labels with the wrong identifiers after any label that
+            # contains a comma, so the label printed here is the ontology's own for the identifier.
+            + ("; ".join(f"{(ontology.label(t['id']) if ontology else '') or t['label']} ({t['id']})" for t in terms) if terms else "none")
         )
         table = record.get("mp_annotations", [])
         if table:
@@ -164,7 +166,7 @@ def build(
             f"Alleles of this model: {', '.join(f'`{a}`' for a in pheno_sources.model_alleles(model, catalog, online=False)) or 'see the strain names below'}",
             "",
         ]
-        lines += _catalog_block(model, catalog, gqc, full=index == 1)
+        lines += _catalog_block(model, catalog, gqc, full=index == 1, ontology=ontology)
         if index == 1:
             lines += [
                 "Annotate the catalog's phenotype text above as well (reference `MMRRC:<stock id>`), one row per phenotype statement.",
