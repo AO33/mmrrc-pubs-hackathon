@@ -1,0 +1,256 @@
+model: itga8_creert2
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # ---- Section 1: MMRRC catalog text (MMRRC:069930-UNC) ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous"
+    reference: MMRRC:069930-UNC
+    snippet: "Heterozygous mice are normal."
+    note: "catalog overall verdict for heterozygous mice"
+  - mp_id: MP:0002082
+    mp_label: postnatal lethality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: MMRRC:069930-UNC
+    snippet: "Breeding mice to homozygosity results in a postnatal lethal phenotype due to renal agenesis"
+  - mp_id: MP:0000520
+    mp_label: absent kidney
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: MMRRC:069930-UNC
+    snippet: "Breeding mice to homozygosity results in a postnatal lethal phenotype due to renal agenesis"
+    note: "renal agenesis"
+
+  # ---- [1] PMID:36424917 Itga8-CreERT2 generation; Srf deletion (Srf Itga8) ----
+  - mp_id: MP:0000740
+    mp_label: impaired smooth muscle contractility
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Srf (Srf Itga8)"
+    sex: both
+    condition: "tamoxifen"
+    reference: PMID:36424917
+    snippet: "Male and female Srf Itga8 mice exhibit vascular contractile incompetence"
+    note: "vascular smooth muscle"
+  - mp_id: MP:0002842
+    mp_label: increased systemic arterial blood pressure
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Srf (Srf Itga8)"
+    sex: male
+    condition: "tamoxifen; angiotensin II"
+    reference: PMID:36424917
+    snippet: "angiotensin II causes elevated blood pressure in wild type, but not Srf Itga8 , male mice"
+    note: "AngII did not raise BP in Srf Itga8 mice"
+  - mp_id: MP:0000477
+    mp_label: abnormal intestine morphology
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Srf (Srf Itga8)"
+    condition: "tamoxifen"
+    reference: PMID:36424917
+    snippet: "loss of Srf with Itga8-CreER T2 (Srf Itga8 ) yields viable mice with no evidence of intestinal pathology"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Srf (Srf Itga8)"
+    condition: "tamoxifen"
+    reference: PMID:36424917
+    snippet: "loss of Srf with Itga8-CreER T2 (Srf Itga8 ) yields viable mice with no evidence of intestinal pathology"
+    note: "viable, unlike the lethal Myh11-CreERT2 Srf knockout"
+
+  # ---- [2] PMID:37561588 YAP/TAZ deletion, aorta (i8-YT-KO) ----
+  - mp_id: MP:0010659
+    mp_label: abdominal aorta aneurysm
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1 fl/fl; Wwtr1 fl/fl (i8-YT-KO)"
+    condition: "tamoxifen"
+    reference: PMID:37561588
+    snippet: "i8-YT-KO mice spontaneously developed aneurysms in the abdominal aorta within 2 weeks of KO induction"
+  - mp_id: MP:0000740
+    mp_label: impaired smooth muscle contractility
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1 fl/fl; Wwtr1 fl/fl (i8-YT-KO)"
+    condition: "tamoxifen"
+    reference: PMID:37561588
+    snippet: "decreased contractile differentiation of SMCs and impaired vascular contractility"
+  - mp_id: MP:0002843
+    mp_label: decreased systemic arterial blood pressure
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1 fl/fl; Wwtr1 fl/fl (i8-YT-KO)"
+    condition: "tamoxifen"
+    reference: PMID:37561588
+    snippet: "partial loss of myocardin expression, reduced blood pressure, and edema"
+  - mp_id: MP:0001785
+    mp_label: edema
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1 fl/fl; Wwtr1 fl/fl (i8-YT-KO)"
+    condition: "tamoxifen"
+    reference: PMID:37561588
+    snippet: "partial loss of myocardin expression, reduced blood pressure, and edema"
+
+  # ---- [3] PMID:36714313 Cav1.2 deletion, lymphatic ----
+  - mp_id: MP:0010368
+    mp_label: abnormal lymphatic system physiology
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Cav1.2 f/f"
+    sex: both
+    condition: "tamoxifen"
+    reference: PMID:36714313
+    snippet: "its deletion using either Myh11-CreERT2 or Itga8-CreERT2 abolished spontaneous lymphatic contractions"
+    note: "spontaneous lymphatic contractions abolished; Cav1.2 deletion"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Cav1.2 f/f"
+    condition: "tamoxifen"
+    reference: PMID:36714313
+    snippet: "Itga8-CreERT2 ; Cav1.2 f/f mice survived for >80 days after induction and were in normal health until the time of sacrifice"
+    note: "Itga8-CreERT2 avoids the lethal visceral myopathy seen with Myh11-CreERT2"
+
+  # ---- [4] PMID:39625782 Prdm16 deletion (Prdm16SMKO) ----
+  - mp_id: MP:0002843
+    mp_label: decreased systemic arterial blood pressure
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Prdm16SMKO (VSMC-specific Prdm16-KO)"
+    condition: "tamoxifen"
+    reference: PMID:39625782
+    snippet: "BP in VSMC-specific Prdm16-KO (Prdm16SMKO) mice was significantly lower than that in control mice during the active period"
+    note: "lower during the active period"
+  - mp_id: MP:0011022
+    mp_label: abnormal circadian regulation of systemic arterial blood pressure
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Prdm16SMKO (VSMC-specific Prdm16-KO)"
+    condition: "tamoxifen"
+    reference: PMID:39625782
+    snippet: "significantly lower than that in control mice during the active period, resulting in aberrant BP circadian variation"
+  - mp_id: MP:0003026
+    mp_label: decreased vasoconstriction
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Prdm16SMKO (VSMC-specific Prdm16-KO)"
+    condition: "tamoxifen"
+    reference: PMID:39625782
+    snippet: "Mesenteric artery rings from Prdm16SMKO mice showed a reduced response to phenylephrine"
+
+  # ---- [6] PMID:37927241 YAP/TAZ deletion, urinary bladder ----
+  - mp_id: MP:0011799
+    mp_label: increased urinary bladder weight
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1/Wwtr1 (YAP/TAZ deletion)"
+    condition: "tamoxifen"
+    reference: PMID:37927241
+    snippet: "Bladder weights were increased (by ≈22%)"
+  - mp_id: MP:0000741
+    mp_label: impaired contractility of urinary bladder detrusor smooth muscle
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1/Wwtr1 (YAP/TAZ deletion)"
+    condition: "tamoxifen"
+    reference: PMID:37927241
+    snippet: "weaker contraction in response to myosin phosphatase inhibition (-36%) and muscarinic activation"
+  - mp_id: MP:0010138
+    mp_label: arteritis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Itga8-CreERT2; Yap1/Wwtr1 (YAP/TAZ deletion)"
+    condition: "tamoxifen"
+    reference: PMID:37927241
+    snippet: "arteries in the mucosa were inflamed"
+    note: "arteries in the bladder mucosa"
+
+  # ---- [7] PMID:40081573 Srf depletion, aging aorta (i8-SRF-KO) ----
+  - mp_id: MP:0000740
+    mp_label: impaired smooth muscle contractility
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "i8-SRF-KO (Itga8-CreERT2; Srf)"
+    age: "young mice"
+    condition: "tamoxifen"
+    reference: PMID:40081573
+    snippet: "reduction of the SRF regulon, including Mylk and Actg2, and impaired arterial contractility"
+    note: "arterial contractility"
+  - mp_id: MP:0001613
+    mp_label: abnormal vasodilation
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "i8-SRF-KO (Itga8-CreERT2; Srf)"
+    condition: "tamoxifen"
+    reference: PMID:40081573
+    snippet: "impaired arterial contractility, but left endothelial-dependent dilatation unaffected"
+    note: "endothelial-dependent dilatation unaffected"
+  - mp_id: MP:0010574
+    mp_label: dilated aorta
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "i8-SRF-KO (Itga8-CreERT2; Srf)"
+    condition: "tamoxifen"
+    reference: PMID:40081573
+    snippet: "Srf-depletion also increased aortic diameter and Alcian blue staining of the aortic media, which are cardinal features of aortopathy"
+  - mp_id: MP:0006278
+    mp_label: aortic aneurysm
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "i8-SRF-KO (Itga8-CreERT2; Srf)"
+    condition: "tamoxifen; angiotensin II"
+    reference: PMID:40081573
+    snippet: "i8-SRF-KO mice were protected from aortic lesions elicited by angiotensin II (AngII)"
+    note: "protected from AngII-elicited aortic lesions in an aneurysm model"
+
+  # ---- [8] PMID:42549503 Lmod1 deletion (Lmod1SMKO); cites stock 069930-UNC ----
+  - mp_id: MP:0005338
+    mp_label: atherosclerotic lesions
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lmod1SMKO (VSMC-restricted Lmod1 knockout, Itga8-CreERT2)"
+    condition: "tamoxifen; atherogenic regimen"
+    reference: PMID:42549503
+    snippet: "developed diffuse, occlusive coronary atherosclerosis with fibrous caps"
+    note: "coronary arteries"
+  - mp_id: MP:0005338
+    mp_label: atherosclerotic lesions
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "heterozygous Lmod1SMKO"
+    condition: "tamoxifen; atherogenic regimen"
+    reference: PMID:42549503
+    snippet: "Heterozygous Lmod1SMKO mice, with a comparable reduction in LMOD1, displayed no coronary artery disease"
+no_phenotype:
+  - reference: PMID:37289544
+    reason: DIFFERENT_MODEL
+    note: "About generating Myh11-driven Cre mice; Itga8-CreERT2 only mentioned among the toolkit, no phenotype of this model"
+observations:
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: "The founding paper maintains the Itga8-CreERT2 line strictly on C57BL/6J, refreshing the breeder colony every fifth generation to mitigate genetic drift and inadvertent substrain generation (PMID:36424917). This is a stated precaution, not an observed phenotype change; it rests on one full-text sentence and is relevant because the stock is congenic with up to 0.5% of the genome segregating for the 129S6 donor (GQC)."
+    references: [PMID:36424917]
+  - kind: CONDITION_EFFECT
+    summary: "Itga8-CreERT2-driven YAP/TAZ deletion produces SOX9 increase, proteoglycan/aggrecan accumulation and chondrogenic differentiation with aneurysm and SMC apoptosis in the aorta (PMID:37561588), but in the urinary bladder detrusor Sox9 did not increase and no chondrogenic differentiation was apparent, with only minimal detrusor change (PMID:37927241). Same driver and floxed genes; the difference is the organ studied (aorta vs bladder)."
+    phenotypes: [MP:0010659, MP:0011799]
+    references: [PMID:37561588, PMID:37927241]
+  - kind: OTHER
+    summary: "Across floxed genes, Itga8-CreERT2 avoids the lethal visceral/gastrointestinal smooth-muscle myopathy that Myh11-CreERT2 causes: Srf-KO mice are viable with no intestinal pathology (PMID:36424917), Cav1.2 f/f mice survive >80 days in normal health (PMID:36714313), and Lmod1SMKO mice survive (PMID:42549503). This reflects the driver's preferential vascular (not visceral) SMC activity rather than a floxed-gene phenotype."
+    phenotypes: [MP:0002083, MP:0000477]
+    references: [PMID:36424917, PMID:36714313, PMID:42549503]
+  - kind: OTHER
+    summary: "Zygosity effect within one paper: homozygous Lmod1SMKO mice develop occlusive coronary atherosclerosis under atherogenic conditions, whereas heterozygous Lmod1SMKO mice with a comparable reduction in LMOD1 show no coronary artery disease (PMID:42549503)."
+    phenotypes: [MP:0005338]
+    references: [PMID:42549503]
