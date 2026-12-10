@@ -552,18 +552,18 @@
       "share_earlier": 0.0339
     },
     {
-      "term": "Peptide Fragments",
-      "papers": 51,
-      "share": 0.0283,
-      "share_recent": 0.0065,
-      "share_earlier": 0.0426
-    },
-    {
       "term": "Astrocytes",
       "papers": 51,
       "share": 0.0283,
       "share_recent": 0.0227,
       "share_earlier": 0.0281
+    },
+    {
+      "term": "Peptide Fragments",
+      "papers": 51,
+      "share": 0.0283,
+      "share_recent": 0.0065,
+      "share_earlier": 0.0426
     },
     {
       "term": "Plaque, Amyloid",
@@ -580,13 +580,6 @@
       "share_earlier": 0.0068
     },
     {
-      "term": "Neuronal Plasticity",
-      "papers": 36,
-      "share": 0.02,
-      "share_recent": 0.013,
-      "share_earlier": 0.0232
-    },
-    {
       "term": "Memory",
       "papers": 36,
       "share": 0.02,
@@ -601,18 +594,18 @@
       "share_earlier": 0.0184
     },
     {
+      "term": "Neuronal Plasticity",
+      "papers": 36,
+      "share": 0.02,
+      "share_recent": 0.013,
+      "share_earlier": 0.0232
+    },
+    {
       "term": "Gastrointestinal Microbiome",
       "papers": 33,
       "share": 0.0183,
       "share_recent": 0.0421,
       "share_earlier": 0.0029
-    },
-    {
-      "term": "Tauopathies",
-      "papers": 31,
-      "share": 0.0172,
-      "share_recent": 0.0211,
-      "share_earlier": 0.0165
     },
     {
       "term": "Autophagy",
@@ -627,6 +620,13 @@
       "share": 0.0172,
       "share_recent": 0.0081,
       "share_earlier": 0.0242
+    },
+    {
+      "term": "Tauopathies",
+      "papers": 31,
+      "share": 0.0172,
+      "share_recent": 0.0211,
+      "share_earlier": 0.0165
     }
   ],
   "mesh_rising": [

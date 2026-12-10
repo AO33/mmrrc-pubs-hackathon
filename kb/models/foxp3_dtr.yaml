@@ -1,0 +1,1077 @@
+id: foxp3_dtr
+name: "Foxp3-DTR (DEREG), Tg(Foxp3-HBEGF/EGFP)23.2Spar"
+model_type: TOOL_STRAIN
+
+summary: >-
+  DEREG (MMRRC:032050-JAX) carries a BAC transgene that puts a simian diphtheria toxin receptor fused to
+  eGFP under the Foxp3 promoter, so Foxp3+ regulatory T cells can be labelled and then killed on demand
+  by diphtheria toxin. The untreated carrier has no phenotype: normal Treg frequency and number, normal
+  Foxp3 per cell, normal major leukocyte compartments, normal in vitro suppression. Every phenotype
+  attributed to this line is a phenotype of a toxin protocol, and the age at injection decides which one
+  appears — toxin on days 1 and 7 after birth gives scurfy-like multi-organ disease by day 21, while the
+  same depletion in an adult causes no autoimmunity because a DTR-negative Foxp3+ population reappears by
+  day 4 and refills the niche. The toxin is pathogenic in non-carriers, so a toxin-treated non-carrier arm
+  is required before any finding is attributed to Treg loss.
+
+strains:
+  - mmrrc_id: MMRRC:032050-JAX
+    rrid: RRID:MMRRC_032050-JAX
+    strain_designation: "B6J.B6NCrl-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax"
+    background: "C57BL/6J, incipient congenic with C57BL/6NCrl donor segregating"
+    gqc_summary: >-
+      Incipient congenic strain carrying a HBEGF/EGFP transgene under the Foxp3 promoter on C57BL/6J
+      background. The donor background (C57BL/6NCrl) is also present in other chromosomes. C57BL/6J was
+      detected with diagnostic alleles. The genome of this strain is not fully replicable because up to
+      2.3% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA
+      G3 2024 pipeline using 2 samples genotyped in 2025.
+    notes: >-
+      Also listed as C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax. The literature almost never prints the
+      official HBEGF symbol: it writes the MGI synonym Tg(Foxp3-DTR/EGFP)23.2Spar, and the founder
+      designation 23.2Spar places roughly 2.6 times as many papers on this allele as every stock-number,
+      RRID and official-symbol channel together. The bare number 032050 is also printed in the literature
+      for TREDT960I, an unrelated myotonic dystrophy line, so a five-digit number must not be trusted
+      without its sentence. The allele is on a genetic background different from the one on which it was
+      first characterised.
+
+genetic_components:
+  - name: "Tg(Foxp3-HBEGF/EGFP)23.2Spar"
+    component_type: REPORTER_OR_DEPLETION_CASSETTE
+    genes:
+      - preferred_term: "mouse Foxp3 (forkhead box P3)"
+        term:
+          id: MGI:1891436
+          label: "Foxp3"
+    regulatory_elements: >-
+      Endogenous Foxp3 promoter and enhancer regions carried on bacterial artificial chromosome
+      RP23-267C15, about 150 kb and containing at least ten mouse genes
+    description: >-
+      A simian diphtheria toxin receptor (HBEGF) fused to eGFP, with an SV40 polyadenylation signal,
+      targeted into the first exon of the Foxp3 locus on the BAC. Transcription and translation from the
+      BAC's own Foxp3 locus is disabled, so the transgene does not make the animal a Foxp3 mutant: the
+      endogenous locus is intact and normally regulated. The system is selective because the mouse HBEGF
+      ortholog does not bind diphtheria toxin, so only transgene-bearing cells die. MGI allele
+      MGI:3849080; integration site not determined (MGI chromosome "UN") and copy number not reported.
+      Founder line 23.2 was selected for high transgene expression and is the line deposited.
+    evidence:
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The RP23-267C15 bacterial artificial chromosome (BAC) containing at least ten mouse genes was
+          obtained. This BAC was modified by targeting a simian diphtheria toxin receptor-enhanced green
+          fluorescent protein (DTR-eGFP) fusion protein and an SV40 polyA element into the first exon of
+          the Foxp3 (forkhead box P3) locus: none of the other loci on the BAC were mutated.
+        explanation: Catalog describes the BAC, the DTR-eGFP cassette and its insertion into Foxp3 exon 1.
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The donating investigator reports that transcription/translation from the BAC Foxp3 locus is disabled."
+        explanation: The transgene carries a Foxp3 locus that is not expressed, so the carrier is not a Foxp3 mutant.
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We describe the generation of bacterial artificial chromosome-transgenic mice termed "depletion
+          of regulatory T cell" (DEREG) mice expressing a diphtheria toxin (DT) receptor-enhanced green
+          fluorescent protein fusion protein under the control of the foxp3 gene locus, allowing selective
+          and efficient depletion of Foxp3+ T reg cells by DT injection.
+        explanation: The originating paper states the construct and what it is for.
+
+modeled_conditions:
+  - name: "IPEX syndrome (sufficiency of regulatory T cell loss)"
+    disease_term:
+      preferred_term: "IPEX syndrome"
+      term:
+        id: MONDO:0010580
+        label: "immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome"
+    dismech_entry: IPEX_Syndrome
+    relationship: TOOL_FOR
+    description: >-
+      Used to ask whether losing Foxp3+ regulatory T cells is by itself enough to produce the scurfy-like
+      multi-organ autoimmune phenotype, a question no Foxp3 mutant can answer on its own, because in a
+      mutant the cells and the transcription factor are lost together. It is a tool for the sufficiency
+      claim, not a model of the human genetic lesion.
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          However, it is unclear whether dysfunction or a lack of T reg cells is etiologically involved in
+          scurfy pathogenesis and its human correlate, the IPEX syndrome.
+        explanation: States the IPEX question the line was built to answer.
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Thus, these data provide experimental evidence that the absence of Foxp3+ T reg cells is indeed
+          sufficient to induce a scurfy-like phenotype.
+        explanation: The sufficiency claim is what this line contributes that a Foxp3 mutant cannot.
+
+mechanisms:
+  - name: "Diphtheria toxin receptor expressed from the Foxp3 locus in regulatory T cells"
+    description: >-
+      DTR-eGFP is expressed under Foxp3's own regulatory control, mainly in CD25+CD4+ T cells, and is
+      absent from thymic epithelium, B220+ and CD8+ cells. This makes Foxp3+ regulatory T cells, and only
+      those cells, sensitive to diphtheria toxin. In the untreated animal this is a label and nothing more.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "regulatory T cell"
+        term:
+          id: CL:0000815
+          label: "regulatory T cell"
+    downstream:
+      - target: "Toxin-induced ablation of Foxp3+ regulatory T cells"
+        description: Toxin administration kills the cells that carry the receptor.
+    evidence:
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Specifically, EGFP expression (via FACS) is observed mainly in CD25+CD4+ T cells, and allows
+          specific detection of Foxp3+ regulatory T cell populations.
+        explanation: Catalog states where the cassette is expressed.
+
+  - name: "Toxin-induced ablation of Foxp3+ regulatory T cells"
+    description: >-
+      Diphtheria toxin ablates Foxp3+CD4+ regulatory T cells with no apparent effect on CD25+ effector T
+      cells. Depletion reaches up to 90 percent at seven days of daily 1 µg dosing in the originating
+      report and around 95 percent in the originating laboratory's later account, measured in spleen and
+      lymph node, with thymus and Peyer's patches described as similar. It is partial by construction: the
+      residual fraction is the DTR-negative population that drives the rebound.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "regulatory T cell"
+        term:
+          id: CL:0000815
+          label: "regulatory T cell"
+    locations:
+      - preferred_term: "spleen"
+        term:
+          id: UBERON:0002106
+          label: "spleen"
+      - preferred_term: "lymph node"
+        term:
+          id: UBERON:0000029
+          label: "lymph node"
+    downstream:
+      - target: "Loss of peripheral tolerance under challenge"
+        description: With the cells gone, self- and allergen-reactive effector responses are released.
+      - target: "DTR-negative Foxp3+ rebound that ends the depleted window"
+        description: The surviving receptor-negative fraction expands and refills the niche.
+    evidence:
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Diphtheria toxin (DT) administration results in ablation of Foxp3+CD4+ T reg cells with no
+          apparent affect on CD25+ effector T cells.
+        explanation: Catalog states the ablation and its selectivity.
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Around 95% of Foxp3(+) Treg cells can be specifically depleted in bacterial artifical chromosome
+          (BAC)-transgenic Depletion of REGulatory T cells (DEREG) mice through diphtheria toxin (DT)
+          treatment.
+        explanation: The originating laboratory's figure for depletion efficiency.
+
+  - name: "DTR-negative Foxp3+ rebound that ends the depleted window"
+    description: >-
+      By day 4 after toxin a GFP-negative Foxp3+ population emerges that lacks the DTR transgene and
+      resists further toxin, and in adults Treg numbers rebound within two weeks of the last injection.
+      These cells, named diTregs, carry slightly higher Nrp-1 and Helios than eGFP+ Tregs. The rebound is
+      reported as absent in neonates, which is why the neonatal and adult protocols give opposite
+      outcomes. Any adult result collected more than about four days after the last injection is a result
+      in a mouse that has regulatory T cells, of a kind that cannot be depleted a second time.
+    biological_scale: CELLULAR
+    cell_types:
+      - preferred_term: "regulatory T cell"
+        term:
+          id: CL:0000815
+          label: "regulatory T cell"
+    downstream:
+      - target: "Adult depletion does not break tolerance"
+        description: The refilled niche restrains autoimmunity in the unchallenged adult.
+    evidence:
+      - reference: PMID:24642426
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          However, by day 4 post-DT administration, a GFP(-) Foxp3(+) Treg population emerged that lacked
+          expression of the DTR transgene and was resistant to further depletion by additional DT
+          treatment.
+        explanation: Times the rebound and states that it cannot be depleted again.
+      - reference: PMID:24642426
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Our results demonstrate that Treg depletion in DEREG mice is transient"
+        explanation: The depletion is a window, not a state.
+      - reference: PMID:25050936
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Our results show that after depletion, the Treg niche is rapidly refilled by a population of
+          DT-insensitive Tregs (diTregs)
+        explanation: Names the refilling population and states that it is toxin-insensitive.
+
+  - name: "Loss of peripheral tolerance under challenge"
+    description: >-
+      With regulatory T cells absent, tolerance fails in systems where it otherwise holds: depletion
+      during the priming phase exacerbates allergic airway inflammation, depletion breaks tolerance to
+      type VII collagen in otherwise resistant H2b mice, and depletion produces spontaneous autoimmune
+      orchitis with antibody to a normally tolerated testis antigen. Each demonstration needs an added
+      challenge on top of depletion.
+    biological_scale: ORGANISM
+    biological_processes:
+      - preferred_term: "tolerance induction"
+        term:
+          id: GO:0002507
+          label: "tolerance induction"
+    downstream:
+      - target: "Scurfy-like multi-organ autoimmune attack in the neonate"
+        description: In the neonatal window, released effector responses attack several organs at once.
+    evidence:
+      - reference: PMID:20544727
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we observed that depletion of Treg during the priming phase of an active immune response led to
+          a dramatic exacerbation of allergic airway inflammation in mice
+        explanation: Tolerance to an inhaled antigen fails when Tregs are absent at priming.
+      - reference: PMID:42826480
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we show that transient Treg depletion breaks tolerance and induces skin blistering in otherwise
+          PD-resistant H2b mice.
+        explanation: A resistant genotype becomes susceptible, a direct test of Treg-maintained tolerance.
+      - reference: PMID:35693780
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Treg-depletion in the DEREG mice that express diphtheria toxin receptor on the Foxp3 promoter
+          results in spontaneous experimental autoimmune orchitis (EAO) and Ab to LDH3.
+        explanation: Tolerance to an exposed tissue antigen requires continuous Treg presence.
+
+  - name: "Scurfy-like multi-organ autoimmune attack in the neonate"
+    description: >-
+      Toxin on days 1 and 7 after birth produces, by day 21, simultaneous inflammatory disease in spleen,
+      lymph node, skin, lung and pancreatic islets. This is the single experiment in which this line
+      produces a multi-organ autoimmune phenotype, and it is the basis of the sufficiency claim.
+    biological_scale: ORGANISM
+    onset: "postnatal day 21"
+    downstream:
+      - target: "Splenomegaly after neonatal depletion"
+        description: Lymphoproliferation enlarges the spleen.
+      - target: "Lymphadenopathy after neonatal depletion"
+        description: Lymphoproliferation enlarges the lymph nodes.
+      - target: "Severe skin inflammation after neonatal depletion"
+        description: Effector infiltration of the dermis with epidermal hyperplasia.
+      - target: "Lung inflammation after neonatal depletion"
+        description: Peribronchial and perivascular infiltrate.
+      - target: "Insulitis after neonatal depletion"
+        description: Islet infiltration and destruction.
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: The multi-organ outcome of the neonatal protocol, in one sentence.
+
+  - name: "Adult depletion does not break tolerance"
+    description: >-
+      The same depletion in an unchallenged adult causes no autoimmunity, which the originating laboratory
+      reports as an unexplained negative result and later attributes to Treg homeostasis: a few
+      toxin-insensitive cells repopulate the niche. Crossing to Foxp3-GFP cripples that homeostasis and
+      converts adult depletion into rapid autoimmunity, which is evidence that the rebound, and not an
+      age-dependent difference in the effector compartment, is what protects the adult.
+    biological_scale: ORGANISM
+    evidence:
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "However, Treg-cell depletion fails to cause autoimmunity in adult DEREG mice for unclear reasons."
+        explanation: The adult negative result, stated by the originating laboratory.
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          is caused by defective Treg-cell homeostasis, preventing few DT-insensitive Treg cells from
+          repopulating the niche after Treg-cell depletion
+        explanation: Attributes the adult protection to repopulation by toxin-insensitive cells.
+
+  - name: "Diphtheria toxin toxicity independent of the transgene"
+    description: >-
+      The toxin is pathogenic in animals that do not carry the receptor. Under chronic systemic viral
+      infection it killed nearly all treated wild-type as well as DEREG mice, and the authors conclude
+      that toxin-treated wild-type controls are required. Long-term administration raises a neutralising
+      anti-toxin antibody response that abrogates the depletion. Any phenotype reported without a
+      toxin-treated non-carrier arm is uninterpretable.
+    biological_scale: ORGANISM
+    evidence:
+      - reference: PMID:24642426
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Furthermore, following a chronic systemic viral infection, DT treatment resulted in nearly 100%
+          mortality in both WT and DEREG mice while the PBS-treated controls survived.
+        explanation: The toxin alone is lethal in this setting, in non-carriers as much as carriers.
+      - reference: PMID:28074191
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          long-term administration of DT induces a humoral immune response with an appropriate production
+          of anti-DT antibodies that can inactivate DT
+        explanation: Repeated dosing neutralises the toxin, so a long protocol stops depleting.
+
+phenotypes:
+  - name: "Normal regulatory T cell compartment in the untreated carrier"
+    description: >-
+      The untreated hemizygous carrier is viable and fertile, with Treg frequency and total number,
+      Foxp3 level per cell, major leukocyte compartments and in vitro suppressive capacity all comparable
+      to wild type. It differs from a non-carrier by eGFP. This is a finding in its own right and the
+      reason no phenotype of this line can be read without its protocol.
+    genotype: "hemizygous (Tg/0), untreated"
+    notes: >-
+      No intervention is recorded here, and that absence is the claim: this is the only block of this
+      card's phenotypes that describes an animal nothing was done to.
+    evidence:
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Mice hemizygous for the "depletion of regulatory T cell" (DEREG) BAC transgene are viable and
+          fertile, with expression of a simian diphtheria toxin receptor-enhanced green fluorescent
+          protein (DTR-eGFP) fusion protein under control of the endogenous Foxp3 (forkhead box P3)
+          promoter/enhancer regions on the BAC transgene.
+        explanation: Catalog reports the untreated carrier as viable, fertile and simply labelled.
+
+  - name: "Decreased regulatory T cell number"
+    phenotype_term:
+      preferred_term: "decreased regulatory T cell number"
+      term:
+        id: MP:0004974
+        label: "decreased regulatory T cell number"
+    description: >-
+      Flow cytometry of CD4+Foxp3+ and eGFP+ cells in spleen and lymph node shows depletion of up to 90
+      percent after seven days in the originating report and around 95 percent in the later account from
+      the same laboratory. The deficit is partial and temporary; the residual fraction is receptor-negative.
+    intervention: "Diphtheria toxin 1 µg i.p. per animal per day for 4 to 6 consecutive days, from 6 weeks of age"
+    onset: "6 weeks (adult protocol)"
+    genotype: "hemizygous (Tg/0)"
+    evidence:
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Around 95% of Foxp3(+) Treg cells can be specifically depleted in bacterial artifical chromosome
+          (BAC)-transgenic Depletion of REGulatory T cells (DEREG) mice through diphtheria toxin (DT)
+          treatment.
+        explanation: Depletion efficiency in the adult protocol.
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Diphtheria toxin (DT) administration results in ablation of Foxp3+CD4+ T reg cells with no
+          apparent affect on CD25+ effector T cells.
+        explanation: Catalog states the ablation and that effector T cells are spared.
+
+  - name: "DTR-negative Foxp3+ rebound population"
+    description: >-
+      A GFP-negative Foxp3+ population emerges by day 4 after toxin, lacks the DTR transgene and resists
+      further toxin. It is the reason the depleted window in an adult is about four days long, and the
+      reason a second course does not work.
+    intervention: "Diphtheria toxin, any adult course; the population is counted from day 4 after the first injection"
+    onset: "day 4 after the first injection"
+    genotype: "hemizygous (Tg/0)"
+    evidence:
+      - reference: PMID:24642426
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          However, by day 4 post-DT administration, a GFP(-) Foxp3(+) Treg population emerged that lacked
+          expression of the DTR transgene and was resistant to further depletion by additional DT
+          treatment.
+        explanation: Reports the rebound population, its timing and its toxin resistance.
+
+  - name: "Splenomegaly after neonatal depletion"
+    phenotype_term:
+      preferred_term: "enlarged spleen"
+      term:
+        id: MP:0000691
+        label: "enlarged spleen"
+    description: >-
+      Enlarged spleen at day 21 after neonatal depletion, with increased red pulp and increased white pulp
+      on histology. Reported descriptively: no spleen weight, spleen-to-body-weight ratio or cell count is
+      given, so the magnitude is unknown.
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    onset: "postnatal day 21"
+    genotype: "hemizygous (Tg/0), involves C57BL/6NCrl"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Names splenomegaly as part of the neonatal depletion phenotype.
+
+  - name: "Lymphadenopathy after neonatal depletion"
+    phenotype_term:
+      preferred_term: "enlarged lymph nodes"
+      term:
+        id: MP:0000702
+        label: "enlarged lymph nodes"
+    description: >-
+      Enlarged lymph nodes with increased cellularity and nodal hyperplasia at day 21 after neonatal
+      depletion. No cell count value is given in the abstract.
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    onset: "postnatal day 21"
+    genotype: "hemizygous (Tg/0), involves C57BL/6NCrl"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Names lymphadenopathy as part of the neonatal depletion phenotype.
+
+  - name: "Severe skin inflammation after neonatal depletion"
+    phenotype_term:
+      preferred_term: "skin inflammation"
+      term:
+        id: MP:0004947
+        label: "skin inflammation"
+    description: >-
+      Severe skin inflammation with epidermal hyperplasia and a dense dermal lymphocyte infiltrate at day
+      21 after neonatal depletion. There is no barrier-function measurement, no transepidermal water loss,
+      no pruritus readout, no serum IgE and no clinical scoring, so this is a histological finding and not
+      a dermatitis phenotype in the clinical sense.
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    onset: "postnatal day 21"
+    genotype: "hemizygous (Tg/0), involves C57BL/6NCrl"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Names severe skin inflammation as part of the neonatal depletion phenotype.
+
+  - name: "Lung inflammation after neonatal depletion"
+    phenotype_term:
+      preferred_term: "increased susceptibility to pulmonary inflammation"
+      term:
+        id: MP:0001861
+        label: "lung inflammation"
+    description: >-
+      Peribronchial and perivascular infiltrate with altered pulmonary alveolus morphology at day 21 after
+      neonatal depletion. Annotated by MGI from the originating paper; the finding is in the paper's
+      histology across 12 organs rather than in its abstract.
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    onset: "postnatal day 21"
+    genotype: "hemizygous (Tg/0), involves C57BL/6NCrl"
+    notes: >-
+      Lung is not an IPEX organ, and this row is kept because it is part of the multi-organ attack, not
+      because it aligns with a human feature.
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms
+        explanation: The scurfy-like syndrome whose organ list MGI annotates from this paper, lung included.
+
+  - name: "Insulitis after neonatal depletion"
+    phenotype_term:
+      preferred_term: "insulitis"
+      term:
+        id: MP:0004031
+        label: "insulitis"
+    description: >-
+      Islet infiltration and destruction at day 21 after neonatal depletion. Blood glucose, insulin and
+      C-peptide were never measured in this stock, so insulitis here is islet autoimmunity and not overt
+      diabetes.
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    onset: "postnatal day 21"
+    genotype: "hemizygous (Tg/0), involves C57BL/6NCrl"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Names insulitis as part of the neonatal depletion phenotype.
+
+  - name: "Aggravated allergic airway inflammation"
+    description: >-
+      Depletion during the priming phase of an ovalbumin sensitisation model dramatically exacerbates
+      allergic airway inflammation, measured by bronchoalveolar lavage differential, serum IgE and IgG1,
+      draining lymph node cytokines and lung histology. This is the only IgE measurement in the corpus and
+      it is made under allergen challenge, not after depletion alone.
+    intervention: "Diphtheria toxin during the sensitisation (priming) phase of an ovalbumin airway model, in the adult"
+    genotype: "hemizygous (Tg/0)"
+    evidence:
+      - reference: PMID:20544727
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we observed that depletion of Treg during the priming phase of an active immune response led to
+          a dramatic exacerbation of allergic airway inflammation in mice
+        explanation: Depletion at priming exacerbates the allergic response.
+
+  - name: "Skin blistering after tolerance breaks in a resistant background"
+    description: >-
+      Transient depletion breaks tolerance to type VII collagen and induces skin blistering in H2b mice
+      that are otherwise resistant to the disease, predominantly in females. A resistant genotype becoming
+      susceptible is a direct test of Treg-maintained peripheral tolerance.
+    intervention: "Transient diphtheria toxin depletion before type VII collagen immunisation, in the adult"
+    genotype: "hemizygous (Tg/0), H2b"
+    evidence:
+      - reference: PMID:42826480
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we show that transient Treg depletion breaks tolerance and induces skin blistering in otherwise
+          PD-resistant H2b mice.
+        explanation: Depletion converts a resistant background into a susceptible one.
+
+  - name: "Spontaneous autoimmune orchitis"
+    description: >-
+      Depletion produces experimental autoimmune orchitis with antibody to LDH3, against a testis antigen
+      that is normally tolerated. Male only.
+    intervention: "Diphtheria toxin depletion in the adult male; no immunisation required"
+    genotype: "hemizygous (Tg/0)"
+    evidence:
+      - reference: PMID:35693780
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Treg-depletion in the DEREG mice that express diphtheria toxin receptor on the Foxp3 promoter
+          results in spontaneous experimental autoimmune orchitis (EAO) and Ab to LDH3.
+        explanation: Loss of tolerance to a tissue antigen with no added challenge.
+
+  - name: "Intestinal inflammation with a shift in gut microbiota"
+    description: >-
+      Twenty days after depletion the gut shows intestinal inflammation and an increased relative abundance
+      of Firmicutes. This is the nearest thing in the corpus to an enteropathy readout, and it is a
+      microbial-composition and histology result rather than a measurement of secretory diarrhoea.
+    intervention: "Diphtheria toxin depletion in the adult; stool and histology read 20 days later"
+    onset: "20 days after depletion"
+    genotype: "hemizygous (Tg/0)"
+    evidence:
+      - reference: PMID:31755554
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Treg cell depletion in DEREG mice was accompanied by an increase in the relative abundance of the
+          phylum Firmicutes and by intestinal inflammation in DEREG mice 20 days after Treg cell depletion
+        explanation: Depletion moves both the microbiome and gut histology.
+
+human_alignment:
+  - dismech_entry: IPEX_Syndrome
+    target: "FOXP3 Loss and Regulatory T Cell Deficiency"
+    relationship: PERTURBS
+    fidelity: MODERATE
+    intervention: "Diphtheria toxin 1 µg i.p. daily for 4 to 6 days from 6 weeks of age; the deficiency holds for about 4 days after the last dose"
+    description: >-
+      Toxin given to a carrier ablates Foxp3+ regulatory T cells by 90 to 95 percent in spleen and lymph
+      node, producing the Treg-deficiency half of this node on demand. It does not produce the FOXP3-loss
+      half: the endogenous Foxp3 locus is intact, normally regulated, and expressed at wild-type levels in
+      the cells that remain.
+    limitations: >-
+      The node names two things and this model produces only the second. The deficiency is partial, with a
+      5 to 10 percent receptor-negative residue, reversible from day 4 in adults, and it cannot be
+      re-imposed because the refilling cells lack the receptor. The human lesion is a germline
+      loss-of-function variant in FOXP3 and no variant in this animal's genome causes the deficiency.
+    model_mechanisms:
+      - "Toxin-induced ablation of Foxp3+ regulatory T cells"
+      - "Decreased regulatory T cell number"
+      - "Normal regulatory T cell compartment in the untreated carrier"
+    evidence:
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Around 95% of Foxp3(+) Treg cells can be specifically depleted in bacterial artifical chromosome
+          (BAC)-transgenic Depletion of REGulatory T cells (DEREG) mice through diphtheria toxin (DT)
+          treatment.
+        explanation: Establishes the cellular deficiency this node needs.
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          A frame-shift mutation of the forkhead box transcription factor Foxp3 has been identified as the
+          molecular cause of this multiorgan autoimmune disease.
+        explanation: States the genetic cause this model does not reproduce, which bounds the link to PERTURBS.
+
+  - dismech_entry: IPEX_Syndrome
+    target: "Loss of Peripheral Immune Tolerance"
+    relationship: PERTURBS
+    fidelity: MODERATE
+    intervention: "Diphtheria toxin depletion plus a challenge: ovalbumin sensitisation, type VII collagen immunisation, or none for orchitis"
+    description: >-
+      Removing regulatory T cells releases self-reactive and allergen-reactive effector responses.
+      Depletion during sensitisation aggravates allergic airway inflammation, depletion breaks tolerance to
+      type VII collagen in resistant H2b mice, and depletion produces spontaneous autoimmune orchitis
+      against a normally tolerated antigen. Three independent challenge systems agree that peripheral
+      tolerance needs these cells continuously.
+    limitations: >-
+      Each demonstration needs an added challenge on top of depletion, so what the model shows is that
+      Tregs are required for tolerance under challenge. In the unchallenged adult, tolerance holds. The
+      readouts are experimental autoimmunities chosen for the mouse, not the organ set that defines IPEX,
+      and tolerance fails here because the cells were killed rather than because a transcription factor is
+      defective.
+    model_mechanisms:
+      - "Loss of peripheral tolerance under challenge"
+      - "Aggravated allergic airway inflammation"
+      - "Skin blistering after tolerance breaks in a resistant background"
+      - "Spontaneous autoimmune orchitis"
+      - "Adult depletion does not break tolerance"
+    evidence:
+      - reference: PMID:42826480
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          we show that transient Treg depletion breaks tolerance and induces skin blistering in otherwise
+          PD-resistant H2b mice.
+        explanation: Tolerance in a resistant background depends on the cells.
+      - reference: PMID:35693780
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Treg-depletion in the DEREG mice that express diphtheria toxin receptor on the Foxp3 promoter
+          results in spontaneous experimental autoimmune orchitis (EAO) and Ab to LDH3.
+        explanation: Loss of tolerance to a tissue antigen with no added immunisation.
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "However, Treg-cell depletion fails to cause autoimmunity in adult DEREG mice for unclear reasons."
+        explanation: "The limit of the link: in the unchallenged adult, tolerance holds."
+
+  - dismech_entry: IPEX_Syndrome
+    target: "Multi-Organ Autoimmune Attack"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: MODERATE
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth, read at day 21; the adult protocol does not produce this"
+    description: >-
+      Neonatal depletion produces simultaneous inflammatory disease in skin, lung, pancreatic islets,
+      spleen and lymph node by day 21, which the originating paper calls scurfy-like. This is the
+      sufficiency result that no Foxp3 mutant can establish on its own, because in a mutant the cells and
+      the factor are lost together.
+    limitations: >-
+      One descriptive experiment, reported as representative of 1 out of 10 independently analysed mice,
+      with no penetrance fraction, no severity scoring and no statistics. The organ set is not the human
+      one: there is no enteropathy readout and no thyroid readout. The same protocol in a 6-week-old adult
+      gives the opposite result, so the node is reproduced only inside a neonatal window, and the attack
+      follows toxin-mediated cell killing by a toxin that has systemic effects of its own.
+    model_mechanisms:
+      - "Scurfy-like multi-organ autoimmune attack in the neonate"
+      - "Adult depletion does not break tolerance"
+      - "Diphtheria toxin toxicity independent of the transgene"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: The multi-organ attack, in the one experiment that produces it.
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Thus, these data provide experimental evidence that the absence of Foxp3+ T reg cells is indeed
+          sufficient to induce a scurfy-like phenotype.
+        explanation: The sufficiency claim this link exists to carry.
+
+  - dismech_entry: IPEX_Syndrome
+    target: "Splenomegaly"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    description: >-
+      Enlarged spleen with increased red and white pulp at day 21 after neonatal depletion, against the
+      human feature of splenomegaly.
+    limitations: >-
+      No spleen weight, spleen-to-body-weight ratio or cell count is reported, so the magnitude is unknown
+      and the comparison cannot be graded. Lymphoproliferative splenomegaly in a 21-day-old mouse three
+      weeks after acute toxin ablation is a different thing from the splenomegaly of an infant with IPEX,
+      which arises in a different systemic course.
+    model_mechanisms:
+      - "Splenomegaly after neonatal depletion"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Reports splenomegaly in the depleted neonate.
+
+  - dismech_entry: IPEX_Syndrome
+    target: "Lymphadenopathy"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    description: >-
+      Enlarged lymph nodes with increased cellularity and nodal hyperplasia at day 21 after neonatal
+      depletion, against the human feature of lymphadenopathy.
+    limitations: >-
+      Reported descriptively with no cell count and no penetrance. The lymphoproliferation is a 20-day
+      consequence of acute ablation, set against a chronic human finding.
+    model_mechanisms:
+      - "Lymphadenopathy after neonatal depletion"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Reports lymphadenopathy in the depleted neonate.
+
+  - dismech_entry: IPEX_Syndrome
+    target: "Eczematous Dermatitis"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21"
+    description: >-
+      Severe skin inflammation with epidermal hyperplasia and a dense dermal lymphocyte infiltrate at day
+      21 after neonatal depletion, against the human feature of eczematoid dermatitis.
+    limitations: >-
+      Skin inflammation in a 21-day-old mouse is not eczematous dermatitis. There is no barrier-function
+      measurement, no transepidermal water loss, no pruritus readout, no serum IgE and no clinical eczema
+      scoring, and the histological pattern itself is reported without scoring. Serum IgE and eosinophils,
+      which accompany the human feature, were never measured in this line.
+    model_mechanisms:
+      - "Severe skin inflammation after neonatal depletion"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Reports severe skin inflammation in the depleted neonate.
+
+  - dismech_entry: IPEX_Syndrome
+    target: "Type 1 Diabetes Mellitus"
+    relationship: PARTIALLY_RECAPITULATES
+    fidelity: LOW
+    intervention: "Diphtheria toxin 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after birth; read at day 21. Glycaemia was never measured"
+    description: >-
+      Insulitis with islet infiltration and destruction at day 21 after neonatal depletion, against the
+      human feature of type 1 diabetes. Loss of the cells permits autoimmune attack on islets within three
+      weeks of birth.
+    limitations: >-
+      Insulitis is not type 1 diabetes. No blood glucose, insulin, C-peptide or diabetes incidence was
+      measured in this stock, so overt diabetes is neither shown nor excluded. The only quantitative
+      diabetes result in this literature, 71.4 percent hyperglycaemia, belongs to NOD.DEREG after twelve
+      backcross generations onto a susceptibility background, and must not be attributed to this stock.
+    model_mechanisms:
+      - "Insulitis after neonatal depletion"
+    evidence:
+      - reference: PMID:17200412
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like
+          symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation.
+        explanation: Reports insulitis, the islet-autoimmunity readout, in the depleted neonate.
+      - reference: PMID:34447385
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We show that the transient loss of Foxp3+ Treg cells in prediabetic NOD.DEREG mice is sufficient
+          to precipitate severe insulitis and persistent hyperglycemia within 5 days after DT administration.
+        explanation: >-
+          Overt hyperglycaemia needs the NOD background. Cited here to bound the link, not to claim the
+          result for this stock.
+
+modifiers:
+  - name: "Age at injection decides whether a phenotype appears at all"
+    modifier_type: AGE
+    description: >-
+      Toxin on days 1 and 7 after birth gives scurfy-like multi-organ disease by day 21. The same
+      depletion in a 6-week-old adult gives no autoimmunity, because the rebound is reported in adults but
+      not neonates. This is the single largest determinant of the outcome, larger than dose.
+    affects:
+      - "Scurfy-like multi-organ autoimmune attack in the neonate"
+      - "Adult depletion does not break tolerance"
+      - "DTR-negative Foxp3+ rebound population"
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: PMID:25042334
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "However, Treg-cell depletion fails to cause autoimmunity in adult DEREG mice for unclear reasons."
+        explanation: The adult outcome is the opposite of the neonatal one.
+
+  - name: "Toxin-insensitive Treg repopulation limits the depleted window"
+    modifier_type: OTHER
+    description: >-
+      A receptor-negative Foxp3+ population appears by day 4 and refills the niche, so the depleted window
+      in an adult is roughly four days and a second course has no effect. Crossing to Foxp3-GFP cripples
+      this homeostasis and converts adult depletion into rapid autoimmunity, which locates the protection
+      in the rebound.
+    affects:
+      - "DTR-negative Foxp3+ rebound population"
+      - "Adult depletion does not break tolerance"
+      - "Decreased regulatory T cell number"
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: PMID:25050936
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Our results show that after depletion, the Treg niche is rapidly refilled by a population of
+          DT-insensitive Tregs (diTregs)
+        explanation: Names the mechanism that closes the window.
+
+  - name: "Diphtheria toxin toxicity in non-carriers"
+    modifier_type: ENVIRONMENT
+    description: >-
+      The toxin is pathogenic independently of the transgene, lethal in nearly all treated wild-type mice
+      under chronic systemic viral infection, so a toxin-treated non-carrier arm is required before any
+      finding is attributed to Treg loss. Long courses also raise a neutralising antibody that abrogates
+      the depletion.
+    affects:
+      - "Diphtheria toxin toxicity independent of the transgene"
+      - "Scurfy-like multi-organ autoimmune attack in the neonate"
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: PMID:24642426
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          highlights the critical need to include DT-treated WT mice when using DTR models to control for
+          DT-mediated toxicity.
+        explanation: The authors state the control the protocol requires.
+
+  - name: "Incipient congenic background with a segregating donor fraction"
+    modifier_type: GENETIC_BACKGROUND
+    description: >-
+      Up to 2.3 percent of the genome is segregating for the C57BL/6NCrl donor background, so the genome of
+      this strain is not fully replicable, and the allele is on a background different from the one on
+      which it was first characterised. That is a reason to expect colony-to-colony variation in an
+      autoimmunity readout. No published study in this line attributes a finding to background or compares
+      colonies.
+    affects:
+      - "Scurfy-like multi-organ autoimmune attack in the neonate"
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The genome of this strain is not fully replicable because up to 2.3% of the genome is segregating
+          for the donor background.
+        explanation: The GQC summary states the segregating fraction.
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The allele in this mutant line is on a genetic background different from that on which the allele
+          was first characterized.
+        explanation: The deposited background is not the background of the originating phenotype work.
+
+  - name: "Homozygous male infertility, reported without a citation"
+    modifier_type: ZYGOSITY
+    description: >-
+      The line is maintained hemizygous, and every MGI annotation is Tg/0. The catalog reports, on the
+      donating investigator's word and with no literature citation, that homozygous females breed normally
+      while homozygous males appear infertile. The literature does not address homozygotes.
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: MMRRC:032050-JAX
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          The donating investigator reports that while homozygous females breed fine, homozygous males seem
+          infertile.
+        explanation: An unpublished husbandry observation, flagged as such.
+
+  - name: "Sex effect where it has been looked for"
+    modifier_type: SEX
+    description: >-
+      The one sex comparison in this literature is in the collagen VII blistering model, where disease
+      occurred predominantly in females. The originating paper does not state the sexes used in the
+      neonatal experiments, and no sex comparison exists for the scurfy-like phenotype itself.
+    affects:
+      - "Skin blistering after tolerance breaks in a resistant background"
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: PMID:42826480
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "Disease occurred predominantly in females"
+        explanation: The only reported sex effect in this line's literature.
+
+  - name: "Depletion itself moves the microbiome, and husbandry moves it too"
+    modifier_type: ENVIRONMENT
+    description: >-
+      Depletion is followed by a shift in gut microbiota and intestinal inflammation, and in the same study
+      cage, breeding and experiment number were associated with differences in microbiota composition. Any
+      gut readout in this line is confounded by both.
+    affects:
+      - "Intestinal inflammation with a shift in gut microbiota"
+    strains: ["MMRRC:032050-JAX"]
+    evidence:
+      - reference: PMID:31755554
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          the variables cage, breeding and experiment number were associated with differences in the gut
+          microbiota composition and these variables should be respected in murine studies
+        explanation: Husbandry variance in the readout, stated by the only study that addressed it.
+
+applications:
+  - name: "Timed ablation of regulatory T cells to ask what they are doing at a chosen moment"
+    description: >-
+      The line's purpose is acute, timed removal of Foxp3+ regulatory T cells in a living neonate or adult.
+      Most of its literature uses it as a reagent inside some other disease model: graft-versus-host
+      disease, vaccination, allergic airway disease, experimental autoimmune encephalomyelitis, stroke,
+      pancreatitis, tumour immunology, behaviour. The Mammalian Phenotype terms MGI annotates to the allele
+      are consequences of using the tool, not properties of the animal.
+
+  - name: "Establishing that loss of the cells is sufficient, where a mutant cannot"
+    description: >-
+      Because the endogenous Foxp3 locus is intact and the cells are normal until the toxin arrives, this
+      line separates loss of the cells from loss of the transcription factor. That separation is the one
+      claim it supports strongly, and it is the reason it is worth linking to IPEX at all.
+
+  - name: "Reporter use without depletion"
+    description: >-
+      eGFP under Foxp3 control allows detection of Foxp3+ regulatory T cells by direct fluorescence or
+      flow cytometry, with no toxin involved. Several papers in the corpus use the line only as a reporter.
+
+limitations:
+  - name: "Every annotated phenotype belongs to a toxin protocol"
+    description: >-
+      All thirteen Mammalian Phenotype terms MGI annotates to this allele trace to a single reference and
+      every one required diphtheria toxin. The MMRRC catalog record carries no MP terms at all. A curator
+      who reads "decreased regulatory T cell number" or "insulitis" off MGI without attaching dose, route,
+      schedule and age at injection misstates what the animal is.
+
+  - name: "The common name describes a mouse this is not"
+    description: >-
+      "Depletion of regulatory T cell mice" reads as a mouse that lacks regulatory T cells. It is a mouse
+      with a completely normal Treg compartment that can be emptied for a few days by a toxin that is
+      itself harmful, after which the compartment refills with cells the toxin can no longer reach.
+
+  - name: "Five IPEX nodes have no link because nobody took the measurement"
+    description: >-
+      Autoimmune enteropathy with secretory diarrhoea, autoimmune thyroiditis, failure to thrive,
+      increased IgE and eosinophilia are unlinked. In every case the reason is an absent measurement, not
+      a negative result: there is no thyroid histology or thyroid autoantibody anywhere in the corpus, no
+      growth curve after neonatal depletion, no blood eosinophil count after depletion, and the only IgE
+      measurement is made under ovalbumin challenge. A mouse could express all five. None of them should
+      be recorded as FAILS_TO_RECAPITULATE.
+
+  - name: "No model of the human genetics, and none possible in this organism"
+    description: >-
+      There is no FOXP3 variant here and no variant of any kind in the animal's own genome causes the
+      phenotype. Where a human variant leaves regulatory T cells present but defective, this line is
+      silent by construction, because it removes the cells. Foxp3-sf (scurfy) is the model of the genetic
+      lesion and MGI annotates it to IPEX; this allele carries no human disease model annotation at all.
+
+  - name: "Nothing about the chronic course"
+    description: >-
+      The depletion lasts days and reverses from day 4 in adults, so the model cannot show disease
+      progression, the organ sequence over years, the effect of chronic inflammation on growth, or relapse
+      after partial treatment. No paper in the corpus models the infant presentation, the course under
+      immunosuppression, or transplant outcome.
+
+  - name: "Two different statements that must not be merged"
+    description: >-
+      "The strain does not show it" applies to adult autoimmunity after depletion, which was tested and
+      did not occur. "The protocol prevented it being seen" applies to any long-duration readout, because
+      the toxin kills, the antibody response neutralises it, and the rebound restores the cells. The first
+      is a result; the second is a limit of the method.
+
+  - name: "Copy number, insertion site and the BAC's other genes are unexamined"
+    description: >-
+      MGI gives chromosome "UN" and the catalog gives no copy number, so the transgene is at an unmapped
+      site at unknown dose. The BAC carries at least ten mouse genes and the catalog states none of the
+      other loci were mutated, but no publication examined them for an expression effect. No published
+      report of silencing, copy-number loss or drift exists either.
+
+catalog_suggestions:
+  - field: PHENOTYPE_DESCRIPTION
+    suggestion: >-
+      The Phenotype section describes DT-induced ablation, neonatal scurfy-like symptoms and enhanced
+      delayed-type hypersensitivity, without stating the dose, route, schedule or age at which the toxin is
+      given. State the two protocols explicitly and separately: 500 ng i.p. (or 100 ng s.c.) on days 1 and 7 after
+      birth, read at day 21, which gives the scurfy-like disease; and 1 µg i.p. daily for 4 to 6 days from
+      6 weeks, which depletes 90 to 95 percent of Foxp3+ cells and does not cause autoimmunity. Readers
+      otherwise carry the neonatal phenotype over to adult experiments.
+    rationale: >-
+      Age at injection, not genotype, decides whether an IPEX-like phenotype appears, and the record
+      currently gives the phenotype without the variable that controls it.
+    strains: ["MMRRC:032050-JAX"]
+
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Special considerations currently cover breeding only. Add the two experimental facts that most often invalidate a result in this line: the depleted window
+      closes from about day 4 as a DTR-negative Foxp3+ population refills the niche and resists further
+      toxin, and diphtheria toxin is pathogenic in non-carriers, with nearly 100 percent mortality reported
+      in both wild-type and transgenic mice treated during chronic viral infection. Long courses raise a
+      neutralising anti-toxin antibody.
+    rationale: >-
+      Both are published, both are protocol-level, and a user who does not know them will attribute toxin
+      effects to Treg loss or read a two-week timepoint as a depleted animal.
+    strains: ["MMRRC:032050-JAX"]
+
+  - field: SUGGESTED_CONTROLS
+    suggestion: >-
+      The record says only "Littermates of all relevant genotypes." Specify a diphtheria-toxin-treated non-carrier littermate arm, not just a littermate of the relevant
+      genotype. The published recommendation is explicit that DT-treated wild-type mice are required to
+      control for toxin toxicity.
+    rationale: >-
+      "Littermates of all relevant genotypes" does not say that the control must also receive the toxin,
+      which is the arm whose absence makes a finding uninterpretable.
+    strains: ["MMRRC:032050-JAX"]
+
+  - field: NOMENCLATURE
+    suggestion: >-
+      The record gives B6J.B6NCrl-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax and the alternative
+      C57BL/6-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax. Also list Tg(Foxp3-DTR/EGFP)23.2Spar and DEREG as searchable synonyms. The field writes the DTR form and
+      almost never the official HBEGF form, so a user searching the record's nomenclature finds a small
+      fraction of the relevant literature.
+    rationale: >-
+      The founder designation 23.2Spar places roughly 2.6 times as many papers on this allele as every
+      stock-number, RRID and official-symbol channel together, and only one of those papers contains the
+      string "MMRRC".
+    strains: ["MMRRC:032050-JAX"]
+
+  - field: DISEASE_ANNOTATION
+    suggestion: >-
+      There is no human disease annotation on the record, and MGI lists no human disease model for the
+      allele. If a disease annotation is added, annotate the line as a tool for studying IPEX syndrome rather than
+      as a model of it, and say that the scurfy-like phenotype requires neonatal toxin administration.
+    rationale: >-
+      The line supports a sufficiency claim about regulatory T cell loss, but carries no FOXP3 variant and
+      no constitutive phenotype. An unqualified IPEX model annotation would be read as the latter.
+    strains: ["MMRRC:032050-JAX"]
+
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed), from an OpenScientist deep-research report"
+  date: "2026-12-10"
+  corpus_harvested: "2026-12-09"
+  dismech_commit: eac8c032c1cc6cfad15ebaafd7bba0639d68c29c
+  notes: >-
+    Built from research/032050_foxp3_dtr-deep-research-openscientist.md, a 2 hour 15 minute OpenScientist
+    run whose 51 references all resolved with no confabulated reference or ontology term. Only quotes the
+    report marked [abstract], together with statements from the MMRRC catalog record, are carried here as
+    evidence; the report's [full text] statements, including the toxin dose table, are carried as prose in
+    `intervention` and `description` fields, because this repository validates every snippet against the
+    cited abstract. The report assessed twelve IPEX nodes and found seven that support a link and five that
+    do not, and the five are unlinked here for the reason it gave: the measurement was never taken.

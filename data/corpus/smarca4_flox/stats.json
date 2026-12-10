@@ -295,13 +295,6 @@
       "share_earlier": 0.0575
     },
     {
-      "term": "Gene Deletion",
-      "papers": 6,
-      "share": 0.0517,
-      "share_recent": 0.0417,
-      "share_earlier": 0.0575
-    },
-    {
       "term": "Enhancer Elements, Genetic",
       "papers": 6,
       "share": 0.0517,
@@ -309,10 +302,38 @@
       "share_earlier": 0.0345
     },
     {
+      "term": "Gene Deletion",
+      "papers": 6,
+      "share": 0.0517,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0575
+    },
+    {
       "term": "Gene Expression Regulation",
       "papers": 6,
       "share": 0.0517,
       "share_recent": 0.0833,
+      "share_earlier": 0.046
+    },
+    {
+      "term": "Carcinoma, Pancreatic Ductal",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Endothelial Cells",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
+      "share_earlier": 0.0345
+    },
+    {
+      "term": "Neural Stem Cells",
+      "papers": 5,
+      "share": 0.0431,
+      "share_recent": 0.0417,
       "share_earlier": 0.046
     },
     {
@@ -323,21 +344,7 @@
       "share_earlier": 0.046
     },
     {
-      "term": "Neural Stem Cells",
-      "papers": 5,
-      "share": 0.0431,
-      "share_recent": 0.0417,
-      "share_earlier": 0.046
-    },
-    {
       "term": "Pancreatic Neoplasms",
-      "papers": 5,
-      "share": 0.0431,
-      "share_recent": 0.0417,
-      "share_earlier": 0.0345
-    },
-    {
-      "term": "Carcinoma, Pancreatic Ductal",
       "papers": 5,
       "share": 0.0431,
       "share_recent": 0.0417,
@@ -358,21 +365,7 @@
       "share_earlier": 0.046
     },
     {
-      "term": "Endothelial Cells",
-      "papers": 5,
-      "share": 0.0431,
-      "share_recent": 0.0417,
-      "share_earlier": 0.0345
-    },
-    {
       "term": "Cardiomegaly",
-      "papers": 4,
-      "share": 0.0345,
-      "share_recent": 0.0,
-      "share_earlier": 0.046
-    },
-    {
-      "term": "Oligodendroglia",
       "papers": 4,
       "share": 0.0345,
       "share_recent": 0.0,
@@ -386,21 +379,28 @@
       "share_earlier": 0.0345
     },
     {
-      "term": "Multipotent Stem Cells",
-      "papers": 3,
-      "share": 0.0259,
+      "term": "Oligodendroglia",
+      "papers": 4,
+      "share": 0.0345,
       "share_recent": 0.0,
-      "share_earlier": 0.0345
+      "share_earlier": 0.046
     },
     {
-      "term": "Lung Neoplasms",
+      "term": "Cerebellum",
       "papers": 3,
       "share": 0.0259,
-      "share_recent": 0.0,
+      "share_recent": 0.0417,
       "share_earlier": 0.023
     },
     {
-      "term": "Heart",
+      "term": "Colorectal Neoplasms",
+      "papers": 3,
+      "share": 0.0259,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0115
+    },
+    {
+      "term": "Epigenesis, Genetic",
       "papers": 3,
       "share": 0.0259,
       "share_recent": 0.0,

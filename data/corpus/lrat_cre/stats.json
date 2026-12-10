@@ -233,7 +233,7 @@
       "share_earlier": 0.2
     },
     {
-      "term": "Myofibroblasts",
+      "term": "Carcinoma, Hepatocellular",
       "papers": 2,
       "share": 0.1,
       "share_recent": 0.0833,
@@ -247,6 +247,13 @@
       "share_earlier": 0.0
     },
     {
+      "term": "Myofibroblasts",
+      "papers": 2,
+      "share": 0.1,
+      "share_recent": 0.0833,
+      "share_earlier": 0.2
+    },
+    {
       "term": "Non-alcoholic Fatty Liver Disease",
       "papers": 2,
       "share": 0.1,
@@ -254,49 +261,14 @@
       "share_earlier": 0.0
     },
     {
-      "term": "Carcinoma, Hepatocellular",
-      "papers": 2,
-      "share": 0.1,
-      "share_recent": 0.0833,
-      "share_earlier": 0.2
-    },
-    {
-      "term": "Early Growth Response Transcription Factors",
+      "term": "Antigens, CD",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0833,
       "share_earlier": 0.0
     },
     {
-      "term": "Kruppel-Like Transcription Factors",
-      "papers": 1,
-      "share": 0.05,
-      "share_recent": 0.0833,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Hepatocyte Nuclear Factor 4",
-      "papers": 1,
-      "share": 0.05,
-      "share_recent": 0.0833,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Receptors, Aryl Hydrocarbon",
-      "papers": 1,
-      "share": 0.05,
-      "share_recent": 0.0833,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Ferroptosis",
-      "papers": 1,
-      "share": 0.05,
-      "share_recent": 0.0833,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Endothelial Cells",
+      "term": "Carrier Proteins",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0,
@@ -310,18 +282,32 @@
       "share_earlier": 0.0
     },
     {
-      "term": "Proto-Oncogene Protein c-ets-1",
+      "term": "Early Growth Response Transcription Factors",
       "papers": 1,
       "share": 0.05,
-      "share_recent": 0.0,
-      "share_earlier": 0.2
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
     },
     {
-      "term": "Liver Cirrhosis, Experimental",
+      "term": "Endothelial Cells",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0,
-      "share_earlier": 0.2
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Fatty Acid Synthases",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Ferroptosis",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
     },
     {
       "term": "GATA6 Transcription Factor",
@@ -331,28 +317,21 @@
       "share_earlier": 0.2
     },
     {
-      "term": "Inflammasomes",
+      "term": "Glycolysis",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0,
-      "share_earlier": 0.2
+      "share_earlier": 0.0
     },
     {
-      "term": "NLR Family, Pyrin Domain-Containing 3 Protein",
+      "term": "Hepatitis, Alcoholic",
       "papers": 1,
       "share": 0.05,
-      "share_recent": 0.0,
-      "share_earlier": 0.2
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
     },
     {
-      "term": "Receptor, Platelet-Derived Growth Factor alpha",
-      "papers": 1,
-      "share": 0.05,
-      "share_recent": 0.0,
-      "share_earlier": 0.2
-    },
-    {
-      "term": "Interleukin-10",
+      "term": "Hepatocyte Nuclear Factor 4",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0833,
@@ -366,21 +345,42 @@
       "share_earlier": 0.0
     },
     {
-      "term": "Sterol Regulatory Element Binding Protein 1",
+      "term": "Inflammasomes",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
+    },
+    {
+      "term": "Interleukin-10",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0833,
       "share_earlier": 0.0
     },
     {
-      "term": "Transcription Factor AP-2",
+      "term": "Kruppel-Like Transcription Factors",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0833,
       "share_earlier": 0.0
+    },
+    {
+      "term": "Liver Cirrhosis, Experimental",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0,
+      "share_earlier": 0.2
     },
     {
       "term": "Liver Neoplasms",
+      "papers": 1,
+      "share": 0.05,
+      "share_recent": 0.0833,
+      "share_earlier": 0.0
+    },
+    {
+      "term": "Macrophages",
       "papers": 1,
       "share": 0.05,
       "share_recent": 0.0833,

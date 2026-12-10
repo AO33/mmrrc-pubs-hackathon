@@ -63,6 +63,27 @@
     }
   },
   {
+    "card": "foxp3_dtr",
+    "errors": [],
+    "counts": {
+      "mechanisms": 7,
+      "phenotypes": 12,
+      "causal_edges": 10,
+      "human_alignment_links": 7,
+      "modifiers": 7,
+      "catalog_suggestions": 5,
+      "evidence_items": 52,
+      "distinct_references": 11,
+      "ontology_terms": 14
+    },
+    "evidence_by_corpus_tier": {
+      "catalog": 1,
+      "mgi_curated": 2,
+      "name_title_abstract": 6,
+      "outside corpus": 1
+    }
+  },
+  {
     "card": "ifnar1_ko",
     "errors": [],
     "counts": {

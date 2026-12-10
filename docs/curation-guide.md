@@ -145,3 +145,53 @@ Cards are curated from titles and abstracts. Details that live only in full
 text (exact ages, effect sizes, methods) are under-represented, and the absence
 of a statement in the pack is not evidence that something does not happen. A
 card stays `AI_DRAFT` until someone who works with the strain has read it.
+
+## Going past the pack: a strain research prompt
+
+A pack is a bounded set of abstracts, and the limit above is a property of that
+boundary rather than of the literature. `strainmech prompt <slug>` renders a
+deep-research prompt that asks a provider for what abstracts do not carry: the
+ages and sexes behind each phenotype, the background each finding is on, the
+cohort sizes, the things looked for and not found, and the published failures to
+replicate. It asks about **one stock**, not one model, and it asks the identity
+question first, which is the one a name-based pack cannot answer.
+
+Nothing here runs a provider or validates a report one returns. Print the prompt,
+read it, and spend the run deliberately. A report that comes back is a source to
+curate a card from, with the same discipline as any other: an abstract quoted in
+a report still has to be quoted from the record itself, and a claim the report
+makes without a quote is a claim with no evidence.
+
+### Authoring a spec
+
+One YAML in `templates/strain_research/`, named `<stock number>_<short name>`.
+It carries three keys that tie it to this repository, and seven that are the
+curator's judgement:
+
+| Key | What it is |
+|---|---|
+| `model` | A model id in `config/strains.yaml` |
+| `stock` | One of that model's stocks, as `MMRRC:034848-JAX` |
+| `entry` | A dismech entry indexed in `data/dismech_index/` |
+| `common_name` | What the line is called in papers, with the background if it distinguishes it |
+| `allele_notes` | The alleles, and what the run must establish about them from the originating publication rather than from memory |
+| `anchors_to_avoid` | The sibling lines, other alleles of the same gene, crosses and human-genetics literature a finding must not be transferred from. The field that earns its place: matching a node or a line on its name is the failure these runs actually produce |
+| `background_and_confounds` | The confounds that bear on *these* readouts — a passenger variant, a species difference in the receptor repertoire, an assay whose result depends on the agonist |
+| `dismech_target` | The entry in prose: what it covers, what it already carries, and what the scope mismatch with this strain is |
+| `candidate_nodes` | The nodes a link may target, as a bare list in cascade order, with commentary in a paragraph *under* the list |
+| `does_not_model` | What the strain cannot show, each item to be answered explicitly. Keep "the organism cannot have this feature" apart from "this line does not show it" |
+
+Everything else is derived and a spec may not set it: the nomenclature, holding
+centre and catalog URL come from the catalog snapshot, the harvest counts in
+section 1 from `data/corpus/`, and the definition of the link object from
+dismech's schema. `pytest tests/test_research_prompt.py` checks that the stock
+belongs to the model, that the catalog URL carries that stock's own number, and
+that every node listed exists in the indexed entry — which is cheaper than
+finding out from a finished report that section 7 targeted nothing.
+
+The two committed specs are two shapes rather than two examples. `034848_5xfad_b6`
+is a disease model aimed at a disorder entry, expecting
+`PARTIALLY_RECAPITULATES`. `015231_f2rl3_par4` is a tool line aimed at a node
+inside a mechanism module, expecting `PERTURBS`: a receptor knockout in an injury
+model is a reagent, and a prompt that asks it to recapitulate a disease invites a
+report that obliges.

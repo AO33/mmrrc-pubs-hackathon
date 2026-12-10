@@ -538,18 +538,18 @@
       "share_earlier": 0.0
     },
     {
-      "term": "Neurodegenerative Diseases",
-      "papers": 63,
-      "share": 0.0246,
-      "share_recent": 0.0349,
-      "share_earlier": 0.0193
-    },
-    {
       "term": "Gastrointestinal Microbiome",
       "papers": 63,
       "share": 0.0246,
       "share_recent": 0.026,
       "share_earlier": 0.0103
+    },
+    {
+      "term": "Neurodegenerative Diseases",
+      "papers": 63,
+      "share": 0.0246,
+      "share_recent": 0.0349,
+      "share_earlier": 0.0193
     },
     {
       "term": "Amyloid Precursor Protein Secretases",
@@ -580,18 +580,18 @@
       "share_earlier": 0.0039
     },
     {
-      "term": "Receptors, Immunologic",
-      "papers": 47,
-      "share": 0.0184,
-      "share_recent": 0.0111,
-      "share_earlier": 0.0257
-    },
-    {
       "term": "Membrane Glycoproteins",
       "papers": 47,
       "share": 0.0184,
       "share_recent": 0.0119,
       "share_earlier": 0.027
+    },
+    {
+      "term": "Receptors, Immunologic",
+      "papers": 47,
+      "share": 0.0184,
+      "share_recent": 0.0111,
+      "share_earlier": 0.0257
     },
     {
       "term": "Autophagy",

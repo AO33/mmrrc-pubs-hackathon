@@ -19,7 +19,7 @@ from collections import Counter, defaultdict
 from html import escape as h
 from pathlib import Path
 
-from . import annotations, charts, harvest, pathograph, references, tips, validate
+from . import annotations, charts, harvest, pathograph, references, research, tips, validate
 from .charts import TIER_GROUPS, fmt
 from .registry import DATA, ROOT, Model, load_models
 
@@ -127,8 +127,12 @@ class Context:
         self.annotations: dict[str, list[dict]] = {}
         for row in store["phenotype_annotations"]:
             self.annotations.setdefault(row["model_id"], []).append(row)
-        self.harvested = max((s["harvested"] for s in self.stats.values()), default="")
-        self.last_full_year = int(self.harvested[:4]) - 1 if self.harvested else 0
+        # Models are harvested per model, so a re-harvest of one leaves the rest
+        # on their earlier date. Report the span rather than the latest date,
+        # which would claim a freshness most of the corpus does not have.
+        dates = sorted({s["harvested"] for s in self.stats.values() if s.get("harvested")})
+        self.harvested = dates[-1] if len(dates) < 2 else f"{dates[0]} to {dates[-1]}"
+        self.last_full_year = int(dates[-1][:4]) - 1 if dates else 0
 
     def paper_index(self, model_id: str) -> dict[str, dict]:
         if model_id not in self.papers:
@@ -438,6 +442,7 @@ def node_tip(model: Model, card: dict, ctx: Context, name: str) -> str:
                 tips.node_card(
                     "Phenotype", name, description=p.get("description", ""), facts=facts, term_groups=groups,
                     items=p.get("evidence"), papers=papers, note=("Varies with: " + "; ".join(varies)) if varies else "",
+                    intervention=p.get("intervention") or "",
                 )  # fmt: skip
             )
     return ""
@@ -576,7 +581,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
                 facts.insert(0, f'records the more specific {term.get("label", "")}')
             parts.append(
                 tips.node_card("Curated from the literature", p["name"], description=p.get("description", ""), facts=facts,
-                               items=p.get("evidence"), papers=papers)  # fmt: skip
+                               items=p.get("evidence"), papers=papers, intervention=p.get("intervention") or "")  # fmt: skip
             )
         return "<hr>".join(parts) + f'<div class="more">{h(tips.AI_NOTE)}</div>'
 
@@ -844,16 +849,32 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
         for entry, links in by_entry.items():
             idx = ctx.dismech.get(entry, {})
             order = {n["name"]: i for i, n in enumerate(idx.get("pathophysiology", []))}
-            links.sort(key=lambda link: order.get(link["target"], 999))
+            # Phenotype nodes of the entry are linkable too; they follow the
+            # cascade, in the entry's own order, rather than sorting as unknown.
+            pheno_order = {name: i for i, name in enumerate(idx.get("phenotypes") or [])}
+            links.sort(key=lambda link: (
+                (0, order[link["target"]]) if link["target"] in order
+                else (1, pheno_order.get(link["target"], 999))
+            ))  # fmt: skip
             rows = []
             for link in links:
                 label, glyph = REL_LABEL[link["relationship"]]
                 fid = f' <span class="dim small">fidelity {h(link["fidelity"].lower())}</span>' if link.get("fidelity") else ""
                 lim = f'<span class="sub"><b>Caveat.</b> {h(link["limitations"])}</span>' if link.get("limitations") else ""
+                req = (
+                    f'<div class="requires"><span>Requires</span> {h(link["intervention"])}</div>'
+                    if link.get("intervention")
+                    else ""
+                )
+                kind = (
+                    '<div class="dim small">phenotype node</div>'
+                    if link["target"] not in order
+                    else ""
+                )
                 rows.append(
-                    f'<tr><td><b>{h(link["target"])}</b></td>'
+                    f'<tr><td><b>{h(link["target"])}</b>{kind}</td>'
                     f'<td><span class="status"><span class="glyph {h(link["relationship"])}">{glyph}</span>{h(label)}</span>{fid}</td>'
-                    f'<td>{h(link["description"])}{lim}{evidence_block(link.get("evidence"), model, ctx)}</td></tr>'
+                    f'<td>{req}{h(link["description"])}{lim}{evidence_block(link.get("evidence"), model, ctx)}</td></tr>'
                 )
             assessed = {link["target"] for link in links}
             unassessed = [n["name"] for n in idx.get("pathophysiology", []) if n["name"] not in assessed]
@@ -1212,6 +1233,7 @@ def models_view(ctx: Context) -> str:
 
 def methods_view(ctx: Context) -> str:
     models = [m for m in ctx.models if m.id in ctx.stats]
+    n_specs, n_reports = len(research.spec_slugs()), len(research.reports())
     ver = Counter()
     rows = []
     for m in models:
@@ -1264,6 +1286,16 @@ def methods_view(ctx: Context) -> str:
         "<li><div><h3>Validate</h3><p>Four checks, none of which trusts the agent: the curation matches the schema; every quote occurs word for word in the "
         "cited abstract; every ontology identifier exists and carries the stated label; every link points at a node that exists, in the curation or in dismech.</p></div></li>"
         "</ol></div>",
+        '<div class="block"><h2>Stage 3: past the abstracts</h2>'
+        "<p>The limit of a curation is the limit of its pack: an abstract rarely gives the age, the sex, the background, the cohort size or the thing "
+        "looked for and not found. <code>strainmech prompt &lt;strain&gt;</code> renders a deep-research prompt that asks for those, about one "
+        "<em>stock</em> rather than one model, and asks first which publications are about that stock rather than about a sibling line sharing its "
+        "name. It carries the counts above into the prompt, so a run starts from what the harvest already established and is asked to go beyond it. "
+        f"{n_specs} strain{'s have' if n_specs != 1 else ' has'} a prompt today, and "
+        f"{n_reports} report{'s' if n_reports != 1 else ''} "
+        f"{'sit' if n_reports != 1 else 'sits'} in <code>research/</code>. "
+        "Foxp3-DTR is the curation built from one, and it is the reason a phenotype on this site can now "
+        "carry what has to be done to the animal before it is seen.</p></div>",
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a curation is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "
@@ -1274,6 +1306,7 @@ def methods_view(ctx: Context) -> str:
         "strainmech harvest            # build the corpus for every model\n"
         "strainmech stats              # statistics per model and overall\n"
         "strainmech pack 5xfad         # evidence pack for one model\n"
+        "strainmech prompt             # strain research prompts; name one to print it\n"
         "strainmech validate           # check the curations in kb/models/\n"
         "strainmech render             # write this report</pre></div>",
         "</section>",

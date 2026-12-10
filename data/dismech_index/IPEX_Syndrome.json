@@ -1,0 +1,74 @@
+{
+  "entry": "IPEX_Syndrome",
+  "kind": "disorder",
+  "name": "IPEX Syndrome",
+  "disease_term": {
+    "id": "MONDO:0010580",
+    "label": "immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/eac8c032c1cc6cfad15ebaafd7bba0639d68c29c/kb/disorders/IPEX_Syndrome.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/IPEX_Syndrome.html",
+  "dismech_commit": "eac8c032c1cc6cfad15ebaafd7bba0639d68c29c",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "FOXP3 Loss and Regulatory T Cell Deficiency",
+      "description": "Loss-of-function mutations in FOXP3 (scurfin), the lineage-defining forkhead transcription factor of regulatory T cells, impair the development and suppressive function of CD4+CD25+FOXP3+ Tregs. Most human mutations cluster in the forkhead (FKH) DNA-binding domain and abolish FOXP3 transcriptional output, so Tregs are often present but nonfunctional rather than numerically absent.",
+      "biological_scale": "",
+      "downstream": [
+        "Loss of Peripheral Immune Tolerance"
+      ],
+      "evidence_items": 3
+    },
+    {
+      "name": "Loss of Peripheral Immune Tolerance",
+      "description": "Without functional Tregs, dominant peripheral tolerance fails and autoreactive CD4+ effector T cells proliferate uncontrolled. Patient T cells show marked skewing toward the Th2 phenotype, driving the allergic arm (eczema, elevated IgE, eosinophilia).",
+      "biological_scale": "",
+      "downstream": [
+        "Eczematous Dermatitis",
+        "Increased IgE",
+        "Eosinophilia",
+        "Food Allergy",
+        "Multi-Organ Autoimmune Attack"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Multi-Organ Autoimmune Attack",
+      "description": "Autoreactive lymphocytes and autoantibodies target the intestine, pancreatic islets, skin, thyroid, kidney, liver, and blood cells, producing the enteropathy-endocrinopathy-dermatitis triad plus autoimmune cytopenias. Organ-specific autoantibodies (anti-enterocyte/anti-harmonin/anti-villin, anti-islet, anti-thyroid) mark the affected tissues.",
+      "biological_scale": "",
+      "downstream": [
+        "Autoimmune Enteropathy with Secretory Diarrhea",
+        "Villous Atrophy",
+        "Type 1 Diabetes Mellitus",
+        "Autoimmune Thyroiditis",
+        "Autoimmune Hemolytic Anemia",
+        "Autoimmune Thrombocytopenia",
+        "Autoimmune Neutropenia",
+        "Nephropathy",
+        "Autoimmune Hepatitis",
+        "Recurrent Infections"
+      ],
+      "evidence_items": 2
+    }
+  ],
+  "phenotypes": [
+    "Autoimmune Enteropathy with Secretory Diarrhea",
+    "Villous Atrophy",
+    "Type 1 Diabetes Mellitus",
+    "Eczematous Dermatitis",
+    "Autoimmune Thyroiditis",
+    "Autoimmune Hemolytic Anemia",
+    "Autoimmune Thrombocytopenia",
+    "Autoimmune Neutropenia",
+    "Nephropathy",
+    "Autoimmune Hepatitis",
+    "Failure to Thrive",
+    "Increased IgE",
+    "Eosinophilia",
+    "Recurrent Infections",
+    "Lymphadenopathy",
+    "Food Allergy",
+    "Splenomegaly"
+  ]
+}

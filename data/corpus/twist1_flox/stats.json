@@ -261,6 +261,20 @@
       "share_earlier": 0.0851
     },
     {
+      "term": "Body Patterning",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0638
+    },
+    {
+      "term": "Epithelial-Mesenchymal Transition",
+      "papers": 4,
+      "share": 0.0656,
+      "share_recent": 0.0,
+      "share_earlier": 0.0851
+    },
+    {
       "term": "Gene Expression Regulation, Developmental",
       "papers": 4,
       "share": 0.0656,
@@ -275,13 +289,6 @@
       "share_earlier": 0.0426
     },
     {
-      "term": "Epithelial-Mesenchymal Transition",
-      "papers": 4,
-      "share": 0.0656,
-      "share_recent": 0.0,
-      "share_earlier": 0.0851
-    },
-    {
       "term": "Morphogenesis",
       "papers": 4,
       "share": 0.0656,
@@ -289,10 +296,10 @@
       "share_earlier": 0.0638
     },
     {
-      "term": "Body Patterning",
-      "papers": 4,
-      "share": 0.0656,
-      "share_recent": 0.0714,
+      "term": "Endothelium, Vascular",
+      "papers": 3,
+      "share": 0.0492,
+      "share_recent": 0.0,
       "share_earlier": 0.0638
     },
     {
@@ -310,7 +317,7 @@
       "share_earlier": 0.0638
     },
     {
-      "term": "Endothelium, Vascular",
+      "term": "Repressor Proteins",
       "papers": 3,
       "share": 0.0492,
       "share_recent": 0.0,
@@ -324,11 +331,32 @@
       "share_earlier": 0.0638
     },
     {
-      "term": "Repressor Proteins",
-      "papers": 3,
-      "share": 0.0492,
+      "term": "Acrocephalosyndactylia",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0714,
+      "share_earlier": 0.0213
+    },
+    {
+      "term": "Bone Morphogenetic Proteins",
+      "papers": 2,
+      "share": 0.0328,
       "share_recent": 0.0,
-      "share_earlier": 0.0638
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Cell Differentiation",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Chondrogenesis",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
     },
     {
       "term": "Core Binding Factor Alpha 1 Subunit",
@@ -338,7 +366,21 @@
       "share_earlier": 0.0213
     },
     {
-      "term": "Chondrogenesis",
+      "term": "Craniofacial Abnormalities",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Extracellular Matrix",
+      "papers": 2,
+      "share": 0.0328,
+      "share_recent": 0.0,
+      "share_earlier": 0.0426
+    },
+    {
+      "term": "Extremities",
       "papers": 2,
       "share": 0.0328,
       "share_recent": 0.0,
@@ -350,48 +392,6 @@
       "share": 0.0328,
       "share_recent": 0.0,
       "share_earlier": 0.0426
-    },
-    {
-      "term": "Acrocephalosyndactylia",
-      "papers": 2,
-      "share": 0.0328,
-      "share_recent": 0.0714,
-      "share_earlier": 0.0213
-    },
-    {
-      "term": "Lymphatic Vessels",
-      "papers": 2,
-      "share": 0.0328,
-      "share_recent": 0.1429,
-      "share_earlier": 0.0
-    },
-    {
-      "term": "Hair Follicle",
-      "papers": 2,
-      "share": 0.0328,
-      "share_recent": 0.0714,
-      "share_earlier": 0.0213
-    },
-    {
-      "term": "Kidney",
-      "papers": 2,
-      "share": 0.0328,
-      "share_recent": 0.0,
-      "share_earlier": 0.0426
-    },
-    {
-      "term": "Gene Expression Regulation",
-      "papers": 2,
-      "share": 0.0328,
-      "share_recent": 0.0,
-      "share_earlier": 0.0426
-    },
-    {
-      "term": "Regeneration",
-      "papers": 2,
-      "share": 0.0328,
-      "share_recent": 0.1429,
-      "share_earlier": 0.0
     }
   ],
   "mesh_rising": [],

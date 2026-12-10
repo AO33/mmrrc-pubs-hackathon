@@ -64,8 +64,8 @@ See `reports/index.html` for the figures. The numbers below are filled in by
 the run; `data/corpus/overview.json` holds them in machine-readable form.
 
 <!-- findings:start -->
-- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,179** papers tied to the 18 models in some way (harvested 2026-12-08).
-- Of 23,501 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
+- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,180** papers tied to the 18 models in some way (harvested 2026-12-08 to 2026-12-09).
+- Of 23,502 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
 - 10 of 20 strains have no Mammalian Phenotype terms in the catalog.
 - Stock-number verification read 2,364 full texts and rejected 206 (9%) where the number was not a stock number.
 
@@ -83,7 +83,7 @@ the run; `data/corpus/overview.json` holds them in machine-readable form.
 | Twist1 flox (`016842-UNC`) | 47 | 2 | 2 | 10 | 62 |
 | Smarca4 flox (`036548-UNC`) | 18 | 1 | 68 | 2 | 126 |
 | Itga8-CreERT2 (`069930-UNC`) | 18 | 3 | 0 | 1 | 37 |
-| Foxp3-DTR (DEREG) (`032050-JAX`) | 17 | 1 | 0 | 24 | 597 |
+| Foxp3-DTR (DEREG) (`032050-JAX`) | 17 | 1 | 0 | 24 | 598 |
 | Mrgprd-cre (`036118-UNC`) | 12 | 1 | 3 | 4 | 14 |
 | Nras Q61R + Tyr-creERT2 (`043604-UNC`) | 12 | 2 | 4 | 3 | 224 |
 | F2rl3 KO (`015231-UNC`) | 10 | 2 | 2 | 1 | 24 |
@@ -103,6 +103,7 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 | [Tg-SwDI](kb/models/tg_swdi.yaml) | 11 | 11 | 10 | 8 | 7 | 87 | passes |
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
+| [Foxp3-DTR (DEREG)](kb/models/foxp3_dtr.yaml) | 7 | 12 | 7 | 7 | 5 | 52 | passes |
 <!-- findings:end -->
 
 ## Run it
@@ -120,20 +121,135 @@ strainmech catalog        # snapshot the 20 MMRRC records          -> data/catal
 strainmech harvest        # build the corpus for every model       -> data/corpus/<model>/
 strainmech stats          # per-model and overall statistics       -> stats.json, overview.json
 strainmech pack 5xfad     # evidence pack for one model            -> data/evidence_packs/
+strainmech prompt         # list the strain research prompts; name one to print it
 strainmech validate       # check every card in kb/models/
 strainmech export         # dismech `animal_models` blocks         -> exports/dismech/
 strainmech render         # the report                             -> reports/index.html
 strainmech annotations    # MMRRC and MGI phenotype annotations    -> data/annotations/*.parquet
 ```
 
-Every stage takes model ids (`strainmech harvest scn1a_ko lrat_cre`). The
-first full harvest takes about an hour without an NCBI API key; set
-`NCBI_API_KEY` to go faster. Records are cached per identifier under `.cache/`,
-so a re-run only fetches what is new.
+Every stage takes model ids (`strainmech harvest scn1a_ko lrat_cre`). Records are
+cached per identifier under `.cache/`, so a re-run only fetches what is new.
+
+Copy `.env.example` to `.env`, which is gitignored, before harvesting. NCBI asks
+automated clients for a contact address and throttles traffic that gives none, so
+`NCBI_EMAIL` is sent as the `email` parameter on E-utilities requests and passed
+to reference validation; `NCBI_API_KEY` is optional and raises the rate limit
+from 3 to 10 requests per second, which is the difference between an hour and
+twenty minutes for a full harvest. Neither value is committed.
 
 Curating a card is described in [docs/curation-guide.md](docs/curation-guide.md).
 Two helpers support it: `strainmech find <model> "<regex>"` searches a model's
 abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
+
+## Going past abstracts: the strain research prompt
+
+A card is curated from abstracts, so the ages, effect sizes, cohort sizes and
+negative results that live only in full text are the gap in every one of them.
+`strainmech prompt <slug>` renders a deep-research prompt that asks for exactly
+those, for **one stock** rather than one model, and asks the identity question
+first: which publications are about this stock rather than about a sibling line
+sharing its name.
+
+```bash
+strainmech prompt                      # the strains a prompt exists for
+strainmech prompt 034848_5xfad_b6      # print it; pipe it to a provider
+strainmech prompt 034848_5xfad_b6 --vars   # the variables, as JSON
+```
+
+Print it before spending a run — the prompt is the whole experiment. To send it:
+
+```bash
+uv sync --group research                     # deep-research-client, from PyPI
+export OPENSCIENTIST_API_KEY=...            # or the provider's own variable
+scripts/run_research.sh 032050_foxp3_dtr openscientist
+```
+
+Dry-run it first. It costs nothing and exercises the whole path — render,
+provider call, citation split, reference resolution, term lookup:
+
+```bash
+ENABLE_MOCK_PROVIDER=true scripts/run_research.sh 032050_foxp3_dtr mock
+```
+
+`deep-research-client providers` lists what is available and what each
+unavailable one is missing. Nothing here stores a credential. Pass provider
+parameters straight after the provider, with no `--` separator —
+`--param max_iterations=3` is the one that governs what a run costs. Output
+goes to `research/` and **is
+committed**: a report is the evidence behind whatever a card later claims, and
+the rendered prompt beside it is exactly what was sent.
+
+Set `DISMECH_DIR` to a dismech checkout to reuse its reference and term caches,
+which are large and already resolve most of what these reports cite. Without it
+the caches here start empty under `.cache/` and fill as runs resolve citations.
+Either way the client gets its own cache directory and never writes to
+`references_cache/`, which is what `strainmech validate` checks every quote in
+every card against. dismech's `just mmrrc-strain-research openscientist <slug>`
+is the same run driven from that side, against the specs committed there.
+
+### Running it from Claude Code on the web
+
+The runner needs no dismech checkout, which matters in a cloud session where
+cloning 160,000 files to borrow a cache is not worth it. In the session:
+
+1. `uv sync --group research`
+2. Give it `OPENSCIENTIST_API_KEY` as a secret. Optionally `NCBI_EMAIL`, so
+   reference validation identifies itself to NCBI, and `NCBI_API_KEY`.
+3. `scripts/run_research.sh 032050_foxp3_dtr openscientist`
+4. Commit `research/` and push. A cloud session is not durable; the report
+   exists only once it is on a branch.
+
+A run can take the better part of an hour — the provider's default is five
+research iterations and a 3600-second timeout — so start it before you need it
+and expect to wait. `strainmech prompt` works on a fresh clone with no cache and
+no network, because everything it reads is committed.
+
+Term validation uses this repository's [conf/dr_ontologies.yaml](conf/dr_ontologies.yaml)
+rather than dismech's, for two reasons the dry run found. dismech curates human
+disease and so lists HP but not **MP** — and a report about a mouse asked for
+human phenotype terms will either give the wrong vocabulary or none, when every
+phenotype in `kb/models/` carries a Mammalian Phenotype term because that is what
+the catalog records. And the stock registries have to be named: left out, a
+report's own `MMRRC:032050` comes back `NOT_CONFIGURED` and sets `needs_review`,
+so every run would be flagged over the identifier it was asked to carry.
+
+The prompt comes from dismech, where `just mmrrc-strain-research` drives it
+against a provider (branch `research/mmrrc-strain-phenotype-template`, issue
+[#19899](https://github.com/monarch-initiative/dismech/issues/19899)). What this
+repository adds is that most of it is no longer typed: the stock's nomenclature,
+holding centre and catalog URL come from `data/catalog/`, the mechanism nodes a
+link may target from `data/dismech_index/`, the definition of the link itself
+from dismech's own schema, and section 1 carries what the harvest here already
+found — how many papers cite this stock and by what kind of citation, how many
+name the model without placing it, how many candidate numbers were rejected, and
+how many papers cite the sibling stock instead.
+
+What stays hand-written is the judgement a run cannot be given any other way, in
+`templates/strain_research/<slug>.yaml`: which sub-lines the strain is confused
+with (`anchors_to_avoid`), what has to be done to the animal before anything is
+seen (`intervention_required`), which background confounds bear on its readouts,
+which nodes are worth testing against, and what the strain cannot show.
+
+Three specs are committed, as three shapes rather than three examples:
+
+| Spec | Shape | Target | Expected link |
+|---|---|---|---|
+| `034848_5xfad_b6` | Disease model; phenotype is constitutive and age-driven | `Early-Onset_Autosomal_Dominant_Alzheimer_Disease` | `PARTIALLY_RECAPITULATES` |
+| `015231_f2rl3_par4` | Tool line; phenotype needs an injury model | A node inside the `thrombogenesis` module | `PERTURBS` |
+| `032050_foxp3_dtr` | Tool line; phenotype needs a toxin, and reverses | `IPEX_Syndrome` | `PERTURBS`, at most `PARTIALLY_RECAPITULATES` downstream |
+
+The third is why `intervention_required` exists. DEREG has almost no phenotype
+until diphtheria toxin is given, so the protocol is the independent variable
+rather than a method detail: the dose, the age, how completely the depletion
+worked, whether it reversed, and what the toxin does to a non-carrier are all
+part of every phenotype the line has. The phenotype table carries an
+`intervention` column for the same reason.
+
+`strainmech prompt` refuses to render a prompt with a placeholder left in it, and
+`pytest` checks every committed spec: that its stock is one of that model's
+stocks, that its catalog URL carries that stock's own number, and that every node
+it lists exists in the indexed entry.
 
 ## Layout
 
@@ -142,10 +258,14 @@ abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
 | `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
 | `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
+| `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
+| `templates/strain_research.md` | The deep-research prompt for one stock, with `{placeholders}` |
+| `templates/strain_research/` | One spec per strain: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
 | `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `stock_contexts.tsv` (the sentence around each stock number), `harvest.json` (queries and counts), `stats.json` |
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |
 | `data/dismech_index/` | The human-disease mechanism nodes cards align to, with the dismech commit they were read from |
+| `data/dismech_schema/` | dismech's definition of a model-to-mechanism link, slot by slot, generated from its schema by its own emitter |
 | `references_cache/` | The exact PubMed and catalog text every quote is checked against |
 | `exports/dismech/` | Cards re-arranged as dismech `animal_models` entries |
 | `reports/index.html` | The report |
@@ -153,7 +273,9 @@ abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
 ## Limits
 
 - Cards are curated from titles and abstracts. Detail that lives only in full
-  text is missing, and silence in a card is not evidence of absence.
+  text is missing, and silence in a card is not evidence of absence. The strain
+  research prompt is the intended way past this, and no report from it has been
+  run yet, so no card has been improved by one.
 - Name searches depend on the alias lists in `config/strains.yaml`. Names shared
   with other alleles (`Ifnar1-/-`, `Klf4 flox`) are counted but not harvested,
   so those models rest on stock citations and MGI curation.
@@ -170,3 +292,31 @@ Nothing here writes to dismech. Cards reuse dismech's evidence item, term
 descriptor and model-to-mechanism link shapes, read dismech's mechanism nodes
 as alignment targets (`scripts/build_dismech_index.py`), and can be exported as
 `animal_models` entries for a dismech curator to review.
+
+What is copied in from dismech is copied at one commit and committed here, so
+this repository needs no dismech clone to run:
+
+```bash
+python scripts/build_dismech_index.py ../dismech --rev origin/main
+```
+
+That writes `data/dismech_index/<entry>.json` for each entry named in
+`config/strains.yaml` (as `dismech_entries` on a model, or in the top-level
+`extra_dismech_entries`, which is where an entry only a research spec targets
+goes), and `data/dismech_schema/link_slot_definitions.md` by running dismech's
+own emitter. Each records the commit it was read from.
+
+An entry already indexed is left at its commit unless you name it or pass
+`--all`, because re-reading one re-pins the alignment targets of every card
+curated against it, and each card records the dismech commit it was curated
+against. When you do re-read one, re-run `strainmech validate`: a node that was
+renamed upstream breaks the cards that link to it, which is the point of
+checking.
+
+Two entries are indexed for the research prompts rather than for the cards:
+`Early-Onset_Autosomal_Dominant_Alzheimer_Disease` and the `thrombogenesis`
+module, which dismech issue
+[#19899](https://github.com/monarch-initiative/dismech/issues/19899) names as the
+destinations for 5XFAD and for the F2rl3 knockout. The cards in `kb/models/` are
+still aligned to the broader `Alzheimer_Disease` entry; where a card and a
+research spec disagree about the destination, the spec is the later judgement.

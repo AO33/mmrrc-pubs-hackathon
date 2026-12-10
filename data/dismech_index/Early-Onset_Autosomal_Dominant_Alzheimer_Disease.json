@@ -1,0 +1,164 @@
+{
+  "entry": "Early-Onset_Autosomal_Dominant_Alzheimer_Disease",
+  "kind": "disorder",
+  "name": "Early-Onset Autosomal Dominant Alzheimer Disease",
+  "disease_term": {
+    "id": "MONDO:0015140",
+    "label": "early-onset autosomal dominant Alzheimer disease"
+  },
+  "source": "https://github.com/monarch-initiative/dismech/blob/eac8c032c1cc6cfad15ebaafd7bba0639d68c29c/kb/disorders/Early-Onset_Autosomal_Dominant_Alzheimer_Disease.yaml",
+  "page": "https://dismech.monarchinitiative.org/pages/disorders/Early-Onset_Autosomal_Dominant_Alzheimer_Disease.html",
+  "dismech_commit": "eac8c032c1cc6cfad15ebaafd7bba0639d68c29c",
+  "animal_models_curated": 0,
+  "pathophysiology": [
+    {
+      "name": "Pathogenic APP, PSEN1, or PSEN2 Germline Variant",
+      "description": "The proximal cause is a heterozygous germline pathogenic variant in one of three genes on the amyloid-beta biosynthetic axis: APP (the substrate, by missense variant near a secretase cleavage site or by whole-locus duplication), PSEN1, or PSEN2 (the catalytic subunit of the gamma-secretase that performs the final cleavage). More than 230 such variants are catalogued. Because the lesion is present from conception and acts constitutively, the entire downstream cascade is deterministic rather than probabilistic, and its timing is set largely by which variant is carried.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Altered Gamma-Secretase Processing of APP and Increased Abeta42 Fraction",
+        "Increased APP Substrate Dosage"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Altered Gamma-Secretase Processing of APP and Increased Abeta42 Fraction",
+      "description": "The qualitative arm of the proximal lesion, and the mechanism of the point-mutation subtypes (PSEN1, PSEN2, and APP missense). Pathogenic variants shift the sequential, carboxypeptidase-like gamma-secretase cleavage of the APP C-terminal fragment so that longer, more aggregation-prone amyloid-beta species are released, raising the Abeta42:Abeta40 ratio. This node is the ADAD-specific substitution for the amyloidogenesis module's generic \"amyloidogenic precursor protein\" trigger: the precursor is amyloid-beta, and what destabilises it is not aging or somatic mutation but a constitutive germline change in how it is generated. A mechanistic caveat is carried by the qualitative_abeta_profile hypothesis: kinetic work shows familial Alzheimer variants change the qualitative spectrum of Abeta products through several distinct mechanisms, not only the Abeta42 quantity, and many PSEN variants paradoxically impair the enzyme. The parallel quantitative (gene-dosage) arm is modelled as the sibling node \"Increased APP Substrate Dosage\" rather than folded in here, because copy-number gain of APP does not alter gamma-secretase processing and does not by itself raise the Abeta42:Abeta40 ratio - it raises total substrate.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Amyloid-beta Misfolding and Soluble Oligomer Formation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Increased APP Substrate Dosage",
+      "description": "The quantitative (gene-dosage) arm of the proximal lesion, and the sibling of the gamma-secretase-processing node. Copy-number gain of the whole APP locus on chromosome 21 increases the amount of APP substrate presented to the normal secretase machinery, so more amyloid-beta is produced without any change in the enzyme or in the Abeta42:Abeta40 ratio. It is modelled as a distinct node precisely because it is the cleanest human dose-response argument for the amyloid hypothesis: no altered peptide chemistry is required, only more of the normal precursor. This node is arguably the more literal instance of the amyloidogenesis module's \"amyloidogenic precursor protein\" trigger, whose description names overproduction alongside mutation as a route to a metastable precursor. It converges with the qualitative arm on the shared downstream misfolding node, and its vascular emphasis is carried onward by the cerebral amyloid angiopathy node.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Amyloid-beta Misfolding and Soluble Oligomer Formation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Amyloid-beta Misfolding and Soluble Oligomer Formation",
+      "description": "The excess longer amyloid-beta species depart their soluble monomeric conformation and self-associate into beta-sheet-rich, proteotoxic soluble oligomers that both seed further aggregation and directly impair synaptic function. In ADAD this step is read out in vivo as the earliest detectable biomarker change: CSF Abeta42 concentration begins to fall about 25 years before expected symptom onset as the peptide is sequestered out of the soluble pool.",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Fibrillar Amyloid-beta Plaque Formation and Deposition"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Fibrillar Amyloid-beta Plaque Formation and Deposition",
+      "description": "Oligomers nucleate and elongate into insoluble cross-beta amyloid fibrils that deposit as extracellular parenchymal plaques. This is the ADAD instance of the amyloidogenesis module's central effector. It is directly imaged in living carriers with Pittsburgh compound B PET, which becomes abnormal about 15 years before expected symptom onset, and characteristically shows early and prominent neostriatal signal - a feature more typical of ADAD than of sporadic disease. No non-carrier in the DIAN cohort had a positive scan, so the genotype-to-deposition link is essentially deterministic.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Progressive Cortical Amyloid Accumulation",
+        "Cerebral Amyloid Angiopathy"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Progressive Cortical Amyloid Accumulation",
+      "description": "Fibril deposition continues to accumulate as a growing cortical amyloid burden, expanding monotonically as the carrier approaches expected symptom onset. This is the ADAD instance of the amyloidogenesis module's tissue-accumulation effector: it converts the molecular fibril-formation event into an organ-level structural lesion and is the quantity that anti-amyloid antibody therapy is designed to reverse.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Site-Specific Soluble Tau Hyperphosphorylation",
+        "Microglial Activation and Neuroinflammation"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Cerebral Amyloid Angiopathy",
+      "description": "A parallel vascular arm of the same deposition process: amyloid-beta, especially the shorter Abeta40 species, deposits in the walls of leptomeningeal and cortical arterioles. This is present to some degree in most ADAD but is a defining and severe feature of APP locus duplication, where it produces lobar intracerebral haemorrhage. Its clinical importance has grown because cerebral amyloid angiopathy is the substrate for amyloid-related imaging abnormalities during anti-amyloid antibody therapy.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Vessel Wall Fragility and Intracerebral Haemorrhage"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Vessel Wall Fragility and Intracerebral Haemorrhage",
+      "description": "Amyloid infiltration of the arteriolar media and adventitia weakens the vessel wall, so cerebral amyloid angiopathy terminates in haemorrhagic events: lobar intracerebral haemorrhage and cortical microhaemorrhage. This is the clinical endpoint of the vascular arm, and it is also the substrate that makes anti-amyloid antibody therapy hazardous in this disease - amyloid-related imaging abnormalities (microhaemorrhage and vasogenic oedema) occurred in 53% of participants in the high-dose DIAN-TU gantenerumab extension. The evidence cited here is the trial's ARIA safety readout, which documents the haemorrhagic events themselves rather than the untreated natural history; the untreated-CAA haemorrhage claim in this node's description is not separately cited and should be treated as a described clinical association pending a properly quotable source.",
+      "biological_scale": "TISSUE",
+      "downstream": [],
+      "evidence_items": 1
+    },
+    {
+      "name": "Site-Specific Soluble Tau Hyperphosphorylation",
+      "description": "The first tau event, roughly two decades before symptoms and separated from tangle formation by about 20 years. Cortical amyloid pathology triggers a stereotyped, ordered, site-specific rise in soluble tau phosphorylation occupancy measurable in CSF: threonine 217 first (about 21 years before expected onset, essentially in lockstep with rising amyloid PET signal), then threonine 181, then total tau, then threonine 205. This is the mechanistic bridge from the amyloid arm into the tau arm, and is why p-tau217 is now the leading amyloid-proximal fluid biomarker. It is modelled separately from tangle formation because the two events are ~20 years apart and, critically, move in OPPOSITE directions once tangles appear (see the downstream node).",
+      "biological_scale": "MOLECULAR",
+      "downstream": [
+        "Neurofibrillary Tangle Formation"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Neurofibrillary Tangle Formation",
+      "description": "Aggregation of hyperphosphorylated tau into intraneuronal paired helical filaments and neurofibrillary tangles. In ADAD this is a LATE event: tau-PET signal in mutation carriers rises only near the time of symptom onset, roughly two decades after soluble p-tau hyperphosphorylation begins. At that point soluble pT217 and pT181 occupancy paradoxically FALL - plausibly through sequestration into the aggregates - while total tau keeps rising, so the soluble and aggregated tau species diverge. That opposite direction of change is the reason this is a separate node from the upstream hyperphosphorylation event, and it is what makes stage-blind interpretation of a p-tau result unsafe.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neuronal Loss and Cortical Atrophy"
+      ],
+      "evidence_items": 2
+    },
+    {
+      "name": "Microglial Activation and Neuroinflammation",
+      "description": "Plaque-associated microglia and reactive astrocytes mount a chronic innate immune response around amyloid deposits. In ADAD this arm is directly measurable and pharmacologically reversible: CSF markers of microglial activity, other inflammatory markers, and astrocyte activation all improved under gantenerumab treatment in DIAN-TU, showing this is a process downstream of amyloid rather than an independent one. It is modelled separately from synaptic loss, which is its consequence rather than the same event.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Synaptic Loss"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Synaptic Loss",
+      "description": "Loss of synapses in the neuropil surrounding plaques, driven both by proteotoxic soluble amyloid-beta oligomers and by microglial synaptic pruning. Synaptic loss is the structural correlate that best tracks cognitive impairment in Alzheimer disease, and it sits downstream of - not alongside - the microglial/inflammatory response. Like that response, CSF measures of synaptic degeneration improved under gantenerumab in DIAN-TU.",
+      "biological_scale": "CELLULAR",
+      "downstream": [
+        "Neuronal Loss and Cortical Atrophy"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Neuronal Loss and Cortical Atrophy",
+      "description": "Neuronal death producing measurable structural loss. Increased atrophy of the bilateral hippocampi is detectable on volumetric MRI about 15 years before expected symptom onset, with the precuneus and medial temporal structures affected earliest - matching the topography of early amyloid deposition. This is modelled separately from cerebral hypometabolism, which the same DIAN analysis times five years later.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Cerebral Glucose Hypometabolism",
+        "Progressive Dementia"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Cerebral Glucose Hypometabolism",
+      "description": "Regional failure of cerebral glucose utilisation, measured by FDG-PET, in territories losing synapses and neurons. In DIAN carriers a significant decrease in precuneus metabolism appears about 10 years before expected symptom onset - five years after hippocampal atrophy becomes detectable, which is why it is a distinct node rather than being bundled with atrophy.",
+      "biological_scale": "TISSUE",
+      "downstream": [
+        "Progressive Dementia"
+      ],
+      "evidence_items": 1
+    },
+    {
+      "name": "Progressive Dementia",
+      "description": "The clinical end state, and the ADAD instance of the amyloidogenesis module's organ-dysfunction consequence, with the brain as the affected organ. Impaired episodic memory appears about 10 years before expected symptom onset, global cognitive impairment about 5 years before, and criteria for mild dementia are met about 3 years after expected onset, with progression to death over roughly a decade. Non-amnestic and neurological features (myoclonus, seizures, spastic paraparesis) are more common than in late-onset disease.",
+      "biological_scale": "ORGANISM",
+      "downstream": [],
+      "evidence_items": 1
+    }
+  ],
+  "phenotypes": [
+    "Progressive Dementia",
+    "Episodic Memory Impairment",
+    "Cerebral Atrophy",
+    "Neurofibrillary Tangles",
+    "Amyloid-beta Plaque Deposition",
+    "Cerebral Amyloid Angiopathy",
+    "Myoclonus",
+    "Seizures",
+    "Pyramidal Signs",
+    "Extrapyramidal Signs",
+    "Cerebellar Signs",
+    "Atypical Non-Amnestic Cognitive Presentation"
+  ]
+}

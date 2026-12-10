@@ -149,7 +149,11 @@ def check_links(card: dict) -> list[str]:
         if not index_path.exists():
             errors.append(f"links: human_alignment: dismech entry '{link['dismech_entry']}' is not indexed")
             continue
-        names = {n["name"] for n in json.loads(index_path.read_text())["pathophysiology"]}
+        # A dismech entry carries pathophysiology nodes and phenotype nodes, and a
+        # model can inform either: that an allele produces the entry's splenomegaly
+        # is a claim about the same graph as one about its upstream cascade.
+        index = json.loads(index_path.read_text())
+        names = {n["name"] for n in index["pathophysiology"]} | set(index.get("phenotypes") or [])
         if link["target"] not in names:
             errors.append(f"links: human_alignment -> '{link['target']}' is not a node of {link['dismech_entry']}")
         for name in link.get("model_mechanisms") or []:

@@ -33,8 +33,20 @@
 #   dismech_entries  dismech disorder files (kb/disorders/<name>.yaml) whose
 #                  pathograph the model is aligned to, where one exists.
 #
+#   extra_dismech_entries  (top level) dismech disorders or mechanism modules
+#                  indexed in data/dismech_index/ although no model lists them
+#                  in `dismech_entries`. They are the link targets named by
+#                  the research specs in templates/strain_research/.
+#
 # Allele-symbol spellings (e.g. "Scn1atm1Kea", "Scn1a tm1Kea") are added to
 # `aliases` automatically from the catalog and need not be listed.
+
+# dismech issue #19899 proposes these as the targets for 5XFAD and for the
+# F2rl3 knockout. The cards in kb/models/ are still aligned to the entries in
+# each model's `dismech_entries`.
+extra_dismech_entries:
+  - Early-Onset_Autosomal_Dominant_Alzheimer_Disease
+  - thrombogenesis
 
 models:
   - id: 5xfad
@@ -223,7 +235,10 @@ models:
     label: Foxp3-DTR (DEREG)
     disease_area: regulatory T cells / autoimmunity
     model_type: TOOL_STRAIN
-    dismech_entries: []
+    # Treg depletion is how this line is used, but its own primary paper asks an
+    # IPEX question: whether losing the cells is sufficient for the scurfy-like
+    # phenotype. IPEX_Syndrome carries that cascade and no model of any kind.
+    dismech_entries: [IPEX_Syndrome]
     mgi_alleles: ["MGI:3849080"]
     aliases: ["DEREG mice", "DEREG mouse", "Foxp3-DTR/EGFP"]
     # "Foxp3-DTR" also names the unrelated Foxp3 knock-in allele (tm3Ayr).

@@ -188,42 +188,14 @@
       "share_earlier": null
     },
     {
+      "term": "Aorta",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
       "term": "Aortic Aneurysm, Abdominal",
-      "papers": 1,
-      "share": 0.1667,
-      "share_recent": 0.2,
-      "share_earlier": null
-    },
-    {
-      "term": "Muscle Proteins",
-      "papers": 1,
-      "share": 0.1667,
-      "share_recent": 0.0,
-      "share_earlier": null
-    },
-    {
-      "term": "Coronary Artery Disease",
-      "papers": 1,
-      "share": 0.1667,
-      "share_recent": 0.0,
-      "share_earlier": null
-    },
-    {
-      "term": "Transcription Factors",
-      "papers": 1,
-      "share": 0.1667,
-      "share_recent": 0.2,
-      "share_earlier": null
-    },
-    {
-      "term": "DNA-Binding Proteins",
-      "papers": 1,
-      "share": 0.1667,
-      "share_recent": 0.2,
-      "share_earlier": null
-    },
-    {
-      "term": "Circadian Rhythm",
       "papers": 1,
       "share": 0.1667,
       "share_recent": 0.2,
@@ -237,7 +209,21 @@
       "share_earlier": null
     },
     {
-      "term": "Urinary Bladder",
+      "term": "Circadian Rhythm",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Coronary Artery Disease",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.0,
+      "share_earlier": null
+    },
+    {
+      "term": "DNA-Binding Proteins",
       "papers": 1,
       "share": 0.1667,
       "share_recent": 0.2,
@@ -251,10 +237,10 @@
       "share_earlier": null
     },
     {
-      "term": "Aorta",
+      "term": "Muscle Proteins",
       "papers": 1,
       "share": 0.1667,
-      "share_recent": 0.2,
+      "share_recent": 0.0,
       "share_earlier": null
     },
     {
@@ -266,6 +252,20 @@
     },
     {
       "term": "Tamoxifen",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Transcription Factors",
+      "papers": 1,
+      "share": 0.1667,
+      "share_recent": 0.2,
+      "share_earlier": null
+    },
+    {
+      "term": "Urinary Bladder",
       "papers": 1,
       "share": 0.1667,
       "share_recent": 0.2,

@@ -173,6 +173,11 @@ details.evidence summary { cursor: pointer; color: var(--accent); font-size: 13p
 .notice { border: 1px solid var(--line); border-left: 4px solid var(--serious); background: var(--surface); border-radius: 6px; padding: 10px 14px; font-size: 13.5px; }
 .notice.plain { border-left-color: var(--axis); }
 
+/* What has to be done to the animal before the phenotype exists. For a
+   depletion line every phenotype carries one, so it reads before the prose. */
+.requires { font-size: 12.5px; line-height: 1.45; margin: 0 0 6px; padding: 4px 8px; border-left: 3px solid var(--serious); background: var(--accent-soft); border-radius: 0 4px 4px 0; }
+.requires span { font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; font-size: 11px; color: var(--ink-2); margin-right: 5px; }
+
 .pg-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px; }
 svg.pathograph .box { fill: var(--surface); stroke: var(--axis); stroke-width: 1; }
 svg.pathograph .node { cursor: pointer; }
