@@ -112,11 +112,18 @@ class Context:
         self.ancestors: dict[str, set[str]] = {}
         for row in store["phenotype_ancestors"]:
             self.ancestors.setdefault(row["phenotype_id"], set()).add(row["ancestor_id"])
-        self.crosses = {(g["model_id"], g["genotype_id"]): g["n_other_alleles"] > 0 for g in store["genotypes"]}
+        self.symbols = {a["allele_id"]: a["allele_symbol"] for a in store["genotype_alleles"] if a.get("allele_symbol")}
         self.genotypes: dict[str, list[dict]] = {}
         for g in store["genotypes"]:
             self.genotypes.setdefault(g["model_id"], []).append(g)
         self.tips = tips.Tips()
+        missing = sorted(
+            {t for c in self.cards.values() for p in c.get("phenotypes") or []
+             if (t := ((p.get("phenotype_term") or {}).get("term") or {}).get("id", "")).startswith("MP:") and t not in self.terms}
+        )  # fmt: skip
+        if missing:
+            print(f"warning: {len(missing)} curated MP term(s) not in the annotation store ({', '.join(missing[:5])}); "
+                  "run `strainmech annotations` to place them in the MP hierarchy")  # fmt: skip
         self.annotations: dict[str, list[dict]] = {}
         for row in store["phenotype_annotations"]:
             self.annotations.setdefault(row["model_id"], []).append(row)
@@ -381,9 +388,28 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
     )
 
 
+# How an MGI genotype lines up with the model's MMRRC stocks (annotations.py documents the rules).
+ALIGN = {
+    "stock": ("Same strain as the MMRRC stock", "stock",
+              "Carries every model allele and nothing else, and MGI records the stock's strain designation as its background."),
+    "same_alleles": ("Model alleles only, another background", "same alleles",
+                     "Carries every model allele and nothing else, on a background other than the stock's."),
+    "with_other_alleles": ("Model alleles plus other alleles", "crosses",
+                           "Carries every model allele and other mutant alleles too, such as a Cre driver or a second disease model, "
+                           "so its phenotypes may come from the combination."),
+    "partial": ("Missing a model allele: not used", "",
+                "Lacks at least one of the model's alleles, so its phenotypes are not counted for this model."),
+}
+ALIGN_ORDER = ["stock", "same_alleles", "with_other_alleles", "partial"]
+BACKGROUND_KIND = {
+    "stock": "the stock's designation", "mmrrc_distribution": "another MMRRC distribution", "named_strain": "named strain",
+    "mixed": "mixed background", "unspecified": "background not given",
+}  # fmt: skip
+
+
 SOURCE_TIP = {
     "mmrrc": "MMRRC catalog: listed on the stock's catalog record.",
-    "mgi": "MGI: annotated by MGI curators to genotypes carrying the model's alleles.",
+    "mgi": "MGI: annotated by MGI curators to genotypes carrying every one of the model's alleles.",
     "sm": tips.AI_NOTE,
 }
 
@@ -446,7 +472,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
     for row in ctx.annotations.get(model.id, []):
         if row["source"] == "MMRRC":
             catalog.setdefault(row["phenotype_id"], set()).add(row["subject_id"])
-        elif row["subject_type"] == "genotype":
+        elif row["subject_type"] == "genotype" and row["alignment"] in annotations.ALIGNED:
             mgi.setdefault(row["phenotype_id"], []).append(row)
     existing = set(catalog) | set(mgi)
 
@@ -499,35 +525,46 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             "or date for individual terms.</div>"
         )
 
+    geno = {g["genotype_id"]: g for g in ctx.genotypes.get(model.id, [])}
+
+    def best_alignment(term: str) -> str:
+        return min((geno[r["subject_id"]]["alignment"] for r in mgi[term]), key=ALIGN_ORDER.index)
+
     def mgi_card(term: str) -> str:
         by_genotype: dict[str, list[dict]] = {}
         for row in mgi[term]:
             by_genotype.setdefault(row["subject_id"], []).append(row)
-        geno = {g["genotype_id"]: g for g in ctx.genotypes.get(model.id, [])}
-        order = sorted(by_genotype, key=lambda g: (geno.get(g, {}).get("n_other_alleles", 0) > 0, g))
-        items = []
-        for g in order:
-            info = geno.get(g, {})
-            cross = info.get("n_other_alleles", 0) > 0
-            refs = []
-            for row in sorted(by_genotype[g], key=lambda r: r["date_assigned"] or dt.date.min):
-                pub = row["publication"] or ""
-                title = tips.reference_title(pub, papers)
-                refs.append(
-                    f'<div class="evi">{tips.reference_link(pub)}'
-                    + (f' <span class="dim">— {h(tips.truncate(title, 90))}</span>' if title else "")
-                    + (f'<div class="dim">annotated {row["date_assigned"].isoformat()}</div>' if row["date_assigned"] else "")
-                    + "</div>"
+        groups = []
+        for kind in ALIGN_ORDER:
+            members = sorted(g for g in by_genotype if geno[g]["alignment"] == kind)
+            if not members:
+                continue
+            items = []
+            for g in members:
+                info = geno[g]
+                refs = []
+                for row in sorted(by_genotype[g], key=lambda r: r["date_assigned"] or dt.date.min):
+                    pub = row["publication"] or ""
+                    title = tips.reference_title(pub, papers)
+                    refs.append(
+                        f'<div class="evi">{tips.reference_link(pub)}'
+                        + (f' <span class="dim">— {h(tips.truncate(title, 90))}</span>' if title else "")
+                        + (f'<div class="dim">annotated {row["date_assigned"].isoformat()}</div>' if row["date_assigned"] else "")
+                        + "</div>"
+                    )
+                others = info.get("other_allele_symbols") or []
+                items.append(
+                    f'<li><a class="mono" href="https://www.informatics.jax.org/accession/{h(g)}">{h(g)}</a>'
+                    f'<div>{h(info.get("allelic_composition") or "")}</div>'
+                    + (f'<div class="dim">plus {h(", ".join(others))}</div>' if others else "")
+                    + f'<div class="dim">{h(info.get("background") or "")} · {h(BACKGROUND_KIND.get(info.get("background_match"), ""))}</div>'
+                    + f'{"".join(refs)}</li>'
                 )
-            items.append(
-                f'<li><a class="mono" href="https://www.informatics.jax.org/accession/{h(g)}">{h(g)}</a> '
-                f'<span class="dim">{"crossed with other alleles" if cross else "model alleles alone"}</span>'
-                f'<div>{h(info.get("allelic_composition") or "")}</div>'
-                f'<div class="dim">{h(info.get("background") or "")}</div>{"".join(refs)}</li>'
-            )
+            groups.append(f'<div class="group">{h(ALIGN[kind][0])}</div><ul class="plain">{"".join(items)}</ul>')
         return (
-            f'<div class="kind">MGI</div><div class="title">{h(label(term))}</div><ul class="plain">{"".join(items)}</ul>'
-            '<div class="more">An MGI genotype is the mice of one paper, on that paper\'s background; it is not necessarily an MMRRC stock.</div>'
+            f'<div class="kind">MGI</div><div class="title">{h(label(term))}</div>{"".join(groups)}'
+            '<div class="more">Only MGI genotypes carrying every one of the model\'s alleles are counted; an MGI genotype is the mice '
+            "of one paper and is not necessarily the MMRRC stock. “MMRRC stocks and MGI genotypes” below lists every genotype and how it matched.</div>"
         )
 
     def curated_card(entries: list[tuple[dict, str]]) -> str:
@@ -543,6 +580,11 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             )
         return "<hr>".join(parts) + f'<div class="more">{h(tips.AI_NOTE)}</div>'
 
+    # A phenotype refining two unrelated rows sits on both; its anchor goes on the first only.
+    first_row: dict[str, str] = {}
+    for key in keys:
+        for p, _ in curated.get(key, []):
+            first_row.setdefault(p["name"], key)
     system_names: dict[str, int] = {}
     rows = []
     for i, key in enumerate(keys):
@@ -557,12 +599,11 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             chips.append(f'<span class="chip src mmrrc" {ctx.tips.attr(mmrrc_card(key))}>MMRRC</span>')
         if key in mgi:
             sources.append("mgi")
-            alone = any(geno_alone for geno_alone in (not ctx.crosses.get((model.id, r["subject_id"]), False) for r in mgi[key]))
+            best = best_alignment(key)
             n = len({r["subject_id"] for r in mgi[key]})
             chips.append(
-                f'<span class="chip src mgi" {ctx.tips.attr(mgi_card(key))}>MGI <span class="n">{n}</span>'
-                + ("" if alone else '<sup data-tip="Only in genotypes crossed with other mutant alleles">×</sup>')
-                + "</span>"
+                f'<span class="chip src mgi align-{best}" {ctx.tips.attr(mgi_card(key))}>MGI <span class="n">{n}</span>'
+                f'<span class="align">{h(ALIGN[best][1])}</span></span>'
             )
         if entries:
             sources.append("sm")
@@ -577,7 +618,9 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             )
         name_cell = (
             (f'{h(key[5:])} <span class="dim">(no MP term)</span>' if by_name else f'{h(label(key))} <span class="mono dim">{h(key)}</span>')
-            + "".join(f'<span class="anchor node" id="{h(pathograph.slug(vid, p["name"]))}"></span>' for p, _ in entries)
+            + "".join(
+                f'<span class="anchor node" id="{h(pathograph.slug(vid, p["name"]))}"></span>' for p, _ in entries if first_row[p["name"]] == key
+            )
             + f'<span class="sub">{h(subline)}</span>'
         )
         detail = ""
@@ -596,10 +639,8 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
                     + "</div>"
                     + evidence_block(p.get("evidence"), model, ctx)
                 )
-            detail = (
-                f'<tr class="detail" hidden><td colspan="2">{"".join(graphs) or '<div class="small dim">No mechanism chain curated.</div>'}'
-                f'{"".join(quotes)}</td></tr>'
-            )
+            no_chain = '<div class="small dim">No mechanism chain curated.</div>'
+            detail = f'<tr class="detail" hidden><td colspan="2">{"".join(graphs) or no_chain}{"".join(quotes)}</td></tr>'
         # Rows with curated evidence open in place: marked by a dashed edge, as monarch-app marks Dismech rows.
         opener = ' class="pheno opens" tabindex="0" aria-expanded="false"' if entries else ' class="pheno"'
         tags = " ".join(f"s{hash_key(n)}" for n in row_systems)
@@ -622,8 +663,9 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
         if v == "all" or n_by_source[v]
     ]
 
-    alone = sum(any(not ctx.crosses.get((model.id, r["subject_id"]), False) for r in rs) for rs in mgi.values())
-    stats = [f"MMRRC <b>{fmt(len(catalog))}</b>", f"MGI <b>{fmt(len(mgi))}</b>" + (f' <span class="dim">({fmt(alone)} with the model\'s alleles alone)</span>' if mgi else "")]
+    best = Counter(best_alignment(t) for t in mgi)
+    mgi_parts = ", ".join(f"{fmt(best[k])} {ALIGN[k][1]}" for k in ALIGN_ORDER[:3] if best[k])
+    stats = [f"MMRRC <b>{fmt(len(catalog))}</b>", f"MGI <b>{fmt(len(mgi))}</b>" + (f' <span class="dim">(best match: {mgi_parts})</span>' if mgi else "")]
     if card:
         stats.append(
             f"Curated <b>{fmt(len(kinds))}</b>"
@@ -643,6 +685,63 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
         '<div class="pager"><button type="button" class="chip page-prev" aria-label="Previous page">‹ Previous</button>'
         f'<span class="dim count" aria-live="polite">Showing all {fmt(len(keys))} phenotypes.</span>'
         '<button type="button" class="chip page-next" aria-label="Next page">Next ›</button></div></div>'
+    )
+
+
+def mgi_alignment(model: Model, ctx: Context) -> str:
+    """How the model's MMRRC stocks and the MGI genotypes carrying its alleles line up."""
+    stocks = [g for g in ctx.genotypes.get(model.id, []) if g["source"] == "MMRRC"]
+    found = [g for g in ctx.genotypes.get(model.id, []) if g["source"] == "MGI"]
+    allele_ids = sorted({a for g in stocks for a in g["model_alleles"]} | set(model.mgi_alleles))
+
+    def allele(a: str) -> str:
+        return f'{h(ctx.symbols.get(a, a))} <a class="mono dim" href="https://www.informatics.jax.org/accession/{h(a)}">{h(a)}</a>'
+
+    stock_rows = "".join(
+        f'<tr><td class="mono">{h(g["genotype_id"].removeprefix("MMRRC:"))}</td><td>{h(g["background"] or "")}</td>'
+        f'<td>{"<br>".join(allele(a) for a in g["model_alleles"]) or "<span class=dim>none listed</span>"}</td></tr>'
+        for g in stocks
+    )
+    intro = (
+        "<p class=\"small\">An MGI genotype is the mice of one paper: allele pairs on that paper's background. "
+        "It is matched to this model on its alleles first, then its background. "
+        + (f'The model\'s alleles are {", ".join(allele(a) for a in allele_ids)}.' if allele_ids else "")
+        + "</p>"
+    )
+    if not allele_ids:
+        return (
+            f'<div class="figure"><h3>MMRRC stocks and MGI genotypes</h3>'
+            f'<table><thead><tr><th>Stock</th><th>Strain designation</th><th>MGI alleles</th></tr></thead><tbody>{stock_rows}</tbody></table>'
+            '<p class="small">The MMRRC catalog lists no MGI allele for this model, so there is nothing to match MGI genotypes on.</p></div>'
+        )
+    groups = []
+    for kind in ALIGN_ORDER:
+        members = [g for g in found if g["alignment"] == kind]
+        if not members:
+            continue
+        body = "".join(
+            f'<tr><td><a class="mono" href="https://www.informatics.jax.org/accession/{h(g["genotype_id"])}">{h(g["genotype_id"])}</a></td>'
+            f'<td>{h(g["allelic_composition"] or "")}'
+            + (f'<div class="dim small">missing {h(", ".join(x for x in g["missing_model_alleles"] if x))}</div>' if kind == "partial" else "")
+            + f'</td><td>{h(g["background"] or "")}<div class="dim small">{h(BACKGROUND_KIND.get(g["background_match"], ""))}'
+            + (f' {h(g["names_mmrrc_stock"].removeprefix("MMRRC:"))}' if g.get("names_mmrrc_stock") else "")
+            + f'</div></td><td class="num">{fmt(g["n_phenotype_terms"])}</td><td class="num">{fmt(g["n_publications"])}</td></tr>'
+            for g in members
+        )
+        open_attr = " open" if kind != "partial" and len(members) <= 8 else ""
+        groups.append(
+            f'<details class="align-group align-{kind}"{open_attr}><summary><b>{h(ALIGN[kind][0])}</b> '
+            f'<span class="n">{len(members)}</span> <span class="dim small">{h(ALIGN[kind][2])}</span></summary>'
+            '<table class="align-table"><colgroup><col class="c-id"><col><col><col class="c-n"><col class="c-n"></colgroup>'
+            '<thead><tr><th>MGI genotype</th><th>Alleles</th><th>Background</th><th class="num">MP terms</th><th class="num">Papers</th></tr></thead>'
+            f"<tbody>{body}</tbody></table></details>"
+        )
+    if not groups:
+        groups.append('<p class="small dim">MGI has no genotype carrying these alleles.</p>')
+    return (
+        '<div class="figure"><h3>MMRRC stocks and MGI genotypes</h3>'
+        f'<table><thead><tr><th>Stock</th><th>Strain designation</th><th>MGI alleles</th></tr></thead><tbody>{stock_rows}</tbody></table>'
+        f'{intro}{"".join(groups)}</div>'
     )
 
 
@@ -845,7 +944,7 @@ def model_view(model: Model, ctx: Context) -> str:
         + ('<span class="chip draft">Curated: AI draft</span>' if card else '<span class="chip">Not yet curated</span>')
         + "</div></div>"
     )
-    body = [head, catalog_gap(model, card, ctx), phenotype_table(model, card, ctx), '<hr class="rule">']
+    body = [head, catalog_gap(model, card, ctx), phenotype_table(model, card, ctx), mgi_alignment(model, ctx), '<hr class="rule">']
     body.append('<div class="block"><h2 class="part">Mechanism</h2></div>')
     if card:
         body.append(card_section(model, card, ctx))

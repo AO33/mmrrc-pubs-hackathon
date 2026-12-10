@@ -73,7 +73,11 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { card.style.display = "none"; owner = null; }
   });
-  window.addEventListener("scroll", function () { card.style.display = "none"; owner = null; }, true);
+  window.addEventListener("scroll", function (e) {
+    // Scrolling the page closes the card; scrolling inside a long card does not.
+    if (e.target && e.target.nodeType === 1 && card.contains(e.target)) return;
+    card.style.display = "none"; owner = null;
+  }, true);
 
   // Phenotype table: one active button per filter group (source, MP system);
   // a row shows when it matches both. Detail rows follow their phenotype row.

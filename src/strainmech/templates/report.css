@@ -321,3 +321,16 @@ button.chip.filter[aria-pressed="true"] .n { color: var(--theme-ink); opacity: 0
 #tipcard .term, #tipcard .chip { border-color: var(--tip-line); background: rgba(255, 255, 255, 0.06); color: var(--tip-ink); }
 #tipcard hr { border-top-color: var(--tip-line); }
 #tipcard a:focus-visible { outline-color: var(--tip-link); }
+
+/* MGI chips say how well their best genotype matches the stock. */
+.phenotable .chip.src.mgi .align { font-size: 10.5px; margin-left: 4px; padding-left: 5px; border-left: 1px solid currentColor; opacity: 0.85; }
+.phenotable .chip.src.mgi.align-with_other_alleles { border-style: dashed; }
+details.align-group { border-top: 1px solid var(--line); padding: 8px 0 4px; }
+details.align-group > summary { cursor: pointer; list-style-position: outside; margin-left: 16px; }
+details.align-group > summary .n { font: 12px var(--font-mono); color: var(--ink-2); margin-right: 6px; }
+details.align-group > summary .dim { display: block; }
+details.align-group.align-partial > summary b { color: var(--ink-2); }
+table.align-table { table-layout: fixed; width: 100%; margin-top: 8px; }
+table.align-table col.c-id { width: 108px; }
+table.align-table col.c-n { width: 72px; }
+table.align-table td { overflow-wrap: anywhere; vertical-align: top; }

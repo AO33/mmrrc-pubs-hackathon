@@ -44,16 +44,46 @@ Five tables are written under ``data/annotations/``:
   date for the same term on the model's alleles, and where that is later the
   catalog term was most likely added from MGI after the record was created.
 
+How MGI genotypes are aligned to MMRRC stocks
+---------------------------------------------
 An MGI genotype is not an MMRRC stock: it is the allele pairs and background of
-the mice in one paper, often a cross with other alleles (``n_other_alleles``).
-``names_mmrrc_stock`` marks the MGI genotypes whose background string is the
-strain designation of one of the model's stocks.
+the mice in one paper, often a cross with other alleles. Each MGI genotype that
+carries any of a model's alleles is compared with the model's stocks on two
+axes, and the result is written to ``genotypes.parquet``:
+
+Alleles
+    The model's alleles are the MGI allele IDs the MMRRC catalog lists for its
+    stocks, plus any the registry (``config/strains.yaml``) adds.
+    ``carries_all_model_alleles`` says whether the genotype has every one;
+    ``missing_model_alleles`` names those it lacks; ``other_alleles`` lists
+    what it carries beyond them.
+Background (``background_match``)
+    ``stock``: MGI's background string is one of the model's stock
+    designations, compared ignoring case and the punctuation ``; : . ,`` and
+    spaces (``names_mmrrc_stock`` says which stock). ``mmrrc_distribution``:
+    it names an MMRRC distribution (``/Mm...``) that is not one of these
+    designations. ``named_strain``: a named strain or congenic. ``mixed``: MGI
+    gives only the contributing strains ("involves: ..."). ``unspecified``:
+    no background.
+
+``alignment`` combines the two into the one value the report uses:
+
+* ``stock``: every model allele, nothing else, and the stock's background.
+* ``same_alleles``: every model allele and nothing else, on another background.
+* ``with_other_alleles``: every model allele plus other mutant alleles, e.g. a
+  cross with a Cre driver or another disease model.
+* ``partial``: lacks at least one model allele (only possible for models with
+  more than one allele). Kept in the store but not used as evidence for the
+  model: a Psen1 knock-in alone is not 3xTg-AD.
+
+Annotations keep the genotype's ``alignment`` too; MGI's allele-level roll-up
+rows have ``allele_rollup``. ``mgi_first_assigned`` uses only genotypes that
+carry every model allele.
 """
 
 from __future__ import annotations
 
 import datetime as dt
-import functools
 import gzip
 import json
 from pathlib import Path
@@ -70,6 +100,8 @@ TABLES = (
 )  # fmt: skip
 CARDS = ROOT / "kb" / "models"
 MP_ROOT = "MP:0000001"
+# Alignments whose MGI annotations count as evidence about the model.
+ALIGNED = ("stock", "same_alleles", "with_other_alleles")
 MP_ADAPTER = "sqlite:obo:mp"
 BACKGROUND_MARK = "[background:]"
 ZYGOSITY = {
@@ -91,6 +123,12 @@ CREATE TEMP MACRO plain(name) AS
     trim(replace(replace(regexp_replace(coalesce(name, ''), '</?i>', '', 'g'), '<sup>', '<'), '</sup>', '>'));
 CREATE TEMP MACRO composition(name) AS trim(split_part(plain(name), '{BACKGROUND_MARK}', 1));
 CREATE TEMP MACRO background(name) AS trim(split_part(plain(name), '{BACKGROUND_MARK}', 2));
+CREATE TEMP MACRO strain_key(name) AS regexp_replace(lower(plain(name)), '[;:.,\\s]', '', 'g');
+CREATE TEMP MACRO background_kind(bg) AS CASE
+    WHEN coalesce(bg, '') = '' THEN 'unspecified'
+    WHEN bg LIKE 'involves:%' THEN 'mixed'
+    WHEN regexp_matches(bg, '/Mm[a-z]+$') THEN 'mmrrc_distribution'
+    ELSE 'named_strain' END;
 """
 
 
@@ -236,27 +274,12 @@ def publication_years(pmids: list[str]) -> list[tuple]:
 
 
 def catalog_mp_terms(record: dict) -> list[dict]:
-    """MP terms the catalog lists for one snapshot record's stock."""
-    return _mmrrc_terms_cached().get(f"MMRRC:{record['stock_number']}", [])
+    """MP terms the catalog lists for one snapshot record's stock.
 
-
-@functools.lru_cache(maxsize=1)
-def _mmrrc_terms_cached() -> dict[str, list[dict]]:
-    return mmrrc_terms()
-
-
-def mmrrc_terms(path: Path | None = None) -> dict[str, list[dict]]:
-    """MP terms the catalog lists per stock CURIE, read back from the parquet store."""
-    import duckdb
-
-    path = path or OUT / "phenotype_annotations.parquet"
-    if not path.exists():
-        raise FileNotFoundError(f"{path} is missing: run `strainmech annotations` first")
-    out: dict[str, list[dict]] = {}
-    query = f"SELECT subject_id, phenotype_id, phenotype_label FROM '{path}' WHERE source = 'MMRRC' ORDER BY ALL"
-    for stock, term, label in duckdb.connect().execute(query).fetchall():
-        out.setdefault(stock, []).append({"id": term, "label": label})
-    return out
+    Read from the snapshot itself, so counts are current as soon as ``strainmech
+    catalog`` has run, without waiting for the (network-bound) annotations stage.
+    """
+    return list((record.get("bulk") or {}).get("mp_terms") or [])
 
 
 def load(out: Path | None = None) -> dict[str, list[dict]]:
@@ -365,11 +388,25 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
                        list(allele_id ORDER BY allele_id) FILTER (NOT is_model_allele) AS other_alleles,
                        list(allele_symbol ORDER BY allele_id) FILTER (NOT is_model_allele) AS other_allele_symbols
                 FROM genotype_allele GROUP BY ALL
+            ), carried AS (
+                SELECT g.model_id, g.genotype_id,
+                       list(plain(s.symbol) ORDER BY m.allele_id) FILTER (c.allele_id IS NULL) AS missing
+                FROM model_genotype g
+                JOIN model_allele m ON m.model_id = g.model_id
+                LEFT JOIN mgi_component c ON c.genotype_id = g.genotype_id AND c.allele_id = m.allele_id
+                LEFT JOIN mgi_symbol s ON s.allele_id = m.allele_id
+                WHERE g.source = 'MGI' GROUP BY ALL
+            ), named AS (
+                SELECT g.model_id, g.genotype_id, min(st.stock_id) AS stock_id
+                FROM model_genotype g JOIN mgi_genotype n USING (genotype_id)
+                JOIN stock st ON st.model_id = g.model_id AND strain_key(st.designation) = strain_key(background(n.name))
+                WHERE g.source = 'MGI' GROUP BY ALL
             ), ann AS (
                 SELECT model_id, subject_id, count(DISTINCT phenotype_id) AS n_phenotype_terms,
                        count(DISTINCT publication) AS n_publications
                 FROM annotation GROUP BY ALL
             )
+            , base AS (
             SELECT g.model_id, g.source, g.genotype_id,
                    CASE WHEN g.source = 'MGI' THEN plain(n.name) ELSE plain(own.designation) END AS name,
                    CASE WHEN g.source = 'MGI' THEN composition(n.name) END AS allelic_composition,
@@ -379,6 +416,10 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
                    coalesce(c.other_allele_symbols, []) AS other_allele_symbols,
                    len(coalesce(c.other_alleles, [])) AS n_other_alleles,
                    CASE WHEN g.source = 'MMRRC' THEN g.genotype_id ELSE named.stock_id END AS names_mmrrc_stock,
+                   g.source = 'MMRRC' OR len(coalesce(k.missing, [])) = 0 AS carries_all_model_alleles,
+                   coalesce(k.missing, []) AS missing_model_alleles,
+                   CASE WHEN g.source = 'MMRRC' THEN 'stock' WHEN named.stock_id IS NOT NULL THEN 'stock'
+                        ELSE background_kind(background(n.name)) END AS background_match,
                    coalesce(a.n_phenotype_terms, 0) AS n_phenotype_terms,
                    coalesce(a.n_publications, 0) AS n_publications,
                    own.accepted AS mmrrc_accepted_date, own.published AS mmrrc_published_date,
@@ -388,9 +429,19 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
             LEFT JOIN stock own ON g.source = 'MMRRC' AND own.model_id = g.model_id AND own.stock_id = g.genotype_id
             LEFT JOIN alleles c ON c.model_id = g.model_id AND c.genotype_id = g.genotype_id
             LEFT JOIN ann a ON a.model_id = g.model_id AND a.subject_id = g.genotype_id
-            LEFT JOIN stock named ON g.source = 'MGI' AND named.model_id = g.model_id
-                 AND plain(named.designation) = background(n.name)
-            ORDER BY g.model_id, g.source DESC, n_other_alleles, g.genotype_id
+            LEFT JOIN named ON named.model_id = g.model_id AND named.genotype_id = g.genotype_id
+            LEFT JOIN carried k ON k.model_id = g.model_id AND k.genotype_id = g.genotype_id
+            )
+            SELECT *,
+                   CASE WHEN source = 'MMRRC' THEN 'mmrrc_stock'
+                        WHEN NOT carries_all_model_alleles THEN 'partial'
+                        WHEN n_other_alleles > 0 THEN 'with_other_alleles'
+                        WHEN background_match = 'stock' THEN 'stock'
+                        ELSE 'same_alleles' END AS alignment
+            FROM base
+            ORDER BY model_id, source DESC,
+                     list_position(['mmrrc_stock', 'stock', 'same_alleles', 'with_other_alleles', 'partial'], alignment),
+                     n_other_alleles, genotype_id
         ) TO '{out / "genotypes.parquet"}' (FORMAT parquet)
         """
     )
@@ -403,11 +454,16 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
     con.execute(
         f"""
         COPY (
-            WITH first_mgi AS (
-                SELECT model_id, phenotype_id, min(assigned) AS assigned
-                FROM annotation WHERE source = 'MGI' GROUP BY ALL
+            WITH geno AS (SELECT model_id, genotype_id, alignment FROM '{out / "genotypes.parquet"}'),
+            first_mgi AS (
+                SELECT a.model_id, a.phenotype_id, min(a.assigned) AS assigned
+                FROM annotation a JOIN geno g ON g.model_id = a.model_id AND g.genotype_id = a.subject_id
+                WHERE a.source = 'MGI' AND g.alignment IN ('stock', 'same_alleles', 'with_other_alleles')
+                GROUP BY ALL
             )
-            SELECT a.model_id, a.source, a.subject_type, a.subject_id, a.phenotype_id, a.phenotype_label,
+            SELECT a.model_id, a.source, a.subject_type, a.subject_id,
+                   CASE WHEN a.subject_type = 'allele' THEN 'allele_rollup' ELSE g.alignment END AS alignment,
+                   a.phenotype_id, a.phenotype_label,
                    a.publication, y.year AS publication_year,
                    CASE WHEN a.source = 'MGI' THEN a.assigned ELSE s.accepted END AS date_assigned,
                    CASE WHEN a.source = 'MGI' AND a.assigned IS NOT NULL THEN 'annotation'
@@ -419,6 +475,7 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
             LEFT JOIN pub_year y ON y.publication = a.publication
             LEFT JOIN stock s ON a.source = 'MMRRC' AND s.model_id = a.model_id AND s.stock_id = a.subject_id
             LEFT JOIN first_mgi f ON f.model_id = a.model_id AND f.phenotype_id = a.phenotype_id
+            LEFT JOIN geno g ON a.subject_type = 'genotype' AND g.model_id = a.model_id AND g.genotype_id = a.subject_id
             ORDER BY a.model_id, a.source DESC, a.subject_type DESC, a.subject_id, a.phenotype_id, a.publication
         ) TO '{out / "phenotype_annotations.parquet"}' (FORMAT parquet)
         """
@@ -438,8 +495,10 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
         f"""
         SELECT g.model_id,
                count(*) FILTER (g.source = 'MGI') AS mgi_genotypes,
-               count(*) FILTER (g.source = 'MGI' AND g.n_other_alleles = 0) AS mgi_genotypes_model_alleles_only,
-               count(*) FILTER (g.source = 'MGI' AND g.names_mmrrc_stock IS NOT NULL) AS mgi_genotypes_naming_a_stock
+               count(*) FILTER (g.alignment = 'stock') AS stock,
+               count(*) FILTER (g.alignment = 'same_alleles') AS same_alleles,
+               count(*) FILTER (g.alignment = 'with_other_alleles') AS with_other_alleles,
+               count(*) FILTER (g.alignment = 'partial') AS partial
         FROM '{out / "genotypes.parquet"}' g GROUP BY ALL
         """
     ).fetchall()
@@ -449,10 +508,10 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
             f"""
             SELECT model_id,
                    count(DISTINCT phenotype_id) FILTER (source = 'MMRRC') AS mmrrc_terms,
-                   count(DISTINCT phenotype_id) FILTER (source = 'MGI' AND subject_type = 'genotype') AS mgi_terms,
+                   count(DISTINCT phenotype_id) FILTER (source = 'MGI' AND alignment IN {ALIGNED}) AS mgi_terms,
                    count(DISTINCT phenotype_id) FILTER (source = 'MMRRC' AND phenotype_id IN (
                        SELECT phenotype_id FROM '{out / "phenotype_annotations.parquet"}' b
-                       WHERE b.model_id = a.model_id AND b.source = 'MGI' AND b.subject_type = 'genotype')) AS shared_terms
+                       WHERE b.model_id = a.model_id AND b.source = 'MGI' AND b.alignment IN {ALIGNED})) AS shared_terms
             FROM '{out / "phenotype_annotations.parquet"}' a GROUP BY ALL
             """
         ).fetchall()
@@ -468,21 +527,19 @@ def build(models: list[Model], *, out: Path = OUT, refresh: bool = False, log=pr
         "models": {
             model_id: {
                 "mgi_genotypes": n,
-                "mgi_genotypes_model_alleles_only": only,
-                "mgi_genotypes_naming_a_stock": named,
+                "mgi_genotypes_by_alignment": {"stock": stock, "same_alleles": same, "with_other_alleles": other, "partial": partial},
                 "mmrrc_phenotype_terms": terms.get(model_id, (0, 0, 0))[0],
                 "mgi_genotype_phenotype_terms": terms.get(model_id, (0, 0, 0))[1],
                 "terms_in_both": terms.get(model_id, (0, 0, 0))[2],
             }
-            for model_id, n, only, named in sorted(per_model)
+            for model_id, n, stock, same, other, partial in sorted(per_model)
         },
     }
     (out / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     for model_id, row in summary["models"].items():
         log(
             f"[{model_id}] MGI genotypes {row['mgi_genotypes']} "
-            f"({row['mgi_genotypes_model_alleles_only']} model alleles only, "
-            f"{row['mgi_genotypes_naming_a_stock']} naming a stock); MP terms: "
+            f"({', '.join(f'{k} {v}' for k, v in row['mgi_genotypes_by_alignment'].items())}); MP terms: "
             f"MMRRC {row['mmrrc_phenotype_terms']}, MGI {row['mgi_genotype_phenotype_terms']}, "
             f"both {row['terms_in_both']}"
         )

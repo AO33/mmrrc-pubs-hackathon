@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-09",
+  "built": "2026-12-10",
   "sources": {
     "mmrrc": "data/catalog/snapshot.json",
     "mgi": {
@@ -31,144 +31,216 @@
   "models": {
     "3xtg_ad": {
       "mgi_genotypes": 12,
-      "mgi_genotypes_model_alleles_only": 6,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 3,
+        "with_other_alleles": 2,
+        "partial": 7
+      },
       "mmrrc_phenotype_terms": 24,
-      "mgi_genotype_phenotype_terms": 24,
-      "terms_in_both": 24
+      "mgi_genotype_phenotype_terms": 8,
+      "terms_in_both": 8
     },
     "5xfad": {
       "mgi_genotypes": 17,
-      "mgi_genotypes_model_alleles_only": 9,
-      "mgi_genotypes_naming_a_stock": 2,
+      "mgi_genotypes_by_alignment": {
+        "stock": 3,
+        "same_alleles": 6,
+        "with_other_alleles": 8,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 53,
       "terms_in_both": 0
     },
     "apol1_g0": {
       "mgi_genotypes": 0,
-      "mgi_genotypes_model_alleles_only": 0,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 0,
       "terms_in_both": 0
     },
     "app_ps1": {
       "mgi_genotypes": 25,
-      "mgi_genotypes_model_alleles_only": 8,
-      "mgi_genotypes_naming_a_stock": 1,
+      "mgi_genotypes_by_alignment": {
+        "stock": 1,
+        "same_alleles": 7,
+        "with_other_alleles": 17,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 48,
       "terms_in_both": 0
     },
     "f2rl3_ko": {
       "mgi_genotypes": 1,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 2,
       "mgi_genotype_phenotype_terms": 2,
       "terms_in_both": 1
     },
     "foxp3_dtr": {
       "mgi_genotypes": 1,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 13,
       "terms_in_both": 0
     },
     "ifnar1_ko": {
       "mgi_genotypes": 26,
-      "mgi_genotypes_model_alleles_only": 6,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 6,
+        "with_other_alleles": 20,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 63,
       "mgi_genotype_phenotype_terms": 96,
       "terms_in_both": 59
     },
     "itga8_creert2": {
       "mgi_genotypes": 0,
-      "mgi_genotypes_model_alleles_only": 0,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 0,
       "terms_in_both": 0
     },
     "klf4_flox": {
       "mgi_genotypes": 9,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 8,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 55,
       "mgi_genotype_phenotype_terms": 58,
       "terms_in_both": 54
     },
     "lrat_cre": {
       "mgi_genotypes": 0,
-      "mgi_genotypes_model_alleles_only": 0,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 0,
       "terms_in_both": 0
     },
     "mrgprd_cre": {
       "mgi_genotypes": 1,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 3,
       "mgi_genotype_phenotype_terms": 3,
       "terms_in_both": 3
     },
     "nras_q61r": {
       "mgi_genotypes": 39,
-      "mgi_genotypes_model_alleles_only": 0,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 5,
+        "partial": 34
+      },
       "mmrrc_phenotype_terms": 4,
-      "mgi_genotype_phenotype_terms": 28,
+      "mgi_genotype_phenotype_terms": 6,
       "terms_in_both": 4
     },
     "scn1a_ko": {
       "mgi_genotypes": 2,
-      "mgi_genotypes_model_alleles_only": 2,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 2,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 3,
       "mgi_genotype_phenotype_terms": 3,
       "terms_in_both": 3
     },
     "smarca4_flox": {
       "mgi_genotypes": 18,
-      "mgi_genotypes_model_alleles_only": 0,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 18,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 68,
       "mgi_genotype_phenotype_terms": 69,
       "terms_in_both": 68
     },
     "sst1_congenic": {
       "mgi_genotypes": 0,
-      "mgi_genotypes_model_alleles_only": 0,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 0,
       "terms_in_both": 0
     },
     "tg_swdi": {
       "mgi_genotypes": 4,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 3,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 16,
       "terms_in_both": 0
     },
     "twist1_flox": {
       "mgi_genotypes": 1,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 2,
       "mgi_genotype_phenotype_terms": 0,
       "terms_in_both": 0
     },
     "ugcg_flox": {
       "mgi_genotypes": 2,
-      "mgi_genotypes_model_alleles_only": 1,
-      "mgi_genotypes_naming_a_stock": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 1,
+        "with_other_alleles": 1,
+        "partial": 0
+      },
       "mmrrc_phenotype_terms": 4,
       "mgi_genotype_phenotype_terms": 4,
       "terms_in_both": 4
