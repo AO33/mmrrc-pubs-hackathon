@@ -18,17 +18,17 @@ animal_models:
     brain overgrowth, embryonic molecular layer heterotopias in frontal cortex, reduced rearing and reduced
     centre time in the open field, altered sociability, and age-dependent cortical transcriptional changes
     that include reduced unfolded protein response and ER stress genes by 12 months. Two features govern
-    how it should be used: the behavioural phenotypes are mild and strongest at a year of age rather than
-    in young adults, and litter-to-litter variation accounts for 30-60% of variance in the phenotypes
-    most often measured and has been shown to mask a phenotype in this very line, so cohorts must be drawn
-    from several litters. Almost all of the primary phenotyping comes from the donating laboratory, and
-    the published literature on this stock is small: the name "Chd8+/-" in print usually means one of
-    the other Chd8 haploinsufficient lines, not this allele.'
+    how it should be used: the behavioural phenotypes are reported as more evident at a year of age than
+    earlier, with no effect sizes given in the abstracts, and litter-to-litter variation accounts for
+    30-60% of variance in the phenotypes most often measured and has been shown to mask a phenotype in
+    this very line, so cohorts must be drawn from several litters. Almost all of the primary phenotyping
+    comes from the donating laboratory, and the published literature on this stock is small: the name
+    "Chd8+/-" in print usually means one of the other Chd8 haploinsufficient lines, not this allele.'
   associated_phenotypes:
   - Macrocephaly and postnatal brain overgrowth
   - Molecular layer heterotopias in frontal cortex
   - Reduced rearing in the open field
-  - 'Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype'
+  - Anxiety-like behaviour in the untreated animal
   - Altered sociability and enhanced social novelty preference
   - Reduced pup survival when the mutant parent is the dam
   modeled_mechanisms:
@@ -56,8 +56,11 @@ animal_models:
     fidelity: MODERATE
     description: 'This node was curated in dismech from this allele''s own primary report, so the stock
       is the instrument the node is measured with: unfolded protein response, ER stress and chaperone-mediated
-      folding genes are reduced in mutant cortex at 12 months. It is a transcriptional signature and not
-      a measurement of proteostasis itself, and the report says so.'
+      folding genes are reduced in mutant cortex at 12 months. Two separate caveats apply and they come
+      from different places. The report''s own limitation, quoted below, is that direct and indirect causation
+      cannot be told apart. The dismech node adds that a transcriptional signature does not settle whether
+      proteostasis is impaired, stress is lower or the response is blunted; the node''s evidence is also
+      male mice only, which no abstract here states.'
     evidence:
     - reference: PMID:33023670
       supports: SUPPORT
@@ -78,10 +81,11 @@ animal_models:
     fidelity: MODERATE
     description: Heterozygotes are macrocephalic, and imaging across development places the overgrowth
       after birth rather than before, driven by an expansion of oligodendrocytes and microglia.
-    limitations: The human node covers increased brain or head size without settling its cause; the mouse
-      gives the timing and the cell types but is a brain measurement, and brain enlargement in this line
-      is not shown to produce its behavioural phenotype. Head size itself is not reported in the abstracts,
-      only brain overgrowth and macrocephaly.
+    limitations: The human node covers increased brain or head size; the mouse evidence is a brain measurement
+      and head size is never reported, so the mouse speaks to half of it. Brain enlargement in this line
+      is not shown to produce its behavioural phenotype. The imaging that gives the timing and the cell
+      types is one unreviewed preprint from a single laboratory, and brain weight is one of the phenotypes
+      for which litter-to-litter variance runs to 30-60% in this line.
     evidence:
     - reference: PMID:33023670
       supports: SUPPORT
@@ -122,7 +126,9 @@ animal_models:
       evidence_source: MODEL_ORGANISM
       snippet: Moreover, oligodendrocyte and neurodegenerative transcriptional phenotypes were apparent
         in 12 and 18 month old Chd8V986*/+ mice.
-      explanation: An independent, transcriptional line of evidence for oligodendrocyte involvement.
+      explanation: A second, transcriptional line of evidence that oligodendrocytes are involved. It is
+        from the same laboratory and reports no cell numbers or direction, so it supports oligodendrocyte
+        involvement rather than increased gliogenesis.
   - target: Dysregulation of Neurodevelopmental Gene Networks
     relationship: PARTIALLY_RECAPITULATES
     fidelity: MODERATE
@@ -153,19 +159,20 @@ animal_models:
     description: 'The line carries both a structural and a behavioural counterpart of this node: molecular
       layer heterotopias in frontal cortex from embryonic development, a lesion also found in post-mortem
       brains of people with autism, together with reduced rearing, reduced centre time and altered sociability.'
-    limitations: The behavioural changes are mild, strongest at a year of age, and not in the expected
-      direction - social novelty preference is enhanced, not reduced - so they do not reproduce the human
-      developmental and cognitive dysfunction the node describes. Mouse behavioural tests do not establish
-      a human autism diagnosis, and the node itself states that no experiment identifies a unique pathway
-      to each clinical feature.
+    limitations: The behavioural changes are reported only as more evident at a year of age, with no effect
+      size in the abstracts, and they are not in the expected direction - social novelty preference is
+      enhanced, not reduced - so they do not reproduce the human developmental and cognitive dysfunction
+      the node describes. Mouse behavioural tests do not establish a human autism diagnosis, and the node
+      itself states that no experiment identifies a unique pathway to each clinical feature.
     evidence:
     - reference: PMID:41846948
       supports: SUPPORT
-      evidence_source: HUMAN_CLINICAL
+      evidence_source: OTHER
       snippet: Molecular layer heterotopias were previously identified in post-mortem brains from individuals
         with autism and other neurodevelopmental disorders, suggesting functional significance in human
         patients.
-      explanation: The mouse lesion corresponds to one found in human brains with these disorders.
+      explanation: The mouse lesion corresponds to one found in human brains with these disorders. Marked
+        OTHER because the mouse paper is citing earlier human work rather than reporting it.
     - reference: PMID:41846948
       supports: SUPPORT
       evidence_source: MODEL_ORGANISM

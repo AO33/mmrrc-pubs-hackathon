@@ -11,13 +11,13 @@
     {
       "channel": "name_title_abstract",
       "database": "pubmed",
-      "query": "(\"chd8 v986\"[tiab:~0] OR \"chd8 v986x\"[tiab:~0] OR \"chd8 em1mjz\"[tiab:~0] OR chd8v986[tiab] OR chd8em1mjz[tiab])",
+      "query": "(\"chd8 v986\"[tiab:~0] OR \"chd8 v986x\"[tiab:~0] OR \"chd8 em1mjz\"[tiab:~0] OR chd8v986[tiab] OR chd8v986x[tiab] OR chd8em1mjz[tiab])",
       "hits": 4
     },
     {
       "channel": "name_fulltext",
       "database": "pmc",
-      "query": "(\"Chd8 V986*\"[body] OR \"Chd8 V986X\"[body] OR \"Chd8 em1Mjz\"[body] OR \"Chd8V986*\"[body] OR \"Chd8em1Mjz\"[body])",
+      "query": "(\"Chd8 V986*\"[body] OR \"Chd8 V986X\"[body] OR \"Chd8 em1Mjz\"[body] OR \"Chd8V986*\"[body] OR \"Chd8V986X\"[body] OR \"Chd8em1Mjz\"[body])",
       "hits": 6
     },
     {
@@ -35,7 +35,7 @@
       "strain": 69641,
       "target": "MMRRC:069641-UNC",
       "strictness": "loose",
-      "query": "(\"069641\" OR \"69641\") AND (MMRRC OR \"Mutant Mouse\") AND (\"Chd8\" OR \"Chd8 V986*\" OR \"Chd8 V986X\" OR \"Chd8 haploinsufficiency\" OR \"Chd8 haploinsufficient mice\" OR \"Chd8 heterozygous mice\" OR \"Chd8+/-\" OR \"Chd8L+/-\" OR \"Chd8V986*\")",
+      "query": "(\"069641\" OR \"69641\") AND (MMRRC OR \"Mutant Mouse\") AND (\"Chd8\" OR \"Chd8 V986*\" OR \"Chd8 V986X\" OR \"Chd8 haploinsufficiency\" OR \"Chd8 haploinsufficient mice\" OR \"Chd8 heterozygous mice\" OR \"Chd8+/-\" OR \"Chd8L+/-\" OR \"Chd8V986*\" OR \"Chd8V986X\")",
       "hits": 0
     }
   ],
@@ -51,6 +51,7 @@
     "Chd8 V986X",
     "Chd8 em1Mjz",
     "Chd8V986*",
+    "Chd8V986X",
     "Chd8em1Mjz"
   ],
   "loose_alias_counts": [

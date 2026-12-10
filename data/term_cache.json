@@ -123,6 +123,10 @@
     "label": "inflammatory response",
     "obsolete": false
   },
+  "GO:0006986": {
+    "label": "response to unfolded protein",
+    "obsolete": false
+  },
   "GO:0007005": {
     "label": "mitochondrion organization",
     "obsolete": false
@@ -135,12 +139,20 @@
     "label": "neuronal action potential",
     "obsolete": false
   },
+  "GO:0030968": {
+    "label": "endoplasmic reticulum unfolded protein response",
+    "obsolete": false
+  },
   "GO:0034205": {
     "label": "amyloid-beta formation",
     "obsolete": false
   },
   "GO:0034620": {
     "label": "cellular response to unfolded protein",
+    "obsolete": false
+  },
+  "GO:0034976": {
+    "label": "response to endoplasmic reticulum stress",
     "obsolete": false
   },
   "GO:0042552": {
@@ -293,6 +305,10 @@
   },
   "MONDO:0010580": {
     "label": "immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome",
+    "obsolete": false
+  },
+  "MONDO:0014017": {
+    "label": "intellectual developmental disorder with autism and macrocephaly",
     "obsolete": false
   },
   "MONDO:0015140": {
@@ -487,6 +503,10 @@
     "label": "impaired natural killer cell mediated cytotoxicity",
     "obsolete": false
   },
+  "MP:0005238": {
+    "label": "increased brain size",
+    "obsolete": false
+  },
   "MP:0005293": {
     "label": "impaired glucose tolerance",
     "obsolete": false
@@ -523,8 +543,20 @@
     "label": "decreased cerebral cortex pyramidal cell number",
     "obsolete": false
   },
+  "MP:0010770": {
+    "label": "preweaning lethality",
+    "obsolete": false
+  },
   "MP:0011723": {
     "label": "ectopic neuron",
+    "obsolete": false
+  },
+  "MP:0011724": {
+    "label": "ectopic cortical neuron",
+    "obsolete": false
+  },
+  "MP:0011725": {
+    "label": "neuronal leptomeningeal ectopia",
     "obsolete": false
   },
   "MP:0012029": {
@@ -549,6 +581,10 @@
   },
   "MP:0014370": {
     "label": "impaired spatial working memory",
+    "obsolete": false
+  },
+  "MP:0014415": {
+    "label": "increased social novelty preference",
     "obsolete": false
   },
   "MP:0014433": {

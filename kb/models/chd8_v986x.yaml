@@ -9,8 +9,9 @@ summary: >-
   brain overgrowth, embryonic molecular layer heterotopias in frontal cortex, reduced rearing and
   reduced centre time in the open field, altered sociability, and age-dependent cortical
   transcriptional changes that include reduced unfolded protein response and ER stress genes by 12
-  months. Two features govern how it should be used: the behavioural phenotypes are mild and
-  strongest at a year of age rather than in young adults, and litter-to-litter variation accounts for
+  months. Two features govern how it should be used: the behavioural phenotypes are reported as more
+  evident at a year of age than earlier, with no effect sizes given in the abstracts, and
+  litter-to-litter variation accounts for
   30-60% of variance in the phenotypes most often measured and has been shown to mask a phenotype in
   this very line, so cohorts must be drawn from several litters. Almost all of the primary
   phenotyping comes from the donating laboratory, and the published literature on this stock is
@@ -30,10 +31,13 @@ strains:
     notes: >-
       Also listed as Chd8V986*/+. Submitted by Jessica Jimenez, University of North Carolina at
       Chapel Hill; MGI allele MGI:7492290 (Chd8<em1Mjz>), gene MGI:1915022. No equivalent stocks at
-      other repositories are listed. The mutation lies in a region shared by both CHD8 isoforms, so
-      this is a whole-gene (combined-isoform) haploinsufficiency line; the long-isoform-only line
-      (Chd8L+/-, exons 11 to 13 deleted, short isoform intact) and the all-exon knockout from the
-      same 2016 report are RIKEN BRC stocks and are not held by the MMRRC.
+      other repositories are listed. On the isoform question that brings readers here: no source
+      available to this card states which CHD8 isoforms the V986* allele affects, so the card does not
+      say. What was checked is narrower and is not in the evidence pack - the MMRRC bulk catalog holds
+      three Chd8 stocks and describes none of them by isoform, and the isoform-specific lines
+      (Chd8L+/-, exons 11 to 13 deleted, and the all-exon knockout) are held by RIKEN BRC as
+      RBRC09759 and RBRC09758, read from those catalogs on 2026-12-10. Whether this allele is
+      isoform-specific is a question for the expert reviewer, not a claim of this card.
 
 genetic_components:
   - name: "Chd8<em1Mjz> (V986*) nonsense allele"
@@ -53,8 +57,9 @@ genetic_components:
       A two-base substitution introduced into the mouse Chd8 gene by CRISPR in C57BL/6J zygotes,
       predicted to change valine 986 to a stop codon and to truncate the protein, producing Chd8
       haploinsufficiency in heterozygotes. The edit introduced tandem stop codons at V986 and E987
-      and an MboI restriction site for genotyping. The mutation models an autism-linked
-      loss-of-function mutation in the human gene.
+      and an MboI restriction site for genotyping. Both the catalog and the
+      originating report describe it as an ASD-linked loss-of-function mutation in Chd8; neither
+      states that V986* is itself a variant observed in a patient.
     evidence:
       - reference: MMRRC:069641-UNC
         supports: SUPPORT
@@ -86,6 +91,7 @@ modeled_conditions:
       term:
         id: MONDO:0005258
         label: "autism spectrum disorder"
+    dismech_entry: CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth
     relationship: MODELS_ASPECT
     description: >-
       Used to study how loss of one functional copy of CHD8, a high-confidence autism risk gene,
@@ -116,11 +122,11 @@ modeled_conditions:
 mechanisms:
   - name: "Loss of one functional Chd8 copy by premature termination"
     description: >-
-      The V986* stop codon truncates the transcript early, leaving the heterozygote haploinsufficient
-      for CHD8. All reported work on this stock is in heterozygotes.
+      The V986* stop codon terminates translation early, truncating the protein and leaving the
+      heterozygote haploinsufficient for CHD8. All reported work on this allele is in heterozygotes.
     biological_scale: MOLECULAR
     downstream:
-      - target: "CHD8 binding at the 5' region of a recurrently affected gene set"
+      - target: "Recurrent expression change in a CHD8-bound cortical gene set"
         description: Reduced CHD8 dosage changes expression of genes whose 5' regions CHD8 occupies.
       - target: "Reduced embryonic cortical expression of synaptic, projection and sodium channel pathways"
         description: Haploinsufficiency alters the embryonic cortical transcriptome.
@@ -133,12 +139,13 @@ mechanisms:
           early termination of the sequence and Chd8 haploinsufficiency
         explanation: Catalog states the premature stop produces haploinsufficiency.
 
-  - name: "CHD8 binding at the 5' region of a recurrently affected gene set"
+  - name: "Recurrent expression change in a CHD8-bound cortical gene set"
     description: >-
       A core set of genes is altered in mutant cortex at multiple ages - Usp11, Wars2, Crlf2 and
-      Eglf6 as named in the report - and proximity ligation places CHD8 directly on the 5' region of
-      those genes, so the change is a direct consequence of reduced CHD8 rather than a downstream
-      one.
+      Eglf6 as named in the report - and proximity ligation data indicated CHD8 binding at the 5'
+      region of those genes, which is consistent with a direct effect of reduced CHD8 dosage on them.
+      The report does not establish that the expression changes are direct, and binding at a gene is
+      not by itself evidence that its expression change is.
     biological_scale: MOLECULAR
     locations:
       - preferred_term: "cerebral cortex"
@@ -198,10 +205,10 @@ mechanisms:
           id: UBERON:0000956
           label: "cerebral cortex"
     biological_processes:
-      - preferred_term: "cellular response to unfolded protein"
+      - preferred_term: "endoplasmic reticulum unfolded protein response"
         term:
-          id: GO:0034620
-          label: "cellular response to unfolded protein"
+          id: GO:0030968
+          label: "endoplasmic reticulum unfolded protein response"
     evidence:
       - reference: PMID:33023670
         supports: SUPPORT
@@ -225,7 +232,7 @@ mechanisms:
   - name: "Oligodendrocyte and neurodegenerative transcriptional phenotypes in old age"
     description: >-
       Oligodendrocyte and neurodegenerative transcriptional signatures are apparent in mutant mice at
-      12 and 18 months, later than the ages at which this kind of model is usually profiled.
+      12 and 18 months.
     biological_scale: CELLULAR
     onset: "12 and 18 months"
     cell_types:
@@ -245,8 +252,8 @@ mechanisms:
   - name: "Postnatal brain overgrowth driven by oligodendrocyte and microglial expansion"
     description: >-
       Imaging across embryonic and postnatal stages places the brain overgrowth after birth, not
-      before, and attributes it to an expansion of oligodendrocytes and microglia rather than of
-      neurons.
+      before, and attributes it to an expansion of oligodendrocytes and microglia. The report makes no
+      statement about neuron number, and this card makes none.
     biological_scale: TISSUE
     cell_types:
       - preferred_term: "oligodendrocyte"
@@ -285,8 +292,8 @@ mechanisms:
   - name: "Embryonic formation of frontal cortex molecular layer heterotopias"
     description: >-
       Molecular layer heterotopias are prevalent in the frontal cortex of mutant mice, appear during
-      embryonic development and persist throughout life. The same lesion has been reported in
-      post-mortem brains of people with autism and other neurodevelopmental disorders.
+      embryonic development and persist throughout life. The correspondence with the
+      human lesion is stated under human_alignment, not here.
     biological_scale: TISSUE
     onset: "embryonic development; persists throughout life"
     locations:
@@ -307,23 +314,27 @@ mechanisms:
         explanation: States the lesion, its location, its onset and its persistence in this line.
       - reference: PMID:41846948
         supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
+        evidence_source: OTHER
         snippet: >-
           Molecular layer heterotopias were previously identified in post-mortem brains from individuals
           with autism and other neurodevelopmental disorders, suggesting functional significance in
           human patients.
-        explanation: Ties the mouse lesion to the human finding it corresponds to.
+        explanation: >-
+          Ties the mouse lesion to the human finding it corresponds to. Marked OTHER because this is
+          the mouse paper citing earlier human work, not human data reported in it.
 
 phenotypes:
   - name: "Macrocephaly and postnatal brain overgrowth"
     phenotype_term:
-      preferred_term: "macrocephaly"
+      preferred_term: "macrocephaly and postnatal brain overgrowth"
       term:
-        id: MP:0000434
-        label: "megacephaly"
+        id: MP:0005238
+        label: "increased brain size"
     description: >-
       Heterozygotes are macrocephalic. Imaging across development shows the overgrowth arises
-      postnatally rather than embryonically.
+      postnatally rather than embryonically. The term given is the brain-size term, because what the
+      abstracts measure is brain overgrowth; head size itself is never reported, so the head term
+      MP:0000434 "megacephaly" would assert a measurement nobody made.
     onset: "postnatal"
     genotype: "heterozygous (Chd8V986*/+)"
     evidence:
@@ -346,8 +357,8 @@ phenotypes:
     phenotype_term:
       preferred_term: "molecular layer heterotopia"
       term:
-        id: MP:0011723
-        label: "ectopic neuron"
+        id: MP:0011724
+        label: "ectopic cortical neuron"
     description: >-
       Prevalent heterotopias in the molecular layer of frontal cortex, present from embryonic
       development and through life.
@@ -379,7 +390,7 @@ phenotypes:
           time in the open field, and enhanced social novelty preference.
         explanation: Reports reduced rearing responses.
 
-  - name: "Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype"
+  - name: "Anxiety-like behaviour in the untreated animal"
     phenotype_term:
       preferred_term: "anxiety-like behavior"
       term:
@@ -387,9 +398,10 @@ phenotypes:
         label: "increased anxiety-related response"
     description: >-
       Mutants spend less time in the centre of the open field, and vehicle-exposed mutants in a
-      replication study displayed anxiety-like behaviour; after developmental deltamethrin exposure
-      the elevated plus maze phenotype is exacerbated. The catalog records altered anxiety-like
-      behaviour as observed by the donor.
+      replication study displayed anxiety-like behaviour. The catalog records altered anxiety-like
+      behaviour as observed by the donor. No intervention is needed for this phenotype, which is why
+      none is given; the exacerbation seen after developmental deltamethrin exposure is a separate,
+      treatment-dependent result and is carried by the ENVIRONMENT modifier instead.
     genotype: "heterozygous (Chd8V986*/+)"
     evidence:
       - reference: PMID:33023670
@@ -418,8 +430,8 @@ phenotypes:
     phenotype_term:
       preferred_term: "enhanced social novelty preference"
       term:
-        id: MP:0020395
-        label: "abnormal response to social novelty"
+        id: MP:0014415
+        label: "increased social novelty preference"
     description: >-
       Heterozygotes show enhanced preference for social novelty, and altered sociability in a
       replication cohort. The direction matters for a buyer: this is not a social deficit of the kind
@@ -444,10 +456,14 @@ phenotypes:
   - name: "Reduced pup survival when the mutant parent is the dam"
     phenotype_term:
       preferred_term: "reduced pup survival in crosses with a mutant dam"
+      term:
+        id: MP:0010770
+        label: "preweaning lethality"
     description: >-
       In wild-type by mutant crosses, pup survival was reduced when the mutant parent was female.
-      No Mammalian Phenotype term is given: the abstract reports reduced survival without stating
-      the window or the penetrance that the lethality terms distinguish.
+      The penetrance-neutral preweaning term is used deliberately: the abstract gives neither the
+      window nor the penetrance that the more specific lethality terms assert. Note that this is a
+      maternal effect on offspring rather than a phenotype of the mutant animal itself.
     genotype: "offspring of wild-type x Chd8V986*/+ crosses with a mutant dam"
     evidence:
       - reference: PMID:33023670
@@ -490,8 +506,12 @@ human_alignment:
     description: >-
       This node was curated in dismech from this allele's own primary report, so the stock is the
       instrument the node is measured with: unfolded protein response, ER stress and
-      chaperone-mediated folding genes are reduced in mutant cortex at 12 months. It is a
-      transcriptional signature and not a measurement of proteostasis itself, and the report says so.
+      chaperone-mediated folding genes are reduced in mutant cortex at 12 months. Two separate
+      caveats apply and they come from different places. The report's own limitation, quoted below,
+      is that direct and indirect causation cannot be told apart. The dismech node adds that a
+      transcriptional signature does not settle whether proteostasis is impaired, stress is lower or
+      the response is blunted; the node's evidence is also male mice only, which no abstract here
+      states.
     model_mechanisms:
       - "Age-dependent reversal: reduced UPR and ER stress gene expression in aged cortex"
     evidence:
@@ -523,10 +543,11 @@ human_alignment:
       Heterozygotes are macrocephalic, and imaging across development places the overgrowth after
       birth rather than before, driven by an expansion of oligodendrocytes and microglia.
     limitations: >-
-      The human node covers increased brain or head size without settling its cause; the mouse gives
-      the timing and the cell types but is a brain measurement, and brain enlargement in this line is
-      not shown to produce its behavioural phenotype. Head size itself is not reported in the
-      abstracts, only brain overgrowth and macrocephaly.
+      The human node covers increased brain or head size; the mouse evidence is a brain measurement
+      and head size is never reported, so the mouse speaks to half of it. Brain enlargement in this
+      line is not shown to produce its behavioural phenotype. The imaging that gives the timing and
+      the cell types is one unreviewed preprint from a single laboratory, and brain weight is one of
+      the phenotypes for which litter-to-litter variance runs to 30-60% in this line.
     model_mechanisms:
       - "Postnatal brain overgrowth driven by oligodendrocyte and microglial expansion"
       - "Macrocephaly and postnatal brain overgrowth"
@@ -582,7 +603,10 @@ human_alignment:
         snippet: >-
           Moreover, oligodendrocyte and neurodegenerative transcriptional phenotypes were apparent in 12
           and 18 month old Chd8V986*/+ mice.
-        explanation: An independent, transcriptional line of evidence for oligodendrocyte involvement.
+        explanation: >-
+          A second, transcriptional line of evidence that oligodendrocytes are involved. It is from the
+          same laboratory and reports no cell numbers or direction, so it supports oligodendrocyte
+          involvement rather than increased gliogenesis.
 
   - dismech_entry: CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth
     target: "Dysregulation of Neurodevelopmental Gene Networks"
@@ -598,7 +622,7 @@ human_alignment:
       so the dysregulation is developmental-stage specific rather than a standing feature.
     model_mechanisms:
       - "Reduced embryonic cortical expression of synaptic, projection and sodium channel pathways"
-      - "CHD8 binding at the 5' region of a recurrently affected gene set"
+      - "Recurrent expression change in a CHD8-bound cortical gene set"
     evidence:
       - reference: PMID:33023670
         supports: SUPPORT
@@ -627,7 +651,8 @@ human_alignment:
       brains of people with autism, together with reduced rearing, reduced centre time and altered
       sociability.
     limitations: >-
-      The behavioural changes are mild, strongest at a year of age, and not in the expected direction -
+      The behavioural changes are reported only as more evident at a year of age, with no effect size
+      in the abstracts, and they are not in the expected direction -
       social novelty preference is enhanced, not reduced - so they do not reproduce the human
       developmental and cognitive dysfunction the node describes. Mouse behavioural tests do not
       establish a human autism diagnosis, and the node itself states that no experiment identifies a
@@ -636,16 +661,18 @@ human_alignment:
       - "Embryonic formation of frontal cortex molecular layer heterotopias"
       - "Molecular layer heterotopias in frontal cortex"
       - "Altered sociability and enhanced social novelty preference"
-      - "Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype"
+      - "Anxiety-like behaviour in the untreated animal"
     evidence:
       - reference: PMID:41846948
         supports: SUPPORT
-        evidence_source: HUMAN_CLINICAL
+        evidence_source: OTHER
         snippet: >-
           Molecular layer heterotopias were previously identified in post-mortem brains from individuals
           with autism and other neurodevelopmental disorders, suggesting functional significance in
           human patients.
-        explanation: The mouse lesion corresponds to one found in human brains with these disorders.
+        explanation: >-
+          The mouse lesion corresponds to one found in human brains with these disorders. Marked OTHER
+          because the mouse paper is citing earlier human work rather than reporting it.
       - reference: PMID:41846948
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -672,7 +699,7 @@ modifiers:
       originating report draws the explicit conclusion that age must be controlled when studying
       these mice. A study designed around young adults may see little.
     affects:
-      - "Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype"
+      - "Anxiety-like behaviour in the untreated animal"
       - "Altered sociability and enhanced social novelty preference"
       - "Reduced rearing in the open field"
       - "Age-dependent reversal: reduced UPR and ER stress gene expression in aged cortex"
@@ -708,10 +735,10 @@ modifiers:
       including brain, placenta and body weight, and failure to control for it has been shown to mask
       a phenotype in Chd8V986*/+ mice specifically. This is the single most actionable design
       constraint on the stock: cohorts must be drawn from several litters and the number of litters
-      reported.
+      reported. The paper does not say which phenotype was masked, so this modifier is attached only
+      to the brain phenotype, which its 30-60% figure covers explicitly through brain weight.
     affects:
       - "Macrocephaly and postnatal brain overgrowth"
-      - "Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype"
     strains:
       - MMRRC:069641-UNC
     evidence:
@@ -753,7 +780,7 @@ modifiers:
       exacerbated the elevated plus maze phenotype and downregulated vascular endothelial cell genes
       in the cortex of older mutants, a gene by environment interaction in this line.
     affects:
-      - "Anxiety-like behaviour: reduced centre time and an exacerbated elevated plus maze phenotype"
+      - "Anxiety-like behaviour in the untreated animal"
     strains:
       - MMRRC:069641-UNC
     evidence:
@@ -846,11 +873,13 @@ limitations:
       (Chd8V986*/+) indicates. The abstracts say nothing about homozygotes, so this card makes no
       claim about them either way.
 
-  - name: "Behavioural effects are mild and direction-sensitive"
+  - name: "Behavioural effects are direction-sensitive, and no effect size is available"
     description: >-
       The behavioural phenotype is not a social deficit: social novelty preference is enhanced, not
-      reduced, and the open field changes are reduced rearing and reduced centre time. A study
-      powered for a large sociability deficit at a young age is likely to find nothing.
+      reduced, and the open field changes are reduced rearing and reduced centre time. No abstract
+      gives an effect size or calls the phenotype mild or severe, so a study cannot be powered from
+      what is quotable here; what the abstracts do say is that the phenotypes were more evident at 1
+      year of age.
     evidence:
       - reference: PMID:33023670
         supports: SUPPORT
@@ -860,31 +889,45 @@ limitations:
           time in the open field, and enhanced social novelty preference.
         explanation: The reported direction of each behavioural change.
 
-  - name: "No dismech alignment target is indexed for autism"
+  - name: "The anatomical and timing evidence rests on one unreviewed preprint"
     description: >-
-      data/dismech_index/ carries no autism or neurodevelopmental disorder entry, so this card has no
-      human_alignment section. The mouse-to-human mapping has not been attempted, not found absent.
+      PMID:41846948 is a bioRxiv preprint, flagged is_preprint in data/corpus/chd8_v986x/papers.tsv
+      and not yet peer reviewed. It is the sole source for the molecular layer heterotopias, for the
+      postnatal timing of the overgrowth and for its glial driver, and therefore for three
+      human_alignment links and two of the catalog suggestions. A curator may reasonably wait for the
+      journal version before putting those into the record.
+
+  - name: "The sex of the phenotyped cohorts is not recoverable from the abstracts"
+    description: >-
+      No abstract states the sex of the animals behind the behavioural or imaging results, and the
+      dismech node this card aligns to for proteostasis was curated from male mice only. This card
+      therefore carries no SEX modifier, which reflects the silence of the abstracts and not evidence
+      that the phenotypes are sex-independent - a question the published Chd8 literature treats as
+      open.
 
 catalog_suggestions:
   - field: PHENOTYPE_TERMS
     suggestion: >-
-      Add Mammalian Phenotype terms. The record currently carries none: megacephaly (MP:0000434),
-      ectopic neuron (MP:0011723), decreased vertical activity (MP:0002757), increased anxiety-related
-      response (MP:0001363) and abnormal response to social novelty (MP:0020395).
+      Add Mammalian Phenotype terms. The record currently carries none: increased brain size
+      (MP:0005238), ectopic cortical neuron (MP:0011724), decreased vertical activity (MP:0002757),
+      increased anxiety-related response (MP:0001363) and increased social novelty preference
+      (MP:0014415). Each is the direction-bearing or tissue-correct term rather than its neutral
+      parent, because the direction is what distinguishes this line. MP:0011724 rests on an
+      unreviewed preprint (PMID:41846948) and a curator may prefer to hold it until publication.
     rationale: >-
       The catalog lists 0 MP terms for this stock although the primary reference reports four
       behavioural and anatomical phenotypes and a 2026 report adds the heterotopias. Without terms the
       stock does not surface in phenotype-driven searches.
     strains: [MMRRC:069641-UNC]
     terms:
-      - preferred_term: "macrocephaly"
+      - preferred_term: "macrocephaly and postnatal brain overgrowth"
         term:
-          id: MP:0000434
-          label: "megacephaly"
+          id: MP:0005238
+          label: "increased brain size"
       - preferred_term: "molecular layer heterotopia"
         term:
-          id: MP:0011723
-          label: "ectopic neuron"
+          id: MP:0011724
+          label: "ectopic cortical neuron"
       - preferred_term: "reduced rearing responses"
         term:
           id: MP:0002757
@@ -895,8 +938,8 @@ catalog_suggestions:
           label: "increased anxiety-related response"
       - preferred_term: "enhanced social novelty preference"
         term:
-          id: MP:0020395
-          label: "abnormal response to social novelty"
+          id: MP:0014415
+          label: "increased social novelty preference"
     supported_by:
       - PMID:33023670
       - PMID:35365720
@@ -908,7 +951,9 @@ catalog_suggestions:
       (molecular layer heterotopias and age-dependent cortical expansion in this line).
     rationale: >-
       The record lists the two Jimenez papers only. Both additions are about this allele by name and
-      together carry the anatomical phenotype and the gene by environment result.
+      together carry the anatomical phenotype and the gene by environment result. PMID:41846948 is a
+      bioRxiv preprint and not peer reviewed; a curator may prefer to list it as a preprint or to wait
+      for the journal version.
     strains: [MMRRC:069641-UNC]
     supported_by:
       - PMID:35365720
@@ -920,7 +965,8 @@ catalog_suggestions:
       macrocephalic, with postnatal brain overgrowth driven by oligodendrocyte and microglial
       expansion and molecular layer heterotopias in frontal cortex from embryonic development.
       Behavioural phenotypes - reduced rearing, reduced centre time in the open field, enhanced social
-      novelty preference - are mild and more evident at 1 year of age than in young adults.
+      novelty preference - are reported as more evident at 1 year of age than in young adults, with
+      no effect sizes given in the source abstracts.
     rationale: >-
       The present text says the donor observed altered sociability and anxiety-like phenotypes. It
       does not say which direction the social phenotype goes, that the effects are stronger at a year,
@@ -957,12 +1003,22 @@ catalog_suggestions:
       - PMID:33397279
 
   - field: DISEASE_ANNOTATION
-    suggestion: "Annotate with autism spectrum disorder (MONDO:0005258)."
+    suggestion: >-
+      Annotate with intellectual developmental disorder with autism and macrocephaly (MONDO:0014017),
+      the gene-specific disorder, and with autism spectrum disorder (MONDO:0005258) as the broader
+      term.
     rationale: >-
       The record's own phenotype text states the line models an ASD-linked loss-of-function mutation,
-      and the research application is listed as Neurobiology only.
+      and the research application is listed as Neurobiology only. MONDO:0014017 is the term dismech
+      uses for its CHD8 disorder entry and the one that covers the macrocephaly this line shows; the
+      catalog text itself supports only the broader ASD term, so both are offered and the curator can
+      take the narrower one on the strength of the gene.
     strains: [MMRRC:069641-UNC]
     terms:
+      - preferred_term: "intellectual developmental disorder with autism and macrocephaly"
+        term:
+          id: MONDO:0014017
+          label: "intellectual developmental disorder with autism and macrocephaly"
       - preferred_term: "autism spectrum disorder"
         term:
           id: MONDO:0005258
@@ -982,16 +1038,17 @@ catalog_suggestions:
 
   - field: NOMENCLATURE
     suggestion: >-
-      Keep Chd8V986*/+ as the other name and add a note that the mutation lies in a region shared by
-      both CHD8 isoforms, so the line is a combined-isoform haploinsufficiency model, distinct from
-      the long-isoform-only Chd8L line held elsewhere.
+      Keep Chd8V986*/+ as the other name, and add a pointer for the isoform question: this stock is
+      the V986* nonsense allele, and the isoform-specific Chd8 lines (Chd8L+/- and the all-exon
+      knockout) are not MMRRC stocks. Whether V986* is isoform-specific should be settled by the
+      submitter or from the originating publication before any isoform wording is added.
     rationale: >-
       Users arrive asking for "the long isoform line" or "the combined isoform line" from the
-      isoform-specific Chd8 literature. The record gives no way to tell which this is, and the two
-      isoform-specific alleles are not MMRRC stocks at all.
+      isoform-specific Chd8 literature, and the record gives them no way to tell what this stock is.
+      The proposal is deliberately a disambiguating pointer rather than an isoform claim: nothing in
+      this stock's catalog record or in the four abstracts about the allele states which isoforms it
+      affects, so a card cannot supply that wording and a curator should not take it from one.
     strains: [MMRRC:069641-UNC]
-    supported_by:
-      - PMID:33023670
 
 curation:
   status: AI_DRAFT
@@ -1000,12 +1057,14 @@ curation:
   corpus_harvested: "2026-12-10"
   dismech_commit: "e305393700fa90a565c11e37bbdaba488edc9ba1"
   notes: >-
-    Curated on request rather than as one of the 20 most-ordered strains, and the only MMRRC Chd8
-    stock with a released GQC report. The corpus is six papers and the pack four abstracts, all four
-    about this allele by name; that is small but unusually specific for this project, because the
-    selection did not have to separate this line from others sharing a name. No dismech entry is
-    indexed for autism, so there is no human_alignment section. No paper cites the stock number, so
-    every statement here is attributed to the allele rather than to this stock's colony. MGI carries
+    Curated on request rather than as one of the 20 most-ordered strains. Of the three Chd8 stocks in
+    the MMRRC bulk catalog it is the only one whose Strain Detail Sheet showed a released GQC report
+    when the three sheets were read on 2026-12-10; that comparison is not reproducible from this
+    repository, which snapshots only the strains it curates. The corpus is six papers and the pack
+    four abstracts, all four about this allele by name; that is small but unusually specific for this
+    project, because the selection did not have to separate this line from others sharing a name. No
+    paper cites the stock number, so every statement here is attributed to the allele rather than to
+    this stock's colony. MGI carries
     no curated genotype or phenotype annotation for Chd8<em1Mjz> as of the MGI 6.27 release in
     data/annotations/, so the catalog and these four papers are the whole annotation record for the
     allele. The alignment targets are dismech's CHD8-specific disorder entry, which already carries

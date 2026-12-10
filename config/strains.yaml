@@ -368,13 +368,15 @@ models:
   # Not one of the 20 most-ordered strains; curated on request. Order counts
   # are not published for it, so orders_3y is 0 rather than guessed.
   #
-  # The isoform question belongs here rather than in a card. This allele is a
-  # nonsense mutation at codon 986, in a region both CHD8 isoforms share, so it
-  # is a combined-isoform (whole-gene) haploinsufficiency line. The
-  # long-isoform-only line (`Chd8L+/-`, exons 11 to 13 deleted, short isoform
-  # intact) and the all-exon knockout from the same 2016 report are RIKEN BRC
-  # stocks RBRC09759 and RBRC09758, and are NOT held by the MMRRC. They share
-  # the name "Chd8+/-" in print, which is why it is a loose alias here.
+  # Why this stock, when the request was for the isoform-specific lines: the
+  # MMRRC bulk catalog holds three Chd8 stocks and describes none of them by
+  # isoform, and the isoform-specific lines (`Chd8L+/-`, exons 11 to 13 deleted,
+  # and the all-exon knockout) are RIKEN BRC stocks RBRC09759 and RBRC09758,
+  # NOT held by the MMRRC. Of the three MMRRC stocks this is the only one with a
+  # released GQC report. Whether V986* itself is isoform-specific is NOT settled
+  # here: no source in this repository says, so neither the card nor this comment
+  # claims it. All three lines share the name "Chd8+/-" in print, which is why
+  # that name is a loose alias below.
   - id: chd8_v986x
     label: Chd8 haploinsufficiency (V986*, em1Mjz)
     disease_area: autism spectrum disorder / neurodevelopment
@@ -388,7 +390,9 @@ models:
     mgi_alleles: ["MGI:7492290"]
     # The asterisk is dropped by the tokenizer, so "Chd8V986*" is searched as
     # the single term chd8v986 and "Chd8 V986*" as the two words side by side.
-    aliases: ["Chd8V986*", "Chd8 V986*", "Chd8 V986X"]
+    # "Chd8V986X" is listed separately because it tokenizes to chd8v986x, which
+    # nothing else here covers: "Chd8 V986X" only matches the two words apart.
+    aliases: ["Chd8V986*", "Chd8 V986*", "Chd8 V986X", "Chd8V986X"]
     first_report_year: 2020
     # Every one of these is shared with the other Chd8 haploinsufficient lines
     # (em1(IMPC)Mbp, em3.1Lutzy, the RIKEN isoform pair, the Sanders/Talkowski
