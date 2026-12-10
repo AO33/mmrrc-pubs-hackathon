@@ -580,7 +580,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             if how == "refines":
                 facts.insert(0, f'records the more specific {term.get("label", "")}')
             parts.append(
-                tips.node_card("Curated from the literature", p["name"], description=p.get("description", ""), facts=facts,
+                tips.node_card("StrainPheno: curated from the literature", p["name"], description=p.get("description", ""), facts=facts,
                                items=p.get("evidence"), papers=papers, intervention=p.get("intervention") or "")  # fmt: skip
             )
         return "<hr>".join(parts) + f'<div class="more">{h(tips.AI_NOTE)}</div>'
@@ -614,7 +614,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             sources.append("sm")
             if key not in existing:
                 sources.append("smonly")
-            chips.append(f'<span class="chip src ai" {ctx.tips.attr(curated_card(entries))}>Curated</span>')
+            chips.append(f'<span class="chip src ai" {ctx.tips.attr(curated_card(entries))}>StrainPheno</span>')
         refined = [p for p, how in entries if how == "refines"]
         subline = "; ".join(n.removesuffix(" phenotype") for n in row_systems)
         if refined:
@@ -664,7 +664,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
     source_buttons = [
         f'<button type="button" class="chip filter" data-group="source" data-value="{v}" aria-pressed="{"true" if v == "all" else "false"}">'
         f'{h(text)} <span class="n">{len(keys) if v == "all" else n_by_source[v]}</span></button>'
-        for v, text in (("all", "All sources"), ("mmrrc", "MMRRC"), ("mgi", "MGI"), ("sm", "Curated"), ("smonly", "Curated only"))
+        for v, text in (("all", "All sources"), ("mmrrc", "MMRRC"), ("mgi", "MGI"), ("sm", "StrainPheno"), ("smonly", "StrainPheno only"))
         if v == "all" or n_by_source[v]
     ]
 
@@ -673,11 +673,11 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
     stats = [f"MMRRC <b>{fmt(len(catalog))}</b>", f"MGI <b>{fmt(len(mgi))}</b>" + (f' <span class="dim">(best match: {mgi_parts})</span>' if mgi else "")]
     if card:
         stats.append(
-            f"Curated <b>{fmt(len(kinds))}</b>"
+            f"StrainPheno <b>{fmt(len(kinds))}</b>"
             + (f' <span class="dim">({kinds.count("same")} same term, {kinds.count("refines")} more specific, {kinds.count("only")} only here)</span>' if kinds else "")
         )
     else:
-        stats.append('Curated <span class="dim">not yet</span>')
+        stats.append('StrainPheno <span class="dim">not yet</span>')
     return (
         f'<div class="figure phenotable"><h3>Phenotype annotations</h3>'
         f'<p class="stats-line"><span class="dim">Phenotypes by source:</span> {" · ".join(stats)}</p>'
@@ -959,7 +959,7 @@ def model_view(model: Model, ctx: Context) -> str:
         f'<div class="block"><span class="eyebrow"><a href="#models">Models</a> › {h(MODEL_TYPE[model.model_type])} · {h(model.disease_area)}</span>'
         f"<h1>{h(model.label)}</h1>"
         f'<div class="chips">{strains}<span class="chip">{fmt(model.orders_3y)} orders in 3 years</span>'
-        + ('<span class="chip draft">Curated: AI draft</span>' if card else '<span class="chip">Not yet curated</span>')
+        + ('<span class="chip draft">StrainPheno: AI draft</span>' if card else '<span class="chip">Not yet curated</span>')
         + "</div></div>"
     )
     body = [head, catalog_gap(model, card, ctx), mgi_alignment(model, ctx), phenotype_table(model, card, ctx), '<hr class="rule">']
@@ -1174,7 +1174,7 @@ def models_view(ctx: Context) -> str:
                 + ("All validation checks pass." if not problems else f"{problems} validation problems.")
                 + " AI draft, not expert-reviewed."
             )
-            curation = f'<span class="chip draft" data-tip="{h(tip)}">Curated</span><span class="sub">{c["mechanisms"]} mech · {c["phenotypes"]} phen</span>'
+            curation = f'<span class="chip draft" data-tip="{h(tip)}">StrainPheno</span><span class="sub">{c["mechanisms"]} mech · {c["phenotypes"]} phen</span>'
         else:
             curation = '<span class="dim small">not yet</span>'
         rows.append(
@@ -1195,7 +1195,7 @@ def models_view(ctx: Context) -> str:
     curated_n = sum(m.id in ctx.cards for m in ctx.models)
     buttons = [
         ("curation", "all", f"All models <span class=\"n\">{n}</span>"),
-        ("curation", "yes", f"Curated <span class=\"n\">{curated_n}</span>"),
+        ("curation", "yes", f"StrainPheno <span class=\"n\">{curated_n}</span>"),
         ("curation", "no", f"Not yet curated <span class=\"n\">{n - curated_n}</span>"),
     ]
     type_buttons = [("type", "all", "All types")] + [
@@ -1216,7 +1216,7 @@ def models_view(ctx: Context) -> str:
         f"<p class=\"lede\">{n} mouse models behind the 20 most-ordered MMRRC strains. Search by name, alias, allele, gene, "
         "stock number, RRID or disease, or filter by curation and model type. Select a column heading to sort.</p>"
         "<p class=\"small dim\">Curations are AI drafts: written by an agent from a bounded evidence pack, then machine-checked, with every "
-        "quote verified word for word against the cited abstract. None has been reviewed by a domain expert. Hover “Curated” for the counts.</p></div>"
+        "quote verified word for word against the cited abstract. None has been reviewed by a domain expert. Hover “StrainPheno” for the counts.</p></div>"
         '<div class="figure modelbrowse"><h3>All models</h3>'
         '<input type="search" class="model-search" placeholder="Search models, alleles, stocks, diseases…" aria-label="Search models">'
         + group(buttons, "Filter by curation") + group(type_buttons, "Filter by model type")
