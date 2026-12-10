@@ -22,11 +22,11 @@
     }
   },
   "tables": {
-    "genotypes.parquet": 178,
-    "genotype_alleles.parquet": 359,
+    "genotypes.parquet": 179,
+    "genotype_alleles.parquet": 360,
     "phenotype_annotations.parquet": 1143,
-    "phenotype_terms.parquet": 399,
-    "phenotype_ancestors.parquet": 3493
+    "phenotype_terms.parquet": 403,
+    "phenotype_ancestors.parquet": 3516
   },
   "models": {
     "3xtg_ad": {
@@ -75,6 +75,18 @@
       },
       "mmrrc_phenotype_terms": 0,
       "mgi_genotype_phenotype_terms": 48,
+      "terms_in_both": 0
+    },
+    "chd8_v986x": {
+      "mgi_genotypes": 0,
+      "mgi_genotypes_by_alignment": {
+        "stock": 0,
+        "same_alleles": 0,
+        "with_other_alleles": 0,
+        "partial": 0
+      },
+      "mmrrc_phenotype_terms": 0,
+      "mgi_genotype_phenotype_terms": 0,
       "terms_in_both": 0
     },
     "f2rl3_ko": {

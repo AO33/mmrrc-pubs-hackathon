@@ -1,0 +1,54 @@
+[
+  {
+    "pmid": "33397279",
+    "year": "2021",
+    "tier": "catalog",
+    "cited_in_pmc": 61,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "review",
+      "topic: Neurodevelopmental Disorders"
+    ]
+  },
+  {
+    "pmid": "33023670",
+    "year": "2020",
+    "tier": "catalog",
+    "cited_in_pmc": 32,
+    "reasons": [
+      "listed in the MMRRC catalog",
+      "most cited",
+      "modifier: age / time course",
+      "topic: Proteostasis",
+      "topic: Haploinsufficiency",
+      "topic: DNA-Binding Proteins",
+      "topic: Brain"
+    ]
+  },
+  {
+    "pmid": "35365720",
+    "year": "2022",
+    "tier": "mgi_curated",
+    "cited_in_pmc": 16,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "recent and cited",
+      "topic: Autistic Disorder",
+      "topic: Autism Spectrum Disorder",
+      "topic: Pyrethrins"
+    ]
+  },
+  {
+    "pmid": "41846948",
+    "year": "2026",
+    "tier": "name_title_abstract",
+    "cited_in_pmc": 1,
+    "reasons": [
+      "most cited",
+      "modifier: age / time course",
+      "recent and cited"
+    ]
+  }
+]

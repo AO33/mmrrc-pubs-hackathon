@@ -826,6 +826,64 @@
           "pubmed_title_abstract_hits": 0
         }
       ]
+    },
+    {
+      "model": "chd8_v986x",
+      "label": "Chd8 haploinsufficiency (V986*, em1Mjz)",
+      "model_type": "DISEASE_MODEL",
+      "disease_area": "autism spectrum disorder / neurodevelopment",
+      "strains": [
+        69641
+      ],
+      "orders_3y": 0,
+      "papers_total": 6,
+      "tier_counts": {
+        "catalog": 2,
+        "stock_cited": 0,
+        "mgi_curated": 1,
+        "name_title_abstract": 1,
+        "name_fulltext": 2
+      },
+      "channel_counts": {
+        "catalog": 2,
+        "stock_cited": 0,
+        "mgi_curated": 3,
+        "name_title_abstract": 4,
+        "name_fulltext": 2
+      },
+      "catalog_pmids": 2,
+      "mgi_references": 3,
+      "named_in_pmc_body": 6,
+      "citing_a_stock": 0,
+      "first_year": 2020,
+      "peak_year": 2021,
+      "loose_alias_counts": [
+        {
+          "alias": "Chd8+/-",
+          "pmc_body_hits": 2627,
+          "pubmed_title_abstract_hits": 363
+        },
+        {
+          "alias": "Chd8 heterozygous mice",
+          "pmc_body_hits": 22,
+          "pubmed_title_abstract_hits": 3
+        },
+        {
+          "alias": "Chd8 haploinsufficient mice",
+          "pmc_body_hits": 32,
+          "pubmed_title_abstract_hits": 11
+        },
+        {
+          "alias": "Chd8 haploinsufficiency",
+          "pmc_body_hits": 105,
+          "pubmed_title_abstract_hits": 39
+        },
+        {
+          "alias": "Chd8L+/-",
+          "pmc_body_hits": 11,
+          "pubmed_title_abstract_hits": 2
+        }
+      ]
     }
   ],
   "strains": [
@@ -1376,6 +1434,28 @@
         "Research Tools",
         "Sensorineural",
         "Virology"
+      ],
+      "verification": {
+        "candidates": 0,
+        "verified": 0,
+        "rejected": 0,
+        "strict_unverifiable": 0,
+        "loose_unverifiable": 0
+      }
+    },
+    {
+      "mmrrc_id": 69641,
+      "stock_id": "069641-UNC",
+      "model": "chd8_v986x",
+      "label": "Chd8 V986*, C57BL/6J coisogenic",
+      "center": "UNC",
+      "orders_3y": 0,
+      "stock_cited_papers": 0,
+      "by_kind": {},
+      "catalog_pmids": 2,
+      "catalog_mp_terms": 0,
+      "catalog_research_applications": [
+        "Neurobiology"
       ],
       "verification": {
         "candidates": 0,

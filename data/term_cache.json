@@ -139,6 +139,10 @@
     "label": "amyloid-beta formation",
     "obsolete": false
   },
+  "GO:0034620": {
+    "label": "cellular response to unfolded protein",
+    "obsolete": false
+  },
   "GO:0042552": {
     "label": "myelination",
     "obsolete": false
@@ -207,6 +211,10 @@
     "label": "Foxp3",
     "obsolete": false
   },
+  "MGI:1915022": {
+    "label": "Chd8",
+    "obsolete": false
+  },
   "MGI:1930937": {
     "label": "Psen1<tm1Mpm>",
     "obsolete": false
@@ -233,6 +241,10 @@
   },
   "MGI:5510417": {
     "label": "Scn1a<tm1Kea>",
+    "obsolete": false
+  },
+  "MGI:7492290": {
+    "label": "Chd8<em1Mjz>",
     "obsolete": false
   },
   "MGI:88059": {
@@ -267,6 +279,14 @@
     "label": "cirrhosis of liver",
     "obsolete": false
   },
+  "MONDO:0005258": {
+    "label": "autism spectrum disorder",
+    "obsolete": false
+  },
+  "MONDO:0005260": {
+    "label": "autism",
+    "obsolete": false
+  },
   "MONDO:0005620": {
     "label": "cerebral amyloid angiopathy",
     "obsolete": false
@@ -283,8 +303,16 @@
     "label": "Zika virus infectious disease",
     "obsolete": false
   },
+  "MONDO:0018997": {
+    "label": "Noonan syndrome",
+    "obsolete": false
+  },
   "MONDO:0100135": {
     "label": "Dravet syndrome",
+    "obsolete": false
+  },
+  "MONDO:0700092": {
+    "label": "neurodevelopmental disorder",
     "obsolete": false
   },
   "MP:0000063": {
@@ -293,6 +321,10 @@
   },
   "MP:0000136": {
     "label": "abnormal microglial cell morphology",
+    "obsolete": false
+  },
+  "MP:0000434": {
+    "label": "megacephaly",
     "obsolete": false
   },
   "MP:0000691": {
@@ -403,6 +435,10 @@
     "label": "increased susceptibility to viral infection",
     "obsolete": false
   },
+  "MP:0002757": {
+    "label": "decreased vertical activity",
+    "obsolete": false
+  },
   "MP:0003214": {
     "label": "neurofibrillary tangles",
     "obsolete": false
@@ -487,6 +523,10 @@
     "label": "decreased cerebral cortex pyramidal cell number",
     "obsolete": false
   },
+  "MP:0011723": {
+    "label": "ectopic neuron",
+    "obsolete": false
+  },
   "MP:0012029": {
     "label": "abnormal electroretinogram waveform feature",
     "obsolete": false
@@ -513,6 +553,10 @@
   },
   "MP:0014433": {
     "label": "increased cytokine level",
+    "obsolete": false
+  },
+  "MP:0020395": {
+    "label": "abnormal response to social novelty",
     "obsolete": false
   },
   "MP:0020467": {
@@ -561,6 +605,10 @@
   },
   "UBERON:0001264": {
     "label": "pancreas",
+    "obsolete": false
+  },
+  "UBERON:0001870": {
+    "label": "frontal cortex",
     "obsolete": false
   },
   "UBERON:0001876": {
