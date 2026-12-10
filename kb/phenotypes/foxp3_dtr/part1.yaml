@@ -1,0 +1,422 @@
+model: foxp3_dtr
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+annotations:
+  # ---- Catalog text (MMRRC:032050-JAX) ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    condition: ""
+    reference: MMRRC:032050-JAX
+    snippet: 'Mice hemizygous for the "depletion of regulatory T cell" (DEREG) BAC transgene are viable and fertile'
+    note: "baseline hemizygous mouse without diphtheria toxin"
+  - mp_id: MP:0001925
+    mp_label: male infertility
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    sex: male
+    condition: ""
+    reference: MMRRC:032050-JAX
+    snippet: "while homozygous females breed fine, homozygous males seem infertile"
+  - mp_id: MP:0001926
+    mp_label: female infertility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous"
+    sex: female
+    condition: ""
+    reference: MMRRC:032050-JAX
+    snippet: "while homozygous females breed fine, homozygous males seem infertile"
+    note: "homozygous females breed normally"
+  - mp_id: MP:0004974
+    mp_label: decreased regulatory T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    condition: "diphtheria toxin"
+    reference: MMRRC:032050-JAX
+    snippet: "Diphtheria toxin (DT) administration results in ablation of Foxp3+CD4+ T reg cells with no apparent affect on CD25+ effector T cells"
+  - mp_id: MP:0005617
+    mp_label: increased susceptibility to type IV hypersensitivity reaction
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    condition: "diphtheria toxin"
+    reference: MMRRC:032050-JAX
+    snippet: "DT-induced depletion of Foxp3+CD4+ T reg cells is associated with enhanced and prolonged delayed-type hypersensitivity (DTH) responses"
+  - mp_id: MP:0001844
+    mp_label: autoimmune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    age: "neonatal"
+    condition: "diphtheria toxin"
+    reference: MMRRC:032050-JAX
+    snippet: "neonatal development of scurfy-like symptoms"
+  # ---- [1] PMID:17200412 (original DEREG paper) ----
+  - mp_id: MP:0000691
+    mp_label: enlarged spleen
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG"
+    age: "newborn"
+    condition: "diphtheria toxin"
+    reference: PMID:17200412
+    snippet: "Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation"
+  - mp_id: MP:0000702
+    mp_label: enlarged lymph nodes
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG"
+    age: "newborn"
+    condition: "diphtheria toxin"
+    reference: PMID:17200412
+    snippet: "Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation"
+  - mp_id: MP:0004031
+    mp_label: insulitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG"
+    age: "newborn"
+    condition: "diphtheria toxin"
+    reference: PMID:17200412
+    snippet: "Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation"
+  - mp_id: MP:0004947
+    mp_label: skin inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG"
+    age: "newborn"
+    condition: "diphtheria toxin"
+    reference: PMID:17200412
+    snippet: "Ablation of Foxp3+ T reg cells in newborn DEREG mice led to the development of scurfy-like symptoms with splenomegaly, lymphadenopathy, insulitis, and severe skin inflammation"
+  # ---- [3] PMID:24642426 ----
+  - mp_id: MP:0004974
+    mp_label: decreased regulatory T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG"
+    sex: female
+    condition: "diphtheria toxin"
+    reference: PMID:24642426
+    snippet: "Administration of DT to naïve DEREG mice resulted in the rapid depletion of Foxp3(+) Tregs from the peripheral blood"
+  # ---- [5] PMID:25050936 ----
+  - mp_id: MP:0001844
+    mp_label: autoimmune response
+    status: ABSENT
+    attribution: MODEL
+    genotype: "DEREG"
+    background: "C57BL/6"
+    condition: "diphtheria toxin; Mycobacterium bovis BCG or M. tuberculosis infection"
+    reference: PMID:25050936
+    snippet: "limits the impact of Treg depletion on mycobacterial burden, but prevents autoimmunity"
+    note: "in adult DEREG, transient depletion with Treg rebound prevents autoimmunity"
+  # ---- [7] PMID:34447385 (NOD.DEREG) ----
+  - mp_id: MP:0004031
+    mp_label: insulitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "NOD.DEREG"
+    background: "NOD"
+    age: "prediabetic; within 5 days after DT"
+    condition: "diphtheria toxin"
+    reference: PMID:34447385
+    snippet: "the transient loss of Foxp3+ Treg cells in prediabetic NOD.DEREG mice is sufficient to precipitate severe insulitis and persistent hyperglycemia within 5 days after DT administration"
+  - mp_id: MP:0001559
+    mp_label: hyperglycemia
+    status: PRESENT
+    attribution: MODEL
+    genotype: "NOD.DEREG"
+    background: "NOD"
+    age: "prediabetic; within 5 days after DT"
+    condition: "diphtheria toxin"
+    reference: PMID:34447385
+    snippet: "the transient loss of Foxp3+ Treg cells in prediabetic NOD.DEREG mice is sufficient to precipitate severe insulitis and persistent hyperglycemia within 5 days after DT administration"
+  - mp_id: MP:0004031
+    mp_label: insulitis
+    status: ABSENT
+    attribution: MODEL
+    genotype: "DEREG"
+    condition: "diphtheria toxin"
+    reference: PMID:34447385
+    snippet: "β cell autoimmunity has not been observed in non-autoimmune-prone mice with constitutive Foxp3 deficiency or after diphtheria toxin receptor (DTR)-mediated ablation of Foxp3+ Treg cells"
+    note: "no β-cell autoimmunity on a non-autoimmune-prone (C57BL/6) background"
+  # ---- [19] PMID:35693780 (review; unique phenotype) ----
+  - mp_id: MP:0012567
+    mp_label: increased susceptibility to experimental autoimmune orchitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG"
+    sex: male
+    condition: "diphtheria toxin"
+    reference: PMID:35693780
+    snippet: "Treg-depletion in the DEREG mice that express diphtheria toxin receptor on the Foxp3 promoter results in spontaneous experimental autoimmune orchitis (EAO) and Ab to LDH3"
+    note: "from a review"
+  # ---- [23] PMID:36803990 (LPC demyelination) ----
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3-DTR (DEREG)"
+    sex: male
+    age: "8-10 weeks"
+    condition: "diphtheria toxin; lysophosphatidylcholine (LPC)-induced demyelination"
+    reference: PMID:36803990
+    snippet: "depletion of Tregs aggravated microgliosis, inflammatory responses, immune cells infiltration and led to exacerbated myelin injury as well as cognitive defects in LPC-induced demyelination"
+  - mp_id: MP:0001846
+    mp_label: increased inflammatory response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3-DTR (DEREG)"
+    sex: male
+    age: "8-10 weeks"
+    condition: "diphtheria toxin; lysophosphatidylcholine (LPC)-induced demyelination"
+    reference: PMID:36803990
+    snippet: "depletion of Tregs aggravated microgliosis, inflammatory responses, immune cells infiltration and led to exacerbated myelin injury as well as cognitive defects in LPC-induced demyelination"
+  - mp_id: MP:0000921
+    mp_label: demyelination
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3-DTR (DEREG)"
+    sex: male
+    age: "8-10 weeks"
+    condition: "diphtheria toxin; lysophosphatidylcholine (LPC)-induced demyelination"
+    reference: PMID:36803990
+    snippet: "depletion of Tregs aggravated microgliosis, inflammatory responses, immune cells infiltration and led to exacerbated myelin injury as well as cognitive defects in LPC-induced demyelination"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3-DTR (DEREG)"
+    sex: male
+    age: "8-10 weeks"
+    condition: "diphtheria toxin; lysophosphatidylcholine (LPC)-induced demyelination"
+    reference: PMID:36803990
+    snippet: "depletion of Tregs aggravated microgliosis, inflammatory responses, immune cells infiltration and led to exacerbated myelin injury as well as cognitive defects in LPC-induced demyelination"
+  # ---- [28] PMID:23071726 (allergic airway) ----
+  - mp_id: MP:0001861
+    mp_label: lung inflammation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "DEREG"
+    background: "BALB/c"
+    condition: "diphtheria toxin; allergen challenge"
+    reference: PMID:23071726
+    snippet: "the absence of Foxp3(+) Tregs during the allergen challenge surprisingly does not exacerbate allergic airway inflammation in BALB/c mice"
+    note: "Treg depletion during the challenge phase does not exacerbate airway inflammation"
+  - mp_id: MP:0001861
+    mp_label: lung inflammation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "DEREG"
+    background: "C57BL/6"
+    condition: "diphtheria toxin; allergen challenge"
+    reference: PMID:23071726
+    snippet: "we performed similar experiment in C57BL/6 mice, which are less susceptible to allergy in the model of sensitization used in this study ... the genetic background does not influence the consequence of this depletion regimen"
+    note: "same (no exacerbation) as BALB/c; paper states background does not influence outcome"
+  # ---- [40] PMID:40478534 (blast / mTBI) ----
+  - mp_id: MP:0006149
+    mp_label: decreased visual acuity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg(Foxp3-HBEGF/EGFP)23.2Spar (DEREG)"
+    background: "C57BL/6"
+    age: "17 weeks"
+    condition: "diphtheria toxin; blast injury (mild traumatic brain injury)"
+    reference: PMID:40478534
+    snippet: "The blast injury resulted in a significant reduction in visual acuity and increased contrast sensitivity requirements, with these effects being exacerbated by DTx treatment"
+  - mp_id: MP:0001326
+    mp_label: retina degeneration
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg(Foxp3-HBEGF/EGFP)23.2Spar (DEREG)"
+    background: "C57BL/6"
+    age: "17 weeks"
+    condition: "diphtheria toxin; blast injury (mild traumatic brain injury)"
+    reference: PMID:40478534
+    snippet: "depletion of Treg cells followed by blast injury leads to increased retinal degeneration and neuroinflammation"
+  - mp_id: MP:0001846
+    mp_label: increased inflammatory response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg(Foxp3-HBEGF/EGFP)23.2Spar (DEREG)"
+    background: "C57BL/6"
+    age: "17 weeks"
+    condition: "diphtheria toxin"
+    reference: PMID:40478534
+    snippet: "Neuroinflammatory gene expression, including IL1β, CD86, TNFα, and CXCL10, was elevated in blast-injured mice, with DTx alone also inducing similar increases"
+    note: "Treg depletion alone elevated neuroinflammatory markers"
+no_phenotype:
+  - reference: PMID:21287334
+    reason: REVIEW
+    note: "Methods/overview chapter on the DEREG model; no phenotype reported"
+  - reference: PMID:25505550
+    reason: REVIEW
+    note: "Overview of advantages of Treg depletion in DEREG mice"
+  - reference: PMID:28074191
+    reason: NO_PHENOTYPE_STATED
+    note: "Reports that repeated long-term DT induces neutralizing anti-DT antibodies (a general response to DT, not a transgene phenotype); a model-use caveat, see observations"
+  - reference: PMID:22957107
+    reason: NO_PHENOTYPE_STATED
+    note: "In vitro iTreg isolation/culture from DEREG mice; no in vivo phenotype"
+  - reference: PMID:27496732
+    reason: NO_PHENOTYPE_STATED
+    note: "Tumor-infiltrating T cell metabolism; DEREG only in the strain list"
+  - reference: PMID:23123060
+    reason: NO_PHENOTYPE_STATED
+    note: "Mechanistic Treg-development epigenetics; no DEREG phenotype"
+  - reference: PMID:19896394
+    reason: NO_PHENOTYPE_STATED
+    note: "Treg collapse during T. gondii infection studied with Foxp3eGFP/C57BL/6; not the DEREG transgene"
+  - reference: PMID:30446387
+    reason: NO_PHENOTYPE_STATED
+    note: "Butyrate/bone study; DEREG used as a Treg-depletion tool"
+  - reference: PMID:27411589
+    reason: INTERVENTION_ONLY
+    note: "Caloric restriction mimetics/autophagy; reports treatment effect, DEREG as tumor-bearing tool"
+  - reference: PMID:21419664
+    reason: DIFFERENT_MODEL
+    note: "About RARα (Rara-/-) T cell responses"
+  - reference: PMID:25526312
+    reason: NO_PHENOTYPE_STATED
+    note: "CTLA-4 control of Tfh/humoral response; Treg depletion via mixed tools, no DEREG-specific phenotype"
+  - reference: PMID:21292811
+    reason: NO_PHENOTYPE_STATED
+    note: "About CD73-deficient mice; Treg-depleted DEREG used for adoptive reconstitution"
+  - reference: PMID:31235962
+    reason: NO_PHENOTYPE_STATED
+    note: "Microbiota/food allergy via Treg MyD88/RORγt conditional deletions; DEREG a tool"
+  - reference: PMID:25609381
+    reason: NO_PHENOTYPE_STATED
+    note: "Regulatory B cell / PD-L1 study; no DEREG phenotype"
+  - reference: PMID:30759395
+    reason: NO_PHENOTYPE_STATED
+    note: "Blimp1 conditional deletion in Tregs during EAE; DEREG only cited as a stock"
+  - reference: PMID:28877454
+    reason: NO_PHENOTYPE_STATED
+    note: "Stat6/Pten adipose Treg study; Foxp3-DTR used as a Treg-depletion tool (see CATALOG_MISMATCH observation)"
+  - reference: PMID:35749515
+    reason: DIFFERENT_MODEL
+    note: "About the Foxp3 exon-2 deletion (ΔE2) allele; DEREG used only to sort Tregs"
+  - reference: PMID:32939327
+    reason: INTERVENTION_ONLY
+    note: "β-catenin inhibitor + tumor vaccine/Treg ablation; transplanted-tumor readout"
+  - reference: PMID:35148827
+    reason: INTERVENTION_ONLY
+    note: "IFNβ + heart allograft survival; DTR-Foxp3-GFP used as a Treg-depletion tool (see CATALOG_MISMATCH observation)"
+  - reference: PMID:36002185
+    reason: INTERVENTION_ONLY
+    note: "Radionuclide therapy + PD-1 in prostate tumors; transplanted-tumor readout"
+  - reference: PMID:38226620
+    reason: NO_PHENOTYPE_STATED
+    note: "FGFR/bladder cancer; DEREG Tregs isolated in vitro to test erdafitinib"
+  - reference: PMID:33472908
+    reason: INTERVENTION_ONLY
+    note: "Thymectomy effects on Treg/tumor immunotherapy; phenotype from surgical intervention"
+  - reference: PMID:28257518
+    reason: INTERVENTION_ONLY
+    note: "Apoptotic-antigen transgenic model combined with Treg depletion; negative diabetes result confounded by the other model"
+  - reference: PMID:31729760
+    reason: DIFFERENT_MODEL
+    note: "About the Foxp3fgfp reporter allele and tumor immune surveillance"
+  - reference: PMID:33034128
+    reason: INTERVENTION_ONLY
+    note: "IL-33/ILC2 islet allograft survival; DEREG used for Treg/ILC2 depletion"
+  - reference: PMID:35354043
+    reason: NO_PHENOTYPE_STATED
+    note: "T-cell-derived IL-10 in EAE via conditional models; no DEREG phenotype"
+  - reference: PMID:32518311
+    reason: INTERVENTION_ONLY
+    note: "Limb (VCA) transplant; donor Treg depletion in DEREG donors, graft-rejection readout"
+  - reference: PMID:23045606
+    reason: DIFFERENT_MODEL
+    note: "About Neuropilin-1 deletion on Tregs and melanoma; DEREG only in strain list"
+  - reference: PMID:28698369
+    reason: NO_PHENOTYPE_STATED
+    note: "Descriptive characterization of CD25- Tfr cells; no mouse phenotype"
+  - reference: PMID:19396174
+    reason: NO_PHENOTYPE_STATED
+    note: "Adjuvant IL-7 immunotherapy; no DEREG phenotype"
+  - reference: PMID:20975043
+    reason: NO_PHENOTYPE_STATED
+    note: "NAD+/ART2-P2X7 Treg homeostasis via CD38/P2X7/ART2 KO mice and NAD+ injection; not DEREG"
+  - reference: PMID:29748391
+    reason: INTERVENTION_ONLY
+    note: "In situ tumor vaccination (RT + immunocytokine); DEREG used to deplete tumor Tregs"
+observations:
+  - kind: DISCORDANCE
+    summary: >-
+      Autoimmunity after Foxp3+ Treg ablation is reported both present and
+      absent. Ablation in newborn DEREG mice produces scurfy-like autoimmune
+      disease (splenomegaly, lymphadenopathy, insulitis, skin inflammation;
+      PMID:17200412), whereas in adult DEREG mice DT-induced depletion is
+      transient and Treg rebound "prevents autoimmunity" (PMID:25050936). Both
+      lines are on C57BL/6, so the difference tracks age/timing and the
+      duration of depletion (sustained neonatal ablation vs transient adult
+      depletion) rather than a genetic difference.
+    phenotypes: [MP:0001844, MP:0004947, MP:0004031]
+    references: [PMID:17200412, PMID:25050936]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      A single paper (PMID:34447385) states the diabetes phenotype depends on
+      background: transient Treg depletion in prediabetic NOD.DEREG mice
+      precipitates severe insulitis and persistent hyperglycemia within 5 days
+      of DT, whereas the same DTR-mediated Treg ablation does not cause β-cell
+      autoimmunity in non-autoimmune-prone (C57BL/6) DEREG mice. The
+      autoimmune-prone NOD background is the stated determinant.
+    phenotypes: [MP:0004031, MP:0001559]
+    references: [PMID:34447385]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:23071726 tested two backgrounds and found no background effect: Treg
+      depletion during the allergen-challenge phase does not exacerbate allergic
+      airway inflammation in either BALB/c or C57BL/6 DEREG mice, and the paper
+      explicitly states the genetic background does not influence this outcome.
+      (The same group's earlier work found exacerbation when Tregs were depleted
+      during the sensitization phase, so the outcome is timing-dependent, not
+      background-dependent.)
+    phenotypes: [MP:0001861]
+    references: [PMID:23071726]
+  - kind: SEX_EFFECT
+    summary: >-
+      The donating investigator reports that homozygous DEREG males are
+      infertile while homozygous females breed normally (MMRRC:032050-JAX) - a
+      sex-limited fertility defect of the homozygous transgenic. Hemizygous mice
+      of both sexes are viable and fertile. Rests on the catalog breeding text.
+    phenotypes: [MP:0001925, MP:0001926]
+    references: [MMRRC:032050-JAX]
+  - kind: CATALOG_MISMATCH
+    summary: >-
+      Stock 032050-JAX is the Sparwasser BAC transgenic Tg(Foxp3-HBEGF/EGFP)23.2Spar
+      (DEREG). Some papers that cite this exact stock describe their
+      Treg-depletion mice as "Foxp3 DTR mice (Kim et al., 2007)" (PMID:28877454)
+      or "DTR-Foxp3-GFP" (PMID:35148827), i.e. the Rudensky Foxp3tm3(DTR/GFP)
+      knock-in - a distinct allele with different depletion behaviour. The
+      literature conflates two different Foxp3-DTR models, so some phenotype
+      reports attributed to this stock may actually derive from the knock-in.
+      Rests on the papers' citation/strain text.
+    references: [PMID:28877454, PMID:35148827, MMRRC:032050-JAX]
+  - kind: OTHER
+    summary: >-
+      DT-induced Foxp3+ Treg depletion in adult DEREG mice is transient: within
+      ~4 days a DTR-negative / DT-insensitive Foxp3+ Treg population re-emerges
+      and refills the niche, resisting further depletion (PMID:24642426,
+      PMID:25050936). This rebound limits sustained depletion and, in standard
+      DEREG, prevents autoimmunity.
+    phenotypes: [MP:0004974]
+    references: [PMID:24642426, PMID:25050936]
+  - kind: OTHER
+    summary: >-
+      Two DT-related model-use caveats, not transgene phenotypes: (1) DT itself
+      is toxic independent of the transgene - DT-treated wild-type and DEREG
+      mice both show exacerbated disease and near-100% mortality during chronic
+      viral infection, so DT-treated WT controls are essential (PMID:24642426);
+      (2) repeated long-term DT induces neutralizing anti-DT antibodies that
+      inactivate DT and abrogate Treg depletion (PMID:28074191).
+    references: [PMID:24642426, PMID:28074191]

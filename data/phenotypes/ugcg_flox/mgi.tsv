@@ -1,0 +1,8 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:4442807	Ugcg<tm4Rlp>/Ugcg<tm4Rlp>	involves: 129S6/SvEvTac * C57BL/6	MP:0002169	16283624	Ugcg<tm4Rlp>		MODEL		
+MGI:4442809	Ugcg<tm1Rlp>/Ugcg<tm4Rlp>,Tg(Nes-cre)1Kln/0	involves: 129S6/SvEvTac * C57BL/6 * SJL	MP:0000876	16283624	Ugcg<tm4Rlp>	Tg(Nes-cre)1Kln|Ugcg<tm1Rlp>	COMPOUND		
+MGI:4442809	Ugcg<tm1Rlp>/Ugcg<tm4Rlp>,Tg(Nes-cre)1Kln/0	involves: 129S6/SvEvTac * C57BL/6 * SJL	MP:0001406	16283624	Ugcg<tm4Rlp>	Tg(Nes-cre)1Kln|Ugcg<tm1Rlp>	COMPOUND		
+MGI:4442809	Ugcg<tm1Rlp>/Ugcg<tm4Rlp>,Tg(Nes-cre)1Kln/0	involves: 129S6/SvEvTac * C57BL/6 * SJL	MP:0001513	16283624	Ugcg<tm4Rlp>	Tg(Nes-cre)1Kln|Ugcg<tm1Rlp>	COMPOUND		
+MGI:4442808	Ugcg<tm4Rlp>/Ugcg<tm4Rlp>,Tg(Nes-cre)1Kln/0	involves: 129S6/SvEvTac * C57BL/6 * SJL	MP:0000876	16283624	Ugcg<tm4Rlp>	Tg(Nes-cre)1Kln	COMPOUND		
+MGI:4442808	Ugcg<tm4Rlp>/Ugcg<tm4Rlp>,Tg(Nes-cre)1Kln/0	involves: 129S6/SvEvTac * C57BL/6 * SJL	MP:0001406	16283624	Ugcg<tm4Rlp>	Tg(Nes-cre)1Kln	COMPOUND		
+MGI:4442808	Ugcg<tm4Rlp>/Ugcg<tm4Rlp>,Tg(Nes-cre)1Kln/0	involves: 129S6/SvEvTac * C57BL/6 * SJL	MP:0001513	16283624	Ugcg<tm4Rlp>	Tg(Nes-cre)1Kln	COMPOUND		

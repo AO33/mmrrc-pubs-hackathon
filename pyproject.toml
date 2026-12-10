@@ -13,6 +13,7 @@ dependencies = [
   "grandalf>=0.8",
   "duckdb>=1.1",
   "oaklib>=0.7.5",
+  "pypdf>=7.3.1",
 ]
 
 [dependency-groups]

@@ -1,0 +1,1557 @@
+[
+ {
+  "pmid": "9315656",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "1997",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17640523",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Chromatin Assembly and Disassembly",
+   "topic: Cell Differentiation"
+  ]
+ },
+ {
+  "pmid": "11163203",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2000",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "modifier: transgene / allele behaviour",
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA-Binding Proteins",
+   "topic: Gene Deletion"
+  ]
+ },
+ {
+  "pmid": "25119045",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20596014",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases",
+   "topic: Chromatin"
+  ]
+ },
+ {
+  "pmid": "28262751",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Chromatin Assembly and Disassembly",
+   "topic: Chromatin",
+   "topic: Chromosomal Proteins, Non-Histone",
+   "topic: Enhancer Elements, Genetic"
+  ]
+ },
+ {
+  "pmid": "23332759",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Chromatin Assembly and Disassembly",
+   "topic: Cell Differentiation",
+   "topic: Enhancer Elements, Genetic"
+  ]
+ },
+ {
+  "pmid": "21785422",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases"
+  ]
+ },
+ {
+  "pmid": "23698369",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases",
+   "topic: DNA-Binding Proteins"
+  ]
+ },
+ {
+  "pmid": "29892061",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases"
+  ]
+ },
+ {
+  "pmid": "18267097",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases"
+  ]
+ },
+ {
+  "pmid": "37727504",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "36548": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 036548-UNC",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "42856333",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2026",
+  "stock_citations": {
+   "36548": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 036548-UNC",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28431046",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38868942",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38383496",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31081019",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "14676303",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22740088",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "topic: Chromosomal Proteins, Non-Histone",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23319608",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25568100",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "topic: Cell Differentiation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33723076",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23922304",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30293568",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24561622",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18483251",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23602386",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22363625",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38958700",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26628093",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19180471",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants",
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29857051",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35614216",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37198398",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37919824",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "40799140",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35924439",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36440965",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38426493",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38033027",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34986653",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35666215",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "16818606",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21304516",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Transcription Factors",
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25803486",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Nuclear Proteins",
+   "topic: DNA Helicases",
+   "topic: Chromatin Assembly and Disassembly",
+   "topic: Chromatin",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29920279",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Nuclear Proteins",
+   "topic: Chromatin Assembly and Disassembly",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25985234",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: DNA Helicases",
+   "topic: Enhancer Elements, Genetic",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24478402",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: DNA Helicases",
+   "topic: Chromatin Assembly and Disassembly",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24346698",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Chromatin Assembly and Disassembly",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22814607",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Chromatin Assembly and Disassembly",
+   "topic: Cell Differentiation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "12932351",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Chromatin",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19458193",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Chromatin",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29604291",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Cell Differentiation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23392668",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Cell Differentiation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26928066",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: DNA-Binding Proteins",
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "12110891",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2002",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: DNA-Binding Proteins",
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22318225",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Chromosomal Proteins, Non-Histone",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31043422",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Chromosomal Proteins, Non-Histone",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "16330018",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21518954",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29890136",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Deletion",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27255603",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Deletion",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34260936",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Enhancer Elements, Genetic",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34539636",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Enhancer Elements, Genetic",
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29335648",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33075803",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23933087",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "16192310",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30496141",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28737171",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31601814",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26952936",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30010625",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23406903",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31750301",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31341159",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27471260",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31228616",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32478075",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26459759",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32500071",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30293567",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31201281",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22290435",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25274825",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22495890",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31850346",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27067865",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27601681",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26392817",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33974912",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20421421",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27039070",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32019910",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30787318",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27185875",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33718362",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34454163",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23449535",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24330833",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25904594",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26100917",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27510977",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33816466",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34716243",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23339192",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25929186",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26418130",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28232072",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34042968",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28082674",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32504627",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28729363",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31504276",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34415580",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31349970",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32575410",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31003036",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33387268",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38718920",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ }
+]

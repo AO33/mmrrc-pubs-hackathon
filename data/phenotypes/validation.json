@@ -1,0 +1,618 @@
+{
+ "5xfad": {
+  "files": [
+   {
+    "file": "kb/phenotypes/5xfad/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[12] intraneuronal amyloid beta accumulation MMRRC:034840-JAX: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[19] intraneuronal amyloid beta accumulation PMID:17021169: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[35] intraneuronal amyloid beta accumulation PMID:23316765: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[76] intraneuronal amyloid beta accumulation PMID:25697701: no MP term given for 'intraneuronal amyloid beta accumulation'"
+    ],
+    "counts": {
+     "annotations": 112,
+     "papers_annotated": 28,
+     "papers_without_phenotype": 12,
+     "papers_in_part": 40,
+     "observations": 13
+    }
+   },
+   {
+    "file": "kb/phenotypes/5xfad/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[14] reduced outer retinal response to light PMID:32903645: no MP term given for 'reduced outer retinal response to light'",
+     "term: annotations[15] reduced outer retinal response to light PMID:32903645: no MP term given for 'reduced outer retinal response to light'",
+     "term: annotations[38] increased central auditory gain PMID:37304021: no MP term given for 'increased central auditory gain'",
+     "term: annotations[50] avoidance of the closed arms of the elevated plus maze PMID:24655396: no MP term given for 'avoidance of the closed arms of the elevated plus maze'"
+    ],
+    "counts": {
+     "annotations": 97,
+     "papers_annotated": 25,
+     "papers_without_phenotype": 15,
+     "papers_in_part": 40,
+     "observations": 20
+    }
+   },
+   {
+    "file": "kb/phenotypes/5xfad/part3.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[20] abnormal whisker movements PMID:30353643: no MP term given for 'abnormal whisker movements'",
+     "term: annotations[21] abnormal whisker movements PMID:30353643: no MP term given for 'abnormal whisker movements'"
+    ],
+    "counts": {
+     "annotations": 69,
+     "papers_annotated": 29,
+     "papers_without_phenotype": 13,
+     "papers_in_part": 42,
+     "observations": 19
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "3xtg_ad": {
+  "files": [
+   {
+    "file": "kb/phenotypes/3xtg_ad/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[3] intraneuronal amyloid beta accumulation MMRRC:034830-JAX: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[11] intraneuronal amyloid beta accumulation PMID:12895417: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[16] increased perseverative responding PMID:21368062: no MP term given for 'increased perseverative responding'",
+     "term: annotations[60] intraneuronal amyloid beta accumulation PMID:15748844: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[99] intraneuronal amyloid beta accumulation PMID:21423579: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[106] intraneuronal amyloid beta accumulation PMID:21613482: no MP term given for 'intraneuronal amyloid beta accumulation'"
+    ],
+    "counts": {
+     "annotations": 110,
+     "papers_annotated": 31,
+     "papers_without_phenotype": 9,
+     "papers_in_part": 40,
+     "observations": 19
+    }
+   },
+   {
+    "file": "kb/phenotypes/3xtg_ad/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[46] increased frailty index score PMID:29946252: no MP term given for 'increased frailty index score'",
+     "term: annotations[50] decreased interhemispheric hippocampal functional connectivity PMID:30967770: no MP term given for 'decreased interhemispheric hippocampal functional connectivity'",
+     "term: annotations[51] decreased brain kynurenine and increased brain kynurenic acid levels PMID:33829502: no MP term given for 'decreased brain kynurenine and increased brain kynurenic acid levels'",
+     "term: annotations[52] decreased brain nicotinamide mononucleotide level PMID:33829502: no MP term given for 'decreased brain nicotinamide mononucleotide level'",
+     "term: annotations[56] intraneuronal accumulation of the APP C-terminal fragment C99 PMID:27040141: no MP term given for 'intraneuronal accumulation of the APP C-terminal fragment C99'",
+     "term: annotations[58] intraneuronal accumulation of the APP C-terminal fragment C99 PMID:27040141: no MP term given for 'intraneuronal accumulation of the APP C-terminal fragment C99'",
+     "term: annotations[60] heightened tameness and accelerated habituation to handling PMID:35719714: no MP term given for 'heightened tameness and accelerated habituation to handling'",
+     "term: annotations[77] deficits in activities of daily living PMID:35568928: no MP term given for 'deficits in activities of daily living'",
+     "term: annotations[78] deficits in activities of daily living PMID:35568928: no MP term given for 'deficits in activities of daily living'"
+    ],
+    "counts": {
+     "annotations": 103,
+     "papers_annotated": 28,
+     "papers_without_phenotype": 12,
+     "papers_in_part": 40,
+     "observations": 17
+    }
+   },
+   {
+    "file": "kb/phenotypes/3xtg_ad/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 100,
+     "papers_annotated": 32,
+     "papers_without_phenotype": 14,
+     "papers_in_part": 46,
+     "observations": 18
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "app_ps1": {
+  "files": [
+   {
+    "file": "kb/phenotypes/app_ps1/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[19] impaired episodic-like memory PMID:15755686: no MP term given for 'impaired episodic-like memory'",
+     "term: annotations[20] decreased cholinergic markers in cortex and hippocampus PMID:15755686: no MP term given for 'decreased cholinergic markers in cortex and hippocampus'",
+     "term: annotations[37] impaired hippocampal neurogenesis PMID:20086049: no MP term given for 'impaired hippocampal neurogenesis'"
+    ],
+    "counts": {
+     "annotations": 95,
+     "papers_annotated": 28,
+     "papers_without_phenotype": 12,
+     "papers_in_part": 40,
+     "observations": 14
+    }
+   },
+   {
+    "file": "kb/phenotypes/app_ps1/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[4] decreased adult hippocampal neurogenesis PMID:24574965: no MP term given for 'decreased adult hippocampal neurogenesis'",
+     "term: annotations[16] declined activities of daily living PMID:27350344: no MP term given for 'declined activities of daily living'",
+     "term: annotations[34] increased aortic stiffness PMID:38862757: no MP term given for 'increased aortic stiffness'",
+     "term: annotations[35] increased aortic stiffness PMID:38862757: no MP term given for 'increased aortic stiffness'",
+     "term: annotations[77] abnormal sickness response to lipopolysaccharide PMID:31560941: no MP term given for 'abnormal sickness response to lipopolysaccharide'"
+    ],
+    "counts": {
+     "annotations": 79,
+     "papers_annotated": 25,
+     "papers_without_phenotype": 15,
+     "papers_in_part": 40,
+     "observations": 18
+    }
+   },
+   {
+    "file": "kb/phenotypes/app_ps1/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 86,
+     "papers_annotated": 28,
+     "papers_without_phenotype": 16,
+     "papers_in_part": 44,
+     "observations": 16
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "ifnar1_ko": {
+  "files": [
+   {
+    "file": "kb/phenotypes/ifnar1_ko/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 42,
+     "papers_annotated": 21,
+     "papers_without_phenotype": 19,
+     "papers_in_part": 40,
+     "observations": 4
+    }
+   },
+   {
+    "file": "kb/phenotypes/ifnar1_ko/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[24] increased lymphocyte apoptosis (lymphocyte death) PMID:15905567: no MP term given for 'increased lymphocyte apoptosis (lymphocyte death)'"
+    ],
+    "counts": {
+     "annotations": 30,
+     "papers_annotated": 19,
+     "papers_without_phenotype": 21,
+     "papers_in_part": 40,
+     "observations": 6
+    }
+   },
+   {
+    "file": "kb/phenotypes/ifnar1_ko/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 18,
+     "papers_annotated": 12,
+     "papers_without_phenotype": 28,
+     "papers_in_part": 40,
+     "observations": 4
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "tg_swdi": {
+  "files": [
+   {
+    "file": "kb/phenotypes/tg_swdi/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 80,
+     "papers_annotated": 22,
+     "papers_without_phenotype": 18,
+     "papers_in_part": 40,
+     "observations": 10
+    }
+   },
+   {
+    "file": "kb/phenotypes/tg_swdi/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[34] spleen amyloidosis PMID:40906020: no MP term given for 'spleen amyloidosis'",
+     "term: annotations[45] increased circulating amyloid beta level PMID:16105708: no MP term given for 'increased circulating amyloid beta level'",
+     "term: annotations[53] intraneuronal amyloid beta accumulation PMID:26235435: no MP term given for 'intraneuronal amyloid beta accumulation'",
+     "term: annotations[61] increased circulating amyloid beta level PMID:23204056: no MP term given for 'increased circulating amyloid beta level'"
+    ],
+    "counts": {
+     "annotations": 63,
+     "papers_annotated": 22,
+     "papers_without_phenotype": 18,
+     "papers_in_part": 40,
+     "observations": 11
+    }
+   },
+   {
+    "file": "kb/phenotypes/tg_swdi/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 48,
+     "papers_annotated": 21,
+     "papers_without_phenotype": 19,
+     "papers_in_part": 40,
+     "observations": 8
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "lrat_cre": {
+  "files": [
+   {
+    "file": "kb/phenotypes/lrat_cre/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 24,
+     "papers_annotated": 15,
+     "papers_without_phenotype": 15,
+     "papers_in_part": 30,
+     "observations": 2
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "scn1a_ko": {
+  "files": [
+   {
+    "file": "kb/phenotypes/scn1a_ko/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 102,
+     "papers_annotated": 29,
+     "papers_without_phenotype": 11,
+     "papers_in_part": 40,
+     "observations": 10
+    }
+   },
+   {
+    "file": "kb/phenotypes/scn1a_ko/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[9] abnormal synaptic temporal integration PMID:35523580: no MP term given for 'abnormal synaptic temporal integration'",
+     "term: annotations[18] unstable homeostatic plasticity response PMID:39368670: no MP term given for 'unstable homeostatic plasticity response'",
+     "term: annotations[28] abnormal marble burying behavior PMID:31870807: no MP term given for 'abnormal marble burying behavior'",
+     "term: annotations[50] abnormal cholinergic neuron physiology PMID:40622667: no MP term given for 'abnormal cholinergic neuron physiology'"
+    ],
+    "counts": {
+     "annotations": 68,
+     "papers_annotated": 23,
+     "papers_without_phenotype": 18,
+     "papers_in_part": 41,
+     "observations": 13
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "twist1_flox": {
+  "files": [
+   {
+    "file": "kb/phenotypes/twist1_flox/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[9] increased intracranial pressure PMID:37917195: no MP term given for 'increased intracranial pressure'"
+    ],
+    "counts": {
+     "annotations": 49,
+     "papers_annotated": 24,
+     "papers_without_phenotype": 16,
+     "papers_in_part": 40,
+     "observations": 4
+    }
+   },
+   {
+    "file": "kb/phenotypes/twist1_flox/part2.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 36,
+     "papers_annotated": 13,
+     "papers_without_phenotype": 9,
+     "papers_in_part": 22,
+     "observations": 3
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "smarca4_flox": {
+  "files": [
+   {
+    "file": "kb/phenotypes/smarca4_flox/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 49,
+     "papers_annotated": 21,
+     "papers_without_phenotype": 19,
+     "papers_in_part": 40,
+     "observations": 4
+    }
+   },
+   {
+    "file": "kb/phenotypes/smarca4_flox/part2.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[40] abnormal venous specification (arterial marker expression on veins) PMID:23406903: no MP term given for 'abnormal venous specification (arterial marker expression on veins)'"
+    ],
+    "counts": {
+     "annotations": 44,
+     "papers_annotated": 24,
+     "papers_without_phenotype": 16,
+     "papers_in_part": 40,
+     "observations": 2
+    }
+   },
+   {
+    "file": "kb/phenotypes/smarca4_flox/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 63,
+     "papers_annotated": 28,
+     "papers_without_phenotype": 12,
+     "papers_in_part": 40,
+     "observations": 6
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "itga8_creert2": {
+  "files": [
+   {
+    "file": "kb/phenotypes/itga8_creert2/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 25,
+     "papers_annotated": 7,
+     "papers_without_phenotype": 1,
+     "papers_in_part": 8,
+     "observations": 4
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "foxp3_dtr": {
+  "files": [
+   {
+    "file": "kb/phenotypes/foxp3_dtr/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 25,
+     "papers_annotated": 8,
+     "papers_without_phenotype": 32,
+     "papers_in_part": 40,
+     "observations": 7
+    }
+   },
+   {
+    "file": "kb/phenotypes/foxp3_dtr/part2.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 30,
+     "papers_annotated": 15,
+     "papers_without_phenotype": 25,
+     "papers_in_part": 40,
+     "observations": 4
+    }
+   },
+   {
+    "file": "kb/phenotypes/foxp3_dtr/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 39,
+     "papers_annotated": 20,
+     "papers_without_phenotype": 20,
+     "papers_in_part": 40,
+     "observations": 4
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "mrgprd_cre": {
+  "files": [
+   {
+    "file": "kb/phenotypes/mrgprd_cre/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 10,
+     "papers_annotated": 4,
+     "papers_without_phenotype": 10,
+     "papers_in_part": 14,
+     "observations": 2
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "nras_q61r": {
+  "files": [
+   {
+    "file": "kb/phenotypes/nras_q61r/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[10] hypervascular lesions PMID:38711167: no MP term given for 'hypervascular lesions'"
+    ],
+    "counts": {
+     "annotations": 14,
+     "papers_annotated": 4,
+     "papers_without_phenotype": 36,
+     "papers_in_part": 40,
+     "observations": 2
+    }
+   },
+   {
+    "file": "kb/phenotypes/nras_q61r/part2.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 0,
+     "papers_annotated": 0,
+     "papers_without_phenotype": 40,
+     "papers_in_part": 40,
+     "observations": 1
+    }
+   },
+   {
+    "file": "kb/phenotypes/nras_q61r/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 0,
+     "papers_annotated": 0,
+     "papers_without_phenotype": 40,
+     "papers_in_part": 40,
+     "observations": 0
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "f2rl3_ko": {
+  "files": [
+   {
+    "file": "kb/phenotypes/f2rl3_ko/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[18] cardiac rupture PMID:32489148: no MP term given for 'cardiac rupture'"
+    ],
+    "counts": {
+     "annotations": 24,
+     "papers_annotated": 10,
+     "papers_without_phenotype": 14,
+     "papers_in_part": 24,
+     "observations": 3
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "klf4_flox": {
+  "files": [
+   {
+    "file": "kb/phenotypes/klf4_flox/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[14] decreased Lgals3+ chondrocyte-like smooth muscle cell-derived population in atherosclerotic lesions PMID:32674599: no MP term given for 'decreased Lgals3+ chondrocyte-like smooth muscle cell-derived population in atherosclerotic lesions'",
+     "term: annotations[16] impaired T helper 2 cell response PMID:25992862: no MP term given for 'impaired T helper 2 cell response'",
+     "term: annotations[17] abnormal intestinal goblet cell differentiation PMID:21238454: no MP term given for 'abnormal intestinal goblet cell differentiation'",
+     "term: annotations[39] impaired survival and self-renewal of BCR-ABL1+ leukemic stem cells PMID:31515251: no MP term given for 'impaired survival and self-renewal of BCR-ABL1+ leukemic stem cells'",
+     "term: annotations[56] endothelial-to-mesenchymal transition (EndMT) PMID:36425528: no MP term given for 'endothelial-to-mesenchymal transition (EndMT)'"
+    ],
+    "counts": {
+     "annotations": 59,
+     "papers_annotated": 26,
+     "papers_without_phenotype": 14,
+     "papers_in_part": 40,
+     "observations": 6
+    }
+   },
+   {
+    "file": "kb/phenotypes/klf4_flox/part2.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 65,
+     "papers_annotated": 27,
+     "papers_without_phenotype": 13,
+     "papers_in_part": 40,
+     "observations": 5
+    }
+   },
+   {
+    "file": "kb/phenotypes/klf4_flox/part3.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 52,
+     "papers_annotated": 29,
+     "papers_without_phenotype": 11,
+     "papers_in_part": 40,
+     "observations": 3
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "sst1_congenic": {
+  "files": [
+   {
+    "file": "kb/phenotypes/sst1_congenic/part1.yaml",
+    "errors": [],
+    "warnings": [
+     "term: annotations[4] higher than average loss of litters MMRRC:043908-UNC: no MP term given for 'higher than average loss of litters'",
+     "term: annotations[31] increased senescence markers in lung myeloid cells PMID:42098153: no MP term given for 'increased senescence markers in lung myeloid cells'",
+     "term: annotations[39] increased senescence markers in lung myeloid cells PMID:40631209: no MP term given for 'increased senescence markers in lung myeloid cells'"
+    ],
+    "counts": {
+     "annotations": 52,
+     "papers_annotated": 21,
+     "papers_without_phenotype": 11,
+     "papers_in_part": 32,
+     "observations": 3
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "apol1_g0": {
+  "files": [
+   {
+    "file": "kb/phenotypes/apol1_g0/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 4,
+     "papers_annotated": 2,
+     "papers_without_phenotype": 7,
+     "papers_in_part": 9,
+     "observations": 3
+    }
+   }
+  ],
+  "parts_not_curated": []
+ },
+ "ugcg_flox": {
+  "files": [
+   {
+    "file": "kb/phenotypes/ugcg_flox/part1.yaml",
+    "errors": [],
+    "warnings": [],
+    "counts": {
+     "annotations": 12,
+     "papers_annotated": 4,
+     "papers_without_phenotype": 0,
+     "papers_in_part": 4,
+     "observations": 3
+    }
+   }
+  ],
+  "parts_not_curated": []
+ }
+}

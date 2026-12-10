@@ -1,0 +1,2 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Mrgprd	MGI:3033142	Mrgprd<tm1b(EUCOMM)Hmgu>	homozygote	not_considered	Early adult	MP:0010511	shortened PR interval	7.38324307967275e-05	-2.60424730056808	PR	Electrocardiogram (ECG)	JAX	C57BL/6NJ

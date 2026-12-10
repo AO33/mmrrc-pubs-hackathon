@@ -46,6 +46,7 @@ class Model:
     guarded_aliases: list[dict] = field(default_factory=list)
     first_report_year: int | None = None
     mgi_alleles: list[str] = field(default_factory=list)
+    mgi_allele_symbols: list[str] = field(default_factory=list)
     dismech_entries: list[str] = field(default_factory=list)
 
     @property

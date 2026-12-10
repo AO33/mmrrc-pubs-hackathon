@@ -1,0 +1,3 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:3768524	Twist1<tm1Bhr>/Twist1<tm2Bhr>	involves: 129S7/SvEvBrd * C57BL/6J	MP:0000562	17868088	Twist1<tm2Bhr>	Twist1<tm1Bhr>	COMPOUND		
+MGI:3768524	Twist1<tm1Bhr>/Twist1<tm2Bhr>	involves: 129S7/SvEvBrd * C57BL/6J	MP:0008430	17868088	Twist1<tm2Bhr>	Twist1<tm1Bhr>	COMPOUND		

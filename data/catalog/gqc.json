@@ -1,0 +1,5185 @@
+{
+  "15231": {
+    "summary": "Congenic strain carrying the tm1.1Cgh allele of the F2rl3 gene on C57BL/6J background. The allele of interest present on chromosome 8 is on the donor background (129S4/SvJaeJ). C57BL/6J and C57BL/6NCrl were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.5% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2024.",
+    "strain_class": "Congenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "8",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "129S4/SvJaeJ"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J",
+      "C57BL/6NCrl"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 0.5,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2024",
+    "samples": [
+      {
+        "id": "ND1881",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "YT2722",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2024-10-16"
+    ],
+    "background_prefix_on_report": "B6J.129S4",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 99.5,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X 129S4/SvJaeJ",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 0.5,
+        "genome_pct_bound": "",
+        "segregating_snps": 430400
+      }
+    ],
+    "segregating_snps_total": 430400,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "ND1881": "present",
+          "YT2722": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6NCrl",
+        "by_sample": {
+          "ND1881": "absent",
+          "YT2722": "present"
+        }
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 8.2,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 8.2,
+          "end_mb": 10.74,
+          "a": "C57BL/6J",
+          "b": "129S4/SvJaeJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 10.74,
+          "end_mb": 65.36,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 65.36,
+          "end_mb": 76.11,
+          "a": "C57BL/6J",
+          "b": "129S4/SvJaeJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 76.11,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "8",
+          "mb": 73.49
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 99.5,
+          "ideogram_pct": 99.48
+        },
+        {
+          "background": "C57BL/6J X 129S4/SvJaeJ",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.5,
+          "ideogram_pct": 0.52
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 15231,
+    "stock_number": "015231-UNC",
+    "rrid": "RRID:MMRRC_015231-UNC",
+    "strain_name": "B6J.129S4-F2rl3tm1.1Cgh/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/15231/15231_GQC_Report.pdf?access=public"
+  },
+  "16842": {
+    "summary": "Cross strain carrying the tm2Bhr allele of the Twist1 gene on mixed background. Neither parental background contributes at least 80% of the genome in homozygosity. The allele present on chromosome 12 is on the donor background (129S7/SvEvBrd). 129S7/SvEvBrd and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2022 and 2021.",
+    "strain_class": "Cross",
+    "primary_background": "mixed",
+    "allele_chromosome": "12",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "129S7/SvEvBrd"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "129S7/SvEvBrd",
+      "C57BL/6J"
+    ],
+    "replicability": "not replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "no background reaches 80% of the genome in homozygosity"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2022 and 2021",
+    "samples": [
+      {
+        "id": "YH0188",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "PI7379",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2021-02-11",
+      "2022-09-28"
+    ],
+    "background_prefix_on_report": "B6;129S7",
+    "composition": [
+      {
+        "background": "129S7/SvEvBrd, C57BL/6J",
+        "part_of": "",
+        "zygosity": "Segregating",
+        "genome_pct": 27.1,
+        "genome_pct_bound": ">",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": null,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "YH0188": 145,
+          "PI7379": 163
+        },
+        "diagnostic_snps_annotated": 168
+      },
+      {
+        "substrain": "129S7/SvEvBrd",
+        "by_sample": {
+          "YH0188": 2,
+          "PI7379": 3
+        },
+        "diagnostic_snps_annotated": 11
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": null,
+    "report_read": true,
+    "mmrrc_id": 16842,
+    "stock_number": "016842-UNC",
+    "rrid": "RRID:MMRRC_016842-UNC",
+    "strain_name": "B6;129S7-Twist1tm2Bhr/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/16842/16842_GQC_Report.pdf?access=public"
+  },
+  "29877": {
+    "summary": "Congenic strain carrying the tm1Khk allele of the Klf4 gene on C57BL/6J background. The allele of interest present on chromosome 4 is on the donor background (129S6/SvEvTac). C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.3% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2024.",
+    "strain_class": "Congenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "4",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "129S6/SvEvTac"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 0.3,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2024",
+    "samples": [
+      {
+        "id": "FD3018",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "XZ6502",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2024-02-27"
+    ],
+    "background_prefix_on_report": "B6J.129S6",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 99.7,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X 129S6/SvEvTac",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 0.3,
+        "genome_pct_bound": "",
+        "segregating_snps": 13200
+      }
+    ],
+    "segregating_snps_total": 13200,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "FD3018": 166,
+          "XZ6502": 166
+        },
+        "diagnostic_snps_annotated": 168
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 48.15,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 48.15,
+          "end_mb": 55.83,
+          "a": "C57BL/6J",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 55.83,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "4",
+          "mb": 55.53
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 99.7,
+          "ideogram_pct": 99.7
+        },
+        {
+          "background": "C57BL/6J X 129S6/SvEvTac",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.3,
+          "ideogram_pct": 0.3
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 29877,
+    "stock_number": "029877-MU",
+    "rrid": "RRID:MMRRC_029877-MU",
+    "strain_name": "B6J.129S6-Klf4tm1Khk/Mmmh",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/29877/29877_GQC_Report.pdf?access=public"
+  },
+  "32045": {
+    "summary": "Congenic strain carrying the tm1Agt allele of the Ifnar1 gene on C57BL/6J background. The allele of interest present on chromosome 16 is on the donor background (129S2/SvHsd). C57BL/6J was detected with diagnostic alleles. The genome of this strain is fully replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Congenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "16",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "129S2/SvHsd"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "II3074",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "UB1893",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J.129S2",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 98.8,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "129S2/SvHsd",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 1.2,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": 0,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "II3074": 158,
+          "UB1893": 162
+        },
+        "diagnostic_snps_annotated": 168
+      }
+    ],
+    "constructs_detected": [
+      "hTK_pr"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.41,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.14,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 67.11,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 67.11,
+          "end_mb": 98.21,
+          "a": "129S2/SvHsd",
+          "b": "129S2/SvHsd"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.71,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "16",
+          "mb": 91.3
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 98.8,
+          "ideogram_pct": 98.79
+        },
+        {
+          "background": "129S2/SvHsd",
+          "zygosity": "Homozygous",
+          "table_pct": 1.2,
+          "ideogram_pct": 1.21
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 32045,
+    "stock_number": "032045-JAX",
+    "rrid": "RRID:MMRRC_032045-JAX",
+    "strain_name": "B6J.129S2-Ifnar1tm1Agt/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/32045/32045_GQC_Report.pdf?access=public"
+  },
+  "32050": {
+    "summary": "Incipient congenic strain carrying a HBEGF/EGFP transgene under the Foxp3 promoter on C57BL/6J background. The donor background (C57BL/6NCrl) is also present in other chromosomes. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 2.3% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Incipient congenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "",
+    "donor_also_on": [
+      "other chromosomes"
+    ],
+    "donor_backgrounds": [
+      "C57BL/6NCrl"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 2.3,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "ZF7813",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "RS5776",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J.B6NCrl",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 97.7,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X C57BL/6NCrl",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 2.3,
+        "genome_pct_bound": "",
+        "segregating_snps": 200
+      }
+    ],
+    "segregating_snps_total": 200,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J"
+      }
+    ],
+    "constructs_detected": [
+      "g_FP"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 125.77,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 125.77,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 80.34,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 80.34,
+          "end_mb": 86.46,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "11",
+          "start_mb": 86.46,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 43.86,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "16",
+          "start_mb": 43.86,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 38.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 38.05,
+          "end_mb": 47.38,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "19",
+          "start_mb": 47.38,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 97.7,
+          "ideogram_pct": 97.67
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 2.3,
+          "ideogram_pct": 2.33
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 32050,
+    "stock_number": "032050-JAX",
+    "rrid": "RRID:MMRRC_032050-JAX",
+    "strain_name": "B6J.B6NCrl-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/32050/32050_GQC_Report.pdf?access=public"
+  },
+  "34829": {
+    "summary": "Cross strain carrying the APPswe and PSEN1dE9 transgenes on mixed C57BL/6J and C3H/HeJ background. Neither parental background contributes at least 80% of the genome in homozygosity. C3H/HeJ and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Cross",
+    "primary_background": "mixed C57BL/6J and C3H/HeJ",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "C3H/HeJ",
+      "C57BL/6J"
+    ],
+    "replicability": "not replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "no background reaches 80% of the genome in homozygosity"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "TD2083",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "ZN0393",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J;C3H",
+    "composition": [
+      {
+        "background": "C3H/HeJ, C57BL/6J",
+        "part_of": "",
+        "zygosity": "Segregating",
+        "genome_pct": 57.3,
+        "genome_pct_bound": ">",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": null,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J"
+      },
+      {
+        "substrain": "C3H/HeJ"
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": null,
+    "report_read": true,
+    "mmrrc_id": 34829,
+    "stock_number": "034829-JAX",
+    "rrid": "RRID:MMRRC_034829-JAX",
+    "strain_name": "B6J;C3H-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/34829/34829_GQC_Report.pdf?access=public"
+  },
+  "34830": {
+    "summary": "Stock strain carrying the tm1Mpm allele of the Psen1 gene and the APPSwe and tauP301L1Lfa transgenes under the Thy-1 promoter on mixed background. The genetic background cannot be resolved for most of the genome with MiniMUGA. 129S1/SvImJ, 129S4/SvJaeJ, 129X1/SvJ, and C57BL/6J were detected with diagnostic alleles. The genome of this strain is not replicable, but less than 3% of the genome is segregating. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Stock",
+    "primary_background": "mixed",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "129S1/SvImJ",
+      "129S4/SvJaeJ",
+      "129X1/SvJ",
+      "C57BL/6J"
+    ],
+    "replicability": "not replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": 3.0,
+    "flags": [
+      "background cannot be resolved for most of the genome"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "MY1308",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "XM3650",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "STOCK",
+    "composition": [],
+    "segregating_snps_total": null,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "MY1308": "present",
+          "XM3650": "present"
+        }
+      },
+      {
+        "substrain": "129X1/SvJ",
+        "by_sample": {
+          "MY1308": "present",
+          "XM3650": "present"
+        }
+      },
+      {
+        "substrain": "129S4/SvJaeJ",
+        "by_sample": {
+          "MY1308": "present",
+          "XM3650": "present"
+        }
+      },
+      {
+        "substrain": "129S1/SvImJ",
+        "by_sample": {
+          "MY1308": "present",
+          "XM3650": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "bpA"
+    ],
+    "ideogram": null,
+    "report_read": true,
+    "mmrrc_id": 34830,
+    "stock_number": "034830-JAX",
+    "rrid": "RRID:MMRRC_034830-JAX",
+    "strain_name": "STOCK-Tg(APPSwe,tauP301L)1LfaPsen1tm1Mpm/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/34830/34830_GQC_Report.pdf?access=public"
+  },
+  "34832": {
+    "summary": "Coisogenic strain carrying the APPswe and PSEN1dE9 transgenes on C57BL/6J background. C57BL/6J was detected with diagnostic alleles. The genome of this strain is fully replicable. No male was genotyped; thus, the genetic background of the Y chromosome has not been verified. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Coisogenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "Y chromosome not genotyped"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "JX1534",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "HC6601",
+        "sex_chromosomes": "XX"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 100.0,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": 0,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J"
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 100.0,
+          "ideogram_pct": 100.0
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 34832,
+    "stock_number": "034832-JAX",
+    "rrid": "RRID:MMRRC_034832-JAX",
+    "strain_name": "B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/34832/34832_GQC_Report.pdf?access=public"
+  },
+  "34840": {
+    "summary": "Cross strain carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy1 promoter on mixed C57BL/6J and SJL/J background. Neither parental background contributes at least 80% of the genome in homozygosity. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not replicable. No male was genotyped; thus, the genetic background of the Y chromosome is unknown. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Cross",
+    "primary_background": "mixed C57BL/6J and SJL/J",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "not replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "no background reaches 80% of the genome in homozygosity",
+      "Y chromosome not genotyped"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "VX1598",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "WE9432",
+        "sex_chromosomes": "XX"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J;SJL",
+    "composition": [
+      {
+        "background": "C57BL/6J, SJL/J",
+        "part_of": "",
+        "zygosity": "Segregating",
+        "genome_pct": 81.1,
+        "genome_pct_bound": ">",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": null,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "VX1598": 114,
+          "WE9432": 114
+        },
+        "diagnostic_snps_annotated": 168
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": null,
+    "report_read": true,
+    "mmrrc_id": 34840,
+    "stock_number": "034840-JAX",
+    "rrid": "RRID:MMRRC_034840-JAX",
+    "strain_name": "B6;SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/34840/34840_GQC_Report.pdf?access=public"
+  },
+  "34843": {
+    "summary": "Congenic strain carrying a APPSwDutIowa transgene under the Thy1 promoter on mixed C57BL/6 background. This report assumes that the donor for the transgene was B6NCrl. C57BL/6J, C57BL/6NCrl, and C57BL/6NRj were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 32.4% of the genome is segregating for the three B6 substrains. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Congenic",
+    "primary_background": "mixed C57BL/6",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "B6NCrl"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J",
+      "C57BL/6NCrl",
+      "C57BL/6NRj"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": 32.4,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "donor of the transgene assumed to be B6NCrl"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "HX7876",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "KV1741",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6.B6NCrl",
+    "composition": [
+      {
+        "background": "C57BL/6J and C57BL/6NRj",
+        "part_of": "",
+        "zygosity": "N/A",
+        "genome_pct": 97.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J",
+        "part_of": "C57BL/6J and C57BL/6NRj",
+        "zygosity": "Homozygous",
+        "genome_pct": 43.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6NRj",
+        "part_of": "C57BL/6J and C57BL/6NRj",
+        "zygosity": "Homozygous",
+        "genome_pct": 24.3,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X C57BL/6NRj",
+        "part_of": "C57BL/6J and C57BL/6NRj",
+        "zygosity": "Heterozygous",
+        "genome_pct": 29.8,
+        "genome_pct_bound": "",
+        "segregating_snps": 11000
+      },
+      {
+        "background": "(mixed C57BL/6) X C57BL/6NCrl",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 2.6,
+        "genome_pct_bound": "",
+        "segregating_snps": 300
+      }
+    ],
+    "segregating_snps_total": 11300,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "HX7876": "present",
+          "KV1741": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6NRj",
+        "by_sample": {
+          "HX7876": "present",
+          "KV1741": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6NCrl",
+        "by_sample": {
+          "HX7876": "present",
+          "KV1741": "present"
+        }
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 24.26,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "1",
+          "start_mb": 24.26,
+          "end_mb": 195.48,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 79.01,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 79.01,
+          "end_mb": 90.36,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 90.36,
+          "end_mb": 144.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 144.21,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 31.87,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 31.87,
+          "end_mb": 92.53,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 92.53,
+          "end_mb": 114.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 114.13,
+          "end_mb": 139.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 139.74,
+          "end_mb": 151.86,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 151.86,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 96.59,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 96.59,
+          "end_mb": 123.2,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 123.2,
+          "end_mb": 156.52,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 35.77,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 35.77,
+          "end_mb": 141.18,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 141.18,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 53.13,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 53.13,
+          "end_mb": 85.93,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 85.93,
+          "end_mb": 106.94,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 106.94,
+          "end_mb": 131.97,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 131.97,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 20.39,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 20.39,
+          "end_mb": 67.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 67.48,
+          "end_mb": 79.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 79.74,
+          "end_mb": 97.24,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 97.24,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 21.62,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 21.62,
+          "end_mb": 109.47,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 109.47,
+          "end_mb": 112.62,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 112.62,
+          "end_mb": 115.32,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 115.32,
+          "end_mb": 122.56,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 122.56,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 40.62,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 40.62,
+          "end_mb": 43.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 43.61,
+          "end_mb": 61.25,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 61.25,
+          "end_mb": 72.07,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 72.07,
+          "end_mb": 86.46,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 86.46,
+          "end_mb": 108.54,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 108.54,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 67.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 67.21,
+          "end_mb": 99.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 99.7,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 33.57,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 33.57,
+          "end_mb": 46.08,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 46.08,
+          "end_mb": 62.88,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 62.88,
+          "end_mb": 95.2,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 95.2,
+          "end_mb": 111.69,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 111.69,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 10.16,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 10.16,
+          "end_mb": 27.69,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 27.69,
+          "end_mb": 53.98,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 53.98,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 68.78,
+          "a": "C57BL/6J or C57BL/6NRj (not resolved)",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 68.78,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 33.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 33.43,
+          "end_mb": 47.87,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 47.87,
+          "end_mb": 51.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 51.12,
+          "end_mb": 61.44,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 43.4,
+          "ideogram_pct": 43.4
+        },
+        {
+          "background": "C57BL/6NRj",
+          "zygosity": "Homozygous",
+          "table_pct": 24.3,
+          "ideogram_pct": 24.29
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NRj",
+          "zygosity": "Heterozygous",
+          "table_pct": 29.8,
+          "ideogram_pct": 29.76
+        },
+        {
+          "background": "(mixed C57BL/6) X C57BL/6NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 2.6,
+          "ideogram_pct": 2.56
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 34843,
+    "stock_number": "034843-JAX",
+    "rrid": "RRID:MMRRC_034843-JAX",
+    "strain_name": "B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/34843/34843_GQC_Report.pdf?access=public"
+  },
+  "34848": {
+    "summary": "Double congenic carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy promoter on C57BL/6J background. The two donor backgrounds (SJL/J and C57BL/6J) are present on chromosome 3. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 1.3% of the genome is segregating for the donor background. No male was genotyped; thus, the genetic background of the Y chromosome is unknown. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Double congenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "3",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "SJL/J",
+      "C57BL/6J"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 1.3,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "Y chromosome not genotyped"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "AM1820",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "GV1313",
+        "sex_chromosomes": "XX"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J.SJL",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 98.7,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X SJL/J",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 1.3,
+        "genome_pct_bound": "",
+        "segregating_snps": 19400
+      }
+    ],
+    "segregating_snps_total": 19400,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "AM1820": "present",
+          "GV1313": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "bpA"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 58.36,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 58.36,
+          "end_mb": 91.46,
+          "a": "C57BL/6J",
+          "b": "SJL/J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 91.46,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.6,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 98.7,
+          "ideogram_pct": 98.71
+        },
+        {
+          "background": "C57BL/6J X SJL/J",
+          "zygosity": "Heterozygous",
+          "table_pct": 1.3,
+          "ideogram_pct": 1.29
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 34848,
+    "stock_number": "034848-JAX",
+    "rrid": "RRID:MMRRC_034848-JAX",
+    "strain_name": "B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/34848/34848_GQC_Report.pdf?access=public"
+  },
+  "36118": {
+    "summary": "Incipient congenic strain carrying the tm1.1(cre)And allele of the Mrgprd gene on C57BL/6N background. The allele of interest present on chromosome 7 is on the donor background (129S1/SvImJ). The donor background is also present on chromosome 18. C57BL/6NCrl was detected with diagnostic alleles. The genome of this strain is fully replicable. This strain carries a potentially active allele of green (or similar) fluorescent protein with unknown zygosity. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2026.",
+    "strain_class": "Incipient congenic",
+    "primary_background": "C57BL/6N",
+    "allele_chromosome": "7",
+    "donor_also_on": [
+      "18"
+    ],
+    "donor_backgrounds": [
+      "129S1/SvImJ"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6NCrl"
+    ],
+    "replicability": "fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "unexpected construct: green (or similar) fluorescent protein, zygosity unknown"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2026",
+    "samples": [
+      {
+        "id": "FH5085",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "JZ1106",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2026-02-04"
+    ],
+    "background_prefix_on_report": "B6N.129S1",
+    "composition": [
+      {
+        "background": "C57BL/6NCrl",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 98.8,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "129S1/SvImJ",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 1.2,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": 0,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6NCrl",
+        "by_sample": {
+          "FH5085": "present",
+          "JZ1106": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "Cre",
+      "g_FP"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 142.17,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 142.17,
+          "end_mb": 145.45,
+          "a": "129S1/SvImJ",
+          "b": "129S1/SvImJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.6,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 35.43,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 35.43,
+          "end_mb": 48.74,
+          "a": "129S1/SvImJ",
+          "b": "129S1/SvImJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 48.74,
+          "end_mb": 54.52,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "18",
+          "start_mb": 54.52,
+          "end_mb": 67.72,
+          "a": "129S1/SvImJ",
+          "b": "129S1/SvImJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 67.72,
+          "end_mb": 90.7,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.43,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6NCrl",
+          "b": "C57BL/6NCrl"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "7",
+          "mb": 144.88
+        }
+      ],
+      "y": [
+        "C57BL/6NCrl"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6NCrl",
+          "zygosity": "Homozygous",
+          "table_pct": 98.8,
+          "ideogram_pct": 98.84
+        },
+        {
+          "background": "129S1/SvImJ",
+          "zygosity": "Homozygous",
+          "table_pct": 1.2,
+          "ideogram_pct": 1.16
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 36118,
+    "stock_number": "036118-UNC",
+    "rrid": "RRID:MMRRC_036118-UNC",
+    "strain_name": "B6N.129S1-Mrgprdtm1.1(cre)And/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/36118/36118_GQC_Report.pdf?access=public"
+  },
+  "36548": {
+    "summary": "Stock strain carrying the tm1.2Pcn allele of the Smarca4 gene on mixed background. The genetic background cannot be resolved for most of the genome with MiniMUGA. C3H/HeNCrl, C57BL/6J, and C57BL/6NTac were detected with diagnostic alleles. The genome of this strain is not replicable. This strain carries a potentially active allele of green (or similar) fluorescent protein with unknown zygosity. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2019.",
+    "strain_class": "Stock",
+    "primary_background": "mixed",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "C3H/HeNCrl",
+      "C57BL/6J",
+      "C57BL/6NTac"
+    ],
+    "replicability": "not replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "background cannot be resolved for most of the genome",
+      "unexpected construct: green (or similar) fluorescent protein, zygosity unknown"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2019",
+    "samples": [
+      {
+        "id": "CU0798",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "SB9519",
+        "sex_chromosomes": "XX"
+      }
+    ],
+    "genotyping_dates": [
+      "2019-02-07"
+    ],
+    "background_prefix_on_report": "STOCK",
+    "composition": [],
+    "segregating_snps_total": null,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "CU0798": "present",
+          "SB9519": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6NTac",
+        "by_sample": {
+          "CU0798": "present",
+          "SB9519": "present"
+        }
+      },
+      {
+        "substrain": "C3H/HeNCrl",
+        "by_sample": {
+          "CU0798": "absent",
+          "SB9519": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "bpA",
+      "g_FP"
+    ],
+    "ideogram": null,
+    "report_read": true,
+    "mmrrc_id": 36548,
+    "stock_number": "036548-UNC",
+    "rrid": "RRID:MMRRC_036548-UNC",
+    "strain_name": "STOCKSmarca4tm1.2Pcn/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/36548/36548_GQC_Report.pdf?access=public"
+  },
+  "37107": {
+    "summary": "Cross strain carrying the tm1Kea allele of the Scn1a gene on mixed 129S background. Neither parental background contributes at least 80% of the genome in homozygosity. The allele of interest present on chromosome 2 is on the donor background (129S6/SvEvTac). 129S1/SvImJ and 129S6/SvEvTac were detected with diagnostic alleles. The genome of this strain is not replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Cross",
+    "primary_background": "mixed 129S",
+    "allele_chromosome": "2",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "129S6/SvEvTac"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "129S1/SvImJ",
+      "129S6/SvEvTac"
+    ],
+    "replicability": "not replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [
+      "no background reaches 80% of the genome in homozygosity"
+    ],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "RG1044",
+        "sex_chromosomes": "XX"
+      },
+      {
+        "id": "SA5947",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "129S1.129S6",
+    "composition": [
+      {
+        "background": "129S1/SvImJ, 129S6/SvEvTac",
+        "part_of": "",
+        "zygosity": "Segregating",
+        "genome_pct": 24.0,
+        "genome_pct_bound": ">",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": null,
+    "substrains_detected": [
+      {
+        "substrain": "129S1/SvImJ",
+        "by_sample": {
+          "RG1044": "present",
+          "SA5947": "present"
+        }
+      },
+      {
+        "substrain": "129S6/SvEvTac",
+        "by_sample": {
+          "RG1044": "present",
+          "SA5947": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "bpA"
+    ],
+    "ideogram": null,
+    "report_read": true,
+    "mmrrc_id": 37107,
+    "stock_number": "037107-JAX",
+    "rrid": "RRID:MMRRC_037107-JAX",
+    "strain_name": "129S1;129S6-Scn1atm1Kea/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/37107/37107_GQC_Report.pdf?access=public"
+  },
+  "43532": {
+    "summary": "Incipient congenic strain carrying the tm4Rlp allele of the Ugcg gene on mixed C57BL/6 background. The allele of interest present on chromosome 4 is on the donor background (129S6/SvEvTac). The donor background (129S6/SvEvTac) is also present on chromosome 9. 129S6/SvEvTac, C57BL/6J, and C57BL/6NRj were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 1.4% of the genome is segregating for the donor background and at least 32.1% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2021.",
+    "strain_class": "Incipient congenic",
+    "primary_background": "mixed C57BL/6",
+    "allele_chromosome": "4",
+    "donor_also_on": [
+      "9"
+    ],
+    "donor_backgrounds": [
+      "129S6/SvEvTac"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "129S6/SvEvTac",
+      "C57BL/6J",
+      "C57BL/6NRj"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 1.4,
+    "segregating_substrain_pct": 32.1,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2021",
+    "samples": [
+      {
+        "id": "HM7679",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "EV8208",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2021-03-18"
+    ],
+    "background_prefix_on_report": "B6.129S6",
+    "composition": [
+      {
+        "background": "C57BL/6J and C57BL/6NRj",
+        "part_of": "",
+        "zygosity": "N/A",
+        "genome_pct": 98.5,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J",
+        "part_of": "C57BL/6J and C57BL/6NRj",
+        "zygosity": "Homozygous",
+        "genome_pct": 2.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6NRj",
+        "part_of": "C57BL/6J and C57BL/6NRj",
+        "zygosity": "Homozygous",
+        "genome_pct": 64.0,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X C57BL/6NRj",
+        "part_of": "C57BL/6J and C57BL/6NRj",
+        "zygosity": "Heterozygous",
+        "genome_pct": 32.1,
+        "genome_pct_bound": "",
+        "segregating_snps": 4200
+      },
+      {
+        "background": "129S6/SvEvTac",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 0.1,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "(mixed C57BL/6) X 129S6/SvEvTac",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 1.4,
+        "genome_pct_bound": "",
+        "segregating_snps": 56700
+      }
+    ],
+    "segregating_snps_total": 61000,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6NRj",
+        "by_sample": {
+          "HM7679": "present",
+          "EV8208": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "HM7679": "present",
+          "EV8208": "present"
+        }
+      },
+      {
+        "substrain": "129S6/SvEvTac",
+        "by_sample": {
+          "HM7679": "present",
+          "EV8208": "present"
+        }
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 24.26,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "1",
+          "start_mb": 24.26,
+          "end_mb": 113.97,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "1",
+          "start_mb": 113.97,
+          "end_mb": 195.48,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 31.87,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 31.87,
+          "end_mb": 114.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "3",
+          "start_mb": 114.13,
+          "end_mb": 160.05,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 60.19,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 60.19,
+          "end_mb": 88.03,
+          "a": "C57BL/6J or C57BL/6NRj (not resolved)",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 88.03,
+          "end_mb": 90.97,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 90.97,
+          "end_mb": 123.2,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "4",
+          "start_mb": 123.2,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 35.77,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 35.77,
+          "end_mb": 63.09,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 63.09,
+          "end_mb": 85.73,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 85.73,
+          "end_mb": 141.18,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "5",
+          "start_mb": 141.18,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 62.95,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 62.95,
+          "end_mb": 69.27,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 69.27,
+          "end_mb": 85.93,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 85.93,
+          "end_mb": 106.94,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 106.94,
+          "end_mb": 131.97,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "6",
+          "start_mb": 131.97,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 79.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 79.74,
+          "end_mb": 115.34,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "7",
+          "start_mb": 115.34,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 94.92,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 94.92,
+          "end_mb": 96.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 96.12,
+          "end_mb": 103.58,
+          "a": "C57BL/6J or C57BL/6NRj (not resolved)",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "9",
+          "start_mb": 103.58,
+          "end_mb": 106.41,
+          "a": "129S6/SvEvTac",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "9",
+          "start_mb": 106.41,
+          "end_mb": 106.66,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "9",
+          "start_mb": 106.66,
+          "end_mb": 124.6,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 92.25,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 92.25,
+          "end_mb": 108.54,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "11",
+          "start_mb": 108.54,
+          "end_mb": 122.09,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 99.7,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "12",
+          "start_mb": 99.7,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 41.76,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 41.76,
+          "end_mb": 88.06,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 88.06,
+          "end_mb": 97.44,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "13",
+          "start_mb": 97.44,
+          "end_mb": 107.79,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 107.79,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 79.13,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 79.13,
+          "end_mb": 89.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "14",
+          "start_mb": 89.13,
+          "end_mb": 124.91,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 10.16,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "17",
+          "start_mb": 10.16,
+          "end_mb": 27.69,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 27.69,
+          "end_mb": 94.99,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 56.87,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "18",
+          "start_mb": 56.87,
+          "end_mb": 67.22,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 67.22,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 47.87,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "19",
+          "start_mb": 47.87,
+          "end_mb": 51.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 51.12,
+          "end_mb": 61.43,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6NRj",
+          "b": "C57BL/6NRj"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "4",
+          "mb": 59.21
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 2.4,
+          "ideogram_pct": 2.43
+        },
+        {
+          "background": "C57BL/6NRj",
+          "zygosity": "Homozygous",
+          "table_pct": 64.0,
+          "ideogram_pct": 64.0
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NRj",
+          "zygosity": "Heterozygous",
+          "table_pct": 32.1,
+          "ideogram_pct": 32.09
+        },
+        {
+          "background": "129S6/SvEvTac",
+          "zygosity": "Homozygous",
+          "table_pct": 0.1,
+          "ideogram_pct": 0.11
+        },
+        {
+          "background": "(mixed C57BL/6) X 129S6/SvEvTac",
+          "zygosity": "Heterozygous",
+          "table_pct": 1.4,
+          "ideogram_pct": 1.37
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 43532,
+    "stock_number": "043532-UCD",
+    "rrid": "RRID:MMRRC_043532-UCD",
+    "strain_name": "B6.129S6-Ugcgtm4Rlp/Mmucd",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/43532/43532_GQC_Report.pdf?access=public"
+  },
+  "43604": {
+    "summary": "Incipient congenic strain carrying the tm1.1Nesh allele of the Nras gene on mixed C57BL/6 background. The allele of interest present on chromosome 3 is on the donor background (129P2/OlaHsd). The donor background is also present on chromosomes 2, 8, and 9. 129P2/OlaHsd, C57BL/6J, and C57BL/6NTac were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.4% of the genome is segregating for the donor background and at least 8.0% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2019.",
+    "strain_class": "Incipient congenic",
+    "primary_background": "mixed C57BL/6",
+    "allele_chromosome": "3",
+    "donor_also_on": [
+      "2",
+      "8",
+      "9"
+    ],
+    "donor_backgrounds": [
+      "129P2/OlaHsd"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "129P2/OlaHsd",
+      "C57BL/6J",
+      "C57BL/6NTac"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 0.4,
+    "segregating_substrain_pct": 8.0,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2019",
+    "samples": [
+      {
+        "id": "EU3955",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "EU5983",
+        "sex_chromosomes": "XX"
+      }
+    ],
+    "genotyping_dates": [
+      "2019-02-07"
+    ],
+    "background_prefix_on_report": "B6.129P2(FVB/N)",
+    "composition": [
+      {
+        "background": "C57BL/6NTac and C57BL/6J",
+        "part_of": "",
+        "zygosity": "N/A",
+        "genome_pct": 97.2,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6NTac",
+        "part_of": "C57BL/6NTac and C57BL/6J",
+        "zygosity": "Homozygous",
+        "genome_pct": 80.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J",
+        "part_of": "C57BL/6NTac and C57BL/6J",
+        "zygosity": "Homozygous",
+        "genome_pct": 8.9,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6NTac X C57BL/6J",
+        "part_of": "C57BL/6NTac and C57BL/6J",
+        "zygosity": "Heterozygous",
+        "genome_pct": 8.0,
+        "genome_pct_bound": "",
+        "segregating_snps": 800
+      },
+      {
+        "background": "129P2/OlaHsd",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 1.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "(mixed C57BL/6) X 129P2/OlaHsd",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 0.4,
+        "genome_pct_bound": "",
+        "segregating_snps": 500
+      },
+      {
+        "background": "(mixed C57BL/6) X FVB/NCrl",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 1.0,
+        "genome_pct_bound": "",
+        "segregating_snps": 10600
+      }
+    ],
+    "segregating_snps_total": 11900,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6NTac",
+        "by_sample": {
+          "EU3955": "present",
+          "EU5983": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "EU3955": "present",
+          "EU5983": "present"
+        }
+      },
+      {
+        "substrain": "129P2/OlaHsd",
+        "by_sample": {
+          "EU3955": "present",
+          "EU5983": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "Cre"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 27.38,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 27.38,
+          "end_mb": 69.2,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 69.2,
+          "end_mb": 94.09,
+          "a": "C57BL/6J or C57BL/6NTac (not resolved)",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 94.09,
+          "end_mb": 125.74,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 125.74,
+          "end_mb": 131.84,
+          "a": "129P2/OlaHsd",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "2",
+          "start_mb": 131.84,
+          "end_mb": 134.96,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 134.96,
+          "end_mb": 154.91,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "2",
+          "start_mb": 154.91,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 101.04,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "3",
+          "start_mb": 101.04,
+          "end_mb": 107.25,
+          "a": "129P2/OlaHsd",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "3",
+          "start_mb": 107.25,
+          "end_mb": 139.74,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "3",
+          "start_mb": 139.74,
+          "end_mb": 151.85,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 151.85,
+          "end_mb": 160.05,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 58.25,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 58.25,
+          "end_mb": 74.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 74.91,
+          "end_mb": 123.2,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "4",
+          "start_mb": 123.2,
+          "end_mb": 156.52,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 105.1,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "8",
+          "start_mb": 105.1,
+          "end_mb": 129.4,
+          "a": "129P2/OlaHsd",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 12.65,
+          "a": "C57BL/6J or C57BL/6NTac (not resolved)",
+          "b": "129P2/OlaHsd"
+        },
+        {
+          "chr": "9",
+          "start_mb": 12.65,
+          "end_mb": 58.37,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 58.37,
+          "end_mb": 97.77,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 97.77,
+          "end_mb": 124.6,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 40.62,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "11",
+          "start_mb": 40.62,
+          "end_mb": 61.25,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 61.25,
+          "end_mb": 122.09,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 41.76,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "13",
+          "start_mb": 41.76,
+          "end_mb": 68.75,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 68.75,
+          "end_mb": 120.43,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 19.81,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "15",
+          "start_mb": 19.81,
+          "end_mb": 59.37,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 59.37,
+          "end_mb": 73.03,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "15",
+          "start_mb": 73.03,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 34.83,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 34.83,
+          "end_mb": 98.21,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.43,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6NTac",
+          "b": "C57BL/6NTac"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "3",
+          "mb": 102.98
+        }
+      ],
+      "y": [
+        "C57BL/6NTac"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6NTac",
+          "zygosity": "Homozygous",
+          "table_pct": 80.4,
+          "ideogram_pct": 80.39
+        },
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 8.9,
+          "ideogram_pct": 8.88
+        },
+        {
+          "background": "C57BL/6NTac X C57BL/6J",
+          "zygosity": "Heterozygous",
+          "table_pct": 8.0,
+          "ideogram_pct": 7.97
+        },
+        {
+          "background": "129P2/OlaHsd",
+          "zygosity": "Homozygous",
+          "table_pct": 1.4,
+          "ideogram_pct": 1.42
+        },
+        {
+          "background": "(mixed C57BL/6) X 129P2/OlaHsd",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.4,
+          "ideogram_pct": 0.37
+        },
+        {
+          "background": "(mixed C57BL/6) X FVB/NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 1.0,
+          "ideogram_pct": 0.97
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 43604,
+    "stock_number": "043604-UNC",
+    "rrid": "RRID:MMRRC_043604-UNC",
+    "strain_name": "B6.129P2(Cg)-Tg(Tyr-cre/ERT2)13BosNrastm1.1Nesh/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/43604/43604_GQC_Report.pdf?access=public"
+  },
+  "43908": {
+    "summary": "Congenic strain carrying the C3HeB/Fej allele of the Sst1 gene on mixed C57BL/6 background. The allele of interest present on chromosome 1 is on the donor background (C3HeB/FeJ). C57BL/6J and C57BL/6NJ were detected with diagnostic alleles. The genome of this strain is not fully replicable because at least 90.6% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Congenic",
+    "primary_background": "mixed C57BL/6",
+    "allele_chromosome": "1",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "C3HeB/FeJ"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J",
+      "C57BL/6NJ"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": 90.6,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "HC8443",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "HC3806",
+        "sex_chromosomes": "XX"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-08-19",
+      "2025-09-24"
+    ],
+    "background_prefix_on_report": "B6.C3H",
+    "composition": [
+      {
+        "background": "C57BL/6J and C57BL/6NJ",
+        "part_of": "",
+        "zygosity": "N/A",
+        "genome_pct": 99.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J",
+        "part_of": "C57BL/6J and C57BL/6NJ",
+        "zygosity": "Homozygous",
+        "genome_pct": 1.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6NJ",
+        "part_of": "C57BL/6J and C57BL/6NJ",
+        "zygosity": "Homozygous",
+        "genome_pct": 7.4,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X C57BL/6NJ",
+        "part_of": "C57BL/6J and C57BL/6NJ",
+        "zygosity": "Heterozygous",
+        "genome_pct": 90.6,
+        "genome_pct_bound": "",
+        "segregating_snps": 12000
+      },
+      {
+        "background": "C3HeB/FeJ",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 0.6,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": 12000,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6NJ",
+        "by_sample": {
+          "HC8443": "present",
+          "HC3806": "present"
+        }
+      },
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "HC8443": "present",
+          "HC3806": "present"
+        }
+      }
+    ],
+    "constructs_detected": [],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 71.79,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "1",
+          "start_mb": 71.79,
+          "end_mb": 84.94,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "1",
+          "start_mb": 84.94,
+          "end_mb": 101.07,
+          "a": "C3HeB/FeJ",
+          "b": "C3HeB/FeJ"
+        },
+        {
+          "chr": "1",
+          "start_mb": 101.07,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 151.86,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "3",
+          "start_mb": 151.86,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 74.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 74.91,
+          "end_mb": 90.59,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 90.59,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 20.51,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 20.51,
+          "end_mb": 44.66,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 44.66,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 37.93,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 37.93,
+          "end_mb": 65.02,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 65.02,
+          "end_mb": 73.52,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 73.52,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 108.54,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "11",
+          "start_mb": 108.54,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 12.66,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "12",
+          "start_mb": 12.66,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 105.5,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "13",
+          "start_mb": 105.5,
+          "end_mb": 120.43,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 66.81,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 66.81,
+          "end_mb": 152.79,
+          "a": "C57BL/6J",
+          "b": "C57BL/6NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 152.79,
+          "end_mb": 171.04,
+          "a": "C57BL/6NJ",
+          "b": "C57BL/6NJ"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "1",
+          "mb": 85.52
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 1.4,
+          "ideogram_pct": 1.36
+        },
+        {
+          "background": "C57BL/6NJ",
+          "zygosity": "Homozygous",
+          "table_pct": 7.4,
+          "ideogram_pct": 7.38
+        },
+        {
+          "background": "C57BL/6J X C57BL/6NJ",
+          "zygosity": "Heterozygous",
+          "table_pct": 90.6,
+          "ideogram_pct": 90.64
+        },
+        {
+          "background": "C3HeB/FeJ",
+          "zygosity": "Homozygous",
+          "table_pct": 0.6,
+          "ideogram_pct": 0.63
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 43908,
+    "stock_number": "043908-UNC",
+    "rrid": "RRID:MMRRC_043908-UNC",
+    "strain_name": "B6.C3-Sst1C3HeB/FejKrmn/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/43908/43908_GQC_Report.pdf?access=public"
+  },
+  "69595": {
+    "summary": "Strain carrying a cre transgene under the Lrat promoter on C57BL/6J background. C57BL/6J was detected with diagnostic alleles. The genome of this strain is fully replicable. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2025.",
+    "strain_class": "Not classified (single background)",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2025",
+    "samples": [
+      {
+        "id": "YV2468",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "HH6683",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2025-12-03"
+    ],
+    "background_prefix_on_report": "B6J",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 100.0,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      }
+    ],
+    "segregating_snps_total": 0,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "YV2468": "present",
+          "HH6683": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "chlor",
+      "Cre"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.41,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.14,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.71,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 100.0,
+          "ideogram_pct": 100.0
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 69595,
+    "stock_number": "069595-JAX",
+    "rrid": "RRID:MMRRC_069595-JAX",
+    "strain_name": "B6J-Tg(Lrat-cre)1Rshw/Mmjax",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/69595/69595_GQC_Report.pdf?access=public"
+  },
+  "69638": {
+    "summary": "Strain carrying a transgene insertion of the APOL1 gene on mixed FVB/N background. FVB/NJ and FVB/NCrl were detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 18.4% of the genome is segregating for the substrains of the primary background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2026.",
+    "strain_class": "Not classified (single background)",
+    "primary_background": "mixed FVB/N",
+    "allele_chromosome": "",
+    "donor_also_on": [],
+    "donor_backgrounds": [],
+    "detected_with_diagnostic_alleles": [
+      "FVB/NJ",
+      "FVB/NCrl"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": null,
+    "segregating_substrain_pct": 18.4,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2026",
+    "samples": [
+      {
+        "id": "NS6331",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "VA2575",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2026-05-20"
+    ],
+    "background_prefix_on_report": "FVBN",
+    "composition": [
+      {
+        "background": "FVB/NJ",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 79.2,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "FVB/NCrl",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 2.3,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "FVB/NJ X FVB/NCrl",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 18.4,
+        "genome_pct_bound": "",
+        "segregating_snps": 2800
+      }
+    ],
+    "segregating_snps_total": 2800,
+    "substrains_detected": [
+      {
+        "substrain": "FVB/NJ",
+        "by_sample": {
+          "NS6331": "present",
+          "VA2575": "present"
+        }
+      },
+      {
+        "substrain": "FVB/NCrl",
+        "by_sample": {
+          "NS6331": "present",
+          "VA2575": "present"
+        }
+      }
+    ],
+    "constructs_detected": [
+      "chlor"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 92.26,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "1",
+          "start_mb": 92.26,
+          "end_mb": 118.21,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "1",
+          "start_mb": 118.21,
+          "end_mb": 195.48,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 20.61,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 20.61,
+          "end_mb": 40.12,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 40.12,
+          "end_mb": 62.64,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 62.64,
+          "end_mb": 80.14,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "2",
+          "start_mb": 80.14,
+          "end_mb": 100.83,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "2",
+          "start_mb": 100.83,
+          "end_mb": 182.12,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 34.2,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "4",
+          "start_mb": 34.2,
+          "end_mb": 60.8,
+          "a": "FVB/NCrl",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "4",
+          "start_mb": 60.8,
+          "end_mb": 156.52,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 29.94,
+          "a": "FVB/NCrl",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "5",
+          "start_mb": 29.94,
+          "end_mb": 151.84,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 82.29,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 82.29,
+          "end_mb": 109.82,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 109.82,
+          "end_mb": 128.88,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "7",
+          "start_mb": 128.88,
+          "end_mb": 135.5,
+          "a": "FVB/NCrl",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "7",
+          "start_mb": 135.5,
+          "end_mb": 145.45,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 101.54,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "12",
+          "start_mb": 101.54,
+          "end_mb": 120.13,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 69.99,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "14",
+          "start_mb": 69.99,
+          "end_mb": 124.91,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 74.93,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "15",
+          "start_mb": 74.93,
+          "end_mb": 104.05,
+          "a": "FVB/NJ",
+          "b": "FVB/NCrl"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "FVB/NJ",
+          "b": "FVB/NJ"
+        }
+      ],
+      "markers": [],
+      "y": [
+        "FVB/NJ"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "FVB/NJ",
+          "zygosity": "Homozygous",
+          "table_pct": 79.2,
+          "ideogram_pct": 79.24
+        },
+        {
+          "background": "FVB/NCrl",
+          "zygosity": "Homozygous",
+          "table_pct": 2.3,
+          "ideogram_pct": 2.34
+        },
+        {
+          "background": "FVB/NJ X FVB/NCrl",
+          "zygosity": "Heterozygous",
+          "table_pct": 18.4,
+          "ideogram_pct": 18.42
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 69638,
+    "stock_number": "069638-UCD",
+    "rrid": "RRID:MMRRC_069638-UCD",
+    "strain_name": "FVBN-Tg(APOL1)G0Mrpk/Mmucd",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/69638/69638_GQC_Report.pdf?access=public"
+  },
+  "69930": {
+    "summary": "Congenic strain carrying the tm1.1(cre/ERT2)Jomm allele of the Itga8 gene on C57BL/6J background. The allele of interest present on chromosome 2 is on the donor background (129S6/SvEvTac). C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 0.5% of the genome is segregating for the donor background. This GQC report is based on the MiniMUGA G3 2024 pipeline using 2 samples genotyped in 2024.",
+    "strain_class": "Congenic",
+    "primary_background": "C57BL/6J",
+    "allele_chromosome": "2",
+    "donor_also_on": [],
+    "donor_backgrounds": [
+      "129S6/SvEvTac"
+    ],
+    "detected_with_diagnostic_alleles": [
+      "C57BL/6J"
+    ],
+    "replicability": "not fully replicable",
+    "segregating_donor_pct": 0.5,
+    "segregating_substrain_pct": null,
+    "segregating_less_than_pct": null,
+    "flags": [],
+    "pipeline": "MiniMUGA G3 2024",
+    "samples_n": 2,
+    "genotyped": "2024",
+    "samples": [
+      {
+        "id": "XT1549",
+        "sex_chromosomes": "XY"
+      },
+      {
+        "id": "ZV0822",
+        "sex_chromosomes": "XY"
+      }
+    ],
+    "genotyping_dates": [
+      "2024-04-10"
+    ],
+    "background_prefix_on_report": "B6J.129S6",
+    "composition": [
+      {
+        "background": "C57BL/6J",
+        "part_of": "",
+        "zygosity": "Homozygous",
+        "genome_pct": 99.5,
+        "genome_pct_bound": "",
+        "segregating_snps": null
+      },
+      {
+        "background": "C57BL/6J X 129S6/SvEvTac",
+        "part_of": "",
+        "zygosity": "Heterozygous",
+        "genome_pct": 0.5,
+        "genome_pct_bound": "",
+        "segregating_snps": 4100
+      }
+    ],
+    "segregating_snps_total": 4100,
+    "substrains_detected": [
+      {
+        "substrain": "C57BL/6J",
+        "by_sample": {
+          "XT1549": 168,
+          "ZV0822": 168
+        },
+        "diagnostic_snps_annotated": 168
+      }
+    ],
+    "constructs_detected": [
+      "Cre"
+    ],
+    "ideogram": {
+      "build": "GRCm38",
+      "max_length_deviation_mb": 0.01,
+      "segments": [
+        {
+          "chr": "1",
+          "start_mb": 3.0,
+          "end_mb": 195.48,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "2",
+          "start_mb": 3.0,
+          "end_mb": 15.36,
+          "a": "C57BL/6J",
+          "b": "129S6/SvEvTac"
+        },
+        {
+          "chr": "2",
+          "start_mb": 15.36,
+          "end_mb": 182.12,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "3",
+          "start_mb": 3.0,
+          "end_mb": 160.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "4",
+          "start_mb": 3.0,
+          "end_mb": 156.52,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "5",
+          "start_mb": 3.0,
+          "end_mb": 151.84,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "6",
+          "start_mb": 3.0,
+          "end_mb": 149.74,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "7",
+          "start_mb": 3.0,
+          "end_mb": 145.45,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "8",
+          "start_mb": 3.0,
+          "end_mb": 129.4,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "9",
+          "start_mb": 3.0,
+          "end_mb": 124.61,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "10",
+          "start_mb": 3.0,
+          "end_mb": 130.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "11",
+          "start_mb": 3.0,
+          "end_mb": 122.09,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "12",
+          "start_mb": 3.0,
+          "end_mb": 120.13,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "13",
+          "start_mb": 3.0,
+          "end_mb": 120.43,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "14",
+          "start_mb": 3.0,
+          "end_mb": 124.91,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "15",
+          "start_mb": 3.0,
+          "end_mb": 104.05,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "16",
+          "start_mb": 3.0,
+          "end_mb": 98.21,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "17",
+          "start_mb": 3.0,
+          "end_mb": 94.99,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "18",
+          "start_mb": 3.0,
+          "end_mb": 90.7,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "19",
+          "start_mb": 3.0,
+          "end_mb": 61.44,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        },
+        {
+          "chr": "X",
+          "start_mb": 3.0,
+          "end_mb": 171.04,
+          "a": "C57BL/6J",
+          "b": "C57BL/6J"
+        }
+      ],
+      "markers": [
+        {
+          "chr": "2",
+          "mb": 12.21
+        }
+      ],
+      "y": [
+        "C57BL/6J"
+      ],
+      "naming": "legend order, confirmed by genome share",
+      "composition_check": [
+        {
+          "background": "C57BL/6J",
+          "zygosity": "Homozygous",
+          "table_pct": 99.5,
+          "ideogram_pct": 99.52
+        },
+        {
+          "background": "C57BL/6J X 129S6/SvEvTac",
+          "zygosity": "Heterozygous",
+          "table_pct": 0.5,
+          "ideogram_pct": 0.48
+        }
+      ]
+    },
+    "report_read": true,
+    "mmrrc_id": 69930,
+    "stock_number": "069930-UNC",
+    "rrid": "RRID:MMRRC_069930-UNC",
+    "strain_name": "B6J.129S6-Itga8tm1.1(cre/ERT2)Jomm/Mmnc",
+    "report_url": "https://www.mmrrc.org/icc/strains/repository/69930/69930_GQC_Report.pdf?access=public"
+  }
+}

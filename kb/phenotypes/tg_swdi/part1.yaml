@@ -1,0 +1,946 @@
+model: tg_swdi
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles, abstracts and the catalog record only. Rows whose baseline is
+    stated inside a treatment sentence, or as background knowledge about the model, say so
+    in `note`. PMID:41282259 is the preprint of PMID:41652508; its rows repeat the same
+    study. PMID:32119976 is flagged as a review in the pack but is a primary study.
+annotations:
+  # ------------------------------------------------------------------ catalog text, 034843-JAX
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    age: "three months"
+    reference: MMRRC:034843-JAX
+    snippet: "At age three months hemizygotes show a progressive accumulation of insoluble amyloid beta 40 and 42 peptides in brain tissue."
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    age: "from approximately six months"
+    reference: MMRRC:034843-JAX
+    snippet: "Fibrillar microvascular accumulations of amyloid beta peptides begin at approximately six months of age."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    age: "from approximately 3 months"
+    reference: MMRRC:034843-JAX
+    snippet: "Diffuse plaque-like deposits of amyloid beta that are similar to the plaques observed in human patients with the Dutch and Iowa familial disorders are initially detected at approximately 3 months of age in the subiculum, hippocampus and cortex."
+    note: "diffuse deposits; forebrain-wide by 12 months"
+  - mp_id: MP:0001924
+    mp_label: infertility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: MMRRC:034843-JAX
+    snippet: "mice homozygous for the transgenic insert are viable and fertile"
+    note: "reported by the donating investigator"
+  - mp_id: MP:0010770
+    mp_label: preweaning lethality
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: MMRRC:034843-JAX
+    snippet: "mice homozygous for the transgenic insert are viable and fertile"
+    note: "'viable' read as no lethality of homozygotes"
+
+  # ------------------------------------------------------------------ [1] PMID:14985348 Davis 2004
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:14985348
+    snippet: "Tg-SwDI mice developed early-onset and robust accumulation of Abeta in the brain with high association with isolated cerebral microvessels"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:14985348
+    snippet: "Tg-SwDI mice exhibited striking perivascular/vascular Abeta deposits that markedly increased with age."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    age: "starting at 3 months"
+    reference: PMID:14985348
+    snippet: "In addition, numerous largely diffuse, plaque-like structures were observed starting at 3 months of age."
+  - mp_id: MP:0001916
+    mp_label: intracerebral hemorrhage
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:14985348
+    snippet: "The vascular Abeta accumulations were fibrillar, exhibiting strong thioflavin S staining, and occasionally presented signs of microhemorrhage."
+    note: "occasional microhemorrhage at vascular amyloid; MP has no microhemorrhage term"
+
+  # ------------------------------------------------------------------ [4] PMID:28123027 Scholtzova 2017
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:28123027
+    snippet: "The present study used Tg-SwDI mice, which have extensive CAA."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:28123027
+    snippet: "Tg-SwDI, with abundant vascular amyloid, in association with low levels of parenchymal amyloid deposits"
+    note: "present, but described as low levels of parenchymal deposits (see observations)"
+  - mp_id: MP:0014365
+    mp_label: impaired short-term object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:28123027
+    snippet: "negated short-term memory deficits, as assessed by object-recognition tests"
+    note: "baseline deficit stated inside a treatment sentence (CpG ODN)"
+
+  # ------------------------------------------------------------------ [7] PMID:22796588 Gu 2012
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SWDI homozygous"
+    background: "C57BL/6"
+    age: "2-3 months"
+    reference: PMID:22796588
+    snippet: "Human Tg-SWDI APP transgenic mice, which genetically over-express amyloid plaques at age of 2-3 months"
+    note: "homozygous and C57BL/6 are from the full-text strain statement; stated as a property of the model"
+
+  # ------------------------------------------------------------------ [8] PMID:18057195 Vasilevko 2007
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:18057195
+    snippet: "Immunization of Tg-SwDI mice with substantial cortical diffuse and vascular fibrillar deposits failed to promote clearance of parenchymal or vascular amyloid deposits."
+    note: "substantial cortical diffuse deposits; baseline stated inside an immunization sentence"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:18057195
+    snippet: "Immunization of Tg-SwDI mice with substantial cortical diffuse and vascular fibrillar deposits failed to promote clearance of parenchymal or vascular amyloid deposits."
+    note: "vascular fibrillar deposits; baseline stated inside an immunization sentence"
+
+  # ------------------------------------------------------------------ [9] PMID:21239853 Yang 2011
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "pure C57BL/6"
+    age: "beginning at the age of 6 months"
+    reference: PMID:21239853
+    snippet: "These mice develop abundant CAA beginning at the age of 6 months."
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "pure C57BL/6"
+    reference: PMID:21239853
+    snippet: "vehicle treated TgSwDI were impaired in spatial memory"
+    note: "vehicle-treated arm of a treatment study, against wild-type littermates"
+
+  # ------------------------------------------------------------------ [10] PMID:28667120 Salvadores 2017
+  - mp_id: MP:0021004
+    mp_label: cerebral microinfarct
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:28667120
+    snippet: "Microinfarct load was significantly increased in the Tg-SwDI as compared with wild-type mice"
+    note: "baseline; further exacerbated by hypoperfusion at 1 and 3 months"
+  - mp_id: MP:0001916
+    mp_label: intracerebral hemorrhage
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    condition: "chronic cerebral hypoperfusion (bilateral carotid artery stenosis)"
+    reference: PMID:28667120
+    snippet: "the number of Tg-SwDI hypoperfused mice with haemorrhages was increased compared with hypoperfused wild-type mice"
+
+  # ------------------------------------------------------------------ [12] PMID:24330773 Goni 2013
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    reference: PMID:24330773
+    snippet: "using TgSwDI mice with extensive congophilic angiopathy"
+    note: "stated as a property of the model in the methods of an immunization study"
+
+  # ------------------------------------------------------------------ [13] PMID:31296239 Robison 2019
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "~4 to 12 months"
+    reference: PMID:31296239
+    snippet: "Tg-SwDI mice exhibited significant cerebral vascular Aβ pathology and increased expression of pro-inflammatory cytokines as compared to WT controls."
+  - mp_id: MP:0014433
+    mp_label: increased cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "~4 to 12 months"
+    reference: PMID:31296239
+    snippet: "Tg-SwDI mice exhibited significant cerebral vascular Aβ pathology and increased expression of pro-inflammatory cytokines as compared to WT controls."
+    note: "expression of pro-inflammatory cytokines (TNF-alpha and IL-6 are named); assay not given in the abstract"
+  - mp_id: MP:0002066
+    mp_label: abnormal motor capabilities/coordination/movement
+    status: ABSENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "~4 to 12 months"
+    reference: PMID:31296239
+    snippet: "Tg-SwDI mice did not show motor dysfunction or altered levels of anxiety or sociability compared to WT controls"
+  - mp_id: MP:0001362
+    mp_label: abnormal anxiety-related response
+    status: ABSENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "~4 to 12 months"
+    reference: PMID:31296239
+    snippet: "Tg-SwDI mice did not show motor dysfunction or altered levels of anxiety or sociability compared to WT controls"
+  - mp_id: MP:0002557
+    mp_label: abnormal social/conspecific interaction behavior
+    status: ABSENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "~4 to 12 months"
+    reference: PMID:31296239
+    snippet: "Tg-SwDI mice did not show motor dysfunction or altered levels of anxiety or sociability compared to WT controls"
+  - mp_id: MP:0001417
+    mp_label: decreased exploration in new environment
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "~4 to 12 months"
+    reference: PMID:31296239
+    snippet: "Tg-SwDI animals did appear to exhibit a reduced tendency to explore novel environments"
+
+  # ------------------------------------------------------------------ [15] PMID:25447943 Hohsfield 2014
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwDI"
+    background: "C57BL/6"
+    reference: PMID:25447943
+    snippet: "these animals are more pathologically-accelerated and are known to exhibit extensive plaque deposition and cerebral amyloid angiopathy"
+    note: "stated as known for the model, which served as a positive control; C57BL/6 is from the strain name in the full text"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwDI"
+    background: "C57BL/6"
+    reference: PMID:25447943
+    snippet: "these animals are more pathologically-accelerated and are known to exhibit extensive plaque deposition and cerebral amyloid angiopathy"
+    note: "stated as known for the model, which served as a positive control; C57BL/6 is from the strain name in the full text"
+
+  # ------------------------------------------------------------------ [17] PMID:17005052 Colton 2006
+  - mp_id: MP:0008752
+    mp_label: abnormal tumor necrosis factor level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:17005052
+    snippet: "Only TNFalpha mRNA increased in the Tg-SwDI mouse brain."
+    note: "increased; mRNA by quantitative RT-PCR, not protein. Alternative-activation genes (AGI, MRC1, YM1) were not increased"
+
+  # ------------------------------------------------------------------ [21] PMID:17376966 Fan 2007
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:17376966
+    snippet: "accumulate abundant cerebral microvascular fibrillar amyloid deposits and exhibit robust neuroinflammation"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:17376966
+    snippet: "accumulate abundant cerebral microvascular fibrillar amyloid deposits and exhibit robust neuroinflammation"
+
+  # ------------------------------------------------------------------ [22] PMID:18272675 Wilcock 2008
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSwDI"
+    reference: PMID:18272675
+    snippet: "We crossed the APPSwDI transgenic mouse, which develops amyloid beta (Abeta)-protein deposits only"
+  - mp_id: MP:0004250
+    mp_label: tau protein deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPSwDI"
+    reference: PMID:18272675
+    snippet: "APPSwDI mice do not show tau pathology"
+    note: "single transgenic, in contrast to APPSwDI/NOS2-/-"
+  - mp_id: MP:0003224
+    mp_label: neuron degeneration
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPSwDI"
+    reference: PMID:18272675
+    snippet: "APPSwDI mice do not have any neuron loss"
+    note: "single transgenic, in contrast to APPSwDI/NOS2-/- (neuron loss in hippocampus and subiculum); age not in the abstract"
+
+  # ------------------------------------------------------------------ [23] PMID:16049335 Miao 2005
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:16049335
+    snippet: "robust and progressive accumulation of cerebral microvascular fibrillar Abeta accompanied by decreased cerebral vascular densities, the presence of apoptotic cerebral vascular cells, and cerebral vascular cell loss in Tg-SwDI mice"
+  - mp_id: MP:0012562
+    mp_label: blood vessel degeneration
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:16049335
+    snippet: "robust and progressive accumulation of cerebral microvascular fibrillar Abeta accompanied by decreased cerebral vascular densities, the presence of apoptotic cerebral vascular cells, and cerebral vascular cell loss in Tg-SwDI mice"
+    note: "cerebral vessels: decreased vascular density, apoptotic vascular cells and vascular cell loss ('vascular degeneration' in the title)"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:16049335
+    snippet: "Abundant neuroinflammatory reactive astrocytes and activated microglia strongly associated with the cerebral microvascular fibrillar Abeta deposits."
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:16049335
+    snippet: "Abundant neuroinflammatory reactive astrocytes and activated microglia strongly associated with the cerebral microvascular fibrillar Abeta deposits."
+  - mp_id: MP:0014437
+    mp_label: increased interleukin level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:16049335
+    snippet: "Tg-SwDI mouse brain exhibited elevated levels of the inflammatory cytokines interleukin-1beta and -6."
+    note: "interleukin-1beta and interleukin-6 in brain"
+
+  # ------------------------------------------------------------------ [25] PMID:25920959 Faraco 2016
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    reference: PMID:25920959
+    snippet: "ANGII aggravated the dysfunction in TgSwDI mice, in which Aβ is increased only in brain"
+    note: "increased in brain only, not in blood"
+  - mp_id: MP:0002128
+    mp_label: abnormal blood circulation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    reference: PMID:25920959
+    snippet: "ANGII aggravated the dysfunction in TgSwDI mice, in which Aβ is increased only in brain"
+    note: "cerebrovascular dysfunction (cerebral blood flow responses); baseline implied by 'aggravated the dysfunction'. Term as MGI uses for this model from PMID:17215356"
+
+  # ------------------------------------------------------------------ [27] PMID:35398231 Setti 2022
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TG-SwDI"
+    sex: female
+    reference: PMID:35398231
+    snippet: "our data suggest female TG-SwDI mice exhibit more severe pathological alterations in CAA pathology"
+    note: "more severe in females than in males"
+  - mp_id: MP:0002229
+    mp_label: neurodegeneration
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TG-SwDI"
+    sex: both
+    reference: PMID:35398231
+    snippet: "We observed differential hippocampal pathology as far as regions of deposition, type of morphology, and total amount of pathology ... as well as neurodegeneration via Fluoro Jade C (FJC)-labeling"
+    note: "Fluoro Jade C labeling in hippocampus, differing between the sexes; the comparison with wild type is not explicit in the abstract"
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TG-SwDI"
+    sex: both
+    reference: PMID:35398231
+    snippet: "While the primary measure of learning and memory, the water maze, suggests an overall effect of genotype"
+    note: "water maze; behavioral impact of genotype more pronounced in females"
+  - mp_id: MP:0011617
+    mp_label: abnormal habituation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TG-SwDI"
+    sex: female
+    reference: PMID:35398231
+    snippet: "effects in measures of locomotor activity and anxiety-like behavior suggest reduced habituation in females"
+    note: "the authors read the locomotor and anxiety-like measures as reduced habituation"
+
+  # ------------------------------------------------------------------ [28] PMID:38254938 Tan 2023
+  - mp_id: MP:0008432
+    mp_label: abnormal long-term spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "starting at 8 months old"
+    reference: PMID:38254938
+    snippet: "TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages, but no deficits in their working memory"
+  - mp_id: MP:0008432
+    mp_label: abnormal long-term spatial reference memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "3 and 5 months"
+    reference: PMID:38254938
+    snippet: "in TgSwDI and wild-type (WT) mice at 3, 5, 8, and 12 months old ... TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages"
+    note: "absence at 3 and 5 months is implied by onset at 8 months in mice tested at 3, 5, 8 and 12 months"
+  - mp_id: MP:0014367
+    mp_label: impaired long-term object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "at all ages (3, 5, 8, and 12 months)"
+    reference: PMID:38254938
+    snippet: "TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages, but no deficits in their working memory"
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "3, 5, 8, and 12 months"
+    reference: PMID:38254938
+    snippet: "TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages, but no deficits in their working memory"
+    note: "working memory; the tests named are T-maze, novel object recognition and novel object location"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "3 to 12 months"
+    reference: PMID:38254938
+    snippet: "Immunohistochemistry showed an exponential increase in β-amyloid plaque in the hippocampus and cortex of TgSwDI mice over time"
+  - mp_id: MP:0008283
+    mp_label: small hippocampus
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "starting at 8 months old"
+    reference: PMID:38254938
+    snippet: "Staining showed a smaller hippocampus and cerebellum starting at 8 months old for the TgSwDI compared to WT mice."
+  - mp_id: MP:0000852
+    mp_label: small cerebellum
+    status: PRESENT
+    attribution: MODEL
+    genotype: "TgSwDI"
+    background: "C57BL/6"
+    age: "starting at 8 months old"
+    reference: PMID:38254938
+    snippet: "Staining showed a smaller hippocampus and cerebellum starting at 8 months old for the TgSwDI compared to WT mice."
+
+  # ------------------------------------------------------------------ [29] PMID:39968126 Wu 2025
+  - mp_id: MP:0012289
+    mp_label: abnormal non-rapid eye movement sleep pattern
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6"
+    age: "12 months"
+    reference: PMID:39968126
+    snippet: "the hemizygous Tg-SwDI mice spent significantly more time in non-rapid eye movement (NREM) sleep"
+    note: "more time in NREM sleep (44.6% versus 35.9% in wild type)"
+  - mp_id: MP:0009436
+    mp_label: fragmentation of sleep/wake states
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6"
+    age: "12 months"
+    reference: PMID:39968126
+    snippet: "had a much shorter average length of wake bout during the dark (active) phase"
+    note: "shorter wake bouts in the dark phase; the number of transitions is not given in the abstract"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6"
+    age: "12 months"
+    reference: PMID:39968126
+    snippet: "Histological analysis revealed stark decreases of orexin immunoreactive (orexin-IR) neuron number and soma size in these Tg-SwDI mice"
+    note: "orexin-immunoreactive neurons only, with smaller somata; number and size of MCH-immunoreactive neurons unchanged"
+  - mp_id: MP:0003203
+    mp_label: increased neuron apoptosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6"
+    age: "12 months"
+    reference: PMID:39968126
+    snippet: "The apoptotic cell death marker cleaved caspase-3 immunoreactive (Caspase-3-IR) percentage in orexin-IR neurons was significantly higher in Tg-SwDI mice than in WT controls."
+    note: "cleaved caspase-3 in orexin-immunoreactive neurons"
+
+  # ------------------------------------------------------------------ [30] PMID:39978567 Rodriguez-Lopez 2025 (review)
+  - mp_id: MP:0006036
+    mp_label: abnormal mitochondrial physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:39978567
+    snippet: "features mimicking human disease in Tg-SwDI mice: parenchymal and cerebral vascular amyloid accumulation, neuroinflammation, complement overactivation, cerebrovascular, mitochondrial and GABAergic system dysfunction, altered NO synthesis, circadian rhythm disruptions"
+    note: "from a review; mitochondrial dysfunction"
+  - mp_id: MP:0011987
+    mp_label: abnormal GABAergic neuron physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:39978567
+    snippet: "features mimicking human disease in Tg-SwDI mice: parenchymal and cerebral vascular amyloid accumulation, neuroinflammation, complement overactivation, cerebrovascular, mitochondrial and GABAergic system dysfunction, altered NO synthesis, circadian rhythm disruptions"
+    note: "from a review; GABAergic system dysfunction, later called impairment of GABAergic transmission"
+  - mp_id: MP:0002471
+    mp_label: abnormal complement pathway
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:39978567
+    snippet: "features mimicking human disease in Tg-SwDI mice: parenchymal and cerebral vascular amyloid accumulation, neuroinflammation, complement overactivation, cerebrovascular, mitochondrial and GABAergic system dysfunction, altered NO synthesis, circadian rhythm disruptions"
+    note: "from a review; complement overactivation"
+  - mp_id: MP:0003957
+    mp_label: abnormal nitric oxide homeostasis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:39978567
+    snippet: "features mimicking human disease in Tg-SwDI mice: parenchymal and cerebral vascular amyloid accumulation, neuroinflammation, complement overactivation, cerebrovascular, mitochondrial and GABAergic system dysfunction, altered NO synthesis, circadian rhythm disruptions"
+    note: "from a review; altered NO synthesis"
+
+  # ------------------------------------------------------------------ [34] PMID:32119976 Petrushina 2020
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:32119976
+    snippet: "Tg-SwDI mice with established vascular and parenchymal Aβ pathology"
+    note: "primary vaccine-safety study (flagged as a review in the pack); baseline pathology of the mice used"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    reference: PMID:32119976
+    snippet: "Tg-SwDI mice with established vascular and parenchymal Aβ pathology"
+    note: "primary vaccine-safety study (flagged as a review in the pack); baseline pathology of the mice used"
+
+  # ------------------------------------------------------------------ [36] PMID:29540298 Paul 2018
+  - mp_id: MP:0020470
+    mp_label: shortened circadian behavior period
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    background: "congenic on a C57-BL6/J background"
+    sex: male
+    age: "3, 6, and 10 months"
+    reference: PMID:29540298
+    snippet: "The free-running period of wheel-running behavior was significantly shorter in Tg-SwDI mice compared to wild-type (WT) controls at all ages examined (3, 6, and 10 months)."
+    note: "homozygous and the background are from the full-text sentence citing stock 034843; controls were age-matched C57BL/6J, not littermates"
+  - mp_id: MP:0004811
+    mp_label: abnormal neuron physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    background: "congenic on a C57-BL6/J background"
+    sex: male
+    age: "6-8 months"
+    reference: PMID:29540298
+    snippet: "the day/night difference in spike rate was significantly dampened in 6-8 month-old Tg-SwDI mice, with decreased AP firing during the day and an increase in neuronal activity at night"
+    note: "suprachiasmatic nucleus neurons; reduced A-type potassium current during the day; input resistance and resting membrane potential unchanged"
+
+  # ------------------------------------------------------------------ [37] PMID:41652508 Sabourin 2026
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    reference: PMID:41652508
+    snippet: "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice"
+    note: "genotype effect against wild type in a diet study; hippocampus"
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    reference: PMID:41652508
+    snippet: "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice"
+    note: "genotype effect against wild type in a diet study; hippocampus"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    reference: PMID:41652508
+    snippet: "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice"
+    note: "genotype effect against wild type in a diet study; hippocampus"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "10 months"
+    reference: PMID:41652508
+    snippet: "All metrics of neuroinflammation significantly correlated with CAA pathology in the thalamus."
+    note: "thalamus; greater in high-fat-fed females than in low-fat-fed transgenic controls"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41652508
+    snippet: "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired recognition memory in the open field and novel object recognition tests, respectively."
+    note: "seen in transgenic mice on the high-fat diet; the comparison group is not explicit in the abstract"
+  - mp_id: MP:0001402
+    mp_label: decreased locomotor activity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41652508
+    snippet: "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired recognition memory in the open field and novel object recognition tests, respectively."
+    note: "seen in transgenic mice on the high-fat diet; the comparison group is not explicit in the abstract"
+  - mp_id: MP:0001458
+    mp_label: abnormal object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41652508
+    snippet: "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired recognition memory in the open field and novel object recognition tests, respectively."
+    note: "impaired; seen in transgenic mice on the high-fat diet; the comparison group is not explicit in the abstract"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: female
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41652508
+    snippet: "HFD-fed AD females specifically exhibited spatial memory deficits in the Barnes maze."
+    note: "Barnes maze; females only"
+
+  # ------------------------------------------------------------------ [39] PMID:41282259 Sabourin 2025 (preprint of PMID:41652508)
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    reference: PMID:41282259
+    snippet: "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice"
+    note: "preprint of PMID:41652508 (same study); genotype effect against wild type, blunted by high-fat diet in females in CA1"
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    reference: PMID:41282259
+    snippet: "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice"
+    note: "preprint of PMID:41652508 (same study)"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    reference: PMID:41282259
+    snippet: "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice"
+    note: "preprint of PMID:41652508 (same study)"
+  - mp_id: MP:0004254
+    mp_label: cerebral amyloid angiopathy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    age: "10 months"
+    reference: PMID:41282259
+    snippet: "All metrics of neuroinflammation significantly correlated with CAA pathology in the thalamus."
+    note: "preprint of PMID:41652508 (same study); thalamus"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41282259
+    snippet: "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired episodic memory in the open field and novel object recognition tests, respectively."
+    note: "preprint of PMID:41652508 (same study); the comparison group is not explicit in the abstract"
+  - mp_id: MP:0001402
+    mp_label: decreased locomotor activity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41282259
+    snippet: "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired episodic memory in the open field and novel object recognition tests, respectively."
+    note: "preprint of PMID:41652508 (same study); the comparison group is not explicit in the abstract"
+  - mp_id: MP:0001458
+    mp_label: abnormal object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: both
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41282259
+    snippet: "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired episodic memory in the open field and novel object recognition tests, respectively."
+    note: "preprint of PMID:41652508 (same study); 'episodic memory' in the novel object recognition test"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-SwDI"
+    background: "C57BL/6"
+    sex: female
+    age: "10 months"
+    condition: "high-fat diet (60% fat) from 3 to 10 months of age"
+    reference: PMID:41282259
+    snippet: "HFD-fed AD females specifically exhibited spatial memory deficits in the Barnes maze."
+    note: "preprint of PMID:41652508 (same study); Barnes maze; females only"
+
+no_phenotype:
+  - reference: PMID:26348065
+    reason: INTERVENTION_ONLY
+    note: "Effects of oleocanthal on amyloid load, Abeta clearance and inflammation."
+  - reference: PMID:25941345
+    reason: INTERVENTION_ONLY
+    note: "Effects of chemically induced chronic hypertension; 'accelerated' and 'induced' findings are not stated for untreated mice (see observations)."
+  - reference: PMID:31244050
+    reason: INTERVENTION_ONLY
+    note: "Effects of oleocanthal-rich olive oil from 6 months; a blood-brain barrier defect is only implied by 'restored'."
+  - reference: PMID:26344778
+    reason: INTERVENTION_ONLY
+    note: "Effects of an olive-oil diet on Abeta, tau and cognition; a baseline tau pathology is only implied (see observations)."
+  - reference: PMID:22347510
+    reason: INTERVENTION_ONLY
+    note: "Lithium in the APPSwDI/NOS2-/- bigenic; nothing on the single transgenic."
+  - reference: PMID:23470163
+    reason: INTERVENTION_ONLY
+    note: "Effects of a bradykinin B1 receptor antagonist; the only baseline finding is up-regulated B1R expression."
+  - reference: PMID:29273078
+    reason: REVIEW
+  - reference: PMID:25654552
+    reason: REVIEW
+  - reference: PMID:19356689
+    reason: NO_PHENOTYPE_STATED
+    note: "Astrocytic end-feet and channel changes in four amyloid models that the abstract does not name."
+  - reference: PMID:16207707
+    reason: INTERVENTION_ONLY
+    note: "Effects of ABCA1 deficiency on Tg-SwDI/B."
+  - reference: PMID:17215356
+    reason: INTERVENTION_ONLY
+    note: "Effects of MYOCD gene transfer and Srf silencing on cerebral blood flow responses; MGI curated 'abnormal blood circulation' for the model from the full text."
+  - reference: PMID:22578166
+    reason: INTERVENTION_ONLY
+    note: "Effects of Abcg2 deficiency; the Tg-SwDI single transgenic serves as comparator."
+  - reference: PMID:26708939
+    reason: REVIEW
+  - reference: PMID:32898852
+    reason: REVIEW
+  - reference: PMID:19096157
+    reason: REVIEW
+    note: "Review of the APP/NOS2-/- bigenic models."
+  - reference: PMID:39482909
+    reason: REVIEW
+  - reference: PMID:42081138
+    reason: INTERVENTION_ONLY
+    note: "Ketogenic diet in male Tg-SwDI of stock 034843; no wild-type or baseline finding."
+  - reference: PMID:21930790
+    reason: DIFFERENT_MODEL
+    note: "Cancer study of TopBP1 and mutant p53; the model is not in the abstract and the stock citation could not be checked (full text not downloadable)."
+
+observations:
+  - kind: DISCORDANCE
+    summary: >-
+      Neuron loss. PMID:18272675 states that APPSwDI single transgenics "do not have any neuron
+      loss" (in contrast to the NOS2-/- cross; no age in the abstract). Later papers report
+      neuronal damage in the single transgenic: Fluoro Jade C-labelled neurodegeneration in the
+      hippocampus (PMID:35398231), a smaller hippocampus and cerebellum from 8 months
+      (PMID:38254938), and loss of orexin neurons with cleaved caspase-3 in 12-month hemizygotes
+      of stock 034843 (PMID:39968126). Region, age and method differ, and PMID:25941345 presents
+      hippocampal neurodegeneration as something hypertension induces "at an early age", so the
+      papers may be describing different stages rather than disagreeing.
+    phenotypes: [MP:0003224, MP:0002229, MP:0008948, MP:0003203, MP:0008283, MP:0000852]
+    references: ["PMID:18272675", "PMID:35398231", "PMID:38254938", "PMID:39968126", "PMID:25941345"]
+  - kind: DISCORDANCE
+    summary: >-
+      Tau pathology. PMID:18272675 states that APPSwDI mice "do not show tau pathology", and
+      tau pathology appears only after NOS2 deletion. PMID:26344778 is titled "Extra-virgin
+      olive oil attenuates amyloid-beta and tau pathologies in the brains of TgSwDI mice" and
+      reports reduced total tau brain levels, which implies a tau change in the single
+      transgenic. The second side rests on a treatment title and a tau level, not on deposits,
+      so there is no row for it.
+    phenotypes: [MP:0004250]
+    references: ["PMID:18272675", "PMID:26344778"]
+  - kind: DISCORDANCE
+    summary: >-
+      Extent of parenchymal amyloid. PMID:28123027 describes Tg-SwDI as having abundant
+      vascular amyloid with "low levels of parenchymal amyloid deposits". Others describe
+      "numerous largely diffuse, plaque-like structures" from 3 months (PMID:14985348),
+      "substantial cortical diffuse" deposits (PMID:18057195), "extensive plaque deposition"
+      (PMID:25447943) and an exponential increase of plaque in hippocampus and cortex
+      (PMID:38254938); the catalog text has deposits throughout the forebrain by 12 months. All
+      report deposits as present; the difference is of degree and may come from counting diffuse
+      deposits or only fibrillar ones, which the abstracts do not settle.
+    phenotypes: [MP:0003329, MP:0004254]
+    references: ["PMID:28123027", "PMID:14985348", "PMID:18057195", "PMID:25447943", "PMID:38254938", "MMRRC:034843-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Anxiety and locomotor behaviour. PMID:31296239 found no motor dysfunction and no altered
+      anxiety or sociability against wild type at up to 12 months (males and females, per the
+      full-text statement; only reduced exploration of novel environments). PMID:35398231 reports effects in measures of locomotor
+      activity and anxiety-like behaviour in females, read as reduced habituation, and
+      PMID:41652508 reports increased anxiety-like behaviour and decreased locomotor activity,
+      but in transgenic mice on a high-fat diet. Sex and diet may explain the difference.
+    phenotypes: [MP:0001362, MP:0001363, MP:0002066, MP:0001402, MP:0011617]
+    references: ["PMID:31296239", "PMID:35398231", "PMID:41652508"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Cognitive deficits depend on age and on the memory type in the one longitudinal study
+      (PMID:38254938; 3, 5, 8 and 12 months): long-term recognition memory is impaired at all
+      ages, long-term spatial memory only from 8 months, and working memory at no age.
+      Hippocampus and cerebellum are smaller from 8 months. Other papers report spatial memory
+      impairment without an age in the abstract (PMID:21239853, PMID:35398231), and
+      PMID:28123027 reports short-term object recognition deficits.
+    phenotypes: [MP:0008432, MP:0014367, MP:0014370, MP:0008414, MP:0014365]
+    references: ["PMID:38254938", "PMID:21239853", "PMID:35398231", "PMID:28123027"]
+  - kind: SEX_EFFECT
+    summary: >-
+      PMID:35398231 reports more severe CAA pathology in females and a behavioural impact of
+      genotype that is more pronounced in females, including reduced habituation.
+      PMID:41652508 (preprint PMID:41282259) finds the effects of a high-fat diet greater in
+      transgenic females: spatial memory deficits in the Barnes maze only in high-fat-fed
+      females, more plaques and CAA in the thalamus, and the most severe metabolic disturbance.
+    phenotypes: [MP:0004254, MP:0011617, MP:0008414]
+    references: ["PMID:35398231", "PMID:41652508", "PMID:41282259"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Vascular and metabolic challenges bring out or worsen lesions. Microinfarcts are increased
+      at baseline and exacerbated by chronic cerebral hypoperfusion, and haemorrhages are more
+      frequent in hypoperfused Tg-SwDI than in hypoperfused wild type (PMID:28667120), whereas
+      the founding paper saw only occasional microhemorrhage (PMID:14985348). Induced
+      hypertension accelerated cognitive deficits, microvascular amyloid, blood-brain barrier
+      leakage and pericyte loss and induced hippocampal neurodegeneration (PMID:25941345);
+      angiotensin II aggravated the cerebrovascular dysfunction (PMID:25920959); a high-fat diet
+      produced anxiety-like behaviour, hypoactivity and recognition-memory impairment
+      (PMID:41652508).
+    phenotypes: [MP:0021004, MP:0001916, MP:0002128, MP:0001363, MP:0001402]
+    references: ["PMID:28667120", "PMID:14985348", "PMID:25941345", "PMID:25920959", "PMID:41652508"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Provenance only; no paper reports a background effect. The catalog lists stock 034843 as
+      C57BL/6 with mixed B6 substrains, and its GQC summary detects C57BL/6J, C57BL/6NCrl and
+      C57BL/6NRj alleles with up to 32.4% of the genome segregating. Papers citing the stock
+      call it "congenic on a C57-BL6/J background" (PMID:29540298) or use the name
+      C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax (PMID:41652508, PMID:41282259, PMID:25447943),
+      and compare it with C57BL/6J or C57BL/6 wild-type mice that were purchased or bred
+      separately (PMID:29540298, PMID:41652508, PMID:22796588) or are described only as
+      age-matched (PMID:39968126). Only PMID:21239853 states wild-type littermates. Genotype
+      effects on circadian period, sleep, behaviour and metabolism in those papers may therefore
+      also carry a B6 substrain difference between the transgenic colony and its controls.
+    phenotypes: [MP:0020470, MP:0012289, MP:0009436, MP:0001363, MP:0001402]
+    references: ["MMRRC:034843-JAX", "PMID:29540298", "PMID:41652508", "PMID:41282259", "PMID:39968126", "PMID:22796588", "PMID:25447943", "PMID:21239853"]
+  - kind: OTHER
+    summary: >-
+      Zygosity differs between papers and is often not given. The catalog text says the
+      homozygote phenotype "is expected to be similar to" the hemizygote phenotype, which is an
+      expectation and not a comparison. Homozygotes were used in PMID:22796588 and
+      PMID:29540298 (full-text statements), hemizygotes in PMID:39968126, and the founding
+      description (PMID:14985348) is curated by MGI as hemizygous. No paper of this part
+      compares the two, so onset ages (plaques at 2-3 months in homozygotes, CAA from 6 months
+      in the catalog's hemizygotes) are not strictly comparable.
+    phenotypes: [MP:0003329, MP:0004254]
+    references: ["MMRRC:034843-JAX", "PMID:22796588", "PMID:29540298", "PMID:39968126", "PMID:14985348"]
+  - kind: OTHER
+    summary: >-
+      PMID:41282259 is the preprint of PMID:41652508, so their rows are one study and not two
+      independent reports. The wording changed between versions: "impaired episodic memory"
+      became "impaired recognition memory", and the statement that the high-fat diet blunted
+      gliosis in CA1 of females became decreased hippocampal microgliosis and astrogliosis with
+      increased cytokine and chemokine expression in females.
+    phenotypes: [MP:0001458, MP:0008918, MP:0003354]
+    references: ["PMID:41282259", "PMID:41652508"]

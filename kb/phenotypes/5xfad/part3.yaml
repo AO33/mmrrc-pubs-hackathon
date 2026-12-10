@@ -1,0 +1,917 @@
+model: 5xfad
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles and abstracts only. A baseline phenotype is taken from a treatment or
+    second-mutation sentence only when that sentence names the deficit or lesion of the 5XFAD
+    mouse (plaque load, cognitive impairment, astrogliosis), and the row says so in `note`;
+    sentences that only report an improvement are not rows. Sex or age that the pack gives only
+    in a full-text line is put in `note` (sex) or marked as such (age). Whisker movement has no
+    MP term and is given without an identifier.
+annotations:
+  # ------------------------------------------------------------------ PMID:25720409
+  - mp_id: MP:0003725
+    mp_label: increased autoantibody level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6SJL"
+    age: "age-dependent increase"
+    reference: PMID:25720409
+    snippet: "5XFAD Alzheimer's disease model mice develop an age-dependent increase in antibodies against ceramide"
+    note: "serum anti-ceramide IgG; background is the strain name in the full-text line (B6SJL-Tg...6799Vas/J)"
+  # ------------------------------------------------------------------ PMID:40494355
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD transgenic"
+    age: "3 and 7 months"
+    reference: PMID:40494355
+    snippet: "GFAP-labeled immunoreactive astrocytes in the cortex of 3- and 7-month-old 5xFAD transgenic mice increased relative to wild-type mice"
+    note: "cortex"
+  # ------------------------------------------------------------------ PMID:35745661
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "colony maintained by crossing with WT C57BL/6J"
+    age: "4 months"
+    reference: PMID:35745661
+    snippet: "Young (4-month-old) 5XFAD mice did not show a cognitive deficit"
+    note: "behavioural tests are not named in the abstract"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "colony maintained by crossing with WT C57BL/6J"
+    reference: PMID:35745661
+    snippet: "Treating 5XFAD mice with ERGO resulted in reduced amyloid plaques, oxidative stress, and rescued glucose metabolism."
+    note: "baseline plaques stated in a treatment sentence"
+  # ------------------------------------------------------------------ PMID:29518357 (cites 034840-JAX)
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:29518357
+    snippet: "We found that elevated TREM2 expression reduced amyloid burden in the 5xFAD mouse model."
+    note: "baseline amyloid burden stated in a sentence about a second transgene (BAC-TREM2)"
+  # ------------------------------------------------------------------ PMID:30894406
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous 5xFAD"
+    background: "B6SJL"
+    reference: PMID:30894406
+    snippet: "We report that PPARα mediates the improvement of hippocampal synaptic plasticity upon RXR activation in a transgenic mouse model with cognitive deficits."
+    note: "the abstract does not name the model; the full-text line printed in the pack gives heterozygous 5xFAD (B6SJL-Tg) from Jackson; deficit stated in a treatment sentence"
+  # ------------------------------------------------------------------ PMID:32795308
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:32795308
+    snippet: "Therapeutic Trem2 activation ameliorates amyloid-beta deposition and improves cognition in the 5XFAD model of amyloid deposition."
+    note: "baseline as named in the title of a treatment study"
+  # ------------------------------------------------------------------ PMID:25884928
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous (5XFAD+/-)"
+    background: "C57Bl/6"
+    age: "12 months"
+    reference: PMID:25884928
+    snippet: "we analyzed the resultant mice at 12 months of age when 5XFAD controls showed robust amyloid-β (Aβ) accumulation and elevation of BACE1 expression (~2 folds) ... memory impairments, cholinergic neuronal loss and β-amyloidosis were similarly prevented in NEP · 5XFAD and BACE1(+/-) · NEP · 5XFAD mice"
+    note: "zygosity and background from the full-text line"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous (5XFAD+/-)"
+    background: "C57Bl/6"
+    age: "12 months"
+    reference: PMID:25884928
+    snippet: "memory impairments, cholinergic neuronal loss and β-amyloidosis were similarly prevented in NEP · 5XFAD and BACE1(+/-) · NEP · 5XFAD mice"
+    note: "baseline of 5XFAD controls stated in a sentence about neprilysin overexpression; the abstract also says these were not rescued by BACE1+/- at this age"
+  - mp_id: MP:0015017
+    mp_label: decreased cholinergic neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous (5XFAD+/-)"
+    background: "C57Bl/6"
+    age: "12 months"
+    reference: PMID:25884928
+    snippet: "memory impairments, cholinergic neuronal loss and β-amyloidosis were similarly prevented in NEP · 5XFAD and BACE1(+/-) · NEP · 5XFAD mice"
+    note: "baseline of 5XFAD controls stated in a sentence about neprilysin overexpression; called 'cholinergic neuron death' elsewhere in the abstract"
+  # ------------------------------------------------------------------ PMID:37717663 (heterozygous versus homozygous)
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous (HTZ)"
+    sex: both
+    age: "5 months"
+    reference: PMID:37717663
+    snippet: "At 5 months of age, both HTZ and HZ mice exhibited hippocampal alterations associated with Aβ accumulation, leading to increased neuroinflammation and disrupted PI3K-Akt pathway."
+    note: "hippocampus"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (HZ)"
+    sex: both
+    age: "5 months"
+    reference: PMID:37717663
+    snippet: "At 5 months of age, both HTZ and HZ mice exhibited hippocampal alterations associated with Aβ accumulation, leading to increased neuroinflammation and disrupted PI3K-Akt pathway."
+    note: "hippocampus"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous (HTZ)"
+    sex: both
+    age: "5 months"
+    reference: PMID:37717663
+    snippet: "At 5 months of age, both HTZ and HZ mice exhibited hippocampal alterations associated with Aβ accumulation, leading to increased neuroinflammation and disrupted PI3K-Akt pathway."
+    note: "'increased neuroinflammation' in the hippocampus; markers not named in the abstract"
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (HZ)"
+    sex: both
+    age: "5 months"
+    reference: PMID:37717663
+    snippet: "At 5 months of age, both HTZ and HZ mice exhibited hippocampal alterations associated with Aβ accumulation, leading to increased neuroinflammation and disrupted PI3K-Akt pathway."
+    note: "'increased neuroinflammation' in the hippocampus; markers not named in the abstract"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (HZ)"
+    sex: both
+    age: "from 5 months, worsening with age (12 months also tested)"
+    reference: PMID:37717663
+    snippet: "However, only HZ mice showed cognitive impairment in the Y-maze and Morris water maze tests, worsening with age."
+    note: "Y-maze and Morris water maze"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "heterozygous (HTZ)"
+    sex: both
+    age: "5 months"
+    reference: PMID:37717663
+    snippet: "However, only HZ mice showed cognitive impairment in the Y-maze and Morris water maze tests, worsening with age."
+    note: "no impairment of heterozygotes in the Y-maze or Morris water maze; the sentence follows the 5-month results, and 12 months was also tested"
+  - mp_id: MP:0001560
+    mp_label: abnormal circulating insulin level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD (zygosity not given in this sentence)"
+    sex: both
+    age: "5 months"
+    reference: PMID:37717663
+    snippet: "Dysregulation of both insulin and insulin secretion-regulating GIP peptide were observed at 5 months of age, disappearing later."
+    note: "direction not given; read as circulating because the next sentence speaks of circulating hormones"
+  - mp_id: MP:0001560
+    mp_label: abnormal circulating insulin level
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD (zygosity not given in this sentence)"
+    sex: both
+    age: "12 months"
+    reference: PMID:37717663
+    snippet: "Dysregulation of both insulin and insulin secretion-regulating GIP peptide were observed at 5 months of age, disappearing later."
+    note: "'disappearing later'; the later age studied was 12 months"
+  # ------------------------------------------------------------------ PMID:39316084 (cites 034848-JAX)
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5×FAD"
+    background: "B6.Cg (strain name B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax)"
+    reference: PMID:39316084
+    snippet: "we discovered β-amyloid (Aβ) deposits along the ocular glymphatic system in patients with Alzheimer's disease (AD) and 5×FAD transgenic mouse model"
+    note: "in the eye: optic nerve sheath, neural axon and perivascular space"
+  # ------------------------------------------------------------------ PMID:30353643
+  - mp_label: abnormal whisker movements
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: both
+    age: "6 to 7 months"
+    reference: PMID:30353643
+    snippet: "The 5xFAD mice had significantly altered whisker angular positions, amplitude and asymmetry during object contacts"
+    note: "object exploration task; wild-type controls were C57/SJL F1 and the retinal degeneration (rd) allele segregated in the mice"
+  - mp_label: abnormal whisker movements
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: both
+    age: "6 to 7 months"
+    reference: PMID:30353643
+    snippet: "There were no significant effects of genotype on sequential object exploration or on tunnel running"
+    note: "sequential object exploration and tunnel running tasks; sex and rd had effects in both"
+  # ------------------------------------------------------------------ PMID:41511292
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD transgenic"
+    background: "B6SJL"
+    sex: male
+    age: "five weeks old at the start, then fed for 6 months"
+    reference: PMID:41511292
+    snippet: "No positive staining was observed for β-amyloid plaques deposition or the neuroinflammatory marker, IBA1, corroborating previous findings in human AD retinas."
+    note: "retina only; all diet groups including the unsupplemented control, no wild-type group; IBA1 staining was negative as well"
+  # ------------------------------------------------------------------ PMID:34277888 (cites 034840-JAX)
+  - mp_id: MP:0011965
+    mp_label: decreased total retina thickness
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "six months (full-text methods line)"
+    reference: PMID:34277888
+    snippet: "It was observed that inner and outer retinal thicknesses were explicitly reduced in the dorsal and temporal quadrants, respectively, in 5XFAD mice."
+    note: "inner retina in the dorsal quadrant, outer retina in the temporal quadrant, by OCT; full text: females, genotyped for Pde6b rd1, B6SJLF1/J controls"
+  - mp_id: MP:0031142
+    mp_label: retina artery stenosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "six months (full-text methods line)"
+    reference: PMID:34277888
+    snippet: "A significant arterial narrowing in 5XFAD mice was also observed."
+    note: "vessel width by OCT angiography; full text: females"
+  - mp_id: MP:0001326
+    mp_label: retina degeneration
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "six months (full-text methods line)"
+    reference: PMID:34277888
+    snippet: "Quadrant- and layer-specific neurovascular degeneration was observed in 5XFAD mice."
+    note: "authors' summary of thinning and arterial narrowing; full text: females, genotyped for Pde6b rd1"
+  # ------------------------------------------------------------------ PMID:38532486 (cites 034840-JAX)
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJL"
+    age: "9.5 to 15.5 months"
+    reference: PMID:38532486
+    snippet: "5xFAD mice displayed spatial memory deficits compared to age-matched WT mice in the MWM assay, which worsened with age."
+    note: "Morris water maze; full text: males, non-carrier littermate controls"
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJL"
+    age: "9.5 to 15.5 months"
+    reference: PMID:38532486
+    snippet: "Memory impairment was evident in 5xFAD mice by 2-threefold higher escape latencies, twofold greater cumulative distances until they reach the platform, and twice as frequent use of repetitive search strategies in the pool when compared with age-matched WT mice."
+    note: "escape latency and path length in the Morris water maze; the rd1 allele worsened performance independently; full text: males"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJL"
+    age: "9.5 to 15.5 months"
+    reference: PMID:38532486
+    snippet: "5xFAD mice continue to develop spatial memory deficits and increased Aβ brain levels while aging."
+    note: "brain Aβ40 and Aβ42 twofold higher at 15.5 than at 9.5 months; full text: males"
+  - mp_id: MP:0031384
+    mp_label: impaired blood-brain barrier function
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJL"
+    age: "9.5 and 15.5 months"
+    reference: PMID:38532486
+    snippet: "Image analysis showed that vessel diameters and intra- and extravascular dextran intensities were not significantly different in 9.5- and 15.5-month-old 5xFAD mice compared to age-matched WT mice."
+    note: "two-photon imaging of intravenous fluorescent dextrans; the authors say smaller markers may be needed to see subtle leakage; full text: males"
+  # ------------------------------------------------------------------ PMID:40537856 (retina, longitudinal; names both stocks)
+  - mp_id: MP:0001262
+    mp_label: decreased body weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: both
+    reference: PMID:40537856
+    snippet: "5xFAD pathology included significant weight reduction vs. wildtype/littermates, which were pronounced in females."
+    note: "more pronounced in females; mice were genotyped to exclude Pde6brd1, Pde6brd8, Agouti, Tyr and Oca2"
+  - mp_id: MP:0012143
+    mp_label: decreased a-wave amplitude
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "8 months"
+    reference: PMID:40537856
+    snippet: "8 month old 5xFAD mice had diminished A and B waves, though the age-related decline in wildtype mice abolished these subsequently."
+    note: "multi-focal electroretinography; mice free of the known retinal degeneration alleles"
+  - mp_id: MP:0012144
+    mp_label: decreased b-wave amplitude
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "8 months"
+    reference: PMID:40537856
+    snippet: "8 month old 5xFAD mice had diminished A and B waves, though the age-related decline in wildtype mice abolished these subsequently."
+    note: "multi-focal electroretinography; mice free of the known retinal degeneration alleles"
+  - mp_id: MP:0012143
+    mp_label: decreased a-wave amplitude
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "after 8 months (followed until 15 months)"
+    reference: PMID:40537856
+    snippet: "8 month old 5xFAD mice had diminished A and B waves, though the age-related decline in wildtype mice abolished these subsequently."
+    note: "difference from wild type lost because wild-type responses declined with age"
+  - mp_id: MP:0012144
+    mp_label: decreased b-wave amplitude
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "after 8 months (followed until 15 months)"
+    reference: PMID:40537856
+    snippet: "8 month old 5xFAD mice had diminished A and B waves, though the age-related decline in wildtype mice abolished these subsequently."
+    note: "difference from wild type lost because wild-type responses declined with age"
+  - mp_id: MP:0006149
+    mp_label: decreased visual acuity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "14 months"
+    reference: PMID:40537856
+    snippet: "Visual acuity/function was also reduced in 14 month 5xFAD eyes."
+    note: "optokinetic tracking"
+  - mp_id: MP:0008517
+    mp_label: thick retina outer nuclear layer
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "8 months"
+    reference: PMID:40537856
+    snippet: "OCT revealed thickened photoreceptor nuclei and inner segments in 8 month 5xFAD retinae."
+    note: "photoreceptor nuclear layer and inner segments, by OCT"
+  - mp_id: MP:0001327
+    mp_label: decreased retina photoreceptor cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "4 months"
+    reference: PMID:40537856
+    snippet: "Scrutiny of chorioretinal tissues revealed diminished photoreceptor nuclei in 4 month 5xFAD eyes, though differences were abolished as both cohorts aged."
+    note: "histology"
+  - mp_id: MP:0001327
+    mp_label: decreased retina photoreceptor cell number
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "after 4 months (8 and 15 months examined)"
+    reference: PMID:40537856
+    snippet: "Scrutiny of chorioretinal tissues revealed diminished photoreceptor nuclei in 4 month 5xFAD eyes, though differences were abolished as both cohorts aged."
+    note: "difference from wild type abolished with age"
+  - mp_id: MP:0006073
+    mp_label: abnormal retina bipolar cell morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "from 8 months"
+    reference: PMID:40537856
+    snippet: "From 8 months onwards, 5xFAD mice possessed fewer bipolar cell nuclei."
+    note: "fewer bipolar cell nuclei; MP has no term for a reduced number of bipolar cells"
+  - mp_id: MP:0010097
+    mp_label: abnormal retina blood vessel morphology
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "until 15 months"
+    reference: PMID:40537856
+    snippet: "Subretinal/drusen-like deposits increased with age, but, like retinal vessel morphology and vessel integrity, showed no differences between cohorts."
+    note: "fundus photography and fluorescein angiography; vessel integrity also unchanged"
+  - mp_id: MP:0006187
+    mp_label: retina deposits
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "until 15 months"
+    reference: PMID:40537856
+    snippet: "Subretinal/drusen-like deposits increased with age, but, like retinal vessel morphology and vessel integrity, showed no differences between cohorts."
+    note: "subretinal/drusen-like deposits increased with age in both cohorts, no difference from wild type"
+  # ------------------------------------------------------------------ PMID:43076485
+  - mp_id: MP:0009392
+    mp_label: retina gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:43076485
+    snippet: "The 5XFAD mouse retinas showed ODC1 upregulation, increased putrescine, reduced spermidine and spermine, and enhanced gliosis markers."
+    note: "gliosis markers; full text: compared with age-matched C57BL/6J mice, background of the 5XFAD mice not stated"
+  # ------------------------------------------------------------------ PMID:31291963
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:31291963
+    snippet: "MpHE efficiently reduced astrogliosis, the presence of insoluble Aβ peptides in the hippocampus and spatial learning impairments, of both, lean, and obese 5XFAD mice."
+    note: "baseline of lean (and obese) 5XFAD mice stated in a treatment sentence"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:31291963
+    snippet: "MpHE efficiently reduced astrogliosis, the presence of insoluble Aβ peptides in the hippocampus and spatial learning impairments, of both, lean, and obese 5XFAD mice."
+    note: "insoluble Aβ in the hippocampus; baseline of lean (and obese) 5XFAD mice stated in a treatment sentence"
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:31291963
+    snippet: "MpHE efficiently reduced astrogliosis, the presence of insoluble Aβ peptides in the hippocampus and spatial learning impairments, of both, lean, and obese 5XFAD mice."
+    note: "Morris water maze; baseline of lean (and obese) 5XFAD mice stated in a treatment sentence"
+  # ------------------------------------------------------------------ PMID:39197546
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:39197546
+    snippet: "The administration of a combined treatment of Trp and ILA prevented both Aβ accumulation and cognitive impairment in the 5xFAD mice."
+    note: "baseline stated in a treatment sentence"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:39197546
+    snippet: "The administration of a combined treatment of Trp and ILA prevented both Aβ accumulation and cognitive impairment in the 5xFAD mice."
+    note: "baseline stated in a treatment sentence"
+  # ------------------------------------------------------------------ PMID:33321185
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    sex: male
+    reference: PMID:33321185
+    snippet: "Resveratrol also reduced the amyloid burden aggravated by HFD in 5XFAD"
+    note: "baseline amyloid burden, which a 16-week high-fat diet aggravated; stated in a treatment sentence"
+  # ------------------------------------------------------------------ PMID:34589894 (cites 034848-JAX)
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:34589894
+    snippet: "an enriched environment (EE) can prevent cognitive impairment in AD model mice"
+    note: "the abstract says only 'AD model mice'; the full-text line printed in the pack gives male 5xFAD (#034848) from Jackson; baseline stated in a treatment sentence"
+  # ------------------------------------------------------------------ PMID:33924322
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJL-Tg stock stably crossbred on a C57BL/6J background"
+    reference: PMID:33924322
+    snippet: "Pathogenesis was measured by nest building capability and plaque deposition ... These animals additionally displayed reduced plaque load in the hippocampus."
+    note: "baseline plaque load stated in a treatment sentence (antibiotics)"
+  # ------------------------------------------------------------------ PMID:36781874
+  - mp_id: MP:0008917
+    mp_label: abnormal oligodendrocyte physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: male
+    reference: PMID:36781874
+    snippet: "we describe a disease-associated subpopulation of oligodendrocytes that is present during progression of AD-like pathology in the male AppNL-G-F and male 5xFAD AD mouse brains"
+    note: "disease-associated oligodendrocyte state defined by single-cell RNA sequencing; the myelination and Erk1/2 results are from the AppNL-G-F model"
+  # ------------------------------------------------------------------ PMID:37596052
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: both
+    reference: PMID:37596052
+    snippet: "diets supplemented with high acetate and butyrate (HAMSAB) delayed cognitive decline in 5xFAD mice"
+    note: "baseline cognitive decline stated in a diet sentence"
+  # ------------------------------------------------------------------ PMID:35238473 (cites 034840-JAX)
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J x SJL/J hybrid (hemizygous 5xFAD males x B6SJLF1/J females)"
+    sex: both
+    age: "6-9 months"
+    reference: PMID:35238473
+    snippet: "The 5xFAD mice showed impaired learning at 6-9 months of age, but memory impairments were not detected with the test procedure used in this study."
+    note: "Morris water maze, tested from 3 to 15 months; albino mice performed worse independently of the transgenes"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J x SJL/J hybrid (hemizygous 5xFAD males x B6SJLF1/J females)"
+    sex: both
+    age: "6-9 months"
+    reference: PMID:35238473
+    snippet: "The 5xFAD mice showed impaired learning at 6-9 months of age, but memory impairments were not detected with the test procedure used in this study."
+    note: "Morris water maze memory measure; 'with the test procedure used in this study'"
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J x SJL/J hybrid (hemizygous 5xFAD males x B6SJLF1/J females)"
+    sex: both
+    age: "12-15 months"
+    reference: PMID:35238473
+    snippet: "Performance of 5xFAD mice was profoundly impaired at 12-15 months of age, but was accompanied by slower swim speeds than wild-type mice and a frequent failure to locate the escape platform."
+    note: "the authors call learning and memory performance at this age confounded with motor impairment"
+  - mp_id: MP:0001522
+    mp_label: impaired swimming
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J x SJL/J hybrid (hemizygous 5xFAD males x B6SJLF1/J females)"
+    sex: both
+    age: "12-15 months"
+    reference: PMID:35238473
+    snippet: "Performance of 5xFAD mice was profoundly impaired at 12-15 months of age, but was accompanied by slower swim speeds than wild-type mice and a frequent failure to locate the escape platform."
+    note: "slower swim speed in the Morris water maze; called motor impairment by the authors"
+  - mp_id: MP:0014115
+    mp_label: cognitive inflexibility
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J x SJL/J hybrid (hemizygous 5xFAD males x B6SJLF1/J females)"
+    sex: both
+    reference: PMID:35238473
+    snippet: "reversal learning impairments in 5xFAD mice were more pronounced in females than males"
+    note: "reversal learning in the Morris water maze; more pronounced in females"
+  # ------------------------------------------------------------------ PMID:38662500
+  - mp_id: MP:0004811
+    mp_label: abnormal neuron physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "prodromal stage"
+    reference: PMID:38662500
+    snippet: "Patch clamp recordings of prodromal 5XFAD CA1 neurons showed increased intrinsic excitability, along with decreased GABAergic inhibitory transmission and altered glutamatergic neurotransmission"
+    note: "increased intrinsic excitability of hippocampal CA1 neurons; MP has no term for neuronal hyperexcitability"
+  - mp_id: MP:0002206
+    mp_label: abnormal CNS synaptic transmission
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "prodromal stage"
+    reference: PMID:38662500
+    snippet: "Patch clamp recordings of prodromal 5XFAD CA1 neurons showed increased intrinsic excitability, along with decreased GABAergic inhibitory transmission and altered glutamatergic neurotransmission"
+    note: "decreased GABAergic inhibitory and altered glutamatergic transmission in CA1"
+  # ------------------------------------------------------------------ PMID:35966777
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "9 months"
+    reference: PMID:35966777
+    snippet: "Our results demonstrated remarkable working and spatial memory deficits in 9-month-old 5xFAD mice compared to wildtype mice."
+    note: "'spatial memory'; tests not named in the abstract"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "9 months"
+    reference: PMID:35966777
+    snippet: "Our results demonstrated remarkable working and spatial memory deficits in 9-month-old 5xFAD mice compared to wildtype mice."
+    note: "working memory deficit; test not named, and MP has a working memory term only for spatial tasks"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:35966777
+    snippet: "High Aβ plaque load was detected in the somatosensory cortex, piriform cortex, thalamus, and dorsal/ventral hippocampus"
+    note: "moderate in motor, orbital and visual cortex, low in amygdala and cerebellum, none in hypothalamus, raphe nuclei, vestibular and cuneate nuclei"
+  # ------------------------------------------------------------------ PMID:37480622
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6SJL"
+    reference: PMID:37480622
+    snippet: "Ponesimod decreased the number of Iba-1+ microglia and GFAP+ astrocytes, and the size and number of amyloid plaques, while improving spatial memory as measured in a Y-maze test"
+    note: "baseline plaques stated in a treatment sentence; background is the strain name in the full-text line, which also says wild-type controls were C57Bl/6"
+  # ------------------------------------------------------------------ PMID:37967665
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFADHet"
+    reference: PMID:37967665
+    snippet: "these changes were accompanied by a reduced corticohippocampal Aβ burden without affecting plaque spatial/regional distribution and composition or global BACE1 expression"
+    note: "baseline Aβ burden stated in a sentence about PCSK9 ablation"
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFADHet"
+    reference: PMID:37967665
+    snippet: "PCSK9 ablation attenuates Aβ pathology, neuroinflammation and cognitive dysfunctions in 5XFAD mice."
+    note: "baseline as named in the title of a second-mutation study; tested in the Morris water maze"
+  - mp_id: MP:0008918
+    mp_label: microgliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFADHet"
+    reference: PMID:37967665
+    snippet: "PCSK9 loss in 5XFAD mice induced decreased microgliosis and astrocyte reactivity in several brain regions"
+    note: "baseline microgliosis stated in a sentence about PCSK9 ablation"
+  # ------------------------------------------------------------------ PMID:41932564
+  - mp_id: MP:0009392
+    mp_label: retina gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJLF1/J"
+    age: "2, 4, 6 and 10 months examined"
+    reference: PMID:41932564
+    snippet: "Immunofluorescence analysis demonstrated elevated JNK3 immunoreactivity and gliosis in transgenic animals compared to controls."
+    note: "GFAP in the retina"
+  - mp_id: MP:0011964
+    mp_label: increased total retina thickness
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    background: "B6SJLF1/J"
+    age: "progressive over 2 to 10 months"
+    reference: PMID:41932564
+    snippet: "Notably, while WT mice exhibited age-related inner nuclear layer (INL) thinning, 5xFAD mice maintained stable INL thickness and showed progressive total retinal thickening."
+    note: "inner nuclear layer stayed stable while it thinned in wild type"
+  # ------------------------------------------------------------------ PMID:24786328
+  - mp_id: MP:0001460
+    mp_label: abnormal olfactory discrimination memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6SJL F1 (given for the wildtype littermates)"
+    sex: both
+    age: "6-7 months"
+    reference: PMID:24786328
+    snippet: "All 5XFAD and wildtype mice were able to learn the delayed olfactory matching-to-sample task at 2 and 5s delays."
+    note: "olfactory delayed matching-to-sample (working memory) in an operant olfactometer; the abstract mentions a sex difference (females better) and no difference between genotypes"
+no_phenotype:
+  - reference: PMID:38309272
+    reason: DIFFERENT_MODEL
+    note: "Spp1 lineage tracing in stroke models; 5xFAD is not in the abstract"
+  - reference: PMID:25871877
+    reason: INTERVENTION_ONLY
+    note: "effect of human APOE genotype or Apoe knockout on 5xFAD (EFAD) mice; no 5xFAD-only result"
+  - reference: PMID:24568732
+    reason: INTERVENTION_ONLY
+    note: "valproic acid in Tg6799 mice"
+  - reference: PMID:33841415
+    reason: INTERVENTION_ONLY
+    note: "CSF1 in Trem2-/-; 5XFAD mice"
+  - reference: PMID:24214350
+    reason: REVIEW
+  - reference: PMID:30659012
+    reason: NO_PHENOTYPE_STATED
+    note: "transgene insertion sites of 40 lines; 5xFAD is not named in the abstract"
+  - reference: PMID:35843109
+    reason: INTERVENTION_ONLY
+    note: "estradiol and APOE genotype in ovariectomized EFAD females"
+  - reference: PMID:31421203
+    reason: INTERVENTION_ONLY
+    note: "p35 hemizygous deletion on 5xFAD; see the sex observation"
+  - reference: PMID:31461505
+    reason: INTERVENTION_ONLY
+    note: "inulin diet in E4FAD mice"
+  - reference: PMID:32117315
+    reason: INTERVENTION_ONLY
+    note: "APOE alleles and the gut microbiome; the effect of 5xFAD status was modest and inconsistent (see the microbiome observation)"
+  - reference: PMID:31861986
+    reason: INTERVENTION_ONLY
+    note: "APOE genotype and sex in EFAD mice; no comparison with non-carriers"
+  - reference: PMID:36653878
+    reason: INTERVENTION_ONLY
+    note: "sleep fragmentation"
+  - reference: PMID:36494892
+    reason: INTERVENTION_ONLY
+    note: "exercise; the title implies an impaired blood-brain barrier at baseline but does not state it (see the observation)"
+observations:
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      Transgene dosage. PMID:37717663 compared heterozygous and homozygous 5xFAD mice of both
+      sexes at 5 and 12 months: both had hippocampal Abeta accumulation and neuroinflammation at
+      5 months, but "only HZ mice showed cognitive impairment in the Y-maze and Morris water maze
+      tests, worsening with age". The two zygosities also differed in circulating hormones, gut
+      microbiota composition and intestinal barrier proteins. Background and stock are not in the
+      abstract.
+    phenotypes: [MP:0002063, MP:0021150, MP:0001847]
+    references: ["PMID:37717663"]
+  - kind: CATALOG_MISMATCH
+    summary: >-
+      Both catalog records say the homozygote phenotype "is expected to be similar to" the
+      hemizygote phenotype and list "memory impairment in the Y-maze test" for the model.
+      PMID:37717663 found cognitive impairment in the Y-maze and Morris water maze only in
+      homozygotes, and none in heterozygotes at 5 months (12 months was also tested). The catalog
+      gives no age for the Y-maze deficit and the paper's abstract gives no background, so this
+      rests on one sentence on each side.
+    phenotypes: [MP:0002063, MP:0001463]
+    references: ["PMID:37717663", "MMRRC:034840-JAX", "MMRRC:034848-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Whether hemizygous mice are cognitively impaired, and from when. Absent: PMID:35745661 (no
+      cognitive deficit at 4 months; Jackson 5XFAD colony crossed to C57BL/6J) and PMID:37717663
+      (heterozygotes normal in Y-maze and water maze at 5 months). Present: PMID:35238473
+      (impaired water-maze learning from 6-9 months, stock 034840 on B6SJL), PMID:35966777
+      (working and spatial memory deficits at 9 months), PMID:38532486 (9.5-15.5 months, stock
+      034840), PMID:25884928 (memory impairments at 12 months on C57Bl/6) and treatment papers
+      that name a baseline deficit (PMID:34589894 with stock 034848, PMID:39197546, PMID:37596052,
+      PMID:37967665, PMID:31291963). Age explains much of it; PMID:35238473 itself says that
+      impairments "are not always replicated and the size of impairments varies considerably
+      across studies".
+    phenotypes: [MP:0014114, MP:0002063, MP:0012307, MP:0008414]
+    references: ["PMID:35745661", "PMID:37717663", "PMID:35238473", "PMID:35966777", "PMID:38532486", "PMID:25884928", "PMID:34589894", "PMID:39197546", "PMID:37596052", "PMID:37967665", "PMID:31291963"]
+  - kind: DISCORDANCE
+    summary: >-
+      Learning versus memory in the water maze, same stock (034840, B6SJL). PMID:35238473 found
+      impaired learning at 6-9 months but "memory impairments were not detected", and says that
+      performance at 12-15 months is confounded with slower swimming. PMID:38532486 reports
+      "spatial memory deficits" at 9.5-15.5 months, shown by escape latency, path length and
+      search strategy, and does not mention swim speed in its abstract. PMID:35966777 also reports
+      spatial memory deficits at 9 months (stock not stated). The measures differ (probe trial
+      versus acquisition), so the reports may agree on the data and differ in the name.
+    phenotypes: [MP:0008414, MP:0012307, MP:0001522]
+    references: ["PMID:35238473", "PMID:38532486", "PMID:35966777"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      SJL-derived alleles that segregate in the B6;SJL stock change behavioural and visual
+      readouts independently of the transgenes. PMID:35238473: albino mice (Tyr c, Oca2 p)
+      performed worse than pigmented mice in the water maze. PMID:38532486: the rd1 allele
+      worsened water-maze performance of 5xFAD mice at all ages, without changing learning rate
+      or probe trial outcome. PMID:30353643: mice with retinal degeneration made larger and
+      faster whisker movements, and female 5xFAD mice with rd had lower angular positions.
+      PMID:34277888 and PMID:40537856 genotyped these alleles out before retinal work (the latter
+      Pde6brd1, Pde6brd8, Agouti, Tyr and Oca2). The 034840 catalog text says the stock
+      segregates Pde6b rd1; the congenic 034848 does not carry it.
+    phenotypes: [MP:0012307, MP:0008414]
+    references: ["PMID:35238473", "PMID:38532486", "PMID:30353643", "PMID:34277888", "PMID:40537856", "MMRRC:034840-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Retinal thickness. PMID:34277888 (stock 034840, six-month-old females by its full text,
+      OCT): inner and outer retina thinner in the dorsal and temporal quadrants. PMID:41932564
+      (5xFAD B6SJLF1/J, 2-10 months): "progressive total retinal thickening" with a stable inner
+      nuclear layer. PMID:40537856 (retinal degeneration alleles excluded): thicker photoreceptor
+      nuclear layer and inner segments at 8 months by OCT, but fewer photoreceptor nuclei at
+      4 months and fewer bipolar nuclei from 8 months by histology. PMID:43076485 says DFMO
+      "preserved retinal thickness", which would imply thinning, but its abstract does not say
+      whether that was in the 5XFAD cohort or in the Abeta-injected C57BL/6J cohort. Method,
+      retinal region, age and the handling of rd alleles all differ; none of the abstracts
+      explains the opposite directions.
+    phenotypes: [MP:0011965, MP:0011964, MP:0008517, MP:0001327]
+    references: ["PMID:34277888", "PMID:41932564", "PMID:40537856", "PMID:43076485"]
+  - kind: DISCORDANCE
+    summary: >-
+      Retinal vessels. PMID:34277888 (stock 034840, OCT angiography at six months) reports a
+      significant arterial narrowing and a decreasing trend in capillary density. PMID:40537856
+      (fundus photography and fluorescein angiography until 15 months) reports that retinal
+      vessel morphology and vessel integrity "showed no differences between cohorts". The methods
+      differ in resolution and the abstracts do not discuss each other.
+    phenotypes: [MP:0031142, MP:0010097]
+    references: ["PMID:34277888", "PMID:40537856"]
+  - kind: DISCORDANCE
+    summary: >-
+      Abeta and inflammation in the eye. PMID:41511292 found no staining for amyloid plaques or
+      IBA1 in the retina of male 5xFAD mice (B6SJL strain name, about 7 months), while
+      PMID:39316084 describes Abeta deposits along the ocular glymphatic system (optic nerve
+      sheath, axon, perivascular space) in 5xFAD mice it names as the B6.Cg congenic, and
+      PMID:40537856 attributes retinal changes to chronic Abeta exposure. PMID:43076485 and
+      PMID:41932564 report retinal gliosis (gliosis markers, GFAP). The compartments (retina
+      versus optic nerve) and markers (IBA1 versus GFAP) differ, and PMID:41511292 had no
+      wild-type group.
+    phenotypes: [MP:0003329, MP:0009392]
+    references: ["PMID:41511292", "PMID:39316084", "PMID:40537856", "PMID:43076485", "PMID:41932564"]
+  - kind: DISCORDANCE
+    summary: >-
+      Blood-brain barrier. PMID:38532486 (stock 034840, males by its full text) saw no
+      significant difference from wild type in dextran leakage or vessel diameter at 9.5 and
+      15.5 months, and notes that smaller markers may be needed to detect subtle changes.
+      PMID:36494892 reports that exercise "rescues blood-brain barrier function in 5XFAD mice",
+      which implies an impaired barrier at baseline (its wild types were C57BL/6J); that side is
+      an implication of a title, so there is no row for it.
+    phenotypes: [MP:0031384]
+    references: ["PMID:38532486", "PMID:36494892"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Provenance only: several papers used mice that are neither catalog stock as distributed, or
+      compared transgenics with controls of another background. PMID:35745661 maintained Jackson
+      5XFAD mice by crossing with C57BL/6J, and PMID:33924322 crossbred the B6SJL-Tg stock onto
+      C57BL/6J (generations not given). PMID:25884928 used hemizygotes "on C57Bl/6 background"
+      and reports robust amyloid, memory deficits and cholinergic neuron loss at 12 months.
+      PMID:37480622 bought B6SJL-Tg mice and compared them with C57Bl/6 wild types (same strain
+      name in PMID:25720409); PMID:43076485 and PMID:36494892 used C57BL/6J mice as controls
+      without stating the background of their 5XFAD mice. The EFAD line (5xFAD with human APOE
+      alleles; PMID:31461505, PMID:25871877, PMID:35843109, PMID:31861986, PMID:32117315) is
+      called a C57BL/6 model in the full-text line of PMID:31461505. No abstract reports a
+      difference due to background.
+    phenotypes: [MP:0003329, MP:0014114]
+    references: ["PMID:35745661", "PMID:33924322", "PMID:25884928", "PMID:37480622", "PMID:25720409", "PMID:43076485", "PMID:36494892", "PMID:31461505"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Baseline phenotypes that differ by sex. PMID:40537856: weight reduction of 5xFAD mice was
+      more pronounced in females. PMID:35238473: reversal learning impairments were more
+      pronounced in females than males, and females performed worse overall in the water maze.
+      PMID:30353643: females made larger and faster whisker movements overall, and female 5xFAD
+      mice with rd had lower angular positions. PMID:24786328: females of both genotypes did
+      better than males in an olfactory working memory task; the abstract mentions no
+      difference between genotypes.
+    phenotypes: [MP:0001262, MP:0014115]
+    references: ["PMID:40537856", "PMID:35238473", "PMID:30353643", "PMID:24786328"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Sex-dependent modifier, not a baseline difference: PMID:31421203 reports that hemizygous
+      deletion of p35 increased cortical Abeta plaque load in male 5xFAD mice but not in females,
+      with sexually dimorphic effects on Iba1 and GFAP protein levels.
+    phenotypes: [MP:0003329]
+    references: ["PMID:31421203"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Retinal differences from wild type come and go with age in PMID:40537856: fewer
+      photoreceptor nuclei at 4 months but not later; smaller A and B waves at 8 months, lost
+      afterwards because wild-type responses declined; thicker photoreceptor layer at 8 months;
+      fewer bipolar nuclei from 8 months; lower visual acuity at 14 months. A single age can
+      therefore give either answer for the same measure.
+    phenotypes: [MP:0001327, MP:0012143, MP:0012144, MP:0006149, MP:0008517]
+    references: ["PMID:40537856"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Progression in the brain. No cognitive deficit at 4 months (PMID:35745661), impaired
+      learning from 6-9 months (PMID:35238473), spatial memory deficits that worsen between 9.5
+      and 15.5 months while brain Abeta40 and Abeta42 double (PMID:38532486). Cortical
+      astrocytosis is already present at 3 months (PMID:40494355) and anti-ceramide IgG rises
+      with age (PMID:25720409).
+    phenotypes: [MP:0014114, MP:0012307, MP:0008414, MP:0021150, MP:0003354, MP:0003725]
+    references: ["PMID:35745661", "PMID:35238473", "PMID:38532486", "PMID:40494355", "PMID:25720409"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Insulin and GIP were dysregulated at 5 months and no longer at 12 months in PMID:37717663
+      ("disappearing later"); the direction and the zygosity are not given in that sentence.
+    phenotypes: [MP:0001560]
+    references: ["PMID:37717663"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Assay dependence of the whisker phenotype in PMID:30353643: whisker position, amplitude and
+      asymmetry differed from wild type during object contact, but there was no effect of
+      genotype in sequential object exploration or tunnel running.
+    references: ["PMID:30353643"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Diet. PMID:33321185 says a 16-week high-fat diet aggravated the amyloid burden of male
+      5XFAD mice, and PMID:31291963 studied lean and obese 5XFAD mice, both of which had
+      astrogliosis, insoluble Abeta and spatial learning impairments. PMID:37596052 says lack of
+      dietary fibre accelerated the memory deficit. Housing diet is therefore a source of
+      variation between colonies; none of these abstracts gives the background.
+    phenotypes: [MP:0003329, MP:0012307, MP:0014114]
+    references: ["PMID:33321185", "PMID:31291963", "PMID:37596052"]
+  - kind: OTHER
+    summary: >-
+      Gut microbiome. PMID:32117315 found that 5xFAD status was not robustly associated with
+      alpha diversity and only modestly and inconsistently with community composition in mice
+      carrying human APOE alleles, whereas PMID:37717663 reports differences in gut microbiota
+      composition between heterozygous and homozygous 5xFAD mice. Neither abstract compares
+      hemizygous 5xFAD with wild type on a standard background, so no row was made.
+    phenotypes: [MP:0010377]
+    references: ["PMID:32117315", "PMID:37717663"]
+  - kind: OTHER
+    summary: >-
+      Stock identity. PMID:40537856 names both stocks and, in the full-text line printed in the
+      pack, calls 034848-JAX the "(C57BL/6 x SJL) F1 strain of origin", while the catalog lists
+      034848 as the C57BL/6J congenic and 034840 as the B6;SJL stock; the paper screened for
+      SJL-derived alleles, so which stock it used should be checked in the full text before its
+      rows are assigned to a background. PMID:39316084 gives the congenic strain name with JAX
+      number 008730. PMID:41511292 gives the B6SJL strain name "provided by the MMRRC" without
+      a stock number.
+    references: ["PMID:40537856", "PMID:39316084", "PMID:41511292"]

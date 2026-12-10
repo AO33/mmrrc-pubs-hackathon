@@ -1,0 +1,103 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0000274	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0002747	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0005294	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0005330	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010484	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010593	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699725	Nfatc1<tm1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010601	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0000274	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0002081	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0002746	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0002747	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0004111	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0006126	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010418	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010453	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010482	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010484	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010594	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010595	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010601	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010602	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0010656	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0011109	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5699720	Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0011648	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>	COMPOUND		
+MGI:5009696	Smarca2<tm1Mya>/Smarca2<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000496	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik|Smarca2<tm1Mya>	COMPOUND		
+MGI:5009696	Smarca2<tm1Mya>/Smarca2<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0002731	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik|Smarca2<tm1Mya>	COMPOUND		
+MGI:5009696	Smarca2<tm1Mya>/Smarca2<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0009476	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik|Smarca2<tm1Mya>	COMPOUND		
+MGI:5009696	Smarca2<tm1Mya>/Smarca2<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0013956	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik|Smarca2<tm1Mya>	COMPOUND		
+MGI:5009696	Smarca2<tm1Mya>/Smarca2<+>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0013958	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik|Smarca2<tm1Mya>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000462	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000477	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000496	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000538	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000740	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0002106	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0008802	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:5009697	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0011085	21518954	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(Myh11-cre,-EGFP)2Mik|Smarca4<tm1.1Pcn>	COMPOUND		
+MGI:3606862	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0001237	16192310	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606862	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0001239	16192310	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606862	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0001240	16192310	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606862	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0002060	16192310	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606862	Smarca2<tm1Mya>/Smarca2<tm1Mya>,Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0002796	16192310	Smarca4<tm1.2Pcn>	Smarca2<tm1Mya>|Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000496	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0000740	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0001575	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0002106	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0002295	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0002731	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0003139	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0004002	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0004937	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0006138	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0008802	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0009476	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0009483	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0010402	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0010819	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0010998	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0011086	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0013956	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5009694	Smarca4<tm1.2Pcn>/Smarca4<tm1.1Pcn>,Tg(Myh11-cre,-EGFP)2Mik/0	involves: 129S2/SvPas * C57BL/6 * DBA/2	MP:0013958	21518954	Smarca4<tm1.2Pcn>	Smarca4<tm1.1Pcn>|Tg(Myh11-cre,-EGFP)2Mik	COMPOUND		
+MGI:5699724	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Nfatc1<tm1.1(cre)Bz>/Nfatc1<+>,Gt(ROSA)26Sor<tm4(ACTB-tdTomato,-EGFP)Luo>/Gt(ROSA)26Sor<+>	involves: 129S1/Sv * 129S2/SvPas * 129X1/SvJ	MP:0002746	26100917	Smarca4<tm1.2Pcn>	Nfatc1<tm1.1(cre)Bz>|Gt(ROSA)26Sor<tm4(ACTB-tdTomato,-EGFP)Luo>	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0000556	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0001196	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0001240	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0001676	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0002060	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0002110	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0002796	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0003800	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0003853	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0003857	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606859	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre)1Ipc/?	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0011087	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre)1Ipc	COMPOUND		
+MGI:3606860	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0000556	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606860	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0001240	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606860	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0002060	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606860	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0002110	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3606860	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(KRT14-cre/ERT2)1Ipc/?	involves: 129S2/SvPas	MP:0002796	16192310	Smarca4<tm1.2Pcn>	Tg(KRT14-cre/ERT2)1Ipc	COMPOUND		
+MGI:3830513	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Lck-cre)1Cwi/0	Not Specified	MP:0005089	18955569	Smarca4<tm1.2Pcn>	Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830513	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Lck-cre)1Cwi/0	Not Specified	MP:0008037	18955569	Smarca4<tm1.2Pcn>	Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830514	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	Not Specified	MP:0000714	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830514	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	Not Specified	MP:0005090	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830514	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	Not Specified	MP:0005092	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830514	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	Not Specified	MP:0008037	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:6241343	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Sox10-cre)1Wdr/0	involves: 129S2/SvPas * C57BL/6 * CBA	MP:0009783	28431046	Smarca4<tm1.2Pcn>	Tg(Sox10-cre)1Wdr	COMPOUND		
+MGI:5699726	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Tek-cre)1Ywa/0	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0000297	26100917	Smarca4<tm1.2Pcn>	Tg(Tek-cre)1Ywa	COMPOUND		
+MGI:5699726	Smarca4<tm1.2Pcn>/Smarca4<tm1.2Pcn>,Tg(Tek-cre)1Ywa/0	involves: 129S2/SvPas * C57BL/6 * SJL	MP:0006126	26100917	Smarca4<tm1.2Pcn>	Tg(Tek-cre)1Ywa	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0000727	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0001823	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0001825	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0002145	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0005089	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0005092	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677147	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0008075	12932351	Smarca4<tm1.2Pcn>	Smarca4<tm1Mag>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:2677148	Smarca4<tm1.2Pcn>/Smarca4<tm1Mag>,Tg(Lck-cre)1Cwi/?,Tg(LCKprBCL2)36Sjk/?	involves: 129S/Sv * C57BL/6 * DBA/2	MP:0001825	12932351	Smarca4<tm1.2Pcn>	Tg(Lck-cre)1Cwi|Tg(LCKprBCL2)36Sjk|Smarca4<tm1Mag>	COMPOUND		
+MGI:3830511	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0	involves: 129	MP:0000715	18955569	Smarca4<tm1.2Pcn>	Smarca4<tm1Tich>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830511	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0	involves: 129	MP:0005089	18955569	Smarca4<tm1.2Pcn>	Smarca4<tm1Tich>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830511	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0	involves: 129	MP:0008037	18955569	Smarca4<tm1.2Pcn>	Smarca4<tm1Tich>|Tg(Lck-cre)1Cwi	COMPOUND		
+MGI:3830512	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	involves: 129	MP:0000714	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi|Smarca4<tm1Tich>	COMPOUND		
+MGI:3830512	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	involves: 129	MP:0005090	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi|Smarca4<tm1Tich>	COMPOUND		
+MGI:3830512	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	involves: 129	MP:0005092	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi|Smarca4<tm1Tich>	COMPOUND		
+MGI:3830512	Smarca4<tm1.2Pcn>/Smarca4<tm1Tich>,Tg(Lck-cre)1Cwi/0,Tg(LCKprBCL2L1)12Sjk/0	involves: 129	MP:0008037	18955569	Smarca4<tm1.2Pcn>	Tg(LCKprBCL2L1)12Sjk|Tg(Lck-cre)1Cwi|Smarca4<tm1Tich>	COMPOUND		

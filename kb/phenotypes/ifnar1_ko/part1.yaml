@@ -1,0 +1,522 @@
+model: ifnar1_ko
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Ifnar1 tm1Agt (type I IFN alpha/beta receptor) knockout. Model is viral
+    susceptibility: most literature annotates increased susceptibility to a
+    specific virus (condition = that infection). Many papers use "A129" mice on
+    a 129 background, whereas the MMRRC stock 032045-JAX is congenic on C57BL/6J.
+annotations:
+
+  # ---- Catalog text: MMRRC:032045-JAX (section 1 of the pack) ----
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    reference: MMRRC:032045-JAX
+    snippet: "Mice that are homozygous for the targeted mutation are viable, fertile, and normal in size"
+    note: "viable"
+  - mp_id: MP:0001924
+    mp_label: infertility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    reference: MMRRC:032045-JAX
+    snippet: "Mice that are homozygous for the targeted mutation are viable, fertile, and normal in size"
+    note: "fertile"
+  - mp_id: MP:0003956
+    mp_label: abnormal body size
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    reference: MMRRC:032045-JAX
+    snippet: "Mice that are homozygous for the targeted mutation are viable, fertile, and normal in size"
+    note: "normal in size"
+  - mp_id: MP:0004984
+    mp_label: increased osteoclast cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    reference: MMRRC:032045-JAX
+    snippet: "exhibit enhanced osteoclastogenesis with decreased bone density"
+  - mp_id: MP:0000063
+    mp_label: decreased bone mineral density
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    reference: MMRRC:032045-JAX
+    snippet: "exhibit enhanced osteoclastogenesis with decreased bone density"
+  - mp_id: MP:0005025
+    mp_label: abnormal response to infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    condition: "Leishmania (protozoan parasite) infection"
+    reference: MMRRC:032045-JAX
+    snippet: "impaired response to protozoan parasite (Leishmania) infection"
+  - mp_id: MP:0003721
+    mp_label: increased tumor growth/size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    condition: "B16 melanoma tumor implant"
+    reference: MMRRC:032045-JAX
+    snippet: "NK cell mediated tumor regression does not occur in homozygotes in response to B16 melanoma tumor implant model"
+  - mp_id: MP:0005070
+    mp_label: impaired natural killer cell mediated cytotoxicity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Ifnar1 tm1Agt/Ifnar1 tm1Agt)"
+    condition: "B16 melanoma tumor implant"
+    reference: MMRRC:032045-JAX
+    snippet: "NK cell mediated tumor regression does not occur in homozygotes in response to B16 melanoma tumor implant model"
+    note: "NK-mediated tumor regression fails"
+
+  # ---- [1] PMID:8009221 Muller 1994 ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "lacking the type I interferon receptor"
+    reference: PMID:8009221
+    snippet: "These mice showed no overt anomalies"
+    note: "baseline, unchallenged"
+  - mp_id: MP:0002418
+    mp_label: increased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "lacking the type I interferon receptor"
+    condition: "viral infection"
+    reference: PMID:8009221
+    snippet: "were unable to cope with viral infections, despite otherwise normal immune responses"
+
+  # ---- [3] PMID:11961557 Takayanagi 2002 ----
+  - mp_id: MP:0000063
+    mp_label: decreased bone mineral density
+    status: PRESENT
+    attribution: MODEL
+    genotype: "deficient in IFN-beta signalling"
+    reference: PMID:11961557
+    snippet: "mice deficient in IFN-beta signalling exhibit severe osteopenia (loss of bone mass)"
+  - mp_id: MP:0004984
+    mp_label: increased osteoclast cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "deficient in IFN-beta signalling"
+    reference: PMID:11961557
+    snippet: "severe osteopenia (loss of bone mass) accompanied by enhanced osteoclastogenesis"
+
+  # ---- [4] PMID:12370359 Nguyen 2002 ----
+  - mp_id: MP:0005070
+    mp_label: impaired natural killer cell mediated cytotoxicity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-alphabeta receptor-deficient (Ifnar1-/-)"
+    condition: "murine cytomegalovirus infection"
+    reference: PMID:12370359
+    snippet: "IFN-alphabeta/STAT1 were required for induction of cytotoxicity"
+    note: "type I IFN signaling via the receptor is required for NK cytotoxicity; impaired in the receptor KO"
+
+  # ---- [5] PMID:12960379 Honda 2003 ----
+  - mp_id: MP:0002376
+    mp_label: abnormal dendritic cell physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Ifnar1-/- (IFN-alpha/beta signaling-deficient)"
+    condition: "double-stranded RNA or viral infection"
+    reference: PMID:12960379
+    snippet: "DCs stimulated in vivo by these agents can migrate into the T cell zone of the spleen but fail to mature without the IFN signal"
+
+  # ---- [8] PMID:10209048 Cousens 1999 ----
+  - mp_id: MP:0008617
+    mp_label: increased circulating interleukin-12 level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-alpha/beta receptor KO"
+    background: "129/Sv"
+    condition: "lymphocytic choriomeningitis virus infection"
+    reference: PMID:10209048
+    snippet: "in the absence of IFN-alpha/beta functions, an IL-12 response was revealed and substituted an alternative pathway to IFN-gamma"
+  - mp_id: MP:0004392
+    mp_label: abnormal CD8-positive, alpha-beta T cell physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-alpha/beta receptor KO"
+    background: "129/Sv"
+    condition: "lymphocytic choriomeningitis virus infection"
+    reference: PMID:10209048
+    snippet: "the CD8 T cell IFN-gamma response was dependent on endogenous IFN-alpha/beta effects, but was IL-12 independent"
+    note: "in the receptor KO the CD8 T-cell IFN-gamma response switches to an IL-12-dependent pathway"
+
+  # ---- [10] PMID:17389237 Schleicher 2007 ----
+  - mp_id: MP:0008567
+    mp_label: decreased interferon-gamma secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-alpha/beta receptor(-/-)"
+    condition: "Leishmania infantum infection"
+    reference: PMID:17389237
+    snippet: "IFN-alpha/beta receptor(-/-) mice showed only a minor reduction of NK cell IFN-gamma expression"
+    note: "only a minor reduction; type I IFN largely dispensable for the NK IFN-gamma response in visceral leishmaniasis"
+
+  # ---- [11] PMID:17190817 Akazawa 2007 ----
+  - mp_id: MP:0003721
+    mp_label: increased tumor growth/size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFNAR(-/-)"
+    condition: "B16 melanoma implant; polyI:C"
+    reference: PMID:17190817
+    snippet: "This NK-dependent tumor regression did not occur in TICAM-1(-/-) or IFNAR(-/-) mice"
+  - mp_id: MP:0005070
+    mp_label: impaired natural killer cell mediated cytotoxicity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFNAR(-/-)"
+    condition: "B16 melanoma implant; polyI:C"
+    reference: PMID:17190817
+    snippet: "This NK-dependent tumor regression did not occur in TICAM-1(-/-) or IFNAR(-/-) mice"
+    note: "polyI:C-induced NK antitumor activity absent in IFNAR(-/-)"
+
+  # ---- [12] PMID:10400797 Hefti 1999 ----
+  - mp_id: MP:0002418
+    mp_label: increased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFNAR-1(-/-)"
+    condition: "Semliki Forest virus infection"
+    reference: PMID:10400797
+    snippet: "Semliki Forest virus multiplication in the brain was detectable in both MxA-expressing and nonexpressing IFNAR-1(-/-) mice"
+    note: "baseline (non-transgenic) IFNAR-1(-/-); the MxA transgene is the intervention"
+
+  # ---- [14] PMID:16148148 Strobl 2005 ----
+  - mp_id: MP:0005025
+    mp_label: abnormal response to infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-alphabeta receptor 1-deficient (Ifnar1-/-)"
+    condition: "murine cytomegalovirus infection"
+    reference: PMID:16148148
+    snippet: "MCMV infection leads to the activation of STAT1 and STAT2 in an IFN-alphabeta receptor 1-dependent manner"
+    note: "STAT1/STAT2 activation on MCMV requires IFNAR1; antiviral response impaired in the receptor KO"
+
+  # ---- [15] PMID:16123129 Panchanathan 2005 ----
+  - mp_id: MP:0002418
+    mp_label: increased susceptibility to viral infection
+    status: ABSENT
+    attribution: MODEL
+    genotype: "deficient in type I/II IFN function"
+    condition: "secondary ectromelia virus infection"
+    reference: PMID:16123129
+    snippet: "IFN function is redundant for virus clearance during a secondary ECTV infection"
+    note: "type I/II IFN not required to clear a secondary (recall) poxvirus infection"
+  - mp_id: MP:0002490
+    mp_label: abnormal immunoglobulin level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "deficient in type I/II IFN function"
+    condition: "ectromelia virus infection"
+    reference: PMID:16123129
+    snippet: "when present, IFN strongly influences the neutralizing titer and subtype of IgG that is produced"
+    note: "in the absence of IFN the neutralizing titer and IgG subtype differ"
+
+  # ---- [17] PMID:28672028 Dowall 2017 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (type-I interferon receptor knockout)"
+    background: "129Sv/Ev"
+    condition: "Zika virus (African lineage) infection"
+    reference: PMID:28672028
+    snippet: "it is first demonstrated that ZIKVAF causes lethal infection"
+  - mp_id: MP:0003633
+    mp_label: abnormal nervous system physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (type-I interferon receptor knockout)"
+    background: "129Sv/Ev"
+    condition: "Zika virus (African lineage, low dose) infection"
+    reference: PMID:28672028
+    snippet: "developed more neurological symptoms than those challenged with 5-log higher doses"
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: ABSENT
+    attribution: MODEL
+    genotype: "A129 (type-I interferon receptor knockout)"
+    background: "129Sv/Ev"
+    condition: "Zika virus (Asian lineage) infection"
+    reference: PMID:28672028
+    snippet: "animals challenged with ZIKVAS displayed no clinical signs or mortality, even at doses of 106 pfu"
+    note: "no mortality with Asian-lineage ZIKV even at high dose"
+
+  # ---- [18] PMID:33224148 Campos 2020 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (IFNAR -/-)"
+    condition: "Mayaro virus infection"
+    reference: PMID:33224148
+    snippet: "reduced MAYV viral load, as well as morbidity and lethality caused by this virus"
+    note: "baseline MAYV morbidity/lethality in A129; vaccine is the intervention"
+
+  # ---- [19] PMID:30326204 Chan 2018 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (type I interferon receptor-deficient)"
+    condition: "Zika virus infection"
+    reference: PMID:30326204
+    snippet: "a lethal mouse model using type I interferon receptor-deficient A129 mice"
+    note: "untreated control A129 had 0% survival after ZIKV; AR-12 is the intervention"
+
+  # ---- [20] PMID:36226984 Li 2022 (cites stock 032045-JAX) ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (Ifnar1-/-)"
+    sex: both
+    age: "3 to 4 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:36226984
+    snippet: "ZIKV infection caused 100% death of the A129 mice"
+  - mp_id: MP:0001263
+    mp_label: weight loss
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (Ifnar1-/-)"
+    sex: both
+    age: "3 to 4 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:36226984
+    snippet: "the A129 mice experienced weight loss, health score worsening, paralysis, and deaths"
+  - mp_id: MP:0000753
+    mp_label: paralysis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (Ifnar1-/-)"
+    sex: both
+    age: "3 to 4 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:36226984
+    snippet: "the A129 mice experienced weight loss, health score worsening, paralysis, and deaths"
+  - mp_id: MP:0003896
+    mp_label: prolonged PR interval
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (Ifnar1-/-)"
+    sex: both
+    age: "3 to 4 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:36226984
+    snippet: "electrocardiogram (ECG) showing widened and fragmented QRS waves, prolonged PR interval, and slower heart rate"
+  - mp_id: MP:0005333
+    mp_label: decreased heart rate
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (Ifnar1-/-)"
+    sex: both
+    age: "3 to 4 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:36226984
+    snippet: "electrocardiogram (ECG) showing widened and fragmented QRS waves, prolonged PR interval, and slower heart rate"
+  - mp_id: MP:0001570
+    mp_label: abnormal circulating enzyme level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (Ifnar1-/-)"
+    sex: both
+    age: "3 to 4 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:36226984
+    snippet: "ZIKV infection resulted in the increase of cardiac muscle enzymes, implicating a viral acute myocardial injury"
+
+  # ---- [21] PMID:23467830 Li 2013 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129"
+    condition: "dengue virus (intracranial) infection"
+    reference: PMID:23467830
+    snippet: "A129 mice developed typical neurological symptoms and rapidly succumbed to viral infection"
+  - mp_id: MP:0003633
+    mp_label: abnormal nervous system physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129"
+    condition: "dengue virus (intracranial) infection"
+    reference: PMID:23467830
+    snippet: "A129 mice developed typical neurological symptoms and rapidly succumbed to viral infection"
+
+  # ---- [22] PMID:32667279 Dowall 2020 ----
+  - mp_id: MP:0002418
+    mp_label: increased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129"
+    condition: "Seoul virus (hantavirus) infection"
+    reference: PMID:32667279
+    snippet: "adult A129 mice show evidence of SEOV infection after challenge, with animals challenged intranasally showing a tropism to the lung"
+    note: "virus disseminated to spleen/kidney/lung, resolved by day 14 except lung tropism after intranasal challenge"
+
+  # ---- [24] PMID:36925463 Hao 2023 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (interferon-alpha/beta receptor-deficient)"
+    condition: "Rift Valley fever virus infection"
+    reference: PMID:36925463
+    snippet: "completely protect interferon-α/β receptor-deficient A129 mice from lethal RVFV infection"
+    note: "RVFV infection is lethal in A129 (baseline); the vaccine is the intervention"
+
+  # ---- [26] PMID:38140260 Ngwe Tun 2023 ----
+  - mp_id: MP:0002418
+    mp_label: increased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (lacked IFN-alpha/beta receptors)"
+    condition: "dengue virus infection"
+    reference: PMID:38140260
+    snippet: "we assessed A129 mice that lacked IFN-α/β receptors, rendering them susceptible to dengue virus (DENV) infection"
+    note: "DENV causes morbidity and viremia; DENV-2 was not lethal here (mock mice survived)"
+
+  # ---- [28] PMID:42219342 Nyampong 2026 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129"
+    condition: "severe fever with thrombocytopenia syndrome virus infection"
+    reference: PMID:42219342
+    snippet: "we further observed the pathogenicity of fourteen SFTSV strains, including newly isolated strains from SFTS cat cases, in A129 mice ... Fatality rates ranged from 20% to 100%"
+    note: "fatality 20-100% depending on viral strain"
+
+  # ---- [29] PMID:42796761 Chen 2026 ----
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129"
+    condition: "chikungunya virus infection"
+    reference: PMID:42796761
+    snippet: "in A129 mice, however, it reduced early serum viral RNA levels, was associated with lower tissue viral RNA burdens at 5 dpi, and delayed mortality"
+    note: "CHIKV causes mortality in A129; the E2 N218K mutant only delayed it (partial attenuation)"
+
+  # ---- [33] PMID:26867177 Channappanavar 2016 ----
+  - mp_id: MP:0031047
+    mp_label: decreased susceptibility to Coronaviridae infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFNAR ablation (Ifnar1-/-)"
+    condition: "SARS-CoV infection"
+    reference: PMID:26867177
+    snippet: "Genetic ablation of the IFN-αβ receptor (IFNAR) or IMM depletion protects mice from lethal infection, without affecting viral load"
+    note: "KO is protected from lethal SARS-CoV (IFN-I-driven immunopathology); viral load unchanged"
+
+no_phenotype:
+  - reference: PMID:17051153
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about soluble VEGFR-1 and corneal avascularity; no Ifnar1 phenotype stated (MGI curated cornea vascularization from full text)"
+  - reference: PMID:11390995
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about Stat1-null mice and IFN-gamma signaling; Ifnar1 used as a tool, no phenotype in abstract"
+  - reference: PMID:17426143
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about Mx1 and influenza virulence; Ifnar1 not described in abstract"
+  - reference: PMID:9687534
+    reason: DIFFERENT_MODEL
+    note: "abstract is about IFN-gamma receptor (-/-) mice and MCMV; type I IFN only mentioned"
+  - reference: PMID:24014876
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract phenotypes are Ifit2-deficient mice; Ifnar1 used mechanistically (Ifit2 induction is IFNAR-dependent)"
+  - reference: PMID:23727003
+    reason: INTERVENTION_ONLY
+    note: "CHIKV/IRES vaccine immunogenicity and protection in A129; no untreated-model phenotype stated"
+  - reference: PMID:33946611
+    reason: INTERVENTION_ONLY
+    note: "baculovirus ZIKV DNA vaccine protection in A129; reports only vaccine effect"
+  - reference: PMID:38815869
+    reason: INTERVENTION_ONLY
+    note: "convalescent plasma protection against CCHFV in A129; reports only the passive-immunization effect"
+  - reference: PMID:41740430
+    reason: INTERVENTION_ONLY
+    note: "anti-Gn antibody Ab10 therapy against SFTSV in A129; reports only treatment effect"
+  - reference: PMID:16625202
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about MDA5/RIG-I mice; Ifnar1 not mentioned in abstract"
+  - reference: PMID:28598415
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about Trex1/cGAS-STING radiotherapy immunity; Ifnar1-/- (from MMRRC/JAX) used as a tool, no phenotype stated"
+  - reference: PMID:33278357
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about TNF-alpha/IFN-gamma PANoptosis; Ifnar1 not described in abstract"
+  - reference: PMID:23887873
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about caspase-11/noncanonical inflammasome; Ifnar1 not mentioned in abstract"
+  - reference: PMID:27158906
+    reason: NO_PHENOTYPE_STATED
+    note: "EAE finding is tied to astrocyte-specific IFN-I signaling (shIfnar1); no clean global Ifnar1-/- phenotype in abstract"
+  - reference: PMID:16525420
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about CD69/S1P1 and uses CD69-/- mice; IFN-alpha/beta discussed functionally, no Ifnar1 phenotype"
+  - reference: PMID:18083102
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about TAM receptors signaling through IFNAR; no Ifnar1 KO phenotype stated"
+  - reference: PMID:27917412
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about ZBP1/DAI influenza sensing; Ifnar1 not mentioned in abstract"
+  - reference: PMID:21349431
+    reason: NO_PHENOTYPE_STATED
+    note: "abstract is about type I IFN inhibiting IL-1/inflammasome mechanistically; no Ifnar1 KO organism phenotype stated"
+  - reference: PMID:8825279
+    reason: REVIEW
+    note: "review of immune defence in type I/II IFN receptor-deficient mice"
+
+observations:
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Zika virus virulence in A129 depends on viral lineage: African-lineage
+      ZIKV caused lethal infection with neurological disease, whereas
+      Asian-lineage ZIKV caused no clinical signs or mortality even at 10^6 pfu
+      (PMID:28672028). So the model's lethal-infection phenotype is pathogen-
+      strain dependent.
+    phenotypes: [MP:0009791, MP:0003633]
+    references: [PMID:28672028]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Loss of the type I IFN receptor increases morbidity/mortality for most
+      viral infections annotated here (e.g. ZIKV lethal, PMID:30326204,
+      PMID:36226984; MAYV/CHIKV, SFTSV, RVFV), but is PROTECTIVE against lethal
+      SARS-CoV, where IFN-I-driven immunopathology rather than viral load kills
+      (PMID:26867177, protection "without affecting viral load"). The direction
+      of the mortality phenotype flips with the pathogen.
+    phenotypes: [MP:0009791, MP:0031047]
+    references: [PMID:26867177, PMID:30326204, PMID:36226984]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      The model's viral susceptibility is infection-stage dependent: type I/II
+      IFN function is needed to control primary viral infections but is
+      redundant for clearing a secondary (recall) ectromelia virus infection,
+      which is antibody-dependent (PMID:16123129). Recorded here as an ABSENT
+      susceptibility row for the secondary infection.
+    phenotypes: [MP:0002418]
+    references: [PMID:16123129]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Most literature uses "A129" mice on a 129 background (129/Sv,
+      PMID:10209048; 129Sv/Ev, PMID:28672028), whereas the MMRRC stock
+      032045-JAX carries the same tm1Agt allele congenic on C57BL/6J.
+      PMID:36226984 obtained the B6-congenic JAX stock (032045-JAX) yet still
+      calls it "A129". This is largely a provenance/background-naming
+      difference, not a reported phenotypic difference between the stocks.
+    phenotypes: [MP:0002418, MP:0009791]
+    references: [MMRRC:032045-JAX, PMID:10209048, PMID:28672028, PMID:36226984]

@@ -2,17 +2,19 @@
 
 **`strainmech`** — literature-grounded evidence for MMRRC mouse strains: find
 every paper tied to a strain, grade how specifically it is tied, and turn that
-body of work into a mechanism card that a catalog curator can check line by line.
+body of work into a mechanism card and a phenotype table that a catalog curator
+can check line by line.
 
 Built as a prototype for the 20 most-ordered MMRRC strains that have a released
 Genetic Quality Control (GQC) report. It borrows its data model and its
 evidence discipline from [dismech](https://github.com/monarch-initiative/dismech)
 but is a separate project about strains, not diseases.
 
-> **Status.** Hackathon prototype. The seven mechanism cards are AI-drafted and
-> machine-validated (every quote and ontology term is checked) but **not yet
-> reviewed by someone who works with the strains** (`status: AI_DRAFT`). This repo
-> is standalone and makes no changes to dismech.
+> **Status.** Hackathon prototype. The seven mechanism cards and the phenotype
+> annotations are AI-drafted and machine-validated (every quote and ontology
+> term is checked) but **not yet reviewed by someone who works with the
+> strains** (`status: AI_DRAFT`). This repo is standalone and makes no changes
+> to dismech.
 
 **Start with the report:** <https://monarch-initiative.github.io/mmrrc-pubs-hackathon/>,
 or open `reports/index.html` in a browser. It is one self-contained file with an
@@ -57,6 +59,54 @@ catalog record. The validator then checks, without trusting the curator:
 
 A card that passes is traceable. It is still an `AI_DRAFT` until someone who
 works with the strain has read it.
+
+**Stage 3, the phenotype table.** One table per model
+(`data/phenotypes/<model>/phenotype_table.tsv`, and a filterable table on each
+model's page of the report). A row is one phenotype statement: the phenotype in
+words, its Mammalian Phenotype (MP) identifier, whether it was present or looked
+for and not found, the genotype, background, sex and age it was reported in, the
+sentence it rests on, and a link to the paper. Rows come from four sources:
+
+| Source | What it contributes | How |
+|---|---|---|
+| MMRRC catalog | The record's MP terms, its genotype-level phenotype table, and its free-text phenotype description | Parsed; the free text is annotated by the curator |
+| MGI | Genotype-level annotations for the model's alleles, which add the genotype, background and paper behind each term | `MGI_PhenoGenoMP.rpt` |
+| IMPC ([mousephenotype.org](https://www.mousephenotype.org/)) | Phenotype calls for a knockout of the same gene: a different allele, on C57BL/6N, one fixed pipeline. Also every test that was run and not significant | IMPC Solr API |
+| Literature | Phenotypes stated in the abstracts of the papers already selected for the model, each with a verbatim quote | AI agent, machine-checked |
+
+The same papers as stage 2 are used, so no new search is run. The checks are the
+same in spirit: every quote must occur word for word in the cited abstract (or
+in one of the full-text sentences printed in the pack), every MP identifier must exist with the stated label, a background may only name
+strains the source names, and every paper of the pack must be either annotated
+or listed with the reason it carries no phenotype of the model.
+
+The table exists to answer one question: **where do reports of the same
+phenotype disagree, and does the genetics of the stock explain it?** So the
+last step lists candidates (a finding present in one report and absent in
+another, opposite directions, "no abnormal phenotype" next to abnormal
+findings) with the background, stock and sex of each side. Candidates whose two
+sides are on different stated backgrounds, substrains or stocks come first;
+those with an ordinary explanation (the absent report is younger than every
+present one, or one study reports both) go to the end. The report puts them
+next to what the MMRRC Genetic Quality Control report says each stock is:
+strain class, donor chromosomes, how much of the genome still segregates,
+substrains and constructs detected (`data/catalog/gqc.json`).
+
+The GQC report also draws an ideogram: every chromosome, coloured by
+background, one half-bar per haplotype. It is vector graphics, so
+`ideogram.py` reads the segments back out in Mb (GRCm38) and names each colour
+from the report's own composition table. Two checks guard the result: every
+chromosome has to end at its known length, and the share of the genome painted
+with each colour pair has to reproduce the percentage the table prints (it
+does, to within 0.05 points, for all 14 stocks here that have an ideogram).
+`data/catalog/gqc_segments.tsv` has one row per segment; this is the table to
+overlap with genes or modifier loci when a phenotype differs between stocks.
+Reports for crosses and stocks carry no ideogram.
+
+The whole procedure is written down as a skill for Claude Code,
+[`.claude/skills/phenotype-table/SKILL.md`](.claude/skills/phenotype-table/SKILL.md):
+ask for "the phenotype table for `<model>`" (or for a new strain, or a set of
+PMIDs) and the agent follows it. The curation rules live only there.
 
 ## Findings from the December 2026 run
 
@@ -104,6 +154,29 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
 | [Foxp3-DTR (DEREG)](kb/models/foxp3_dtr.yaml) | 7 | 12 | 7 | 7 | 5 | 52 | passes |
+
+Phenotype tables (literature rows are AI drafts, machine-validated, not expert-reviewed). "Both ways" counts terms reported present and absent, or in opposite directions, within one genotype scope:
+
+| Model | Catalog MP terms | MGI rows beyond the catalog | IMPC rows, same gene | Papers with a phenotype | Literature rows | Terms not in the catalog | Reported absent | Both ways | Validation |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| [5XFAD](data/phenotypes/5xfad/phenotype_table.tsv) | 8 | 82 | 0 | 82 | 261 | 94 | 35 | 24 | passes |
+| [3xTg-AD](data/phenotypes/3xtg_ad/phenotype_table.tsv) | 28 | 0 | 26 | 91 | 306 | 54 | 34 | 22 | passes |
+| [APP/PS1 (APPswe/PS1dE9, line 85)](data/phenotypes/app_ps1/phenotype_table.tsv) | 5 | 91 | 0 | 81 | 249 | 87 | 32 | 22 | passes |
+| [Ifnar1 knockout (tm1Agt)](data/phenotypes/ifnar1_ko/phenotype_table.tsv) | 67 | 55 | 10 | 52 | 82 | 18 | 8 | 9 | passes |
+| [Tg-SwDI](data/phenotypes/tg_swdi/phenotype_table.tsv) | 5 | 27 | 0 | 65 | 186 | 81 | 22 | 11 | passes |
+| [Lrat-cre](data/phenotypes/lrat_cre/phenotype_table.tsv) | 1 | 0 | 0 | 15 | 23 | 6 | 6 | 0 | passes |
+| [Scn1a knockout (tm1Kea)](data/phenotypes/scn1a_ko/phenotype_table.tsv) | 7 | 0 | 0 | 52 | 162 | 42 | 24 | 9 | passes |
+| [Twist1 flox (tm2Bhr)](data/phenotypes/twist1_flox/phenotype_table.tsv) | 4 | 0 | 62 | 37 | 83 | 65 | 16 | 1 | passes |
+| [Smarca4 (Brg1) flox](data/phenotypes/smarca4_flox/phenotype_table.tsv) | 69 | 1 | 0 | 73 | 155 | 104 | 16 | 0 | passes |
+| [Itga8-CreERT2](data/phenotypes/itga8_creert2/phenotype_table.tsv) | 3 | 0 | 8 | 7 | 22 | 17 | 7 | 0 | passes |
+| [Foxp3-DTR (DEREG)](data/phenotypes/foxp3_dtr/phenotype_table.tsv) | 6 | 13 | 0 | 43 | 88 | 53 | 9 | 5 | passes |
+| [Mrgprd-cre](data/phenotypes/mrgprd_cre/phenotype_table.tsv) | 3 | 0 | 1 | 4 | 7 | 4 | 0 | 0 | passes |
+| [Nras Q61R + Tyr-creERT2](data/phenotypes/nras_q61r/phenotype_table.tsv) | 5 | 61 | 5 | 4 | 10 | 6 | 0 | 0 | passes |
+| [F2rl3 (PAR4) knockout](data/phenotypes/f2rl3_ko/phenotype_table.tsv) | 4 | 1 | 0 | 10 | 21 | 12 | 2 | 0 | passes |
+| [Klf4 flox (tm1Khk)](data/phenotypes/klf4_flox/phenotype_table.tsv) | 55 | 4 | 1 | 82 | 175 | 94 | 16 | 3 | passes |
+| [Sst1 congenic (B6.Sst1-S)](data/phenotypes/sst1_congenic/phenotype_table.tsv) | 3 | 4 | 0 | 21 | 48 | 12 | 3 | 2 | passes |
+| [human APOL1 G0 transgene](data/phenotypes/apol1_g0/phenotype_table.tsv) | 1 | 0 | 0 | 2 | 3 | 3 | 3 | 0 | passes |
+| [Ugcg flox (tm4Rlp)](data/phenotypes/ugcg_flox/phenotype_table.tsv) | 4 | 0 | 6 | 4 | 11 | 8 | 3 | 0 | passes |
 <!-- findings:end -->
 
 ## Run it
@@ -124,6 +197,9 @@ strainmech pack 5xfad     # evidence pack for one model            -> data/evide
 strainmech prompt         # list the strain research prompts; name one to print it
 strainmech validate       # check every card in kb/models/
 strainmech export         # dismech `animal_models` blocks         -> exports/dismech/
+strainmech gqc            # read each strain's GQC report          -> data/catalog/gqc.json
+strainmech phenopack      # phenotype packs, about 40 papers a part -> data/phenotype_packs/
+strainmech phenotypes     # check kb/phenotypes/, build the tables -> data/phenotypes/
 strainmech render         # the report                             -> reports/index.html
 strainmech annotations    # MMRRC and MGI phenotype annotations    -> data/annotations/*.parquet
 ```
@@ -141,6 +217,13 @@ twenty minutes for a full harvest. Neither value is committed.
 Curating a card is described in [docs/curation-guide.md](docs/curation-guide.md).
 Two helpers support it: `strainmech find <model> "<regex>"` searches a model's
 abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
+
+Curating phenotypes is described in the skill. Its helpers:
+`strainmech mp "seizures" "amyloid plaques"` searches a local copy of the MP
+ontology (several queries at once), `strainmech phenotypes <model> --part part1`
+checks one annotation file without touching anything else, and
+`strainmech phenopack <model> --add-pmids ...` or `--stock-cited N` adds papers
+to a model's pack.
 
 ## Going past abstracts: the strain research prompt
 
@@ -256,14 +339,18 @@ it lists exists in the indexed entry.
 | Path | Contents |
 |---|---|
 | `config/strains.yaml` | The 20 strains grouped into 18 models: names searched, MGI alleles, equivalent stock numbers, dismech entries. The one file a curator edits to change what is harvested |
-| `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model) |
+| `src/strainmech/` | The pipeline. `harvest.py` (search and verification), `stats.py`, `evidence_pack.py`, `validate.py`, `render.py`, `schema/strainmech.yaml` (the card data model). Phenotype tables: `mp.py` (ontology), `gqc.py`, `pheno_sources.py` (MGI, IMPC, strain statements), `pheno_pack.py`, `phenotypes.py` (checks, merge, conflict candidates) |
 | `kb/models/` | Mechanism cards, one YAML file per model |
+| `kb/phenotypes/<model>/` | Curated phenotype annotations, one YAML file per part of the phenotype pack (`schema/phenotypes.yaml`) |
+| `.claude/skills/phenotype-table/` | The phenotype-table workflow and curation rules, as a skill |
 | `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
 | `templates/strain_research.md` | The deep-research prompt for one stock, with `{placeholders}` |
 | `templates/strain_research/` | One spec per strain: the judgement the prompt cannot derive |
-| `data/catalog/` | Snapshot of the MMRRC records used for the run |
+| `data/catalog/` | Snapshot of the MMRRC records used for the run, and `gqc.json`, the parsed Genetic Quality Control reports |
 | `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `stock_contexts.tsv` (the sentence around each stock number), `harvest.json` (queries and counts), `stats.json` |
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |
+| `data/phenotype_packs/` | The same papers arranged for phenotype curation, in parts, with stock citations, MGI terms and strain statements from the full text |
+| `data/phenotypes/<model>/` | `phenotype_table.tsv` (the merged table), `discordance_candidates.json`, `observations.json`, and the inputs: `mgi.tsv`, `impc.tsv`, `impc_tested.tsv`, `strain_statements.tsv`. `all_phenotypes.tsv` and `overview.json` cover every model |
 | `data/dismech_index/` | The human-disease mechanism nodes cards align to, with the dismech commit they were read from |
 | `data/dismech_schema/` | dismech's definition of a model-to-mechanism link, slot by slot, generated from its schema by its own emitter |
 | `references_cache/` | The exact PubMed and catalog text every quote is checked against |
@@ -285,6 +372,20 @@ it lists exists in the indexed entry.
   not prove the colony was still on the catalog background when the work was done.
 - Disease areas and dismech links in the config were assigned quickly and are a
   starting point.
+- Phenotype rows from the literature come from titles and abstracts, plus the
+  few full-text sentences that name a strain. Most
+  papers do not say which stock or background they used; a background is
+  recorded only when the source states it, and otherwise the table shows the
+  catalog background of the stock the paper cites, labelled as such.
+- A discordance candidate is a pair of rows to read, not a finding. Many are
+  explained by age, zygosity or the assay.
+- IMPC rows describe another allele of the gene on C57BL/6N. They are a
+  reference point, not a description of the MMRRC stock.
+- The ideogram segments describe the two or so mice the repository genotyped,
+  at the resolution of the MiniMUGA array, and say nothing about the mice in a
+  given paper. Six of the twenty stocks here (the crosses and the stocks) have
+  no ideogram: for them no region can be assigned to a background at all, and
+  mapping a phenotype difference needs marker-level data from the colony used.
 
 ## Relation to dismech
 

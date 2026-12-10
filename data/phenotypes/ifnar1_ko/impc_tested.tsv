@@ -1,0 +1,436 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Anti-nuclear antibody assay	ANA classification	0	1.0	MP:0004795|MP:0004794	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Anti-nuclear antibody assay	ANA score	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Auditory Brain Stem Response	12kHz-evoked ABR Threshold	0	0.31121814461594	MP:0004738|MP:0011967|MP:0011968	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Auditory Brain Stem Response	18kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Auditory Brain Stem Response	24kHz-evoked ABR Threshold	0	0.613667456620167	MP:0004738|MP:0011967|MP:0011968	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Auditory Brain Stem Response	30kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Auditory Brain Stem Response	6kHz-evoked ABR Threshold	0	0.00913045002555709	MP:0004738|MP:0011967|MP:0011968	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Auditory Brain Stem Response	Click-evoked ABR threshold	0	0.410158306836904	MP:0004738|MP:0011967|MP:0011968	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	1	0.280405843486219	MP:0002896|MP:0010124|MP:0010123	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Body length	0	0.622203884130732	MP:0001258|MP:0001257|MP:0001256	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.156173727469744	MP:0003795	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.41435347303158	MP:0002896|MP:0010124|MP:0010123	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.839351645051401	MP:0000063|MP:0010119|MP:0000062	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.414416362389678	MP:0010025|MP:0010024|MP:0005452	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.292066523573329	MP:0010025|MP:0010024|MP:0005452	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.926206017995038	MP:0003959|MP:0003960|MP:0003961	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.000237648603655161	MP:0003959|MP:0003960|MP:0003961	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Granulocytes - % of CD45+	0	1.0	MP:0000322|MP:0000334	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Immature B cells (Hardy fraction E) - % of B220+	0	1.0	MP:0008215|MP:0008214	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Immature B cells (Hardy fraction E) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Mature B cells (Hardy fraction F) - % of B220+	0	1.0	MP:0008210|MP:0008211	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Mature B cells (Hardy fraction F) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Myeloid cells - % of CD45+	0	1.0	MP:0013415|MP:0013414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Plasma cells - % of CD45+	0	1.0	MP:0008097|MP:0008098	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pre-B cells (Hardy fraction D) - % of B220+	0	1.0	MP:0008209|MP:0003132	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pre-B cells (Hardy fraction D) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pre-pro B cells (Hardy fraction A) - % of B220+	0	1.0	MP:0011815|MP:0011816	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pre-pro B cells (Hardy fraction A) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pro-B cells (Hardy fraction B) - % of B220+	0	1.0	MP:0008208|MP:0008186	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pro-B cells (Hardy fraction B) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pro-B cells (Hardy fraction C) - % of B220+	0	1.0	MP:0008208|MP:0008186	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Pro-B cells (Hardy fraction C) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	T cells - % of CD45+	0	1.0	MP:0005018|MP:0005015	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Bone marrow immunophenotyping	Total B cells - % of CD45+	0	1.0	MP:0005014|MP:0005017	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Alanine aminotransferase	0	0.801762434003378	MP:0002941|MP:0002942|MP:0001573	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Albumin	0	0.0421018520228333	MP:0002965|MP:0000199|MP:0005419	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Alkaline phosphatase	0	0.000867065399971723	MP:0002968|MP:0000202|MP:0002966	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Alpha-amylase	1	4.75734340810163e-10	MP:0008805|MP:0008806|MP:0008804	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.154061080033855	MP:0005343|MP:0005632|MP:0000203	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Calcium	0	0.101983988383271	MP:0000195|MP:0001562|MP:0000194	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Chloride	0	0.501007650392082	MP:0003019|MP:0003020|MP:0003018	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Creatine kinase	0	0.615887949260305	MP:0010090|MP:0010091|MP:0010089	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Creatinine	1	4.32457914256723e-07	MP:0005328|MP:0005553|MP:0005554	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Free fatty acids	0	0.0412309484209237	MP:0001553|MP:0001554|MP:0002702	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Fructosamine	1	0.511075124225173	MP:0010086|MP:0010088|MP:0010087	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Glucose	0	0.103079716116194	MP:0005559|MP:0000188|MP:0005560	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Glycerol	0	0.448948200124534	MP:0011973|MP:0003443|MP:0003442	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	HDL-cholesterol	0	0.12208056933634	MP:0000184|MP:0000186|MP:0001556	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Iron	0	0.0939684308983272	MP:0004152|MP:0008810|MP:0004151	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	LDL-cholesterol	0	0.0782528406317133	MP:0000183|MP:0000181|MP:0000182	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Magnesium	0	0.0341919374830735	MP:0001771|MP:0010093|MP:0010092	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Phosphorus	0	0.479320280440997	MP:0001566|MP:0001565|MP:0000198	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Potassium	0	0.969064684344321	MP:0005627|MP:0002668|MP:0005628	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Sodium	0	0.0425054064910743	MP:0001776|MP:0005633|MP:0005634	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Thyroxine	0	0.0494318332975587	MP:0005478|MP:0005475|MP:0005477	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Total bilirubin	0	0.0893208238009587	MP:0005635|MP:0001569|MP:0005344	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Total cholesterol	0	0.225472748512415	MP:0000180|MP:0005178|MP:0005179	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Total protein	0	0.419283053116242	MP:0011888|MP:0005568|MP:0005567	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Triglycerides	0	0.682237019702429	MP:0011969|MP:0002644|MP:0001552	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.00424335171279711	MP:0005565|MP:0005566|MP:0005265	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Convulsions	0	1.0	MP:0000947	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Dorsal coat/hair appearance	0	0.999999999993936	MP:0000410|MP:0001510|MP:0010179|MP:0003846	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Dorsal coat/hair colour	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Dorsal coat/hair colour pattern	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Dorsal coat/hair presence	0	0.999999999998478	MP:0002073|MP:0000418|MP:0000416|MP:0000414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Dorsal skin appearance	0	1.0	MP:0005421|MP:0003853|MP:0001192|MP:0009931	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Dorsal skin colour	0	1.0	MP:0011239	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	External genitalia	0	1.0	MP:0009211|MP:0009204|MP:0002160	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	External genitalia morphology	0	1.0	MP:0009199|MP:0003126|MP:0002160	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	External genitalia size	0	1.0	MP:0002160	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Forepaw nail count	0	1.0	MP:0000579	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Gait (inc. ataxia)	0	1.0	MP:0001406	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head bobbing/circling	0	1.0	MP:0001408	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head coat/hair appearance	0	1.0	MP:0000410|MP:0001510|MP:0010179|MP:0003846	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head coat/hair colour	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head coat/hair colour pattern	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head coat/hair presence	0	1.0	MP:0002073|MP:0013116|MP:0000416|MP:0000414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	1.0	MP:0000432	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head size	0	1.0	MP:0011496|MP:0000434|MP:0000433	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Head skin colour	0	1.0	MP:0011239	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Hindpaw digit count	0	1.0	MP:0002110|MP:0000565|MP:0000562	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Hindpaw digit fusion	0	1.0	MP:0008730	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Hindpaw digit morphology	0	1.0	MP:0002110	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Hindpaw digit size	0	0.999999999997972	MP:0002110|MP:0002544|MP:0006296	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Hindpaw morphology	0	1.0	MP:0000572	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Hindpaw nail count	0	1.0	MP:0000579	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Incisors morphology	0	1.0	MP:0000120|MP:0005358	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Limb coat/hair colour	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Limb coat/hair colour pattern	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Limb coat/hair presence	0	0.0861513918199011	MP:0002073|MP:0000418|MP:0000416|MP:0000414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Limb grasping	0	1.0	MP:0001513	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Limb skin colour	0	1.0	MP:0011239	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Paw coat/hair presence	0	1.0	MP:0002073|MP:0000418|MP:0000416|MP:0000414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Paw footpad skin appearance	0	1.0	MP:0005421|MP:0003853|MP:0001192|MP:0009931	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Paw footpad skin colour	0	1.0	MP:0011239	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Pinna size	0	1.0	MP:0000018|MP:0000017|MP:0002177	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Pinna skin appearance	0	1.0	MP:0005421|MP:0003853|MP:0001192|MP:0009931	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Snout morphology	0	1.0	MP:0000443	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000445|MP:0000443|MP:0000446	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Startle response	0	1.0	MP:0006358	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Tail coat/hair presence	0	0.999999999993936	MP:0002073|MP:0000418|MP:0000416|MP:0000414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Tail length	0	1.0	MP:0000592|MP:0002111|MP:0002758	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Tail morphology	0	1.0	MP:0000585|MP:0003051|MP:0002111	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Transfer arousal	0	1.0	MP:0001413	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Tremor	0	1.0	MP:0000745	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Trunk curl	0	1.0	MP:0001512	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Ventral coat/hair appearance	0	1.0	MP:0000410|MP:0001510|MP:0010179|MP:0003846	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Ventral coat/hair colour	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Ventral coat/hair colour pattern	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Ventral coat/hair presence	0	0.394344092694235	MP:0002073|MP:0000418|MP:0000416|MP:0000414	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Vibrissae	1	0.00124504544373918	MP:0001284|MP:0001283|MP:0002098	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Vibrissae colour	0	1.0	MP:0002075	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Combined SHIRPA and Dysmorphology	Vibrissae size	0	0.217555423150969	MP:0001281|MP:0001282|MP:0002098	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Ear epidermis immunophenotyping	Average branch length of LC	0	1.0	MP:0008117	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Ear epidermis immunophenotyping	Average no of branches on LC	0	1.0	MP:0008117	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Ear epidermis immunophenotyping	Average roundness of LC	0	1.0	MP:0008117	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Ear epidermis immunophenotyping	Average volume of LC	0	1.0	MP:0008117	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Ear epidermis immunophenotyping	DETC coverage	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Ear epidermis immunophenotyping	Langerhans cell (LC) count	0	1.0	MP:0008119|MP:0013412	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Bulging eye	0	1.0	MP:0002750	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Cornea	0	1.0	MP:0001312	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Corneal opacity	0	1.0	MP:0001314	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Eyelid closure	0	0.999999999997805	MP:0005176	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Eyelid morphology	0	1.0	MP:0001340	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Fusion between cornea and lens	0	1.0	MP:0001307	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Iris Pigmentation	0	1.0	MP:0005102	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Iris/Pupil	0	1.0	MP:0001322	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Lens	0	1.0	MP:0001303	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Lens Opacity	0	1.0	MP:0001304	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Narrow eye opening	0	1.0	MP:0005287	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Optic Disc	0	1.0	MP:0008259	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Persistence of hyaloid vascular system	0	1.0	MP:0001289	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Pupil Dilation	0	1.0	MP:0002546	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Pupil Light Response	0	1.0	MP:0006243	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Pupil Position	0	1.0	MP:0006241	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Pupil Shape	0	1.0	MP:0001319	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Retina (combined)	0	0.145508082801404	MP:0001325	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Retinal Blood Vessels	0	1.0	MP:0002792	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Retinal Blood Vessels Pattern	0	1.0	MP:0010097	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Retinal Blood Vessels Structure	0	1.0	MP:0010097	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Eye Morphology	Synechia	0	0.999999999999345	MP:0004222	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Female	0	1.0	MP:0001926	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Male	0	1.0	MP:0001925	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.00110232772080021	MP:0010052|MP:0001515|MP:0010053	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.00140177525216778	MP:0010052|MP:0001515|MP:0010053	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Heart Weight	Heart weight	0	0.100747338369133	MP:0002833|MP:0004857|MP:0002834	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Hematocrit	0	0.525271393613348	MP:0000208|MP:0002608|MP:0002596	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Hemoglobin	0	0.0912404322336222	MP:0005563|MP:0005564|MP:0002874	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Mean cell hemoglobin concentration	0	0.040182180503888	MP:0005641|MP:0005642|MP:0005640	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Mean corpuscular hemoglobin	0	0.73404810972777	MP:0001589|MP:0005562|MP:0005561	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Mean platelet volume	0	0.000145986623455441	MP:0008935|MP:0002599|MP:0002586	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Platelet count	0	0.866223392775714	MP:0003179|MP:0011898|MP:0005505	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Red blood cell count	0	0.189207833279372	MP:0003131|MP:0001586|MP:0002875	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	Red blood cell distribution width	0	0.830808892500514	MP:0010066|MP:0010068|MP:0010067	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Hematology	White blood cell count	0	0.0373191644088202	MP:0000221|MP:0000218|MP:0000217	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Indirect Calorimetry	Respiratory Exchange Ratio	0	0.133251243086379	MP:0010378|MP:0004129|MP:0010379	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Indirect Calorimetry	Total food intake	0	0.0927525413694115	MP:0005449|MP:0011940|MP:0011939	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Indirect Calorimetry	Total water intake	0	0.564080368549686	MP:0011942|MP:0011947|MP:0011941	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Insulin Blood Level	Insulin	0	0.792850600676594	MP:0002727|MP:0001560|MP:0002079	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	1	0.450494721395331	MP:0005293|MP:0005292|MP:0005291	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.933668886016903	MP:0013279|MP:0013277|MP:0013278	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.930656187405937	MP:0005293|MP:0005292|MP:0005291	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	B1a cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD103+ CD11b-low cDC - % of CD11b-low cDC	0	1.0	MP:0013654|MP:0013655	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD103+ CD11b-low cDC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD11b-high cDC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD11b-high cDC - % of cDC	0	1.0	MP:0013648|MP:0013649	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD11b-low cDC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD11b-low cDC - % of cDC	0	1.0	MP:0013651|MP:0013652	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD4+ T helper cells - % of CD4+	0	1.0	MP:0013764|MP:0013763	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD5+ gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	CD5+ gd T cells - % of gd T cells	0	1.0	MP:0013421|MP:0013420	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Conventional DC (cDC) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Early germinal centre B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD4+ NKT cells - % of CD4+ NKT cells	0	1.0	MP:0013522|MP:0013523	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD4+ T helper cells - % of CD4+ T helper cells	0	1.0	MP:0013772|MP:0013771	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD4- NKT cells - % of CD4- NKT cells	0	1.0	MP:0013513|MP:0013514	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector CD8+ T cells - % of CD8+	0	1.0	MP:0010850|MP:0010851	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector NK cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector NK cells - % of NK cells	0	1.0	MP:0013427|MP:0013426	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector Treg cells - % of Treg	0	1.0	MP:0013429|MP:0013430	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector gd T cells - % of gd T cells	0	1.0	MP:0013417|MP:0013418	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Effector gd cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Eosinophils - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Follicular B cells - % of B2 cells	0	1.0	MP:0008174|MP:0008173	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Follicular B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Germinal centre B cells - % of B2 cells	0	1.0	MP:0008177|MP:0008178	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Germinal centre B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Granulocytes - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD4+ NKT cells - % of CD4+ NKT cells	0	1.0	MP:0013526|MP:0013525	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD4+ T helper cells - % of CD4+ T helper cells	0	1.0	MP:0013775|MP:0013774	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD4- NKT cells - % of CD4- NKT cells	0	1.0	MP:0013517|MP:0013516	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ CD8+ T cells - % of CD8+	0	1.0	MP:0013155|MP:0013154	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ NK cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ NK cells - % of NK cells	0	1.0	MP:0012767|MP:0012768	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ Treg cells - % of Treg	0	1.0	MP:0013432|MP:0013433	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	KLRG1+ gd T cells - % of gd T cells	0	1.0	MP:0013423|MP:0013424	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Late germinal centre B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Macrophages - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Memory B cells - % of B2 cells	0	1.0	MP:0008728|MP:0008729	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Memory B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Monocytes - % of CD45+	1	0.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Naive CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Naive CD8+ T cells - % of CD8+	0	1.0	MP:0013436|MP:0013435	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Plasma cells - % of B2 cells	0	1.0	MP:0008097|MP:0008098	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Plasma cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Plasmacytoid DC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Plasmacytoid DC - % of DC	0	1.0	MP:0008524|MP:0008124	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD4+ NKT cells - % of CD4+ NKT cells	0	1.0	MP:0013522|MP:0013523	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD4+ T helper cells - % of CD4+ T helper cells	0	1.0	MP:0013772|MP:0013771	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD4- NKT cells - % of CD4- NKT cells	0	1.0	MP:0013513|MP:0013514	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting CD8+ T cells - % of CD8+	0	1.0	MP:0010850|MP:0010851	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting NK cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting NK cells - % of NK cells	0	1.0	MP:0013427|MP:0013426	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting Treg cells - % of Treg	0	1.0	MP:0013429|MP:0013430	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Resting gd T cells - % of gd T cells	0	1.0	MP:0013417|MP:0013418	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total B cells - % of CD45+	0	1.0	MP:0005014|MP:0005017	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total B2 cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD4+ NKT cells - % of NKT cells	0	1.0	MP:0013520|MP:0013519	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD4+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD4+ T cells - % of ab T cells	0	1.0	MP:0008075|MP:0008074	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD4- NKT cells - % of NKT cells	0	1.0	MP:0013510|MP:0013511	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total CD8+ T cells - % of ab T cells	0	1.0	MP:0008079|MP:0008078	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total DC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total NK cells - % of CD45+	0	1.0	MP:0008044|MP:0008045	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total NKT cells - % of CD45+	0	1.0	MP:0008040|MP:0008039	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total T cells - % of CD45+	0	1.0	MP:0005018|MP:0005015	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total Treg cells - % of CD4+	0	1.0	MP:0010168|MP:0010169	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total ab T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Mesenteric Lymph Node Immunophenotyping	Total gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	B1a cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD103+ CD11b-low cDC - % of CD11b-low cDC	0	1.0	MP:0013654|MP:0013655	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD103+ CD11b-low cDC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD11b-high cDC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD11b-high cDC - % of cDC	0	1.0	MP:0013648|MP:0013649	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD11b-low cDC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD11b-low cDC - % of cDC	0	1.0	MP:0013651|MP:0013652	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD4+ T helper cells - % of CD4+	0	1.0	MP:0013764|MP:0013763	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD5+ gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	CD5+ gd T cells - % of gd T cells	0	1.0	MP:0013421|MP:0013420	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Conventional DC (cDC) - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Conventional DC (cDC) - % of DC	0	1.0	MP:0008127|MP:0008126	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Early germinal centre B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Early germinal centre B cells - % of GC cells	0	1.0	MP:0013683|MP:0013684	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD4+ NKT cells - % of CD4+ NKT cells	0	1.0	MP:0013522|MP:0013523	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD4+ T helper cells - % of CD4+ T helper cells	0	1.0	MP:0013772|MP:0013771	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD4- NKT cells - % of CD4- NKT cells	0	1.0	MP:0013513|MP:0013514	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector CD8+ T cells - % of CD8+	0	1.0	MP:0010850|MP:0010851	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector NK cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector NK cells - % of NK cells	0	1.0	MP:0013427|MP:0013426	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector Treg cells - % of Treg	0	1.0	MP:0013429|MP:0013430	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector gd T cells - % of gd T cells	0	1.0	MP:0013417|MP:0013418	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Effector gd cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Eosinophils - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Follicular B cells - % of B2 cells	0	1.0	MP:0008174|MP:0008173	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Follicular B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Germinal centre B cells - % of B2 cells	0	1.0	MP:0008177|MP:0008178	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Germinal centre B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Granulocytes - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Immature NK cells - % of NK cells	0	1.0	MP:0013667|MP:0013666	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Immature NK cells - % of lymphocytes	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD4+ NKT cells - % of CD4+ NKT cells	0	1.0	MP:0013526|MP:0013525	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD4+ T helper cells - % of CD4+ T helper cells	0	1.0	MP:0013775|MP:0013774	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD4- NKT cells - % of CD4- NKT cells	0	1.0	MP:0013517|MP:0013516	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ CD8+ T cells - % of CD8+	0	1.0	MP:0013155|MP:0013154	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ NK cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ NK cells - % of NK cells	0	1.0	MP:0012767|MP:0012768	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ Treg cells - % of Treg	0	1.0	MP:0013432|MP:0013433	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	KLRG1+ gd T cells - % of gd T cells	0	1.0	MP:0013423|MP:0013424	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Late germinal centre B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Late germinal centre B cells - % of GC cells	0	1.0	MP:0013686|MP:0013685	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Ly6C+ NKT cells - % of NKT cells	0	1.0	MP:0013679|MP:0013678	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Ly6C+ NKT cells - % of lymphocytes	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Ly6C+ immature NK cells - % of immature NK cells	0	1.0	MP:0013669|MP:0013670	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Ly6C+ immature NK cells - % of lymphocytes	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Ly6C+ mature NK cells - % of lymphocytes	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Ly6C+ mature NK cells - % of mature NK cells	0	1.0	MP:0013675|MP:0013676	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Macrophages - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Marginal zone B cells - % of B2 cells	0	1.0	MP:0008182|MP:0008181	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Marginal zone B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Marginal zone precursor B cells - % of B2 cells	0	1.0	MP:0013768|MP:0013769	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Marginal zone precursor B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Mature NK cells - % of NK cellls	0	1.0	MP:0013673|MP:0013672	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Mature NK cells - % of lymphocytes	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Memory B cells - % of B2 cells	0	1.0	MP:0008728|MP:0008729	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Memory B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Monocytes - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Naive CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Naive CD8+ T cells - % of CD8+	0	1.0	MP:0013436|MP:0013435	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Plasma cells - % of B2 cells	0	1.0	MP:0008097|MP:0008098	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Plasma cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Plasmacytoid DC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Plasmacytoid DC - % of DC	0	1.0	MP:0008524|MP:0008124	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD4+ NKT cells - % of CD4+ NKT cells	0	1.0	MP:0013522|MP:0013523	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD4+ T helper cells - % of CD4+ T helper cells	0	1.0	MP:0013772|MP:0013771	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD4+ T helper cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD4- NKT cells - % of CD4- NKT cells	0	1.0	MP:0013513|MP:0013514	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting CD8+ T cells - % of CD8+	0	1.0	MP:0010850|MP:0010851	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting NK cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting NK cells - % of NK cells	0	1.0	MP:0013427|MP:0013426	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting Treg cells - % of Treg	0	1.0	MP:0013429|MP:0013430	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Resting gd T cells - % of gd T cells	0	1.0	MP:0013417|MP:0013418	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total B cells - % of CD45+	0	1.0	MP:0005014|MP:0005017	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total B2 cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD4+ NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD4+ NKT cells - % of NKT cells	0	1.0	MP:0013520|MP:0013519	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD4+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD4+ T cells - % of ab T cells	0	1.0	MP:0008075|MP:0008074	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD4- NKT cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD4- NKT cells - % of NKT cells	0	1.0	MP:0013510|MP:0013511	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD8+ T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total CD8+ T cells - % of ab T cells	0	1.0	MP:0008079|MP:0008078	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total DC - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total NK cells - % of CD45+	0	1.0	MP:0008044|MP:0008045	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total NKT cells - % of CD45+	0	1.0	MP:0008040|MP:0008039	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total T cells - % of CD45+	0	1.0	MP:0005018|MP:0005015	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total Treg cells - % of CD4+	0	1.0	MP:0010168|MP:0010169	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total Treg cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total ab T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Total gd T cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Transitional 1 B cells - % of B2 cells	0	1.0	MP:0009923|MP:0009922	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Transitional 1 B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Transitional 2 B cells - % of B2 cells	0	1.0	MP:0009925|MP:0009926	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Spleen Immunophenotyping	Transitional 2 B cells - % of CD45+	0	1.0		WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Viability Primary Screen	Viability Outcome	0	1.0	MP:0011100|MP:0011110	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Alpha beta T cell number	0	1.0	MP:0012765|MP:0012764	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Alpha beta T cell percentage	0	1.0	MP:0012765|MP:0012764	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	B cell number	0	1.0	MP:0005014|MP:0005017	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	B cell percentage	0	1.0	MP:0005014|MP:0005017	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ CD25+ alpha beta regulatory T cell number	0	1.0	MP:0010168|MP:0010169	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ CD25+ alpha beta regulatory T cell percentage	0	1.0	MP:0010168|MP:0010169	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ CD44+ CD62L- alpha beta effector T cell number	0	1.0	MP:0010845|MP:0010844	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ CD44+ CD62L- alpha beta effector T cell percentage	0	1.0	MP:0010845|MP:0010844	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ KLRG1+ alpha beta T cell number	0	1.0	MP:0013157|MP:0013158	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ KLRG1+ alpha beta T cell percentage	0	1.0	MP:0013157|MP:0013158	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ alpha beta T cell number	0	1.0	MP:0008075|MP:0008074	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD4+ alpha beta T cell percentage	0	1.0	MP:0008075|MP:0008074	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD8+ CD44+ CD62L- alpha beta effector T cell number	0	1.0	MP:0010850|MP:0010851	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD8+ CD44+ CD62L- alpha beta effector T cell percentage	0	1.0	MP:0010850|MP:0010851	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD8+ KLRG1+ alpha beta T cell number	0	1.0	MP:0013155|MP:0013154	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD8+ KLRG1+ alpha beta T cell percentage	0	1.0	MP:0013155|MP:0013154	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD8+ alpha beta T cell number	0	1.0	MP:0008079|MP:0008078	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	CD8+ alpha beta T cell percentage	0	1.0	MP:0008079|MP:0008078	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Eosinophil number	0	1.0	MP:0005011|MP:0005012	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Eosinophil percentage	0	1.0	MP:0005011|MP:0005012	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Gamma delta T cell number	0	1.0	MP:0008346|MP:0008347	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Gamma delta T cell percentage	0	1.0	MP:0008346|MP:0008347	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	IgD+ mature B cell number	0	1.0	MP:0008210|MP:0008211	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	IgD+ mature B cell percentage	0	1.0	MP:0008210|MP:0008211	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	KLRG1+ mature NK cell number	0	1.0	MP:0012767|MP:0012768	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	KLRG1+ mature NK cell percentage	0	1.0	MP:0012767|MP:0012768	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	KLRG1+ mature NK cell percentage	1	0.0	MP:0012767|MP:0012768	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Ly6Chigh monocyte number	0	1.0	MP:0013023|MP:0013022	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Ly6Chigh monocyte percentage	0	1.0	MP:0013023|MP:0013022	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Ly6Clow monocyte number	0	1.0	MP:0013025|MP:0013026	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Ly6Clow monocyte percentage	0	1.0	MP:0013025|MP:0013026	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Monocyte number	0	1.0	MP:0000223|MP:0000220	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Monocyte percentage	0	1.0	MP:0000223|MP:0000220	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	NK cell number	0	1.0	MP:0008044|MP:0008045	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	NK cell percentage	0	1.0	MP:0008044|MP:0008045	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	NKT cell number	0	1.0	MP:0008040|MP:0008039	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	NKT cell percentage	0	1.0	MP:0008040|MP:0008039	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Neutrophil number	0	1.0	MP:0000219|MP:0000222	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Neutrophil percentage	0	1.0	MP:0000219|MP:0000222	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Total T cell number	0	1.0	MP:0005018|MP:0005015	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	Whole blood peripheral blood leukocyte immunophenotyping	Total T cell percentage	0	1.0	MP:0005018|MP:0005015	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Brachydactyly	0	1.0	MP:0002544	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Cervical processes	0	0.538938391391405	MP:0004599	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Clavicle	0	1.0	MP:0005298	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Digit integrity	0	0.300852382745151	MP:0002110	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Femur	0	1.0	MP:0000559	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Fibula	0	1.0	MP:0002187	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Fusion of processes	0	0.036102127266712	MP:0004613	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Fusion of vertebrae	0	0.605616345156284	MP:0004609	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Humerus	0	1.0	MP:0005296	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Joints	0	1.0	MP:0002932	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Kyphosis	0	0.136637865646511	MP:0000160	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Lumbar processes	0	1.0	MP:0004599	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Maxilla/Pre-maxilla	0	1.0	MP:0000455	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Pelvis	0	1.0	MP:0004509	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Polysyndactylism	0	1.0	MP:0004083	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Radius	0	1.0	MP:0000552	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Scapulae	0	1.0	MP:0000149	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Scoliosis	0	1.0	MP:0000161	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Shape of ribcage	0	1.0	MP:0010099	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Shape of ribs	0	1.0	MP:0000150	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Shape of spine	0	0.207738620721933	MP:0004174	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Shape of vertebrae	0	1.0	MP:0000137	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Skull shape	0	1.0	MP:0000438	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Teeth	0	1.0	MP:0002100	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Thoracic processes	0	0.385858253635596	MP:0004599	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Tibia	0	1.0	MP:0000558	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Transitional vertebrae	0	1.0	MP:0003036	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Ulna	0	1.0	MP:0005108	WTSI	C57BL/6N
+Ifnar1	Ifnar1<tm2a(EUCOMM)Wtsi>	homozygote	X-ray	Zygomatic bone	0	1.0	MP:0005270	WTSI	C57BL/6N

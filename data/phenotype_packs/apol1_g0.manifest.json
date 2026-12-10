@@ -1,0 +1,135 @@
+[
+ {
+  "pmid": "34350953",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited paper naming the model in its title",
+   "most cited",
+   "modifier: transgene / allele behaviour",
+   "topic: Apolipoprotein L1",
+   "topic: AIDS-Associated Nephropathy"
+  ]
+ },
+ {
+  "pmid": "30998685",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Apolipoprotein L1",
+   "topic: Macrophages",
+   "topic: Cholesterol",
+   "topic: Kidney"
+  ]
+ },
+ {
+  "pmid": "32854642",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Apolipoprotein L1",
+   "topic: Kidney Glomerulus",
+   "topic: Nephrectomy",
+   "topic: Podocytes",
+   "topic: RNA, Messenger",
+   "topic: Stress, Physiological",
+   "topic: Inflammation"
+  ]
+ },
+ {
+  "pmid": "39181397",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited",
+   "topic: Apolipoprotein L1",
+   "topic: Glucosides"
+  ]
+ },
+ {
+  "pmid": "39803526",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "38709562",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited",
+   "topic: Apolipoprotein L1"
+  ]
+ },
+ {
+  "pmid": "39803524",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "40459058",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "37090576",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited"
+  ]
+ }
+]

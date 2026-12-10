@@ -1,0 +1,167 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.920918388278433	MP:0002896|MP:0010124|MP:0010123	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.52943790638545	MP:0003795	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.784690216269502	MP:0002896|MP:0010124|MP:0010123	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.209294873511385	MP:0000063|MP:0010119|MP:0000062	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.0177778530052064	MP:0010025|MP:0010024|MP:0005452	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.0142810113679122	MP:0010025|MP:0010024|MP:0005452	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.0423521349296745	MP:0003959|MP:0003960|MP:0003961	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.018339381810952	MP:0003959|MP:0003960|MP:0003961	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Alanine aminotransferase	1	5.12550255025524e-05	MP:0002941|MP:0002942|MP:0001573	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Albumin	0	0.46727096453797	MP:0002965|MP:0000199|MP:0005419	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Alkaline phosphatase	0	0.248095919479466	MP:0002968|MP:0000202|MP:0002966	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Alpha-amylase	0	0.59626214631755	MP:0008805|MP:0008806|MP:0008804	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.000257723690025216	MP:0005343|MP:0005632|MP:0000203	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Calcium	0	0.408215991885367	MP:0000195|MP:0001562|MP:0000194	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Chloride	0	0.419302163731794	MP:0003019|MP:0003020|MP:0003018	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Creatine kinase	0	0.000522684382978971	MP:0010090|MP:0010091|MP:0010089	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Creatinine	0	0.206079818135167	MP:0005328|MP:0005553|MP:0005554	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Glucose	0	0.772507710870016	MP:0005559|MP:0000188|MP:0005560	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	HDL-cholesterol	0	0.0822155565361421	MP:0000184|MP:0000186|MP:0001556	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Iron	0	0.50575725250066	MP:0004152|MP:0008810|MP:0004151	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Phosphorus	0	0.0201132314695967	MP:0001566|MP:0001565|MP:0000198	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Potassium	0	0.748925543907594	MP:0005627|MP:0002668|MP:0005628	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Sodium	0	0.0401564851747279	MP:0001776|MP:0005633|MP:0005634	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Total bilirubin	0	0.911075266801785	MP:0005635|MP:0001569|MP:0005344	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Total cholesterol	0	0.143138352103342	MP:0000180|MP:0005178|MP:0005179	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Total protein	0	0.674063650861687	MP:0011888|MP:0005568|MP:0005567	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Triglycerides	0	0.688588984330106	MP:0011969|MP:0002644|MP:0001552	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.618043427254496	MP:0005565|MP:0005566|MP:0005265	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Activity (body position)	0	0.999999999995764	MP:0001392|MP:0001399|MP:0005202	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Aggression	0	1.0	MP:0005655	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	1.0	MP:0002075	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	1.0	MP:0002075	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - back	0	1.0	MP:0002075	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - head	0	1.0	MP:0002075	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	1.0	MP:0000367	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - back	0	1.0	MP:0000367	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - head	0	1.0	MP:0000367	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Contact righting	0	1.0	MP:0001523	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Ears	0	1.0	MP:0002102	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Gait	0	1.0	MP:0001406	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Head bobbing	0	1.0	MP:0001410	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	1.0	MP:0000432	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Head size	0	0.999999999998648	MP:0011496|MP:0000434|MP:0000433	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - number	0	0.999999999998648	MP:0002110|MP:0000565|MP:0000562	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - shape	0	1.0	MP:0002110	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - size	0	0.999999999998648	MP:0002110|MP:0000564	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	0	1.0	MP:0000579	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - shape	0	1.0	MP:0000579	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimbs - shape	0	1.0	MP:0000556	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Hindpaw - shape	0	1.0	MP:0000572	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Limb grasp	0	1.0	MP:0001513	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.166958052018556	MP:0001417|MP:0013189|MP:0001415	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	1.0	MP:0002100	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Mouth morphology	0	1.0	MP:0000452	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Snout size	0	0.999999999994045	MP:0000443	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Startle response	0	0.999999999990771	MP:0001486|MP:0006359	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - length	0	1.0	MP:0000592|MP:0002758|MP:0011999	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	1.0	MP:0002111	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Teeth presence	0	1.0	MP:0030610	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Tremor	0	1.0	MP:0000745	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Trunk curl	0	0.99999999999921	MP:0001512	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Unexpected behaviors	0	0.999999999991529	MP:0004924|MP:0001394|MP:0010323|MP:0001401	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	1.0	MP:0002100	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - appearance	0	1.0	MP:0002098	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - presence	0	1.0	MP:0001284	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Combined SHIRPA and Dysmorphology	Vocalization	0	1.0	MP:0001529	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Bulging eye	0	0.99999999999462	MP:0002750	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Cornea	0	1.0	MP:0001312	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Corneal opacity	0	1.0	MP:0001314	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Eye	0	0.99999999999894	MP:0001293	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Eye Hemorrhage or Blood Presence	0	1.0	MP:0006203	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Eyelid closure	0	1.0	MP:0005176	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Eyelid morphology	0	1.0	MP:0001340	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Fusion between cornea and lens	0	1.0	MP:0001307	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Iris Pigmentation	0	1.0	MP:0005102	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Iris/Pupil	0	1.0	MP:0001322	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Lens	0	1.0	MP:0001303	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Lens Opacity	0	1.0	MP:0001304	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Narrow eye opening	0	0.999999999992752	MP:0005287	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Optic Disc	0	1.0	MP:0008259	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Persistence of hyaloid vascular system	0	0.999999999959776	MP:0001289	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Pupil Dilation	0	1.0	MP:0002546	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Pupil Light Response	0	0.999999999999843	MP:0006243	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Pupil Position	0	1.0	MP:0006241	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Pupil Shape	0	1.0	MP:0001319	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Retina (combined)	0	0.197786910946852	MP:0001325	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Retinal Blood Vessels	0	1.0	MP:0002792	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Retinal Blood Vessels Pattern	0	1.0	MP:0010097	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Retinal Blood Vessels Structure	0	1.0	MP:0010097	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Eye Morphology	Synechia	0	1.0	MP:0004222	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.0105280761079345	MP:0010052|MP:0001515|MP:0010053	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.0370898676501275	MP:0010052|MP:0001515|MP:0010053	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Adrenal gland	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Brain	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Epididymis	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Esophagus	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Eye with optic nerve	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Gall bladder	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Heart	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Kidney	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Large intestine	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Liver	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Lung	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Lymph node	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Mammary gland	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Ovary	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Pancreas	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Prostate	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Seminal vesicle	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Skeletal muscle	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Skin	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Small intestine	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Spinal cord	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Spleen	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Stomach	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Testes	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Thymus	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Thyroid	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Trachea	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Urinary bladder	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Gross Pathology and Tissue Collection	Uterus	0	0.0		MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Basophil cell count	0	0.81574551152934	MP:0012442|MP:0002606|MP:0002607	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Basophil differential count	0	0.0828750779168262	MP:0012442|MP:0002606|MP:0002607	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Eosinophil cell count	0	0.0514156206040805	MP:0002602|MP:0005011|MP:0005012	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Eosinophil differential count	0	0.0370266916673307	MP:0002602|MP:0005011|MP:0005012	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Hematocrit	0	0.842090726613451	MP:0000208|MP:0002608|MP:0002596	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Hemoglobin	0	0.641680150963428	MP:0005563|MP:0005564|MP:0002874	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Large Unstained Cell (LUC) count	0	0.878406944250899	MP:0012361|MP:0012362|MP:0012360	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Large Unstained Cell (LUC) differential count	0	0.950780707839704	MP:0012361|MP:0012362|MP:0012360	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Lymphocyte cell count	0	0.0769278628298003	MP:0005016|MP:0005013|MP:0000717	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Lymphocyte differential count	1	0.939972612724305	MP:0005016|MP:0005013|MP:0000717	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Mean cell hemoglobin concentration	0	0.591153628869555	MP:0005641|MP:0005642|MP:0005640	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Mean cell volume	0	0.642897911136168	MP:0000226|MP:0002591|MP:0002590	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Mean corpuscular hemoglobin	0	0.0144576156782544	MP:0001589|MP:0005562|MP:0005561	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Mean platelet volume	0	0.910526308091228	MP:0008935|MP:0002599|MP:0002586	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Monocyte cell count	0	0.367062914987006	MP:0000223|MP:0012441|MP:0000220	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Monocyte differential count	0	0.450541117958986	MP:0000223|MP:0012441|MP:0000220	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Neutrophil cell count	1	0.696520180959594	MP:0000219|MP:0012440|MP:0000222	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Neutrophil differential count	1	0.947790907512646	MP:0000219|MP:0012440|MP:0000222	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Platelet count	0	0.405777797653217	MP:0003179|MP:0011898|MP:0005505	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Red blood cell count	0	0.625597305932976	MP:0003131|MP:0001586|MP:0002875	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	Red blood cell distribution width	0	0.284712582429731	MP:0010066|MP:0010068|MP:0010067	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Hematology	White blood cell count	0	0.310135932113447	MP:0000221|MP:0000218|MP:0000217	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.00810511315555784	MP:0005293|MP:0005292|MP:0005291	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.749154978893127	MP:0013279|MP:0013277|MP:0013278	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.0496534363077485	MP:0005293|MP:0005292|MP:0005291	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Center average speed	0	0.554690150883865	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Center distance travelled	0	0.126429367607257	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Center permanence time	0	0.349294167692589	MP:0002797|MP:0020870|MP:0001362	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Center resting time	0	0.61224511416625	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Distance travelled - total	0	0.0809166015738317	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Number of center entries	0	0.0419527042797725	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Number of rears - total	0	0.97396589801242	MP:0002574|MP:0003313|MP:0002757	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Percentage center movement time	0	0.25490013040116	MP:0001363|MP:0001364|MP:0001362	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Percentage center time	0	0.349294167694228	MP:0004924	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Periphery average speed	0	0.0787170142540755	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Periphery distance travelled	0	0.311269460019483	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Periphery permanence time	0	0.349264904607274	MP:0002797|MP:0020870|MP:0001362	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Periphery resting time	0	0.0416880096564392	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Whole arena average speed	0	0.0809166015748761	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Open Field	Whole arena resting time	0	0.10147171575219	MP:0003313|MP:0001399|MP:0001402	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Organ Weight	Heart weight	0	0.639049760833885	MP:0002833|MP:0004857|MP:0002834	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	heterozygote	Organ Weight	Spleen weight	0	0.099165543743709	MP:0004951|MP:0004953|MP:0004952	MRC Harwell	C57BL/6NTac
+Ugcg	Ugcg<em1(IMPC)H>	homozygote	Viability Primary Screen	Viability Outcome	1	0.0	MP:0011100|MP:0011110	MRC Harwell	C57BL/6NTac

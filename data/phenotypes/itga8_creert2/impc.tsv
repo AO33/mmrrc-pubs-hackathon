@@ -1,0 +1,9 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	not_considered	Early adult	MP:0001562	abnormal circulating calcium level	1.6119180179075e-05	0.439096718651205	Calcium	Clinical Chemistry	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	not_considered	Early adult	MP:0000188	abnormal circulating glucose level	7.48172691289462e-06	-68.5619835448988	Glucose	Clinical Chemistry	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	not_considered	Early adult	MP:0001776	abnormal circulating sodium level	7.3403038751696e-06	2.80991134020855	Sodium	Clinical Chemistry	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	female	Early adult	MP:0005560	decreased circulating glucose level	3.98565367633738e-05	-75.7044987121368	Glucose	Clinical Chemistry	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	female	Early adult	MP:0000194	increased circulating calcium level	1.61191809623838e-05	0.439096718050599	Calcium	Clinical Chemistry	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	female	Early adult	MP:0005633	increased circulating sodium level	6.54317232750116e-06	3.37129396148589	Sodium	Clinical Chemistry	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	heterozygote	not_considered	Early adult	MP:0010052	increased grip strength	7.3668930357762e-05	19.7481461086177	Forelimb grip strength measurement mean	Grip Strength	JAX	C57BL/6NJ
+Itga8	MGI:109442	Itga8<tm1b(KOMP)Wtsi>	homozygote	not_considered	Early adult	MP:0011110	preweaning lethality, incomplete penetrance	0.0	1.0	Viability Outcome	Viability Primary Screen	JAX	C57BL/6NJ

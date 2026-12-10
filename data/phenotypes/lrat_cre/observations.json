@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "DISCORDANCE",
+  "summary": "The two papers about the Lrat-Cre driver itself disagree on its specificity. The founding report (PMID:24264436) states the transgene marks 99% of hepatic stellate cells, whereas PMID:41542649 reports Lrat-Cre shows widespread expression beyond hepatic stellate cells across multiple tissues. This bears on every DRIVER row here, since the HSC-specific deletions may not be strictly HSC-restricted.",
+  "references": [
+   "PMID:24264436",
+   "PMID:41542649"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Several pack papers matched by the name Lrat-Cre do not use the catalog allele Tg(Lrat-cre)1Rshw (MMRRC 069595-JAX): PMID:38564479, PMID:37205462 and PMID:37461560 deliver Lrat-Cre by AAV vector; PMID:40180937 and PMID:37378313 use GemPharmatech Lrat-Cre/knock-in iCre alleles; PMID:43035521 uses an inducible Lrat-CreERT2. They are listed under no_phenotype as DIFFERENT_MODEL.",
+  "references": [
+   "PMID:38564479",
+   "PMID:37205462",
+   "PMID:37461560",
+   "PMID:40180937",
+   "PMID:37378313",
+   "PMID:43035521"
+  ],
+  "part": "part1"
+ }
+]

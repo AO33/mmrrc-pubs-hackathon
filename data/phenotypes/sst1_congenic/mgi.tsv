@@ -1,0 +1,5 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:7386894	Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>	B6.C3-Sst1<C3HeB/Fej>Krmn/Mmnc	MP:0002412	34151776	Sst1<C3HeB/FeJ>		MODEL		
+MGI:7386894	Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>	B6.C3-Sst1<C3HeB/Fej>Krmn/Mmnc	MP:0009788	34151776	Sst1<C3HeB/FeJ>		MODEL		
+MGI:2175306	Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>	involves: C3HeB/FeJ * C57BL/6J	MP:0002412	10890913	Sst1<C3HeB/FeJ>		MODEL		
+MGI:2677776	Sst1<C3HeB/FeJ>/Sst1<C57BL/6J>	involves: C3HeB/FeJ * C57BL/6J	MP:0002411	10890913	Sst1<C3HeB/FeJ>	Sst1<C57BL/6J>	COMPOUND		

@@ -1,0 +1,144 @@
+[
+ {
+  "kind": "DISCORDANCE",
+  "summary": "The requirement of Brg1 (Smarca4) for CNS oligodendrocyte differentiation is reported differently. Yu et al. (PMID:23332759) state Smarca4/Brg1 is necessary and sufficient to initiate and promote oligodendrocyte lineage progression and maturation, whereas Bischof et al. (PMID:25568100), deleting Brg1 in oligodendrocyte precursors, found normal survival, proliferation and migration and only a mild reduction in myelin-gene-expressing oligodendrocytes, concluding Brg1 is not essentially required. The discordance likely reflects approach (ChIP/in vitro plus gain/loss vs a clean conditional knockout) and Cre driver.",
+  "phenotypes": [
+   "MP:0014318"
+  ],
+  "references": [
+   "PMID:23332759",
+   "PMID:25568100"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog GQC for stock 036548-UNC reports that the background cannot be resolved for most of the genome and that C3H/HeNCrl, C57BL/6J and C57BL/6NTac were detected by diagnostic alleles (genome not replicable), with no 129-derived component noted. Papers citing this stock instead describe it as B6;129S2 or a 129/Sv x C57BL/6J mix (PMID:37727504, PMID:42856333, PMID:36440965), consistent with the allele's original Chambon/Pcn 129S2 origin. The GQC's detected C3H/HeNCrl and C57BL/6NTac are not mentioned by any paper.",
+  "phenotypes": [],
+  "references": [
+   "MMRRC:036548-UNC",
+   "PMID:37727504",
+   "PMID:42856333",
+   "PMID:36440965"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Yang et al. (PMID:42856333) backcrossed, interbred and maintained the 036548-UNC stock on a C57BL/6J background, a provenance different from the catalog stock's unresolved mixed background; this is a difference in provenance only, not a reported phenotype difference.",
+  "phenotypes": [],
+  "references": [
+   "PMID:42856333",
+   "MMRRC:036548-UNC"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Hepatocyte-specific Brg1 deletion has no stated baseline liver phenotype but is consistently protective under hepatic challenge: it reduces APAP-induced injury (PMID:30293568), diet-induced steatosis (PMID:29857051) and CCl4-induced inflammation and fibrosis (PMID:38033027). The phenotype is revealed only by the challenge, and in each case Brg1 loss ameliorates rather than worsens injury.",
+  "phenotypes": [
+   "MP:0002942",
+   "MP:0031268",
+   "MP:0003333",
+   "MP:0001860"
+  ],
+  "references": [
+   "PMID:30293568",
+   "PMID:29857051",
+   "PMID:38033027"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Conditional-deletion papers that state a background report inbred C57BL/6 or C57BL/6J (PMID:28737171, PMID:31601814, PMID:31341159), whereas the cited MMRRC stock 036548-UNC is a STOCK strain on an unresolvable mixed background (C3H/HeNCrl, C57BL/6J and C57BL/6NTac detected; genome not replicable per GQC). This is a difference in provenance, not a reported phenotype difference, but comparisons to the catalog stock should be read with it in mind.",
+  "references": [
+   "PMID:28737171",
+   "PMID:31601814",
+   "PMID:31341159"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Brg1 plays opposite roles across induced-injury models. Endothelial, hepatocyte or cardiomyocyte Brg1 deletion is protective, attenuating liver fibrosis (PMID:31750301, PMID:32478075), MCD-diet NASH (PMID:29890136), ischemia-reperfusion renal injury (PMID:31228616) and pathological cardiac stress (PMID:26952936); intestinal-epithelial Brg1 loss is instead harmful, promoting colonic inflammation and tumorigenesis (PMID:31601814). Rests on each abstract's stated conclusion.",
+  "phenotypes": [
+   "MP:0003333",
+   "MP:0001858"
+  ],
+  "references": [
+   "PMID:31750301",
+   "PMID:32478075",
+   "PMID:29890136",
+   "PMID:31228616",
+   "PMID:26952936",
+   "PMID:31601814"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:33974912 maintained the Smarca4f/f (floxed) line on a fully backcrossed C57BL/6 background, whereas the catalog stock MMRRC:036548-UNC is an unresolvable mixed background (C3H/HeNCrl, C57BL/6J and C57BL/6NTac detected; genome not replicable). The paper reports only the MN1/BAF mechanism, so this is a difference in provenance only, not a phenotype difference.",
+  "references": [
+   "PMID:33974912"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "PMID:34042968 reports time-specific roles for Brg1 in Sox2+ neural stem cells: deletion between E7.5 and E12.5 produces subventricular-zone rosettes and an enlarged neural retina, while deletion at E6.5 or E14.5 is without major consequence.",
+  "phenotypes": [
+   "MP:0001325"
+  ],
+  "references": [
+   "PMID:34042968"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "The direction of the cerebellar granule-cell-precursor proliferation phenotype reverses with the timing of Brg1 deletion: embryonic Smarca4/Brg1 deletion causes cerebellar hypoplasia with reduced granule precursor proliferation (PMID:25274825), whereas postnatal (P3) deletion transiently increases granule precursor proliferation (PMID:33387268, in a MYCN-overexpression background; listed under no_phenotype as a compound strain). Rests mainly on the explicit contrast drawn in PMID:33387268.",
+  "phenotypes": [
+   "MP:0013551"
+  ],
+  "references": [
+   "PMID:25274825",
+   "PMID:33387268"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Cardiac Brg1 loss reduces pathological hypertrophy only under hemodynamic stress: endothelial Brg1 disruption protects from stress-induced hypertrophy (PMID:27601681), and inducible cardiomyocyte Brg1 deletion shows no baseline difference but reduced hypertrophy after transverse aortic constriction (PMID:26392817).",
+  "phenotypes": [
+   "MP:0001625"
+  ],
+  "references": [
+   "PMID:27601681",
+   "PMID:26392817"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The vascular requirement for Brg1 is developmental-stage specific: Brg1 is dispensable for postnatal angiogenesis (PMID:25904594) but required for embryonic yolk-sac vessel morphology (PMID:22290435) and embryonic capillary integrity, where endothelial deletion causes capillary dilation and lethal hemorrhage (PMID:28729363).",
+  "phenotypes": [
+   "MP:0000260",
+   "MP:0004938"
+  ],
+  "references": [
+   "PMID:25904594",
+   "PMID:22290435",
+   "PMID:28729363"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "PMID:32019910 reports opposite roles for Brg1 in hepatocarcinogenesis depending on the driving oncogene: Brg1 ablation represses c-MYC-driven HCC but concomitant Brg1 deletion promotes c-Met- or NRAS-driven HCC.",
+  "references": [
+   "PMID:32019910"
+  ],
+  "part": "part3"
+ }
+]

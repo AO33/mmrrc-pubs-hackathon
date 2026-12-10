@@ -1,0 +1,23 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:3722063	Tg(Thy1-APPSwDutIowa)BWevn/0	involves: C57BL/6	MP:0000604	14985348	Tg(Thy1-APPSwDutIowa)BWevn		MODEL		
+MGI:3722063	Tg(Thy1-APPSwDutIowa)BWevn/0	involves: C57BL/6	MP:0002128	17215356	Tg(Thy1-APPSwDutIowa)BWevn		MODEL		
+MGI:3722063	Tg(Thy1-APPSwDutIowa)BWevn/0	involves: C57BL/6	MP:0002182	17877807	Tg(Thy1-APPSwDutIowa)BWevn		MODEL		
+MGI:3722063	Tg(Thy1-APPSwDutIowa)BWevn/0	involves: C57BL/6	MP:0003329	14985348|17877807	Tg(Thy1-APPSwDutIowa)BWevn		MODEL		
+MGI:3722063	Tg(Thy1-APPSwDutIowa)BWevn/0	involves: C57BL/6	MP:0003691	17877807	Tg(Thy1-APPSwDutIowa)BWevn		MODEL		
+MGI:3722063	Tg(Thy1-APPSwDutIowa)BWevn/0	involves: C57BL/6	MP:0004254	14985348|17877807	Tg(Thy1-APPSwDutIowa)BWevn		MODEL		
+MGI:4355225	Apoe<tm2(APOE*3)Mae>/Apoe<tm2(APOE*3)Mae>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: 129P2/OlaHsd * C57BL/6	MP:0000136	18480287	Tg(Thy1-APPSwDutIowa)BWevn	Apoe<tm2(APOE*3)Mae>	COMPOUND		
+MGI:4355225	Apoe<tm2(APOE*3)Mae>/Apoe<tm2(APOE*3)Mae>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: 129P2/OlaHsd * C57BL/6	MP:0002182	18480287	Tg(Thy1-APPSwDutIowa)BWevn	Apoe<tm2(APOE*3)Mae>	COMPOUND		
+MGI:4355225	Apoe<tm2(APOE*3)Mae>/Apoe<tm2(APOE*3)Mae>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: 129P2/OlaHsd * C57BL/6	MP:0003329	18480287	Tg(Thy1-APPSwDutIowa)BWevn	Apoe<tm2(APOE*3)Mae>	COMPOUND		
+MGI:4355230	Apoe<tm3(APOE*4)Mae>/Apoe<tm3(APOE*4)Mae>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: 129P2/OlaHsd * C57BL/6	MP:0000136	18480287	Tg(Thy1-APPSwDutIowa)BWevn	Apoe<tm3(APOE*4)Mae>	COMPOUND		
+MGI:4355230	Apoe<tm3(APOE*4)Mae>/Apoe<tm3(APOE*4)Mae>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: 129P2/OlaHsd * C57BL/6	MP:0002182	18480287	Tg(Thy1-APPSwDutIowa)BWevn	Apoe<tm3(APOE*4)Mae>	COMPOUND		
+MGI:4355230	Apoe<tm3(APOE*4)Mae>/Apoe<tm3(APOE*4)Mae>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: 129P2/OlaHsd * C57BL/6	MP:0003329	18480287	Tg(Thy1-APPSwDutIowa)BWevn	Apoe<tm3(APOE*4)Mae>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0000811	18272675	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0002229	18272675	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0003203	18272675	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0003329	18272675|19096157	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0004101	19096157	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0004250	18272675	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0008267	18272675|19096157	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0008414	18272675	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0008948	19096157	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		
+MGI:3829507	Nos2<tm1Lau>/Nos2<tm1Lau>,Tg(Thy1-APPSwDutIowa)BWevn/?	involves: C57BL/6	MP:0020537	18272675|19096157	Tg(Thy1-APPSwDutIowa)BWevn	Nos2<tm1Lau>	COMPOUND		

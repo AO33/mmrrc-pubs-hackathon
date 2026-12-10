@@ -3855,6 +3855,7 @@ dependencies = [
     { name = "linkml" },
     { name = "lxml" },
     { name = "oaklib" },
+    { name = "pypdf" },
     { name = "pyyaml" },
     { name = "requests" },
 ]
@@ -3875,6 +3876,7 @@ requires-dist = [
     { name = "linkml", specifier = ">=1.8" },
     { name = "lxml", specifier = ">=5" },
     { name = "oaklib", specifier = ">=0.7.5" },
+    { name = "pypdf", specifier = ">=7.3.1" },
     { name = "pyyaml", specifier = ">=6" },
     { name = "requests", specifier = ">=2.31" },
 ]

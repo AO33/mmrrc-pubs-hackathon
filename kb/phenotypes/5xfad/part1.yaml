@@ -1,0 +1,1160 @@
+model: 5xfad
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles, abstracts and the two catalog records only. Rows whose
+    baseline is stated inside a treatment or second-mutation sentence say so in `note`.
+    Intraneuronal amyloid beta has no MP term and is given without an identifier.
+annotations:
+  # ------------------------------------------------------------------ catalog text, 034848-JAX (congenic C57BL/6J)
+  - mp_id: MP:0001924
+    mp_label: infertility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034848-JAX
+    snippet: "Hemizygous: Mice are viable and fertile."
+  - mp_id: MP:0010770
+    mp_label: preweaning lethality
+    status: ABSENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034848-JAX
+    snippet: "Hemizygous: Mice are viable and fertile."
+    note: "'viable' read as no lethality of hemizygotes"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034848-JAX
+    snippet: "5XFAD mice generate Abeta-42 almost exclusively and rapidly accumulate massive cerebral levels."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J"
+    reference: MMRRC:034848-JAX
+    snippet: "On a congenic C57BL/6J genetic background (this strain) it has been the observation of the MMRRC that this phenotype is not as robust as that demonstrated in the B6SJL hybrid background"
+    note: "present but less robust than on B6SJL; 'this phenotype' is intraneuronal Abeta-42, amyloid deposition and gliosis"
+  - mp_id: MP:0002183
+    mp_label: gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "C57BL/6J"
+    reference: MMRRC:034848-JAX
+    snippet: "On a congenic C57BL/6J genetic background (this strain) it has been the observation of the MMRRC that this phenotype is not as robust as that demonstrated in the B6SJL hybrid background"
+    note: "present but less robust than on B6SJL; 'this phenotype' is intraneuronal Abeta-42, amyloid deposition and gliosis"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034848-JAX
+    snippet: "In addition, these mice have reduced synaptic marker protein levels, increased p25 levels, neuron loss, and memory impairment in the Y-maze test."
+    note: "sentence shared with the B6;SJL record; not stated to have been observed on the congenic"
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034848-JAX
+    snippet: "In addition, these mice have reduced synaptic marker protein levels, increased p25 levels, neuron loss, and memory impairment in the Y-maze test."
+    note: "Y-maze memory; term as MGI curated the same finding from PMID:17021169. Sentence shared with the B6;SJL record"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous; paternal versus maternal inheritance of the transgene"
+    background: "C57BL/6"
+    reference: MMRRC:034848-JAX
+    snippet: "paternal inheritance of the transgene (n=20 hemizygous offspring) led to a 2-fold higher plaque burden compared with maternal inheritance (n=11 hemizygous offspring) via quantitative light-sheet microscopy"
+    note: "plaque burden depends on the parent that transmits the transgene (catalog citing PMID:39837326)"
+
+  # ------------------------------------------------------------------ catalog text, 034840-JAX (B6;SJL)
+  - mp_id: MP:0001924
+    mp_label: infertility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034840-JAX
+    snippet: "Hemizygous: Mice are viable and fertile."
+  - mp_id: MP:0010770
+    mp_label: preweaning lethality
+    status: ABSENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034840-JAX
+    snippet: "Hemizygous: Mice are viable and fertile."
+    note: "'viable' read as no lethality of hemizygotes"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034840-JAX
+    snippet: "5XFAD mice generate Abeta-42 almost exclusively and rapidly accumulate massive cerebral levels."
+  - mp_label: intraneuronal amyloid beta accumulation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "B6SJLF1"
+    age: "starting at 1.5 months"
+    reference: MMRRC:034840-JAX
+    snippet: "On the B6SJLF1 genetic background (this strain), intraneuronal Abeta-42 accumulation is observed starting at 1.5 months of age, just prior to amyloid deposition and gliosis, which begins at two months of age."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "B6SJLF1"
+    age: "begins at two months"
+    reference: MMRRC:034840-JAX
+    snippet: "On the B6SJLF1 genetic background (this strain), intraneuronal Abeta-42 accumulation is observed starting at 1.5 months of age, just prior to amyloid deposition and gliosis, which begins at two months of age."
+  - mp_id: MP:0002183
+    mp_label: gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    background: "B6SJLF1"
+    age: "begins at two months"
+    reference: MMRRC:034840-JAX
+    snippet: "On the B6SJLF1 genetic background (this strain), intraneuronal Abeta-42 accumulation is observed starting at 1.5 months of age, just prior to amyloid deposition and gliosis, which begins at two months of age."
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034840-JAX
+    snippet: "In addition, these mice have reduced synaptic marker protein levels, increased p25 levels, neuron loss, and memory impairment in the Y-maze test."
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous"
+    reference: MMRRC:034840-JAX
+    snippet: "In addition, these mice have reduced synaptic marker protein levels, increased p25 levels, neuron loss, and memory impairment in the Y-maze test."
+    note: "Y-maze memory; term as MGI curated the same finding from PMID:17021169"
+  - mp_id: MP:0001354
+    mp_label: increased aggression towards male mice
+    status: PRESENT
+    attribution: MODEL
+    genotype: "males of the stock (genotype not specified)"
+    sex: male
+    reference: MMRRC:034840-JAX
+    snippet: "Males are very aggressive and are housed at lower densities to help reduce fighting as well as given alpha twists for enrichment."
+    note: "husbandry note, not a comparison with noncarriers; the congenic C57BL/6J record has no such note"
+
+  # ------------------------------------------------------------------ [1] Oakley 2006
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17021169
+    snippet: "5XFAD mice generate Abeta42 almost exclusively and rapidly accumulate massive cerebral Abeta42 levels."
+  - mp_label: intraneuronal amyloid beta accumulation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "starting at 1.5 months"
+    reference: PMID:17021169
+    snippet: "Intraneuronal Abeta42 accumulates in 5XFAD brain starting at 1.5 months of age (before plaques form), is aggregated (as determined by thioflavin S staining), and occurs within neuron soma and neurites."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "begins at 2 months"
+    reference: PMID:17021169
+    snippet: "Amyloid deposition (and gliosis) begins at 2 months and reaches a very large burden, especially in subiculum and deep cortical layers."
+  - mp_id: MP:0002183
+    mp_label: gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "begins at 2 months"
+    reference: PMID:17021169
+    snippet: "Amyloid deposition (and gliosis) begins at 2 months and reaches a very large burden, especially in subiculum and deep cortical layers."
+  - mp_id: MP:0002882
+    mp_label: abnormal neuron morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17021169
+    snippet: "Some amyloid deposits originate within morphologically abnormal neuron soma that contain intraneuronal Abeta."
+  - mp_id: MP:0009974
+    mp_label: decreased cerebral cortex pyramidal cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17021169
+    snippet: "large pyramidal neurons in cortical layer 5 and subiculum are lost"
+  - mp_id: MP:0008287
+    mp_label: abnormal subiculum morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17021169
+    snippet: "large pyramidal neurons in cortical layer 5 and subiculum are lost"
+    note: "loss of large pyramidal neurons in the subiculum"
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17021169
+    snippet: "Finally, 5XFAD mice have impaired memory in the Y-maze."
+    note: "Y-maze memory; MGI's term for this finding"
+
+  # ------------------------------------------------------------------ [2] Sasmita 2025
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD heterozygote; paternal versus maternal inheritance of the transgene"
+    reference: PMID:39837326
+    snippet: "we found that paternal inheritance of the transgene led to a 2-fold higher plaque burden compared with maternal inheritance, a finding consistent across multiple 5xFAD colonies"
+    note: "plaque burden depends on the parent that transmits the transgene"
+
+  # ------------------------------------------------------------------ [3] Jawhar 2012
+  - mp_id: MP:0002066
+    mp_label: abnormal motor capabilities/coordination/movement
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "age-dependent"
+    reference: PMID:20619937
+    snippet: "these mice develop an age-dependent motor phenotype in addition to working memory deficits and reduced anxiety levels as demonstrated in an elevated plus maze task"
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:20619937
+    snippet: "these mice develop an age-dependent motor phenotype in addition to working memory deficits and reduced anxiety levels as demonstrated in an elevated plus maze task"
+    note: "abstract says 'working memory deficits' without naming the task; MP has working-memory terms only for spatial working memory"
+  - mp_id: MP:0001364
+    mp_label: decreased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:20619937
+    snippet: "these mice develop an age-dependent motor phenotype in addition to working memory deficits and reduced anxiety levels as demonstrated in an elevated plus maze task"
+    note: "elevated plus maze"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "as early as 3 months"
+    reference: PMID:20619937
+    snippet: "abundant intraneuronal and plaque-associated pathology, including accumulation of pyroglutamate Aβ, was observed as early as the age of 3 months"
+  - mp_id: MP:0003241
+    mp_label: loss of cortex neurons
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:20619937
+    snippet: "the 5XFAD mice develop a significant selective neuron loss in layer 5 of the cortex, leaving the overall neuron number of the total frontal cortex and hippocampus unaffected"
+    note: "selective for cortical layer 5; overall frontal cortex neuron number unaffected"
+  - mp_id: MP:0003240
+    mp_label: loss of hippocampal neurons
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:20619937
+    snippet: "the 5XFAD mice develop a significant selective neuron loss in layer 5 of the cortex, leaving the overall neuron number of the total frontal cortex and hippocampus unaffected"
+    note: "overall hippocampal neuron number by stereology"
+  - mp_id: MP:0000955
+    mp_label: abnormal spinal cord morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:20619937
+    snippet: "The motor phenotype correlates with abundant spinal cord pathology, as demonstrated by abundant intraneuronal Aβ accumulation and extracellular plaque deposition."
+    note: "intraneuronal amyloid beta and plaques in the spinal cord"
+  - mp_id: MP:0005405
+    mp_label: axon degeneration
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "age-dependent"
+    reference: PMID:20619937
+    snippet: "5XFAD mice develop an age-dependent axonopathy likely contributing to the behavioral deficits"
+
+  # ------------------------------------------------------------------ [6] Eimer 2013
+  - mp_label: intraneuronal amyloid beta accumulation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "1.5 months"
+    reference: PMID:23316765
+    snippet: "5XFAD mice exhibit intraneuronal Aβ42 accumulation at 1.5 months, amyloid deposition at 2 months, and memory deficits by 4 months of age."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "2 months"
+    reference: PMID:23316765
+    snippet: "5XFAD mice exhibit intraneuronal Aβ42 accumulation at 1.5 months, amyloid deposition at 2 months, and memory deficits by 4 months of age."
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "by 4 months"
+    reference: PMID:23316765
+    snippet: "5XFAD mice exhibit intraneuronal Aβ42 accumulation at 1.5 months, amyloid deposition at 2 months, and memory deficits by 4 months of age."
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "by 9 months"
+    reference: PMID:23316765
+    snippet: "we demonstrate by unbiased stereology that statistically significant neuron loss occurs by 9 months of age in 5XFAD mice"
+  - mp_id: MP:0003203
+    mp_label: increased neuron apoptosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "older mice"
+    reference: PMID:23316765
+    snippet: "In older 5XFAD brains, we found activated Caspase-3-positive punctate accumulations that co-localize with the neuronal marker class III β-tubulin, suggesting neuron loss by apoptosis."
+    note: "inferred by the authors from activated Caspase-3 in neurons"
+
+  # ------------------------------------------------------------------ [9] Kimura 2009
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:19026746
+    snippet: "5XFAD mice show hippocampal dysfunctions as observed by reduced levels of baseline transmission and long-term potentiation at Schaffer collateral-CA1 synapses"
+  - mp_id: MP:0002206
+    mp_label: abnormal CNS synaptic transmission
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:19026746
+    snippet: "5XFAD mice show hippocampal dysfunctions as observed by reduced levels of baseline transmission and long-term potentiation at Schaffer collateral-CA1 synapses"
+    note: "reduced baseline transmission at Schaffer collateral-CA1 synapses"
+  - mp_id: MP:0009454
+    mp_label: impaired contextual conditioning behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "age-dependent"
+    reference: PMID:19026746
+    snippet: "Hippocampus-dependent memory tested 1 day after contextual fear conditioning was also impaired age-dependently in 5XFAD mice"
+  - mp_id: MP:0001468
+    mp_label: abnormal temporal memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "before the onset of hippocampal dysfunctions"
+    reference: PMID:19026746
+    snippet: "remote memory stabilization during 30 days after training significantly declined in 5XFAD mice at time well before the onset of hippocampal dysfunctions"
+    note: "remote (30-day) memory after contextual fear conditioning; MP has no term for remote memory"
+
+  # ------------------------------------------------------------------ [11] Brandscheid 2017
+  - mp_id: MP:0001262
+    mp_label: decreased body weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: male
+    age: "early pathological stages"
+    reference: PMID:28035935
+    snippet: "While general composition of fecal samples, locomotion, and food consumption of male 5xFAD animals were not changed, we observed a reduced body weight occurring at early pathological stages."
+  - mp_id: MP:0001392
+    mp_label: abnormal locomotor behavior
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: male
+    reference: PMID:28035935
+    snippet: "While general composition of fecal samples, locomotion, and food consumption of male 5xFAD animals were not changed, we observed a reduced body weight occurring at early pathological stages."
+    note: "three ages were tested; the abstract does not give them"
+  - mp_id: MP:0005449
+    mp_label: abnormal food intake
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: male
+    reference: PMID:28035935
+    snippet: "While general composition of fecal samples, locomotion, and food consumption of male 5xFAD animals were not changed, we observed a reduced body weight occurring at early pathological stages."
+  - mp_id: MP:0010377
+    mp_label: abnormal gut flora balance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:28035935
+    snippet: "Altered Gut Microbiome Composition and Tryptic Activity of the 5xFAD Alzheimer's Mouse Model."
+  - mp_id: MP:0001663
+    mp_label: abnormal digestive system physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:28035935
+    snippet: "Analysis of fecal proteins revealed a reduced trypsin amount in the 5xFAD model mice as compared to the wild type."
+    note: "reduced fecal trypsin; no closer MP term"
+
+  # ------------------------------------------------------------------ [13] Ohno 2007
+  - mp_id: MP:0003241
+    mp_label: loss of cortex neurons
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17258906
+    snippet: "also prevents neuron loss found in the cerebral cortex and subiculum, brain regions manifesting the most severe amyloidosis in 5XFAD mice"
+    note: "neuron loss in cerebral cortex and subiculum"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17258906
+    snippet: "also prevents neuron loss found in the cerebral cortex and subiculum, brain regions manifesting the most severe amyloidosis in 5XFAD mice"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:17258906
+    snippet: "BACE1 gene deletion also rescues memory deficits in 5XFAD mice"
+
+  # ------------------------------------------------------------------ [14] de Pins 2019
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "early"
+    reference: PMID:30700530
+    snippet: "we took advantage of the early astrogliosis observed in an amyloid mouse model of AD (5xFAD)"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:30700530
+    snippet: "Conditional BDNF Delivery from Astrocytes Rescues Memory Deficits, Spine Density, and Synaptic Properties in the 5xFAD Mouse Model of Alzheimer Disease."
+    note: "baseline deficit as named in the title of a rescue study"
+
+  # ------------------------------------------------------------------ [15] Liu 2021
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:33839232
+    snippet: "MOS significantly attenuates the cognitive and mental deficits in the 5xFAD mice"
+    note: "baseline deficit stated in a treatment sentence"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:33839232
+    snippet: "attenuated the anxiety- and obsessive-like behaviors in the 5xFAD transgenic AD mice model"
+    note: "baseline anxiety-like behaviour stated only in a treatment sentence; opposite in direction to PMID:20619937"
+
+  # ------------------------------------------------------------------ [16] MacPherson 2017
+  - mp_id: MP:0005015
+    mp_label: increased T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD (Tg)"
+    background: "C57BL/6J"
+    age: "increasing with age"
+    reference: PMID:28237313
+    snippet: "In the brains of Tg mice, activated (MHCII+, CD45high, and Ly6Chigh) myeloid-derived CD11b+ immune cells are decreased while CD3+ T cells are increased as a function of age relative to non-Tg mice."
+    note: "CD3+ T cells in brain; full text says female mice were used"
+  - mp_id: MP:0008752
+    mp_label: abnormal tumor necrosis factor level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD (Tg)"
+    background: "C57BL/6J"
+    reference: PMID:28237313
+    snippet: "Levels of soluble Tumor Necrosis Factor (sTNF) modulate blood-brain barrier (BBB) permeability and are increased in CSF and brain parenchyma post-mortem in AD subjects and Tg mice."
+    note: "soluble TNF increased in CSF and brain parenchyma; MP has an 'increased' term only for circulating TNF"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD (Tg)"
+    background: "C57BL/6J"
+    reference: PMID:28237313
+    snippet: "XPro1595 treatment in vivo rescued impaired long-term potentiation (LTP) measured in brain slices in association with decreased Aβ plaques in the subiculum"
+    note: "baseline impairment stated in a treatment sentence; full text says female mice were used"
+
+  # ------------------------------------------------------------------ [17] Keren-Shaul 2017
+  - mp_id: MP:0010762
+    mp_label: abnormal microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Tg-AD (AD-transgenic; the abstract does not name the line)"
+    reference: PMID:28602351
+    snippet: "Single-cell analysis of DAM in Tg-AD and triggering receptor expressed on myeloid cells 2 (Trem2)-/- Tg-AD reveals that the DAM program is activated in a two-step process."
+    note: "disease-associated microglia (DAM), a transcriptionally defined activation state"
+
+  # ------------------------------------------------------------------ [21] Zhou 2020
+  - mp_id: MP:0010762
+    mp_label: abnormal microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:31932797
+    snippet: "We confirmed the presence of Trem2-dependent DAM and identified a previously undiscovered Serpina3n+C4b+ reactive oligodendrocyte population in mice."
+    note: "disease-associated microglia (DAM) by single-nucleus RNA sequencing"
+  - mp_id: MP:0008917
+    mp_label: abnormal oligodendrocyte physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:31932797
+    snippet: "We confirmed the presence of Trem2-dependent DAM and identified a previously undiscovered Serpina3n+C4b+ reactive oligodendrocyte population in mice."
+    note: "reactive oligodendrocyte population defined by transcription"
+
+  # ------------------------------------------------------------------ [23] Habib 2020
+  - mp_id: MP:0008916
+    mp_label: abnormal astrocyte physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD (named in the full text; the abstract says an Alzheimer's disease mouse model)"
+    background: "C57/BL6-SJL"
+    age: "from early disease stages, increasing with progression"
+    reference: PMID:32341542
+    snippet: "we identified a population of disease-associated astrocytes in an Alzheimer's disease mouse model. These disease-associated astrocytes appeared at early disease stages and increased in abundance with disease progression."
+    note: "disease-associated astrocytes by single-nucleus RNA sequencing"
+
+  # ------------------------------------------------------------------ [24] Zenaro 2015
+  - mp_id: MP:0001847
+    mp_label: brain inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:26214837
+    snippet: "In two transgenic models of Alzheimer's disease (5xFAD and 3xTg-AD mice), neutrophils extravasated and were present in areas with amyloid-β (Aβ) deposits, where they released neutrophil extracellular traps (NETs) and IL-17."
+    note: "neutrophil infiltration of the brain parenchyma"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:26214837
+    snippet: "In two transgenic models of Alzheimer's disease (5xFAD and 3xTg-AD mice), neutrophils extravasated and were present in areas with amyloid-β (Aβ) deposits, where they released neutrophil extracellular traps (NETs) and IL-17."
+
+  # ------------------------------------------------------------------ [26] Pan 2022
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:35303422
+    snippet: "inhibiting this cycle in microglia can ameliorate Aβ burden and cognitive deficits in an AD mouse model (5XFAD)"
+    note: "baseline deficit stated in an intervention sentence"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:35303422
+    snippet: "inhibiting this cycle in microglia can ameliorate Aβ burden and cognitive deficits in an AD mouse model (5XFAD)"
+    note: "baseline Aβ burden stated in an intervention sentence"
+
+  # ------------------------------------------------------------------ [27] Devi 2010
+  - mp_id: MP:0014370
+    mp_label: impaired spatial working memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6/SJL hybrid crossed to C57BL/6"
+    age: "6 months and 15-18 months"
+    reference: PMID:20886088
+    snippet: "BACE1(+/-) deletion rescued memory deficits as tested by the spontaneous alternation Y-maze task in 5XFAD mice at the earlier stage ... BACE1(+/-) deletion was no longer able to rescue memory deficits or cholinergic neurodegeneration in 5XFAD mice at the advanced stage"
+    note: "spontaneous alternation Y-maze"
+  - mp_id: MP:0015017
+    mp_label: decreased cholinergic neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6/SJL hybrid crossed to C57BL/6"
+    age: "6 months and 15-18 months"
+    reference: PMID:20886088
+    snippet: "prevented their septohippocampal cholinergic deficits associated with significant neuronal loss ... BACE1(+/-) deletion was no longer able to rescue memory deficits or cholinergic neurodegeneration in 5XFAD mice at the advanced stage"
+    note: "septohippocampal cholinergic neurons"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6/SJL hybrid crossed to C57BL/6"
+    age: "rising from 6 to 15-18 months"
+    reference: PMID:20886088
+    snippet: "levels of Aβ42 and the β-secretase-cleaved C-terminal fragment (C99) in 6-month-old 5XFAD mouse brains, while these neurotoxic β-cleavage products dramatically elevated with age"
+
+  # ------------------------------------------------------------------ [28] Richard 2015
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: PMID:25697701
+    snippet: "these mice develop a robust age-dependent motor phenotype and spatial reference memory deficits when bred to homozygosity, leading to a strongly reduced age of onset of behavioral symptoms"
+    note: "aggravated relative to heterozygous mice (gene-dosage effect)"
+  - mp_id: MP:0002066
+    mp_label: abnormal motor capabilities/coordination/movement
+    status: ABSENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    age: "2 months"
+    reference: PMID:25697701
+    snippet: "The same gene-dosage effect was seen on memory and motor deficits. While at 2 months of age neither heterozygous nor homozygous 5XFAD mice show any neurological phenotype except for alterations in anxiety behavior, at 5 months they were clearly evident."
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    age: "2 months"
+    reference: PMID:25697701
+    snippet: "The same gene-dosage effect was seen on memory and motor deficits. While at 2 months of age neither heterozygous nor homozygous 5XFAD mice show any neurological phenotype except for alterations in anxiety behavior, at 5 months they were clearly evident."
+    note: "memory deficits read as part of 'any neurological phenotype'"
+  - mp_id: MP:0002066
+    mp_label: abnormal motor capabilities/coordination/movement
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    age: "5 months"
+    reference: PMID:25697701
+    snippet: "The same gene-dosage effect was seen on memory and motor deficits. While at 2 months of age neither heterozygous nor homozygous 5XFAD mice show any neurological phenotype except for alterations in anxiety behavior, at 5 months they were clearly evident."
+    note: "more severe and earlier in homozygous mice"
+  - mp_id: MP:0001362
+    mp_label: abnormal anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    age: "2 months"
+    reference: PMID:25697701
+    snippet: "While at 2 months of age neither heterozygous nor homozygous 5XFAD mice show any neurological phenotype except for alterations in anxiety behavior, at 5 months they were clearly evident."
+    note: "direction not given in the abstract; MGI curated decreased anxiety-related response from this paper"
+  - mp_id: MP:0001522
+    mp_label: impaired swimming
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: PMID:25697701
+    snippet: "despite abundant motor deficiencies, homozygous 5XFAD mice were able to perform the acquisition training of the Morris water maze task with no difference in the swimming performance between the groups"
+    note: "MGI lists impaired swimming for the homozygous genotype from this paper"
+  - mp_label: intraneuronal amyloid beta accumulation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous"
+    age: "from six weeks"
+    reference: PMID:25697701
+    snippet: "From six weeks on, intraneuronal Aβ could be detected which was much more abundant in homozygous mice."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: PMID:25697701
+    snippet: "Homozygous 5XFAD mice represent a model with several advantages in comparison to the heterozygous mice, developing amyloid pathology much more rapidly together with a neurological phenotype."
+    note: "faster than in heterozygous mice"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: PMID:25697701
+    snippet: "the aggravated spatial memory and spatial reference memory deficits of the homozygous mice correlated with the elevated soluble and insoluble Aβ levels"
+
+  # ------------------------------------------------------------------ [29] Wei 2016
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:27453234
+    snippet: "negatively correlated with the spatial cognitive impairments of 5XFAD mice"
+    note: "Y-maze and Morris water maze; mice 1 to 18 months old, age of impairment not given"
+
+  # ------------------------------------------------------------------ [30] Lee 2016
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6SJL"
+    age: "7 months"
+    reference: PMID:27708404
+    snippet: "the impairments in cognitive function and synaptic transmission observed in 7-month-old five familial AD (5XFAD) transgenic mice"
+  - mp_id: MP:0002206
+    mp_label: abnormal CNS synaptic transmission
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "B6SJL"
+    age: "7 months"
+    reference: PMID:27708404
+    snippet: "The impairments in basal fEPSPs and cognition observed in 7-month-old 5XFAD mice"
+    note: "impaired basal fEPSPs"
+
+  # ------------------------------------------------------------------ [31] O'Leary 2018
+  - mp_id: MP:0001513
+    mp_label: limb grasping
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice showed hind limb clasping, weighed less and had slower righting reflexes than WT mice."
+  - mp_id: MP:0001262
+    mp_label: decreased body weight
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice showed hind limb clasping, weighed less and had slower righting reflexes than WT mice."
+  - mp_id: MP:0001523
+    mp_label: impaired righting response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice showed hind limb clasping, weighed less and had slower righting reflexes than WT mice."
+  - mp_id: MP:0001402
+    mp_label: decreased locomotor activity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "In the open field, the 5xFAD mice travelled a shorter distance than the WT mice, spent less time moving and had a slower movement speed."
+  - mp_id: MP:0001525
+    mp_label: impaired balance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice fell faster than the WT mice from the balance beam, wire suspension, grid suspension and rotarod tasks, indicating dysfunctions in balance, grip strength, motor co-ordination and motor learning."
+  - mp_id: MP:0010053
+    mp_label: decreased grip strength
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice fell faster than the WT mice from the balance beam, wire suspension, grid suspension and rotarod tasks, indicating dysfunctions in balance, grip strength, motor co-ordination and motor learning."
+  - mp_id: MP:0001405
+    mp_label: impaired coordination
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice fell faster than the WT mice from the balance beam, wire suspension, grid suspension and rotarod tasks, indicating dysfunctions in balance, grip strength, motor co-ordination and motor learning."
+  - mp_id: MP:0002804
+    mp_label: abnormal motor learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice fell faster than the WT mice from the balance beam, wire suspension, grid suspension and rotarod tasks, indicating dysfunctions in balance, grip strength, motor co-ordination and motor learning."
+  - mp_id: MP:0001407
+    mp_label: short stride length
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice had a short, shuffling gait with a shorter stride length than WT mice and had a slower swim speed."
+  - mp_id: MP:0001522
+    mp_label: impaired swimming
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice had a short, shuffling gait with a shorter stride length than WT mice and had a slower swim speed."
+    note: "slower swim speed"
+  - mp_id: MP:0006359
+    mp_label: absent startle reflex
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice also failed to show an acoustic startle response, likely due to motor dysfunction and previously reported hearing impairment."
+  - mp_id: MP:0006325
+    mp_label: impaired hearing
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice also failed to show an acoustic startle response, likely due to motor dysfunction and previously reported hearing impairment."
+    note: "cited as previously reported, not tested in this paper; age and sex of those mice not given"
+  - mp_id: MP:0002913
+    mp_label: abnormal PNS synaptic transmission
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    sex: female
+    age: "11-13 months"
+    reference: PMID:28890389
+    snippet: "The 5xFAD mice did not show deficits in the ability of peripheral motor nerves to drive muscle output"
+    note: "nerve-evoked muscle output normal; closest MP term"
+
+  # ------------------------------------------------------------------ [32] Griñán-Ferré 2018
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:30158856
+    snippet: "Environmental Enrichment Improves Cognitive Deficits, AD Hallmarks and Epigenetic Alterations Presented in 5xFAD Mouse Model."
+    note: "baseline deficit as named in the title of an intervention study"
+
+  # ------------------------------------------------------------------ [33] Giannoni 2013
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:24399967
+    snippet: "Using the 5XFAD mouse model of AD that shows accelerated Aβ deposition"
+  - mp_id: MP:0001458
+    mp_label: abnormal object recognition memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    reference: PMID:24399967
+    snippet: "the novel object recognition test deficits of 5XFAD mice were reversed by chronic treatment with RS 67333"
+
+  # ------------------------------------------------------------------ [35] Devi 2015
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "C57Bl/6 (Taconic breeders)"
+    age: "4-5 months"
+    reference: PMID:25942043
+    snippet: "during an incipient stage that shows only modest amyloid-β (Aβ) pathology and retains normal mnemonic function ... at 4-5 months of age as assessed by the hippocampus-dependent spontaneous alternation Y-maze task"
+    note: "spontaneous alternation Y-maze; the same abstract also says TrkB reduction 'exacerbated memory declines in 5XFAD mice'"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    background: "C57Bl/6 (Taconic breeders)"
+    age: "4-5 months"
+    reference: PMID:25942043
+    snippet: "during an incipient stage that shows only modest amyloid-β (Aβ) pathology and retains normal mnemonic function"
+    note: "described as only modest at this age"
+
+  # ------------------------------------------------------------------ [36] Yang 2015
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD (Tg6799)"
+    background: "B6SJL"
+    age: "22 weeks"
+    reference: PMID:26284625
+    snippet: "attenuated the impairments in cognitive dysfunction observed in 22-week-old 5XFAD (Tg6799) mice"
+
+  # ------------------------------------------------------------------ [37] Buskila 2013
+  - mp_id: MP:0003241
+    mp_label: loss of cortex neurons
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "by 12 months"
+    reference: PMID:24055684
+    snippet: "The 5xFAD mouse has profound loss of layer 5 neurons by 12months, and these initial structural insults appear between 4 and 6months of age."
+    note: "layer 5 neurons"
+  - mp_id: MP:0003225
+    mp_label: axonal dystrophy
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "between 4 and 6 months"
+    reference: PMID:24055684
+    snippet: "the first signs of neuritic dystrophy in a new transgenic mouse model of familial Alzheimer's disease (FAD) called the \"5xFAD\" are axonal dystrophy followed by loss of spines on basal dendrites"
+  - mp_id: MP:0021018
+    mp_label: decreased dendritic spine number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "between 4 and 6 months"
+    reference: PMID:24055684
+    snippet: "the first signs of neuritic dystrophy in a new transgenic mouse model of familial Alzheimer's disease (FAD) called the \"5xFAD\" are axonal dystrophy followed by loss of spines on basal dendrites"
+    note: "loss of spines on basal dendrites of layer 5 neurons"
+  - mp_id: MP:0009969
+    mp_label: abnormal cerebral cortex pyramidal cell morphology
+    status: ABSENT
+    attribution: MODEL
+    genotype: "5xFAD/YFP (Thy1-YFP reporter)"
+    age: "less than 14 weeks"
+    reference: PMID:24055684
+    snippet: "to assess the overall structural stability of layer 5 neurons in young mice (age less than 14weeks). We found these neurons to be structurally and morphologically sound. In parallel, we used in vitro, whole-cell patch clamp electrophysiology of layer 5 pyramidal neurons"
+    note: "layer 5 neurons by in vivo two-photon imaging; no overt structural dystrophy yet at this age"
+  - mp_id: MP:0002206
+    mp_label: abnormal CNS synaptic transmission
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    age: "8-12 weeks"
+    reference: PMID:24055684
+    snippet: "whole-cell patch clamp electrophysiology of layer 5 pyramidal neurons, from mice aged 8-12weeks, to reveal significant pre- and postsynaptic defects in these cells"
+
+  # ------------------------------------------------------------------ [38] Chen L 2022
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:34998934
+    snippet: "5xFAD mice, a widely used AD mouse model with cognitive impairment and robust neurodegeneration, exhibit markers of ferroptosis including increased lipid peroxidation, elevated lyso-phospholipids, and reduced level of Gpx4"
+  - mp_id: MP:0002229
+    mp_label: neurodegeneration
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:34998934
+    snippet: "5xFAD mice, a widely used AD mouse model with cognitive impairment and robust neurodegeneration, exhibit markers of ferroptosis including increased lipid peroxidation, elevated lyso-phospholipids, and reduced level of Gpx4"
+  - mp_id: MP:0003674
+    mp_label: oxidative stress
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD"
+    reference: PMID:34998934
+    snippet: "5xFAD mice, a widely used AD mouse model with cognitive impairment and robust neurodegeneration, exhibit markers of ferroptosis including increased lipid peroxidation, elevated lyso-phospholipids, and reduced level of Gpx4"
+    note: "increased lipid peroxidation (ferroptosis marker); MP has no lipid peroxidation term"
+
+  # ------------------------------------------------------------------ [39] Chen W 2023
+  - mp_id: MP:0001447
+    mp_label: abnormal nest building behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD transgenes alone"
+    age: "6 months"
+    reference: PMID:37186836
+    snippet: "by age 6 mo, iGIRKO/5xFAD mice exhibited greater alterations in nesting, Y-maze performance, and fear response than those of mice with the 5xFAD transgenes alone"
+    note: "stated only as the comparator of the double mutant"
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD transgenes alone"
+    age: "6 months"
+    reference: PMID:37186836
+    snippet: "by age 6 mo, iGIRKO/5xFAD mice exhibited greater alterations in nesting, Y-maze performance, and fear response than those of mice with the 5xFAD transgenes alone"
+    note: "altered Y-maze performance; stated only as the comparator of the double mutant"
+  - mp_id: MP:0002065
+    mp_label: abnormal fear/anxiety-related behavior
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5xFAD transgenes alone"
+    age: "6 months"
+    reference: PMID:37186836
+    snippet: "by age 6 mo, iGIRKO/5xFAD mice exhibited greater alterations in nesting, Y-maze performance, and fear response than those of mice with the 5xFAD transgenes alone"
+    note: "altered fear response, direction not given; stated only as the comparator of the double mutant"
+
+  # ------------------------------------------------------------------ [40] Hüttenrauch 2015
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "5XFAD"
+    age: "starting with 2 months"
+    reference: PMID:25408216
+    snippet: "5XFAD mice represent an early-onset AD mouse model which develops plaque pathology starting with 2 months of age in addition to robust behavioral deficits at later time points."
+
+no_phenotype:
+  - reference: PMID:34654824
+    reason: NO_PHENOTYPE_STATED
+    note: "Phenotyping resource on stock 034848 (congenic C57BL/6J); the abstract lists the assays but no result."
+  - reference: PMID:24650793
+    reason: INTERVENTION_ONLY
+    note: "Effect of GW4869 on plaque load, larger in males than females; no untreated-model finding."
+  - reference: PMID:34366832
+    reason: NO_PHENOTYPE_STATED
+    note: "Abstract gives no result. The full-text sentence in the pack reports no consistent cognitive impairment at 6 or 12 months on C57BL/6J (see observations)."
+  - reference: PMID:29490706
+    reason: INTERVENTION_ONLY
+    note: "Effects of the CSF1R inhibitor PLX3397."
+  - reference: PMID:37118112
+    reason: INTERVENTION_ONLY
+    note: "Effects of Cgas deficiency and a STING inhibitor."
+  - reference: PMID:27535912
+    reason: INTERVENTION_ONLY
+    note: "Effects of nSMase2 deficiency (fro;5XFAD)."
+  - reference: PMID:25728668
+    reason: INTERVENTION_ONLY
+    note: "Effects of TREM2 deficiency."
+  - reference: PMID:30046111
+    reason: INTERVENTION_ONLY
+    note: "Effects of disrupting meningeal lymphatic vessels."
+  - reference: PMID:28802038
+    reason: INTERVENTION_ONLY
+    note: "Effects of TREM2 deficiency and cyclocreatine."
+  - reference: PMID:28426964
+    reason: NO_PHENOTYPE_STATED
+    note: "Human iPSC-derived microglia; transgenic mice are only transplant recipients."
+  - reference: PMID:32999463
+    reason: NO_PHENOTYPE_STATED
+    note: "Microglial control of neuronal activity; no 5xFAD finding in the abstract."
+  - reference: PMID:21148560
+    reason: INTERVENTION_ONLY
+    note: "Effects of glutaminyl cyclase overexpression and knock-out; the 5XFAD behavioral phenotype is not specified."
+
+observations:
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Both catalog records say that intraneuronal Abeta-42, amyloid deposition and gliosis are
+      "not as robust" on the congenic C57BL/6J stock (034848) as on the B6SJL hybrid stock (034840),
+      by MMRRC's own observation. No ages or measures are given for the congenic; this rests on
+      one sentence of catalog text.
+    phenotypes: [MP:0003329, MP:0002183]
+    references: ["MMRRC:034848-JAX", "MMRRC:034840-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Cognition on the congenic C57BL/6J stock (034848). The full text of PMID:34366832 (sentence
+      printed in the pack; its abstract gives no result, so there is no row) says it "did not see
+      consistent cognitive impairment" at 6 or 12 months and suggests earlier deficits may be
+      assay-specific. Other papers citing the same stock report spatial cognitive impairments
+      (PMID:27453234), cognitive impairment (PMID:34998934) and altered Y-maze performance at
+      6 months (PMID:37186836), and the 034848 catalog text repeats the hybrid-stock sentence on
+      Y-maze memory impairment.
+    phenotypes: [MP:0014114, MP:0002063, MP:0001463]
+    references: ["PMID:34366832", "PMID:27453234", "PMID:34998934", "PMID:37186836", "MMRRC:034848-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Onset of the memory deficit. PMID:23316765 gives memory deficits "by 4 months" and
+      PMID:17021169 a Y-maze impairment, but PMID:25942043 describes 5XFAD mice at 4-5 months
+      as retaining "normal mnemonic function" in the spontaneous alternation Y-maze. The latter
+      colony was maintained on C57Bl/6 (Taconic) breeders, while the same laboratory's
+      PMID:20886088 used B6/SJL-hybrid hemizygotes crossed to C57BL/6 and found Y-maze deficits
+      at 6 months; so age (4-5 versus 6 months) and background both differ. PMID:25697701 finds
+      no memory or motor deficit at 2 months and clear deficits at 5 months.
+    phenotypes: [MP:0002063, MP:0014370, MP:0001463]
+    references: ["PMID:23316765", "PMID:17021169", "PMID:25942043", "PMID:20886088", "PMID:25697701"]
+  - kind: DISCORDANCE
+    summary: >-
+      Direction of the anxiety phenotype. PMID:20619937 reports reduced anxiety in the elevated
+      plus maze, and PMID:25697701 "alterations in anxiety behavior" at 2 months (curated by MGI
+      as decreased anxiety), whereas PMID:33839232 says a prebiotic "attenuated the anxiety- and
+      obsessive-like behaviors" of 5xFAD mice, which implies increased anxiety at baseline. The
+      second side rests on one treatment-effect clause; test, age and background are not in the
+      abstracts.
+    phenotypes: [MP:0001364, MP:0001363, MP:0001362]
+    references: ["PMID:20619937", "PMID:25697701", "PMID:33839232"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Breeding scheme. PMID:39837326 finds a 2-fold higher plaque burden when the transgene comes
+      from the father than from the mother, in several colonies, and suggests imprinting of the
+      Thy1.2 promoter. The 034848 catalog text says the JAX distribution colony mixed both
+      directions of cross from 2019 and moved to C57BL/6J females x hemizygous males in 2025
+      (about 75% of units by June 2025), so mice of the same stock from different years may
+      differ in plaque load for this reason.
+    phenotypes: [MP:0003329]
+    references: ["PMID:39837326", "MMRRC:034848-JAX"]
+  - kind: SEX_EFFECT
+    summary: >-
+      The 034848 catalog text calls the parental-origin effect on plaque burden "comparable with
+      the known sex dimorphism of the 5xFAD model", so plaque burden differs by sex; the direction
+      is not given and this rests on one sentence. PMID:24650793 reports a larger plaque reduction
+      by GW4869 in males than in females, which is a treatment response, not a baseline difference.
+    phenotypes: [MP:0003329]
+    references: ["MMRRC:034848-JAX", "PMID:24650793"]
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      Transgene dosage. PMID:25697701 reports that homozygous mice have more intraneuronal Abeta,
+      higher soluble and insoluble Abeta, faster amyloid pathology and earlier, aggravated motor
+      and spatial reference memory deficits than heterozygous mice ("gene-dosage effect").
+      Most other abstracts of this part do not state zygosity.
+    phenotypes: [MP:0003329, MP:0021150, MP:0008414, MP:0002066]
+    references: ["PMID:25697701"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Motor phenotype. Absent at 2 months and evident at 5 months (PMID:25697701), "age-dependent"
+      with spinal cord pathology and axonopathy (PMID:20619937), and broad motor deficits with
+      reduced open-field locomotion in 11-13-month-old females (PMID:28890389). PMID:28035935
+      reports unchanged locomotion in males at the ages it tested (not given in the abstract), so
+      the absent/present pair on locomotion differs in sex and probably in age.
+    phenotypes: [MP:0002066, MP:0001402, MP:0001392]
+    references: ["PMID:25697701", "PMID:20619937", "PMID:28890389", "PMID:28035935"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Functional deficits precede structural decay. PMID:24055684 finds pre- and postsynaptic
+      defects of layer 5 neurons at 8-12 weeks while the neurons are still structurally sound
+      before 14 weeks, with axonal dystrophy and spine loss at 4-6 months and neuron loss by
+      12 months. PMID:19026746 finds remote memory failing well before hippocampal transmission,
+      LTP and contextual memory. PMID:23316765 puts significant neuron loss at 9 months.
+    phenotypes: [MP:0002206, MP:0009969, MP:0003241, MP:0001468, MP:0008948]
+    references: ["PMID:24055684", "PMID:19026746", "PMID:23316765"]
+  - kind: DISCORDANCE
+    summary: >-
+      Extent of neuron loss. PMID:20619937 finds loss confined to cortical layer 5, with the
+      overall neuron number of hippocampus and total frontal cortex unaffected. PMID:17021169 and
+      PMID:17258906 report neuron loss in cortex and subiculum (MGI curates abnormal hippocampus
+      and subiculum morphology), and PMID:20886088 septohippocampal cholinergic neuron loss.
+      This may be a matter of region (subiculum and septum versus the whole hippocampus) rather
+      than a conflict; the abstracts do not give backgrounds or ages for both sides.
+    phenotypes: [MP:0003240, MP:0008287, MP:0003241, MP:0009974, MP:0015017]
+    references: ["PMID:20619937", "PMID:17021169", "PMID:17258906", "PMID:20886088"]
+  - kind: DISCORDANCE
+    summary: >-
+      Swimming. The abstract of PMID:25697701 says homozygous mice showed "no difference in the
+      swimming performance" in the water maze despite motor deficits, yet the MGI annotations
+      printed for the same paper list impaired swimming for the homozygous genotype (possibly a
+      normal-phenotype annotation whose qualifier is not shown). PMID:28890389 reports a slower
+      swim speed in 11-13-month-old females. Relevant to reading water-maze results.
+    phenotypes: [MP:0001522]
+    references: ["PMID:25697701", "PMID:28890389"]
+  - kind: OTHER
+    summary: >-
+      Which stock a paper really used is often between the two catalog stocks. PMID:24650793 and
+      PMID:20886088 crossed B6SJL-hybrid 5XFAD mice to C57BL/6; PMID:25942043 maintained the line
+      on C57Bl/6 (Taconic) breeders; PMID:32999463 backcrossed stock 034840 to C57BL/6J for at
+      least 5 generations; PMID:24055684 names a congenic "B6.Cg-" strain but gives stock number
+      006554, which the pack assigns to the B6;SJL stock 034840. Their phenotypes should not be
+      assigned to either catalog background without checking the full text.
+    references: ["PMID:24650793", "PMID:20886088", "PMID:25942043", "PMID:32999463", "PMID:24055684"]
+  - kind: OTHER
+    summary: >-
+      Differences between the two stocks that the catalog states apart from the transgene. The
+      B6;SJL stock (034840) segregates the retinal degeneration allele Pde6b rd1 and the
+      SJL-derived Trem2 S148E variant, so individual mice differ at both loci; the congenic
+      (034848) carries neither. Only the 034840 record notes that males are very aggressive and
+      that breeders need enrichment to reduce aggression and pre-wean loss. The text gives no
+      phenotype comparison for any of these and does not say whether the aggression comes from
+      the transgene or the background.
+    phenotypes: [MP:0001354]
+    references: ["MMRRC:034840-JAX", "MMRRC:034848-JAX"]

@@ -1,0 +1,449 @@
+[
+ {
+  "type": "normal_vs_abnormal",
+  "strength": "context",
+  "relation": "no abnormal phenotype detected in some genotypes or backgrounds",
+  "scope": "MODEL",
+  "summary": "no abnormal phenotype detected in 2 row(s); 2 abnormal terms reported elsewhere",
+  "side_a": {
+   "label": "no abnormal phenotype detected",
+   "background_families": [
+    "129+C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "homozygous and heterozygous floxed, no Cre",
+     "background": "",
+     "background_basis": "",
+     "stocks": "029877-MU",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:029877-MU",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=29877",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Homozygous: none in the absence of Cre Heterozygous: none in the absence of Cre",
+     "note": "The floxed allele alone (no Cre) is overtly normal."
+    },
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "Klf4<tm1Khk>/Klf4<tm1Khk>",
+     "background": "involves: 129S6/SvEvTac * C57BL/6",
+     "background_basis": "as curated by MGI",
+     "stocks": "029877-MU",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:12015290",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12015290/",
+     "authors": "Katz JP et al.",
+     "year": "2002",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S6/SvEvTac * C57BL/6"
+   ],
+   "stocks": [
+    "029877-MU"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Klf4<tm1Khk>/Klf4<tm1Khk>",
+    "homozygous and heterozygous floxed, no Cre"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "abnormal phenotypes",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0003449",
+     "mp_label": "abnormal intestine goblet cell morphology",
+     "status": "PRESENT",
+     "genotype": "Klf4(-/-) (germline/constitutive null)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:12015290",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12015290/",
+     "authors": "Katz JP et al.",
+     "year": "2002",
+     "snippet": "lack normal goblet cell morphology by ultrastructural analysis",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014222",
+     "mp_label": "decreased colon goblet cell number",
+     "status": "PRESENT",
+     "genotype": "Klf4(-/-) (germline/constitutive null)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:12015290",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/12015290/",
+     "authors": "Katz JP et al.",
+     "year": "2002",
+     "snippet": "Klf4(-/-) mice demonstrate a 90% decrease in the number of goblet cells in the colon",
+     "note": "Constitutive null described in the allele's origin paper, not a Cre-conditional deletion."
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Klf4(-/-) (germline/constitutive null)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature",
+   "MMRRC catalog"
+  ],
+  "explained_by": [],
+  "triage": "context"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "genotype:klf4conditionalknockoutchx10cre",
+  "summary": "abnormal retina morphology reported absent; more specific findings present: abnormal retina ganglion cell morphology",
+  "present_terms": [
+   {
+    "mp_id": "MP:0008056",
+    "mp_label": "abnormal retina ganglion cell morphology",
+    "relation": "narrower",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0008056",
+     "mp_label": "abnormal retina ganglion cell morphology",
+     "status": "PRESENT",
+     "genotype": "Klf4 conditional knockout; Chx10-Cre",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:27022622",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27022622/",
+     "authors": "Fang J et al.",
+     "year": "2016",
+     "snippet": "The thickness of axon bundles in the nerve fiber layer in the Chx10 conditional KLF4 knock-out mice was greater than that in wild-type mice",
+     "note": "increased nerve fiber layer axon bundle thickness"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Klf4 conditional knockout; Chx10-Cre"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal retina morphology (MP:0001325)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0001325",
+     "mp_label": "abnormal retina morphology",
+     "status": "ABSENT",
+     "genotype": "Klf4 conditional knockout; Chx10-Cre",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:27022622",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27022622/",
+     "authors": "Fang J et al.",
+     "year": "2016",
+     "snippet": "no significant difference in cell number among any of the retinal cell types or in photoreceptor layer thickness",
+     "note": ""
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Klf4 conditional knockout; Chx10-Cre"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [
+   "one paper reports both sides (two ages, sexes or conditions of one study)"
+  ],
+  "triage": "probably explained"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "genotype:klf4flflamhcresertolicell",
+  "summary": "abnormal testis morphology reported absent; more specific findings present: abnormal seminiferous tubule epithelium morphology",
+  "present_terms": [
+   {
+    "mp_id": "MP:0011750",
+    "mp_label": "abnormal seminiferous tubule epithelium morphology",
+    "relation": "narrower",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0011750",
+     "mp_label": "abnormal seminiferous tubule epithelium morphology",
+     "status": "PRESENT",
+     "genotype": "Klf4 fl/fl; AMH-Cre (Sertoli cell)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "postnatal day 18",
+     "condition": "",
+     "reference": "PMID:18243172",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18243172/",
+     "authors": "Godmann M et al.",
+     "year": "2008",
+     "snippet": "around postnatal day 18, a critical period of terminal Sertoli cell differentiation, mutant seminiferous tubules exhibited a disorganized germinal epithelium and delayed lumen formation",
+     "note": ""
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Klf4 fl/fl; AMH-Cre (Sertoli cell)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal testis morphology (MP:0001146)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0001146",
+     "mp_label": "abnormal testis morphology",
+     "status": "ABSENT",
+     "genotype": "Klf4 fl/fl; AMH-Cre (Sertoli cell)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "adult",
+     "condition": "",
+     "reference": "PMID:18243172",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18243172/",
+     "authors": "Godmann M et al.",
+     "year": "2008",
+     "snippet": "adult mutant mice are fertile and show normal testicular morphology, although the testosterone levels are decreased",
+     "note": "Early (P18) seminiferous defects; adult testicular morphology normal and mice fertile."
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Klf4 fl/fl; AMH-Cre (Sertoli cell)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [
+   "one paper reports both sides (two ages, sexes or conditions of one study)"
+  ],
+  "triage": "probably explained"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "genotype:psmb11icreklf4loxloxtecspecificdeletion",
+  "summary": "abnormal thymus morphology reported absent; more specific findings present: abnormal thymus epithelium morphology, decreased thymocyte number",
+  "present_terms": [
+   {
+    "mp_id": "MP:0009544",
+    "mp_label": "abnormal thymus epithelium morphology",
+    "relation": "narrower",
+    "rows": 1
+   },
+   {
+    "mp_id": "MP:0000715",
+    "mp_label": "decreased thymocyte number",
+    "relation": "narrower",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0009544",
+     "mp_label": "abnormal thymus epithelium morphology",
+     "status": "PRESENT",
+     "genotype": "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)",
+     "background": "C57BL/6J (congenic; allele region 129S6)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "029877-MU",
+     "sex": "female",
+     "age": "",
+     "condition": "late pregnancy",
+     "reference": "PMID:37180153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37180153/",
+     "authors": "Depoërs L et al.",
+     "year": "2023",
+     "snippet": "These mice displayed a substantial ablation of TECs with a more pronounced loss of thymocytes",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0000715",
+     "mp_label": "decreased thymocyte number",
+     "status": "PRESENT",
+     "genotype": "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)",
+     "background": "C57BL/6J (congenic; allele region 129S6)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "029877-MU",
+     "sex": "female",
+     "age": "",
+     "condition": "late pregnancy",
+     "reference": "PMID:37180153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37180153/",
+     "authors": "Depoërs L et al.",
+     "year": "2023",
+     "snippet": "These mice displayed a substantial ablation of TECs with a more pronounced loss of thymocytes",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6J (congenic; allele region 129S6)"
+   ],
+   "stocks": [
+    "029877-MU"
+   ],
+   "sexes": [
+    "female"
+   ],
+   "genotypes": [
+    "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal thymus morphology (MP:0000703)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0000703",
+     "mp_label": "abnormal thymus morphology",
+     "status": "ABSENT",
+     "genotype": "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)",
+     "background": "C57BL/6J (congenic; allele region 129S6)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "029877-MU",
+     "sex": "female",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:37180153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37180153/",
+     "authors": "Depoërs L et al.",
+     "year": "2023",
+     "snippet": "Under steady-state conditions, Klf4 deletion had a minimal effect on TEC subsets and did not affect thymic architecture",
+     "note": "steady state"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6J (congenic; allele region 129S6)"
+   ],
+   "stocks": [
+    "029877-MU"
+   ],
+   "sexes": [
+    "female"
+   ],
+   "genotypes": [
+    "Psmb11-iCre; Klf4lox/lox (TEC-specific deletion)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [
+   "one paper reports both sides (two ages, sexes or conditions of one study)"
+  ],
+  "triage": "probably explained"
+ }
+]

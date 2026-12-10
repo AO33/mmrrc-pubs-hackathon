@@ -1,0 +1,1687 @@
+[
+ {
+  "pmid": "17021169",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "topic: Alzheimer Disease",
+   "topic: Amyloid beta-Peptides",
+   "topic: Plaque, Amyloid"
+  ]
+ },
+ {
+  "pmid": "39837326",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "modifier: transgene / allele behaviour",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20619937",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34654824",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "cites stock 034848-JAX",
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24650793",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "topic: Plaque, Amyloid",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23316765",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34366832",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "cites stock 034848-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29490706",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19026746",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37118112",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28035935",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27535912",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17258906",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30700530",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2019",
+  "stock_citations": {
+   "34840": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "cites stock 034840-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33839232",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28237313",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "topic: Neuroprotective Agents",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28602351",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease",
+   "topic: Microglia"
+  ]
+ },
+ {
+  "pmid": "25728668",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Microglia"
+  ]
+ },
+ {
+  "pmid": "30046111",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2018",
+  "stock_citations": {
+   "34848": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease"
+  ]
+ },
+ {
+  "pmid": "28802038",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease",
+   "topic: Microglia"
+  ]
+ },
+ {
+  "pmid": "31932797",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease"
+  ]
+ },
+ {
+  "pmid": "28426964",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease",
+   "topic: Amyloid beta-Peptides",
+   "topic: Brain",
+   "topic: Microglia"
+  ]
+ },
+ {
+  "pmid": "32341542",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease",
+   "topic: Brain",
+   "topic: Hippocampus",
+   "topic: Astrocytes"
+  ]
+ },
+ {
+  "pmid": "26214837",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease"
+  ]
+ },
+ {
+  "pmid": "32999463",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Microglia",
+   "topic: Neurons"
+  ]
+ },
+ {
+  "pmid": "35303422",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Alzheimer Disease",
+   "topic: Microglia"
+  ]
+ },
+ {
+  "pmid": "20886088",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25697701",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "modifier: age / time course",
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27453234",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2016",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "cites stock 034848-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27708404",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28890389",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30158856",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24399967",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21148560",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25942043",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26284625",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24055684",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2013",
+  "stock_citations": {
+   "34840": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34998934",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "cites stock 034848-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37186836",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "34848": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "cites stock 034848-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25408216",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29427384",
+  "part": "part2",
+  "tier": "name_title_abstract",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28844596",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "characterisation of the model",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38928472",
+  "part": "part2",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24795750",
+  "part": "part2",
+  "tier": "name_title_abstract",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "29273078",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2017",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "22142973",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2012",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "38462606",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "24362083",
+  "part": "part2",
+  "tier": "name_title_abstract",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "31322556",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2019",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "modifier: sex",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32903645",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34366774",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "34848": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "modifier: passenger / linked variants",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36468884",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "modifier: age / time course",
+   "modifier: environment",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "39216535",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "34848": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37713312",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "34848": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37344916",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37304021",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034848-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35672148",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "34840": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34657143",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "34840": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24586789",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2014",
+  "stock_citations": {
+   "34840": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31062296",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2019",
+  "stock_citations": {
+   "34840": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24655396",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2014",
+  "stock_citations": {
+   "34840": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28089846",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2017",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32317025",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35026701",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "34840": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 034840-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31381246",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2019",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "37901791",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "37398142",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "30426678",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "modifier: sex",
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "40467855",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2025",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "33164928",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "38822433",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "34848": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "41618410",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2026",
+  "stock_citations": {
+   "34848": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "34864660",
+  "part": "part2",
+  "tier": "name_title_abstract",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38961225",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "30291623",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36180790",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "36899916",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26348702",
+  "part": "part2",
+  "tier": "name_title_abstract",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "modifier: sex",
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "38365827",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "28302071",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2017",
+  "stock_citations": {
+   "34840": "rrid",
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "38309272",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "25871877",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "25720409",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "40494355",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "35745661",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24568732",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "33841415",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "24214350",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "29518357",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2018",
+  "stock_citations": {
+   "34840": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "30659012",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "30894406",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "35843109",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "31421203",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "32795308",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25884928",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "37717663",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "39316084",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "30353643",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "41511292",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "34277888",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "38532486",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "34840": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "40537856",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2025",
+  "stock_citations": {
+   "34840": "repository_id",
+   "34848": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "43076485",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: passenger / linked variants"
+  ]
+ },
+ {
+  "pmid": "31461505",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "31291963",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "32117315",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "31861986",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "39197546",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "33321185",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "34589894",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "34848": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "33924322",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36781874",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37596052",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36653878",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36494892",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35238473",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "34840": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38662500",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35966777",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37480622",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37967665",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "41932564",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "added by the curator"
+  ]
+ },
+ {
+  "pmid": "24786328",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "added by the curator"
+  ]
+ }
+]

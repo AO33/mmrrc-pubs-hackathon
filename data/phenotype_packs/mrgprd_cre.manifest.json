@@ -1,0 +1,216 @@
+[
+ {
+  "pmid": "19571152",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "topic: Skin",
+   "topic: Receptors, G-Protein-Coupled",
+   "topic: Nociceptors",
+   "topic: Ganglia, Spinal"
+  ]
+ },
+ {
+  "pmid": "33116307",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Touch",
+   "topic: Pain"
+  ]
+ },
+ {
+  "pmid": "23364746",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Skin",
+   "topic: Receptors, G-Protein-Coupled",
+   "topic: Touch"
+  ]
+ },
+ {
+  "pmid": "33765440",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Skin"
+  ]
+ },
+ {
+  "pmid": "30826183",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Skin",
+   "topic: Sensory Receptor Cells",
+   "topic: Touch"
+  ]
+ },
+ {
+  "pmid": "32769979",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "36118": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "cites stock 036118-UNC",
+   "topic: Nociception",
+   "topic: Neuronal Plasticity",
+   "topic: Chlorides",
+   "topic: Posterior Horn Cells"
+  ]
+ },
+ {
+  "pmid": "36334588",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited",
+   "topic: Mechanoreceptors"
+  ]
+ },
+ {
+  "pmid": "34980925",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "34130311",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "36118": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "cites stock 036118-UNC"
+  ]
+ },
+ {
+  "pmid": "30563864",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Sensory Receptor Cells",
+   "topic: Receptors, G-Protein-Coupled",
+   "topic: Nociception"
+  ]
+ },
+ {
+  "pmid": "25834056",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Nociceptors",
+   "topic: Mechanoreceptors"
+  ]
+ },
+ {
+  "pmid": "38112748",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "36118": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 036118-UNC",
+   "recent and cited",
+   "topic: Sensory Receptor Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "43011974",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2026",
+  "stock_citations": {
+   "36118": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 036118-UNC",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "41807847",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Sensory Receptor Cells",
+   "topic: Neuronal Plasticity",
+   "topic: Pain",
+   "most cited"
+  ]
+ }
+]

@@ -1,0 +1,286 @@
+model: ifnar1_ko
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+annotations:
+  # [82] PMID:30814285 — SFTSV pathogenicity
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Ifnar1-/-"
+    condition: "severe fever with thrombocytopenia syndrome virus (SFTSV) infection"
+    reference: PMID:30814285
+    snippet: "mice deficient for the gene encoding the α chain of the alpha- and beta-interferon receptor (Ifnar1-/- mice) ... are highly susceptible to SFTSV infection, with infection resulting in death"
+
+  # [85] PMID:16517698 — direct type I IFN on CD4 T cells (adoptive transfer of IFNAR-deficient cells)
+  - mp_id: MP:0005463
+    mp_label: "abnormal CD4-positive, alpha-beta T cell physiology"
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-IR0 (type I IFN receptor-deficient) CD4 T cells, adoptively transferred into wild-type mice"
+    condition: "lymphocytic choriomeningitis virus immunization"
+    reference: PMID:16517698
+    snippet: "WT CD4 T cells expanded approximately 100-fold, whereas IFN-IR(0) CD4 T cells expanded <10-fold"
+    note: "cell-intrinsic requirement for type I IFN; defect seen with virus"
+  - mp_id: MP:0005463
+    mp_label: "abnormal CD4-positive, alpha-beta T cell physiology"
+    status: ABSENT
+    attribution: MODEL
+    genotype: "IFN-IR0 (type I IFN receptor-deficient) CD4 T cells, adoptively transferred into wild-type mice"
+    condition: "Listeria monocytogenes immunization"
+    reference: PMID:16517698
+    snippet: "both WT and IFN-IR(0) CD4 T cells expanded approximately 10-fold after Listeria monocytogenes immunization"
+    note: "no expansion defect after a bacterial immunization (contrast with the virus)"
+
+  # [89] PMID:42903135 — A129 mice, CHIKV challenge (baseline of a vaccine study)
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (type I IFN alpha/beta receptor-deficient)"
+    condition: "lethal Chikungunya virus challenge"
+    reference: PMID:42903135
+    snippet: "protects A129 mice from death and joint swelling against lethal Chikungunya virus challenge"
+    note: "baseline (unvaccinated) outcome implied by the protection the vaccine conferred"
+  - mp_id: MP:0002936
+    mp_label: joint swelling
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (type I IFN alpha/beta receptor-deficient)"
+    condition: "lethal Chikungunya virus challenge"
+    reference: PMID:42903135
+    snippet: "provided full protection against lethal challenge in A129 mice, preventing both death and joint swelling"
+
+  # [99] PMID:16129706 — direct type I IFN on CD8 T cells (adoptive transfer of IFNAR-deficient cells)
+  - mp_id: MP:0004392
+    mp_label: "abnormal CD8-positive, alpha-beta T cell physiology"
+    status: PRESENT
+    attribution: MODEL
+    genotype: "IFN-IR0 (type I IFN receptor-deficient) CD8 T cells, adoptively transferred into wild-type hosts"
+    condition: "lymphocytic choriomeningitis virus infection"
+    reference: PMID:16129706
+    snippet: "the lack of direct CD8 T cell contact with IFN-I causes >99% reduction in their capacity to expand and generate memory cells"
+
+  # [103] PMID:27022155 — A129 Zika model
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (interferon alpha receptor-deficient)"
+    age: "3 weeks (youngest)"
+    condition: "Zika virus infection"
+    reference: PMID:27022155
+    snippet: "all mice infected at the youngest age (3 weeks) succumbed to illness by day 7 PI"
+  - mp_id: MP:0000745
+    mp_label: tremors
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (interferon alpha receptor-deficient)"
+    condition: "Zika virus infection"
+    reference: PMID:27022155
+    snippet: "caused signs of neurologic disease, including tremors, by day 6"
+  - mp_id: MP:0001263
+    mp_label: weight loss
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (interferon alpha receptor-deficient)"
+    age: "11 weeks"
+    condition: "Zika virus infection"
+    reference: PMID:27022155
+    snippet: "Older mice (11 weeks) showed signs of illness, viremia, and weight loss but recovered starting on day 8"
+
+  # [104] PMID:27149521 — A129 vs parent 129Sv/Ev, Zika
+  - mp_id: MP:0002418
+    mp_label: increased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (IFN-α/β receptor-deficient)"
+    condition: "Zika virus infection"
+    reference: PMID:27149521
+    snippet: "A129 mice developed severe symptoms with widespread viral RNA detection in the blood, brain, spleen, liver and ovaries"
+
+  # [106] PMID:28314593 — A129 Zika, vehicle (baseline) from the full text
+  - mp_id: MP:0009791
+    mp_label: increased susceptibility to viral infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (IFN-α/β receptor-deficient)"
+    condition: "Zika virus infection"
+    reference: PMID:28314593
+    snippet: "ZIKV-inoculated A129 mice treated with the vehicle died within 14 dpi"
+    note: "from the full text (vehicle-treated baseline)"
+  - mp_id: MP:0000755
+    mp_label: hindlimb paralysis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "A129 (IFN-α/β receptor-deficient)"
+    condition: "Zika virus infection"
+    reference: PMID:28314593
+    snippet: "severe neurological symptoms, including hind limb weakness and paralysis"
+    note: "from the full text (vehicle-treated baseline)"
+
+  # [109] PMID:18424188 — EAE in Ifnar1-/-
+  - mp_id: MP:0004799
+    mp_label: increased susceptibility to experimental autoimmune encephalomyelitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Ifnar1(-/-)"
+    condition: "experimental autoimmune encephalomyelitis (EAE)"
+    reference: PMID:18424188
+    snippet: "mice devoid of the broadly expressed type I IFN receptor (IFNAR) developed exacerbated clinical disease accompanied by a markedly higher inflammation, demyelination, and lethality"
+  - mp_id: MP:0000921
+    mp_label: demyelination
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Ifnar1(-/-)"
+    condition: "experimental autoimmune encephalomyelitis (EAE)"
+    reference: PMID:18424188
+    snippet: "developed exacerbated clinical disease accompanied by a markedly higher inflammation, demyelination, and lethality"
+
+  # [110] PMID:17312160 — bacterial (GBS) resistance
+  - mp_id: MP:0009788
+    mp_label: increased susceptibility to bacterial infection induced morbidity/mortality
+    status: PRESENT
+    attribution: MODEL
+    genotype: "mice lacking the IFN-alphabetaR"
+    condition: "group B streptococci (GBS) challenge"
+    reference: PMID:17312160
+    snippet: "In response to GBS challenge, most mice lacking either the IFN-alphabetaR or IFN-beta died from unrestrained bacteremia, whereas all wild-type controls survived"
+
+  # [119] PMID:15951814 — cancer immunoediting
+  - mp_id: MP:0003721
+    mp_label: increased tumor growth/size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "mice lacking IFN-alpha/beta responsiveness"
+    condition: "carcinogen-induced and transplantable tumors"
+    reference: PMID:15951814
+    snippet: "endogenously produced IFN-alpha/beta was required for the prevention of the growth of primary carcinogen-induced and transplantable tumors"
+    note: "type I IFN required to suppress tumor growth; implies increased tumor growth without the receptor"
+
+  # [120] PMID:15765149 — experimental colitis
+  - mp_id: MP:0008537
+    mp_label: increased susceptibility to induced colitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "mice deficient in the IFN-alpha/beta receptor"
+    condition: "induction of experimental colitis"
+    reference: PMID:15765149
+    snippet: "mice deficient in the IFN-alpha/beta receptor exhibited more severe colitis than wild-type mice did upon induction of experimental colitis"
+
+  # [92] PMID:38029747 — straight KO has no consistent Mtb-burden phenotype on B6 (from the full text)
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: ABSENT
+    attribution: MODEL
+    genotype: "Ifnar1 deletion (unmanipulated)"
+    background: "C57BL/6"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:38029747
+    snippet: "Ifnar1 deletion from unmanipulated B6 mice does not consistently impact Mtb lung burden"
+    note: "from the full text; statement that the straight knockout on B6 does not change Mtb lung burden"
+no_phenotype:
+  - reference: PMID:32668198
+    reason: NO_PHENOTYPE_STATED
+    note: "microbiome/CHIKV study; Ifnar1-/- is one of several strains used, no phenotype of it stated in the abstract"
+  - reference: PMID:25409145
+    reason: NO_PHENOTYPE_STATED
+    note: "IFNAR required for murine norovirus to compensate for bacterial depletion; a mechanistic requirement, no baseline phenotype of the knockout"
+  - reference: PMID:27533013
+    reason: NO_PHENOTYPE_STATED
+    note: "tolerogenic vs immunogenic DC maturation; no Ifnar1 knockout phenotype"
+  - reference: PMID:31607511
+    reason: NO_PHENOTYPE_STATED
+    note: "SFB protection against rotavirus is interferon-independent; knockout used as a tool"
+  - reference: PMID:23260194
+    reason: NO_PHENOTYPE_STATED
+    note: "inflammatory milieux tune CD8 T cell sensitivity; no Ifnar1 knockout mentioned"
+  - reference: PMID:9104811
+    reason: NO_PHENOTYPE_STATED
+    note: "bystander CTL activation in TCR-transgenic mice; no Ifnar1 knockout phenotype"
+  - reference: PMID:35545033
+    reason: NO_PHENOTYPE_STATED
+    note: "gut microbiota prime antiviral immunity; no Ifnar1 knockout phenotype in abstract"
+  - reference: PMID:35443157
+    reason: DIFFERENT_MODEL
+    note: "uses the floxed Ifnar1 (tm1.1Ees) with Cre drivers on 5XFAD; a different allele, not tm1Agt"
+  - reference: PMID:38697107
+    reason: NO_PHENOTYPE_STATED
+    note: "RNA-LPA cancer immunotherapy; IFNAR1 knockout cited as a tool, no phenotype in abstract"
+  - reference: PMID:35524140
+    reason: NO_PHENOTYPE_STATED
+    note: "meningeal lymphatics and viral drainage; no Ifnar1 knockout"
+  - reference: PMID:37392737
+    reason: NO_PHENOTYPE_STATED
+    note: "CD137 in CD8 exhausted T cells; B6.Ifnar-/- is one of many strains listed, no phenotype stated"
+  - reference: PMID:35864246
+    reason: NO_PHENOTYPE_STATED
+    note: "TFEB-itaconate axis vs Salmonella; Ifnar1-/- named in strain list only, no phenotype in abstract"
+  - reference: PMID:36462502
+    reason: NO_PHENOTYPE_STATED
+    note: "B cells in mucosal healing; no Ifnar1 knockout phenotype"
+  - reference: PMID:37414907
+    reason: NO_PHENOTYPE_STATED
+    note: "transitional dendritic cells; no Ifnar1 knockout phenotype"
+  - reference: PMID:25525875
+    reason: NO_PHENOTYPE_STATED
+    note: "apoptotic caspases and mtDNA-driven type I IFN; no Ifnar1 knockout phenotype"
+  - reference: PMID:17398124
+    reason: NO_PHENOTYPE_STATED
+    note: "DCs prime NK cells via IL-15; NK priming depends on type I IFN sensing by DCs, no knockout phenotype quoted"
+  - reference: PMID:21804557
+    reason: NO_PHENOTYPE_STATED
+    note: "IDO signaling in DC tolerance; no Ifnar1 knockout"
+  - reference: PMID:28475892
+    reason: NO_PHENOTYPE_STATED
+    note: "human neutralizing antibodies to Zika; mouse data is antibody protection, no knockout phenotype"
+  - reference: PMID:14502286
+    reason: NO_PHENOTYPE_STATED
+    note: "cross-priming is type I IFN-dependent; mechanism, no explicit knockout phenotype"
+  - reference: PMID:15814665
+    reason: NO_PHENOTYPE_STATED
+    note: "type I IFN as a third signal to CD8 T cells; in vitro mechanism, no knockout phenotype"
+  - reference: PMID:16413926
+    reason: NO_PHENOTYPE_STATED
+    note: "cytosolic DNA sensing and IRF3; no Ifnar1 knockout phenotype"
+  - reference: PMID:12872134
+    reason: NO_PHENOTYPE_STATED
+    note: "IFN-alpha/beta signaling to p53; no Ifnar1 knockout phenotype"
+  - reference: PMID:21085181
+    reason: NO_PHENOTYPE_STATED
+    note: "viral 2'-O methylation evades IFIT; virus/mechanism focus, no explicit knockout mouse phenotype"
+  - reference: PMID:25456137
+    reason: DIFFERENT_MODEL
+    note: "about Adar1 and Adar1;Mavs double mutants, not Ifnar1"
+  - reference: PMID:32392463
+    reason: NO_PHENOTYPE_STATED
+    note: "inflammatory cDC2s in respiratory virus; type I IFN receptor signaling in maturation, no knockout phenotype quoted"
+  - reference: PMID:28484023
+    reason: NO_PHENOTYPE_STATED
+    note: "coronavirus nsp15 evasion of dsRNA sensors; macrophage/virus mechanism, no knockout mouse phenotype"
+  - reference: PMID:28514692
+    reason: DIFFERENT_MODEL
+    note: "the knockout phenotype reported is Ifnlr1-/- (type III IFN receptor), a different gene"
+  - reference: PMID:20079668
+    reason: NO_PHENOTYPE_STATED
+    note: "Th2 reprogramming requires type I and II IFN; mechanism, no explicit knockout phenotype"
+observations:
+  - kind: AGE_EFFECT
+    summary: "Zika lethality in A129 (IFN-α/β receptor-deficient) mice is age-dependent: all mice infected at 3 weeks died by day 7, whereas 11-week-old mice showed illness, viremia and weight loss but recovered (PMID:27022155)."
+    phenotypes: [MP:0009791, MP:0001263]
+    references: [PMID:27022155]
+  - kind: CONDITION_EFFECT
+    summary: "The clonal-expansion defect of IFNAR-deficient CD4 T cells is pathogen-specific: expansion was reduced ~10-fold after LCMV (virus) immunization but was normal after Listeria (bacteria) immunization, so the authors conclude type I IFN plays a critical or minimal role depending on the pathogen (PMID:16517698)."
+    phenotypes: [MP:0005463]
+    references: [PMID:16517698]
+  - kind: CONDITION_EFFECT
+    summary: "Bacterial susceptibility of the knockout depends on the pathogen: IFN-alphabetaR-deficient mice died from group B streptococci bacteremia (PMID:17312160), yet a full-text statement in PMID:38029747 says Ifnar1 deletion from unmanipulated B6 mice does not consistently affect Mycobacterium tuberculosis lung burden."
+    phenotypes: [MP:0009788, MP:0002412]
+    references: [PMID:17312160, PMID:38029747]
+  - kind: BACKGROUND_EFFECT
+    summary: "The flavi-/alphavirus susceptibility rows (PMID:42903135, PMID:27022155, PMID:27149521, PMID:28314593) were established in A129 mice, the 129-derived IFN-α/β receptor-null strain, a provenance difference from the catalog's C57BL/6J congenic stock 032045-JAX. PMID:27149521 shows the parent 129Sv/Ev strain is resistant to Zika, so susceptibility tracks IFNAR loss rather than the 129 background."
+    phenotypes: [MP:0002418, MP:0009791]
+    references: [PMID:27149521, PMID:27022155, PMID:42903135, PMID:28314593]

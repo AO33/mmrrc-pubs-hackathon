@@ -1,0 +1,250 @@
+model: nras_q61r
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+annotations:
+  # --- Catalog text: MMRRC:043604-UNC (section 1) ---
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Nras<tm1.1Nesh>), uninduced"
+    reference: MMRRC:043604-UNC
+    snippet: "Homozygous: No defects in development or fertility observed."
+    note: "Uninduced (no 4-OHT); normalcy statement covering development and fertility."
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hetero/hemizygous, uninduced"
+    reference: MMRRC:043604-UNC
+    snippet: "Hetero/Hemizygous: No defects in development or fertility observed."
+    note: "Uninduced (no 4-OHT); normalcy statement covering development and fertility."
+  - mp_id: MP:0010322
+    mp_label: increased cutaneous melanoma incidence
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Cre-excised (melanocyte-specific CRE activation)"
+    condition: "4-hydroxytamoxifen (topical)"
+    reference: MMRRC:043604-UNC
+    snippet: "When treated topically with 4-hydroxytamoxifen to induce melanocyte-specific CRE activation, these mice spontaneously develop cutaneous melanoma."
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Nras<tm1.1Nesh>; Tg(Tyr-cre/ERT2)13Bos, untreated"
+    reference: MMRRC:043604-UNC
+    snippet: "Otherwise, the mice appear phenotypically normal to wild-type C57BL6/J."
+    note: "Without tamoxifen induction."
+
+  # --- [1] PMID:25252692 Burd CE 2014 (foundational NrasQ61R paper) ---
+  - mp_id: MP:0010322
+    mp_label: increased cutaneous melanoma incidence
+    status: PRESENT
+    attribution: MODEL
+    genotype: "NrasQ61R knock-in; with p16INK4a inactivation"
+    background: "backcrossed more than 7 generations to C57Bl/6J"
+    condition: "4-hydroxytamoxifen"
+    reference: PMID:25252692
+    snippet: "physiologic expression of NRASQ61R, but not NRASG12D, drives melanoma formation."
+    note: "Melanoma efficiently promoted by NrasQ61R with concomitant p16INK4a inactivation."
+  - mp_id: MP:0001272
+    mp_label: increased metastatic potential
+    status: PRESENT
+    attribution: MODEL
+    genotype: "NrasQ61R knock-in; with Lkb1/Stk11 loss"
+    background: "backcrossed more than 7 generations to C57Bl/6J"
+    condition: "4-hydroxytamoxifen"
+    reference: PMID:25252692
+    snippet: "NrasQ61R mutation potently cooperated with Lkb1/Stk11 loss to induce highly metastatic disease."
+
+  # --- [14] PMID:35672316 Murphy BM 2022 (cites stock 043604-UNC) ---
+  - mp_id: MP:0010322
+    mp_label: increased cutaneous melanoma incidence
+    status: PRESENT
+    attribution: MODEL
+    genotype: "NrasQ61R knock-in (TN model)"
+    background: "backcrossed >7 generations to C57BL/6J"
+    condition: "4-hydroxytamoxifen"
+    reference: PMID:35672316
+    snippet: "common melanoma mutants (NRAS Q61R, Q61K, or Q61L) induce rapid tumor onset with high penetrance"
+    note: "Q61R grouped with Q61K/Q61L as rapid, highly penetrant melanoma drivers."
+
+  # --- [15] PMID:38711167 Pastura P 2024 (cites stock 043604-UNC; endothelial-targeted NrasQ61R) ---
+  - mp_id: MP:0003179
+    mp_label: thrombocytopenia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NRASQ61R; endothelial-targeted Cre"
+    background: "C57BL6/J"
+    reference: PMID:38711167
+    snippet: "NRASQ61R mutant mice also had reduced platelet counts and splenomegaly with hypervascular lesions"
+  - mp_id: MP:0000691
+    mp_label: enlarged spleen
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NRASQ61R; endothelial-targeted Cre"
+    background: "C57BL6/J"
+    reference: PMID:38711167
+    snippet: "NRASQ61R mutant mice also had reduced platelet counts and splenomegaly with hypervascular lesions"
+  - mp_label: hypervascular lesions
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NRASQ61R; endothelial-targeted Cre"
+    background: "C57BL6/J"
+    reference: PMID:38711167
+    snippet: "reduced platelet counts and splenomegaly with hypervascular lesions, like some KLA patients"
+    note: "No MP term found for hypervascular lesions; KLA-like vascular phenotype."
+
+  # --- [16] PMID:39723841 McDaniel CG 2025 (cites stock 043604-UNC; Lyve1-driven NrasQ61R embryos) ---
+  - mp_id: MP:0001785
+    mp_label: edema
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NrasQ61R+/-; Lyve1-Cre+/-"
+    age: "E14.5-E18.5 (embryos)"
+    reference: PMID:39723841
+    snippet: "NrasQ61R mutant embryos had significant edema and dysmorphic jugular lymph sacs with abnormal Lyve1-positive cellular masses."
+  - mp_id: MP:0001879
+    mp_label: abnormal lymphatic vessel morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NrasQ61R+/-; Lyve1-Cre+/-"
+    age: "E14.5-E18.5 (embryos)"
+    reference: PMID:39723841
+    snippet: "The lymphatic vessel network in the back skin of the NrasQ61R mutant embryos had fewer branch points and increased vessel diameter."
+  - mp_id: MP:0009820
+    mp_label: abnormal liver vasculature morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NrasQ61R+/-; Lyve1-Cre+/-"
+    age: "E14.5-E18.5 (embryos)"
+    reference: PMID:39723841
+    snippet: "NrasQ61R mutant embryos had severe hepatic defects characterized by disordered and enlarged vessels."
+  - mp_id: MP:0008762
+    mp_label: embryonic lethality
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "NrasQ61R+/-; Lyve1-Cre+/-"
+    age: "E18.5"
+    reference: PMID:39723841
+    snippet: "By E18.5, NrasQ61R mutant embryos were dead."
+no_phenotype:
+  - reference: PMID:16676322
+    reason: NO_PHENOTYPE_STATED
+    note: "Characterization of the Tyr::CreER(T2) driver transgene: reports recombination pattern, not a mouse phenotype."
+  - reference: PMID:26645196
+    reason: DIFFERENT_MODEL
+    note: "Braf V600E/Pten-null (BP) melanoma model."
+  - reference: PMID:28486109
+    reason: NO_PHENOTYPE_STATED
+    note: "Tumor immunology mechanism (Batf3 DCs, T cell trafficking)."
+  - reference: PMID:19282848
+    reason: DIFFERENT_MODEL
+    note: "BrafV600E/Pten melanoma model (Dankort)."
+  - reference: PMID:28111070
+    reason: NO_PHENOTYPE_STATED
+    note: "Systemic immunity to immunotherapy; no phenotype of this model."
+  - reference: PMID:32066953
+    reason: NO_PHENOTYPE_STATED
+    note: "CD36 metabolism in regulatory T cells."
+  - reference: PMID:22000016
+    reason: DIFFERENT_MODEL
+    note: "Oncogenic BRAF-induced melanoma model (Sleeping Beauty ceRNA screen)."
+  - reference: PMID:26446958
+    reason: INTERVENTION_ONLY
+    note: "Effect of antioxidant (NAC) administration on metastasis."
+  - reference: PMID:27775706
+    reason: DIFFERENT_MODEL
+    note: "BRaf/Pten melanoma model used for combination immunotherapy."
+  - reference: PMID:24691994
+    reason: INTERVENTION_ONLY
+    note: "Effect of VISTA monoclonal antibody therapy."
+  - reference: PMID:23332765
+    reason: DIFFERENT_MODEL
+    note: "p16(INK4a)-luciferase reporter knock-in model."
+  - reference: PMID:27236105
+    reason: REVIEW
+  - reference: PMID:38280858
+    reason: NO_PHENOTYPE_STATED
+    note: "Melanocyte stem cell migration/vitiligo mechanism."
+  - reference: PMID:35422482
+    reason: DIFFERENT_MODEL
+    note: "BrafV600EPten-/- melanoma model with Mlkl/Ripk3 manipulation."
+  - reference: PMID:35267510
+    reason: DIFFERENT_MODEL
+    note: "BrafV600E/Pten melanoma model with conditional Loxl3 knockout."
+  - reference: PMID:34909714
+    reason: DIFFERENT_MODEL
+    note: "Braf V600E/Pten-/- melanoma model (OCT imaging)."
+  - reference: PMID:25609585
+    reason: INTERVENTION_ONLY
+    note: "Effect of Ezh2 ablation / EZH2 inhibitor on melanoma."
+  - reference: PMID:22772081
+    reason: DIFFERENT_MODEL
+    note: "Nras(Q61K)-driven congenital naevus/melanoma model (different allele)."
+  - reference: PMID:25673642
+    reason: DIFFERENT_MODEL
+    note: "BrafV600E/Pten melanoma model with Atg7 deletion."
+  - reference: PMID:37451271
+    reason: NO_PHENOTYPE_STATED
+    note: "cDC1-CD8 T cell mechanism in tumors."
+  - reference: PMID:36150390
+    reason: INTERVENTION_ONLY
+    note: "Effect of PERK deletion/inhibition on anti-tumor immunity."
+  - reference: PMID:28986383
+    reason: DIFFERENT_MODEL
+    note: "BRAFV600E-driven melanoma model (copper chelation study)."
+  - reference: PMID:28053125
+    reason: NO_PHENOTYPE_STATED
+    note: "Maps transgene integration sites (incl. Tyr::CreERT2); molecular detail, no mouse phenotype."
+  - reference: PMID:29490280
+    reason: DIFFERENT_MODEL
+    note: "GNA11Q209L uveal melanoma model."
+  - reference: PMID:37335131
+    reason: DIFFERENT_MODEL
+    note: "Braf/Pten/Tyr::CreER (BPC) melanoma model with human APOE variants."
+  - reference: PMID:29464040
+    reason: DIFFERENT_MODEL
+    note: "Inducible melanocyte-specific BRafV600E model."
+  - reference: PMID:40571713
+    reason: DIFFERENT_MODEL
+    note: "BrafCA/Pten albino melanoma model."
+  - reference: PMID:41397511
+    reason: NO_PHENOTYPE_STATED
+    note: "Comparison of CreER driver lines (incl. Tyr) for recombination in the inner ear."
+  - reference: PMID:39265628
+    reason: DIFFERENT_MODEL
+    note: "BrafCA/PtenloxP/Tyr:CreERT2 melanoma model with conditional Ppt1 knockout."
+  - reference: PMID:35525247
+    reason: NO_PHENOTYPE_STATED
+    note: "Syngeneic B16 lymph node metastasis model; immune tolerance mechanism."
+  - reference: PMID:37225988
+    reason: NO_PHENOTYPE_STATED
+    note: "Uses C57BL/6 TN (NrasQ61R) mice as a melanoma source; abstract reports tumour EVP/liver mechanism, no phenotype of the model."
+  - reference: PMID:36131018
+    reason: NO_PHENOTYPE_STATED
+    note: "Melanoma cell-state hierarchy mechanism."
+  - reference: PMID:34912121
+    reason: NO_PHENOTYPE_STATED
+    note: "Fibroblast-driven vitiligo autoimmune patterning mechanism."
+  - reference: PMID:38728412
+    reason: DIFFERENT_MODEL
+    note: "BRAFCA;PTENlox/lox;Tyr::CreERT2 melanoma model; DC mechanism."
+  - reference: PMID:36849745
+    reason: DIFFERENT_MODEL
+    note: "BRafV600E;Ptenfl/fl;Tyr::CreER melanoma model; T cell egress mechanism."
+  - reference: PMID:36113478
+    reason: DIFFERENT_MODEL
+    note: "Glioblastoma (GFAP-HRasV12) models."
+observations:
+  - kind: CONDITION_EFFECT
+    summary: "The conditional LSL-NrasQ61R allele produces different disease depending on which Cre lineage activates it. In melanocytes (Tyr-creERT2 + topical 4-OHT) it drives cutaneous melanoma and metastasis (MMRRC:043604-UNC, PMID:25252692, PMID:35672316). Activated in endothelial cells it instead causes thrombocytopenia, splenomegaly and hypervascular lesions (PMID:38711167), and in Lyve1+ lymphatic/endothelial cells it causes embryonic edema, abnormal lymphatic vessels, hepatic vascular defects and embryonic lethality by E18.5 (PMID:39723841) - modelling kaposiform lymphangiomatosis rather than melanoma."
+    phenotypes: [MP:0010322, MP:0001272, MP:0003179, MP:0000691, MP:0001879, MP:0001785, MP:0009820, MP:0008762]
+    references: [MMRRC:043604-UNC, PMID:25252692, PMID:35672316, PMID:38711167, PMID:39723841]
+  - kind: BACKGROUND_EFFECT
+    summary: "A provenance difference, not a reported phenotype difference. The catalog stock 043604-UNC is an incipient congenic on mixed C57BL/6 still carrying 129P2/OlaHsd donor segments (GQC: donor on chr 2, 3, 8, 9). PMID:38711167 and PMID:39723841 re-derived the LSL-NrasQ61R allele from this stock onto C57BL6/J by IVF/crossing before combining it with non-melanocyte Cre drivers; neither paper compares phenotypes across backgrounds."
+    phenotypes: [MP:0010322]
+    references: [MMRRC:043604-UNC, PMID:38711167, PMID:39723841]

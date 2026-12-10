@@ -1,0 +1,128 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Auditory Brain Stem Response	12kHz-evoked ABR Threshold	0	0.264288625963397	MP:0004738|MP:0011967|MP:0011968	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Auditory Brain Stem Response	18kHz-evoked ABR Threshold	0	0.194044831047173	MP:0004738|MP:0011967|MP:0011968	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Auditory Brain Stem Response	24kHz-evoked ABR Threshold	0	0.116433863486837	MP:0004738|MP:0011967|MP:0011968	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Auditory Brain Stem Response	30kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Auditory Brain Stem Response	6kHz-evoked ABR Threshold	0	0.0607513687079744	MP:0004738|MP:0011967|MP:0011968	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.229454535712352	MP:0002896|MP:0010124|MP:0010123	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Body length	0	0.175015223644541	MP:0001258|MP:0001257|MP:0001256	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.887041466856498	MP:0003795	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.0936104039261044	MP:0002896|MP:0010124|MP:0010123	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.00374182119260091	MP:0000063|MP:0010119|MP:0000062	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.531913375858905	MP:0010025|MP:0010024|MP:0005452	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.0103143595330547	MP:0010025|MP:0010024|MP:0005452	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.382226165017642	MP:0003959|MP:0003960|MP:0003961	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.0028889562141261	MP:0003959|MP:0003960|MP:0003961	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Alanine aminotransferase	0	0.0866863738958474	MP:0002941|MP:0002942|MP:0001573	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Albumin	0	0.498963744657578	MP:0002965|MP:0000199|MP:0005419	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Alkaline phosphatase	0	0.0470209557408846	MP:0002968|MP:0000202|MP:0002966	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.313159281333838	MP:0005343|MP:0005632|MP:0000203	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Calcium	0	0.0671791553107795	MP:0000195|MP:0001562|MP:0000194	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Cholesterol ratio	0	0.348699897181159	MP:0005278	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Creatine kinase	0	0.221091644554828	MP:0010090|MP:0010091|MP:0010089	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Creatinine	0	0.0501973129483979	MP:0005328|MP:0005553|MP:0005554	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Glucose	0	0.484274233952465	MP:0005559|MP:0000188|MP:0005560	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	HDL-cholesterol	0	0.00759023225913347	MP:0000184|MP:0000186|MP:0001556	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	LDL-cholesterol	0	0.270011573244893	MP:0000183|MP:0000181|MP:0000182	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Lactate dehydrogenase	0	0.470141460381701	MP:0011972|MP:0011970|MP:0011971	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Phosphorus	0	0.710440812683301	MP:0001566|MP:0001565|MP:0000198	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Total cholesterol	0	0.000495298112515807	MP:0000180|MP:0005178|MP:0005179	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Total protein	0	0.0125501406840218	MP:0011888|MP:0005568|MP:0005567	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.107545537403679	MP:0005565|MP:0005566|MP:0005265	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	1.0	MP:0002075	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	1.0	MP:0002075	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color - head	0	1.0	MP:0002075	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	1.0	MP:0000367	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Ears	0	1.0	MP:0002102	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - shape	0	1.0	MP:0002110	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - size	0	1.0	MP:0002110|MP:0000564	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - number	0	1.0	MP:0000579	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - shape	0	1.0	MP:0000579	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Forepaw - shape	0	1.0	MP:0000572	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	1.0	MP:0000432	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - number	0	0.999999999998784	MP:0002110|MP:0000565|MP:0000562	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - shape	0	1.0	MP:0002110	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - size	0	1.0	MP:0002110|MP:0000564	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - length	0	1.0	MP:0000579	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	0	0.999999999998784	MP:0000579	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - shape	0	1.0	MP:0000579	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Hindlimbs - shape	0	1.0	MP:0000556	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.176219805925344	MP:0001417|MP:0013189|MP:0001415	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	1.0	MP:0002100	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Skin color - back paws	0	1.0	MP:0011239	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Skin color - tail	0	0.621518046789172	MP:0011239	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000443	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	1.0	MP:0002111	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Unexpected behaviors	0	1.0	MP:0004924|MP:0001394|MP:0010323|MP:0001401	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	1.0	MP:0002100	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Cornea	0	1.0	MP:0001312	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Corneal opacity	0	0.0297979199324545	MP:0001314	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Eyelid closure	0	1.0	MP:0005176	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Fusion between cornea and lens	0	1.0	MP:0001307	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Lens	0	1.0	MP:0001303	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Lens Opacity	0	1.0	MP:0001304	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Retinal Blood Vessels	0	0.999999999999773	MP:0002792	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Retinal Blood Vessels Pattern	0	1.0	MP:0010097	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Eye Morphology	Retinal Blood Vessels Structure	0	0.999999999999773	MP:0010097	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Female	0	1.0	MP:0001926	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Male	0	1.0	MP:0001925	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	1	0.333714033159436	MP:0010052|MP:0001515|MP:0010053	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Grip Strength	Forelimb grip strength measurement mean	0	0.845997454323999	MP:0010052|MP:0001515|MP:0010053	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Adrenal gland	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Brain	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Esophagus	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Eye with optic nerve	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Gall bladder	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Heart	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Kidney	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Large intestine	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Liver	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Lung	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Lymph node	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Pancreas	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Skeletal muscle	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Skin	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Small intestine	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Spinal cord	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Spleen	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Stomach	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Thymus	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Thyroid	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Trachea	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Gross Pathology and Tissue Collection	Urinary bladder	0	0.0		KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Heart Weight	Heart weight	0	0.727934256233609	MP:0002833|MP:0004857|MP:0002834	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Hematocrit	0	0.462934605754424	MP:0000208|MP:0002608|MP:0002596	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Hemoglobin	0	0.117722916951366	MP:0005563|MP:0005564|MP:0002874	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Mean cell hemoglobin concentration	0	0.198859969443901	MP:0005641|MP:0005642|MP:0005640	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Mean cell volume	0	0.202924559071496	MP:0000226|MP:0002591|MP:0002590	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Mean corpuscular hemoglobin	0	0.44775954445489	MP:0001589|MP:0005562|MP:0005561	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Mean platelet volume	0	0.422844267100141	MP:0008935|MP:0002599|MP:0002586	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Platelet count	0	0.00756325163806238	MP:0003179|MP:0011898|MP:0005505	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Red blood cell count	0	0.235696749674025	MP:0003131|MP:0001586|MP:0002875	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Hematology	Red blood cell distribution width	0	0.0307666005519407	MP:0010066|MP:0010068|MP:0010067	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Indirect Calorimetry	Respiratory Exchange Ratio	0	0.645883044782793	MP:0010378|MP:0004129|MP:0010379	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Indirect Calorimetry	Total food intake	0	0.146983503701783	MP:0005449|MP:0011940|MP:0011939	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Indirect Calorimetry	Total water intake	0	0.799149595006554	MP:0011942|MP:0011947|MP:0011941	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.819465262636697	MP:0005293|MP:0005292|MP:0005291	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.467397769358846	MP:0013279|MP:0013277|MP:0013278	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.318032187997002	MP:0005293|MP:0005292|MP:0005291	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Open Field	Center permanence time	0	0.306636427895399	MP:0002797|MP:0020870|MP:0001362	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Open Field	Distance travelled - total	0	0.947772059545484	MP:0003313|MP:0001399|MP:0001402	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Open Field	Percentage center time	0	0.306636427896125	MP:0004924	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Open Field	Periphery permanence time	0	0.30662448758817	MP:0002797|MP:0020870|MP:0001362	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Open Field	Whole arena average speed	0	0.926119217059542	MP:0003313|MP:0001399|MP:0001402	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Open Field	Whole arena resting time	0	0.842409633531671	MP:0003313|MP:0001399|MP:0001402	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	Viability Primary Screen	Viability Outcome	0	1.0	MP:0011100|MP:0011110	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Fibula	0	1.0	MP:0002187	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Lordosis	0	1.0	MP:0000162	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Maxilla/Pre-maxilla	0	0.149253818588803	MP:0000455	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Number of digits	0	1.0	MP:0002110|MP:0000565|MP:0000562	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Pelvis	0	1.0	MP:0004509	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Polysyndactylism	0	1.0	MP:0004083	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Scoliosis	0	1.0	MP:0000161	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Shape of spine	0	1.0	MP:0004174	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Skull shape	0	1.0	MP:0000438	KMPC	C57BL/6NTac
+Klf4	Klf4<em1(IMPC)Kmpc>	homozygote	X-ray	Tibia length	0	0.307744725039807	MP:0002764|MP:0000558|MP:0004357	KMPC	C57BL/6NTac

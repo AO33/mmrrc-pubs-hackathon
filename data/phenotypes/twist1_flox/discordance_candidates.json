@@ -1,0 +1,246 @@
+[
+ {
+  "type": "normal_vs_abnormal",
+  "strength": "context",
+  "relation": "no abnormal phenotype detected in some genotypes or backgrounds",
+  "scope": "MODEL",
+  "summary": "no abnormal phenotype detected in 3 row(s); 1 abnormal terms reported elsewhere",
+  "side_a": {
+   "label": "no abnormal phenotype detected",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "homozygous (Twist1 tm2Bhr/tm2Bhr), no Cre",
+     "background": "",
+     "background_basis": "",
+     "stocks": "016842-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:016842-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=16842",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Homozygous: Same as wild-type.",
+     "note": "Floxed allele without Cre; catalog verdict."
+    },
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "heterozygous (Twist1 tm2Bhr/+), no Cre",
+     "background": "",
+     "background_basis": "",
+     "stocks": "016842-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:016842-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=16842",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Heterozygous: Same as wild-type.",
+     "note": "Floxed allele without Cre; catalog verdict."
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "Twist1 conditional null allele (tm2Bhr), no Cre",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17868088",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17868088/",
+     "authors": "Chen YT et al.",
+     "year": "2007",
+     "snippet": "a Twist1 conditional null allele in mice that functions like a wild-type allele but can be converted to a null allele upon Cre-mediated recombination",
+     "note": "Un-recombined floxed allele is wild-type-like."
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [
+    "016842-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Twist1 conditional null allele (tm2Bhr), no Cre",
+    "heterozygous (Twist1 tm2Bhr/+), no Cre",
+    "homozygous (Twist1 tm2Bhr/tm2Bhr), no Cre"
+   ],
+   "sources": [
+    "Literature",
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "abnormal phenotypes",
+   "background_families": [
+    "129+C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0005390",
+     "mp_label": "skeleton phenotype",
+     "status": "PRESENT",
+     "genotype": "Twist1<tm2Bhr>/Twist1<tm2Bhr>",
+     "background": "involves: 129S7/SvEvBrd * C57BL/6J",
+     "background_basis": "as curated by MGI",
+     "stocks": "016842-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17868088",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17868088/",
+     "authors": "Chen YT et al.",
+     "year": "2007",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "involves: 129S7/SvEvBrd * C57BL/6J"
+   ],
+   "stocks": [
+    "016842-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Twist1<tm2Bhr>/Twist1<tm2Bhr>"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature",
+   "MMRRC catalog"
+  ],
+  "explained_by": [],
+  "triage": "context"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "genotype:tamoxifeninducibletwist1knockout",
+  "summary": "abnormal systemic arterial blood pressure reported absent; more specific findings present: decreased systemic arterial blood pressure",
+  "present_terms": [
+   {
+    "mp_id": "MP:0002843",
+    "mp_label": "decreased systemic arterial blood pressure",
+    "relation": "narrower",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0002843",
+     "mp_label": "decreased systemic arterial blood pressure",
+     "status": "PRESENT",
+     "genotype": "tamoxifen-inducible Twist1 knockout",
+     "background": "B6;129S7 (mixed)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "016842-UNC",
+     "sex": "female",
+     "age": "",
+     "condition": "tamoxifen",
+     "reference": "PMID:23906809",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23906809/",
+     "authors": "Xu Y et al.",
+     "year": "2013",
+     "snippet": "The knockout also did not alter blood pressure in males, although it slightly reduced blood pressure in females",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "B6;129S7 (mixed)"
+   ],
+   "stocks": [
+    "016842-UNC"
+   ],
+   "sexes": [
+    "female"
+   ],
+   "genotypes": [
+    "tamoxifen-inducible Twist1 knockout"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal systemic arterial blood pressure (MP:0000230)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0000230",
+     "mp_label": "abnormal systemic arterial blood pressure",
+     "status": "ABSENT",
+     "genotype": "tamoxifen-inducible Twist1 knockout",
+     "background": "B6;129S7 (mixed)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "016842-UNC",
+     "sex": "male",
+     "age": "",
+     "condition": "tamoxifen",
+     "reference": "PMID:23906809",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23906809/",
+     "authors": "Xu Y et al.",
+     "year": "2013",
+     "snippet": "The knockout also did not alter blood pressure in males, although it slightly reduced blood pressure in females",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "B6;129S7 (mixed)"
+   ],
+   "stocks": [
+    "016842-UNC"
+   ],
+   "sexes": [
+    "male"
+   ],
+   "genotypes": [
+    "tamoxifen-inducible Twist1 knockout"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "sex"
+  ],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [
+   "one paper reports both sides (two ages, sexes or conditions of one study)"
+  ],
+  "triage": "probably explained"
+ }
+]

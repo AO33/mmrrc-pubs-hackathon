@@ -215,12 +215,28 @@
     "label": "Ifnar1<tm1Agt>",
     "obsolete": false
   },
+  "MGI:2182919": {
+    "label": "F2rl3<tm1.1Cgh>",
+    "obsolete": false
+  },
+  "MGI:2183917": {
+    "label": "Klf4<tm1Khk>",
+    "obsolete": false
+  },
   "MGI:2672831": {
     "label": "Tg(APPSwe,tauP301L)1Lfa",
     "obsolete": false
   },
   "MGI:3524957": {
     "label": "Tg(APPswe,PSEN1dE9)85Dbo",
+    "obsolete": false
+  },
+  "MGI:3605892": {
+    "label": "Smarca4<tm1.2Pcn>",
+    "obsolete": false
+  },
+  "MGI:3641203": {
+    "label": "Tg(Tyr-cre/ERT2)13Bos",
     "obsolete": false
   },
   "MGI:3693208": {
@@ -231,8 +247,32 @@
     "label": "Tg(Thy1-APPSwDutIowa)BWevn",
     "obsolete": false
   },
+  "MGI:3768516": {
+    "label": "Twist1<tm2Bhr>",
+    "obsolete": false
+  },
+  "MGI:3849080": {
+    "label": "Tg(Foxp3-HBEGF/EGFP)23.2Spar",
+    "obsolete": false
+  },
+  "MGI:3852395": {
+    "label": "Mrgprd<tm1.1(cre)And>",
+    "obsolete": false
+  },
+  "MGI:4442647": {
+    "label": "Ugcg<tm4Rlp>",
+    "obsolete": false
+  },
   "MGI:5510417": {
     "label": "Scn1a<tm1Kea>",
+    "obsolete": false
+  },
+  "MGI:5645358": {
+    "label": "Nras<tm1.1Nesh>",
+    "obsolete": false
+  },
+  "MGI:7529623": {
+    "label": "Itga8<tm1.1(cre/ERT2)Jomm>",
     "obsolete": false
   },
   "MGI:88059": {

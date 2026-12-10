@@ -136,6 +136,7 @@ def parse_sds(html: str, mmrrc_id: int) -> dict:
     record["all_page_pmids"] = sorted(set(PMID_RE.findall(" ".join(lines[start:]))), key=int)
     record["mgi_alleles_on_page"] = sorted(set(MGI_ALLELE_RE.findall(html)))
     record["mgi_markers_on_page"] = sorted(set(MGI_MARKER_RE.findall(html)))
+    record["mp_annotations"] = parse_mp_annotations(html)
     gqc = re.search(r'href="([^"]*GQC_Report\.pdf[^"]*)"', html)
     record["gqc_report_url"] = f"https://www.mmrrc.org{gqc.group(1)}" if gqc else ""
 
@@ -148,6 +149,73 @@ def parse_sds(html: str, mmrrc_id: int) -> dict:
     stocks.discard(f"{mmrrc_id:06d}")
     record["equivalent_jax_stocks_detected"] = sorted(stocks)
     return record
+
+
+def parse_mp_annotations(html: str) -> list[dict]:
+    """The "Mammalian Phenotype Terms" table of a Strain Detail Sheet.
+
+    The catalog shows MGI's phenotype annotations for the strain's alleles,
+    grouped by genotype: each block is headed "Allelic Composition: ...
+    (Genetic Background: ...)" and lists terms under body-system headings,
+    each with its MP identifier and the paper it was curated from. A term is
+    repeated under every system it belongs to; it is kept once here, with the
+    systems joined.
+    """
+    soup = BeautifulSoup(html, "lxml")
+    out: list[dict] = []
+    seen: dict[tuple, dict] = {}
+    for block in soup.select("div.mp-div"):
+        title = block.select_one("div.title")
+        head = _clean(title.get_text(" ")) if title else ""
+        match = re.match(r"Allelic Composition:\s*(.*?)\s*\(Genetic Background:\s*(.*?)\s*\)\s*$", head)
+        composition, background = (match.group(1), match.group(2)) if match else (head, "")
+        # Superscripts are flattened with a space ("Scn1a tm1Kea"); write them the MGI way.
+        composition = _allele_text(title, "Allelic Composition:", "(Genetic Background:") if title else composition
+        background = _allele_text(title, "(Genetic Background:", None).rstrip(") ").strip() if title else background
+        system = ""
+        for item in block.select("ul.mp-list li"):
+            bold = item.find("b", recursive=False)
+            if bold is not None and not item.find("a"):
+                system = _clean(bold.get_text(" "))
+                continue
+            text = _clean(item.get_text(" "))
+            mp = re.search(r"MP:\d{7}", text)
+            label = _clean(text.split("[")[0])
+            pmid = PMID_RE.search(text)
+            jnum = re.search(r"J:\d+", text)
+            key = (composition, background, mp.group(0) if mp else label, pmid.group(1) if pmid else "")
+            if key in seen:
+                if system and system not in seen[key]["systems"]:
+                    seen[key]["systems"].append(system)
+                continue
+            entry = {
+                "allelic_composition": composition,
+                "genetic_background": background,
+                "systems": [system] if system else [],
+                "mp_id": mp.group(0) if mp else "",
+                "mp_label": label,
+                "pmid": pmid.group(1) if pmid else "",
+                "mgi_reference": jnum.group(0) if jnum else "",
+            }
+            seen[key] = entry
+            out.append(entry)
+    return out
+
+
+def _allele_text(node, after: str, before: str | None) -> str:
+    """Text of a heading with superscripts written as ``<...>``, between two markers."""
+    parts = []
+    for child in node.descendants:
+        if getattr(child, "name", None) == "sup":
+            parts.append(f"<{child.get_text()}>")
+        elif isinstance(child, str) and (child.parent is None or child.parent.name != "sup"):
+            parts.append(str(child))
+    text = _clean("".join(parts))
+    if after in text:
+        text = text.split(after, 1)[1]
+    if before and before in text:
+        text = text.split(before, 1)[0]
+    return text.strip()
 
 
 def fetch_sds(mmrrc_id: int) -> dict:

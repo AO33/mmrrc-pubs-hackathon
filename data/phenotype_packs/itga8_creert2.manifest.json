@@ -1,0 +1,134 @@
+[
+ {
+  "pmid": "36424917",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited paper naming the model in its title",
+   "most cited",
+   "modifier: sex",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "37561588",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "recent and cited",
+   "topic: Aortic Aneurysm",
+   "topic: Aortic Aneurysm, Abdominal"
+  ]
+ },
+ {
+  "pmid": "36714313",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "modifier: sex",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "39625782",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited",
+   "topic: Myocytes, Smooth Muscle",
+   "topic: Muscle, Smooth, Vascular",
+   "topic: Transcription Factors",
+   "topic: Blood Pressure",
+   "topic: DNA-Binding Proteins",
+   "topic: Circadian Rhythm"
+  ]
+ },
+ {
+  "pmid": "37289544",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: transgene / allele behaviour",
+   "recent and cited",
+   "topic: Myocytes, Smooth Muscle"
+  ]
+ },
+ {
+  "pmid": "37927241",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "recent and cited",
+   "topic: Urinary Bladder",
+   "topic: Intracellular Signaling Peptides and Proteins"
+  ]
+ },
+ {
+  "pmid": "40081573",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "recent and cited",
+   "topic: Aortic Aneurysm"
+  ]
+ },
+ {
+  "pmid": "42549503",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2026",
+  "stock_citations": {
+   "69930": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "cites stock 069930-UNC",
+   "modifier: age / time course",
+   "recent and cited",
+   "topic: Myocytes, Smooth Muscle",
+   "topic: Muscle, Smooth, Vascular",
+   "topic: Muscle Proteins",
+   "topic: Coronary Artery Disease"
+  ]
+ }
+]

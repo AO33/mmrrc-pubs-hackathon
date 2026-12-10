@@ -1,0 +1,49 @@
+[
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The conditional LSL-NrasQ61R allele produces different disease depending on which Cre lineage activates it. In melanocytes (Tyr-creERT2 + topical 4-OHT) it drives cutaneous melanoma and metastasis (MMRRC:043604-UNC, PMID:25252692, PMID:35672316). Activated in endothelial cells it instead causes thrombocytopenia, splenomegaly and hypervascular lesions (PMID:38711167), and in Lyve1+ lymphatic/endothelial cells it causes embryonic edema, abnormal lymphatic vessels, hepatic vascular defects and embryonic lethality by E18.5 (PMID:39723841) - modelling kaposiform lymphangiomatosis rather than melanoma.",
+  "phenotypes": [
+   "MP:0010322",
+   "MP:0001272",
+   "MP:0003179",
+   "MP:0000691",
+   "MP:0001879",
+   "MP:0001785",
+   "MP:0009820",
+   "MP:0008762"
+  ],
+  "references": [
+   "MMRRC:043604-UNC",
+   "PMID:25252692",
+   "PMID:35672316",
+   "PMID:38711167",
+   "PMID:39723841"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "A provenance difference, not a reported phenotype difference. The catalog stock 043604-UNC is an incipient congenic on mixed C57BL/6 still carrying 129P2/OlaHsd donor segments (GQC: donor on chr 2, 3, 8, 9). PMID:38711167 and PMID:39723841 re-derived the LSL-NrasQ61R allele from this stock onto C57BL6/J by IVF/crossing before combining it with non-melanocyte Cre drivers; neither paper compares phenotypes across backgrounds.",
+  "phenotypes": [
+   "MP:0010322"
+  ],
+  "references": [
+   "MMRRC:043604-UNC",
+   "PMID:38711167",
+   "PMID:39723841"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Part 2 of this pack is almost entirely false matches on the shared Tyr-CreERT2 driver transgene Tg(Tyr-cre/ERT2)13Bos: the melanoma models studied are driven by Braf(V600E)/Pten, Kras, Nf1/Braf, RAC1P29S or other alleles, not by the Nras<tm1.1Nesh> Q61R knock-in, so none report a standalone phenotype of this model's mouse. The only paper using the Nras<tm1.1Nesh> allele is PMID:27135738, and there it is only a modifier crossed onto an Ezh2(Y641F) model, where mutant Nras - unlike mutant Braf - did not further accelerate melanoma; this is a lead on Nras-vs-Braf cooperativity but rests on a single comparison in a compound cross, not a direct Nras Q61R phenotype.",
+  "phenotypes": [
+   "MP:0010275",
+   "MP:0010322"
+  ],
+  "references": [
+   "PMID:27135738"
+  ],
+  "part": "part2"
+ }
+]

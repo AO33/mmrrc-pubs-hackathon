@@ -1,0 +1,1045 @@
+model: app_ps1
+part: part2
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-09"
+  notes: >-
+    Quotes are from titles and abstracts only. Rows whose baseline is stated inside a
+    treatment sentence say so in `note`. Abstracts that give only a treatment effect on
+    plaque load or on other measures are under no_phenotype. `sex` is filled only when the
+    abstract states it; a sex given only in the full-text lines of the pack is in `note`.
+    Adult hippocampal neurogenesis, aortic stiffness, activities of daily living and the
+    sickness response to lipopolysaccharide have no MP term and are given without an identifier.
+annotations:
+  # ------------------------------------------------------------------ [41] PMID:34405526
+  - mp_id: MP:0002063
+    mp_label: abnormal learning/memory/conditioning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "B6C3"
+    reference: PMID:34405526
+    snippet: "Curcumin improves memory deficits by inhibiting HMGB1-RAGE/TLR4-NF-κB signalling pathway in APPswe/PS1dE9 transgenic mice hippocampus."
+    note: "baseline deficit named in the title of a treatment study (Morris water maze and Y-maze); full text says male B6C3-Tg(APPswe,PSEN1dE9)85Dbo/NJU mice"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "B6C3"
+    reference: PMID:34405526
+    snippet: "amyloid plaques detected with thioflavin-S staining in transgenic mice hippocampus were not affected by curcumin treatment"
+    note: "hippocampus; full text says male mice"
+
+  # ------------------------------------------------------------------ [43] PMID:33843674 (review)
+  - mp_id: MP:0002272
+    mp_label: abnormal nervous system electrophysiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    reference: PMID:33843674
+    snippet: "APPswe/PS1dE9 mice, which are able to reproduce features of amyloid-β (Aβ) plaque formations as well as neuronal dysfunction as reflected in electrophysiological recordings of neuronal hyperexcitability"
+    note: "from a review; neuronal hyperexcitability has no MP term of its own"
+
+  # ------------------------------------------------------------------ [48] PMID:24574965
+  - mp_label: decreased adult hippocampal neurogenesis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe-PS1ΔE9 double transgenic"
+    reference: PMID:24574965
+    snippet: "a double transgenic APPswe-PS1ΔE9 mouse model of Alzheimer's disease (AD), which shows decreased levels of neurogenesis in the SGZ"
+    note: "subgranular zone of the dentate gyrus; MP has no term for adult neurogenesis (compare MP:0004981 in PMID:34824314)"
+
+  # ------------------------------------------------------------------ [50] PMID:29802260
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1ΔE9 transgenic (hemizygous)"
+    background: "B6C3 (transgenic males crossed with B6C3 wild-type females)"
+    sex: male
+    age: "age-related; tested at 7 and 13 months"
+    reference: PMID:29802260
+    snippet: "As compared to their wild-type (WT) littermates, Tg mice displayed age-related deficits in spatial water maze tasks and alterations in brain arginine metabolism."
+    note: "the abstract places the 7-month time point 'prior to major behavioural impairment'"
+  - mp_id: MP:0013242
+    mp_label: abnormal amino acid metabolism
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1ΔE9 transgenic (hemizygous)"
+    background: "B6C3 (transgenic males crossed with B6C3 wild-type females)"
+    sex: male
+    age: "7 months (plasma); brain changes age-related"
+    reference: PMID:29802260
+    snippet: "the plasma arginine metabolic profile was markedly altered in 7-month Tg mice prior to major behavioural impairment"
+    note: "arginine metabolic profile (arginine and its metabolites, including putrescine and spermine) in plasma and brain"
+
+  # ------------------------------------------------------------------ [51] PMID:26257600
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6C3"
+    reference: PMID:26257600
+    snippet: "While the APP/PS1 transgenic mouse model recapitulates the hallmark amyloid-beta plaque pathology of AD, it does so in a different neuronal mileu than humans."
+  - mp_id: MP:0020365
+    mp_label: increased brain iron level
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6C3"
+    reference: PMID:26257600
+    snippet: "an association between focal iron deposition and Aβ plaques is found ubiquitously throughout the AD tissue and is not observed in the APP/PS1 mouse model"
+    note: "focal iron deposition at plaques, as seen in human AD tissue, was looked for by histology and not observed"
+
+  # ------------------------------------------------------------------ [53] PMID:34824314
+  - mp_id: MP:0004981
+    mp_label: decreased neuronal precursor cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    age: "8-month-old mice studied over 4 weeks"
+    reference: PMID:34824314
+    snippet: "it strongly increased neural progenitors, neuroblasts and newborn immature neurons, cell populations that were decreased in APP/PS1 mice compared to age-matched wild-type mice"
+    note: "hippocampal dentate gyrus; full text says female mice were used"
+
+  # ------------------------------------------------------------------ [55] PMID:36122793
+  - mp_id: MP:0001745
+    mp_label: increased circulating corticosterone level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: both
+    age: "2 to 10 months"
+    condition: "predator odor exposure"
+    reference: PMID:36122793
+    snippet: "Overall, transgenic mice had higher post-stressor, but not baseline, corticosterone than non-transgenic mice"
+  - mp_id: MP:0001745
+    mp_label: increased circulating corticosterone level
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: both
+    age: "2 to 10 months"
+    reference: PMID:36122793
+    snippet: "Overall, transgenic mice had higher post-stressor, but not baseline, corticosterone than non-transgenic mice"
+    note: "baseline, without the stressor"
+  - mp_id: MP:0001402
+    mp_label: decreased locomotor activity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: female
+    age: "with age, between 2 and 10 months"
+    reference: PMID:36122793
+    snippet: "Behavior in the open field test primarily showed decreased locomotion with age, and this was pronounced in transgenic females."
+    note: "an age-related decrease in open-field locomotion, pronounced in transgenic females"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: female
+    age: "2 to 10 months"
+    condition: "predator odor exposure"
+    reference: PMID:36122793
+    snippet: "Anxiety-like behaviors in the light dark test were exacerbated following predator odor, and female transgenic mice were the most impacted."
+    note: "the abstract concludes that transgenic mice 'do not differ robustly' from non-transgenic littermates in behavioral measures"
+  - mp_id: MP:0001458
+    mp_label: abnormal object recognition memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: both
+    age: "2 to 10 months"
+    reference: PMID:36122793
+    snippet: "Performance on the NOR did not differ significantly between genotypes."
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswePS1dE9 transgenic"
+    sex: both
+    age: "2 to 10 months"
+    reference: PMID:36122793
+    snippet: "Our data suggest that despite Aβ accumulation in the hippocampus and cortex, male and female APPswePS1dE9 transgenic mice do not differ robustly from their non-transgenic littermates in physiological, endocrine, and behavioral measures at the range of ages studied here."
+    note: "hippocampus and cortex; Aβ concentrations were higher in transgenic females than in transgenic males"
+
+  # ------------------------------------------------------------------ [56] PMID:27350344
+  - mp_label: declined activities of daily living
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: female
+    age: "5 months at the start of a 30 day treatment"
+    reference: PMID:27350344
+    snippet: "may therefore improve the declined activity of daily living skill in APPswe/PS1dE9 transgenic mice"
+    note: "baseline deficit stated in a treatment sentence; the abstract does not name the test; no MP term"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: female
+    age: "5 months at the start of a 30 day treatment"
+    reference: PMID:27350344
+    snippet: "After a 30 day oral administration to 5 month-old female APPswe/PS1dE9 transgenic mice, we found that HE-My and its ethanol extracts (HE-Et) attenuated cerebral Aβ plaque burden."
+    note: "baseline stated in a treatment sentence"
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: female
+    age: "5 months at the start of a 30 day treatment"
+    reference: PMID:27350344
+    snippet: "the number of plaque-activated microglia and astrocytes in cerebral cortex and hippocampus were diminished"
+    note: "baseline stated in a treatment sentence; plaque-activated microglia in cerebral cortex and hippocampus"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    sex: female
+    age: "5 months at the start of a 30 day treatment"
+    reference: PMID:27350344
+    snippet: "the number of plaque-activated microglia and astrocytes in cerebral cortex and hippocampus were diminished"
+    note: "baseline stated in a treatment sentence; plaque-activated astrocytes in cerebral cortex and hippocampus"
+
+  # ------------------------------------------------------------------ [57] PMID:29258283
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "C57BL/6 (transgenic males bred with C57BL/6 females)"
+    age: "about 21 weeks (treatment from 14 weeks for 7 weeks)"
+    reference: PMID:29258283
+    snippet: "The plaque deposition, however, was not significantly affected by Astragalus membranaceus-polysaccharides administration."
+    note: "all mice were on high-fat diet plus low-dose streptozotocin; the abstract places 10 weeks 'prior to the appearance of senile plaques' (not a measurement, so no ABSENT row)"
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "C57BL/6 (transgenic males bred with C57BL/6 females)"
+    age: "about 21 weeks (treatment from 14 weeks for 7 weeks)"
+    condition: "high-fat diet plus low-dose streptozotocin"
+    reference: PMID:29258283
+    snippet: "metabolic stress-elicited astrogliosis and microglia activation in the vicinity of plaques was also diminished by Astragalus membranaceus-polysaccharides administration"
+    note: "in the vicinity of plaques; stated in a treatment sentence"
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "C57BL/6 (transgenic males bred with C57BL/6 females)"
+    age: "about 21 weeks (treatment from 14 weeks for 7 weeks)"
+    condition: "high-fat diet plus low-dose streptozotocin"
+    reference: PMID:29258283
+    snippet: "metabolic stress-elicited astrogliosis and microglia activation in the vicinity of plaques was also diminished by Astragalus membranaceus-polysaccharides administration"
+    note: "in the vicinity of plaques; stated in a treatment sentence"
+
+  # ------------------------------------------------------------------ [58] PMID:30096853
+  - mp_id: MP:0005331
+    mp_label: insulin resistance
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "high-fat diet for 10 weeks"
+    reference: PMID:30096853
+    snippet: "APP/PS1 mice developed insulin resistance and, consequently, impaired glucose homeostasis after 10 weeks on HFD."
+    note: "the title calls insulin and leptin resistance 'augmented' in high-fat-diet-fed transgenic mice"
+  - mp_id: MP:0002078
+    mp_label: abnormal glucose homeostasis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "high-fat diet for 10 weeks"
+    reference: PMID:30096853
+    snippet: "APP/PS1 mice developed insulin resistance and, consequently, impaired glucose homeostasis after 10 weeks on HFD."
+  - mp_id: MP:0001433
+    mp_label: polyphagia
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "chronic high-fat diet"
+    reference: PMID:30096853
+    snippet: "Chronic HFD induced hyperphagia, with limited effects on basal metabolic rates in APP/PS1 transgenic mice."
+  - mp_id: MP:0014441
+    mp_label: decreased response to leptin
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "chronic high-fat diet"
+    reference: PMID:30096853
+    snippet: "leptin failed to suppress the food intake of HFD APP/PS1 transgenic mice"
+  - mp_id: MP:0005658
+    mp_label: increased susceptibility to diet-induced obesity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "high-fat diet"
+    reference: PMID:30096853
+    snippet: "We previously demonstrated that glycemic dysregulation and obesity are augmented in high fat diet (HFD)-treated APPswe/PS1dE9 (APP/PS1) transgenic mice."
+    note: "restates the authors' earlier finding; this study adds 'exacerbated obesity' before hypothalamic amyloid pathology"
+  - mp_id: MP:0008596
+    mp_label: increased circulating interleukin-6 level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "high-fat diet"
+    reference: PMID:30096853
+    snippet: "cortical neuroinflammation and the level of serum Aβ and IL-6 were significantly elevated"
+    note: "serum IL-6; the comparison group is not named in the abstract"
+  - mp_id: MP:0006082
+    mp_label: CNS inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 transgenic"
+    condition: "high-fat diet"
+    reference: PMID:30096853
+    snippet: "cortical neuroinflammation and the level of serum Aβ and IL-6 were significantly elevated"
+    note: "cortical neuroinflammation; the comparison group is not named in the abstract"
+
+  # ------------------------------------------------------------------ [59] PMID:26244977
+  - mp_id: MP:0002628
+    mp_label: hepatic steatosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "C57BL/6J (transgenic males bred with wild-type C57BL/6J females)"
+    age: "early (prodromal) stage"
+    condition: "high-fat diet plus streptozotocin (HFSTZ)"
+    reference: PMID:26244977
+    snippet: "HFSTZ-treated APPswe/PS1dE9 transgenic mice exhibited worse metabolic stresses related to diabesity, while serum β-amyloid levels were elevated and hepatic steatosis became apparent."
+    note: "worse than in HFSTZ-treated wild type (significant treatment x genotype interaction); full text says male mice"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "C57BL/6J (transgenic males bred with wild-type C57BL/6J females)"
+    age: "early (prodromal) stage"
+    condition: "high-fat diet plus streptozotocin (HFSTZ)"
+    reference: PMID:26244977
+    snippet: "HFSTZ-treated APPswe/PS1dE9 transgenic mice exhibited worse metabolic stresses related to diabesity, while serum β-amyloid levels were elevated and hepatic steatosis became apparent."
+    note: "serum amyloid beta; full text says male mice"
+  - mp_id: MP:0005658
+    mp_label: increased susceptibility to diet-induced obesity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic"
+    background: "C57BL/6J (transgenic males bred with wild-type C57BL/6J females)"
+    age: "early (prodromal) stage"
+    condition: "high-fat diet plus streptozotocin (HFSTZ)"
+    reference: PMID:26244977
+    snippet: "Our data suggests that the interplay between genetic background of AD and HFSTZ-induced metabolic stresses contributes to the development of obesity and hepatic steatosis."
+    note: "'genetic background of AD' here means the transgenic genotype, not the strain background; full text says male mice"
+
+  # ------------------------------------------------------------------ [60] PMID:38862757
+  - mp_id: MP:0004003
+    mp_label: abnormal vascular endothelial cell physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    sex: both
+    age: "prior to the onset of amyloid pathology"
+    reference: PMID:38862757
+    snippet: "We observed that endothelial dysfunction occurred prior to the onset of amyloid pathology irrespective of sex."
+    note: "full text: controls were age-matched C57BL/6J mice, not littermates, and the strain is named B6C3 with the number of stock 034832 (see observations)"
+  - mp_label: increased aortic stiffness
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    sex: female
+    age: "during the onset of amyloid pathology"
+    reference: PMID:38862757
+    snippet: "However, during the onset of amyloid pathology, only female APP/PS1 mice had vascular stiffness in the aorta."
+    note: "no MP term for arterial stiffness"
+  - mp_label: increased aortic stiffness
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    sex: male
+    age: "during the onset of amyloid pathology"
+    reference: PMID:38862757
+    snippet: "However, during the onset of amyloid pathology, only female APP/PS1 mice had vascular stiffness in the aorta."
+    note: "no MP term for arterial stiffness"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    sex: female
+    age: "during the onset of amyloid pathology"
+    reference: PMID:38862757
+    snippet: "There was elevated Aβ deposition which colocalized with endothelial cells in the hippocampus from female APP/PS1 mice."
+    note: "hippocampus, colocalized with endothelial cells; the conclusion says 'female but not male'"
+
+  # ------------------------------------------------------------------ [61] PMID:37971654
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1DE9"
+    reference: PMID:37971654
+    snippet: "THz waves treatment significantly improved the cognitive impairment and alleviated AD neuropathology including Aβ deposition and tau hyperphosphorylation in the AD mice"
+    note: "baseline stated in a treatment sentence; full text says male mice"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1DE9"
+    reference: PMID:37971654
+    snippet: "THz waves treatment significantly improved the cognitive impairment and alleviated AD neuropathology including Aβ deposition and tau hyperphosphorylation in the AD mice"
+    note: "baseline stated in a treatment sentence; full text says male mice"
+  - mp_id: MP:0021015
+    mp_label: increased tau protein phosphorylation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1DE9"
+    reference: PMID:37971654
+    snippet: "THz waves treatment significantly improved the cognitive impairment and alleviated AD neuropathology including Aβ deposition and tau hyperphosphorylation in the AD mice"
+    note: "baseline stated in a treatment sentence; full text says male mice"
+  - mp_id: MP:0008948
+    mp_label: decreased neuron number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1DE9"
+    reference: PMID:37971654
+    snippet: "THz waves treatment effectively attenuated mitochondrial impairment, neuroinflammation, and neuronal loss in the AD mouse brain"
+    note: "baseline stated in a treatment sentence; full text says male mice"
+  - mp_id: MP:0006082
+    mp_label: CNS inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPSWE/PS1DE9"
+    reference: PMID:37971654
+    snippet: "THz waves treatment effectively attenuated mitochondrial impairment, neuroinflammation, and neuronal loss in the AD mouse brain"
+    note: "baseline stated in a treatment sentence; full text says male mice"
+
+  # ------------------------------------------------------------------ [62] PMID:37108131
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 (hemizygous)"
+    background: "hemizygous males crossed with wild-type B6C3F1/J females"
+    sex: female
+    age: "9 months"
+    reference: PMID:37108131
+    snippet: "These animals showed learning and memory deficits in the Morris water maze, increased thigmotaxis and anxiety-like behavior and showed signs of fear generalization."
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 (hemizygous)"
+    background: "hemizygous males crossed with wild-type B6C3F1/J females"
+    sex: female
+    age: "9 months"
+    reference: PMID:37108131
+    snippet: "These animals showed learning and memory deficits in the Morris water maze, increased thigmotaxis and anxiety-like behavior and showed signs of fear generalization."
+  - mp_id: MP:0002797
+    mp_label: increased thigmotaxis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 (hemizygous)"
+    background: "hemizygous males crossed with wild-type B6C3F1/J females"
+    sex: female
+    age: "9 months"
+    reference: PMID:37108131
+    snippet: "These animals showed learning and memory deficits in the Morris water maze, increased thigmotaxis and anxiety-like behavior and showed signs of fear generalization."
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 (hemizygous)"
+    background: "hemizygous males crossed with wild-type B6C3F1/J females"
+    sex: female
+    age: "9 months"
+    reference: PMID:37108131
+    snippet: "These animals showed learning and memory deficits in the Morris water maze, increased thigmotaxis and anxiety-like behavior and showed signs of fear generalization."
+    note: "also 'signs of fear generalization'"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1 (hemizygous)"
+    background: "hemizygous males crossed with wild-type B6C3F1/J females"
+    sex: female
+    age: "9 months"
+    reference: PMID:37108131
+    snippet: "Long-term potentiation (LTP) was decreased in the prefrontal cortex (PFC), but not in the CA1 hippocampus or amygdala."
+    note: "prefrontal cortex"
+  - mp_id: MP:0001473
+    mp_label: reduced long-term potentiation
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APP/PS1 (hemizygous)"
+    background: "hemizygous males crossed with wild-type B6C3F1/J females"
+    sex: female
+    age: "9 months"
+    reference: PMID:37108131
+    snippet: "Long-term potentiation (LTP) was decreased in the prefrontal cortex (PFC), but not in the CA1 hippocampus or amygdala."
+    note: "CA1 hippocampus and amygdala"
+
+  # ------------------------------------------------------------------ [63] PMID:33384577
+  - mp_id: MP:0012307
+    mp_label: impaired spatial learning
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6C3"
+    age: "early stage (the preceding sentence names 2 months)"
+    reference: PMID:33384577
+    snippet: "APP/PS1 mice displayed a higher number of unsuccessful trials during the initial days of training, unlike their wild-type counterparts."
+    note: "mild and transient: learning reached wild-type levels in the later days of training. Strain named B6C3-Tg(APPswe/PS1dE9)85Dbo/J in the full text but with the JAX number of the C57BL/6J congenic (005864)"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6C3"
+    age: "2 months"
+    reference: PMID:33384577
+    snippet: "Conventional behavioral analysis using this model indicates that spatial memory is intact at 2 months of age."
+    note: "result of conventional water-maze analysis; the sentence may describe earlier work as well as this study"
+
+  # ------------------------------------------------------------------ [64] PMID:25933409
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DBA/2J.APPswePSEN1de9"
+    background: "DBA/2J"
+    age: "2-3 months"
+    reference: PMID:25933409
+    snippet: "DBA/2J.APPswePSEN1de9 mice are significantly more prone to premature lethality, likely to due to lethal seizures, compared to B6.APPswePSEN1de9 mice-70% of DBA/2J.APPswePSEN1de9 mice die between 2-3 months of age"
+  - mp_id: MP:0000947
+    mp_label: convulsive seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DBA/2J.APPswePSEN1de9"
+    background: "DBA/2J"
+    reference: PMID:25933409
+    snippet: "DBA/2J genetic background exacerbates spontaneous lethal seizures but lessens amyloid deposition in a mouse model of Alzheimer's disease."
+    note: "spontaneous lethal seizures; term as curated by MGI from this paper"
+  - mp_id: MP:0000947
+    mp_label: convulsive seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.APPswePSEN1de9"
+    background: "C57BL/6J"
+    reference: PMID:25933409
+    snippet: "DBA/2J genetic background exacerbates spontaneous lethal seizures but lessens amyloid deposition in a mouse model of Alzheimer's disease."
+    note: "implied by 'exacerbates': seizures also occur on C57BL/6J (stock 034832), less often than on DBA/2J; MGI curates convulsive seizures for the B6.Cg genotype from this paper"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.APPswePSEN1de9"
+    background: "C57BL/6J"
+    age: "6 months"
+    reference: PMID:25933409
+    snippet: "Of the DBA/2J.APPswePSEN1de9 mice that survived to 6 months of age, plaque deposition was greatly reduced compared to age-matched B6.APPswePSEN1de9 mice."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DBA/2J.APPswePSEN1de9"
+    background: "DBA/2J"
+    age: "6 months"
+    reference: PMID:25933409
+    snippet: "Of the DBA/2J.APPswePSEN1de9 mice that survived to 6 months of age, plaque deposition was greatly reduced compared to age-matched B6.APPswePSEN1de9 mice."
+    note: "present but greatly reduced compared with C57BL/6J; only survivors could be examined"
+
+  # ------------------------------------------------------------------ [65] PMID:36976741
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9/Blg subline"
+    background: "CH3 (as printed) crossed with C57Bl6/Chg"
+    reference: PMID:36976741
+    snippet: "No difference in offspring's survival and fertility was observed in the subline compared to wild-type control mice."
+  - mp_id: MP:0001921
+    mp_label: reduced fertility
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9/Blg subline"
+    background: "CH3 (as printed) crossed with C57Bl6/Chg"
+    reference: PMID:36976741
+    snippet: "No difference in offspring's survival and fertility was observed in the subline compared to wild-type control mice."
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9/Blg subline"
+    background: "CH3 (as printed) crossed with C57Bl6/Chg"
+    age: "progressive during aging"
+    reference: PMID:36976741
+    snippet: "Histological analysis of the brain in the APPswe/PS1dE9/Blg line confirmed the main neuromorphological features of AD and showed that amyloid plaques progressively increase in number and size during aging."
+
+  # ------------------------------------------------------------------ [68] PMID:21300523
+  - mp_id: MP:0004994
+    mp_label: abnormal brain wave pattern
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APdE9"
+    reference: PMID:21300523
+    snippet: "Spontaneous epileptiform discharges in a mouse model of Alzheimer's disease are suppressed by antiepileptic drugs that block sodium channels."
+    note: "spontaneous electrographic epileptiform discharges on video-EEG; baseline named in the title of a treatment study"
+  - mp_id: MP:0002064
+    mp_label: seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APdE9"
+    reference: PMID:21300523
+    snippet: "have any effect on spontaneous seizures or EDs in APdE9 mice"
+    note: "spontaneous seizures named as the baseline that the drugs were tested against"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APdE9"
+    reference: PMID:21300523
+    snippet: "sodium channel blocking AEDs suppressed epileptiform activity in APdE9 mice with increased amyloid pathology"
+
+  # ------------------------------------------------------------------ [71] PMID:23419740
+  - mp_id: MP:0001399
+    mp_label: hyperactivity
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "APPxPS1 males displayed task-dependent hyperlocomotion and anxiety behaviours and exhibited social recognition memory impairments compared to wild type-like littermates."
+    note: "task-dependent"
+  - mp_id: MP:0001363
+    mp_label: increased anxiety-related response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "APPxPS1 males displayed task-dependent hyperlocomotion and anxiety behaviours and exhibited social recognition memory impairments compared to wild type-like littermates."
+    note: "task-dependent"
+  - mp_id: MP:0021112
+    mp_label: impaired social recognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "APPxPS1 males displayed task-dependent hyperlocomotion and anxiety behaviours and exhibited social recognition memory impairments compared to wild type-like littermates."
+  - mp_id: MP:0001463
+    mp_label: abnormal spatial learning
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "Spatial learning and memory, fear conditioning, and sensorimotor gating were unaffected in APPxPS1 transgenic mice."
+    note: "cheeseboard test, used instead of the Morris water maze"
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "Spatial learning and memory, fear conditioning, and sensorimotor gating were unaffected in APPxPS1 transgenic mice."
+    note: "cheeseboard test, used instead of the Morris water maze"
+  - mp_id: MP:0012317
+    mp_label: impaired conditioning behavior
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "Spatial learning and memory, fear conditioning, and sensorimotor gating were unaffected in APPxPS1 transgenic mice."
+    note: "fear conditioning"
+  - mp_id: MP:0002634
+    mp_label: abnormal sensorimotor gating
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APPxPS1 transgenic"
+    background: "mixed C57BL/6JxC3H/HeJ"
+    sex: male
+    reference: PMID:23419740
+    snippet: "Spatial learning and memory, fear conditioning, and sensorimotor gating were unaffected in APPxPS1 transgenic mice."
+
+  # ------------------------------------------------------------------ [72] PMID:34112929
+  - mp_id: MP:0020448
+    mp_label: increased microglial cell activation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6;C3"
+    sex: female
+    reference: PMID:34112929
+    snippet: "Changes in genes that are indicative of microglial activation were preferentially increased in cells from female APP/PS1 mice"
+    note: "by expression of activation genes in isolated microglia; preferentially in females"
+  - mp_id: MP:0003691
+    mp_label: abnormal microglial cell physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6;C3"
+    sex: female
+    reference: PMID:34112929
+    snippet: "Microglia from female APP/PS1 mice were glycolytic and less phagocytic and associated with increased amyloidosis whereas microglia from males were amoeboid"
+    note: "glycolytic and less phagocytic microglia; the contrast is with males"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6;C3"
+    sex: female
+    reference: PMID:34112929
+    snippet: "Microglia from female APP/PS1 mice were glycolytic and less phagocytic and associated with increased amyloidosis whereas microglia from males were amoeboid"
+    note: "increased amyloidosis in females relative to males"
+  - mp_id: MP:0000136
+    mp_label: abnormal microglial cell morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "B6;C3"
+    sex: male
+    reference: PMID:34112929
+    snippet: "Microglia from female APP/PS1 mice were glycolytic and less phagocytic and associated with increased amyloidosis whereas microglia from males were amoeboid"
+    note: "amoeboid microglia in males"
+
+  # ------------------------------------------------------------------ [73] PMID:33610962
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    background: "backcrossed for 12 generations into a fully congenic 129/SvJ background"
+    sex: female
+    age: "12 months"
+    reference: PMID:33610962
+    snippet: "Mechanistically, female APP/PS1 mice had a higher Amyloid-β plaque load throughout the brain, which is inconsistent with their performance in the IntelliCage."
+    note: "higher plaque load in females than in males; the behavioral results in the abstract are sex differences, not genotype effects"
+
+  # ------------------------------------------------------------------ [75] PMID:22738723
+  - mp_id: MP:0008414
+    mp_label: abnormal spatial reference memory
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    sex: female
+    reference: PMID:22738723
+    snippet: "female mice showed impaired spatial memory performance, higher hippocampal plaque load, altered amyloid precursor protein processing in the CA3 and lower DNA methyltransferase 3a immunoreactivity in the dentate gyrus when compared with male mice of the same age"
+    note: "relative to male APPswe/PS1dE9 mice of the same age, not to wild type; independent of prenatal stress"
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9"
+    sex: female
+    reference: PMID:22738723
+    snippet: "female mice showed impaired spatial memory performance, higher hippocampal plaque load, altered amyloid precursor protein processing in the CA3 and lower DNA methyltransferase 3a immunoreactivity in the dentate gyrus when compared with male mice of the same age"
+    note: "higher hippocampal plaque load in females than in males of the same age"
+
+  # ------------------------------------------------------------------ [76] PMID:27567877
+  - mp_id: MP:0003329
+    mp_label: amyloid beta deposits
+    status: PRESENT
+    attribution: MODEL
+    genotype: "AβPP/PS1"
+    sex: female
+    age: "15 months"
+    reference: PMID:27567877
+    snippet: "The accumulation of amyloid in the cerebellum differentially affects males and females of the AβPP/PS1 transgenic line, which was found to be ten-fold higher in 15-month-old females."
+    note: "cerebellum; present in both sexes, ten-fold higher in females"
+  - mp_id: MP:0002183
+    mp_label: gliosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "AβPP/PS1"
+    age: "older mice"
+    reference: PMID:27567877
+    snippet: "Amyloid-β accumulation was more evident in the molecular layer of the cerebellum, but glia reaction was only observed in the granular layer of the older mice."
+    note: "cerebellar granular layer only"
+
+  # ------------------------------------------------------------------ [77] PMID:31560941
+  - mp_label: abnormal sickness response to lipopolysaccharide
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APP/PS1"
+    sex: both
+    age: "4.5 months"
+    condition: "lipopolysaccharide (100 µg/kg, i.v.)"
+    reference: PMID:31560941
+    snippet: "LPS induced comparable behavioural sickness responses in male and female wild-type and APP/PS1 mice"
+    note: "no genotype difference in sickness behaviour 4 hours after LPS; no MP term. The hippocampal metabolic responses differed by sex and, for pyruvate metabolism, were 'exacerbated in APP/PS1 males'"
+
+  # ------------------------------------------------------------------ [80] PMID:24441878
+  - mp_id: MP:0014114
+    mp_label: abnormal cognition
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic (abstract: 'Alzheimer's disease transgenic mice')"
+    background: "C57BL/6J"
+    age: "9 months"
+    condition: "abdominal surgery under local anesthesia"
+    reference: PMID:24441878
+    snippet: "The surgery induced post-operative elevation in brain β-amyloid (Aβ) levels and cognitive impairment in the 18 month-old wild-type and 9 month-old Alzheimer's disease transgenic mice, but not the 9 month-old wild-type mice."
+    note: "post-operative cognitive impairment, not seen in 9 month-old wild type; full text names the mice B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/J"
+  - mp_id: MP:0021150
+    mp_label: increased amyloid beta protein level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "APPswe/PS1dE9 transgenic (abstract: 'Alzheimer's disease transgenic mice')"
+    background: "C57BL/6J"
+    age: "9 months"
+    condition: "abdominal surgery under local anesthesia"
+    reference: PMID:24441878
+    snippet: "The surgery induced post-operative elevation in brain β-amyloid (Aβ) levels and cognitive impairment in the 18 month-old wild-type and 9 month-old Alzheimer's disease transgenic mice, but not the 9 month-old wild-type mice."
+    note: "post-operative rise in brain amyloid beta, not seen in 9 month-old wild type"
+
+no_phenotype:
+  - reference: PMID:33634529
+    reason: REVIEW
+    note: "Systematic review of astrocyte-targeted interventions; it covers both stocks (034829, 034832) and the effect of genetic background on amyloid pathology (see observations)."
+  - reference: PMID:29273078
+    reason: REVIEW
+    note: "The full-text lines say Line 85 was made on hybrid C3B6 and backcrossed to C57BL/6 for more than 10 generations 'without loss' (see observations)."
+  - reference: PMID:25654552
+    reason: REVIEW
+  - reference: PMID:22142973
+    reason: REVIEW
+  - reference: PMID:26708939
+    reason: REVIEW
+  - reference: PMID:28103298
+    reason: INTERVENTION_ONLY
+    note: "Effects of perinatal choline supplementation in hemizygous mice of stock 034829 (B6C3); plaques and astrogliosis of control-diet mice are only implied by the comparison."
+  - reference: PMID:24204618
+    reason: INTERVENTION_ONLY
+    note: "Effects of vitamin D2-enriched mushroom in wild type and transgenic mice; no untreated-model finding."
+  - reference: PMID:29867325
+    reason: INTERVENTION_ONLY
+    note: "Effects of acute hypoxia, the same in transgenic and wild-type mice."
+  - reference: PMID:33067325
+    reason: NO_PHENOTYPE_STATED
+    note: "MiniMUGA array paper. The full-text lines report a high-intensity Y chromosome in males of stock 034829 (see observations)."
+  - reference: PMID:29736028
+    reason: NO_PHENOTYPE_STATED
+    note: "PM20D1 expression in APP/PS1 mice and effects of changing it; no phenotype of the unmanipulated mouse."
+  - reference: PMID:22173340
+    reason: INTERVENTION_ONLY
+    note: "Effects of IL-1beta overexpression in APP/PS1 on congenic C57BL/6: fewer plaques, no neuronal apoptosis or cholinergic axon degeneration attributable to IL-1."
+  - reference: PMID:22177661
+    reason: NO_PHENOTYPE_STATED
+    note: "IgG2a/IgG2c allotypes; AD transgenic mice of mixed background secrete IgG2a, IgG2c or both (see observations). A trait of the background, not of the transgene."
+  - reference: PMID:31431669
+    reason: INTERVENTION_ONLY
+    note: "Effects of 56Fe irradiation, mainly in transgenic and not wild-type mice and sex-dependent; directions are not given."
+  - reference: PMID:35130912
+    reason: INTERVENTION_ONLY
+    note: "Effects of AAV-Gas6 in 9-month-old APP/PS1 mice (C57BL/6J background per the full text), sex-specific."
+  - reference: PMID:35173711
+    reason: INTERVENTION_ONLY
+    note: "Effects of induced microinfarcts in young APP/PS1 mice on C57BL/6J, different in males and females; no comparison with wild type."
+
+observations:
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:25933409 moved the transgene from C57BL/6J (stock 034832) to DBA/2J. On DBA/2J 70% of
+      mice die at 2-3 months, "likely" from lethal seizures, far more than on C57BL/6J, while the
+      survivors at 6 months have greatly reduced plaque deposition compared with age-matched
+      C57BL/6J mice. The authors report that the plaque reduction is independent of microglia
+      numbers, astrocytosis and complement C5. The review PMID:33634529 also says that genetic
+      background affects amyloid pathology in the two catalog stocks, without detail in its abstract.
+    phenotypes: [MP:0002083, MP:0000947, MP:0003329]
+    references: ["PMID:25933409", "PMID:33634529", "MMRRC:034832-JAX"]
+  - kind: DISCORDANCE
+    summary: >-
+      Survival. PMID:36976741 finds no difference in survival or fertility between its
+      APPswe/PS1dE9/Blg subline (C3H-background mice crossed with C57Bl6/Chg) and wild type,
+      whereas PMID:25933409 reports spontaneous lethal seizures in the model (title; MGI curates
+      convulsive seizures on the C57BL/6J congenic, and premature death on DBA/2J) and
+      PMID:21300523 spontaneous seizures in APdE9 mice. The review PMID:29273078 (full-text line)
+      says Line 85 was backcrossed to C57BL/6 "without loss". The papers do not explain the
+      difference; neither the ages followed in the subline nor the seizure mortality on C57BL/6J
+      are in the abstracts.
+    phenotypes: [MP:0002083, MP:0000947, MP:0002064]
+    references: ["PMID:36976741", "PMID:25933409", "PMID:21300523", "PMID:29273078"]
+  - kind: DISCORDANCE
+    summary: >-
+      Spatial learning and memory. PMID:23419740 finds them unaffected in male mice on the mixed
+      C57BL/6J x C3H/HeJ background (cheeseboard test; age not in the abstract). PMID:29802260
+      finds age-related deficits in spatial water maze tasks in male hemizygotes of the same
+      mixed stock (034829; tested at 7 and 13 months, not yet "major" at 7 months), and
+      PMID:37108131 learning and memory deficits in the Morris water maze in 9-month-old females
+      bred from stock 034832 males and B6C3F1/J females. PMID:33384577 finds memory intact at
+      2 months with only a transient learning difference. Sex and background are the same in the
+      first two papers, so task and age are the candidates left.
+    phenotypes: [MP:0001463, MP:0012307, MP:0008414]
+    references: ["PMID:23419740", "PMID:29802260", "PMID:37108131", "PMID:33384577"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:23419740 itself concludes that the spatial learning and memory deficits reported in
+      earlier studies "are dependent on the sex and genetic background of the APPxPS1 mouse line
+      used", after finding none in males on the mixed C57BL/6J x C3H/HeJ background, and that test
+      conditions of anxiety and spatial memory paradigms change the outcome. This is the authors'
+      interpretation; the abstract compares no second background directly.
+    phenotypes: [MP:0001463, MP:0008414]
+    references: ["PMID:23419740"]
+  - kind: DISCORDANCE
+    summary: >-
+      Locomotion and anxiety. PMID:23419740 reports task-dependent hyperlocomotion and anxiety in
+      males (mixed C57BL/6J x C3H/HeJ) and PMID:37108131 increased thigmotaxis and anxiety-like
+      behavior in 9-month-old females. PMID:36122793 (2 to 10 months, both sexes) concludes that
+      transgenic mice "do not differ robustly" from non-transgenic littermates in behavioral
+      measures: open-field locomotion decreased with age, most in transgenic females (the
+      opposite direction), anxiety-like behavior stood out only in transgenic females after
+      predator odor, and novel object recognition did not differ. Which stock PMID:36122793 used
+      is unclear (see the stock-identity observation).
+    phenotypes: [MP:0001399, MP:0001402, MP:0001363, MP:0002797, MP:0001458]
+    references: ["PMID:23419740", "PMID:37108131", "PMID:36122793"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:33610962 bought stock 034832 (C57BL/6J congenic) and backcrossed it for 12 generations
+      onto 129/SvJ. The full-text line gives the reason: larger litters and better nurturing, with
+      less cannibalism, dermatitis and aggressive behavior on 129/SvJ, which implies that these
+      husbandry problems occur on the C57BL/6J congenic. Its 12-month results (higher plaque load
+      in females; sex differences in IntelliCage and water maze) are therefore from a background
+      that is not the catalog's. The husbandry statement rests on one full-text sentence that
+      cites earlier work.
+    phenotypes: [MP:0001935, MP:0001386, MP:0001194, MP:0005655, MP:0003329]
+    references: ["PMID:33610962", "MMRRC:034832-JAX"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Difference in provenance only: three papers studied mice whose background is not that of a
+      catalog stock. PMID:37108131 bought stock 034832 (C57BL/6J congenic) and bred hemizygous
+      males with B6C3F1/J females, so its 9-month-old females are of mixed background.
+      PMID:36976741 describes a subline (APPswe/PS1dE9/Blg) made by crossing mice on a C3H
+      background (printed "CH3") with C57Bl6/Chg. PMID:34405526 used a separate colony,
+      B6C3-Tg(APPswe,PSEN1dE9)85Dbo/NJU, from Nanjing. None of them compares backgrounds.
+    phenotypes: [MP:0012307, MP:0001363, MP:0003329]
+    references: ["PMID:37108131", "PMID:36976741", "PMID:34405526"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      Possible background confound in PMID:38862757 (endothelial dysfunction in both sexes,
+      aortic stiffness and endothelial amyloid in females). Its full text names the strain
+      "B6C3Tg(APPswe/PSEN1dE9)85Dbo/Mmjax" but gives the identifier of stock 034832, which is the
+      C57BL/6J congenic, and its controls were purchased C57BL/6J mice (JAX 000664), not
+      littermates. If the transgenic mice were of the mixed B6;C3H stock, strain background is
+      not separated from the transgene in these vascular findings. Which stock was used cannot be
+      decided from the pack.
+    phenotypes: [MP:0004003, MP:0003329]
+    references: ["PMID:38862757", "MMRRC:034832-JAX", "MMRRC:034829-JAX"]
+  - kind: BACKGROUND_EFFECT
+    summary: >-
+      PMID:22177661 reports that Alzheimer's disease transgenic mice "with multi-genetic
+      backgrounds" secrete only IgG2a, only IgG2c, or both, whereas inbred strains secrete one
+      (C57BL/6 IgG2c, DBA/2 IgG2a). The Igh allotype thus segregates between individuals of a
+      mixed-background transgenic colony, which fits the GQC finding that the genome of the
+      B6J;C3H stock 034829 is not replicable. The abstract does not name the transgenic line; the
+      paper is in the pack because MGI links it to this transgene.
+    phenotypes: [MP:0020176, MP:0020178]
+    references: ["PMID:22177661", "MMRRC:034829-JAX"]
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: >-
+      PMID:33067325 (MiniMUGA) lists B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax (stock 034829) among the
+      strains whose males show a high-intensity Y chromosome, in the section on segmental
+      Y-chromosome duplications. This is a structural variant carried in the stock, not a reported
+      phenotype, and it rests on full-text sentences printed in the pack, not on the abstract.
+    references: ["PMID:33067325", "MMRRC:034829-JAX"]
+  - kind: OTHER
+    summary: >-
+      Stock identity is unclear in three more papers, so the background the table takes from the
+      cited stock number may be wrong for them. PMID:33384577 names "B6C3-Tg(APPswe/PS1dE9)85Dbo/J"
+      but links JAX 005864, the C57BL/6J congenic (034832). PMID:36122793 gives "stock 005864,
+      #34829-JAX", which are the congenic and the mixed stock respectively. PMID:35130912 writes
+      "43832-JAX, C57Bl/6J background", presumably 034832.
+    references: ["PMID:33384577", "PMID:36122793", "PMID:35130912"]
+  - kind: OTHER
+    summary: >-
+      PMID:37971654 attributes tau hyperphosphorylation and neuronal loss to APPSWE/PS1DE9 mice
+      (male, JAX 005864 per the full text), but only inside sentences about what terahertz
+      treatment improved. No other paper of this part reports either finding for the model, and
+      PMID:22173340 found no neuronal apoptosis or cholinergic axon degeneration in APP/PS1 mice on
+      congenic C57BL/6 even with chronic IL-1beta overexpression. A lead to compare with the
+      other parts, not a conflict established here.
+    phenotypes: [MP:0021015, MP:0008948]
+    references: ["PMID:37971654", "PMID:22173340"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Females carry more amyloid than males in every paper of this part that compares the sexes,
+      on different backgrounds: more amyloidosis with less phagocytic microglia (PMID:34112929,
+      B6;C3 stock 034829), higher plaque load throughout the brain at 12 months (PMID:33610962,
+      129/SvJ congenic), higher hippocampal plaque load (PMID:22738723), ten-fold more cerebellar
+      amyloid at 15 months (PMID:27567877), higher Abeta concentrations (PMID:36122793) and
+      hippocampal endothelial Abeta deposition in females but not males (PMID:38862757).
+    phenotypes: [MP:0003329, MP:0021150]
+    references: ["PMID:34112929", "PMID:33610962", "PMID:22738723", "PMID:27567877", "PMID:36122793", "PMID:38862757"]
+  - kind: SEX_EFFECT
+    summary: >-
+      Sex differences other than amyloid load. Among transgenic mice, females have worse spatial
+      memory than males (PMID:22738723), but at 12 months on 129/SvJ females do better in the
+      IntelliCage and males in the Morris water maze (PMID:33610962; the abstract does not
+      separate genotype from sex). Females show more anxiety-like behavior and a larger
+      age-related drop in locomotion (PMID:36122793), aortic stiffness at amyloid onset is found
+      only in females (PMID:38862757), and microglia differ by sex: activation genes and a
+      glycolytic, less phagocytic state in females, amoeboid shape in males (PMID:34112929).
+      Responses to challenges are sex-dependent as well (prenatal stress PMID:22738723,
+      microinfarcts PMID:35173711, AAV-Gas6 PMID:35130912, 56Fe irradiation PMID:31431669,
+      lipopolysaccharide PMID:31560941).
+    phenotypes: [MP:0008414, MP:0001363, MP:0001402, MP:0020448, MP:0000136]
+    references: ["PMID:22738723", "PMID:33610962", "PMID:36122793", "PMID:38862757", "PMID:34112929", "PMID:35173711", "PMID:35130912", "PMID:31431669", "PMID:31560941"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Onset of the cognitive deficit. Spatial memory is intact at 2 months, with only more failed
+      trials early in training (PMID:33384577); the plasma arginine profile is altered at 7 months
+      "prior to major behavioural impairment" and water-maze deficits are age-related up to
+      13 months (PMID:29802260, males); 9-month-old females have water-maze deficits
+      (PMID:37108131); novel object recognition does not differ between 2 and 10 months
+      (PMID:36122793).
+    phenotypes: [MP:0001463, MP:0008414, MP:0001458]
+    references: ["PMID:33384577", "PMID:29802260", "PMID:37108131", "PMID:36122793"]
+  - kind: AGE_EFFECT
+    summary: >-
+      Plaques. No senile plaques yet at 10 weeks in mice bred to C57BL/6 (PMID:29258283, stated as
+      the rationale for the starting age), plaques at 6 months on C57BL/6J (PMID:25933409) and in
+      females at about 6 months (PMID:27350344), and a progressive increase in number and size
+      with aging (PMID:36976741). Endothelial dysfunction precedes amyloid pathology
+      (PMID:38862757), and obesity and hyperphagia on high-fat diet precede hypothalamic amyloid
+      (PMID:30096853).
+    phenotypes: [MP:0003329, MP:0004003]
+    references: ["PMID:29258283", "PMID:25933409", "PMID:27350344", "PMID:36976741", "PMID:38862757", "PMID:30096853"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Metabolic challenge. Three papers from laboratories citing stock 034832 (JAX 005864), two
+      of which bred it to C57BL/6 or C57BL/6J, describe the transgenic mice under high-fat diet
+      with or without streptozotocin. PMID:26244977 finds a significant treatment x genotype
+      interaction (transgenic mice "more vulnerable": obesity, hepatic steatosis, raised serum
+      Abeta) and PMID:30096853 calls insulin and leptin resistance, hyperphagia and obesity
+      "augmented" in them. PMID:29258283 adds astrogliosis and microglial activation near plaques
+      elicited by the metabolic stress, without a wild-type comparison in the abstract. None of
+      these phenotypes is reported without the challenge.
+    phenotypes: [MP:0005658, MP:0005331, MP:0002628, MP:0014441, MP:0001433]
+    references: ["PMID:30096853", "PMID:26244977", "PMID:29258283"]
+  - kind: CONDITION_EFFECT
+    summary: >-
+      Phenotypes that appear only after a stressor. Corticosterone is higher in transgenic than
+      in non-transgenic mice after predator odor but not at baseline (PMID:36122793). Abdominal
+      surgery under local anesthesia causes cognitive impairment and a rise in brain Abeta in
+      9-month-old transgenic mice on C57BL/6J but not in wild type of the same age
+      (PMID:24441878). The sickness response to lipopolysaccharide does not differ from wild type
+      (PMID:31560941).
+    phenotypes: [MP:0001745, MP:0014114, MP:0021150]
+    references: ["PMID:36122793", "PMID:24441878", "PMID:31560941"]

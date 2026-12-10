@@ -1,0 +1,21 @@
+[
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:38112748 crossed homozygous MrgprD-Cre (B6.129S1-Mrgprdtm1.1(cre)And/Mmnc) to C57BL/6J to generate heterozygotes, i.e. used the model on a C57BL/6J-crossed background rather than the catalog's C57BL/6N incipient-congenic stock. This is only a difference in provenance; the methods paper reports no phenotype difference.",
+  "references": [
+   "PMID:38112748"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "In PMID:34130311, low-frequency optogenetic activation of MrgprdCre-lineage neurons is not aversive in naive mice but becomes aversive after spared nerve injury, i.e. the same manipulation is innocuous or allodynic depending on nerve-injury state.",
+  "phenotypes": [
+   "MP:0003177"
+  ],
+  "references": [
+   "PMID:34130311"
+  ],
+  "part": "part1"
+ }
+]

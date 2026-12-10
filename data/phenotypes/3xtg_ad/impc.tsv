@@ -1,0 +1,27 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	female	E15.5	MP:0001785	edema	0.0	1.0	Edema	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	heterozygote	male	E15.5	MP:0001785	edema	0.0	1.0	Edema	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E18.5	MP:0002109	abnormal limb morphology	0.0	1.0	Limb morphology	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E15.5	MP:0002109	abnormal limb morphology	0.0	1.0	Limb morphology	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E15.5	MP:0002109	abnormal limb morphology	0.0	1.0	Limb morphology	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E18.5	MP:0002109	abnormal limb morphology	0.0	1.0	Limb morphology	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E15.5	MP:0002111	abnormal tail morphology	0.0	1.0	Tail Morphology	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E18.5	MP:0002111	abnormal tail morphology	0.0	1.0	Tail Morphology	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E12.5	MP:0002111	abnormal tail morphology	0.0	1.0	Tail Morphology	Gross Morphology Embryo E12.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E15.5	MP:0002111	abnormal tail morphology	0.0	1.0	Tail Morphology	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E12.5	MP:0002111	abnormal tail morphology	0.0	1.0	Tail Morphology	Gross Morphology Embryo E12.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E18.5	MP:0002111	abnormal tail morphology	0.0	1.0	Tail Morphology	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E18.5	MP:0001575	cyanosis	0.0	1.0	Cyanosis	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E18.5	MP:0001575	cyanosis	0.0	1.0	Cyanosis	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E15.5	MP:0001785	edema	0.0	1.0	Edema	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E18.5	MP:0001785	edema	0.0	1.0	Edema	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E18.5	MP:0001785	edema	0.0	1.0	Edema	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E15.5	MP:0001785	edema	0.0	1.0	Edema	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E15.5	MP:0001914	hemorrhage	0.0	1.0	Hemorrhage	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	E18.5	MP:0001914	hemorrhage	0.0	1.0	Hemorrhage	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E15.5	MP:0001914	hemorrhage	0.0	1.0	Hemorrhage	Gross Morphology Embryo E14.5-E15.5	TCP	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	E18.5	MP:0001914	hemorrhage	0.0	1.0	Hemorrhage	Gross Morphology Embryo E18.5	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	female	Early adult	MP:0011100	preweaning lethality, complete penetrance	0.0	1.0	Homozygous females viability	Viability Primary Screen	UC Davis	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	male	Early adult	MP:0011100	preweaning lethality, complete penetrance	0.0	1.0	Homozygous males viability	Viability Primary Screen	UC Davis	C57BL/6NCrl
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	not_considered	Early adult	MP:0011100	preweaning lethality, complete penetrance	0.0	1.0	Viability Outcome	Viability Primary Screen	JAX	C57BL/6NJ
+Psen1	MGI:1202717	Psen1<tm1.1(KOMP)Vlcg>	homozygote	not_considered	Early adult	MP:0011100	preweaning lethality, complete penetrance	0.0	1.0	Homozygous animals viability	Viability Primary Screen	UC Davis	C57BL/6NCrl

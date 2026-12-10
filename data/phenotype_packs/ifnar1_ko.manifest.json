@@ -1,0 +1,1571 @@
+[
+ {
+  "pmid": "8009221",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "1994",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "topic: Interferon Type I",
+   "topic: Interferon-gamma"
+  ]
+ },
+ {
+  "pmid": "17051153",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "11961557",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2002",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "12370359",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2002",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "topic: Interferon-alpha",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "12960379",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "11390995",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2001",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17426143",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "10209048",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "1999",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "9687534",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "1998",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "17389237",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "17190817",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "10400797",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "1999",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "24014876",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "16148148",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "16123129",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog"
+  ]
+ },
+ {
+  "pmid": "23727003",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28672028",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33224148",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30326204",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36226984",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "cites stock 032045-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23467830",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32667279",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33946611",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "36925463",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38815869",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2024",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38140260",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "41740430",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "42219342",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "characterisation of the model",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "42796761",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited paper naming the model in its title",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "16625202",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28598415",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Dendritic Cells",
+   "topic: CD8-Positive T-Lymphocytes"
+  ]
+ },
+ {
+  "pmid": "33278357",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Interferon-gamma"
+  ]
+ },
+ {
+  "pmid": "26867177",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Interferon Type I",
+   "topic: Macrophages"
+  ]
+ },
+ {
+  "pmid": "23887873",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Immunity, Innate",
+   "topic: Macrophages"
+  ]
+ },
+ {
+  "pmid": "27158906",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Interferon Type I"
+  ]
+ },
+ {
+  "pmid": "16525420",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18083102",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Dendritic Cells",
+   "topic: Immunity, Innate"
+  ]
+ },
+ {
+  "pmid": "27917412",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21349431",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Interferon Type I"
+  ]
+ },
+ {
+  "pmid": "8825279",
+  "part": "part1",
+  "tier": "name_title_abstract",
+  "year": "1995",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26992431",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "38291202",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": true,
+  "reasons": [
+   "review"
+  ]
+ },
+ {
+  "pmid": "27610573",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2016",
+  "stock_citations": {
+   "32045": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31883840",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27716507",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2016",
+  "stock_citations": {
+   "32045": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33212011",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "32045": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28622511",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2017",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37352855",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28846084",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2017",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31874109",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2020",
+  "stock_citations": {
+   "32045": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 032045-JAX",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28381313",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "16227257",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "modifier: age / time course",
+   "topic: Interferon-alpha",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24844667",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "12642605",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "14990690",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2004",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "14662846",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "10756011",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2000",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "22815273",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: genetic background"
+  ]
+ },
+ {
+  "pmid": "35700739",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex",
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "28921595",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "37243595",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "42837374",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "32727588",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "38274806",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex"
+  ]
+ },
+ {
+  "pmid": "28250124",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "10640742",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2000",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "15905567",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "36129445",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "22844479",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "28264970",
+  "part": "part2",
+  "tier": "stock_cited",
+  "year": "2017",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "32152071",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "35471083",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course"
+  ]
+ },
+ {
+  "pmid": "18368052",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27841872",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "15351786",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2004",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "24531377",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "26562011",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "26860770",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "21900395",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "41162706",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour"
+  ]
+ },
+ {
+  "pmid": "32668198",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30814285",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "25409145",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27533013",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "16517698",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31607511",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "23260194",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "9104811",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "1997",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: environment"
+  ]
+ },
+ {
+  "pmid": "42903135",
+  "part": "part3",
+  "tier": "name_title_abstract",
+  "year": "2026",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35545033",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35443157",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38029747",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "38697107",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "32045": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "35524140",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "37392737",
+  "part": "part3",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "32045": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "35864246",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "36462502",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "37414907",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2023",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited"
+  ]
+ },
+ {
+  "pmid": "16129706",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon Type I",
+   "topic: CD8-Positive T-Lymphocytes",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25525875",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon Type I",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17398124",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Dendritic Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21804557",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2011",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Dendritic Cells",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27022155",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Zika Virus",
+   "topic: Zika Virus Infection",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27149521",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Zika Virus",
+   "topic: Receptor, Interferon alpha-beta",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28475892",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Zika Virus Infection",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28314593",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Zika Virus Infection",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "14502286",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: CD8-Positive T-Lymphocytes",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "15814665",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: CD8-Positive T-Lymphocytes",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "18424188",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2008",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Receptor, Interferon alpha-beta",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "17312160",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Receptor, Interferon alpha-beta",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "16413926",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon-beta",
+   "topic: Immunity, Innate",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "12872134",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2003",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon-beta",
+   "topic: Interferon-alpha",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "21085181",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Immunity, Innate",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25456137",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Immunity, Innate",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32392463",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Macrophages",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28484023",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Macrophages",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28514692",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon-gamma",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20079668",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon-gamma",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "15951814",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon-alpha",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "15765149",
+  "part": "part3",
+  "tier": "mgi_curated",
+  "year": "2005",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Interferon-alpha",
+   "most cited"
+  ]
+ }
+]

@@ -113,15 +113,19 @@ def snippet_in(snippet: str, text: str) -> bool:
     insertions such as "[the mice]" are ignored.
     """
     haystack = normalise(text)
-    cleaned = re.sub(r"\[[^\]]*\]", " ", snippet)
-    parts = [normalise(p) for p in re.split(r"\.\.\.|…", cleaned)]
-    parts = [p for p in parts if p]
-    if not parts:
-        return False
-    position = 0
-    for part in parts:
-        found = haystack.find(part, position)
-        if found < 0:
+
+    def found_in_order(candidate: str) -> bool:
+        parts = [normalise(p) for p in re.split(r"\.\.\.|…", candidate)]
+        parts = [p for p in parts if p]
+        if not parts:
             return False
-        position = found + len(part)
-    return True
+        position = 0
+        for part in parts:
+            found = haystack.find(part, position)
+            if found < 0:
+                return False
+            position = found + len(part)
+        return True
+
+    # Brackets can be the source's own ("[129xC57BL/6J]F1", "[Ca2+]i"), so the quote is tried as written first.
+    return found_in_order(snippet) or found_in_order(re.sub(r"\[[^\]]*\]", " ", snippet))

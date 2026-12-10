@@ -1,0 +1,61 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:2664982	Klf4<tm1Khk>/Klf4<tm1Khk>	involves: 129S6/SvEvTac * C57BL/6	MP:0002169	12015290	Klf4<tm1Khk>		MODEL		
+MGI:6279218	Klf4<tm1Khk>/Klf4<+>,Krit1<tm1Kwhi>/Krit1<tm1Kwhi>,Tg(Cdh5-cre/ERT2)1Rha/0	involves: 129S6/SvEvTac * C57BL/6NCrl	MP:0004950	27027284	Klf4<tm1Khk>	Tg(Cdh5-cre/ERT2)1Rha|Krit1<tm1Kwhi>	COMPOUND		
+MGI:5644970	Klf4<tm1Khk>/Klf4<tm1Khk>,Klf5<tm1Jaw>/Klf5<tm1Jaw>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB	MP:0003092	21600198	Klf4<tm1Khk>	Klf5<tm1Jaw>|Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5644970	Klf4<tm1Khk>/Klf4<tm1Khk>,Klf5<tm1Jaw>/Klf5<tm1Jaw>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB	MP:0004481	21600198	Klf4<tm1Khk>	Klf5<tm1Jaw>|Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5644970	Klf4<tm1Khk>/Klf4<tm1Khk>,Klf5<tm1Jaw>/Klf5<tm1Jaw>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB	MP:0005176	21600198	Klf4<tm1Khk>	Klf5<tm1Jaw>|Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5644970	Klf4<tm1Khk>/Klf4<tm1Khk>,Klf5<tm1Jaw>/Klf5<tm1Jaw>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB	MP:0006000	21600198	Klf4<tm1Khk>	Klf5<tm1Jaw>|Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5644970	Klf4<tm1Khk>/Klf4<tm1Khk>,Klf5<tm1Jaw>/Klf5<tm1Jaw>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB	MP:0013527	21600198	Klf4<tm1Khk>	Klf5<tm1Jaw>|Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5644970	Klf4<tm1Khk>/Klf4<tm1Khk>,Klf5<tm1Jaw>/Klf5<tm1Jaw>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB	MP:0013754	21600198	Klf4<tm1Khk>	Klf5<tm1Jaw>|Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5829820	Klf4<tm1Khk>/Klf4<tm1Khk>,Lyz2<tm1(cre)Ifo>/0	involves: 129P2/OlaHsd * 129S6/SvEvTac	MP:0013026	27814941	Klf4<tm1Khk>	Lyz2<tm1(cre)Ifo>	COMPOUND		
+MGI:4365445	Klf4<tm1Khk>/Klf4<tm1Khk>,Plekha5<Tg(AMH-cre)1Flor>/Plekha5<+>	involves: C57BL/6 * SJL	MP:0002780	18243172	Klf4<tm1Khk>	Plekha5<Tg(AMH-cre)1Flor>	COMPOUND		
+MGI:4365445	Klf4<tm1Khk>/Klf4<tm1Khk>,Plekha5<Tg(AMH-cre)1Flor>/Plekha5<+>	involves: C57BL/6 * SJL	MP:0002782	18243172	Klf4<tm1Khk>	Plekha5<Tg(AMH-cre)1Flor>	COMPOUND	M	N
+MGI:4365445	Klf4<tm1Khk>/Klf4<tm1Khk>,Plekha5<Tg(AMH-cre)1Flor>/Plekha5<+>	involves: C57BL/6 * SJL	MP:0004109	18243172	Klf4<tm1Khk>	Plekha5<Tg(AMH-cre)1Flor>	COMPOUND	M	N
+MGI:4365445	Klf4<tm1Khk>/Klf4<tm1Khk>,Plekha5<Tg(AMH-cre)1Flor>/Plekha5<+>	involves: C57BL/6 * SJL	MP:0006307	18243172	Klf4<tm1Khk>	Plekha5<Tg(AMH-cre)1Flor>	COMPOUND	M	N
+MGI:4365445	Klf4<tm1Khk>/Klf4<tm1Khk>,Plekha5<Tg(AMH-cre)1Flor>/Plekha5<+>	involves: C57BL/6 * SJL	MP:0011750	18243172	Klf4<tm1Khk>	Plekha5<Tg(AMH-cre)1Flor>	COMPOUND	M	N
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0000468	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0000765	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0001212	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0002060	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0002655	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0002656	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:4818415	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(ED-L2-cre)267Jkat/0	involves: 129S6/SvEvTac * C57BL/6	MP:0010203	20347813	Klf4<tm1Khk>	Tg(ED-L2-cre)267Jkat	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0000471	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0002009	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0003285	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0003892	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0004137	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0004138	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0004139	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0004140	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:3700826	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Foxa3-cre)1Khk/0	involves: 129S6/SvEvTac * C57BL/6 * DBA	MP:0010792	15825076	Klf4<tm1Khk>	Tg(Foxa3-cre)1Khk	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0000488	22384261	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0001792	22745808	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0003449	22384261	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0004499	22491752	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0009583	22491752|22745808	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0009612	22491752	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0012110	22491752	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0012193	22491752	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0013485	22384261	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0014077	22384261	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0030574	22745808	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5447034	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Klf4-cre/ERT)1Wai/0	involves: 129S6/SvEvTac * C57BL/6 * CBA	MP:0030577	22491752	Klf4<tm1Khk>	Tg(Klf4-cre/ERT)1Wai	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0001297	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0001306	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0001320	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0002092	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0002840	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0003093	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0005251	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0005300	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0005301	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0006000	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0008521	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0009742	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0011697	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0012101	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0013527	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0013765	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0020855	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		
+MGI:5613997	Klf4<tm1Khk>/Klf4<tm1Khk>,Tg(Pax6-cre,GFP)1Pgr/0	involves: 129S6/SvEvTac * FVB/N	MP:0020862	17060454	Klf4<tm1Khk>	Tg(Pax6-cre,GFP)1Pgr	COMPOUND		

@@ -1,0 +1,129 @@
+model: ugcg_flox
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+  notes: "Ugcg tm4Rlp is a floxed (conditional) allele; global Ugcg disruption is embryonic-lethal. Phenotypes are those of Cre-mediated deletion in a lineage (attribution CONDITIONAL, driver named in genotype): nestin-Cre (nervous system), Col2a1-Cre (cartilage), L7/Pcp2-Cre (Purkinje cells), NKp46-/Vav1-Cre (haematopoiesis). The catalog states the floxed mice are normal before Cre. The embryonic lethality of the global null is a different allele and is not annotated."
+annotations:
+  # ---- Section 1: catalog text (MMRRC:043532-UCD) ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous or heterozygous floxed (Ugcg tm4Rlp), no Cre"
+    reference: MMRRC:043532-UCD
+    snippet: "Homozygous: None Hetero/Hemizygous: None Cre-excised Phenotype: Undetermined"
+    note: "The floxed allele alone (before Cre excision) is overtly normal; the Cre-excised phenotype is listed as undetermined."
+
+  # ---- [1] PMID:16283624 Yamashita 2005 (Genesis; nestin-Cre, nervous system) ----
+  - mp_id: MP:0000876
+    mp_label: Purkinje cell degeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ugcg floxed; nestin-Cre (Ugcg deficient in the nervous system)"
+    reference: PMID:16283624
+    snippet: "The mice deficient in Ugcg expression in the nervous system show a striking loss of Purkinje cells and abnormal neurologic behavior."
+  - mp_id: MP:0004924
+    mp_label: abnormal behavior
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ugcg floxed; nestin-Cre (Ugcg deficient in the nervous system)"
+    reference: PMID:16283624
+    snippet: "The mice deficient in Ugcg expression in the nervous system show a striking loss of Purkinje cells and abnormal neurologic behavior."
+    note: "Abstract reports abnormal neurologic behavior generally; the catalog/MGI resolve it to abnormal gait and limb grasping from the full text."
+
+  # ---- [2] PMID:22391889 Seito 2012 (Arthritis Rheum; Col2a1-Cre, chondrocytes) ----
+  - mp_id: MP:0003560
+    mp_label: osteoarthritis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Col2-Ugcg(-/-) (chondrocyte-specific; Col2a1-Cre)"
+    background: "C57BL/6"
+    age: "with aging"
+    reference: PMID:22391889
+    snippet: "OA changes in these mice were dramatically enhanced with aging"
+    note: "Also showed more severe instability-induced (surgical) pathologic OA in vivo."
+  - mp_id: MP:0014103
+    mp_label: increased chondrocyte apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Col2-Ugcg(-/-) (chondrocyte-specific; Col2a1-Cre)"
+    background: "C57BL/6"
+    reference: PMID:22391889
+    snippet: "through the overexpression of matrix metalloproteinase 13 and chondrocyte apoptosis"
+  - mp_id: MP:0000164
+    mp_label: abnormal cartilage development
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Col2-Ugcg(-/-) (chondrocyte-specific; Col2a1-Cre)"
+    background: "C57BL/6"
+    age: "young age"
+    reference: PMID:22391889
+    snippet: "this deficiency does not affect the development and organization of cartilage tissue in mice at a young age"
+    note: "Cartilage develops and is organized normally in young mice; the phenotype is enhanced OA with aging."
+
+  # ---- [3] PMID:20544855 Watanabe 2010 (Glia; L7/Pcp2-Cre, Purkinje-cell-specific) ----
+  - mp_id: MP:0000876
+    mp_label: Purkinje cell degeneration
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Purkinje cell-specific Ugcg knockout (L7-Cre)"
+    age: "10-18 weeks after Ugcg deletion"
+    reference: PMID:20544855
+    snippet: "Purkinje cells survived for at least 10-18 weeks after Ugcg deletion"
+    note: "Cell-autonomous Purkinje-cell deletion does not kill Purkinje cells, unlike nestin-Cre (PMID:16283624)."
+  - mp_id: MP:0005405
+    mp_label: axon degeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Purkinje cell-specific Ugcg knockout (L7-Cre)"
+    reference: PMID:20544855
+    snippet: "We observed apparent axonal degeneration characterized by the accumulation of axonal transport cargos and aberrant membrane structures."
+  - mp_id: MP:0008572
+    mp_label: abnormal Purkinje cell dendrite morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Purkinje cell-specific Ugcg knockout (L7-Cre)"
+    reference: PMID:20544855
+    snippet: "Dendrites, however, were not affected."
+  - mp_id: MP:0000920
+    mp_label: abnormal myelination
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Purkinje cell-specific Ugcg knockout (L7-Cre)"
+    reference: PMID:20544855
+    snippet: "loss of GSLs disrupted myelin sheaths, which were characterized by detached paranodal loops."
+
+  # ---- [4] PMID:40306279 Morrison 2025 (Cell; NKp46-/Vav1-Cre, haematopoiesis) ----
+  - mp_id: MP:0008046
+    mp_label: absent NK cells
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ugcg floxed; Vav1-Cre (Ugcg deleted in early haematopoiesis)"
+    background: "B6.129S6-Ugcgtm4Rlp/Mmucd"
+    reference: PMID:40306279
+    snippet: "Conditional deletion of Ugcg in early hematopoiesis abrogated NK cell generation while sparing other lineages."
+    note: "Other haematopoietic lineages spared. Uses the MMRRC congenic stock 043532."
+  - mp_id: MP:0005095
+    mp_label: decreased T cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Ugcg floxed; Vav1-Cre (antigen-specific CD8+ T cells lacking Ugcg)"
+    background: "B6.129S6-Ugcgtm4Rlp/Mmucd"
+    condition: "viral infection"
+    reference: PMID:40306279
+    snippet: "Antigen-specific CD8+ T cells lacking Ugcg failed to expand during infection."
+no_phenotype: []
+observations:
+  - kind: DISCORDANCE
+    summary: "Purkinje cells: nestin-Cre deletion of Ugcg in the whole nervous system causes a striking loss of Purkinje cells (PMID:16283624), whereas Purkinje-cell-specific L7-Cre deletion leaves Purkinje cells surviving at least 10-18 weeks (only axonal degeneration and dysmyelination; PMID:20544855). PMID:20544855 states the difference is that nestin-Cre is expressed in neural precursors as well as postmitotic neurons, so the loss is not cell-autonomous. The discordance tracks the Cre driver, not the stock or background."
+    phenotypes: [MP:0000876]
+    references: [PMID:16283624, PMID:20544855]
+  - kind: AGE_EFFECT
+    summary: "Chondrocyte Ugcg deletion (Col2a1-Cre, PMID:22391889) leaves cartilage development and organization normal at a young age but dramatically enhances osteoarthritis with aging; the paper states both the young-age normality and the age-dependent worsening directly."
+    phenotypes: [MP:0000164, MP:0003560]
+    references: [PMID:22391889]
+  - kind: BACKGROUND_EFFECT
+    summary: "Only PMID:40306279 used the MMRRC congenic stock B6.129S6-Ugcgtm4Rlp/Mmucd (043532, incipient congenic with 129S6 donor regions). PMID:22391889 generated its floxed line on C57BL/6, and the cerebellar papers (PMID:16283624, PMID:20544855) used lab-derived 129S6*C57BL/6 floxed mice. This is only a difference in provenance: the tissues studied (haematopoiesis vs cartilage vs cerebellum) do not overlap, so no direct phenotype comparison is possible."
+    references: [PMID:22391889, PMID:40306279]

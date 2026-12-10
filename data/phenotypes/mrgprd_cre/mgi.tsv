@@ -1,0 +1,4 @@
+genotype_id	allelic_composition	genetic_background	mp_id	pmids	model_alleles	other_alleles	scope	sex	sex_specific_normal
+MGI:3852409	Mrgprd<tm1.1(cre)And>/Mrgprd<tm1.1(cre)And>	B6.129S1-Mrgprd<tm1.1(cre)And>	MP:0001973	19571152	Mrgprd<tm1.1(cre)And>		MODEL		
+MGI:3852409	Mrgprd<tm1.1(cre)And>/Mrgprd<tm1.1(cre)And>	B6.129S1-Mrgprd<tm1.1(cre)And>	MP:0003463	19571152	Mrgprd<tm1.1(cre)And>		MODEL		
+MGI:3852409	Mrgprd<tm1.1(cre)And>/Mrgprd<tm1.1(cre)And>	B6.129S1-Mrgprd<tm1.1(cre)And>	MP:0005498	19571152	Mrgprd<tm1.1(cre)And>		MODEL		

@@ -1,0 +1,133 @@
+model: nras_q61r
+part: part2
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations: []
+no_phenotype:
+  - reference: PMID:37076619
+    reason: NO_PHENOTYPE_STATED
+    note: "Melanocyte stem cell dedifferentiation / hair-greying mechanism; Tyr-CreERT2 lineage tracing, no Nras model phenotype."
+  - reference: PMID:36417489
+    reason: DIFFERENT_MODEL
+    note: "BrafV600EPten-/- melanoma model (stock 012328); NLRP3-HSP70-TLR4 premetastatic niche / anti-PD-1 mechanism."
+  - reference: PMID:35768444
+    reason: DIFFERENT_MODEL
+    note: "Oncogenic BRAF-driven nevus/melanoma model; Hippo pathway as barrier to melanoma."
+  - reference: PMID:23123854
+    reason: DIFFERENT_MODEL
+    note: "Conditional BRAF(V600E);Mc1r(e/e) melanoma model (UV-independent carcinogenesis)."
+  - reference: PMID:29643229
+    reason: DIFFERENT_MODEL
+    note: "BRAFV600E transplant mouse melanoma + human cell lines; anti-PD1/anti-CSF1R combination."
+  - reference: PMID:22172720
+    reason: DIFFERENT_MODEL
+    note: "Braf-activated Pten-deficient melanoma model; beta-catenin metastasis."
+  - reference: PMID:30381467
+    reason: NO_PHENOTYPE_STATED
+    note: "Lymphatic-vessel IFNgamma/PD-L1 immune mechanism in melanoma and inflamed skin."
+  - reference: PMID:24145418
+    reason: DIFFERENT_MODEL
+    note: "BRAF(V600E)/PTEN(null) melanoma model + phenformin/PLX4720 combination."
+  - reference: PMID:23171796
+    reason: DIFFERENT_MODEL
+    note: "Nf1/Braf-mutant melanomagenesis model."
+  - reference: PMID:21663796
+    reason: NO_PHENOTYPE_STATED
+    note: "Wnt-coordinated epithelial/melanocyte stem cell hair regeneration mechanism."
+  - reference: PMID:30008323
+    reason: DIFFERENT_MODEL
+    note: "EZH2 in BrafV600E- or NrasQ61K-expressing melanocytes (NrasQ61K is a different allele)."
+  - reference: PMID:31375534
+    reason: NO_PHENOTYPE_STATED
+    note: "CD163+ TAM depletion immune mechanism in experimental melanoma."
+  - reference: PMID:34099918
+    reason: NO_PHENOTYPE_STATED
+    note: "ILC2/PD-1 antitumor immunity mechanism (human melanoma + mouse)."
+  - reference: PMID:30905671
+    reason: DIFFERENT_MODEL
+    note: "BrafCA;Tyr-CreER (+/-Pten) melanoma model; serine synthesis / PHGDH."
+  - reference: PMID:33514748
+    reason: NO_PHENOTYPE_STATED
+    note: "CAF-derived amyloid-beta driven neutrophil extracellular traps; syngeneic pancreatic/B16 tumors."
+  - reference: PMID:31257073
+    reason: DIFFERENT_MODEL
+    note: "RAC1P29S melanoma/lymphoma model (cooperates with Braf or NF1-loss)."
+  - reference: PMID:29033351
+    reason: DIFFERENT_MODEL
+    note: "BRafV600E-driven melanoma cell-of-origin model."
+  - reference: PMID:25624498
+    reason: DIFFERENT_MODEL
+    note: "Braf(V618E) melanoma model; AKT-mediated BRAF inhibitor resistance."
+  - reference: PMID:30209062
+    reason: DIFFERENT_MODEL
+    note: "BrafV600EPten melanoma model; stromal MMP-9 anti-PD-1 resistance."
+  - reference: PMID:29033353
+    reason: DIFFERENT_MODEL
+    note: "Braf;Pten;Tyr-cre + UVB melanocyte stem cell melanoma initiation model."
+  - reference: PMID:27134165
+    reason: DIFFERENT_MODEL
+    note: "Ednrb/Ctnnb1/Mc1r;Tyr-cre melanocyte stem cell regeneration (other alleles)."
+  - reference: PMID:28869973
+    reason: DIFFERENT_MODEL
+    note: "Tyr-Cre-BRAFCA;Mc1r melanoma model; MC1R palmitoylation."
+  - reference: PMID:27400148
+    reason: DIFFERENT_MODEL
+    note: "TyrCreERBrafCAPtenlox melanoma model; tumor-draining lymph node stromal reprogramming."
+  - reference: PMID:27135738
+    reason: INTERVENTION_ONLY
+    note: "Ezh2(Y641F) melanoma model with Nras<tm1.1Nesh> crossed in as a modifier; mutant Nras (unlike mutant Braf) did not further accelerate Ezh2-driven melanoma. No standalone Nras Q61R phenotype in the abstract."
+  - reference: PMID:25629959
+    reason: INTERVENTION_ONLY
+    note: "Reports effects of reducing Sox10 / overexpressing Sox9 on a melanoma model (anti-tumorigenic program)."
+  - reference: PMID:31471106
+    reason: DIFFERENT_MODEL
+    note: "Ptenf/f;BrafV600E;TyrCre.ER melanoma model + leptin-armed oncolytic virus."
+  - reference: PMID:26048575
+    reason: NO_PHENOTYPE_STATED
+    note: "Metastatic-like melanoma in lung (transplant); adenosine/CXCR3 chemokine T-cell infiltration mechanism."
+  - reference: PMID:28886380
+    reason: DIFFERENT_MODEL
+    note: "BrafCA;PtenloxP;Tyr::CreERT2 melanoma + B16; NF-kB c-Rel Treg checkpoint mechanism."
+  - reference: PMID:29343435
+    reason: DIFFERENT_MODEL
+    note: "BrafV600EPten-/- melanoma model; paracrine Wnt5a-beta-catenin dendritic cell tolerization."
+  - reference: PMID:32017708
+    reason: NO_PHENOTYPE_STATED
+    note: "PD-L1/NLRP3 inflammasome anti-PD-1 resistance mechanism across several preclinical models."
+  - reference: PMID:23563312
+    reason: DIFFERENT_MODEL
+    note: "Pten-deficient, Braf-mutant melanoma model; HIF1a/HIF2a-SRC metastasis."
+  - reference: PMID:29339718
+    reason: DIFFERENT_MODEL
+    note: "Plp-CreERT2 peripheral glia wound-healing study (false match on CreERT2; not a melanoma/Nras model)."
+  - reference: PMID:22573620
+    reason: DIFFERENT_MODEL
+    note: "Ctnnb1/Wnt-beta-catenin neural crest lineage model (developmental; not the Nras model)."
+  - reference: PMID:25705882
+    reason: DIFFERENT_MODEL
+    note: "Inducible tetO-BRAF;Cdkn2a;Pten;Tyr-cre melanoma model; co-clinical BRAF inhibitor resistance."
+  - reference: PMID:23225891
+    reason: NO_PHENOTYPE_STATED
+    note: "B16F10 (and inducible) melanoma treated intratumorally with attenuated Toxoplasma gondii; immunotherapy mechanism."
+  - reference: PMID:28433543
+    reason: DIFFERENT_MODEL
+    note: "BRAF V600E/PTEN-null melanoma model + phenformin/anti-PD-1."
+  - reference: PMID:24736544
+    reason: DIFFERENT_MODEL
+    note: "B-RafV600E/Pten melanoma model + PLX4720; CD40L/IFNgamma immune mechanism."
+  - reference: PMID:22698401
+    reason: DIFFERENT_MODEL
+    note: "Lkb1(Stk11) inactivation with K-Ras activation in melanocytes (Kras, not Nras)."
+  - reference: PMID:25584893
+    reason: DIFFERENT_MODEL
+    note: "BrafV600E;Cdkn2a;Lkb1 melanoma model; mTORC1/2 requirement for melanomagenesis."
+  - reference: PMID:24746818
+    reason: DIFFERENT_MODEL
+    note: "B-RAF/PTEN;Tyr-CreER melanoma model; isolation of circulating melanoma cells."
+observations:
+  - kind: OTHER
+    summary: "Part 2 of this pack is almost entirely false matches on the shared Tyr-CreERT2 driver transgene Tg(Tyr-cre/ERT2)13Bos: the melanoma models studied are driven by Braf(V600E)/Pten, Kras, Nf1/Braf, RAC1P29S or other alleles, not by the Nras<tm1.1Nesh> Q61R knock-in, so none report a standalone phenotype of this model's mouse. The only paper using the Nras<tm1.1Nesh> allele is PMID:27135738, and there it is only a modifier crossed onto an Ezh2(Y641F) model, where mutant Nras - unlike mutant Braf - did not further accelerate melanoma; this is a lead on Nras-vs-Braf cooperativity but rests on a single comparison in a compound cross, not a direct Nras Q61R phenotype."
+    phenotypes: [MP:0010275, MP:0010322]
+    references: [PMID:27135738]

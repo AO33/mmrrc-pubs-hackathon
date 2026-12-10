@@ -1,0 +1,6 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Nras	MGI:97376	Nras<tm1b(EUCOMM)Hmgu>	heterozygote	not_considered	Early adult	MP:0000558	abnormal tibia morphology	1.43845465816472e-06	-1.03865603246787	Tibia length	X-ray	MRC Harwell	C57BL/6NTac
+Nras	MGI:97376	Nras<tm1b(EUCOMM)Hmgu>	heterozygote	male	Early adult	MP:0001556	increased circulating HDL cholesterol level	8.94045659078785e-05	12.7192944587476	HDL-cholesterol	Clinical Chemistry	MRC Harwell	C57BL/6NTac
+Nras	MGI:97376	Nras<tm1b(EUCOMM)Hmgu>	heterozygote	not_considered	Early adult	MP:0005559	increased circulating glucose level	6.36826601319029e-06	49.1426379748558	Glucose	Clinical Chemistry	MRC Harwell	C57BL/6NTac
+Nras	MGI:97376	Nras<tm1b(EUCOMM)Hmgu>	heterozygote	male	Early adult	MP:0002764	short tibia	1.78799598871109e-05	-1.09068136091837	Tibia length	X-ray	MRC Harwell	C57BL/6NTac
+Nras	MGI:97376	Nras<tm1b(EUCOMM)Hmgu>	homozygote	not_considered	Early adult	MP:0011100	preweaning lethality, complete penetrance	0.0	1.0	Viability Outcome	Viability Primary Screen	MRC Harwell	C57BL/6NTac

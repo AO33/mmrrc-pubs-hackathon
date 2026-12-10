@@ -1,0 +1,703 @@
+[
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Seizures depend on background according to the catalog itself. The record of the hybrid stock (034829, B6;C3H) says hemizygotes on C57BL/6;C3H (B6C3) \"do not exhibit any seizure phenotype\", while hemizygotes on congenic C57BL/6 (N9) have a high incidence of seizures (25% at 3 to 3.5 months, 55% by 4.5 months, by video-EEG) with 10-15% mortality, and at N13 on C57BL/6J show epileptiform discharges and 38% mortality (record of 034832). The GQC summaries agree with the two backgrounds (034829 a C57BL/6J x C3H/HeJ cross, 034832 coisogenic C57BL/6J). No paper abstract in this part tests the two backgrounds side by side.",
+  "phenotypes": [
+   "MP:0002064",
+   "MP:0002083",
+   "MP:0004994"
+  ],
+  "references": [
+   "MMRRC:034829-JAX",
+   "MMRRC:034832-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Both catalog records say the mice show \"a slight alteration in their tail phenotype\" that is believed to be due to the mixed genetic background and not to the transgene. The sentence is identical in the record of the congenic C57BL/6J stock (034832), which is not a mixed background, so it was probably copied from the hybrid record and may not apply there. Rests on one catalog sentence; no paper in this part mentions the tail.",
+  "phenotypes": [
+   "MP:0002111"
+  ],
+  "references": [
+   "MMRRC:034829-JAX",
+   "MMRRC:034832-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Early mortality differs between backcross generations and colonies. The 034832 record gives 10-15% mortality at N9 on C57BL/6 and 38% (6 of 16) at N13 on C57BL/6J, the latter during a video-EEG study, so generation, colony and procedure all differ. PMID:21788993 reports a premature death rate of about 35% before 6 months without stating the background in the abstract. The hybrid record (034829) mentions no mortality. A lead only: the catalog figures come from two cited papers, not from one comparison.",
+  "phenotypes": [
+   "MP:0002083"
+  ],
+  "references": [
+   "MMRRC:034832-JAX",
+   "MMRRC:034829-JAX",
+   "PMID:21788993"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Onset of amyloid deposition. Both catalog records give beta-amyloid deposits \"by six to seven months\", whereas PMID:17029828 finds Abeta deposition by 4 months and PMID:19747158 plaques at 4 months; PMID:15755686 and PMID:24887203 describe visible or early plaques at 6 months, and PMID:22342520 and PMID:24887203 call 2.5 to 3.5 months preplaque. The catalog wording is an upper bound, so this is an earlier onset than the catalog suggests rather than a contradiction. Backgrounds are not stated in these abstracts.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "MMRRC:034829-JAX",
+   "MMRRC:034832-JAX",
+   "PMID:17029828",
+   "PMID:19747158",
+   "PMID:15755686",
+   "PMID:24887203",
+   "PMID:22342520"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Age at which cognitive deficits appear. PMID:15755686 found double-transgenic mice indistinguishable from nontransgenic mice in all cognitive measures (Morris water maze, repeated reversal, radial water maze) at 6 months, with deficits only at 18 months. Other papers report deficits much earlier: spatial memory impairment in the Morris water maze at 3.5 months but not 2.5 months (PMID:22342520), radial arm water maze deficits that were partly age-independent in a study of 3- to 12-month-old mice (PMID:18790549), memory deficits in the same task at 6 months (PMID:21788993), impaired cognitive ability at 6 months (PMID:24887203), and cognitive deficits in mice treated from 4.5 months (PMID:27457264, mice bred in Nanjing from JAX 004462 and called homozygous). None of the abstracts states the background; tasks and colonies differ.",
+  "phenotypes": [
+   "MP:0008414",
+   "MP:0014114"
+  ],
+  "references": [
+   "PMID:15755686",
+   "PMID:22342520",
+   "PMID:18790549",
+   "PMID:21788993",
+   "PMID:24887203",
+   "PMID:27457264"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Insoluble Abeta at about 3 months. PMID:24887203 detected elevated insoluble Abeta(1-42) in brain extracts as early as 3 months, before plaques, whereas PMID:22342520 detected only soluble and no insoluble Abeta at 2.5 and 3.5 months. Both call this age preplaque. Extraction methods and backgrounds are not given in the abstracts.",
+  "phenotypes": [
+   "MP:0021150",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:24887203",
+   "PMID:22342520"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Retinal plaques \"appeared earlier and in greater numbers in females than in male tg littermate mice\" (PMID:18791173). One sentence of the abstract; ages of onset per sex are not given.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:18791173"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "On the Barnes maze at 16 months, acquisition and probe deficits were found in both sexes, but in reversal training male APPswe/PS1dE9 mice had smaller reversal effects than male wild-type mice while females of the two genotypes did not differ (PMID:19428625).",
+  "phenotypes": [
+   "MP:0014115",
+   "MP:0012307"
+  ],
+  "references": [
+   "PMID:19428625"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Within single papers the cognitive phenotype is age-dependent: absent at 6 and present at 18 months (PMID:15755686); absent at 2.5 and present at 3.5 months, together with oxidative stress and reduced acetylcholine (PMID:22342520); present at 6 months and worse at 12 months (PMID:21788993); and partly age-related, partly age-independent (PMID:18790549).",
+  "phenotypes": [
+   "MP:0008414",
+   "MP:0003674",
+   "MP:0021012"
+  ],
+  "references": [
+   "PMID:15755686",
+   "PMID:22342520",
+   "PMID:21788993",
+   "PMID:18790549"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Inflammation follows plaques in a fixed order in PMID:19747158: plaques and microglial clusters at 4 months, clustered astrocytes after 6 months, TNF-alpha at 8 months and IL-1 beta, IL-6 and MCP-1 at 10 months. PMID:25158693 finds higher IL-1β and TNF-α at 12 months, and PMID:18701698 finds reduced expression of Abeta-clearance genes only in microglia of old mice, not of younger ones.",
+  "phenotypes": [
+   "MP:0008918",
+   "MP:0003354",
+   "MP:0014433",
+   "MP:0003691"
+  ],
+  "references": [
+   "PMID:19747158",
+   "PMID:25158693",
+   "PMID:18701698"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Assay-dependent findings. In PMID:18790549 transient LTP was impaired while sustained LTP and basal synaptic transmission in hippocampal slices were unaltered. In PMID:23833271 extensive Abeta deposition was seen by immunohistochemistry at 9 months, yet 11C-PIB PET retention did not increase with age, which the authors relate to the structure of the plaques in this model.",
+  "phenotypes": [
+   "MP:0001473",
+   "MP:0002206",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:18790549",
+   "PMID:23833271"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Provenance and zygosity. The full-text statement of PMID:27457264 calls the mice \"Homozygous APPswe/PS1dE9\" of JAX stock 004462 (B6C3) and says the females studied were produced by the Model Animal Research Center of Nanjing University; both catalog records give homozygotes as \"Not evaluated\". Whether these mice were truly homozygous, and on which background the Nanjing colony is kept, cannot be told from the pack.",
+  "phenotypes": [
+   "MP:0014114"
+  ],
+  "references": [
+   "PMID:27457264",
+   "MMRRC:034829-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Astrocytes: clustered GFAP-positive astrocytes and reactive gliosis around plaques from about 6 months (PMID:19747158, PMID:22262260), but \"astrocyte atrophy\" in the hippocampus of 24-month-old males (PMID:27439903). Different ages and measures; noted because the table will show astrocytosis next to abnormal astrocyte morphology.",
+  "phenotypes": [
+   "MP:0003354",
+   "MP:0002183",
+   "MP:0002182"
+  ],
+  "references": [
+   "PMID:19747158",
+   "PMID:22262260",
+   "PMID:27439903"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Catalog cross-reference. The record of 034829 refers the reader to \"MMRRC 034828\" for the seizure-prone C57BL/6 congenic, but the congenic stock of this model in the pack is 034832; the number in the text may be a typing error or an older stock number.",
+  "phenotypes": [
+   "MP:0002064"
+  ],
+  "references": [
+   "MMRRC:034829-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:25933409 moved the transgene from C57BL/6J (stock 034832) to DBA/2J. On DBA/2J 70% of mice die at 2-3 months, \"likely\" from lethal seizures, far more than on C57BL/6J, while the survivors at 6 months have greatly reduced plaque deposition compared with age-matched C57BL/6J mice. The authors report that the plaque reduction is independent of microglia numbers, astrocytosis and complement C5. The review PMID:33634529 also says that genetic background affects amyloid pathology in the two catalog stocks, without detail in its abstract.",
+  "phenotypes": [
+   "MP:0002083",
+   "MP:0000947",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:25933409",
+   "PMID:33634529",
+   "MMRRC:034832-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Survival. PMID:36976741 finds no difference in survival or fertility between its APPswe/PS1dE9/Blg subline (C3H-background mice crossed with C57Bl6/Chg) and wild type, whereas PMID:25933409 reports spontaneous lethal seizures in the model (title; MGI curates convulsive seizures on the C57BL/6J congenic, and premature death on DBA/2J) and PMID:21300523 spontaneous seizures in APdE9 mice. The review PMID:29273078 (full-text line) says Line 85 was backcrossed to C57BL/6 \"without loss\". The papers do not explain the difference; neither the ages followed in the subline nor the seizure mortality on C57BL/6J are in the abstracts.",
+  "phenotypes": [
+   "MP:0002083",
+   "MP:0000947",
+   "MP:0002064"
+  ],
+  "references": [
+   "PMID:36976741",
+   "PMID:25933409",
+   "PMID:21300523",
+   "PMID:29273078"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Spatial learning and memory. PMID:23419740 finds them unaffected in male mice on the mixed C57BL/6J x C3H/HeJ background (cheeseboard test; age not in the abstract). PMID:29802260 finds age-related deficits in spatial water maze tasks in male hemizygotes of the same mixed stock (034829; tested at 7 and 13 months, not yet \"major\" at 7 months), and PMID:37108131 learning and memory deficits in the Morris water maze in 9-month-old females bred from stock 034832 males and B6C3F1/J females. PMID:33384577 finds memory intact at 2 months with only a transient learning difference. Sex and background are the same in the first two papers, so task and age are the candidates left.",
+  "phenotypes": [
+   "MP:0001463",
+   "MP:0012307",
+   "MP:0008414"
+  ],
+  "references": [
+   "PMID:23419740",
+   "PMID:29802260",
+   "PMID:37108131",
+   "PMID:33384577"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:23419740 itself concludes that the spatial learning and memory deficits reported in earlier studies \"are dependent on the sex and genetic background of the APPxPS1 mouse line used\", after finding none in males on the mixed C57BL/6J x C3H/HeJ background, and that test conditions of anxiety and spatial memory paradigms change the outcome. This is the authors' interpretation; the abstract compares no second background directly.",
+  "phenotypes": [
+   "MP:0001463",
+   "MP:0008414"
+  ],
+  "references": [
+   "PMID:23419740"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Locomotion and anxiety. PMID:23419740 reports task-dependent hyperlocomotion and anxiety in males (mixed C57BL/6J x C3H/HeJ) and PMID:37108131 increased thigmotaxis and anxiety-like behavior in 9-month-old females. PMID:36122793 (2 to 10 months, both sexes) concludes that transgenic mice \"do not differ robustly\" from non-transgenic littermates in behavioral measures: open-field locomotion decreased with age, most in transgenic females (the opposite direction), anxiety-like behavior stood out only in transgenic females after predator odor, and novel object recognition did not differ. Which stock PMID:36122793 used is unclear (see the stock-identity observation).",
+  "phenotypes": [
+   "MP:0001399",
+   "MP:0001402",
+   "MP:0001363",
+   "MP:0002797",
+   "MP:0001458"
+  ],
+  "references": [
+   "PMID:23419740",
+   "PMID:37108131",
+   "PMID:36122793"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:33610962 bought stock 034832 (C57BL/6J congenic) and backcrossed it for 12 generations onto 129/SvJ. The full-text line gives the reason: larger litters and better nurturing, with less cannibalism, dermatitis and aggressive behavior on 129/SvJ, which implies that these husbandry problems occur on the C57BL/6J congenic. Its 12-month results (higher plaque load in females; sex differences in IntelliCage and water maze) are therefore from a background that is not the catalog's. The husbandry statement rests on one full-text sentence that cites earlier work.",
+  "phenotypes": [
+   "MP:0001935",
+   "MP:0001386",
+   "MP:0001194",
+   "MP:0005655",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:33610962",
+   "MMRRC:034832-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Difference in provenance only: three papers studied mice whose background is not that of a catalog stock. PMID:37108131 bought stock 034832 (C57BL/6J congenic) and bred hemizygous males with B6C3F1/J females, so its 9-month-old females are of mixed background. PMID:36976741 describes a subline (APPswe/PS1dE9/Blg) made by crossing mice on a C3H background (printed \"CH3\") with C57Bl6/Chg. PMID:34405526 used a separate colony, B6C3-Tg(APPswe,PSEN1dE9)85Dbo/NJU, from Nanjing. None of them compares backgrounds.",
+  "phenotypes": [
+   "MP:0012307",
+   "MP:0001363",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:37108131",
+   "PMID:36976741",
+   "PMID:34405526"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Possible background confound in PMID:38862757 (endothelial dysfunction in both sexes, aortic stiffness and endothelial amyloid in females). Its full text names the strain \"B6C3Tg(APPswe/PSEN1dE9)85Dbo/Mmjax\" but gives the identifier of stock 034832, which is the C57BL/6J congenic, and its controls were purchased C57BL/6J mice (JAX 000664), not littermates. If the transgenic mice were of the mixed B6;C3H stock, strain background is not separated from the transgene in these vascular findings. Which stock was used cannot be decided from the pack.",
+  "phenotypes": [
+   "MP:0004003",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:38862757",
+   "MMRRC:034832-JAX",
+   "MMRRC:034829-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:22177661 reports that Alzheimer's disease transgenic mice \"with multi-genetic backgrounds\" secrete only IgG2a, only IgG2c, or both, whereas inbred strains secrete one (C57BL/6 IgG2c, DBA/2 IgG2a). The Igh allotype thus segregates between individuals of a mixed-background transgenic colony, which fits the GQC finding that the genome of the B6J;C3H stock 034829 is not replicable. The abstract does not name the transgenic line; the paper is in the pack because MGI links it to this transgene.",
+  "phenotypes": [
+   "MP:0020176",
+   "MP:0020178"
+  ],
+  "references": [
+   "PMID:22177661",
+   "MMRRC:034829-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "PMID:33067325 (MiniMUGA) lists B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax (stock 034829) among the strains whose males show a high-intensity Y chromosome, in the section on segmental Y-chromosome duplications. This is a structural variant carried in the stock, not a reported phenotype, and it rests on full-text sentences printed in the pack, not on the abstract.",
+  "references": [
+   "PMID:33067325",
+   "MMRRC:034829-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Stock identity is unclear in three more papers, so the background the table takes from the cited stock number may be wrong for them. PMID:33384577 names \"B6C3-Tg(APPswe/PS1dE9)85Dbo/J\" but links JAX 005864, the C57BL/6J congenic (034832). PMID:36122793 gives \"stock 005864, #34829-JAX\", which are the congenic and the mixed stock respectively. PMID:35130912 writes \"43832-JAX, C57Bl/6J background\", presumably 034832.",
+  "references": [
+   "PMID:33384577",
+   "PMID:36122793",
+   "PMID:35130912"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "PMID:37971654 attributes tau hyperphosphorylation and neuronal loss to APPSWE/PS1DE9 mice (male, JAX 005864 per the full text), but only inside sentences about what terahertz treatment improved. No other paper of this part reports either finding for the model, and PMID:22173340 found no neuronal apoptosis or cholinergic axon degeneration in APP/PS1 mice on congenic C57BL/6 even with chronic IL-1beta overexpression. A lead to compare with the other parts, not a conflict established here.",
+  "phenotypes": [
+   "MP:0021015",
+   "MP:0008948"
+  ],
+  "references": [
+   "PMID:37971654",
+   "PMID:22173340"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Females carry more amyloid than males in every paper of this part that compares the sexes, on different backgrounds: more amyloidosis with less phagocytic microglia (PMID:34112929, B6;C3 stock 034829), higher plaque load throughout the brain at 12 months (PMID:33610962, 129/SvJ congenic), higher hippocampal plaque load (PMID:22738723), ten-fold more cerebellar amyloid at 15 months (PMID:27567877), higher Abeta concentrations (PMID:36122793) and hippocampal endothelial Abeta deposition in females but not males (PMID:38862757).",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0021150"
+  ],
+  "references": [
+   "PMID:34112929",
+   "PMID:33610962",
+   "PMID:22738723",
+   "PMID:27567877",
+   "PMID:36122793",
+   "PMID:38862757"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Sex differences other than amyloid load. Among transgenic mice, females have worse spatial memory than males (PMID:22738723), but at 12 months on 129/SvJ females do better in the IntelliCage and males in the Morris water maze (PMID:33610962; the abstract does not separate genotype from sex). Females show more anxiety-like behavior and a larger age-related drop in locomotion (PMID:36122793), aortic stiffness at amyloid onset is found only in females (PMID:38862757), and microglia differ by sex: activation genes and a glycolytic, less phagocytic state in females, amoeboid shape in males (PMID:34112929). Responses to challenges are sex-dependent as well (prenatal stress PMID:22738723, microinfarcts PMID:35173711, AAV-Gas6 PMID:35130912, 56Fe irradiation PMID:31431669, lipopolysaccharide PMID:31560941).",
+  "phenotypes": [
+   "MP:0008414",
+   "MP:0001363",
+   "MP:0001402",
+   "MP:0020448",
+   "MP:0000136"
+  ],
+  "references": [
+   "PMID:22738723",
+   "PMID:33610962",
+   "PMID:36122793",
+   "PMID:38862757",
+   "PMID:34112929",
+   "PMID:35173711",
+   "PMID:35130912",
+   "PMID:31431669",
+   "PMID:31560941"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Onset of the cognitive deficit. Spatial memory is intact at 2 months, with only more failed trials early in training (PMID:33384577); the plasma arginine profile is altered at 7 months \"prior to major behavioural impairment\" and water-maze deficits are age-related up to 13 months (PMID:29802260, males); 9-month-old females have water-maze deficits (PMID:37108131); novel object recognition does not differ between 2 and 10 months (PMID:36122793).",
+  "phenotypes": [
+   "MP:0001463",
+   "MP:0008414",
+   "MP:0001458"
+  ],
+  "references": [
+   "PMID:33384577",
+   "PMID:29802260",
+   "PMID:37108131",
+   "PMID:36122793"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Plaques. No senile plaques yet at 10 weeks in mice bred to C57BL/6 (PMID:29258283, stated as the rationale for the starting age), plaques at 6 months on C57BL/6J (PMID:25933409) and in females at about 6 months (PMID:27350344), and a progressive increase in number and size with aging (PMID:36976741). Endothelial dysfunction precedes amyloid pathology (PMID:38862757), and obesity and hyperphagia on high-fat diet precede hypothalamic amyloid (PMID:30096853).",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004003"
+  ],
+  "references": [
+   "PMID:29258283",
+   "PMID:25933409",
+   "PMID:27350344",
+   "PMID:36976741",
+   "PMID:38862757",
+   "PMID:30096853"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Metabolic challenge. Three papers from laboratories citing stock 034832 (JAX 005864), two of which bred it to C57BL/6 or C57BL/6J, describe the transgenic mice under high-fat diet with or without streptozotocin. PMID:26244977 finds a significant treatment x genotype interaction (transgenic mice \"more vulnerable\": obesity, hepatic steatosis, raised serum Abeta) and PMID:30096853 calls insulin and leptin resistance, hyperphagia and obesity \"augmented\" in them. PMID:29258283 adds astrogliosis and microglial activation near plaques elicited by the metabolic stress, without a wild-type comparison in the abstract. None of these phenotypes is reported without the challenge.",
+  "phenotypes": [
+   "MP:0005658",
+   "MP:0005331",
+   "MP:0002628",
+   "MP:0014441",
+   "MP:0001433"
+  ],
+  "references": [
+   "PMID:30096853",
+   "PMID:26244977",
+   "PMID:29258283"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Phenotypes that appear only after a stressor. Corticosterone is higher in transgenic than in non-transgenic mice after predator odor but not at baseline (PMID:36122793). Abdominal surgery under local anesthesia causes cognitive impairment and a rise in brain Abeta in 9-month-old transgenic mice on C57BL/6J but not in wild type of the same age (PMID:24441878). The sickness response to lipopolysaccharide does not differ from wild type (PMID:31560941).",
+  "phenotypes": [
+   "MP:0001745",
+   "MP:0014114",
+   "MP:0021150"
+  ],
+  "references": [
+   "PMID:36122793",
+   "PMID:24441878",
+   "PMID:31560941"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "PMID:26269641 reports that the direction of the plasticity phenotype reverses with age: LTP enhanced and LTD reduced at 1 month, LTP reduced and LTD promoted at 6 months. The authors explain it by a failure of the developmental shift in the LTP/LTD induction threshold (the magnitudes stay constant in transgenic mice while wild type changes).",
+  "phenotypes": [
+   "MP:0003008",
+   "MP:0001473",
+   "MP:0001475",
+   "MP:0001898"
+  ],
+  "references": [
+   "PMID:26269641"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Long-term potentiation. PMID:26269641 finds LTP reduced at 6 months; PMID:22227005 finds LTP in the dentate gyrus similar to wild type at 4 and 8 months. The second was recorded in vivo under urethane anesthesia in the dentate gyrus; the first abstract does not name the region or preparation, so the difference may be one of assay. Neither abstract states the stock or background.",
+  "phenotypes": [
+   "MP:0001473",
+   "MP:0002207"
+  ],
+  "references": [
+   "PMID:26269641",
+   "PMID:22227005"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Direction of the activity phenotype. PMID:23295401 reports hypoactivity in the open field from about 9 months in males. PMID:34897085 reports nighttime hyperactivity (6-month males, 12-month females) against C57BL/6J animals. PMID:40188157, on the B6C3 hybrid stock, reports the opposite in the dark phase (decreased activity) with increased activity in the light phase, at 2 and 10 months. Assay (open field or home-cage rhythm), age and sex differ; only PMID:40188157 states its stock.",
+  "phenotypes": [
+   "MP:0031392",
+   "MP:0001399",
+   "MP:0020477"
+  ],
+  "references": [
+   "PMID:23295401",
+   "PMID:34897085",
+   "PMID:40188157"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Age at which plaques appear. On the B6C3 hybrid stock, plaques are seen at 3 months (PMID:24362678) or first at 4 months (PMID:28431735), and 2 months is called plaque-free (PMID:40188157). On C57BL/6J, PMID:22045490 puts 5 months \"right before the onset of amyloid plaques\", and PMID:34897085 (stock not stated) calls 6 months the \"period of plaque initiation\". The later onsets rest on one clause each and no paper compares the stocks, but the two sides differ in background (hybrid against congenic).",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:24362678",
+   "PMID:28431735",
+   "PMID:40188157",
+   "PMID:22045490",
+   "PMID:34897085"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "PMID:34897085 reports sex-dependent phenotypes: nighttime hyperactivity in males at 6 months but in females at 12 months, and females worse than males in the Morris water maze at 12 months with a trend toward more plaque pathology. PMID:37958666 studied females only (circadian disturbance, retinal amyloid) and PMID:23295401 males only.",
+  "phenotypes": [
+   "MP:0001399",
+   "MP:0001463",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:34897085",
+   "PMID:37958666",
+   "PMID:23295401"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Sex dependence of the memory deficit. PMID:35294867 concludes there are \"no sex dependent memory deficit differences\" at 9 months (Barnes maze), while PMID:34897085 finds females significantly worse than males at 12 months (Morris water maze). Age and task differ, and neither abstract states the stock.",
+  "phenotypes": [
+   "MP:0008414",
+   "MP:0001463"
+  ],
+  "references": [
+   "PMID:35294867",
+   "PMID:34897085"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Whether a cognitive deficit is found depends on the assay and the testing scheme. PMID:35294867 finds the multi-day Barnes maze better suited to the \"subtle\" deficits at 9 months than the 2-trial T-maze and fear conditioning. PMID:23295401, testing the same males repeatedly from 7 to 15 months, attributes longer water-maze latencies mostly to floating and thigmotaxis, sees no substantial decline with age despite substantial plaques at 16 months, and suggests that repeated testing itself may be protective. PMID:24362678 finds a longer escape latency only at 9 and 10 months.",
+  "phenotypes": [
+   "MP:0008414",
+   "MP:0001463",
+   "MP:0012307",
+   "MP:0002797"
+  ],
+  "references": [
+   "PMID:35294867",
+   "PMID:23295401",
+   "PMID:24362678"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Motor function. PMID:23295401 finds motor coordination comparable to wild type from 7 to 15 months (males). PMID:32555372 reports an impairment of sensory-motor function only as a synergy of the APP/PS1 genotype with a high-fat diet (stock 034832-JAX), while impaired social interaction occurred with the genotype alone.",
+  "phenotypes": [
+   "MP:0001405",
+   "MP:0002066",
+   "MP:0002557"
+  ],
+  "references": [
+   "PMID:23295401",
+   "PMID:32555372"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:24176881 moved the transgenes onto the senescence-accelerated SAMP8 background, which is not a catalog background. It reports a strain-dependent progression of amyloid deposition and neuron loss, and earlier learning and memory deficits (active avoidance, Morris water maze) in SAMP8-APP/PS1 than in C57-APP/PS1 mice, and concludes that accelerated senescence exacerbates amyloid deposition and cognitive dysfunction.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0008948",
+   "MP:0012312",
+   "MP:0012307"
+  ],
+  "references": [
+   "PMID:24176881"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Control strain. PMID:24362678 compares B6C3-Tg hybrid mice with \"normal C57BL/6 mice\", so its water-maze deficit at 9-10 months and higher brain AChE activity are differences between a B6;C3H hybrid and an inbred control, not between littermates. PMID:34897085 (hyperactivity \"in comparison to C57BL/6J animals\") and PMID:30303857 (\"control C57BL/6J mice\") also name C57BL/6J controls without saying which stock the transgenic mice were. A difference in provenance; none of the papers tests it.",
+  "phenotypes": [
+   "MP:0012307",
+   "MP:0012627",
+   "MP:0001399"
+  ],
+  "references": [
+   "PMID:24362678",
+   "PMID:34897085",
+   "PMID:30303857"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Tlr4 genotype modifies the model. APPswe PS1dE9 mice homozygous for the Tlr4 Lps-d mutation have more diffuse and fibrillar amyloid and more soluble and insoluble Abeta than Tlr4 wild-type transgenics, heterozygotes being intermediate (PMID:16984903), and lack the rise of brain TNF-alpha, IL-1beta, IL-10 and IL-17 seen in Tlr4 wild-type transgenics (PMID:18510752). That colony was kept by crossing transgenic males with B6C3F1 females, and the GQC summary of stock 034829-JAX detects C3H/HeJ alleles in a genome that is \"not replicable\". The pack does not say where the Tlr4 mutation came from. Lead to check, from the curator's knowledge and not from the pack: C3H/HeJ is the usual carrier of Tlr4 Lps-d, so the allele may segregate in the hybrid stock.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0014433"
+  ],
+  "references": [
+   "PMID:16984903",
+   "PMID:18510752"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Deposits at the retinal pigment epithelium. PMID:18566467 finds amyloid in the nerve fiber layer and choriocapillaris but states that drusen-like deposits near the RPE \"were not present\"; PMID:29862171 finds amyloid on the RPE layer, basal deposits and a thicker Bruch's membrane in mice over 20 months old. Age may explain it: the first abstract gives no ages. Neither states the stock.",
+  "phenotypes": [
+   "MP:0006187",
+   "MP:0005201",
+   "MP:0005239"
+  ],
+  "references": [
+   "PMID:18566467",
+   "PMID:29862171"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Retinal neuron loss is not specific to the transgene in PMID:23750207 (hemizygotes on B6C3F1/J): aged wild-type mice of the same study also showed age-related loss of retinal ganglion cell layer neurons, which bone marrow transplantation mitigated. Retinal findings are also reported by PMID:18566467 and PMID:29862171 (stock not stated) and, as amyloid deposits in females, by PMID:37958666 (stock 034832-JAX, C57BL/6J congenic). Lead to check, not from the pack: whether alleles of the C3H part of the hybrid stock affect the retina.",
+  "phenotypes": [
+   "MP:0006309",
+   "MP:0001326",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:23750207",
+   "PMID:18566467",
+   "PMID:29862171",
+   "PMID:37958666"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Tau. The title of PMID:28431735 calls the B6C3 stock an \"amyloid only\" model, while PMID:23750207 reports paired helical filament-tau in the inner retina of aged hemizygotes on B6C3F1/J. Treatment abstracts also mention tau phosphorylation (PMID:28108292) and neurofibrillary tangles (PMID:37978414) in passing. The \"amyloid only\" side rests on a title phrase.",
+  "phenotypes": [
+   "MP:0004250"
+  ],
+  "references": [
+   "PMID:28431735",
+   "PMID:23750207",
+   "PMID:28108292",
+   "PMID:37978414"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Regional pattern. PMID:28431735 finds amyloid in cortex, hippocampus, olfactory bulbs, white matter tracts and the cerebellar molecular layer but none in midbrain, brainstem or spinal cord. PMID:25680265 finds cerebellar plaques at 19 months without the increase in TSPO binding (inflammation) seen in cortex and hippocampus. The ABSENT rows for amyloid deposits and brain inflammation from these two papers are regional, not a conflict.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0001847"
+  ],
+  "references": [
+   "PMID:28431735",
+   "PMID:25680265"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Several phenotypes are reported before plaques: raised protein-glutathione mixed disulfides from 1 month (PMID:22045490), enhanced LTP at 1 month (PMID:26269641), altered activity rhythm and reduced NREM sleep at 2 months (PMID:40188157), and unprovoked seizures in 65% of mice at 3 and 4.5 months, which that abstract calls the onset of amyloid beta pathogenesis (PMID:19295151). Later changes include reduced theta power from 4 months (PMID:22227005), open-field hypoactivity from about 9 months (PMID:23295401) and a reduction of synaptic AMPA receptor density at 12 but not 1 or 6 months (PMID:33132900, no row).",
+  "phenotypes": [
+   "MP:0003186",
+   "MP:0003008",
+   "MP:0020477",
+   "MP:0012289",
+   "MP:0002064",
+   "MP:0014623",
+   "MP:0031392"
+  ],
+  "references": [
+   "PMID:22045490",
+   "PMID:26269641",
+   "PMID:40188157",
+   "PMID:19295151",
+   "PMID:22227005",
+   "PMID:23295401",
+   "PMID:33132900"
+  ],
+  "part": "part3"
+ }
+]

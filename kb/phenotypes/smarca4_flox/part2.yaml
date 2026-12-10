@@ -1,0 +1,390 @@
+model: smarca4_flox
+part: part2
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  - mp_id: MP:0001914
+    mp_label: hemorrhage
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in embryonic macrophages"
+    reference: PMID:34986653
+    snippet: "erythrocyte leakage from blood vessels"
+    note: "driver not named in the abstract"
+  - mp_id: MP:0001879
+    mp_label: abnormal lymphatic vessel morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in embryonic macrophages"
+    reference: PMID:34986653
+    snippet: "blood-filled lymphatics in the developing omentum"
+  - mp_id: MP:0008657
+    mp_label: increased interleukin-1 beta secretion
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in embryonic macrophages"
+    reference: PMID:34986653
+    snippet: "Genetic deletion of Brg1 in embryonic macrophages leads to excessive IL-1β production"
+  - mp_id: MP:0000433
+    mp_label: microcephaly
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in developing cerebral cortex"
+    reference: PMID:35666215
+    snippet: "Loss of Brg1 causes several morphological defects resembling human malformations of cortical developments (MCDs), including microcephaly"
+  - mp_id: MP:0000788
+    mp_label: abnormal cerebral cortex morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in developing cerebral cortex"
+    reference: PMID:35666215
+    snippet: "including microcephaly, cortical dysplasia, cobblestone lissencephaly and periventricular heterotopia"
+  - mp_id: MP:0006009
+    mp_label: abnormal neuronal migration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in developing cerebral cortex"
+    reference: PMID:35666215
+    snippet: "neuronal migration, apoptotic cell death, pial basement membrane and apical junctional complexes, which are associated with MCD formation, were impaired after Brg1 deletion"
+  - mp_id: MP:0001730
+    mp_label: embryonic growth arrest
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "maternal BRG1-depleted oocytes (Cre-loxP)"
+    reference: PMID:16818606
+    snippet: "embryos conceived from BRG1-depleted eggs exhibited a ZGA phenotype including two-cell arrest"
+    note: "maternal-effect phenotype (two-cell arrest)"
+  - mp_id: MP:0030908
+    mp_label: abnormal melanocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion (melanocyte lineage)"
+    reference: PMID:25803486
+    snippet: "BRG1 is essential for melanoma cell proliferation in vitro and for normal melanocyte development in vivo"
+    note: "in vivo melanocyte development; abstract is mostly a melanoma cell-line study"
+  - mp_id: MP:0002144
+    mp_label: abnormal B cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in B lymphoid lineage"
+    reference: PMID:25985234
+    snippet: "in lymphoid progenitor cells, the chromatin remodeler Brg1 specified the B cell fate"
+  - mp_id: MP:0010763
+    mp_label: abnormal hematopoietic stem cell physiology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg deletion (acute myeloid leukemia model)"
+    reference: PMID:24478402
+    snippet: "BRG is dispensable for the maintenance of immunophenotypic long-term repopulating hematopoietic stem cells"
+    note: "normal HSCs unaffected by Brg loss; leukemic cells require Brg in the cancer context"
+  - mp_id: MP:0000920
+    mp_label: abnormal myelination
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in Schwann cells"
+    reference: PMID:22814607
+    snippet: "Brg1 is required for Schwann cell differentiation and myelination"
+  - mp_id: MP:0001825
+    mp_label: arrested T cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deleted; Lck-cre (thymocytes)"
+    reference: PMID:12932351
+    snippet: "Brg-deficient cells were blocked at each of the developmental transitions examined"
+  - mp_id: MP:0000920
+    mp_label: abnormal myelination
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in Schwann cells"
+    reference: PMID:23392668
+    snippet: "loss of the enzyme inhibited their differentiation and completely prevented myelin formation"
+  - mp_id: MP:0002145
+    mp_label: abnormal T cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg mutant (BAF ATPase); haploinsufficient for CD8 activation"
+    reference: PMID:12110891
+    snippet: "in the BAF complex ATPase subunit Brg, impair both CD4 silencing and CD8 activation"
+    note: "CD4/CD8 co-receptor regulation; specific allele not stated in the abstract"
+  - mp_id: MP:0008261
+    mp_label: arrest of male meiosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in embryonic gonocytes"
+    reference: PMID:22318225
+    snippet: "genetic ablation of Brg1 in murine embryonic gonocytes results in arrest during prophase of meiosis I"
+  - mp_id: MP:0009451
+    mp_label: abnormal chromosomal synapsis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in embryonic gonocytes"
+    reference: PMID:22318225
+    snippet: "mutant spermatocytes accumulate unrepaired DNA and fail to complete synapsis"
+  - mp_id: MP:0008261
+    mp_label: arrest of male meiosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1cKO (spermatogenic deletion)"
+    reference: PMID:31043422
+    snippet: "results in a meiotic arrest during spermatogenesis"
+  - mp_id: MP:0003424
+    mp_label: premature neuronal precursor differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional brg1 mutant (neural stem cells)"
+    reference: PMID:16330018
+    snippet: "precocious neuronal differentiation, such that cells in the ventricular zone differentiate into post-mitotic neurons before the onset of gliogenesis"
+  - mp_id: MP:0014318
+    mp_label: abnormal oligodendrocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional brg1 mutant (neural stem cells)"
+    reference: PMID:16330018
+    snippet: "there is a dramatic failure of astrocyte and oligodendrocyte differentiation in these animals"
+  - mp_id: MP:0003139
+    mp_label: patent ductus arteriosus
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 flox/flox; smooth muscle myosin heavy-chain Cre (Myh11-cre)"
+    reference: PMID:21518954
+    snippet: "resulted in cardiopulmonary defects, including patent ductus arteriosus, in 30 to 40% of the mice"
+    note: "incomplete penetrance (30-40%)"
+  - mp_id: MP:0000740
+    mp_label: impaired smooth muscle contractility
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 flox/flox; smooth muscle myosin heavy-chain Cre (Myh11-cre)"
+    reference: PMID:21518954
+    snippet: "impaired contractility, shortened intestines, disorganized smooth muscle cells"
+  - mp_id: MP:0013916
+    mp_label: decreased intestine length
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 flox/flox; smooth muscle myosin heavy-chain Cre (Myh11-cre)"
+    reference: PMID:21518954
+    snippet: "impaired contractility, shortened intestines, disorganized smooth muscle cells"
+  - mp_id: MP:0000767
+    mp_label: abnormal smooth muscle morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 flox/flox; smooth muscle myosin heavy-chain Cre (Myh11-cre)"
+    reference: PMID:21518954
+    snippet: "shortened intestines, disorganized smooth muscle cells, and an increase in apoptosis of intestinal smooth muscle cells"
+  - mp_id: MP:0001967
+    mp_label: deafness
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in postnatal hair cells"
+    reference: PMID:27255603
+    snippet: "Specific deletion of Brg1 in postnatal HCs resulted in rapid HC degeneration and profound deafness in mice"
+  - mp_id: MP:0004362
+    mp_label: cochlear hair cell degeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in postnatal hair cells"
+    reference: PMID:27255603
+    snippet: "Specific deletion of Brg1 in postnatal HCs resulted in rapid HC degeneration and profound deafness in mice"
+  - mp_id: MP:0002622
+    mp_label: abnormal cochlear hair cell morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in postnatal hair cells"
+    reference: PMID:27255603
+    snippet: "cell-intrinsic polarity of HCs was abolished, docking of outer hair cells (OHCs) by Deiter's cells (DCs) failed"
+  - mp_id: MP:0008178
+    mp_label: decreased germinal center B cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in B cells"
+    reference: PMID:34539636
+    snippet: "Brg1-deficient B cells were unable to mount germinal center reactions and support the formation of class-switched plasma cells"
+  - mp_id: MP:0005093
+    mp_label: decreased B cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in B cells"
+    reference: PMID:34539636
+    snippet: "Brg1 is required for B cell proliferation and germinal center formation through selective interactions with enhancers"
+  - mp_id: MP:0008098
+    mp_label: decreased plasma cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in B cells"
+    reference: PMID:34539636
+    snippet: "Brg1-deficient B cells were unable to mount germinal center reactions and support the formation of class-switched plasma cells"
+    note: "class-switched plasma cell formation impaired"
+  - mp_id: MP:0009221
+    mp_label: uterus adenomyosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional BRG1 deletion in endometrial epithelium"
+    reference: PMID:33075803
+    snippet: "Endometrial glands were observed embedded in uterine myometrium, indicating adenomyosis-like phenotypes"
+  - mp_id: MP:0004896
+    mp_label: abnormal endometrium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional BRG1 deletion in endometrial epithelium"
+    reference: PMID:33075803
+    snippet: "SWI/SNF inactivation in the endometrial epithelium leads to loss of epithelial integrity"
+  - mp_id: MP:0009937
+    mp_label: abnormal neuron differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in adult neural progenitors (SEZ)"
+    reference: PMID:23933087
+    snippet: "Deletion of either Brg1 or Pax6 in the subependymal zone (SEZ) causes the progeny of adult neural stem cells to convert to the ependymal lineage within the SEZ while migrating neuroblasts convert to different glial lineages"
+  - mp_id: MP:0002109
+    mp_label: abnormal limb morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 fl/fl; K14-Cre (keratinocytes/surface ectoderm)"
+    reference: PMID:16192310
+    snippet: "BRG1 is selectively required for epithelial-mesenchymal interactions in limb patterning, and during keratinocyte terminal differentiation"
+    note: "K14-Cre and tamoxifen-inducible K14-CreERT2 used"
+  - mp_id: MP:0002796
+    mp_label: impaired skin barrier function
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 fl/fl; K14-Cre (keratinocytes/surface ectoderm)"
+    reference: PMID:16192310
+    snippet: "two distinct developmental functions of BRG1 in limb morphogenesis and skin barrier formation"
+  - mp_id: MP:0002656
+    mp_label: abnormal keratinocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 fl/fl; K14-Cre (keratinocytes/surface ectoderm)"
+    reference: PMID:16192310
+    snippet: "BRG1 is selectively required for epithelial-mesenchymal interactions in limb patterning, and during keratinocyte terminal differentiation"
+  - mp_id: MP:0010551
+    mp_label: abnormal coronary vessel morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 flox/flox; Wt1-Cre (epicardium)"
+    background: "C57Bl/6J"
+    reference: PMID:28737171
+    snippet: "fetal EPDC activation and subsequent differentiation into coronary smooth muscle"
+    note: "background and driver from the full-text strain statement"
+  - mp_id: MP:0003057
+    mp_label: abnormal epicardium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 flox/flox; Wt1-Cre (epicardium)"
+    background: "C57Bl/6J"
+    reference: PMID:28737171
+    snippet: "required for expression of Wilms' tumour 1 (Wt1), fetal EPDC activation"
+    note: "background from the full-text strain statement"
+  - mp_id: MP:0000488
+    mp_label: abnormal intestinal epithelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in intestinal epithelial cells"
+    background: "C57BL/6J"
+    reference: PMID:31601814
+    snippet: "Defective autophagy in BRG1-deficient IECs results in excess reactive oxygen species (ROS), which leads to the defects in barrier integrity"
+    note: "background from the full text"
+  - mp_id: MP:0001858
+    mp_label: intestinal inflammation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in intestinal epithelial cells"
+    background: "C57BL/6J"
+    reference: PMID:31601814
+    snippet: "is required for the homeostatic maintenance of intestinal epithelial cells (IECs) to prevent the inflammation and tumorigenesis"
+    note: "loss of BRG1 promotes colon inflammation; background from the full text"
+  - mp_label: "abnormal venous specification (arterial marker expression on veins)"
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in vascular endothelial cells"
+    reference: PMID:23406903
+    snippet: "Conditional deletion of Brg1 from vascular endothelial cells resulted in downregulated COUP-TFII expression and aberrant expression of arterial markers on veins"
+    note: "no MP term fit the venous-identity defect"
+  - mp_id: MP:0008080
+    mp_label: abnormal CD8-positive, alpha-beta T cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 fl/fl; CD4-cre (Smarca4ΔT)"
+    background: "C57BL/6"
+    reference: PMID:31341159
+    snippet: "the in vivo acquisition of EOMES-dependent program is BRG1-dependent"
+    note: "innate memory CD8 T cell program; background and driver from the full-text strain statement"
+  - mp_id: MP:0020508
+    mp_label: decreased dendritic spine density
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in postnatal hippocampal neurons"
+    reference: PMID:26459759
+    snippet: "Brg1 deletion in early postnatal hippocampal neurons led to reduced dendritic spine density and maturation and impaired synapse activities"
+  - mp_id: MP:0003635
+    mp_label: abnormal synaptic transmission
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in postnatal hippocampal neurons"
+    reference: PMID:26459759
+    snippet: "reduced dendritic spine density and maturation and impaired synapse activities"
+  - mp_id: MP:0003633
+    mp_label: abnormal nervous system physiology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Brg1 deletion in postnatal hippocampal neurons"
+    reference: PMID:26459759
+    snippet: "In developing mice, neuronal Brg1 deletion caused severe neurological defects"
+no_phenotype:
+  - reference: PMID:21304516
+    reason: INTERVENTION_ONLY
+    note: "cardiac anomalies require disrupting the Brg1:cardiac-TF balance (compound with Tbx5/Tbx20/Nkx2-5)"
+  - reference: PMID:29920279
+    reason: DIFFERENT_MODEL
+    note: "Chd8 deletion study; Brg1 named only in the chromatin cascade"
+  - reference: PMID:24346698
+    reason: NO_PHENOTYPE_STATED
+    note: "chromatin organization at the EDC locus; no organismal phenotype"
+  - reference: PMID:19458193
+    reason: NO_PHENOTYPE_STATED
+    note: "cellular chromatin/mitotic defects, no phenotype of the mouse"
+  - reference: PMID:29604291
+    reason: INTERVENTION_ONLY
+    note: "Arid1a study; Brg1 arm is a Ptf1a-Cre;KrasG12D;Brg1 cancer compound"
+  - reference: PMID:26928066
+    reason: DIFFERENT_MODEL
+    note: "Chd7 deletion; Brg1/Smarca4 named only as an upstream regulator"
+  - reference: PMID:29890136
+    reason: INTERVENTION_ONLY
+    note: "hepatocyte Brg1 KO protective against MCD-diet NASH"
+  - reference: PMID:34260936
+    reason: DIFFERENT_MODEL
+    note: "BRG1 phospho-site knock-in alleles, not the floxed deletion"
+  - reference: PMID:29335648
+    reason: NO_PHENOTYPE_STATED
+    note: "chromatin accessibility / central-tolerance mechanism; no phenotype reported"
+  - reference: PMID:30496141
+    reason: INTERVENTION_ONLY
+    note: "Pten-null + BRG1 synthetic lethality, prostate cancer compound"
+  - reference: PMID:26952936
+    reason: INTERVENTION_ONLY
+    note: "Brg1 disruption protective under pathological cardiac stress"
+  - reference: PMID:30010625
+    reason: INTERVENTION_ONLY
+    note: "Ptf1a-CreER;KrasG12D;Brg1 pancreatic cancer compound"
+  - reference: PMID:31750301
+    reason: INTERVENTION_ONLY
+    note: "endothelial Brg1 KO attenuates induced liver fibrosis"
+  - reference: PMID:27471260
+    reason: DIFFERENT_MODEL
+    note: "Bak/Bax deletion study; Smarca4 not involved (false match)"
+  - reference: PMID:31228616
+    reason: INTERVENTION_ONLY
+    note: "endothelial Brg1 KO protects from ischemia-reperfusion renal injury"
+  - reference: PMID:32478075
+    reason: INTERVENTION_ONLY
+    note: "endothelial Brg1 KO attenuates CCl4-induced liver fibrosis"
+observations:
+  - kind: BACKGROUND_EFFECT
+    summary: "Conditional-deletion papers that state a background report inbred C57BL/6 or C57BL/6J (PMID:28737171, PMID:31601814, PMID:31341159), whereas the cited MMRRC stock 036548-UNC is a STOCK strain on an unresolvable mixed background (C3H/HeNCrl, C57BL/6J and C57BL/6NTac detected; genome not replicable per GQC). This is a difference in provenance, not a reported phenotype difference, but comparisons to the catalog stock should be read with it in mind."
+    references: [PMID:28737171, PMID:31601814, PMID:31341159]
+  - kind: CONDITION_EFFECT
+    summary: "Brg1 plays opposite roles across induced-injury models. Endothelial, hepatocyte or cardiomyocyte Brg1 deletion is protective, attenuating liver fibrosis (PMID:31750301, PMID:32478075), MCD-diet NASH (PMID:29890136), ischemia-reperfusion renal injury (PMID:31228616) and pathological cardiac stress (PMID:26952936); intestinal-epithelial Brg1 loss is instead harmful, promoting colonic inflammation and tumorigenesis (PMID:31601814). Rests on each abstract's stated conclusion."
+    phenotypes: [MP:0003333, MP:0001858]
+    references: [PMID:31750301, PMID:32478075, PMID:29890136, PMID:31228616, PMID:26952936, PMID:31601814]

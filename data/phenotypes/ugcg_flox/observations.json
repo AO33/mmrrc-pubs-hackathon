@@ -1,0 +1,35 @@
+[
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Purkinje cells: nestin-Cre deletion of Ugcg in the whole nervous system causes a striking loss of Purkinje cells (PMID:16283624), whereas Purkinje-cell-specific L7-Cre deletion leaves Purkinje cells surviving at least 10-18 weeks (only axonal degeneration and dysmyelination; PMID:20544855). PMID:20544855 states the difference is that nestin-Cre is expressed in neural precursors as well as postmitotic neurons, so the loss is not cell-autonomous. The discordance tracks the Cre driver, not the stock or background.",
+  "phenotypes": [
+   "MP:0000876"
+  ],
+  "references": [
+   "PMID:16283624",
+   "PMID:20544855"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Chondrocyte Ugcg deletion (Col2a1-Cre, PMID:22391889) leaves cartilage development and organization normal at a young age but dramatically enhances osteoarthritis with aging; the paper states both the young-age normality and the age-dependent worsening directly.",
+  "phenotypes": [
+   "MP:0000164",
+   "MP:0003560"
+  ],
+  "references": [
+   "PMID:22391889"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Only PMID:40306279 used the MMRRC congenic stock B6.129S6-Ugcgtm4Rlp/Mmucd (043532, incipient congenic with 129S6 donor regions). PMID:22391889 generated its floxed line on C57BL/6, and the cerebellar papers (PMID:16283624, PMID:20544855) used lab-derived 129S6*C57BL/6 floxed mice. This is only a difference in provenance: the tissues studied (haematopoiesis vs cartilage vs cerebellum) do not overlap, so no direct phenotype comparison is possible.",
+  "references": [
+   "PMID:22391889",
+   "PMID:40306279"
+  ],
+  "part": "part1"
+ }
+]

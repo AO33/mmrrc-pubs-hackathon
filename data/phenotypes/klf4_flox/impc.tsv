@@ -1,0 +1,2 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Klf4	MGI:1342287	Klf4<em1(IMPC)Kmpc>	homozygote	male	Early adult	MP:0010053	decreased grip strength	3.84401742271352e-14	-39.8550164434422	Forelimb and hindlimb grip strength measurement mean	Grip Strength	KMPC	C57BL/6NTac

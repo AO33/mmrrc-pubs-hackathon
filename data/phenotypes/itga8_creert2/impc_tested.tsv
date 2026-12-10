@@ -1,0 +1,245 @@
+gene	allele_symbol	zygosity	procedure	parameter	significant	p_value	mp_options	center	background
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - Global	0	0.208399717015073	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI1	0	0.0749646072785288	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI2	0	0.156845195141661	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI3	0	0.441893873406592	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	% Pre-pulse inhibition - PPI4	0	0.146901327169477	MP:0009141|MP:0003088|MP:0009142	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Acoustic Startle and Pre-pulse Inhibition (PPI)	Response amplitude - S	0	0.0416040133425996	MP:0001489|MP:0001486|MP:0001488	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Auditory Brain Stem Response	12kHz-evoked ABR Threshold	0	0.050049254169924	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Auditory Brain Stem Response	18kHz-evoked ABR Threshold	0	0.24522036587788	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Auditory Brain Stem Response	24kHz-evoked ABR Threshold	0	0.21682964387542	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Auditory Brain Stem Response	30kHz-evoked ABR Threshold	0	1.0	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Auditory Brain Stem Response	6kHz-evoked ABR Threshold	0	0.0736058660042806	MP:0004738|MP:0011967|MP:0011968	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	BMC/Body weight	0	0.303496797241031	MP:0002896|MP:0010124|MP:0010123	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Bone Area	0	0.628909116772786	MP:0003795	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Content (excluding skull)	0	0.768301378789413	MP:0002896|MP:0010124|MP:0010123	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Bone Mineral Density (excluding skull)	0	0.776621482622296	MP:0000063|MP:0010119|MP:0000062	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Fat mass	0	0.878247889547981	MP:0010025|MP:0010024|MP:0005452	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Fat/Body weight	0	0.885909354777599	MP:0010025|MP:0010024|MP:0005452	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Lean mass	0	0.948870376626211	MP:0003959|MP:0003960|MP:0003961	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Body Composition (DEXA lean/fat)	Lean/Body weight	0	0.937585297428736	MP:0003959|MP:0003960|MP:0003961	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Alanine aminotransferase	0	0.276709746253994	MP:0002941|MP:0002942|MP:0001573	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Albumin	0	0.232719973221325	MP:0002965|MP:0000199|MP:0005419	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Alkaline phosphatase	0	0.000268776743317378	MP:0002968|MP:0000202|MP:0002966	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Aspartate aminotransferase	0	0.537373382882265	MP:0005343|MP:0005632|MP:0000203	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Calcium	1	1.6119180179075e-05	MP:0000195|MP:0001562|MP:0000194	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Chloride	0	0.188731572566255	MP:0003019|MP:0003020|MP:0003018	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Cholesterol ratio	0	0.505741435535305	MP:0005278	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Free fatty acids	0	0.000112479757506279	MP:0001553|MP:0001554|MP:0002702	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Glucose	1	7.48172691289462e-06	MP:0005559|MP:0000188|MP:0005560	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	HDL-cholesterol	0	0.974315661934326	MP:0000184|MP:0000186|MP:0001556	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Iron	0	0.551695949622582	MP:0004152|MP:0008810|MP:0004151	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Phosphorus	0	0.230105134395305	MP:0001566|MP:0001565|MP:0000198	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Potassium	0	0.528066095667949	MP:0005627|MP:0002668|MP:0005628	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Sodium	1	7.3403038751696e-06	MP:0001776|MP:0005633|MP:0005634	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Total bilirubin	0	0.405510249624864	MP:0005635|MP:0001569|MP:0005344	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Total cholesterol	0	0.281859740824664	MP:0000180|MP:0005178|MP:0005179	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Total protein	0	0.055188545620422	MP:0011888|MP:0005568|MP:0005567	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Triglycerides	0	0.00026702700189063	MP:0011969|MP:0002644|MP:0001552	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Clinical Chemistry	Urea (Blood Urea Nitrogen - BUN)	0	0.0136694903186603	MP:0005565|MP:0005566|MP:0005265	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Activity (body position)	0	0.99999999999892	MP:0001392|MP:0001399|MP:0005202	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Aggression	0	1.0	MP:0005655	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - abdomen	0	0.490458896967358	MP:0002075	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - back	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color - head	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - abdomen	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - back	0	1.0	MP:0002075	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - color pattern - head	0	0.0777626933134744	MP:0002075	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - abdomen	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair distribution - head	0	1.0	MP:0000367	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - abdomen	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - back	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Coat - hair texture / appearance - head	0	1.0	MP:0001510	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Contact righting	0	0.999999999996402	MP:0001523	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Forelimb nail - number	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Gait	0	1.0	MP:0001406	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Genitalia - size	0	1.0	MP:0009198|MP:0009208	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Head morphology	0	1.0	MP:0000432	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Head size	0	1.0	MP:0011496|MP:0000434|MP:0000433	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - number	0	1.0	MP:0002110|MP:0000565|MP:0000562	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb digit - shape	0	1.0	MP:0002110	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Hindlimb nail - number	0	1.0	MP:0000579	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Limb grasp	0	0.626562732609524	MP:0001513	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Locomotor activity	0	0.378948365000683	MP:0001417|MP:0013189|MP:0001415	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Lower teeth appearance	0	1.0	MP:0002100	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Mouth morphology	0	1.0	MP:0000452	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Skin texture - whole body	0	1.0	MP:0002060	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Snout size	0	1.0	MP:0000443	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Startle response	0	1.0	MP:0001486|MP:0006359	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Tail - morphology	0	1.0	MP:0002111	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Tremor	0	1.0	MP:0000745	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Trunk curl	0	1.0	MP:0001512	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Unexpected behaviors	0	0.999999999996402	MP:0004924|MP:0001394|MP:0010323|MP:0001401	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Upper teeth appearance	0	1.0	MP:0002100	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - appearance	0	0.999999999996601	MP:0002098	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Vibrissae - presence	0	1.0	MP:0001284	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Combined SHIRPA and Dysmorphology	Vocalization	0	0.621119761864746	MP:0001529	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	CV	0	0.454059314445135	MP:0005385	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	HR	0	0.964692972073794	MP:0002626|MP:0001629|MP:0005333	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	HRV	0	0.423718199013897	MP:0003928|MP:0004122|MP:0003929	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	PQ	0	0.124793319531933	MP:0011953|MP:0011918|MP:0011954	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	PR	0	0.212359098542497	MP:0003901|MP:0003896|MP:0010511	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	QRS	0	0.754670997350394	MP:0010393|MP:0003898|MP:0010392	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	RR	0	0.927406675755959	MP:0010507|MP:0010506|MP:0010504	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	ST	0	0.600038430229801	MP:0003897|MP:0010570|MP:0010571	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electrocardiogram (ECG)	rMSSD	0	0.491086182254224	MP:0004122	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Electroconvulsive Threshold Testing	mA threshold inducing clonic seizure	0	0.0886736714761954	MP:0000947	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Bulging eye	0	1.0	MP:0002750	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Cornea	0	1.0	MP:0001312	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Corneal Sclerization	0	1.0	MP:0012121	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Corneal deposits	0	1.0	MP:0005544	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Corneal opacity	0	1.0	MP:0001314	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Corneal vascularization	0	1.0	MP:0005542	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Eye	0	0.999999999995621	MP:0001293	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Eye Hemorrhage or Blood Presence	0	1.0	MP:0006203	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Eyelid closure	0	1.0	MP:0005176	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Eyelid morphology	0	1.0	MP:0001340	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Fusion between cornea and lens	0	1.0	MP:0001307	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Iris Pigmentation	0	0.0473390845061406	MP:0005102	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Iris transilumination	0	1.0	MP:0012122	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Iris/Pupil	0	0.999999999977702	MP:0001322	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Lens	0	0.058022655741194	MP:0001303	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Lens Opacity	0	0.999999999984929	MP:0001304	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Narrow eye opening	0	1.0	MP:0005287	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Optic Disc	0	1.0	MP:0008259	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Persistence of hyaloid vascular system	0	0.431288766241295	MP:0001289	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Pupil Dilation	0	1.0	MP:0002546	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Pupil Light Response	0	1.0	MP:0006243	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Pupil Position	0	0.999999999988263	MP:0006241	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Pupil Shape	0	0.999999999986608	MP:0001319	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Retina (combined)	0	0.219389454057881	MP:0001325	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Retinal Blood Vessels	0	1.0	MP:0002792	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Retinal Blood Vessels Pattern	0	0.0767434864830691	MP:0010097	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Retinal Blood Vessels Structure	0	0.999999999999999	MP:0010097	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Synechia	0	1.0	MP:0004222	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Eye Morphology	Vitreous	0	1.0	MP:0002699	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Grip Strength	Forelimb and hindlimb grip strength measurement mean	0	0.150608381511508	MP:0010052|MP:0001515|MP:0010053	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Grip Strength	Forelimb grip strength measurement mean	1	7.3668930357762e-05	MP:0010052|MP:0001515|MP:0010053	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Adrenal gland	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Brain	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Esophagus	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Eye with optic nerve	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Gall bladder	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Heart	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Kidney	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Large intestine	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Liver	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Lung	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Lymph node	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Pancreas	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Skeletal muscle	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Skin	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Small intestine	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Spinal cord	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Spleen	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Stomach	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Thymus	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Thyroid	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Trachea	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Gross Pathology and Tissue Collection	Urinary bladder	0	0.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Heart Weight	Heart weight	0	0.0062845100494906	MP:0002833|MP:0004857|MP:0002834	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Hematocrit	0	0.850611189433681	MP:0000208|MP:0002608|MP:0002596	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Hemoglobin	0	0.40650140625789	MP:0005563|MP:0005564|MP:0002874	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Mean cell hemoglobin concentration	0	0.0699697733567894	MP:0005641|MP:0005642|MP:0005640	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Mean cell volume	0	0.075132628405599	MP:0000226|MP:0002591|MP:0002590	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Mean corpuscular hemoglobin	0	0.539514200382668	MP:0001589|MP:0005562|MP:0005561	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Platelet count	0	0.403981501405746	MP:0003179|MP:0011898|MP:0005505	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	Red blood cell count	0	0.308415697285273	MP:0003131|MP:0001586|MP:0002875	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hematology	White blood cell count	0	0.0390021241939482	MP:0000221|MP:0000218|MP:0000217	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Adrenal gland - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Adrenal gland - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Brain - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Brain - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Epididymis - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Epididymis - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Esophagus - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Esophagus - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Eye with optic nerve - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Eye with optic nerve - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Gall bladder - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Gall bladder - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Heart - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Heart - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Kidney - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Kidney - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Large intestine - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Large intestine - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Liver - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Liver - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Lung - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Lung - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Lymph node - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Lymph node - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Mammary gland - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Mammary gland - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Ovary - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Ovary - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Pancreas - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Pancreas - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Prostate - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Prostate - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Seminal vesicle - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Seminal vesicle - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Skeletal muscle - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Skeletal muscle - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Skin - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Skin - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Small intestine - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Small intestine - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Spinal cord - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Spinal cord - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Spleen - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Spleen - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Stomach - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Stomach - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Testes - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Testes - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Thymus - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Thymus - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Thyroid - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Thyroid - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Trachea - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Trachea - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Urinary bladder - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Urinary bladder - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Uterus - MPATH diagnostic term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Histopathology	Uterus - MPATH process term	0	1.0		JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Hole-board Exploration	Total holepokes	0	0.724329202938225	MP:0001417|MP:0001413|MP:0001415	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Insulin Blood Level	Insulin	0	0.269620749845031	MP:0002727|MP:0001560|MP:0002079	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Area under glucose response curve	0	0.125938844618004	MP:0005293|MP:0005292|MP:0005291	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Fasted blood glucose concentration	0	0.135574366953384	MP:0013279|MP:0013277|MP:0013278	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Intraperitoneal glucose tolerance test (IPGTT)	Initial response to glucose challenge	0	0.816565133794015	MP:0005293|MP:0005292|MP:0005291	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Dark side time spent	0	0.00196681797314113	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Fecal boli	0	0.714439325428506	MP:0001363|MP:0001364|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Latency to first transition into dark	0	0.284531657284864	MP:0001417|MP:0013189|MP:0001415	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Light side time spent	0	0.00196681797313181	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Percent time in dark	0	0.220449766728422	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Percent time in light	0	0.220449766728697	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Side changes	0	0.459280775154258	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Time mobile dark side	0	0.382127052618269	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Light-Dark Test	Time mobile light side	0	0.0039487118984759	MP:0001392|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Center average speed	0	0.917466324939789	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Center distance travelled	0	0.182648474118598	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Center permanence time	0	0.302514025413952	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Distance travelled - total	0	0.589720505705923	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Number of rears - total	0	0.0607911160522046	MP:0002574|MP:0003313|MP:0002757	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Percentage center time	0	0.302514025417461	MP:0004924	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Periphery average speed	0	0.761366114044741	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Periphery distance travelled	0	0.995720658726614	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Periphery permanence time	0	0.302447407220859	MP:0002797|MP:0020870|MP:0001362	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Whole arena average speed	0	0.593158275382449	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Open Field - centre start	Whole arena resting time	0	0.753824420774209	MP:0003313|MP:0001399|MP:0001402	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Plasma Chemistry	Free fatty acids	0	0.788641679070181	MP:0001553|MP:0001554|MP:0002702	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Plasma Chemistry	Glucose	0	0.000748255919870378	MP:0005559|MP:0000188|MP:0005560	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Plasma Chemistry	HDL cholesterol	0	0.00337830455254562	MP:0000184|MP:0000186|MP:0001556	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Plasma Chemistry	Total cholesterol	0	0.029975691417124	MP:0000180|MP:0005178|MP:0005179	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Plasma Chemistry	Triglycerides	0	0.249273739550954	MP:0011969|MP:0002644|MP:0001552	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Rotarod	Average duration	0	0.373678555619629	MP:0001516	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Rotarod	Learning difference	0	0.861559096844927	MP:0002804	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Rotarod	Learning slope	0	0.935782262768812	MP:0002804	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Tail Suspension	Latency to immobility	0	0.475075672473961	MP:0003062|MP:0003063|MP:0003064	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	heterozygote	Tail Suspension	Time immobile	0	0.172608013112978	MP:0003062|MP:0003063|MP:0003064	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Female	0	1.0	MP:0001926	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	homozygote	Fertility of Homozygous Knock-out Mice	Gross Findings Male	0	1.0	MP:0001925	JAX	C57BL/6NJ
+Itga8	Itga8<tm1b(KOMP)Wtsi>	homozygote	Viability Primary Screen	Viability Outcome	1	0.0	MP:0011100|MP:0011110	JAX	C57BL/6NJ

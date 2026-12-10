@@ -1,0 +1,355 @@
+model: twist1_flox
+part: part2
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # [41] PMID:28844842
+  - mp_id: MP:0002725
+    mp_label: abnormal vein morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Twist1 loss in skull/osteoprogenitor cells"
+    reference: PMID:28844842
+    snippet: "Cerebral Vein Malformations Result from Loss of Twist1 Expression and BMP Signaling from Skull Progenitor Cells and Dura"
+    note: "Driver not named in abstract; Twist1 dispensable in endothelial cells but required in osteoprogenitors, whose loss of BMP signaling causes the cerebral vein malformation."
+  # [42] PMID:26677825
+  - mp_id: MP:0000073
+    mp_label: absent craniofacial bones
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Twist1 in the supraorbital arch mesenchyme"
+    background: "C57BL/6 (Twist1 flox) crossed to R26R on CD1"
+    reference: PMID:26677825
+    snippet: "Conditional deletion of Twist1 in the supraorbital arch mesenchyme leads to cranial bone agenesis and hypoplastic dermis, as well as craniofacial malformation of eyes and palate"
+    note: "Background and driver context from the full-text strain statement; Cre driver not named in abstract."
+  - mp_id: MP:0001215
+    mp_label: skin hypoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Twist1 in the supraorbital arch mesenchyme"
+    background: "C57BL/6 (Twist1 flox) crossed to R26R on CD1"
+    reference: PMID:26677825
+    snippet: "the cranial dermis fails to condense and expand apically leading to extensive cranial dermal hypoplasia with few and undifferentiated hair follicles"
+  - mp_id: MP:0000428
+    mp_label: abnormal craniofacial morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Twist1 in the supraorbital arch mesenchyme"
+    background: "C57BL/6 (Twist1 flox) crossed to R26R on CD1"
+    reference: PMID:26677825
+    snippet: "cranial bone agenesis and hypoplastic dermis, as well as craniofacial malformation of eyes and palate"
+  - mp_id: MP:0000379
+    mp_label: decreased hair follicle number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Twist1 in the supraorbital arch mesenchyme"
+    background: "C57BL/6 (Twist1 flox) crossed to R26R on CD1"
+    reference: PMID:26677825
+    snippet: "extensive cranial dermal hypoplasia with few and undifferentiated hair follicles"
+  # [45] PMID:26487719
+  - mp_id: MP:0002100
+    mp_label: abnormal tooth morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist2-Cre/+; Twist1 fl/fl"
+    age: "embryonic / E18.5"
+    reference: PMID:26487719
+    snippet: "formed smaller tooth germs and abnormal cusps during early tooth morphogenesis"
+  - mp_id: MP:0002818
+    mp_label: abnormal dentin morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist2-Cre/+; Twist1 fl/fl"
+    reference: PMID:26487719
+    snippet: "showed malformed crowns and cusps with defective crown dentin and enamel"
+  - mp_id: MP:0002576
+    mp_label: abnormal enamel morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist2-Cre/+; Twist1 fl/fl"
+    reference: PMID:26487719
+    snippet: "showed malformed crowns and cusps with defective crown dentin and enamel"
+  - mp_id: MP:0030453
+    mp_label: abnormal odontoblast morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist2-Cre/+; Twist1 fl/fl"
+    reference: PMID:26487719
+    snippet: "the implanted mutant molars had defects in odontoblast differentiation and delayed ameloblast differentiation"
+  - mp_id: MP:0002650
+    mp_label: abnormal ameloblast morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist2-Cre/+; Twist1 fl/fl"
+    reference: PMID:26487719
+    snippet: "the implanted mutant molars had defects in odontoblast differentiation and delayed ameloblast differentiation"
+  # [46] PMID:31315922
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional Twist1 ablation in infiltrating (inflammatory) macrophages"
+    condition: "unilateral ureteral obstruction"
+    reference: PMID:31315922
+    snippet: "Twist1 in infiltrating inflammatory macrophages but not in resident macrophages limited kidney fibrosis after ureteral obstruction by driving extracellular matrix degradation"
+    note: "Macrophage Twist1 limits fibrosis, so its deletion increases renal fibrosis after obstruction; driver not named."
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "conditional Twist1 ablation in resident tissue macrophages"
+    condition: "unilateral ureteral obstruction"
+    reference: PMID:31315922
+    snippet: "Twist1 in infiltrating inflammatory macrophages but not in resident macrophages limited kidney fibrosis after ureteral obstruction"
+    note: "Deleting Twist1 in resident macrophages did not alter fibrosis."
+  # [49] PMID:22178153
+  - mp_id: MP:0000562
+    mp_label: polydactyly
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Mesp1-Cre; Twist1 conditional (flox)"
+    reference: PMID:22178153
+    snippet: "conditional deletion of Twist1 by Mesp1-Cre in the mesoderm that migrates into the anterior-proximal part of the forelimb bud results in the development of supernumerary digits and carpals, the acquisition of ulna-like characteristics by the radius and malformations of the humerus and scapula"
+  - mp_id: MP:0000552
+    mp_label: abnormal radius morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Mesp1-Cre; Twist1 conditional (flox)"
+    reference: PMID:22178153
+    snippet: "the acquisition of ulna-like characteristics by the radius and malformations of the humerus and scapula"
+  - mp_id: MP:0005296
+    mp_label: abnormal humerus morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Mesp1-Cre; Twist1 conditional (flox)"
+    reference: PMID:22178153
+    snippet: "the acquisition of ulna-like characteristics by the radius and malformations of the humerus and scapula"
+  - mp_id: MP:0000149
+    mp_label: abnormal scapula morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Mesp1-Cre; Twist1 conditional (flox)"
+    reference: PMID:22178153
+    snippet: "the acquisition of ulna-like characteristics by the radius and malformations of the humerus and scapula"
+  # [51] PMID:23261931
+  - mp_id: MP:0000438
+    mp_label: abnormal cranium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Mesp1-Cre; Twist1 conditional (deletion in anterior mesoderm)"
+    reference: PMID:23261931
+    snippet: "Deletion of Twist1 in mesoderm cells resulted in loss and malformations of the cranial mesoderm-derived skeleton"
+  - mp_id: MP:0005247
+    mp_label: abnormal extraocular muscle morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Mesp1-Cre; Twist1 conditional (deletion in anterior mesoderm)"
+    reference: PMID:23261931
+    snippet: "The development of extraocular muscles was compromised whereas the differentiation of branchial arch muscles was not affected"
+    note: "Branchial arch muscle differentiation was not affected (differential requirement for Twist1)."
+  # [52] PMID:27281171
+  - mp_id: MP:0005602
+    mp_label: decreased angiogenesis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 fl/fl; Tie2-cre (Twist1fl/fl/Tie2-cre)"
+    reference: PMID:27281171
+    snippet: "Angiogenesis is also inhibited in fibrin gel implanted on Tie2-specific Twist1 conditional knockout (Twist1fl/fl/Tie2-cre) mouse lung in vivo"
+    note: "Endothelial Twist1 loss also attenuates the bleomycin-induced increase in lung blood vessel density and collagen deposition."
+  # [53] PMID:25414194
+  - mp_id: MP:0009660
+    mp_label: abnormal induced retina neovascularization
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tie2-driven conditional Twist1 knockout"
+    condition: "oxygen-induced retinopathy (OIR)"
+    reference: PMID:25414194
+    snippet: "Conditional Tie2-driven depletion of Twist1 significantly suppressed pathological neovessels in OIR without impacting developmental retinal angiogenesis"
+    note: "Pathological OIR neovessels were suppressed (reduced) in the knockout."
+  - mp_id: MP:0010097
+    mp_label: abnormal retina blood vessel morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Tie2-driven conditional Twist1 knockout"
+    reference: PMID:25414194
+    snippet: "significantly suppressed pathological neovessels in OIR without impacting developmental retinal angiogenesis"
+    note: "Developmental retinal angiogenesis was unaffected."
+  - mp_id: MP:0003071
+    mp_label: decreased vascular permeability
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tie2-driven conditional Twist1 knockout"
+    condition: "laser-induced choroidal neovascularization"
+    reference: PMID:25414194
+    snippet: "Twist1 deficiency also resulted in significantly smaller lesions with decreased vascular leakage"
+    note: "Smaller choroidal neovascular lesions with decreased leakage in the knockout."
+  # [54] PMID:20732316
+  - mp_id: MP:0009743
+    mp_label: preaxial polydactyly
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 allelic series (null, hypomorph, conditional flox); Prx1-creTg"
+    background: "B6, 129Sv or 129Sv.B6"
+    reference: PMID:20732316
+    snippet: "limb skeletal defects progress from preaxial polydactyly to girdle reduction combined with hypoplasia, aplasia or mirror symmetry of all limb segments"
+    note: "From a Twist1 allelic series combining null, hypomorph and conditional (flox + Prx1-cre) alleles; severity scales with Twist1 dosage. Background from the full-text strain statement."
+  - mp_id: MP:0002109
+    mp_label: abnormal limb morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Twist1 allelic series (null, hypomorph, conditional flox); Prx1-creTg"
+    background: "B6, 129Sv or 129Sv.B6"
+    reference: PMID:20732316
+    snippet: "limb skeletal defects progress from preaxial polydactyly to girdle reduction combined with hypoplasia, aplasia or mirror symmetry of all limb segments"
+    note: "Girdle reduction, hypoplasia, aplasia and mirror symmetry of limb segments with reduced Twist1 activity."
+  # [55] PMID:24023872
+  - mp_id: MP:0003070
+    mp_label: increased vascular permeability
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tie2-Cre; Twist1 flox/flox (Tie2-Twist1 KO)"
+    background: "C57BL/6J"
+    reference: PMID:24023872
+    snippet: "pulmonary vascular permeability is elevated in the Tie2-specific Twist1 knockout mice"
+    note: "Baseline (physiological, Ang1-dominant) condition. Tie2-Cre line on C57BL/6J (from the full-text strain statement)."
+  - mp_id: MP:0003071
+    mp_label: decreased vascular permeability
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Tie2-Cre; Twist1 flox/flox (Tie2-Twist1 KO)"
+    background: "C57BL/6J"
+    condition: "endotoxin-induced lung injury"
+    reference: PMID:24023872
+    snippet: "depletion of Twist1 and resultant suppression of Tie2 expression prevent increase in vascular permeability in an endotoxin-induced lung injury model"
+    note: "Under endotoxin (Ang2-dominant) the knockout prevents the permeability increase - opposite direction to baseline."
+  # [58] PMID:23935104
+  - mp_id: MP:0010219
+    mp_label: increased T-helper 17 cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific deletion of Twist1"
+    reference: PMID:23935104
+    snippet: "Mice with a T cell-specific deletion of Twist1 demonstrate increased Th17 and T follicular helper cell development, early onset experimental autoimmune encephalomyelitis, and increased antigen-specific antibody responses"
+  - mp_id: MP:0010186
+    mp_label: increased T follicular helper cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific deletion of Twist1"
+    reference: PMID:23935104
+    snippet: "Mice with a T cell-specific deletion of Twist1 demonstrate increased Th17 and T follicular helper cell development, early onset experimental autoimmune encephalomyelitis, and increased antigen-specific antibody responses"
+  - mp_id: MP:0004799
+    mp_label: increased susceptibility to experimental autoimmune encephalomyelitis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific deletion of Twist1"
+    condition: "experimental autoimmune encephalomyelitis induction"
+    reference: PMID:23935104
+    snippet: "early onset experimental autoimmune encephalomyelitis, and increased antigen-specific antibody responses"
+    note: "Early onset EAE."
+  - mp_id: MP:0020002
+    mp_label: increased response to antigen
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific deletion of Twist1"
+    reference: PMID:23935104
+    snippet: "early onset experimental autoimmune encephalomyelitis, and increased antigen-specific antibody responses"
+    note: "Increased antigen-specific antibody responses."
+  # [59] PMID:34369383
+  - mp_id: MP:0002962
+    mp_label: increased urine protein level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Nphs2-Cre; Twist1 fl/fl (Twist1-PKO)"
+    background: "129/SvEv"
+    condition: "glomerular injury models"
+    reference: PMID:34369383
+    snippet: "Deletion of Twist1 in podocytes augmented proteinuria, podocyte injury, and foot process effacement in glomerular injury models"
+    note: "Background from the full-text strain statement."
+  - mp_id: MP:0005326
+    mp_label: abnormal podocyte morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Nphs2-Cre; Twist1 fl/fl (Twist1-PKO)"
+    background: "129/SvEv"
+    condition: "glomerular injury models"
+    reference: PMID:34369383
+    snippet: "Deletion of Twist1 in podocytes augmented proteinuria, podocyte injury, and foot process effacement in glomerular injury models"
+  - mp_id: MP:0008140
+    mp_label: podocyte foot process effacement
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Nphs2-Cre; Twist1 fl/fl (Twist1-PKO)"
+    background: "129/SvEv"
+    condition: "glomerular injury models"
+    reference: PMID:34369383
+    snippet: "Deletion of Twist1 in podocytes augmented proteinuria, podocyte injury, and foot process effacement in glomerular injury models"
+  - mp_id: MP:0005425
+    mp_label: increased macrophage cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Nphs2-Cre; Twist1 fl/fl (Twist1-PKO)"
+    background: "129/SvEv"
+    condition: "glomerular injury models"
+    reference: PMID:34369383
+    snippet: "Twist1 in podocytes constrained renal accumulation of monocytes/macrophages and glomerular expression of CCL2"
+    note: "Podocyte Twist1 constrains macrophage accumulation, so its deletion increases renal monocyte/macrophage infiltration."
+  # [62] PMID:30026340
+  - mp_id: MP:0010763
+    mp_label: abnormal hematopoietic stem cell physiology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "ER-Cre; Twist1 fl/fl (bone marrow microenvironment/niche deletion)"
+    condition: "bone marrow transplantation chimera"
+    reference: PMID:30026340
+    snippet: "The perturbed microenvironment reduces hematopoietic stem cell homing and retention, impairs hematopoietic stem cell self-renewal and induces myeloid skewing"
+    note: "Twist1 deleted in the niche (microenvironment); effect on HSC homing, retention and self-renewal."
+  - mp_id: MP:0013663
+    mp_label: increased myeloid cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "ER-Cre; Twist1 fl/fl (bone marrow microenvironment/niche deletion)"
+    condition: "bone marrow transplantation chimera"
+    reference: PMID:30026340
+    snippet: "impairs hematopoietic stem cell self-renewal and induces myeloid skewing"
+no_phenotype:
+  - reference: PMID:20826535
+    reason: NO_PHENOTYPE_STATED
+    note: "Twist1 conditional knockout limb buds used to show Twist1 represses anterior Shh; no organismal phenotype of the mouse stated (PPD attributed to Etv mutants)."
+  - reference: PMID:27335460
+    reason: DIFFERENT_MODEL
+    note: "About Hand1/Hand2/Dlx5/6 patterning of the mandibular arch; Twist1 is not mentioned."
+  - reference: PMID:30120146
+    reason: DIFFERENT_MODEL
+    note: "Pancreatic cancer partial-EMT study using aSMA-Cre and Fsp1-Cre reporter mice; the Twist1 floxed model is not used."
+  - reference: PMID:26959361
+    reason: DIFFERENT_MODEL
+    note: "About Srg3/mBaf155 (SWI/SNF) limb patterning; Twist1f/f is only named in the methods strain statement."
+  - reference: PMID:33972536
+    reason: NO_PHENOTYPE_STATED
+    note: "K14-Cre-Twist1 mice used to show the Twist1 pathway mediates wound-induced hair patterning; no discrete phenotype of the mouse stated."
+  - reference: PMID:25100001
+    reason: NO_PHENOTYPE_STATED
+    note: "Retroviral overexpression/removal of Twist-1 in LKS cells and transplant assays; the floxed mouse model is not used."
+  - reference: PMID:25661109
+    reason: DIFFERENT_MODEL
+    note: "About Id2 overexpression protecting from lung fibrosis; Twist named only as a molecular target Id2 inhibits."
+  - reference: PMID:24971743
+    reason: INTERVENTION_ONLY
+    note: "Twist1(f/+);Twist2(Cre/+) double haploinsufficiency; no Twist1-alone phenotype reported."
+  - reference: PMID:31268604
+    reason: INTERVENTION_ONLY
+    note: "Twist1 ablated in KrasG12D;Tgif1KO pancreatic cancer mice to block tumor formation; no Twist1-alone phenotype reported."
+observations:
+  - kind: CONDITION_EFFECT
+    summary: "Endothelial (Tie2-Cre) Twist1 deletion elevates pulmonary vascular permeability at baseline (Ang1-dominant) but prevents the endotoxin-induced permeability increase (balance shifts to Ang2): opposite directions in two conditions (PMID:24023872)."
+    phenotypes: [MP:0003070, MP:0003071]
+    references: [PMID:24023872]
+  - kind: CONDITION_EFFECT
+    summary: "Endothelial (Tie2-driven) Twist1 loss suppresses pathological ocular neovascularization and leakage (OIR and laser-induced choroidal NV) without affecting developmental retinal angiogenesis: required for pathological but not developmental angiogenesis (PMID:25414194)."
+    phenotypes: [MP:0009660, MP:0010097, MP:0003071]
+    references: [PMID:25414194]
+  - kind: BACKGROUND_EFFECT
+    summary: "Conditional Twist1 deletions in this part were studied on backgrounds differing from the catalog stock's B6;129S7 mixed background: podocyte KO on 129/SvEv (PMID:34369383), the limb allelic series on B6/129Sv/129Sv.B6 (PMID:20732316), Tie2-Cre KO with the Tie2-Cre line on C57BL/6J (PMID:24023872), and the supraorbital-arch KO with floxed mice on C57BL/6 crossed to R26R on CD1 (PMID:26677825). This is a difference in provenance only; no paper attributes a phenotype difference to background."
+    references: [PMID:34369383, PMID:20732316, PMID:24023872, PMID:26677825]

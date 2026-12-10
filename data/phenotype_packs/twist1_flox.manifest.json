@@ -1,0 +1,862 @@
+[
+ {
+  "pmid": "17050674",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2006",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "most cited",
+   "topic: Gene Expression Regulation, Developmental",
+   "topic: Mesoderm"
+  ]
+ },
+ {
+  "pmid": "17868088",
+  "part": "part1",
+  "tier": "catalog",
+  "year": "2007",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "listed in the MMRRC catalog",
+   "modifier: transgene / allele behaviour",
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26560028",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "topic: Epithelial-Mesenchymal Transition"
+  ]
+ },
+ {
+  "pmid": "26236991",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Epithelial-Mesenchymal Transition"
+  ]
+ },
+ {
+  "pmid": "25575080",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "modifier: age / time course",
+   "topic: Twist-Related Protein 1",
+   "topic: Nuclear Proteins"
+  ]
+ },
+ {
+  "pmid": "28611395",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Epithelial-Mesenchymal Transition"
+  ]
+ },
+ {
+  "pmid": "33417861",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Craniosynostoses",
+   "topic: Skull"
+  ]
+ },
+ {
+  "pmid": "32518142",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Kidney Diseases"
+  ]
+ },
+ {
+  "pmid": "27245171",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Twist-Related Protein 1",
+   "topic: Nuclear Proteins"
+  ]
+ },
+ {
+  "pmid": "30069061",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2018",
+  "stock_citations": {
+   "16842": "vendor_number"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "cites stock 016842-UNC"
+  ]
+ },
+ {
+  "pmid": "29073077",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited",
+   "topic: Twist-Related Protein 1",
+   "topic: Nuclear Proteins"
+  ]
+ },
+ {
+  "pmid": "23898200",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37730988",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "16842": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "recent and cited",
+   "topic: Craniosynostoses",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30375332",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2018",
+  "stock_citations": {
+   "16842": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "topic: Craniosynostoses",
+   "topic: Basic Helix-Loop-Helix Proteins",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37917195",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "16842": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "recent and cited",
+   "topic: Craniosynostoses",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35664054",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "16842": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "recent and cited",
+   "topic: Kidney Diseases",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "38416830",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2024",
+  "stock_citations": {
+   "16842": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "modifier: age / time course",
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33482080",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2021",
+  "stock_citations": {
+   "16842": "rrid"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "topic: Neural Crest",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23906809",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2013",
+  "stock_citations": {
+   "16842": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35944701",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2022",
+  "stock_citations": {
+   "16842": "repository_id"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "cites stock 016842-UNC",
+   "recent and cited",
+   "topic: Craniosynostoses",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31505764",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: sex",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25486906",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "topic: Nuclear Proteins",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29920276",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "topic: Nuclear Proteins",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28179498",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22411303",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "modifier: transgene / allele behaviour",
+   "topic: Neural Crest",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31131995",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "39707586",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2025",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "modifier: transgene / allele behaviour",
+   "recent and cited",
+   "topic: Body Patterning",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "32278689",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2020",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: age / time course",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22685315",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24893291",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "29296200",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "modifier: transgene / allele behaviour",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35182235",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Kidney Diseases",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "35781329",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Neural Crest",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34908123",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2022",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "topic: Craniosynostoses",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "37590085",
+  "part": "part1",
+  "tier": "stock_cited",
+  "year": "2023",
+  "stock_citations": {
+   "16842": "unverified_strict"
+  },
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "recent and cited",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28915063",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Twist-Related Protein 1",
+   "topic: Nuclear Proteins",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "19414008",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2009",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Twist-Related Protein 1",
+   "topic: Nuclear Proteins",
+   "topic: Neural Crest",
+   "topic: Skull",
+   "topic: Morphogenesis",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23095887",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Nuclear Proteins",
+   "topic: Skull",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23555309",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Nuclear Proteins",
+   "topic: Neural Crest",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27546376",
+  "part": "part1",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Neural Crest",
+   "topic: Skull",
+   "topic: Mesoderm",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "28844842",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2017",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Skull",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26677825",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Skull",
+   "topic: Gene Expression Regulation, Developmental",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20826535",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Basic Helix-Loop-Helix Proteins",
+   "topic: Body Patterning",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27335460",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Basic Helix-Loop-Helix Proteins",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26487719",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Gene Expression Regulation, Developmental",
+   "topic: Morphogenesis",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31315922",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Kidney Diseases",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30120146",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Epithelial-Mesenchymal Transition",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "33972536",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Morphogenesis",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "22178153",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2012",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Morphogenesis",
+   "topic: Body Patterning",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "26959361",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Body Patterning",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23261931",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "topic: Mesoderm",
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "27281171",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2016",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25414194",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "20732316",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2010",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24023872",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25100001",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "25661109",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2015",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "23935104",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2013",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "34369383",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2021",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "24971743",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2014",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "31268604",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2019",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ },
+ {
+  "pmid": "30026340",
+  "part": "part2",
+  "tier": "mgi_curated",
+  "year": "2018",
+  "stock_citations": {},
+  "has_abstract": true,
+  "is_review": false,
+  "reasons": [
+   "most cited"
+  ]
+ }
+]

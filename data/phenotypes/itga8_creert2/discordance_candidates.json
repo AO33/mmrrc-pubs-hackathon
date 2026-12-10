@@ -1,0 +1,205 @@
+[
+ {
+  "type": "normal_vs_abnormal",
+  "strength": "context",
+  "relation": "no abnormal phenotype detected in some genotypes or backgrounds",
+  "scope": "MODEL",
+  "summary": "no abnormal phenotype detected in 1 row(s); 2 abnormal terms reported elsewhere",
+  "side_a": {
+   "label": "no abnormal phenotype detected",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "heterozygous",
+     "background": "",
+     "background_basis": "",
+     "stocks": "069930-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:069930-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=69930",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Heterozygous mice are normal.",
+     "note": "catalog overall verdict for heterozygous mice"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [
+    "069930-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "heterozygous"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "abnormal phenotypes",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002082",
+     "mp_label": "postnatal lethality",
+     "status": "PRESENT",
+     "genotype": "homozygous",
+     "background": "",
+     "background_basis": "",
+     "stocks": "069930-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:069930-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=69930",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Breeding mice to homozygosity results in a postnatal lethal phenotype due to renal agenesis",
+     "note": ""
+    },
+    {
+     "source": "catalog",
+     "mp_id": "MP:0000520",
+     "mp_label": "absent kidney",
+     "status": "PRESENT",
+     "genotype": "homozygous",
+     "background": "",
+     "background_basis": "",
+     "stocks": "069930-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:069930-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=69930",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Breeding mice to homozygosity results in a postnatal lethal phenotype due to renal agenesis",
+     "note": "renal agenesis"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [
+    "069930-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "homozygous"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "MMRRC catalog"
+  ],
+  "explained_by": [
+   "one paper reports both sides (two ages, sexes or conditions of one study)"
+  ],
+  "triage": "probably explained"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "weak",
+  "relation": "absent term is narrower",
+  "scope": "genotype:i8srfkoitga8creert2srf",
+  "summary": "aortic aneurysm reported absent; only broader findings present: dilated aorta",
+  "present_terms": [
+   {
+    "mp_id": "MP:0010574",
+    "mp_label": "dilated aorta",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0010574",
+     "mp_label": "dilated aorta",
+     "status": "PRESENT",
+     "genotype": "i8-SRF-KO (Itga8-CreERT2; Srf)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "tamoxifen",
+     "reference": "PMID:40081573",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40081573/",
+     "authors": "Rippe C et al.",
+     "year": "2025",
+     "snippet": "Srf-depletion also increased aortic diameter and Alcian blue staining of the aortic media, which are cardinal features of aortopathy",
+     "note": ""
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "i8-SRF-KO (Itga8-CreERT2; Srf)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: aortic aneurysm (MP:0006278)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0006278",
+     "mp_label": "aortic aneurysm",
+     "status": "ABSENT",
+     "genotype": "i8-SRF-KO (Itga8-CreERT2; Srf)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "tamoxifen; angiotensin II",
+     "reference": "PMID:40081573",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40081573/",
+     "authors": "Rippe C et al.",
+     "year": "2025",
+     "snippet": "i8-SRF-KO mice were protected from aortic lesions elicited by angiotensin II (AngII)",
+     "note": "protected from AngII-elicited aortic lesions in an aneurysm model"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "i8-SRF-KO (Itga8-CreERT2; Srf)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [
+   "one paper reports both sides (two ages, sexes or conditions of one study)"
+  ],
+  "triage": "probably explained"
+ }
+]

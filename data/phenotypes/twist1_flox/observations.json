@@ -1,0 +1,87 @@
+[
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Conditional Twist1 deletion attenuates fibrosis in kidney injury models (proximal-tubule, endothelial and macrophage drivers) but worsens bleomycin-induced lung fibrosis in COL1A2+ mesenchyme, so the direction of the EMT/fibrosis effect depends on organ and injury model.",
+  "phenotypes": [
+   "MP:0003985",
+   "MP:0003215",
+   "MP:0006050"
+  ],
+  "references": [
+   "PMID:26236991",
+   "PMID:32518142",
+   "PMID:35664054",
+   "PMID:35182235",
+   "PMID:28179498"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Inducible Twist1 knockout did not alter blood pressure in males but slightly reduced it in females (PMID:23906809).",
+  "phenotypes": [
+   "MP:0000230",
+   "MP:0002843"
+  ],
+  "references": [
+   "PMID:23906809"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Timed limb-bud deletion gives stage-specific skeletal phenotypes: deletion at E9.5 causes supernumerary pre-axial digits and distal radius duplication, differing from other Twist1 conditional limb mutants (PMID:24893291).",
+  "phenotypes": [
+   "MP:0009743",
+   "MP:0000552"
+  ],
+  "references": [
+   "PMID:24893291"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "FSP1-Cre;Twist1fl/fl mice were backcrossed ten generations to a congenic BALB/c background, differing from the catalog stock's B6;129S7 mixed background. A provenance difference only; the paper reports no phenotype of the model alone (PMID:30069061).",
+  "references": [
+   "PMID:30069061"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Endothelial (Tie2-Cre) Twist1 deletion elevates pulmonary vascular permeability at baseline (Ang1-dominant) but prevents the endotoxin-induced permeability increase (balance shifts to Ang2): opposite directions in two conditions (PMID:24023872).",
+  "phenotypes": [
+   "MP:0003070",
+   "MP:0003071"
+  ],
+  "references": [
+   "PMID:24023872"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Endothelial (Tie2-driven) Twist1 loss suppresses pathological ocular neovascularization and leakage (OIR and laser-induced choroidal NV) without affecting developmental retinal angiogenesis: required for pathological but not developmental angiogenesis (PMID:25414194).",
+  "phenotypes": [
+   "MP:0009660",
+   "MP:0010097",
+   "MP:0003071"
+  ],
+  "references": [
+   "PMID:25414194"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Conditional Twist1 deletions in this part were studied on backgrounds differing from the catalog stock's B6;129S7 mixed background: podocyte KO on 129/SvEv (PMID:34369383), the limb allelic series on B6/129Sv/129Sv.B6 (PMID:20732316), Tie2-Cre KO with the Tie2-Cre line on C57BL/6J (PMID:24023872), and the supraorbital-arch KO with floxed mice on C57BL/6 crossed to R26R on CD1 (PMID:26677825). This is a difference in provenance only; no paper attributes a phenotype difference to background.",
+  "references": [
+   "PMID:34369383",
+   "PMID:20732316",
+   "PMID:24023872",
+   "PMID:26677825"
+  ],
+  "part": "part2"
+ }
+]

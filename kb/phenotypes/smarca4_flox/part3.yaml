@@ -1,0 +1,609 @@
+model: smarca4_flox
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # [81] PMID:32500071 — hepatocyte-specific Brg1 CKO
+  - mp_id: MP:0010026
+    mp_label: decreased liver cholesterol level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific knockout (CKO) of Brg1"
+    condition: "high-fat diet (HFD) or methionine-and-choline-deficient (MCD) diet"
+    reference: PMID:32500071
+    snippet: "exhibit reduced levels of hepatic cholesterol compared to the wild type (WT) littermates"
+
+  # [82] PMID:30293567 — endothelial-specific Brg1 deletion
+  - mp_id: MP:0031216
+    mp_label: decreased susceptibility to myocardial ischemic injury
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "endothelial-specific deletion of BRG1"
+    condition: "cardiac ischemia-reperfusion"
+    reference: PMID:30293567
+    snippet: "mice with endothelial-specific deletion of BRG1 were protected from cardiac ischemia reperfusion injury"
+    note: "protective: less injury than wild type"
+
+  # [83] PMID:31201281 — embryonic pancreatic Brg1 deletion
+  - mp_id: MP:0009111
+    mp_label: pancreas hypoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "early embryonic deletion of the Brg1 ATPase subunit in pancreatic progenitors"
+    reference: PMID:31201281
+    snippet: "Early embryonic deletion of just the Swi/Snf Brg1 ATPase subunit reduced multipotent pancreatic progenitor cell proliferation and resulted in pancreas hypoplasia"
+  - mp_id: MP:0000352
+    mp_label: decreased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "early embryonic deletion of the Brg1 ATPase subunit in pancreatic progenitors"
+    reference: PMID:31201281
+    snippet: "Early embryonic deletion of just the Swi/Snf Brg1 ATPase subunit reduced multipotent pancreatic progenitor cell proliferation"
+    note: "reduced pancreatic progenitor cell proliferation"
+
+  # [84] PMID:22290435 — vascular Brg1 deletion
+  - mp_id: MP:0003229
+    mp_label: abnormal vitelline vasculature morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "vascular deletion of Brg1"
+    reference: PMID:22290435
+    snippet: "Vascular deletion of Brg1 results in aberrant yolk sac blood vessel morphology"
+    note: "vitelline (yolk sac) vessels"
+
+  # [85] PMID:25274825 — Smarca4 deletion in cerebellar granule cell precursors
+  - mp_id: MP:0001393
+    mp_label: ataxia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deleted in cerebellar granule cell precursors"
+    reference: PMID:25274825
+    snippet: "Respective mutant mice displayed severe ataxia and motor coordination deficits, but did not develop any tumors"
+    note: "Smarca4 and Smarcb1 were each deleted separately; the respective single mutants showed this"
+  - mp_id: MP:0001405
+    mp_label: impaired coordination
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deleted in cerebellar granule cell precursors"
+    reference: PMID:25274825
+    snippet: "Respective mutant mice displayed severe ataxia and motor coordination deficits"
+  - mp_id: MP:0002020
+    mp_label: increased tumor incidence
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deleted in cerebellar granule cell precursors"
+    reference: PMID:25274825
+    snippet: "but did not develop any tumors"
+  - mp_id: MP:0000851
+    mp_label: cerebellum hypoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deleted in cerebellar granule cell precursors"
+    reference: PMID:25274825
+    snippet: "they suffered from a severely hypoplastic cerebellum due to a significant inhibition of granule neuron precursor proliferation"
+  - mp_id: MP:0013551
+    mp_label: decreased cerebellar granule cell precursor proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deleted in cerebellar granule cell precursors"
+    reference: PMID:25274825
+    snippet: "a severely hypoplastic cerebellum due to a significant inhibition of granule neuron precursor proliferation"
+
+  # [86] PMID:22495890 — germline-specific Brg1 deletion
+  - mp_id: MP:0001155
+    mp_label: arrest of spermatogenesis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "germline-specific Brg1 deletion"
+    sex: male
+    reference: PMID:22495890
+    snippet: "germline-specific Brg1 deletion completely arrests spermatogenesis at the midpachytene stage"
+  - mp_id: MP:0014052
+    mp_label: increased male germ cell apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "germline-specific Brg1 deletion"
+    sex: male
+    reference: PMID:22495890
+    snippet: "arrests spermatogenesis at the midpachytene stage, which is associated with spermatocyte apoptosis"
+
+  # [88] PMID:27067865 — Brg1-null neural progenitor cells
+  - mp_id: MP:0014318
+    mp_label: abnormal oligodendrocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1-null neural progenitor cells (NPCs)"
+    reference: PMID:27067865
+    snippet: "these cells fail to differentiate into OPCs"
+    note: "Brg1 required for OPC specification/differentiation"
+
+  # [89] PMID:27601681 — endothelial Brg1 disruption
+  - mp_id: MP:0001625
+    mp_label: cardiac hypertrophy
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "endothelial-specific Brg1 disruption"
+    condition: "cardiac pressure-overload stress"
+    reference: PMID:27601681
+    snippet: "Disruption of endothelial Brg1 or FoxM1 or chemical inhibition of FoxM1 abolishes the stress-induced Ace2-to-Ace switch and protects the heart from pathological hypertrophy"
+    note: "protected from stress-induced hypertrophy"
+
+  # [90] PMID:26392817 — inducible cardiomyocyte Brg1 deletion (Brg1-alone statement)
+  - mp_id: MP:0001625
+    mp_label: cardiac hypertrophy
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "inducible cardiomyocyte-specific Brg1 deletion"
+    condition: "transverse aortic constriction"
+    reference: PMID:26392817
+    snippet: "inducible Brg1 conditional mutations in cardiomyocyte do not demonstrate differences until stressed with transverse aortic constriction, where they exhibit a reduction in cardiac hypertrophy"
+    note: "no baseline difference; reduced hypertrophy after TAC. Double-mutant (Brg1/Brm) findings excluded as compound"
+
+  # [95] PMID:30787318 — hepatocyte-specific Brg1 knockout
+  - mp_id: MP:0005517
+    mp_label: impaired liver regeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific Brg1 gene knockout"
+    condition: "70% partial hepatectomy"
+    reference: PMID:30787318
+    snippet: "Mice with hepatocyte-specific Brg1 gene knockout showed a significantly lower liver to body weight ratio 48 h post-PH"
+  - mp_id: MP:0004001
+    mp_label: decreased hepatocyte proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific Brg1 gene knockout"
+    condition: "70% partial hepatectomy"
+    reference: PMID:30787318
+    snippet: "a significantly lower liver to body weight ratio 48 h post-PH concomitant with a lower hepatocellular proliferation rate compared to wildtype mice"
+
+  # [96] PMID:27185875 — Rosa26CreERT2; Brg1(flox/flox)
+  - mp_id: MP:0006042
+    mp_label: increased apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Rosa26CreERT2; Brg1(flox/flox)"
+    condition: "tamoxifen"
+    reference: PMID:27185875
+    snippet: "its conditional ablation, beginning at gastrulation, results in increased apoptosis, growth retardation, and, ultimately, embryonic death"
+  - mp_id: MP:0003984
+    mp_label: embryonic growth retardation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Rosa26CreERT2; Brg1(flox/flox)"
+    condition: "tamoxifen"
+    reference: PMID:27185875
+    snippet: "its conditional ablation, beginning at gastrulation, results in increased apoptosis, growth retardation, and, ultimately, embryonic death"
+  - mp_id: MP:0008762
+    mp_label: embryonic lethality
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Rosa26CreERT2; Brg1(flox/flox)"
+    condition: "tamoxifen"
+    reference: PMID:27185875
+    snippet: "its conditional ablation, beginning at gastrulation, results in increased apoptosis, growth retardation, and, ultimately, embryonic death"
+  # [98] PMID:34454163 — hepatocyte-specific BRG1 deletion
+  - mp_id: MP:0003884
+    mp_label: decreased macrophage cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific deletion of Brahma-related gene 1 (BRG1)"
+    condition: "liver injury (LPS injection or MCD diet)"
+    reference: PMID:34454163
+    snippet: "resulted in a concomitant loss of CCL7 induction and macrophage infiltration in the murine livers"
+    note: "reduced hepatic macrophage infiltration during liver injury"
+
+  # [99] PMID:23449535 — ureteric Brg1 ablation (Hoxb7-Cre)
+  - mp_id: MP:0000536
+    mp_label: hydroureter
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 ablated in the developing ureter using Hoxb7-Cre"
+    reference: PMID:23449535
+    snippet: "the loss of ureteric Brg1 resulted in failure of Shh expression, which correlated with reduced smooth muscle cell development and hydroureter"
+  - mp_id: MP:0011426
+    mp_label: abnormal ureter smooth muscle morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 ablated in the developing ureter using Hoxb7-Cre"
+    reference: PMID:23449535
+    snippet: "correlated with reduced smooth muscle cell development and hydroureter"
+  - mp_id: MP:0011484
+    mp_label: abnormal ureter urothelium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 ablated in the developing ureter using Hoxb7-Cre"
+    reference: PMID:23449535
+    snippet: "epithelial stratification in the basal cells required Brg1-dependent p63 expression, whereas terminal differentiation of the umbrella cells required Brg1-dependent Pparγ expression"
+
+  # [101] PMID:25904594 — vascular-specific Brg1 mutant
+  - mp_id: MP:0000260
+    mp_label: abnormal angiogenesis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "vascular-specific Brg1 mutant"
+    reference: PMID:25904594
+    snippet: "We found no evidence of defective angiogenesis in Brg1 or Brm mutants using these 3 models"
+    note: "postnatal angiogenesis (neonatal retina, exercise-induced, tumor) unaffected; Brg1/Brm double mutant lethality excluded as compound"
+
+  # [102] PMID:26100917 — endocardial Brg1 deletion (Nfatc1-Cre)
+  - mp_id: MP:0002746
+    mp_label: abnormal semilunar valve morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "endocardial Brg1-deficient (Nfatc1-Cre)"
+    reference: PMID:26100917
+    snippet: "Endocardial Brg1-deficient mouse embryos develop thickened and disorganized SLV cusps that frequently become bicuspid and myxomatous, including in surviving adults"
+  - mp_id: MP:0010484
+    mp_label: bicuspid aortic valve
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "endocardial Brg1-deficient (Nfatc1-Cre)"
+    reference: PMID:26100917
+    snippet: "thickened and disorganized SLV cusps that frequently become bicuspid and myxomatous, including in surviving adults"
+
+  # [103] PMID:27510977 — intestinal Brg1 deletion
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in the mouse intestine"
+    reference: PMID:27510977
+    snippet: "deletion of Brg1 in the mouse intestine resulted in growth impairment and early death"
+  - mp_id: MP:0008108
+    mp_label: abnormal small intestinal villus morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in the mouse intestine"
+    reference: PMID:27510977
+    snippet: "early death associated with abnormal crypt-villous formation, skewed differentiation into secretory lineage cells"
+  - mp_id: MP:0006042
+    mp_label: increased apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in the mouse intestine"
+    reference: PMID:27510977
+    snippet: "markedly increased apoptosis, and stem cell loss in the duodenum"
+  - mp_id: MP:0014508
+    mp_label: decreased intestinal crypt stem cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in the mouse intestine"
+    reference: PMID:27510977
+    snippet: "markedly increased apoptosis, and stem cell loss in the duodenum"
+
+  # [104] PMID:33816466 — liver conditional BRG1 knockout (LKO)
+  - mp_id: MP:0005166
+    mp_label: decreased susceptibility to injury
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "liver conditional BRG1 knockout (LKO)"
+    condition: "lipopolysaccharide (LPS)"
+    reference: PMID:33816466
+    snippet: "liver injury was appreciably attenuated in the LKO mice compared to the WT mice"
+    note: "attenuated LPS-induced liver injury (ALT/AST, hepatic inflammation and apoptosis)"
+
+  # [105] PMID:34716243 — Brg1 knockout in nephron progenitors
+  - mp_id: MP:0010984
+    mp_label: abnormal metanephric mesenchyme morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 knockout in nephron progenitor cells"
+    reference: PMID:34716243
+    snippet: "Knockout of Brg1 results in failure of metanephric mesenchyme formation and depletion of nephron progenitors"
+
+  # [107] PMID:25929186 — Camk2a-Cre Brg1 deletion
+  - mp_id: MP:0001891
+    mp_label: hydrocephaly
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Camk2a-Cre-mediated conditional deletion of Brg1"
+    reference: PMID:25929186
+    snippet: "Brg1 deletion in these neurons led to severe congenital hydrocephalus with enlargement of the lateral ventricles and attenuation of the cerebral cortex"
+  - mp_id: MP:0000825
+    mp_label: dilated lateral ventricle
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Camk2a-Cre-mediated conditional deletion of Brg1"
+    reference: PMID:25929186
+    snippet: "severe congenital hydrocephalus with enlargement of the lateral ventricles and attenuation of the cerebral cortex"
+  - mp_id: MP:0006254
+    mp_label: thin cerebral cortex
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Camk2a-Cre-mediated conditional deletion of Brg1"
+    reference: PMID:25929186
+    snippet: "enlargement of the lateral ventricles and attenuation of the cerebral cortex"
+
+  # [108] PMID:26418130 — inducible Brg1 deletion in nestin+ adult NSCs
+  - mp_id: MP:0004981
+    mp_label: decreased neuronal precursor cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "inducible Brg1 deletion in nestin-expressing adult neural stem cells"
+    condition: "tamoxifen"
+    reference: PMID:26418130
+    snippet: "abnormal adult neurogenesis in the hippocampus, which initially reduced hippocampal aNSCs and progenitor maintenance"
+  - mp_id: MP:0000352
+    mp_label: decreased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "inducible Brg1 deletion in nestin-expressing adult neural stem cells"
+    condition: "tamoxifen"
+    reference: PMID:26418130
+    snippet: "deletion of Brg1 appeared to impair cell cycle progression, which is partially due to elevated p53 pathway and p21 expression"
+
+  # [110] PMID:34042968 — inducible Brg1 deletion in Sox2+ NSCs
+  - mp_id: MP:0001325
+    mp_label: abnormal retina morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "inducible Brg1 deletion in Sox2-positive neural stem cells"
+    condition: "tamoxifen"
+    age: "E7.5 to E12.5"
+    reference: PMID:34042968
+    snippet: "loss of Brg1 between E7.5 and E12.5 resulted in the formation of rosette-like structures in the subventricular zone, as well as morphological alterations and enlargement of neural retina (NR)"
+    note: "enlarged neural retina; time-specific window"
+
+  # [112] PMID:32504627 — Six2-Cre, Brg1flx/flx
+  - mp_id: MP:0003446
+    mp_label: renal hypoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Six2-Cre, Brg1flx/flx"
+    reference: PMID:32504627
+    snippet: "genetic deletion of Brg1 (Smarca4), the core enzymatic protein in SWI/SNF, in nephron progenitor cells leads to severe renal hypoplasia"
+  - mp_id: MP:0000352
+    mp_label: decreased cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Six2-Cre, Brg1flx/flx"
+    reference: PMID:32504627
+    snippet: "Nephron progenitor cells were depleted in Six2-Cre, Brg1flx/flx mice due to reduced cell proliferation"
+  - mp_id: MP:0011290
+    mp_label: decreased nephron number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Six2-Cre, Brg1flx/flx"
+    reference: PMID:32504627
+    snippet: "impaired differentiation resulted in a profound nephron deficit in Brg1 mutant kidneys"
+
+  # [113] PMID:28729363 — Brg1fl/fl;Cdh5(PAC)-CreERT2
+  - mp_id: MP:0004938
+    mp_label: dilated vasculature
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1fl/fl;Cdh5(PAC)-CreERT2"
+    condition: "tamoxifen"
+    age: "E9.5 to E14.5"
+    reference: PMID:28729363
+    snippet: "Brg1 excision between E9.5 and 11.5 results in capillary dilation and lethal hemorrhage by E14.5"
+  - mp_id: MP:0001914
+    mp_label: hemorrhage
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1fl/fl;Cdh5(PAC)-CreERT2"
+    condition: "tamoxifen"
+    age: "E14.5"
+    reference: PMID:28729363
+    snippet: "Brg1 excision between E9.5 and 11.5 results in capillary dilation and lethal hemorrhage by E14.5"
+  - mp_id: MP:0008762
+    mp_label: embryonic lethality
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1fl/fl;Cdh5(PAC)-CreERT2"
+    condition: "tamoxifen"
+    age: "E14.5"
+    reference: PMID:28729363
+    snippet: "capillary dilation and lethal hemorrhage by E14.5"
+
+  # [114] PMID:31504276 — hGFAP-cre::Brg1fl/fl
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    age: "approximately 2 weeks after birth"
+    reference: PMID:31504276
+    snippet: "hGFAP-cre::Brg1fl/fl mice died approximately 2 weeks after birth"
+  - mp_id: MP:0001891
+    mp_label: hydrocephaly
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    reference: PMID:31504276
+    snippet: "Macroscopic examination revealed a severe hydrocephalus and a decreased brain weight caused by the loss of Brg1"
+  - mp_id: MP:0002175
+    mp_label: decreased brain weight
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    reference: PMID:31504276
+    snippet: "a severe hydrocephalus and a decreased brain weight caused by the loss of Brg1"
+  - mp_id: MP:0000851
+    mp_label: cerebellum hypoplasia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    reference: PMID:31504276
+    snippet: "The cerebellum of hGFAP-cre::Brg1fl/fl mice displayed disorganized cortical layers as well as a massive hypoplasia due to a dramatically reduced number of granule neurons"
+  - mp_id: MP:0008924
+    mp_label: decreased cerebellar granule cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    reference: PMID:31504276
+    snippet: "a massive hypoplasia due to a dramatically reduced number of granule neurons"
+  - mp_id: MP:0006254
+    mp_label: thin cerebral cortex
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    reference: PMID:31504276
+    snippet: "the cerebral cortex stood out with significantly thinned upper layers and with impressive dendrite pathology"
+  - mp_id: MP:0000807
+    mp_label: abnormal hippocampus morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hGFAP-cre::Brg1fl/fl"
+    reference: PMID:31504276
+    snippet: "the hippocampus was severely underdeveloped with only a sparse number of detectable neurons"
+
+  # [116] PMID:31349970 — endothelial-specific BRG1 deletion
+  - mp_id: MP:0001859
+    mp_label: kidney inflammation
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "endothelial-specific deletion of BRG1"
+    condition: "unilateral ureteral obstruction (UUO)"
+    reference: PMID:31349970
+    snippet: "endothelial-specific deletion of BRG1 attenuated renal inflammation induced by unilateral ureteral tract obstruction (UUO) in mice"
+    note: "attenuated vs wild type after UUO"
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "endothelial-specific deletion of BRG1"
+    condition: "unilateral ureteral obstruction (UUO)"
+    reference: PMID:31349970
+    snippet: "endothelial BRG1 deficiency suppressed UUO-induced renal fibrosis in mice"
+    note: "suppressed vs wild type after UUO"
+
+  # [117] PMID:32575410 — Sertoli-cell Brg1 deletion (Amh-Cre)
+  - mp_id: MP:0002784
+    mp_label: abnormal Sertoli cell morphology
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Sertoli cell-specific Brg1 deletion (Amh-Cre, EMMA strain, complete deletion)"
+    sex: male
+    reference: PMID:32575410
+    snippet: "the conditional knockout of Brg1 from Sertoli cells by neither of Amh-Cre strains led to any detectable abnormalities in the development of either Sertoli cells or germ cells"
+    note: "Brg1 dispensable for Sertoli cell development"
+  - mp_id: MP:0001156
+    mp_label: abnormal spermatogenesis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Sertoli cell-specific Brg1 deletion (Amh-Cre, EMMA strain, complete deletion)"
+    sex: male
+    reference: PMID:32575410
+    snippet: "neither of Amh-Cre strains led to any detectable abnormalities in the development of either Sertoli cells or germ cells"
+
+  # [118] PMID:31003036 — hair-cell-specific Brg1 deletion
+  - mp_id: MP:0001967
+    mp_label: deafness
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Brg1 in cochlear hair cells"
+    reference: PMID:31003036
+    snippet: "Conditional deletion of Brg1 in cochlea hair cells (HCs) leads to multiple structural defects and profound deafness"
+  - mp_id: MP:0004516
+    mp_label: fused vestibular hair cell stereocilia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Brg1 in vestibular hair cells"
+    reference: PMID:31003036
+    snippet: "Vestibular HCs exhibited fused and elongated stereocilia bundles after deletion of Brg1"
+  - mp_id: MP:0004324
+    mp_label: vestibular hair cell degeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Brg1 in vestibular hair cells"
+    age: "12 months"
+    reference: PMID:31003036
+    snippet: "HC loss was observed in conditional Brg1 knockout mice at the age of 12 months"
+  - mp_id: MP:0004742
+    mp_label: abnormal vestibular system physiology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "conditional deletion of Brg1 in vestibular hair cells"
+    age: "older adult"
+    reference: PMID:31003036
+    snippet: "Brg1 deletion in HCs caused vestibular dysfunction in older adult mice"
+
+  # [120] PMID:38718920 — Wt1-CreER;Smarca4fl/fl;Rosa26-RFP
+  - mp_id: MP:0003057
+    mp_label: abnormal epicardium morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Wt1-CreER;Smarca4fl/fl;Rosa26-RFP"
+    condition: "tamoxifen; myocardial infarction"
+    reference: PMID:38718920
+    snippet: "Epicardial SMARCA4 deletion reduces the number of epicardial cells in adult mice"
+  - mp_id: MP:0005602
+    mp_label: decreased angiogenesis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Wt1-CreER;Smarca4fl/fl;Rosa26-RFP"
+    condition: "tamoxifen; myocardial infarction"
+    reference: PMID:38718920
+    snippet: "Epicardial SMARCA4 deletion reduced collagen deposition and angiogenesis in the infarcted area"
+  - mp_id: MP:0031217
+    mp_label: increased susceptibility to myocardial ischemic injury
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Wt1-CreER;Smarca4fl/fl;Rosa26-RFP"
+    condition: "tamoxifen; myocardial infarction"
+    reference: PMID:38718920
+    snippet: "reduced collagen deposition and angiogenesis in the infarcted area, exacerbated cardiac injury in MI"
+no_phenotype:
+  - reference: PMID:31850346
+    reason: NO_PHENOTYPE_STATED
+    note: "attenuated galectin-3 (LGALS3) induction in hepatocyte BRG1 KO; molecular readout only, no mouse phenotype"
+  - reference: PMID:33974912
+    reason: NO_PHENOTYPE_STATED
+    note: "Smarca4f/f used as a tool in an MN1/BAF leukemia study; no phenotype of Smarca4 deletion stated"
+  - reference: PMID:20421421
+    reason: NO_PHENOTYPE_STATED
+    note: "myogenic microRNA regulation in zebrafish and ex vivo Brg1 myoblasts; no in vivo mouse phenotype"
+  - reference: PMID:27039070
+    reason: INTERVENTION_ONLY
+    note: "cardiomyocyte Brg1/Brm double mutant only (compound with Brm)"
+  - reference: PMID:32019910
+    reason: INTERVENTION_ONLY
+    note: "Brg1 modifies oncogene-driven (c-MYC / c-Met / NRAS) hepatocarcinogenesis; no baseline model phenotype"
+  - reference: PMID:33718362
+    reason: NO_PHENOTYPE_STATED
+    note: "BRG1 regulation of SREBP maturation / SCAP transcription; molecular readout only"
+  - reference: PMID:24330833
+    reason: NO_PHENOTYPE_STATED
+    note: "replication-timing changes in esBAF-deficient pluripotent/ES cells; no mouse phenotype"
+  - reference: PMID:23339192
+    reason: NO_PHENOTYPE_STATED
+    note: "altered microRNA expression in smooth-muscle-specific Brg1 deletion; molecular readout only"
+  - reference: PMID:28232072
+    reason: INTERVENTION_ONLY
+    note: "cardiomyocyte Brg1/Brm double mutant only (compound with Brm)"
+  - reference: PMID:28082674
+    reason: NO_PHENOTYPE_STATED
+    note: "Cdx2 recruitment of Brg1/SWI-SNF; biochemical / gene-regulation study"
+  - reference: PMID:34415580
+    reason: INTERVENTION_ONLY
+    note: "Brg1 ablation in Dclk1+ tumor cells modifies ApcMin intestinal tumors (compound)"
+  - reference: PMID:33387268
+    reason: INTERVENTION_ONLY
+    note: "Brg1 knockout combined with MYCN overexpression (compound); tumor-formation assay"
+observations:
+  - kind: BACKGROUND_EFFECT
+    summary: "PMID:33974912 maintained the Smarca4f/f (floxed) line on a fully backcrossed C57BL/6 background, whereas the catalog stock MMRRC:036548-UNC is an unresolvable mixed background (C3H/HeNCrl, C57BL/6J and C57BL/6NTac detected; genome not replicable). The paper reports only the MN1/BAF mechanism, so this is a difference in provenance only, not a phenotype difference."
+    references: [PMID:33974912]
+  - kind: AGE_EFFECT
+    summary: "PMID:34042968 reports time-specific roles for Brg1 in Sox2+ neural stem cells: deletion between E7.5 and E12.5 produces subventricular-zone rosettes and an enlarged neural retina, while deletion at E6.5 or E14.5 is without major consequence."
+    phenotypes: [MP:0001325]
+    references: [PMID:34042968]
+  - kind: AGE_EFFECT
+    summary: "The direction of the cerebellar granule-cell-precursor proliferation phenotype reverses with the timing of Brg1 deletion: embryonic Smarca4/Brg1 deletion causes cerebellar hypoplasia with reduced granule precursor proliferation (PMID:25274825), whereas postnatal (P3) deletion transiently increases granule precursor proliferation (PMID:33387268, in a MYCN-overexpression background; listed under no_phenotype as a compound strain). Rests mainly on the explicit contrast drawn in PMID:33387268."
+    phenotypes: [MP:0013551]
+    references: [PMID:25274825, PMID:33387268]
+  - kind: CONDITION_EFFECT
+    summary: "Cardiac Brg1 loss reduces pathological hypertrophy only under hemodynamic stress: endothelial Brg1 disruption protects from stress-induced hypertrophy (PMID:27601681), and inducible cardiomyocyte Brg1 deletion shows no baseline difference but reduced hypertrophy after transverse aortic constriction (PMID:26392817)."
+    phenotypes: [MP:0001625]
+    references: [PMID:27601681, PMID:26392817]
+  - kind: CONDITION_EFFECT
+    summary: "The vascular requirement for Brg1 is developmental-stage specific: Brg1 is dispensable for postnatal angiogenesis (PMID:25904594) but required for embryonic yolk-sac vessel morphology (PMID:22290435) and embryonic capillary integrity, where endothelial deletion causes capillary dilation and lethal hemorrhage (PMID:28729363)."
+    phenotypes: [MP:0000260, MP:0004938]
+    references: [PMID:25904594, PMID:22290435, PMID:28729363]
+  - kind: CONDITION_EFFECT
+    summary: "PMID:32019910 reports opposite roles for Brg1 in hepatocarcinogenesis depending on the driving oncogene: Brg1 ablation represses c-MYC-driven HCC but concomitant Brg1 deletion promotes c-Met- or NRAS-driven HCC."
+    references: [PMID:32019910]

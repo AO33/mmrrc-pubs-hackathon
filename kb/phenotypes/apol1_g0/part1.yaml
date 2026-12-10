@@ -1,0 +1,86 @@
+model: apol1_g0
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # --- Section 1: catalog text, MMRRC:069638-UCD ---
+  - mp_id: MP:0003606
+    mp_label: kidney failure
+    status: ABSENT
+    attribution: MODEL
+    genotype: "APOL1-G0 transgenic (Tg(APOL1)G0Mrpk)"
+    reference: MMRRC:069638-UCD
+    snippet: "the G0 variant is not associated with an increased risk of kidney failure"
+    note: "catalog states the G0 (non-risk) variant carries no increased kidney-failure risk, unlike G1/G2"
+
+  # --- [1] PMID:34350953 (Dis Model Mech 2021) ---
+  - mp_id: MP:0002962
+    mp_label: increased urine protein level
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous (G0/G0)"
+    background: "FVB"
+    condition: "interferon gamma (IFN-gamma) plasmid tail vein injection"
+    reference: PMID:34350953
+    snippet: "robust induction of heavy proteinuria and glomerulosclerosis in G1/G1 and G2/G2 but not G0/G0 mice"
+    note: "G0/G0 developed no proteinuria after IFN-gamma, unlike risk variants; background (FVB) from the full text"
+  - mp_id: MP:0005264
+    mp_label: glomerulosclerosis
+    status: ABSENT
+    attribution: MODEL
+    genotype: "homozygous (G0/G0)"
+    background: "FVB"
+    condition: "interferon gamma (IFN-gamma) plasmid tail vein injection"
+    reference: PMID:34350953
+    snippet: "robust induction of heavy proteinuria and glomerulosclerosis in G1/G1 and G2/G2 but not G0/G0 mice"
+    note: "G0/G0 developed no glomerulosclerosis after IFN-gamma; background (FVB) from the full text"
+
+  # --- [2] PMID:30998685 (PLoS One 2019) ---
+  - mp_id: MP:0003193
+    mp_label: decreased cholesterol efflux
+    status: ABSENT
+    attribution: MODEL
+    genotype: "BAC/APOL1-G0"
+    condition: "bone marrow-derived macrophages (ex vivo)"
+    reference: PMID:30998685
+    snippet: "BM-derived macrophages from APOL1-G1 and -G2 mice showed significantly reduced cholesterol efflux compared to WT or APOL1-G0 macrophages"
+    note: "G0 macrophages behaved like wild-type (not reduced); the efflux defect is specific to the G1/G2 risk variants"
+
+no_phenotype:
+  - reference: PMID:32854642
+    reason: DIFFERENT_MODEL
+    note: "podocyte injury / IL-1beta reported in CAG-APOL1-B3-G2 pronuclear transgenic mice (a different construct and APOL1-B3 isoform); the BAC/APOL1 model is only named for B3 expression and no G0 phenotype is stated"
+  - reference: PMID:39181397
+    reason: DIFFERENT_MODEL
+    note: "lisinopril / dapagliflozin / hydralazine drug-response study in G1/G1 and G2/G2 BAC-transgenic mice; the G0 model is not studied"
+  - reference: PMID:39803526
+    reason: INTERVENTION_ONLY
+    note: "ApoE-KO compound cross; atherosclerosis derives from ApoE-KO and is unchanged by APOL1-G0 or G1, and the hydrocephalus is G1-specific; no standalone BAC/APOL1-G0 phenotype. Preprint of PMID:40459058"
+  - reference: PMID:38709562
+    reason: INTERVENTION_ONLY
+    note: "HIVAN (Tg26) cross and IFN-gamma administration; glomerular disease more severe in G1 than G0 (relative, not absent); molecular/single-nuclear RNA-seq comparison with no standalone G0 phenotype"
+  - reference: PMID:39803524
+    reason: INTERVENTION_ONLY
+    note: "IVF fetal-APOL1 model; maternal preeclampsia / elevated systolic blood pressure and fetal IUGR are driven by the fetal G1 variant; dams carrying BAC/APOL1-G0 fetuses were unaffected, but the measured phenotype is maternal, not a phenotype of the G0 mouse"
+  - reference: PMID:40459058
+    reason: INTERVENTION_ONLY
+    note: "published version of bioRxiv PMID:39803526; ApoE-KO compound cross, hydrocephalus is G1-specific and atherosclerosis unchanged by APOL1; no standalone BAC/APOL1-G0 phenotype"
+  - reference: PMID:37090576
+    reason: INTERVENTION_ONLY
+    note: "HIVAN (Tg26) cross and IFN-gamma; exacerbated glomerular disease in G1 vs G0 (relative, not absent); single-nuclear RNA-seq study overlapping with PMID:38709562"
+
+observations:
+  - kind: CATALOG_MISMATCH
+    summary: "PMID:39803524 states 'The BAC/APOL1 mouse background is 129Svj' (fetuses FVB/N/129Svj), whereas the catalog gives stock 069638-UCD as FVB/N and the GQC detected FVB/NJ and FVB/NCrl diagnostic alleles; PMID:34350953 is consistent with the catalog, describing the BAC integrated into the FVB genome with FVB/NJ controls. The 129Svj claim rests on a single strain-statement sentence and may reflect a different sub-line used in that IVF study; a lead to check against the deposited stock."
+    phenotypes: []
+    references: [PMID:39803524, PMID:34350953, MMRRC:069638-UCD]
+  - kind: DRIFT_OR_COPY_NUMBER
+    summary: "PMID:34350953 reports that disease severity is 'largely a function of the level of risk variant APOL1 expression', using additional multicopy G2 and a non-isogenic G0 mouse to support this; it implies transgene copy number / expression level, not just the G0-vs-risk genotype, governs the proteinuria and glomerulosclerosis seen after IFN-gamma. The copy-number argument concerns the risk variants; the G0 model itself stays disease-free. Rests on one sentence."
+    phenotypes: [MP:0002962, MP:0005264]
+    references: [PMID:34350953]
+  - kind: OTHER
+    summary: "Across sources the G0 (non-risk reference) model is concordantly disease-free: it develops no proteinuria or glomerulosclerosis after IFN-gamma unlike G1/G2 (PMID:34350953), and the catalog states it carries no increased kidney-failure risk (MMRRC:069638-UCD). This is the defining purpose of the control strain; no discordant G0 kidney finding appears in the part."
+    phenotypes: [MP:0003606, MP:0002962, MP:0005264]
+    references: [PMID:34350953, MMRRC:069638-UCD]

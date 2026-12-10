@@ -1,0 +1,63 @@
+gene	gene_id	allele_symbol	zygosity	sex	life_stage	mp_id	mp_label	p_value	effect_size	parameter	procedure	center	background
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0000572	abnormal autopod morphology	1.02051217271981e-10		Hindpaw - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0000572	abnormal autopod morphology	1.39316458458418e-08		Hindpaw - shape	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0000572	abnormal autopod morphology	1.97120730702936e-07		Hindpaw - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0000572	abnormal autopod morphology	9.10350641581949e-16		Hindpaw - shape	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0000572	abnormal autopod morphology	4.25213405300018e-13		Hindpaw - shape	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0000572	abnormal autopod morphology	2.63292706871653e-09		Hindpaw - shape	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0000572	abnormal autopod morphology	2.14059111277762e-11		Hindpaw - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0000572	abnormal autopod morphology	4.25213405300018e-13		Hindpaw - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0000572	abnormal autopod morphology	3.46954903156736e-18	0.714285714285714	Hindpaw - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0000572	abnormal autopod morphology	3.78863607101804e-17	0.712261422787739	Hindpaw - shape	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0000572	abnormal autopod morphology	2.43922142162846e-23	0.785714285714286	Hindpaw - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0000572	abnormal autopod morphology	1.63021227702967e-28	0.928571428571429	Hindpaw - shape	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0002152	abnormal brain morphology	0.0	1.0	Brain	Gross Pathology and Tissue Collection	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0002152	abnormal brain morphology	0.0	1.0	Brain	Gross Pathology and Tissue Collection	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0002152	abnormal brain morphology	0.0	1.0	Brain	Gross Pathology and Tissue Collection	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0002152	abnormal brain morphology	0.0	1.0	Brain	Gross Pathology and Tissue Collection	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0005278	abnormal cholesterol homeostasis	8.1441491644978e-05	-0.15049997318769	Cholesterol ratio	Clinical Chemistry	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0000202	abnormal circulating alkaline phosphatase level	4.71785690478372e-10	209.039647844456	Alkaline phosphatase	Clinical Chemistry	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0000202	abnormal circulating alkaline phosphatase level	1.71554944890926e-11	214.493179639471	Alkaline phosphatase	Clinical Chemistry	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0011888	abnormal circulating total protein level	5.47460325709874e-05	4.38496096098462	Total protein	Clinical Chemistry	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0011888	abnormal circulating total protein level	7.074562267572e-05	3.92974651036196	Total protein	Clinical Chemistry	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0000438	abnormal cranium morphology	2.11265415733868e-10		Skull shape	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0000438	abnormal cranium morphology	8.87314746082243e-09		Skull shape	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0000438	abnormal cranium morphology	2.46243073754733e-18	0.990566037735849	Skull shape	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0002110	abnormal digit morphology	9.10350641581949e-16		Hindlimb digit - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0002110	abnormal digit morphology	2.33739996880944e-09		Hindlimb digit - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0002110	abnormal digit morphology	7.3907543439245e-14		Hindlimb digit - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0002110	abnormal digit morphology	9.10350641581949e-16		Hindlimb digit - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0002110	abnormal digit morphology	8.73710658276674e-14		Hindlimb digit - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0002110	abnormal digit morphology	8.97074694725665e-16		Hindlimb digit - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0002110	abnormal digit morphology	6.15136933526215e-14		Hindlimb digit - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0002110	abnormal digit morphology	1.30536532873496e-10		Hindlimb digit - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0002110	abnormal digit morphology	1.18043912237445e-29	1.0	Hindlimb digit - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0002110	abnormal digit morphology	2.38050351726279e-19	0.833333333333333	Hindlimb digit - size	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0002110	abnormal digit morphology	1.37028739924193e-27	1.0	Hindlimb digit - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0002110	abnormal digit morphology	1.72326879178649e-31	1.0	Hindlimb digit - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0000579	abnormal nail morphology	9.10350641581949e-16		Hindlimb nail - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Late adult	MP:0000579	abnormal nail morphology	7.3907543439245e-14		Hindlimb nail - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0000579	abnormal nail morphology	8.73710658276674e-14		Hindlimb nail - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0000579	abnormal nail morphology	6.15136933526215e-14		Hindlimb nail - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0000579	abnormal nail morphology	1.18043912237445e-29	1.0	Hindlimb nail - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0000579	abnormal nail morphology	2.48402853250712e-06	0.214285714285714	Hindlimb nail - length	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0000579	abnormal nail morphology	1.37028739924193e-27	1.0	Hindlimb nail - number	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0004509	abnormal pelvic girdle bone morphology	1.14305857400862e-05		Pelvis	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0004509	abnormal pelvic girdle bone morphology	2.84257616869919e-06		Pelvis	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0004509	abnormal pelvic girdle bone morphology	3.30616792317096e-11	0.918238993710692	Pelvis	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Late adult	MP:0002060	abnormal skin morphology	8.26135292406331e-06	0.340948525159051	Skin texture - back paws	Combined SHIRPA and Dysmorphology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0000558	abnormal tibia morphology	5.8324896840926e-05	-0.414288499424412	Tibia length	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0004599	abnormal vertebral arch morphology	1.12125890141225e-07	0.805031446540881	Cervical processes	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0004599	abnormal vertebral arch morphology	8.19174142550743e-08	0.811320754716981	Processes on vertebrae	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0005270	abnormal zygomatic bone morphology	3.52109026223114e-11		Zygomatic bone	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0005270	abnormal zygomatic bone morphology	2.11265415733868e-10		Zygomatic bone	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0005270	abnormal zygomatic bone morphology	3.38245980432329e-21	0.998427672955975	Zygomatic bone	X-ray	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0010124	decreased bone mineral content	9.83678160006886e-05	-0.0341373514382433	Bone Mineral Content (excluding skull)	Body Composition (DEXA lean/fat)	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0008935	decreased mean platelet volume	1.67248125956649e-11	-0.778571428571429	Mean platelet volume	Hematology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0008935	decreased mean platelet volume	1.05063014776024e-07	-0.575	Mean platelet volume	Hematology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	not_considered	Early adult	MP:0008935	decreased mean platelet volume	1.67248125956653e-11	-0.778571428571429	Mean platelet volume	Hematology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0009142	decreased prepulse inhibition	2.42041283891767e-05	-18.0678891548358	% Pre-pulse inhibition - PPI4	Acoustic Startle and Pre-pulse Inhibition (PPI)	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Early adult	MP:0001489	decreased startle reflex	3.98128405411278e-05	-1.23037019731655	Response amplitude - S	Acoustic Startle and Pre-pulse Inhibition (PPI)	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0012362	increased large unstained cell number	1.28177587869301e-05	0.0896250999645985	Large Unstained Cell (LUC) count	Hematology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	male	Late adult	MP:0000219	increased neutrophil cell number	6.82847386937423e-05	0.417447416310496	Neutrophil cell count	Hematology	RBRC	C57BL/6NJcl
+Twist1	MGI:98872	Twist1<em1(IMPC)Rbrc>	heterozygote	female	Early adult	MP:0002764	short tibia	5.83248968409209e-05	-0.41428849942441	Tibia length	X-ray	RBRC	C57BL/6NJcl

@@ -1,0 +1,419 @@
+model: foxp3_dtr
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # [82] PMID:29946151 - Treg paracrine effect; cardiomyocyte proliferation / MI
+  - mp_id: MP:0011395
+    mp_label: decreased fetal cardiomyocyte proliferation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, pregnancy"
+    reference: PMID:29946151
+    snippet: "Treg depletion during pregnancy decreases both maternal and fetal cardiomyocyte proliferation"
+  - mp_id: MP:0002972
+    mp_label: abnormal cardiac muscle contractility
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, myocardial infarction"
+    reference: PMID:29946151
+    snippet: "Treg depletion after myocardial infarction results in depressed cardiac function, massive inflammation, and scarce collagen deposition"
+  - mp_id: MP:0001846
+    mp_label: increased inflammatory response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, myocardial infarction"
+    reference: PMID:29946151
+    snippet: "Treg depletion after myocardial infarction results in depressed cardiac function, massive inflammation, and scarce collagen deposition"
+  - mp_id: MP:0020254
+    mp_label: decreased collagen level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, myocardial infarction"
+    reference: PMID:29946151
+    snippet: "Treg depletion after myocardial infarction results in depressed cardiac function, massive inflammation, and scarce collagen deposition"
+  # [86] PMID:23467933 - memory Tregs control influenza memory response
+  - mp_id: MP:0001861
+    mp_label: lung inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), memory Tregs depleted"
+    condition: "diphtheria toxin, influenza virus infection"
+    reference: PMID:23467933
+    snippet: "the magnitude of the Ag-specific memory CD8(+) T cell response was increased, as was pulmonary inflammation and airway cytokine/chemokine expression"
+  # [87] PMID:19671923 - Treg during acute Friend retroviral infection
+  - mp_id: MP:0013281
+    mp_label: increased cytotoxic T cell cytolysis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, Friend retrovirus infection"
+    reference: PMID:19671923
+    snippet: "Experimental ablation of Treg resulted in a significant increase of peak cytotoxic CD8(+) T-cell responses against FV"
+  - mp_id: MP:0002410
+    mp_label: decreased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, Friend retrovirus infection"
+    reference: PMID:19671923
+    snippet: "significantly reduced FV loads in lymphatic organs"
+  - mp_id: MP:0001846
+    mp_label: increased inflammatory response
+    status: ABSENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, Friend retrovirus infection"
+    reference: PMID:19671923
+    snippet: "despite the massive virus-specific CD8(+) T-cell response after temporary Treg depletion, no evidence of immunopathology was found"
+    note: "no immunopathology despite strong CD8 response"
+  # [90] PMID:29487082 - Treg vs gamma-delta T cells in pediatric epilepsy (kainic acid)
+  - mp_id: MP:0002064
+    mp_label: seizures
+    status: PRESENT
+    attribution: MODEL
+    genotype: "FoxP3-DTR-eGFP, Treg-depleted"
+    condition: "diphtheria toxin, kainic acid"
+    reference: PMID:29487082
+    snippet: "whereas T reg cell depletion heightened seizure severity"
+  # [92] PMID:32156780 - gastric cancer, Treg ablation
+  - mp_id: MP:0003447
+    mp_label: decreased tumor growth/size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, Helicobacter felis infection and N-methyl-N-nitrosourea"
+    reference: PMID:32156780
+    snippet: "Diphtheria toxin-induced Treg cell ablation restrained gastric cancer progression in H. felis/MNU-treated DEREG (Foxp3-DTR) mice"
+  # [95] PMID:31383034 - Treg depletion in experimental TBI
+  - mp_id: MP:0003354
+    mp_label: astrocytosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    background: "C57BL/6"
+    condition: "diphtheria toxin, traumatic brain injury"
+    reference: PMID:31383034
+    snippet: "Depletion of regulatory T cells increases T cell brain infiltration, reactive astrogliosis, and interferon-γ gene expression in acute experimental traumatic brain injury"
+    note: "from the title; the abstract Conclusions sentence inconsistently says depletion attenuates these, contradicting the title and Results"
+  - mp_id: MP:0005015
+    mp_label: increased T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    background: "C57BL/6"
+    condition: "diphtheria toxin, traumatic brain injury"
+    reference: PMID:31383034
+    snippet: "an increased number of T cells infiltrating the brain injury sites of DEREG mice compared to WT"
+  - mp_id: MP:0014842
+    mp_label: increased interferon-gamma level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    background: "C57BL/6"
+    condition: "diphtheria toxin, traumatic brain injury"
+    reference: PMID:31383034
+    snippet: "increased gene expression of pro-inflammatory interferon-γ (Ifng) in DEREG mice compared to WT in the injured brain"
+  - mp_id: MP:0002066
+    mp_label: abnormal motor capabilities/coordination/movement
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    background: "C57BL/6"
+    age: "1 day post-injury"
+    condition: "diphtheria toxin, traumatic brain injury"
+    reference: PMID:31383034
+    snippet: "more severe motor deficits occurred transiently at 1 dpi in DEREG mice"
+  - mp_id: MP:0021002
+    mp_label: brain lesion
+    status: ABSENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    background: "C57BL/6"
+    condition: "diphtheria toxin, traumatic brain injury"
+    reference: PMID:31383034
+    snippet: "DEREG and WT mice did not differ in the extent of brain damage, blood-brain barrier (BBB) disruption, or neuronal excitotoxicity"
+  # [97] PMID:21262821 - transient Treg depletion in chronic retroviral infection
+  - mp_id: MP:0013281
+    mp_label: increased cytotoxic T cell cytolysis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, chronic Friend retrovirus infection"
+    reference: PMID:21262821
+    snippet: "allows exhausted CD8(+) T cells to regain antiviral functions, including secretion of cytokines, production of cytotoxic molecules, and virus-specific cytolytic activity"
+  - mp_id: MP:0002410
+    mp_label: decreased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, chronic Friend retrovirus infection"
+    reference: PMID:21262821
+    snippet: "short-term Treg ablation resulted in long-term reductions in chronic virus loads"
+  # [99] PMID:24906621 - transient Treg ablation in colitis-associated colon cancer
+  - mp_id: MP:0003447
+    mp_label: decreased tumor growth/size
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, colitis-associated colon cancer"
+    reference: PMID:24906621
+    snippet: "Transient ablation of CD4(+)Foxp3(+) Treg during tumor development in the CAC model suppressed tumor outgrowth and distribution, accompanied by an increased number of CD8(+)IFNγ/granzyme B-producing effector T cells"
+  - mp_id: MP:0008078
+    mp_label: increased CD8-positive, alpha-beta T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG (Foxp3-DTR), Treg-depleted"
+    condition: "diphtheria toxin, colitis-associated colon cancer"
+    reference: PMID:24906621
+    snippet: "Transient ablation of CD4(+)Foxp3(+) Treg during tumor development in the CAC model suppressed tumor outgrowth and distribution, accompanied by an increased number of CD8(+)IFNγ/granzyme B-producing effector T cells"
+  # [105] PMID:28218625 - transient Treg depletion, sperm autoantigen tolerance
+  - mp_id: MP:0012567
+    mp_label: increased susceptibility to experimental autoimmune orchitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    sex: male
+    condition: "diphtheria toxin"
+    reference: PMID:28218625
+    snippet: "autoantibodies produced by normal mice with transient Treg depletion that developed autoimmune orchitis exclusively targeted NS-MGCA"
+  - mp_id: MP:0003725
+    mp_label: increased autoantibody level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    sex: male
+    condition: "diphtheria toxin"
+    reference: PMID:28218625
+    snippet: "autoantibodies produced by normal mice with transient Treg depletion that developed autoimmune orchitis exclusively targeted NS-MGCA"
+  # [106] PMID:22487943 - Treg depletion in acute HBV infection
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, hepatitis B virus infection"
+    reference: PMID:22487943
+    snippet: "Tregs mitigated immunomediated liver damage by down-regulating the antiviral activity of effector T cells by limiting cytokine production and cytotoxicity"
+    note: "Treg depletion increases immune-mediated liver damage"
+  - mp_id: MP:0002410
+    mp_label: decreased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, hepatitis B virus infection"
+    reference: PMID:22487943
+    snippet: "Tregs significantly delayed clearance of HBV from blood and infected hepatocytes"
+    note: "Treg depletion accelerated viral clearance"
+  # [107] PMID:21502500 - Treg depletion switches vasectomy tolerance to autoimmunity
+  - mp_id: MP:0012567
+    mp_label: increased susceptibility to experimental autoimmune orchitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3+ Treg-depleted"
+    sex: male
+    condition: "diphtheria toxin, vasectomy"
+    reference: PMID:21502500
+    snippet: "unilaterally vasectomized mice produce dominant autoantibodies to an orchitogenic antigen (zonadhesin), and develop CD4 T-cell- and antibody-dependent bilateral autoimmune orchitis"
+    note: "abstract does not state the Treg-depletion method"
+  - mp_id: MP:0003725
+    mp_label: increased autoantibody level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3+ Treg-depleted"
+    sex: male
+    condition: "diphtheria toxin, vasectomy"
+    reference: PMID:21502500
+    snippet: "unilaterally vasectomized mice produce dominant autoantibodies to an orchitogenic antigen (zonadhesin), and develop CD4 T-cell- and antibody-dependent bilateral autoimmune orchitis"
+    note: "abstract does not state the Treg-depletion method"
+  # [110] PMID:30651334 - Treg ablation triggers EAE and pain
+  - mp_id: MP:0004799
+    mp_label: increased susceptibility to experimental autoimmune encephalomyelitis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    sex: female
+    condition: "diphtheria toxin, immunization"
+    reference: PMID:30651334
+    snippet: "Treg cell ablation is sufficient to trigger experimental autoimmune encephalomyelitis (EAE) and facial allodynia in immunized female mice"
+  - mp_id: MP:0003177
+    mp_label: allodynia
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    sex: female
+    condition: "diphtheria toxin, immunization"
+    reference: PMID:30651334
+    snippet: "Treg cell ablation is sufficient to trigger experimental autoimmune encephalomyelitis (EAE) and facial allodynia in immunized female mice"
+  # [111] PMID:24102948 - Treg deletion abrogates kidney allograft tolerance
+  - mp_id: MP:0004752
+    mp_label: decreased length of allograft survival
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, kidney allograft (DBA/2 to C57BL/6)"
+    reference: PMID:24102948
+    snippet: "Kidney allograft tolerance was abrogated after deletion of Foxp3(+) Tregs in DEpletion of REGulatory T cells (DEREG) mice"
+  # [112] PMID:24646939 - Treg depletion in C. rodentium infection
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3(DTR) (DEREG), Treg-depleted"
+    condition: "diphtheria toxin, Citrobacter rodentium infection"
+    reference: PMID:24646939
+    snippet: "depletion of Treg by diphtheria toxin in the Foxp3(DTR) (DEREG) mouse model resulted in impaired bacterial clearance in the colon, exacerbated body weight loss, and increased systemic dissemination of bacteria"
+  - mp_id: MP:0001263
+    mp_label: weight loss
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Foxp3(DTR) (DEREG), Treg-depleted"
+    condition: "diphtheria toxin, Citrobacter rodentium infection"
+    reference: PMID:24646939
+    snippet: "depletion of Treg by diphtheria toxin in the Foxp3(DTR) (DEREG) mouse model resulted in impaired bacterial clearance in the colon, exacerbated body weight loss, and increased systemic dissemination of bacteria"
+  # [113] PMID:25558978 - Treg depletion aggravates myocardial I/R injury
+  - mp_id: MP:0031217
+    mp_label: increased susceptibility to myocardial ischemic injury
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, myocardial ischaemia/reperfusion"
+    reference: PMID:25558978
+    snippet: "Selective depletion of Tregs in the DEREG mouse model resulted in aggravated MIRI"
+  # [116] PMID:25461400 - Treg depletion worsens neuropathic pain
+  - mp_id: MP:0003177
+    mp_label: allodynia
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, peripheral nerve injury"
+    reference: PMID:25461400
+    snippet: "Depletion of Foxp3+ regulatory T cells increases severity of mechanical allodynia and significantly alters systemic cytokine levels following peripheral nerve injury"
+    note: "from the title"
+  - mp_id: MP:0010210
+    mp_label: abnormal circulating cytokine level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, peripheral nerve injury"
+    reference: PMID:25461400
+    snippet: "significantly alters systemic cytokine levels following peripheral nerve injury"
+    note: "from the title"
+  # [117] PMID:23696736 - Treg depletion improves clearance in chronic LCMV
+  - mp_id: MP:0002410
+    mp_label: decreased susceptibility to viral infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, lymphocytic choriomeningitis virus infection"
+    reference: PMID:23696736
+    snippet: "depletion of Treg cells partially rescued defective CD8+ T cell cytokine responses and improved viral clearance in some but not all organs"
+  # [118] PMID:23129753 - Treg depletion worsens HSV stromal keratitis
+  - mp_id: MP:0001313
+    mp_label: increased incidence of corneal inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    background: "C57BL/6"
+    condition: "diphtheria toxin, herpes simplex virus 1 infection"
+    reference: PMID:23129753
+    snippet: "lesions are more severe if the regulatory T cell (Treg) response is compromised from the onset of infection"
+  # [119] PMID:21262800 - Treg ablation increases IL-2 synthesis in conventional T cells
+  - mp_id: MP:0008687
+    mp_label: increased interleukin-2 secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, nTreg-depleted"
+    condition: "diphtheria toxin"
+    reference: PMID:21262800
+    snippet: "Ablation of nTregs in depletion of regulatory T-cell (DEREG) mice resulted in cytosolic localization of ICER/CREM and increased IL-2 synthesis upon stimulation"
+    note: "increased IL-2 by conventional CD4 T cells upon ex vivo stimulation"
+  # [120] PMID:22402436 - Treg depletion exacerbates atopic dermatitis
+  - mp_id: MP:0004947
+    mp_label: skin inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, epicutaneous allergen sensitization"
+    reference: PMID:22402436
+    snippet: "The depletion of Foxp3+ Treg cells led to significantly exacerbated skin inflammation, including increased recruitment of inflammatory cells and expression of T helper type 2 cytokines, as well as elevated serum IgE levels"
+  - mp_id: MP:0002497
+    mp_label: increased IgE level
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, epicutaneous allergen sensitization"
+    reference: PMID:22402436
+    snippet: "The depletion of Foxp3+ Treg cells led to significantly exacerbated skin inflammation, including increased recruitment of inflammatory cells and expression of T helper type 2 cytokines, as well as elevated serum IgE levels"
+  - mp_id: MP:0001861
+    mp_label: lung inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "DEREG, Treg-depleted"
+    condition: "diphtheria toxin, epicutaneous allergen sensitization and airway challenge"
+    reference: PMID:22402436
+    snippet: "a stronger inflammatory response also in the lungs following airway challenge"
+no_phenotype:
+  - reference: PMID:26818004
+    reason: NO_PHENOTYPE_STATED      # [81] Tfr cell origin/biology, no depletion phenotype of the mouse
+  - reference: PMID:30930146
+    reason: NO_PHENOTYPE_STATED      # [83] TREM2+ macrophages and hair growth; no DEREG/Treg phenotype
+  - reference: PMID:31804466
+    reason: NO_PHENOTYPE_STATED      # [84] HNSCC tumor model and anti-CTLA-4; model used as tool
+  - reference: PMID:28825599
+    reason: INTERVENTION_ONLY        # [85] Treg depletion + checkpoint inhibitor therapy combination
+  - reference: PMID:30696265
+    reason: INTERVENTION_ONLY        # [88] CXCR4 antagonist POL5551 therapy; Treg depletion abolishes drug effect
+  - reference: PMID:29246441
+    reason: DIFFERENT_MODEL          # [89] Roquin deletion in Treg cells, not the DTR model
+  - reference: PMID:27089204
+    reason: DIFFERENT_MODEL          # [91] sclerostin/TNF arthritis; nothing on this model
+  - reference: PMID:27222477
+    reason: INTERVENTION_ONLY        # [93] peri-alloHCT IL-33 administration study
+  - reference: PMID:31591568
+    reason: NO_PHENOTYPE_STATED      # [94] Treg subsets constrain fibrosis; depletion phenotype only implied
+  - reference: PMID:30291203
+    reason: INTERVENTION_ONLY        # [96] IL-2/IL-2Ab therapy in stroke; depletion abolishes drug effect
+  - reference: PMID:32414925
+    reason: NO_PHENOTYPE_STATED      # [98] in vitro iTreg generation, molecular/epigenetic
+  - reference: PMID:22389701
+    reason: DIFFERENT_MODEL          # [100] Adora2b-/- mice are the subject model
+  - reference: PMID:33531483
+    reason: INTERVENTION_ONLY        # [101] fecal microbiota transplantation therapy mechanism
+  - reference: PMID:28753651
+    reason: NO_PHENOTYPE_STATED      # [102] Breg induction; DEREG used as in vitro T cell source
+  - reference: PMID:33952631
+    reason: DIFFERENT_MODEL          # [103] phenotypes belong to LEC-restricted MHC II KO
+  - reference: PMID:33930308
+    reason: DIFFERENT_MODEL          # [104] Foxp3 CNS0/CNS3 enhancer-deletion mice, not the DTR transgene
+  - reference: PMID:23200824
+    reason: DIFFERENT_MODEL          # [108] IkB(NS)-deficient mice are the subject model
+  - reference: PMID:30425092
+    reason: NO_PHENOTYPE_STATED      # [109] CAR T cell therapy; DEREG used as Treg source
+  - reference: PMID:26301814
+    reason: NO_PHENOTYPE_STATED      # [114] Treg reconstitution/adoptive transfer; no DEREG phenotype
+  - reference: PMID:29142309
+    reason: INTERVENTION_ONLY        # [115] high-cholesterol diet effect; DEREG used as FoxP3 reporter
+observations:
+  - kind: CONDITION_EFFECT
+    summary: "Treg depletion is protective in tumour models but harmful in injury/infection/autoimmune challenges. Depleting Tregs reduced tumour growth in gastric cancer (PMID:32156780) and colitis-associated colon cancer (PMID:24906621), yet worsened disease in myocardial I/R injury (PMID:25558978), HBV hepatitis (PMID:22487943), HSV keratitis (PMID:23129753), TBI (PMID:31383034), EAE/pain (PMID:30651334), neuropathic pain (PMID:25461400) and atopic dermatitis (PMID:22402436). Direction of the same manipulation depends entirely on the disease context."
+    phenotypes: [MP:0003447, MP:0031217, MP:0001860, MP:0001313, MP:0003354, MP:0004799, MP:0004947]
+    references: [PMID:32156780, PMID:24906621, PMID:25558978, PMID:22487943, PMID:23129753, PMID:31383034, PMID:30651334, PMID:25461400, PMID:22402436]
+  - kind: CONDITION_EFFECT
+    summary: "Across antiviral challenges Treg depletion consistently improved pathogen control: reduced Friend virus loads (PMID:19671923, PMID:21262821), accelerated HBV clearance (PMID:22487943) and improved LCMV clearance (PMID:23696736), each via restored CD8 T-cell function. The benefit is convergent, not discordant."
+    phenotypes: [MP:0002410, MP:0013281]
+    references: [PMID:19671923, PMID:21262821, PMID:22487943, PMID:23696736]
+  - kind: CONDITION_EFFECT
+    summary: "In Citrobacter rodentium infection Treg depletion had opposing effects within one model: it impaired bacterial clearance and increased dissemination/weight loss, yet reduced inflammation-associated colonic pathology because the protective Th17 response was blunted (PMID:24646939)."
+    phenotypes: [MP:0002412, MP:0001263]
+    references: [PMID:24646939]
+  - kind: OTHER
+    summary: "PMID:31383034 is internally inconsistent: its title and Results state that Treg depletion increases brain T-cell infiltration, reactive astrogliosis and interferon-γ, while the abstract Conclusions sentence says depletion attenuates them. Annotated per the title/Results (increase)."
+    phenotypes: [MP:0003354, MP:0005015, MP:0014842]
+    references: [PMID:31383034]

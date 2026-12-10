@@ -19,7 +19,7 @@ from collections import Counter, defaultdict
 from html import escape as h
 from pathlib import Path
 
-from . import annotations, charts, harvest, pathograph, references, research, tips, validate
+from . import annotations, charts, harvest, pathograph, references, render_phenotypes, research, tips, validate
 from .charts import TIER_GROUPS, fmt
 from .registry import DATA, ROOT, Model, load_models
 
@@ -107,6 +107,7 @@ class Context:
             self.cards[card["id"]] = card
             self.validation[card["id"]] = validate.validate_card(path, online=False)
         self.dismech = {p.stem: json.loads(p.read_text()) for p in sorted((DATA / "dismech_index").glob("*.json"))}
+        self.pheno = render_phenotypes.PhenoContext()
         store = annotations.load()
         self.terms = {t["phenotype_id"]: t for t in store["phenotype_terms"]}
         self.ancestors: dict[str, set[str]] = {}
@@ -963,6 +964,7 @@ def model_view(model: Model, ctx: Context) -> str:
         + "</div></div>"
     )
     body = [head, catalog_gap(model, card, ctx), phenotype_table(model, card, ctx), mgi_alignment(model, ctx), '<hr class="rule">']
+    body += [render_phenotypes.phenotype_section(model, ctx.pheno, ctx.catalog), '<hr class="rule">']
     body.append('<div class="block"><h2 class="part">Mechanism</h2></div>')
     if card:
         body.append(card_section(model, card, ctx))
@@ -1006,6 +1008,8 @@ def overview_view(ctx: Context) -> str:
         f'<div class="tile"><b>{no_mp} of {len(strains)}</b><span>strains have no Mammalian Phenotype terms in the catalog</span></div>'
         "</div>",
     ]
+
+    out.append(render_phenotypes.overview_block(models, ctx.pheno))
 
     # identifiability
     blocks = []
@@ -1253,7 +1257,8 @@ def methods_view(ctx: Context) -> str:
         '<section class="view" id="view-methods">',
         '<div class="block"><span class="eyebrow">Methods</span><h1>How the corpus and the curation were built</h1>'
         f'<p class="lede">Two stages. The first finds and grades every paper tied to a strain; it is fully programmatic. '
-        "The second curates a bounded selection of those papers into a structured account of the model; an AI agent writes it and a validator checks it.</p></div>",
+        "The second curates a bounded selection of those papers into a structured account of the model; an AI agent writes it and a validator checks it. "
+        "The phenotype table of each model (Stage 4) is curated from the same papers, written and checked the same way.</p></div>",
         '<div class="block"><h2>Stage 1: find the papers</h2><ol class="steps">'
         "<li><div><h3>Snapshot the catalog</h3><p>Each strain's MMRRC Strain Detail Sheet and its row in the bulk catalog file give the strain name, "
         "RRID, allele identifiers, other repositories' stock numbers, listed references, phenotype terms and the GQC summary.</p></div></li>"
@@ -1296,6 +1301,7 @@ def methods_view(ctx: Context) -> str:
         f"{'sit' if n_reports != 1 else 'sits'} in <code>research/</code>. "
         "Foxp3-DTR is the curation built from one, and it is the reason a phenotype on this site can now "
         "carry what has to be done to the animal before it is seen.</p></div>",
+        render_phenotypes.methods_block(),
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a curation is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "
@@ -1308,6 +1314,9 @@ def methods_view(ctx: Context) -> str:
         "strainmech pack 5xfad         # evidence pack for one model\n"
         "strainmech prompt             # strain research prompts; name one to print it\n"
         "strainmech validate           # check the curations in kb/models/\n"
+        "strainmech gqc                # read the GQC report of every strain\n"
+        "strainmech phenopack 5xfad    # phenotype pack for one model, in parts\n"
+        "strainmech phenotypes         # check kb/phenotypes/ and build the tables\n"
         "strainmech render             # write this report</pre></div>",
         "</section>",
     ]
@@ -1367,6 +1376,31 @@ def write_findings(ctx: Context) -> None:
                     f"| [{m.label}](kb/models/{m.id}.yaml) | {c['mechanisms']} | {c['phenotypes']} | {c['human_alignment_links']} | "
                     f"{c['modifiers']} | {c['catalog_suggestions']} | {c['evidence_items']} | {ok} |"
                 )
+    overview = ctx.pheno.overview
+    if any(overview.get(m.id, {}).get("literature", {}).get("rows") for m in ctx.models):
+        lines += [
+            "",
+            "Phenotype tables (literature rows are AI drafts, machine-validated, not expert-reviewed). "
+            "\"Both ways\" counts terms reported present and absent, or in opposite directions, within one genotype scope:",
+            "",
+            "| Model | Catalog MP terms | MGI rows beyond the catalog | IMPC rows, same gene | Papers with a phenotype | Literature rows | Terms not in the catalog | Reported absent | Both ways | Validation |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|---:|---|",
+        ]
+        for m in ctx.models:
+            o = overview.get(m.id)
+            if not o:
+                continue
+            lit = o["literature"]
+            direct = sum(v for k, v in o["discordance_candidates"].items() if k.endswith(":direct"))
+            v = o.get("validation", {})
+            state = "passes" if not v.get("errors") else f"{v['errors']} problems"
+            if v.get("parts_not_curated"):
+                state += f", {len(v['parts_not_curated'])} part(s) not curated"
+            lines.append(
+                f"| [{m.label}](data/phenotypes/{m.id}/phenotype_table.tsv) | {o['terms_by_source']['catalog']} | "
+                f"{o['rows_by_source'].get('mgi', 0)} | {o['rows_by_source'].get('impc', 0)} | {lit['papers']} | {lit['rows']} | "
+                f"{lit['terms_not_in_catalog']} | {lit['absent_rows']} | {direct} | {state} |"
+            )
     block = start + "\n" + "\n".join(lines) + "\n" + end
     head, rest = text.split(start, 1)
     readme.write_text(head + block + rest.split(end, 1)[1], encoding="utf-8")
