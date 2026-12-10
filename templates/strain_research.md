@@ -153,6 +153,14 @@ contrast is a lead, and a difference between two laboratories' numbers must not
 be reported as a background effect on its own. Search specifically for the
 head-to-head papers: those that cite both stock numbers, or that name both backgrounds.
 
+Where the allele has been studied on three or more backgrounds, open this
+subsection with a matrix instead: one row per phenotype, one column per
+background, headed by the background, with `X` where the phenotype is reported
+present in that strain, `–` where it was looked for and reported absent or
+unchanged, and `?` where it was never measured. Leave no cell empty, so that
+"absent" and "never looked for" stay apart. Give the table above underneath it
+for the rows where the strains differ.
+
 Keep three things apart, because they are different claims:
 
 - **The background changes what the allele does** — onset, severity or

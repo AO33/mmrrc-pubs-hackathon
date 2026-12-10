@@ -43,8 +43,19 @@ with what reproducibility**, so that a reader can see which findings travel with
 the genotype and which belong to one background. Report separately **what has
 been looked for and not found**, with the background it was looked for on.
 
+**The findings this report exists for are the mechanism-level differences
+between strains**: a step in the disease mechanism — a molecular, cellular or
+tissue event, of the kind the nodes in section 7 name — that the same genotype
+reaches earlier, later, more strongly, more weakly or not at all depending on
+the background. An organism-level difference matters here for what it says
+about such a step, and a difference that turns out to be the background acting
+on the *measurement* rather than on the mechanism must be reported as that.
+Everything else in the report is here to establish those differences or to rule
+them out.
+
 A negative or failed result is as useful as a positive one. Report it with the
-same care and the same citation.
+same care and the same citation. "The two strains were compared at this step and
+did not differ" is a finding of the first rank.
 
 ### Citation discipline
 
@@ -214,6 +225,8 @@ background on which it was measured — including a row for `unplaced` papers:
 | field | content |
 |---|---|
 | phenotype | what was observed, in the paper's own words |
+| mechanism step | the node from section 7 this readout bears on, by its exact name; a mechanism in words where no node fits; or `none` |
+| level | `molecular`, `cellular`, `tissue`, `circuit` or `organism` — the level of the thing measured, not of the conclusion drawn from it |
 | readout / assay | the measurement, named specifically (not "behaviour") |
 | background | the background as the paper states it, in the paper's own words |
 | background placed by | `stock number`, `nomenclature`, `stated`, `inferred` or `unplaced`, as in section 1 |
@@ -235,7 +248,18 @@ Close each block with a verdict, one of:
   whether the comparison is `head-to-head` (both backgrounds in one study,
   under one protocol) or `cross-study` (two papers set side by side), and the
   cause the authors attribute it to: a named variant or locus,
-  `background, unspecified`, or `not discussed`.
+  `background, unspecified`, or `not discussed`. Then say where the difference
+  sits, which is the distinction this report turns on:
+  - `in the mechanism` — the step itself runs differently. The readout is a
+    direct measurement of the step, and nothing between the step and the
+    measurement is known to differ between the strains.
+  - `in the measurement` — the step may be identical and the background changes
+    what the assay can see: a blind strain in a maze, a deaf strain in a startle
+    test, pigmentation in an imaging readout, a muscle allele in a motor task.
+    Name the variant and the assay.
+  - `cannot be told apart` — the readout is downstream of, or a proxy for, the
+    step, and no measurement upstream of it was made on both strains. Say what
+    would separate them.
 - `one background only` — name it. The phenotype cannot yet be attributed to
   the genotype rather than to the background it was measured on.
 - `background unknown` — reported only in unplaced papers.
@@ -245,9 +269,16 @@ contrast is a lead: two laboratories' numbers differ for many reasons, and a
 difference between them must not be reported as a background effect on its own.
 A contrast across different ages or sexes is not a background contrast at all.
 
-Include biochemical, histological, electrophysiological, imaging and molecular
-readouts, not only organ-level or behavioural ones. Include survival and body
-weight where reported.
+Give the molecular, cellular and tissue readouts in full — biochemical,
+histological, electrophysiological, imaging and molecular. These are where a
+mechanism step is observed directly, and so where a difference between strains
+can be located in the mechanism rather than inferred from an outcome.
+
+Organism-level readouts — behaviour, survival, body weight, breeding
+performance — get a block of their own where they are the readout of a node in
+section 7, or where they are reported to differ between strains. List the rest
+in one line each at the end of the section, with a reference, so a reader knows
+they exist.
 
 Mark separately any phenotype that is reported **only** in a review, a
 conference abstract, a vendor datasheet, or a database annotation with no
@@ -286,8 +317,70 @@ The mechanism nodes a link may target:
 
 {candidate_nodes}
 
+#### Where in the cascade the strains diverge
+
+Two tables, built from section 4 before any link is proposed. They are the
+report's answer to the question it was run to ask.
+
+**First, the matrix: which strain shows which step.** One row per node, in the
+cascade order given above. One column per background from section 1, headed by
+the background as section 1 names it, the distributed strains first, and a last
+column for findings that could not be placed on a background.
+
+| mechanistic phenotype | <background A> | <background B> | ... | unplaced | differs |
+|---|---|---|---|---|---|
+| <first node in cascade> | X | X |  | X | onset |
+| <second node> | X | – |  | ? | presence |
+| <third node> | ? | X |  | ? | not compared |
+
+Mark each cell with one of:
+
+- `X` — reported present in that strain, with a direct readout of the step.
+- `–` — looked for in that strain and reported absent or unchanged.
+- `?` — never measured in that strain.
+
+Leave no cell empty. An empty cell cannot be told from an unmeasured one, and
+the difference between "absent" and "never looked for" is the distinction this
+report must not lose. Where a step is reported only in a review or a database
+record with no primary citation, mark it `X` in parentheses.
+
+The `differs` column says whether the strains differ where more than one carries
+an `X`: `presence`, `onset`, `magnitude`, `penetrance`, `no` (compared and the
+same), or `not compared`. Two `X` marks do not mean the step runs the same way
+in both, and this column is what keeps the matrix from implying that.
+
+**Then the detail table**, one row for each node whose `differs` column is
+anything but `no` or `not compared`:
+
+| field | content |
+|---|---|
+| node | the exact node name |
+| readout | the measurement compared, and whether it is the same assay on both sides |
+| how it differs | onset, magnitude, penetrance or presence, with the numbers from each strain and the ages they were measured at |
+| where the difference sits | `in the mechanism`, `in the measurement` or `cannot be told apart`, as in section 4 |
+| attributed cause | the named variant or locus, `background, unspecified`, or `not discussed`, and whether the attribution was tested or asserted |
+| evidence | `head-to-head` or `cross-study`, with references |
+
+Then read the matrix as a cascade and say:
+
+- The **earliest node** at which the strains are reported to differ, and whether
+  anything upstream of it was measured on both. A difference at a late node with
+  no upstream measurement does not locate where the cascade diverged.
+- Whether a difference at one node accounts for the differences below it, or
+  whether the strains differ independently at several steps.
+- Whether the differences the matrix shows point to one background variant or
+  to several, taking the attributed causes together.
+- The nodes whose row is `?` for every strain. A run of them in the middle of
+  the cascade means the mechanism between the transgene and the phenotypes that
+  were measured has not been observed in any strain — say so, rather than
+  reading the cascade through it.
+- The nodes where the strains have never been compared. Say which comparison
+  would be most informative and which readout it would need.
+
+#### Proposing the links
+
 For each node, report what this genotype shows that bears on it, **and on which
-backgrounds that was shown**, and then propose the link field by field using the
+strains that was shown**, and then propose the link field by field using the
 definitions below. A link is curated against a strain, so say for each proposed
 link whether the evidence supports it for every distributed strain, for one of
 them only, or only for animals whose background could not be placed. Where this genotype bears on
@@ -309,6 +402,19 @@ the feature and a genotype that merely does not show it are different claims and
 recorded differently.
 
 ### 9. Assessment
+
+Open with the answer to the question the report was run to ask: the matrix from
+section 7, repeated here as it stands, and then
+
+- **The mechanism steps at which this genotype behaves differently depending on
+  the background.** One short paragraph per step: the step, the strains, the
+  direction and size of the difference, whether it sits in the mechanism or in
+  the measurement, and how strong the evidence is. Order them by where they fall
+  in the cascade, earliest first. Where there is no such step — where every
+  comparison made found the strains the same — say so plainly, and say how many
+  steps have actually been compared.
+
+Then:
 
 - In one paragraph: what this genotype is good evidence for on any background,
   what it is good evidence for on one background only, and what it is no

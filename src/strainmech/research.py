@@ -409,6 +409,69 @@ def papers_citing_several_stocks(model: Model) -> list[dict]:
     return sorted(rows, key=lambda row: (row.get("year") or "", row["pmid"]))
 
 
+def mgi_genotype_findings(model: Model) -> list[str]:
+    """MGI's own genotype records for the model's alleles, as lines for the prompt.
+
+    An MGI genotype is the allele pairs and the background of the mice in one
+    paper, which is the MMRRC's definition of a strain reached from the other
+    side: these records are the backgrounds a curator has already read out of
+    the literature, each with the phenotype terms and the paper it was read
+    from. They are a seed for the catalogue, not its extent — MGI curates a
+    fraction of what is published.
+    """
+    from . import annotations
+
+    if not (annotations.OUT / "genotypes.parquet").exists():
+        return []
+    store = annotations.load()
+    genotypes = [
+        g for g in store["genotypes"] if g["model_id"] == model.id and g["source"] == "MGI" and g["carries_all_model_alleles"]
+    ]
+    if not genotypes:
+        return []
+    terms: dict[str, set[str]] = {}
+    papers: dict[str, set[str]] = {}
+    for row in store["phenotype_annotations"]:
+        if row["model_id"] == model.id and row["subject_type"] == "genotype":
+            terms.setdefault(row["subject_id"], set()).add(row["phenotype_label"])
+            papers.setdefault(row["subject_id"], set()).add(row["publication"])
+
+    def line(g: dict, *, with_terms: bool) -> str:
+        gid = g["genotype_id"]
+        text = f"  - {gid} — background as MGI records it: `{g['background'] or 'unspecified'}`"
+        if g.get("names_mmrrc_stock"):
+            text += f" (the distributed strain {g['names_mmrrc_stock']})"
+        others = list(g.get("other_allele_symbols") or [])
+        if others:
+            text += "; also carries " + ", ".join(f"`{s}`" for s in others)
+        text += "; " + (", ".join(sorted(papers.get(gid, []))) or "no publication recorded")
+        if with_terms and terms.get(gid):
+            text += ". Annotated: " + "; ".join(sorted(terms[gid]))
+        return text + "."
+
+    alone = sorted((g for g in genotypes if not g["n_other_alleles"]), key=lambda g: g["genotype_id"])
+    crossed = sorted((g for g in genotypes if g["n_other_alleles"]), key=lambda g: g["genotype_id"])
+    lines = []
+    if alone:
+        lines.append(
+            f"- **MGI has curated {_plural(len(alone), 'genotype record')} that carry this genotype "
+            "and no other mutant allele.** Each is the background of the mice in one paper, with "
+            "the Mammalian Phenotype terms a curator annotated from it. They are a seed for "
+            "sections 1 and 4, not their extent: read each paper for the age, sex, zygosity and "
+            "values the annotation does not carry, and expect most of the literature to be "
+            "uncurated. \"involves:\" is MGI's wording for a mixed background whose proportions "
+            "are not stated."
+        )
+        lines += [line(g, with_terms=True) for g in alone]
+    if crossed:
+        lines.append(
+            f"- {_plural(len(crossed), 'further MGI genotype record')} carry this genotype together "
+            "with another mutant allele. Those are crosses: a different genotype, for section 6."
+        )
+        lines += [line(g, with_terms=False) for g in crossed]
+    return lines
+
+
 def genotype_harvest_findings(model: Model) -> str:
     """What the harvest found for the model as a whole, strain by strain.
 
@@ -457,6 +520,15 @@ def genotype_harvest_findings(model: Model) -> str:
             "curated list for the allele and through no stock citation. MGI ties a paper "
             "to the allele, not to a background."
         )
+    lines += mgi_genotype_findings(model)
+    mp_terms = sum(
+        len((_catalog_record(strain).get("bulk") or {}).get("mp_terms") or []) for strain in model.strains
+    )
+    lines.append(
+        f"- The MMRRC catalog records for these strains list {_plural(mp_terms, 'Mammalian Phenotype term')} "
+        "between them. What the records are missing is part of what this report is for: section 4 "
+        "is read by a catalog curator deciding what to add, and to which strain."
+    )
     identifiability = stats.get("identifiability") or {}
     named = identifiability.get("named_in_pmc_body") or 0
     if named:
