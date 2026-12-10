@@ -25,8 +25,8 @@
     "genotypes.parquet": 179,
     "genotype_alleles.parquet": 360,
     "phenotype_annotations.parquet": 1143,
-    "phenotype_terms.parquet": 404,
-    "phenotype_ancestors.parquet": 3522
+    "phenotype_terms.parquet": 406,
+    "phenotype_ancestors.parquet": 3531
   },
   "models": {
     "3xtg_ad": {

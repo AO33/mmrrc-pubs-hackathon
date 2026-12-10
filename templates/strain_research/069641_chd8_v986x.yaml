@@ -1,0 +1,207 @@
+# MMRRC 069641-UNC: Chd8 V986* heterozygous mouse.
+#
+# The third shape, and the one the other two specs do not cover: a disease model
+# whose problem is not what it does but who else is called by its name. 5XFAD
+# ages into its phenotype and F2rl3 is injured into it; this line is
+# constitutive, and its difficulty is identity. At least six independent Chd8
+# haploinsufficient mouse lines exist, the published phenotypes disagree between
+# them in direction as well as magnitude, and almost the whole literature calls
+# every one of them "Chd8+/-". The harvest here found 363 PubMed abstracts and
+# 2,627 PMC full texts using that name, and not one paper citing this stock's
+# number. Only "Chd8V986*" identifies this allele.
+#
+# So section 1, the identity question, is the whole experiment for this strain,
+# and the honest answer may be short. A run that returns a rich phenotype list
+# for "Chd8 haploinsufficiency" has failed, however good the list is.
+#
+# What this spec must NOT ask for again: the card already carries everything in
+# the four abstracts about this allele, and everything in the full text of its
+# primary report that bears on this line -- the cohort size and sex (8 male mice
+# per genotype), the age of each assay, the halved brain CHD8, the phospho-S6
+# staining, the body-weight numbers, the prenatal loss of homozygotes, and the
+# five assays that came back negative. The gap this run is for is the rest of the
+# literature: the papers that used this stock without citing it, the independent
+# replications that may or may not exist, and the female and young-adult data
+# that nobody here has published.
+model: chd8_v986x
+stock: MMRRC:069641-UNC
+entry: CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth
+
+common_name: Chd8V986*/+ (the Zylka/Jimenez V986* line, C57BL/6J coisogenic)
+
+allele_notes: >-
+  A CRISPR-introduced two-base substitution, NM_201637.3:c.2956_2957delinsTG,
+  predicted p.Val986Ter, made on a pure C57BL/6J background; MGI allele
+  MGI:7492290, Chd8<em1Mjz>. Establish from the originating publication, not from
+  memory: that the mouse V986* position corresponds to the ASD-linked human CHD8
+  V984* stop codon; that brain CHD8 protein is reduced by about half in the
+  heterozygote, and by what method it was measured; whether the transcript is
+  degraded by nonsense-mediated decay or a truncated protein is made, which the
+  primary report does not settle; and whether homozygotes were ever recovered,
+  and at what stage they are lost. Report explicitly which CHD8 isoforms the
+  allele affects, with the source. Nothing available in this repository says, so
+  if the literature does not say either, say that rather than inferring it from
+  the codon position: users arrive at this stock asking for "the long isoform
+  line" or "the combined isoform line" and deserve a sourced answer or none.
+
+anchors_to_avoid: |-
+  This is the field that matters most for this strain. At least six Chd8
+  haploinsufficient mouse lines are in print and they do not agree with each
+  other; the primary report for this line tabulates its own results against five
+  others precisely because the disagreements are large. A finding from any of
+  them is not a finding in this line.
+
+  - **The Nakayama/Katayama isoform lines.** `Chd8+/dL` (exons 11-13 deleted,
+    long isoform only) and the all-exon knockout, RIKEN BRC RBRC09759 and
+    RBRC09758. dismech carries them as a separate animal model, "Chd8
+    long-isoform and combined-isoform heterozygous mice", on PMID:27602517. They
+    are the source of the REST-derepression mechanism and of much of the
+    behavioural literature. They are not this mouse and are not MMRRC stocks.
+  - **The other two MMRRC Chd8 stocks.** 050652-UCD (Chd8<em1(IMPC)Mbp>,
+    C57BL/6NCrl) and 076050-JAX (Chd8<em3.1Lutzy>), both exon 3 deletions. A user
+    could order either by searching "Chd8" in the same catalog. Say which stock
+    each paper used whenever a paper gives a number at all.
+  - **The Gompers, Platt, Suetterlin and Jung lines**, and any further
+    constitutive or conditional Chd8 allele. Several were tested at 8 to 17 weeks
+    where this line was tested at 25 to 55, so an apparent disagreement may be an
+    age difference; report the age and the allele for every finding rather than
+    resolving the conflict.
+  - **Conditional and cell-type-restricted Chd8 alleles**, in particular the
+    oligodendrocyte-lineage crosses that produce the myelination and connectivity
+    results. Those bear on the same nodes this strain's glial findings bear on
+    and must not be merged with them.
+  - **Chd8 duplication and overexpression models.** Gain of dosage is a different
+    experiment and in places gives opposite behaviour.
+  - **Non-mouse CHD8 models** -- zebrafish morphants and stable mutants, fly
+    kismet, embryo-edited cynomolgus monkeys -- and **human CHD8 patient
+    genetics**. All are indexed in the destination entry, which makes accidental
+    transfer easy. They are human or cross-species context, never phenotypes of
+    this mouse.
+
+  Report any paper you cannot place on a specific allele as unplaced. An honest
+  short report is the successful outcome here.
+
+intervention_required: |-
+  None for the baseline phenotype: this is a constitutive heterozygote and the
+  phenotypes it has are present in the untreated animal. State that plainly,
+  because it is what distinguishes this line from the tool strains.
+
+  One intervention does appear in its literature and must be kept separate from
+  everything else:
+
+  - **Developmental pyrethroid exposure.** Deltamethrin from conception to
+    postnatal day 22 is reported to exacerbate the elevated plus maze phenotype
+    and to change cortical gene expression in older mutants. Report the dose, the
+    route, the window and the vehicle-control result for every exposed finding,
+    and never merge an exposed cohort with an unexposed one. The vehicle-exposed
+    mutants are the comparison that speaks to the line itself.
+  - Report any other challenge, drug, diet or enrichment given to this line the
+    same way, with the untreated state as its own finding.
+
+background_and_confounds: |-
+  - **The background is an advantage here, and worth stating as one.** The line is
+    coisogenic on C57BL/6J, made by CRISPR in C57BL/6J zygotes, and its MMRRC GQC
+    report finds C57BL/6J with diagnostic alleles and the genome fully
+    replicable. There is no donor-strain passenger interval to confound it, which
+    is unusual among the strains in this project and distinguishes it from the
+    129-derived flanking regions elsewhere. Confirm that no paper reports
+    backcrossing it onto another background, and flag any that does.
+  - **Litter effects, which are documented in this very line.** The group's own
+    methods paper shows litter-to-litter variation accounts for 30-60% of the
+    variance in brain, placenta and body weight, and that failing to control for
+    it can mask a phenotype in Chd8V986*/+ mice. For every quantitative finding,
+    report the number of litters as well as the number of animals, and say when a
+    paper does not report litters at all.
+  - **Sex.** The behavioural battery published for this line is male-only, 8 per
+    genotype. Any female behavioural data anywhere is new information: look for
+    it specifically and report its absence as a finding if it is absent. Other
+    Chd8 lines are reported to be sexually dimorphic in behaviour, which makes
+    the gap consequential rather than cosmetic.
+  - **Age, and repeated testing.** Phenotypes in this line were detected at 6
+    months and the 1-year results come from retesting the same cohort, so age and
+    prior test experience are confounded in the published design. Report the age
+    of every finding, and whether the animals had been tested before.
+  - **Maternal genotype.** Pup survival is reduced when the dam rather than the
+    sire carries the allele. Report the direction of every cross, and whether
+    cross-fostering was done.
+
+dismech_target: |-
+  dismech kb/disorders/CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth.yaml,
+  MONDO:0014017, intellectual developmental disorder with autism and macrocephaly.
+  Its nodes are indexed here at
+  data/dismech_index/CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth.json:
+  29 pathophysiology nodes, 36 phenotype nodes and 14 curated animal models.
+
+  Two things about the destination shape this run. First, it is the gene's own
+  disorder rather than autism in general, so the question is not "is this an
+  autism model" but which steps of a known CHD8 cascade it is informative about.
+  Second, this allele is already in that entry, as the animal model "Chd8
+  p.Val986* lifespan mouse" on PMID:33023670, and one node -- Reduced Aged-Cortex
+  Proteostasis Response Signature -- was curated from this line's own report and
+  from male mice only. So a link to that node is close to the model being aligned
+  to itself. Say so if you propose it, and judge whether it belongs.
+
+  What the entry does not carry is this stock's number. Every mouse model in it is
+  identified by genotype and publication, and a reader cannot tell which are
+  orderable. Where a finding can be tied to MMRRC:069641-UNC specifically rather
+  than to the allele in general, say so: that is the one thing this run can add
+  that the entry cannot get from the literature on its own.
+
+candidate_nodes: |-
+  Pathophysiology nodes in the entry, in cascade order:
+
+  - CHD8 Haploinsufficiency
+  - Dysregulation of Neurodevelopmental Gene Networks
+  - Reduced Neuronal Chromatin Accessibility
+  - Increased Neural Progenitor Proliferation
+  - Increased Gliogenesis
+  - White Matter Expansion
+  - Impaired Myelination
+  - Brain Overgrowth and Megalencephaly
+  - Delayed Cortical Spine Development
+  - Aberrant Long-Range Functional Connectivity
+  - Abnormal Neural Development
+  - Reduced Aged-Cortex Proteostasis Response Signature
+
+  CHD8 Haploinsufficiency is a PERTURBS link and should be straightforward: a
+  heterozygous truncating allele with brain protein halved is the perturbation
+  that node defines. Brain Overgrowth and Megalencephaly is the best-supported
+  recapitulation, but mind what is actually measured -- brain weight at P0 in the
+  primary report, volume across ages in a 2026 preprint, and the two place the
+  onset differently; report both rather than choosing. Increased Gliogenesis,
+  White Matter Expansion and Impaired Myelination are carried in the entry mostly
+  by primate, slice and oligodendrocyte-conditional evidence, so for this line
+  they need cell counts or myelin measurements in this allele, not an inference
+  from an expanded population. Reduced Aged-Cortex Proteostasis Response
+  Signature is the self-alignment problem described above. Nodes about the gut,
+  sleep, serotonin and the enteric nervous system are in the entry but belong to
+  other alleles and other organisms; they are not in this list and must not be
+  targeted.
+
+does_not_model: |-
+  State the position on each explicitly, and keep "the mouse cannot show this"
+  apart from "this line has not been shown to":
+
+  - **Intellectual disability and the cognitive core of the human disorder.** No
+    learning or memory assay is published for this line at all. This is a gap in
+    the line's characterisation, not a limit of the organism.
+  - **Female phenotypes.** Nothing is published. A limit of the published work.
+  - **Young-adult phenotypes.** The battery starts at 26 weeks. Whether this line
+    shows anything at the 8-to-16 weeks where other Chd8 lines were tested is
+    unknown, and the comparison with those lines turns on it.
+  - **Perseverative digging, sensorimotor gating, olfaction and elevated plus
+    maze anxiety.** Each was tested at 6 months in 8 males per genotype and came
+    back with no genotype difference. Report these as published negatives with
+    their cohort size, and do not upgrade them to "the line does not have this
+    phenotype".
+  - **Seizures and epilepsy.** Not reported for this line either way; do not
+    import them from other Chd8 or autism models.
+  - **The gastrointestinal and enteric phenotypes** in the destination entry.
+    Those come from Chd8L and intestinal-epithelial lines and from zebrafish.
+  - **Human macrocephaly as a cause of autism.** The entry's own node text is
+    careful that brain enlargement does not demonstrate this; a mouse with a
+    bigger brain and mild behaviour does not establish it either.
+  - **Any claim resting on the stock rather than the allele.** No paper cites
+    069641-UNC by number. If that is still true after the search, say so: it
+    means every phenotype attributed to this stock is attributed through the
+    allele's name, and the colony's own drift since archiving is unmeasured.

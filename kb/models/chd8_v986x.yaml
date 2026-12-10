@@ -9,11 +9,15 @@ summary: >-
   brain overgrowth, embryonic molecular layer heterotopias in frontal cortex, reduced rearing and
   reduced centre time in the open field, altered sociability, and age-dependent cortical
   transcriptional changes that include reduced unfolded protein response and ER stress genes by 12
-  months. Two features govern how it should be used: the behavioural phenotypes are reported as more
-  evident at a year of age than earlier, with no effect sizes given in the abstracts, and
-  litter-to-litter variation accounts for
-  30-60% of variance in the phenotypes most often measured and has been shown to mask a phenotype in
-  this very line, so cohorts must be drawn from several litters. Almost all of the primary
+  months. Three things govern how it should be used, and all three are in full text rather than in
+  any abstract. The behavioural characterisation is one cohort of 8 male mice per genotype tested
+  between 26 and 55 weeks, with the 1-year results a retest of the same animals, so nothing is known
+  about females and the age effect cannot be separated from prior test experience. The elevated plus
+  maze, marble burying, buried-food olfaction, startle magnitude and prepulse inhibition all came
+  back negative at 6 months, so the anxiety reading rests on open-field centre time alone. And
+  litter-to-litter variation accounts for 30-60% of variance in the phenotypes most often measured
+  and has been shown to mask a phenotype in this very line, so cohorts must be drawn from several
+  litters. Almost all of the primary
   phenotyping comes from the donating laboratory, and the published literature on this stock is
   small: the name "Chd8+/-" in print usually means one of the other Chd8 haploinsufficient lines,
   not this allele.
@@ -57,9 +61,9 @@ genetic_components:
       A two-base substitution introduced into the mouse Chd8 gene by CRISPR in C57BL/6J zygotes,
       predicted to change valine 986 to a stop codon and to truncate the protein, producing Chd8
       haploinsufficiency in heterozygotes. The edit introduced tandem stop codons at V986 and E987
-      and an MboI restriction site for genotyping. Both the catalog and the
-      originating report describe it as an ASD-linked loss-of-function mutation in Chd8; neither
-      states that V986* is itself a variant observed in a patient.
+      and an MboI restriction site for genotyping. The mouse V986* stop codon
+      was introduced at the position equivalent to the ASD-linked human CHD8 V984* stop codon, and
+      brain CHD8 protein is halved in the heterozygote.
     evidence:
       - reference: MMRRC:069641-UNC
         supports: SUPPORT
@@ -83,6 +87,15 @@ genetic_components:
           We generated a mutant mouse line with an ASD-linked loss-of-function mutation in Chd8 (V986*;
           stop codon mutation).
         explanation: The originating report states what the allele is and that it is ASD-linked.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We used CRISPR/Cas9 technology to introduce the valine 984 stop codon ... at the equivalent
+          position in mouse Chd8 (V986*) on a pure C57BL/6J background.
+        explanation: >-
+          The human variant the allele is modelled on, and the background it was made on. From full
+          text; the abstract gives neither.
 
 modeled_conditions:
   - name: "Autism spectrum disorder (CHD8 haploinsufficiency)"
@@ -138,6 +151,13 @@ mechanisms:
           predicting the change of valine 986 to a stop codon in the mouse Chd8 gene, resulting in
           early termination of the sequence and Chd8 haploinsufficiency
         explanation: Catalog states the premature stop produces haploinsufficiency.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: "CHD8 protein levels were reduced by half in the brain of Chd8V986*/+ mice"
+        explanation: >-
+          Haploinsufficiency measured rather than inferred - brain CHD8 is halved in the
+          heterozygote. From the paper's full text; the abstract does not report it.
 
   - name: "Recurrent expression change in a CHD8-bound cortical gene set"
     description: >-
@@ -219,6 +239,16 @@ mechanisms:
           Chd8V986*/+ mice, whereas genes associated with the c-MET signaling pathway were increased in
           expression.
         explanation: States the direction of the late transcriptional changes and the pathways involved.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          We then stained for phospho-S6 in brain sections from 12-month-old WT and Chd8V986*/+ mice.
+          Phospho-S6 staining was significantly reduced, particularly in piriform cortex (Fig. 7),
+          consistent with reduced ER stress in Chd8V986*/+ cortical samples.
+        explanation: >-
+          A protein-level readout, not only a transcript signature, and the one the dismech node's
+          "lower phospho-S6 staining" refers to. From full text; absent from the abstract.
       - reference: PMID:33023670
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -331,10 +361,14 @@ phenotypes:
         id: MP:0005238
         label: "increased brain size"
     description: >-
-      Heterozygotes are macrocephalic. Imaging across development shows the overgrowth arises
-      postnatally rather than embryonically. The term given is the brain-size term, because what the
-      abstracts measure is brain overgrowth; head size itself is never reported, so the head term
-      MP:0000434 "megacephaly" would assert a measurement nobody made.
+      Heterozygotes are macrocephalic. The two sources disagree about when the overgrowth begins and
+      the card keeps both: the primary paper weighed brains at birth and found them already
+      significantly heavier than wild-type littermates at P0, while the later imaging study places
+      the overgrowth postnatally. They are not measuring the same thing - brain weight at one age
+      against volume across ages - and a reader choosing an age to sample should know the earliest
+      reported difference is at birth. The term given is the brain-size term, because what is
+      measured is brain overgrowth; head size itself is never reported, so the head term MP:0000434
+      "megacephaly" would assert a measurement nobody made.
     onset: "postnatal"
     genotype: "heterozygous (Chd8V986*/+)"
     evidence:
@@ -345,13 +379,24 @@ phenotypes:
           Chd8V986*/+ mutant mice displayed macrocephaly, reduced rearing responses and reduced center
           time in the open field, and enhanced social novelty preference.
         explanation: Reports macrocephaly in heterozygotes.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Chd8V986*/+ male and female mice were comparable in body weight at birth (P0) but displayed
+          significantly increased brain weight when compared to WT littermate controls
+        explanation: >-
+          Brain weight is already increased at birth, in both sexes, with body weight normal. From
+          full text; the abstract says only "macrocephaly".
       - reference: PMID:41846948
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: >-
           We found that brain overgrowth occurs postnatally, driven by an expansion of oligodendrocytes
           and microglia.
-        explanation: Places the overgrowth after birth.
+        explanation: >-
+          Places the overgrowth after birth, which sits against the P0 brain-weight increase above;
+          both are kept rather than reconciled.
 
   - name: "Molecular layer heterotopias in frontal cortex"
     phenotype_term:
@@ -372,6 +417,32 @@ phenotypes:
           Unexpectedly, we identified prevalent molecular layer heterotopias within the frontal cortex
           of Chd8 V986*/+ mice appearing during embryonic development and persisting throughout life.
         explanation: Reports the lesion, its prevalence and its time course.
+
+  - name: "Lower body weight in males by 25 weeks, normal at birth"
+    phenotype_term:
+      preferred_term: "decreased body weight"
+      term:
+        id: MP:0001262
+        label: "decreased body weight"
+    description: >-
+      Body weight is normal at birth in both sexes and significantly lower in mutant males by 25
+      weeks (32.8 +/- 0.52 g in wild type versus 29.9 +/- 0.50 g), about a 9% deficit. This is one of
+      the few effect sizes available anywhere for this line, and it is from full text. A cross-line
+      comparison in the same paper shows the direction is not consistent across Chd8 lines.
+    onset: "normal at P0; present at 25 weeks"
+    genotype: "heterozygous (Chd8V986*/+), males"
+    evidence:
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Chd8V986*/+ male and female mice were comparable in body weight at birth (P0) but displayed
+          significantly increased brain weight when compared to WT littermate controls ... At later
+          ages, the body weight of Chd8V986*/+ males was significantly lower than WT controls (25
+          weeks: 32.8 ± 0.52 g versus 29.9 ± 0.50 g).
+        explanation: >-
+          Gives both the normal birth weight and the later male deficit with its numbers. From full
+          text; the abstract reports neither.
 
   - name: "Reduced rearing in the open field"
     phenotype_term:
@@ -399,8 +470,12 @@ phenotypes:
     description: >-
       Mutants spend less time in the centre of the open field, and vehicle-exposed mutants in a
       replication study displayed anxiety-like behaviour. The catalog records altered anxiety-like
-      behaviour as observed by the donor. No intervention is needed for this phenotype, which is why
-      none is given; the exacerbation seen after developmental deltamethrin exposure is a separate,
+      behaviour as observed by the donor. The important qualification is only in full text: the
+      dedicated anxiety assay was negative. At 6 months the primary paper found wild-type and mutant
+      mice spent a similar percentage of time on the open arms of the elevated plus maze, with a
+      similar number of entries, so the anxiety reading rests on open-field centre time rather than
+      on the elevated plus maze. No intervention is needed for this phenotype, which is why none is
+      given; the exacerbation seen after developmental deltamethrin exposure is a separate,
       treatment-dependent result and is carried by the ENVIRONMENT modifier instead.
     genotype: "heterozygous (Chd8V986*/+)"
     evidence:
@@ -425,6 +500,16 @@ phenotypes:
           The donor observed altered sociability and anxiety-like behavioral phenotypes, in addition to
           altered transcriptional profiles in the mutant mice.
         explanation: The catalog record states the donor's behavioural observation.
+      - reference: PMID:33023670
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          At 6 months of age, WT and Chd8V986*/+ mice spent a similar percentage of time on the open
+          arms of the elevated plus maze and had a similar number of total entries during the test
+        explanation: >-
+          The elevated plus maze, the standard anxiety assay, showed no genotype difference at 6
+          months. Recorded as REFUTE because it argues against a general anxiety phenotype, leaving
+          centre time as the only positive evidence. From full text.
 
   - name: "Altered sociability and enhanced social novelty preference"
     phenotype_term:
@@ -452,6 +537,43 @@ phenotypes:
           Vehicle-exposed Chd8V986*/+ mice displayed ASD-associated phenotypes, including anxiety-like
           behavior and altered sociability, replicating a previous study with this mouse line.
         explanation: Reports altered sociability in a second cohort of the same line.
+
+  - name: "Homozygous prenatal lethality; heterozygotes of both sexes fertile"
+    phenotype_term:
+      preferred_term: "homozygotes are not viable"
+      term:
+        id: MP:0011091
+        label: "prenatal lethality, complete penetrance"
+    description: >-
+      The catalog's viability and fertility table reports that homozygotes are not viable and not
+      fertile in either sex, and that heterozygotes of both sexes are fertile. It does not say when
+      homozygotes die. The paper's full text narrows it: homozygous pups were never recovered at P0
+      from heterozygous intercrosses, so the loss is prenatal and complete, which is the term used.
+      The fertility row for homozygotes
+      cannot be read as a fertility phenotype in its own right, since an inviable genotype has no
+      fertility to measure. This is the catalog's statement and is not reported in any abstract in
+      the corpus; no publication here breeds homozygotes.
+    genotype: "homozygous for Chd8<em1Mjz>"
+    evidence:
+      - reference: MMRRC:069641-UNC
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: >-
+          Homozygotes are viable: No No Homozygotes are fertile: No No Heterozygotes are fertile: Yes
+          Yes
+        explanation: >-
+          The catalog's viability and fertility rows, flattened in page order; each row gives the
+          female then the male column.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Homozygous Chd8V986*/V986* pups were never recovered in P0 litters from Chd8V986*/+ ×
+          Chd8V986*/+ (heterozygous × heterozygous) mating pairs, consistent with this mutation being
+          an embryonic lethal null allele
+        explanation: >-
+          Dates the loss before birth and shows it is complete, which the catalog's "No" does not.
+          From full text; the abstract does not mention homozygotes.
 
   - name: "Reduced pup survival when the mutant parent is the dam"
     phenotype_term:
@@ -719,6 +841,16 @@ modifiers:
           Our study uncovers neurodevelopmental and age-related phenotypes in Chd8V986*/+ mice and
           highlights the importance of controlling for age when studying Chd8 haploinsufficient mice.
         explanation: The report's own conclusion that age is a controlling variable in this line.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          In contrast, phenotypes were detected in the open-field test and in social tests at 6 months
+          of age, so we repeated these tests in the same cohort at 1 year of age to assess
+          reproducibility and severity as a function of age.
+        explanation: >-
+          The 1-year result is the same animals retested, not a second cohort, so the age effect and
+          prior test experience cannot be separated. From full text; the abstract does not say so.
       - reference: PMID:35365720
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -727,6 +859,41 @@ modifiers:
           and points to the importance of investigating phenotypes in ASD animal models across the
           lifespan.
         explanation: A second study in this line concludes that phenotypes must be looked for across the lifespan.
+
+  - name: "Sex: the behavioural battery and the body-weight deficit are male-only"
+    modifier_type: SEX
+    description: >-
+      Every behavioural result for this line comes from male mice - 8 per genotype - and the body
+      weight deficit at 25 weeks is reported for males. The weights at birth were taken in both
+      sexes and did not differ by sex. Nothing here says what females do behaviourally, and the
+      published Chd8 literature reports sex-dependent behaviour in other lines, so a study in females
+      is uncharted for this stock.
+    affects:
+      - "Reduced rearing in the open field"
+      - "Anxiety-like behaviour in the untreated animal"
+      - "Altered sociability and enhanced social novelty preference"
+      - "Lower body weight in males by 25 weeks, normal at birth"
+    strains:
+      - MMRRC:069641-UNC
+    evidence:
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Subjects were n = 8 WT and n = 8 Chd8V986*/+ male mice and were tested in this order (age in
+          weeks): elevated plus maze (26 weeks), open-field (27 weeks), social approach in a
+          three-chamber choice task (28 weeks), marble burying assay and acoustic startle test (29
+          weeks), buried food test for olfactory ability (30 weeks), open-field (53 weeks), and social
+          approach in a three-chamber choice task (55 weeks).
+        explanation: >-
+          Gives the sex, the cohort size and the age of every behavioural test. From full text; the
+          abstract gives none of it.
+      - reference: PMID:33023670
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          At later ages, the body weight of Chd8V986*/+ males was significantly lower than WT controls
+        explanation: The body-weight deficit is reported for males.
 
   - name: "Litter effects: litter-to-litter variation can mask a phenotype in this line"
     modifier_type: OTHER
@@ -761,7 +928,10 @@ modifiers:
     modifier_type: PARENTAL_ORIGIN
     description: >-
       Pup survival was reduced in wild-type by mutant crosses when the mutant parent was female,
-      which bears on how the colony is bred and on how litters are interpreted.
+      which bears on how the colony is bred and on how litters are interpreted. For context from the
+      catalog rather than the literature, the stock is maintained by backcross with good overall
+      breeding performance, an average litter size of 7 to 9 and 4 to 6 pups weaned - so some loss
+      between birth and weaning is the colony's baseline.
     affects:
       - "Reduced pup survival when the mutant parent is the dam"
     strains:
@@ -772,6 +942,18 @@ modifiers:
         evidence_source: MODEL_ORGANISM
         snippet: "Pup survival was reduced in wild-type x Chd8V986*/+ crosses when the mutant parent was female."
         explanation: States the dependence of pup survival on the sex of the carrier parent.
+      - reference: MMRRC:069641-UNC
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Average litter size 7 to 9 Recommended wean age 3 Weeks Average Pups Weaned 4 to 6"
+        explanation: >-
+          The colony's own baseline, for comparison - the catalog reports fewer pups weaned than born
+          in the ordinary course, so a reduction has to be judged against that.
+      - reference: MMRRC:069641-UNC
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "MMRRC Breeding System Backcross Generation N/A Overall Breeding Performance Good"
+        explanation: The breeding scheme the stock is maintained under, which is a backcross rather than an intercross.
 
   - name: "Environment: developmental pyrethroid exposure exacerbates the phenotype"
     modifier_type: ENVIRONMENT
@@ -867,11 +1049,41 @@ limitations:
           behavior and altered sociability, replicating a previous study with this mouse line.
         explanation: The replication is of the group's own previous study with the same line.
 
-  - name: "Heterozygotes only; no homozygous data"
+  - name: "Every published finding is in heterozygotes"
     description: >-
-      Every published finding on this allele is in heterozygotes, as the stock's own designation
-      (Chd8V986*/+) indicates. The abstracts say nothing about homozygotes, so this card makes no
-      claim about them either way.
+      All four papers study heterozygotes, as the stock's own designation (Chd8V986*/+) indicates,
+      and no abstract mentions homozygotes at all. What is known about homozygotes comes only from the
+      catalog's viability table, which reports them inviable without saying when they die; there is no
+      published characterisation of the homozygote behind it. Mechanism and alignment statements in
+      this card are therefore statements about the heterozygote.
+
+  - name: "Assays that were run and showed no genotype difference"
+    description: >-
+      Read from the primary paper's full text, which is the only place these appear. At 6 months the
+      elevated plus maze, the marble-burying assay, the buried-food olfactory test, acoustic startle
+      magnitude and prepulse inhibition all showed no significant difference between genotypes, with
+      the table giving open-arm time 21 +/- 2 against 20 +/- 2, marbles buried 17 +/- 0.7 against 15
+      +/- 1.4 and latency to find food 36 +/- 9 s against 41 +/- 13 s. A buyer should not expect this
+      line to show perseverative digging, a sensorimotor gating deficit, an olfactory deficit or
+      elevated plus maze anxiety. These are the published negatives for one cohort of 8 per genotype,
+      not proof of absence.
+    evidence:
+      - reference: PMID:33023670
+        supports: NO_EVIDENCE
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Moreover, WT and Chd8V986*/+ mice had similar performance in the marble-burying test (Table
+          1), found buried food with similar latencies (Table 1), showed a comparable magnitude of
+          startle responses (Fig. 3), and demonstrated similar prepulse inhibition in the acoustic
+          startle test (Fig. 3).
+        explanation: Lists the assays that returned no genotype difference.
+      - reference: PMID:33023670
+        supports: NO_EVIDENCE
+        evidence_source: MODEL_ORGANISM
+        snippet: >-
+          Marble-bury assay Number of marbles buried 17 ± 0.7 15 ± 1.4 Olfactory test Latency to find
+          buried food(s) 36 ± 9 41 ± 13 No significant differences between genotypes
+        explanation: The table values behind two of those negatives, wild type then mutant.
 
   - name: "Behavioural effects are direction-sensitive, and no effect size is available"
     description: >-
@@ -897,23 +1109,25 @@ limitations:
       human_alignment links and two of the catalog suggestions. A curator may reasonably wait for the
       journal version before putting those into the record.
 
-  - name: "The sex of the phenotyped cohorts is not recoverable from the abstracts"
+  - name: "The behavioural phenotype is male-only, in one cohort of eight per genotype"
     description: >-
-      No abstract states the sex of the animals behind the behavioural or imaging results, and the
-      dismech node this card aligns to for proteostasis was curated from male mice only. This card
-      therefore carries no SEX modifier, which reflects the silence of the abstracts and not evidence
-      that the phenotypes are sex-independent - a question the published Chd8 literature treats as
-      open.
+      No abstract gives the sex or the cohort size; the primary paper's methods give both, and they
+      bound everything the line's behaviour is known from. The behavioural battery used 8 wild-type
+      and 8 mutant male mice, so no behavioural phenotype here has been tested in females, and the
+      cohort is small enough that the published negatives are weak evidence of absence. The brain and
+      body weight measurements at birth did include both sexes.
 
 catalog_suggestions:
   - field: PHENOTYPE_TERMS
     suggestion: >-
       Add Mammalian Phenotype terms. The record currently carries none: increased brain size
       (MP:0005238), ectopic cortical neuron (MP:0011724), decreased vertical activity (MP:0002757),
-      increased anxiety-related response (MP:0001363) and increased social novelty preference
-      (MP:0014415). Each is the direction-bearing or tissue-correct term rather than its neutral
+      increased anxiety-related response (MP:0001363), increased social novelty preference
+      (MP:0014415) and lethality with complete penetrance (MP:0011400) for the homozygote. Each is the direction-bearing or tissue-correct term rather than its neutral
       parent, because the direction is what distinguishes this line. MP:0011724 rests on an
       unreviewed preprint (PMID:41846948) and a curator may prefer to hold it until publication.
+      MP:0011400 needs no publication at all: it comes from the record's own viability table, which
+      states homozygotes are not viable while the record carries no phenotype term saying so.
     rationale: >-
       The catalog lists 0 MP terms for this stock although the primary reference reports four
       behavioural and anatomical phenotypes and a 2026 report adds the heterotopias. Without terms the
@@ -940,6 +1154,10 @@ catalog_suggestions:
         term:
           id: MP:0014415
           label: "increased social novelty preference"
+      - preferred_term: "homozygotes are not viable"
+        term:
+          id: MP:0011400
+          label: "lethality, complete penetrance"
     supported_by:
       - PMID:33023670
       - PMID:35365720
@@ -989,6 +1207,43 @@ catalog_suggestions:
     strains: [MMRRC:069641-UNC]
     supported_by:
       - PMID:33397279
+      - PMID:33023670
+
+  - field: PHENOTYPE_TERMS
+    suggestion: >-
+      Add prenatal lethality, complete penetrance (MP:0011091) for the homozygote, and decreased body
+      weight (MP:0001262) for heterozygous males.
+    rationale: >-
+      Both are established in the primary reference already on the record but neither is in the
+      record: homozygous pups were never recovered at P0 from heterozygous intercrosses, and male
+      body weight is significantly lower by 25 weeks. The record's viability table states homozygotes
+      are not viable without a phenotype term, and says nothing about body weight.
+    strains: [MMRRC:069641-UNC]
+    terms:
+      - preferred_term: "homozygotes are not viable"
+        term:
+          id: MP:0011091
+          label: "prenatal lethality, complete penetrance"
+      - preferred_term: "decreased body weight"
+        term:
+          id: MP:0001262
+          label: "decreased body weight"
+    supported_by:
+      - PMID:33023670
+
+  - field: SPECIAL_CONSIDERATIONS
+    suggestion: >-
+      Add what the published phenotyping does and does not cover: the behavioural characterisation is
+      one cohort of 8 male mice per genotype tested between 26 and 55 weeks, with the 1-year results a
+      retest of the same animals. The elevated plus maze, marble burying, buried-food olfaction,
+      startle magnitude and prepulse inhibition showed no genotype difference at 6 months. Nothing is
+      published on female behaviour.
+    rationale: >-
+      A purchaser planning a study needs to know which assays have already come back negative in this
+      line, in which sex, and at what age, before repeating them. All of it is in the primary
+      reference on the record, and none of it is in its abstract or in the record.
+    strains: [MMRRC:069641-UNC]
+    supported_by:
       - PMID:33023670
 
   - field: SUGGESTED_CONTROLS
@@ -1072,3 +1327,12 @@ curation:
     RIKEN isoform pair as "Chd8 long-isoform and combined-isoform heterozygous mice"; the
     Reduced Aged-Cortex Proteostasis Response Signature node there was curated from this allele's own
     primary report.
+    This card departs from the project's abstract-only evidence rule, deliberately and in one
+    direction: quotes from the full text of PMID:33023670 are used where the abstract is silent, and
+    each is marked "from full text" in its explanation. The full text is cached under the paper's own
+    PMID by `strainmech fulltext`, so every one of those quotes is checked by the validator exactly
+    like an abstract quote. It is what produced the cohort size and sex, the ages of each assay, the
+    measured halving of brain CHD8, the phospho-S6 staining, the body-weight numbers, the prenatal
+    loss of homozygotes and the five assays that came back negative - none of which is recoverable
+    from any abstract in the corpus. Full text was taken only for this allele's own papers and only
+    where it reports this line.

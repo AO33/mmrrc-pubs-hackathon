@@ -146,6 +146,27 @@ text (exact ages, effect sizes, methods) are under-represented, and the absence
 of a statement in the pack is not evidence that something does not happen. A
 card stays `AI_DRAFT` until someone who works with the strain has read it.
 
+## Going past the pack: full text of the papers you already have
+
+`strainmech fulltext <model>` fetches the open-access PMC body text of every
+paper in the model's corpus and appends it to that paper's own cached record,
+under a `## Full text` heading. The card schema has no PMC reference type and
+does not need one: a paper is one reference, `PMID:<n>`, and a quote from its
+body is checked by the validator exactly like a quote from its abstract.
+
+Use it when the pack leaves a question that the paper plainly answers: how many
+animals, of which sex, at what age; the effect size; what was measured and found
+not to differ. Those are the things abstracts drop, and they are usually what
+decides whether a strain suits a study. Mark such a quote in its `explanation`
+("from full text"), so a reader can see which claims rest on material the pack
+did not contain.
+
+Two cautions. Full text is large and is committed, so run it per model rather
+than across the repository. And a results section states many things about many
+figures; the rules in this guide do not relax because a sentence is easy to
+find. "Only this model" is the one that bites hardest, because a discussion
+section compares freely across lines and species.
+
 ## Going past the pack: a strain research prompt
 
 A pack is a bounded set of abstracts, and the limit above is a property of that

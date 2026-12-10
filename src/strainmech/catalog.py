@@ -47,6 +47,15 @@ SECTION_HEADINGS = OrderedDict(
         ("Special Considerations", "special_considerations"),
         ("Breeding Considerations", "breeding_considerations"),
         ("Health Status Report", "_health"),
+        ("Appearance", "appearance"),
+        ("Breeding", "breeding"),
+        # The viability/fertility table. It states whether homozygotes are
+        # viable and fertile, which is a phenotype of the strain and is stated
+        # nowhere else on the page -- not in the Phenotype section, and usually
+        # not in any abstract. Flattened in page order like every other section,
+        # so a quote stays a quote: the female and male columns of a row come
+        # out as two values after the row label ("Homozygotes are viable: No No").
+        ("Reproductive Statistics", "reproductive_statistics"),
         ("Order Information", "_order"),
     ]
 )

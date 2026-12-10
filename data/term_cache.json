@@ -547,6 +547,18 @@
     "label": "preweaning lethality",
     "obsolete": false
   },
+  "MP:0011091": {
+    "label": "prenatal lethality, complete penetrance",
+    "obsolete": false
+  },
+  "MP:0011096": {
+    "label": "embryonic lethality between implantation and somite formation, complete penetrance",
+    "obsolete": false
+  },
+  "MP:0011400": {
+    "label": "lethality, complete penetrance",
+    "obsolete": false
+  },
   "MP:0011723": {
     "label": "ectopic neuron",
     "obsolete": false

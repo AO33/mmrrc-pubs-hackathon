@@ -92,6 +92,45 @@ def cmd_pack(args) -> None:
         print(f"[{model.id}] evidence pack -> {path}")
 
 
+def cmd_fulltext(args) -> None:
+    """Cache PMC full text for a model's corpus papers, so it can be quoted.
+
+    Cards are curated from abstracts by default, and the project's intended way
+    past that boundary is the strain research prompt. This stage is the other
+    way: it caches the open-access body text of papers already in the corpus
+    under their own PMID, so a curator can quote a result that lives only in
+    full text and have the validator check it like any other quote. It is
+    explicit and per-model because full text is large and is committed.
+    """
+    from . import harvest, ncbi, references
+
+    for model in _select(args.models):
+        papers = harvest.read_papers(model.id)
+        wanted = {p["pmid"]: p["pmcid"] for p in papers if p.get("pmid") and p.get("pmcid")}
+        if args.only:
+            wanted = {k: v for k, v in wanted.items() if k in set(args.only)}
+        if not wanted:
+            print(f"[{model.id}] no corpus papers with a PMCID")
+            continue
+        texts = ncbi.pmc_fulltexts(list(wanted.values()))
+        cached = withheld = missing = 0
+        for pmid, pmcid in sorted(wanted.items()):
+            text = texts.get(pmcid)
+            if not text:
+                withheld += 1
+                continue
+            try:
+                references.cache_pmc_fulltext(pmid, pmcid, text)
+            except FileNotFoundError:
+                missing += 1
+                continue
+            cached += 1
+        print(
+            f"[{model.id}] full text cached for {cached}/{len(wanted)} papers"
+            f" (XML withheld {withheld}, not yet cached as a reference {missing})"
+        )
+
+
 def cmd_prompt(args) -> None:
     from . import research
 
@@ -183,6 +222,8 @@ def main(argv: list[str] | None = None) -> None:
     stage("stats", cmd_stats, "corpus statistics")
     p = stage("pack", cmd_pack, "evidence pack for curation")
     p.add_argument("--size", type=int, default=120, help="number of abstracts in the pack")
+    p = stage("fulltext", cmd_fulltext, "cache PMC full text of corpus papers, so it can be quoted")
+    p.add_argument("--only", nargs="*", help="limit to these PMIDs")
     p = sub.add_parser("prompt", help="deep-research prompt for one strain")
     p.add_argument("slug", nargs="?", help="strain spec in templates/strain_research/ (default: list them)")
     p.add_argument("--vars", action="store_true", help="print the variables as JSON instead of the prompt")

@@ -39,6 +39,40 @@ def test_stock_number_needs_a_stock_context():
     assert classify_stock_mention(longer, "MMRRC:034848-JAX")[0] == ""
 
 
+def test_full_text_survives_a_repack(tmp_path, monkeypatch):
+    """A re-pack rewrites a PubMed record; cached full text must outlive it.
+
+    ``cache_pubmed`` runs whenever a pack is rebuilt. If it dropped the full-text
+    section, every card quote taken from a body would start failing validation
+    for a reason unrelated to the card -- the silent kind of breakage.
+    """
+    monkeypatch.setattr(references, "CACHE", tmp_path)
+    record = {
+        "pmid": "33023670",
+        "title": "Chd8 haploinsufficiency",
+        "abstract": "Chd8V986*/+ mutant mice displayed macrocephaly.",
+        "journal": "Mol Autism",
+        "year": "2020",
+        "authors": "Jimenez JA",
+        "doi": "10.1186/x",
+        "pmcid": "PMC7537101",
+    }
+    references.cache_pubmed([record])
+    body_only = "CHD8 protein levels were reduced by half in the brain of Chd8V986*/+ mice"
+    assert not references.snippet_in(body_only, references.load("PMID:33023670", online=False)["text"])
+
+    references.cache_pmc_fulltext("33023670", "PMC7537101", body_only)
+    loaded = references.load("PMID:33023670", online=False)
+    assert references.snippet_in(body_only, loaded["text"])
+    assert loaded["meta"]["full_text"] == "PMC7537101"
+
+    references.cache_pubmed([record])  # a later pack
+    reloaded = references.load("PMID:33023670", online=False)
+    assert references.snippet_in(body_only, reloaded["text"]), "full text was lost on re-cache"
+    assert references.snippet_in("displayed macrocephaly", reloaded["text"])
+    assert reloaded["text"].index("## Abstract") < reloaded["text"].index("## Full text")
+
+
 def test_query_builders():
     assert ncbi.pubmed_tiab("5XFAD") == "5xfad[tiab]"
     assert ncbi.pubmed_tiab("3xTg-AD") == '"3xtg ad"[tiab:~0]'

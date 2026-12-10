@@ -33,6 +33,9 @@ CATALOG_SECTIONS = [
     ("Strain development", "strain_development"),
     ("Special considerations", "special_considerations"),
     ("Breeding considerations", "breeding_considerations"),
+    ("Appearance", "appearance"),
+    ("Breeding", "breeding"),
+    ("Reproductive statistics", "reproductive_statistics"),
 ]
 
 
@@ -46,9 +49,30 @@ def _write(reference: str, meta: dict, body: str) -> None:
     path_for(reference).write_text(f"---\n{front}---\n\n{body.strip()}\n", encoding="utf-8")
 
 
+FULL_TEXT_HEADING = "## Full text (PMC"
+
+
+def _kept_full_text(reference: str) -> str:
+    """Any full-text section already cached for this reference.
+
+    ``cache_pubmed`` rewrites a record whenever a pack is rebuilt. Full text is
+    fetched by a separate, explicit stage and must survive that, or a quote
+    checked against it would start failing on an unrelated re-pack.
+    """
+    path = path_for(reference)
+    if not path.exists():
+        return ""
+    raw = path.read_text(encoding="utf-8")
+    index = raw.find(FULL_TEXT_HEADING)
+    return raw[index:].rstrip() if index != -1 else ""
+
+
 def cache_pubmed(records: list[dict]) -> None:
     for r in records:
         body = f"# {r['title']}\n\n## Abstract\n\n{r['abstract'] or '(no abstract in PubMed)'}"
+        kept = _kept_full_text(f"PMID:{r['pmid']}")
+        if kept:
+            body = f"{body}\n\n{kept}"
         meta = {
             "title": r["title"],
             "journal": r["journal"],
@@ -59,6 +83,30 @@ def cache_pubmed(records: list[dict]) -> None:
             "content_type": "pubmed_abstract",
         }
         _write(f"PMID:{r['pmid']}", meta, body)
+
+
+def cache_pmc_fulltext(pmid: str, pmcid: str, text: str) -> None:
+    """Append a PMC full-text section to an already cached PubMed record.
+
+    The card schema allows only ``PMID:`` and ``MMRRC:`` references, so full
+    text is stored under the paper's own PMID rather than as a separate
+    reference: one paper, one record, abstract first. A snippet taken from the
+    body is then checked by the validator exactly like one taken from the
+    abstract.
+    """
+    reference = f"PMID:{pmid}"
+    path = path_for(reference)
+    if not path.exists():
+        raise FileNotFoundError(f"{reference} is not cached; run a pack first")
+    raw = path.read_text(encoding="utf-8")
+    _, front, body = raw.split("---\n", 2)
+    meta = yaml.safe_load(front)
+    meta["full_text"] = pmcid
+    index = body.find(FULL_TEXT_HEADING)
+    if index != -1:
+        body = body[:index]
+    body = f"{body.rstrip()}\n\n{FULL_TEXT_HEADING}{pmcid[3:]})\n\n{text.strip()}"
+    _write(reference, {k: v for k, v in meta.items() if k != "reference_id"}, body)
 
 
 def cache_catalog(record: dict) -> str:

@@ -106,7 +106,7 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
 | [Foxp3-DTR (DEREG)](kb/models/foxp3_dtr.yaml) | 7 | 12 | 7 | 7 | 5 | 52 | passes |
-| [Chd8 haploinsufficiency (V986*, em1Mjz)](kb/models/chd8_v986x.yaml) | 7 | 6 | 6 | 4 | 8 | 53 | passes |
+| [Chd8 haploinsufficiency (V986*, em1Mjz)](kb/models/chd8_v986x.yaml) | 7 | 8 | 6 | 5 | 10 | 68 | passes |
 <!-- findings:end -->
 
 ## Run it
@@ -124,6 +124,7 @@ strainmech catalog        # snapshot the 21 MMRRC records          -> data/catal
 strainmech harvest        # build the corpus for every model       -> data/corpus/<model>/
 strainmech stats          # per-model and overall statistics       -> stats.json, overview.json
 strainmech pack 5xfad     # evidence pack for one model            -> data/evidence_packs/
+strainmech fulltext 5xfad # cache PMC full text, so it can be quoted -> references_cache/
 strainmech prompt         # list the strain research prompts; name one to print it
 strainmech validate       # check every card in kb/models/
 strainmech export         # dismech `animal_models` blocks         -> exports/dismech/
@@ -234,13 +235,22 @@ with (`anchors_to_avoid`), what has to be done to the animal before anything is
 seen (`intervention_required`), which background confounds bear on its readouts,
 which nodes are worth testing against, and what the strain cannot show.
 
-Three specs are committed, as three shapes rather than three examples:
+Four specs are committed, as four shapes rather than four examples:
 
 | Spec | Shape | Target | Expected link |
 |---|---|---|---|
 | `034848_5xfad_b6` | Disease model; phenotype is constitutive and age-driven | `Early-Onset_Autosomal_Dominant_Alzheimer_Disease` | `PARTIALLY_RECAPITULATES` |
 | `015231_f2rl3_par4` | Tool line; phenotype needs an injury model | A node inside the `thrombogenesis` module | `PERTURBS` |
 | `032050_foxp3_dtr` | Tool line; phenotype needs a toxin, and reverses | `IPEX_Syndrome` | `PERTURBS`, at most `PARTIALLY_RECAPITULATES` downstream |
+| `069641_chd8_v986x` | Disease model whose problem is identity, not phenotype | `CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth` | `PERTURBS` upstream, `PARTIALLY_RECAPITULATES` at brain overgrowth |
+
+The fourth is why `anchors_to_avoid` is the field that earns its place. At least
+six Chd8 haploinsufficient mouse lines are in print, their published phenotypes
+disagree in direction as well as magnitude, and nearly all of that literature
+calls every one of them "Chd8+/-": 363 PubMed abstracts and 2,627 PMC full texts
+against this stock's zero citations. For that strain the identity question in
+section 1 *is* the experiment, and a run that returns a rich phenotype list for
+"Chd8 haploinsufficiency" has failed however good the list is.
 
 The third is why `intervention_required` exists. DEREG has almost no phenotype
 until diphtheria toxin is given, so the protocol is the independent variable
@@ -269,16 +279,24 @@ it lists exists in the indexed entry.
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |
 | `data/dismech_index/` | The human-disease mechanism nodes cards align to, with the dismech commit they were read from |
 | `data/dismech_schema/` | dismech's definition of a model-to-mechanism link, slot by slot, generated from its schema by its own emitter |
-| `references_cache/` | The exact PubMed and catalog text every quote is checked against |
+| `references_cache/` | The exact PubMed and catalog text every quote is checked against. A record carries the abstract, and the PMC full text too where `strainmech fulltext` has cached it |
 | `exports/dismech/` | Cards re-arranged as dismech `animal_models` entries |
 | `reports/index.html` | The report |
 
 ## Limits
 
-- Cards are curated from titles and abstracts. Detail that lives only in full
-  text is missing, and silence in a card is not evidence of absence. The strain
-  research prompt is the intended way past this, and no report from it has been
-  run yet, so no card has been improved by one.
+- Cards are curated from titles and abstracts by default. Detail that lives only
+  in full text is missing, and silence in a card is not evidence of absence. Two
+  ways past this exist. The strain research prompt is the intended one, and no
+  report from it has been run yet, so no card has been improved by one.
+  `strainmech fulltext <model>` is the direct one: it caches the open-access PMC
+  body text of papers already in the corpus under their own PMID, so a curator can
+  quote a result that appears only in full text and have the validator check it
+  like any other quote. Only `chd8_v986x` uses it so far, and that card marks each
+  such quote "from full text" in its `explanation`. What it bought there is the
+  measure of what abstracts cost: the cohort size and sex (8 male mice per
+  genotype), the age of every assay, the halving of brain CHD8, five assays that
+  came back negative, and the only effect size anywhere for the line.
 - Name searches depend on the alias lists in `config/strains.yaml`. Names shared
   with other alleles (`Ifnar1-/-`, `Klf4 flox`) are counted but not harvested,
   so those models rest on stock citations and MGI curation.

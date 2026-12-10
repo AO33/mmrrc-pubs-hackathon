@@ -17,19 +17,25 @@ animal_models:
     autism risk gene on a coisogenic C57BL/6J background. Heterozygotes show macrocephaly and postnatal
     brain overgrowth, embryonic molecular layer heterotopias in frontal cortex, reduced rearing and reduced
     centre time in the open field, altered sociability, and age-dependent cortical transcriptional changes
-    that include reduced unfolded protein response and ER stress genes by 12 months. Two features govern
-    how it should be used: the behavioural phenotypes are reported as more evident at a year of age than
-    earlier, with no effect sizes given in the abstracts, and litter-to-litter variation accounts for
-    30-60% of variance in the phenotypes most often measured and has been shown to mask a phenotype in
-    this very line, so cohorts must be drawn from several litters. Almost all of the primary phenotyping
-    comes from the donating laboratory, and the published literature on this stock is small: the name
-    "Chd8+/-" in print usually means one of the other Chd8 haploinsufficient lines, not this allele.'
+    that include reduced unfolded protein response and ER stress genes by 12 months. Three things govern
+    how it should be used, and all three are in full text rather than in any abstract. The behavioural
+    characterisation is one cohort of 8 male mice per genotype tested between 26 and 55 weeks, with the
+    1-year results a retest of the same animals, so nothing is known about females and the age effect
+    cannot be separated from prior test experience. The elevated plus maze, marble burying, buried-food
+    olfaction, startle magnitude and prepulse inhibition all came back negative at 6 months, so the anxiety
+    reading rests on open-field centre time alone. And litter-to-litter variation accounts for 30-60%
+    of variance in the phenotypes most often measured and has been shown to mask a phenotype in this very
+    line, so cohorts must be drawn from several litters. Almost all of the primary phenotyping comes from
+    the donating laboratory, and the published literature on this stock is small: the name "Chd8+/-" in
+    print usually means one of the other Chd8 haploinsufficient lines, not this allele.'
   associated_phenotypes:
   - Macrocephaly and postnatal brain overgrowth
   - Molecular layer heterotopias in frontal cortex
+  - Lower body weight in males by 25 weeks, normal at birth
   - Reduced rearing in the open field
   - Anxiety-like behaviour in the untreated animal
   - Altered sociability and enhanced social novelty preference
+  - Homozygous prenatal lethality; heterozygotes of both sexes fertile
   - Reduced pup survival when the mutant parent is the dam
   modeled_mechanisms:
   - target: CHD8 Haploinsufficiency

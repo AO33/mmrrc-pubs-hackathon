@@ -40,3 +40,15 @@ CRISPR guides and Cas9 protein were microinjected into C57BL/6J zygotes and prog
 ## Special considerations
 
 N/A
+
+## Appearance
+
+Coat Color Black Eye Black
+
+## Breeding
+
+MMRRC Breeding System Backcross Generation N/A Overall Breeding Performance Good
+
+## Reproductive statistics
+
+Viability and Fertility: Female Male Comments Homozygotes are viable: No No Homozygotes are fertile: No No Heterozygotes are fertile: Yes Yes Age Reproductive Decline: Undetermined Undetermined Average litter size 7 to 9 Recommended wean age 3 Weeks Average Pups Weaned 4 to 6

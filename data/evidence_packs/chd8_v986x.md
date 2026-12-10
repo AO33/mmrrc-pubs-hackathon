@@ -32,6 +32,12 @@ Quote abstracts exactly as printed here. Cite as `PMID:<n>`; catalog text as `MM
 
 **Special considerations.** N/A
 
+**Appearance.** Coat Color Black Eye Black
+
+**Breeding.** MMRRC Breeding System Backcross Generation N/A Overall Breeding Performance Good
+
+**Reproductive statistics.** Viability and Fertility: Female Male Comments Homozygotes are viable: No No Homozygotes are fertile: No No Heterozygotes are fertile: Yes Yes Age Reproductive Decline: Undetermined Undetermined Average litter size 7 to 9 Recommended wean age 3 Weeks Average Pups Weaned 4 to 6
+
 ## 2. Human disease mechanism nodes in dismech (alignment targets)
 
 ### `CHD8-Related_Neurodevelopmental_Disorder_with_Overgrowth` — CHD8-Related Neurodevelopmental Disorder with Overgrowth (MONDO:0014017)
@@ -80,7 +86,7 @@ Research with rodents is crucial for expanding our understanding of genetic and 
 
 Jiménez JA et al. · *Mol Autism* 2020 · cited in PMC: 32 · tier: catalog
 
-Selected because: listed in the MMRRC catalog; most cited; modifier: age / time course; topic: DNA-Binding Proteins; topic: Proteostasis; topic: Haploinsufficiency; topic: Brain
+Selected because: listed in the MMRRC catalog; most cited; modifier: age / time course; topic: Brain; topic: Proteostasis; topic: Haploinsufficiency; topic: DNA-Binding Proteins
 
 BACKGROUND: Chromodomain helicase DNA-binding protein 8 (Chd8) is a high-confidence risk gene for autism spectrum disorder (ASD). However, how Chd8 haploinsufficiency impairs gene expression in the brain and impacts behavior at different stages of life is unknown. METHODS: We generated a mutant mouse line with an ASD-linked loss-of-function mutation in Chd8 (V986*; stop codon mutation). We examined the behavior of Chd8 mutant mice along with transcriptional changes in the cerebral cortex as a function of age, with a focus on one embryonic (E14.5) and three postnatal ages (1, 6, and 12 months). RESULTS: Chd8V986*/+ mutant mice displayed macrocephaly, reduced rearing responses and reduced center time in the open field, and enhanced social novelty preference. Behavioral phenotypes were more evident in Chd8V986*/+ mutant mice at 1 year of age. Pup survival was reduced in wild-type x Chd8V986*/+ crosses when the mutant parent was female. Transcriptomic analyses indicated that pathways associated with synaptic and neuronal projections and sodium channel activity were reduced in the cortex of embryonic Chd8V986*/+ mice and then equalized relative to wild-type mice in the postnatal period. At 12 months of age, expression of genes associated with endoplasmic reticulum (ER) stress, chaperone-mediated protein folding, and the unfolded protein response (UPR) were reduced in Chd8V986*/+ mice, whereas genes associated with the c-MET signaling pathway were increased in expression. LIMITATIONS: It is unclear whether the transcriptional changes observed with age in Chd8V986*/+ mice reflect a direct effect of CHD8-regulated gene expression, or if CHD8 indirectly affects the expression of UPR/ER stress genes in adult mice as a consequence of neurodevelopmental abnormalities. CONCLUSIONS: Collectively, these data suggest that UPR/ER stress pathways are reduced in the cerebral cortex of aged Chd8V986*/+ mice. Our study uncovers neurodevelopmental and age-related phenotypes in Chd8V986*/+ mice and highlights the importance of controlling for age when studying Chd8 haploinsufficient mice.
 
@@ -88,7 +94,7 @@ BACKGROUND: Chromodomain helicase DNA-binding protein 8 (Chd8) is a high-confide
 
 Jiménez JA et al. · *Sci Rep* 2022 · cited in PMC: 16 · tier: mgi_curated
 
-Selected because: most cited; modifier: age / time course; recent and cited; topic: Autistic Disorder; topic: Pyrethrins; topic: Autism Spectrum Disorder
+Selected because: most cited; modifier: age / time course; recent and cited; topic: Autism Spectrum Disorder; topic: Pyrethrins; topic: Autistic Disorder
 
 Hundreds of genes have been associated with autism spectrum disorder (ASD), including loss-of-function mutations in chromodomain helicase DNA binding protein 8 (Chd8). Environmental factors also are implicated in autism risk and have the potential to exacerbate phenotypes in genetically sensitized backgrounds. Here we investigate transcriptional and behavioral phenotypes in a Chd8 haploinsufficient (Chd8V986*/+) mouse line exposed to the pesticide deltamethrin (DM) from conception to postnatal day 22. Vehicle-exposed Chd8V986*/+ mice displayed ASD-associated phenotypes, including anxiety-like behavior and altered sociability, replicating a previous study with this mouse line. A core set of genes was altered in Chd8V986*/+ mice at multiple ages, including Usp11, Wars2, Crlf2, and Eglf6, and proximity ligation data indicated direct binding of CHD8 to the 5' region of these genes. Moreover, oligodendrocyte and neurodegenerative transcriptional phenotypes were apparent in 12 and 18 month old Chd8V986*/+ mice. Following DM exposure, the mutant mice displayed an exacerbated phenotype in the elevated plus maze, and genes associated with vascular endothelial cells were downregulated in the cerebral cortex of older Chd8V986*/+ animals. Our study reveals a gene x environment interaction with a Chd8 haploinsufficient mouse line and points to the importance of investigating phenotypes in ASD animal models across the lifespan.
 
