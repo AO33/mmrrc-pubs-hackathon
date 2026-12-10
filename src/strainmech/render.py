@@ -19,7 +19,7 @@ from collections import Counter, defaultdict
 from html import escape as h
 from pathlib import Path
 
-from . import annotations, charts, harvest, pathograph, references, tips, validate
+from . import annotations, charts, harvest, pathograph, references, research, tips, validate
 from .charts import TIER_GROUPS, fmt
 from .registry import DATA, ROOT, Model, load_models
 
@@ -1216,6 +1216,7 @@ def models_view(ctx: Context) -> str:
 
 def methods_view(ctx: Context) -> str:
     models = [m for m in ctx.models if m.id in ctx.stats]
+    n_specs, n_reports = len(research.spec_slugs()), len(research.reports())
     ver = Counter()
     rows = []
     for m in models:
@@ -1269,11 +1270,14 @@ def methods_view(ctx: Context) -> str:
         "cited abstract; every ontology identifier exists and carries the stated label; every link points at a node that exists, in the curation or in dismech.</p></div></li>"
         "</ol></div>",
         '<div class="block"><h2>Stage 3: past the abstracts</h2>'
-        "<p>The limit of a card is the limit of its pack: an abstract rarely gives the age, the sex, the background, the cohort size or the thing "
+        "<p>The limit of a curation is the limit of its pack: an abstract rarely gives the age, the sex, the background, the cohort size or the thing "
         "looked for and not found. <code>strainmech prompt &lt;strain&gt;</code> renders a deep-research prompt that asks for those, about one "
         "<em>stock</em> rather than one model, and asks first which publications are about that stock rather than about a sibling line sharing its "
         "name. It carries the counts above into the prompt, so a run starts from what the harvest already established and is asked to go beyond it. "
-        "Two strains have a prompt today; no report has been run, so no card has yet been improved by one.</p></div>",
+        f"{n_specs} strain{'s have' if n_specs != 1 else ' has'} a prompt today, and "
+        f"{n_reports} report{'s' if n_reports != 1 else ''} "
+        f"{'sit' if n_reports != 1 else 'sits'} in <code>research/</code>. "
+        "No curation has yet been rewritten from one.</p></div>",
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a curation is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "

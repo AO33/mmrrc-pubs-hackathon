@@ -159,7 +159,7 @@ strainmech prompt 034848_5xfad_b6 --vars   # the variables, as JSON
 Print it before spending a run — the prompt is the whole experiment. To send it:
 
 ```bash
-uv pip install -e ".[research]"             # deep-research-client, from PyPI
+uv sync --group research                     # deep-research-client, from PyPI
 export OPENSCIENTIST_API_KEY=...            # or the provider's own variable
 scripts/run_research.sh 032050_foxp3_dtr openscientist
 ```
@@ -192,7 +192,7 @@ is the same run driven from that side, against the specs committed there.
 The runner needs no dismech checkout, which matters in a cloud session where
 cloning 160,000 files to borrow a cache is not worth it. In the session:
 
-1. `uv venv && uv pip install -e ".[research]"`
+1. `uv sync --group research`
 2. Give it `OPENSCIENTIST_API_KEY` as a secret. Optionally `NCBI_EMAIL`, so
    reference validation identifies itself to NCBI, and `NCBI_API_KEY`.
 3. `scripts/run_research.sh 032050_foxp3_dtr openscientist`

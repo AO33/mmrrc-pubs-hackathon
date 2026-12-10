@@ -40,6 +40,7 @@ from __future__ import annotations
 
 import json
 import re
+from pathlib import Path
 
 import yaml
 
@@ -101,6 +102,16 @@ def _plural(count: int, singular: str, plural: str | None = None) -> str:
 
 def spec_slugs() -> list[str]:
     return sorted(p.stem for p in SPECS.glob("*.yaml"))
+
+
+def reports() -> list[Path]:
+    """The reports a run has written to ``research/``.
+
+    A run leaves the report, a citations file and a log beside each other, all
+    named from the report, so match the report and drop what sits next to it.
+    """
+    out = (ROOT / "research").glob("*-deep-research-*.md")
+    return sorted(p for p in out if not p.name.endswith(".citations.md"))
 
 
 def load_spec(slug: str) -> dict:

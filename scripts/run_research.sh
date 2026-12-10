@@ -9,9 +9,10 @@
 # takes an optional positional query, so a bare `--` turns the next argument
 # into that query and the run fails with "unexpected extra argument".
 #
-# Needs deep-research-client, which is on PyPI and is an optional extra here:
+# Needs deep-research-client, which is on PyPI and is in the "research"
+# dependency group here, out of the default install:
 #
-#   uv pip install -e ".[research]"
+#   uv sync --group research
 #
 # and a credential for the provider, as an environment variable:
 # OPENSCIENTIST_API_KEY for openscientist, FALCON_API_KEY for falcon, and so on.
@@ -58,13 +59,13 @@ fi
 slug="$1"; provider="$2"; shift 2
 
 # strainmech renders the prompt. Prefer the local venv, fall back to whatever is
-# on PATH, so a fresh clone with `uv pip install -e .` works unchanged.
+# on PATH, so a fresh clone with `uv sync` works unchanged.
 if [ -x "$repo/.venv/bin/strainmech" ]; then
     strainmech="$repo/.venv/bin/strainmech"
 elif command -v strainmech >/dev/null 2>&1; then
     strainmech="strainmech"
 else
-    echo "strainmech not found: run 'uv pip install -e \".[research]\"' first" >&2
+    echo "strainmech not found: run 'uv sync --group research' first" >&2
     exit 1
 fi
 
@@ -73,7 +74,7 @@ if command -v deep-research-client >/dev/null 2>&1; then
 elif [ -x "$repo/.venv/bin/deep-research-client" ]; then
     client=("$repo/.venv/bin/deep-research-client")
 else
-    echo "deep-research-client not found: run 'uv pip install -e \".[research]\"' first" >&2
+    echo "deep-research-client not found: run 'uv sync --group research' first" >&2
     exit 1
 fi
 
