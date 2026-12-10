@@ -19,13 +19,20 @@ own pipeline rather than written by hand.
 - **MMRRC catalogue record:** {mmrrc_url}
 - **Alleles and how they were made:** {allele_notes}
 
+**Terms.** In the MMRRC's usage, and throughout this prompt, a **strain** is an
+allele (or allele set) on a genetic background. The same allele on a different
+background is a different strain; so is a different allele of the same gene on
+the same background. A **stock number** is the catalogue number under which a
+repository distributes one strain. The **common name** names the allele and
+usually covers several strains, so it does not identify this one.
+
 ## Target question
 
 dismech records animal models and links each one to the mechanism nodes of a
-human disease it informs. This strain is a distributed, orderable mouse line,
-so a curator can state exactly which animals a claim is about — but only if the
-literature can be tied to *this* line rather than to a family of lines sharing
-its name.
+human disease it informs. This strain is distributed and orderable, so a
+curator can state exactly which animals a claim is about — but only if the
+literature can be tied to *this* strain, this allele on this background, rather
+than to a family of strains sharing its common name.
 
 Report **what has been observed in this strain, at what age, in which sex, on
 which background, and with what reproducibility** — and separately, **what has
@@ -44,14 +51,14 @@ MMRRC catalogue, a vendor datasheet) rather than on a paper, say which record an
 do not present it as literature.
 
 Where the literature is empty, write that it is empty. Do not fill a gap with a
-plausible finding from a related line.
+plausible finding from a related strain.
 
 ---
 
 ### 1. Is the published work actually about this strain?
 
 This is the first question and it governs every answer after it. The same common
-name is routinely applied to lines that differ in background, in transgene copy
+name is routinely applied to strains that differ in background, in transgene copy
 number, in which alleles are present, or in whether a floxed allele has been
 crossed to a driver.
 
@@ -62,9 +69,9 @@ crossed to a driver.
   background, a different sub-line, a different donating investigator, a
   different copy number, a different driver.
 - Name the originating publication for the allele, and the publication that
-  describes the line as deposited, if they differ.
+  describes the strain as deposited, if they differ.
 - Report the MGI allele identifier for each allele, and the MGI genotype or
-  strain identifier for the line if one exists. Give the identifier only if you
+  strain identifier for this strain if one exists. Give the identifier only if you
   read it from MGI; otherwise say it was not found.
 
 {anchors_to_avoid}
@@ -93,7 +100,7 @@ crossed to a driver.
 
 {intervention_required}
 
-Where the line needs an intervention — a toxin, a tamoxifen course, a driver
+Where the strain needs an intervention — a toxin, a tamoxifen course, a driver
 cross, an injury model, an infection, a diet — that intervention is part of
 every phenotype it has, and a phenotype reported without it is a different
 claim. Report, with citations:
@@ -111,38 +118,38 @@ claim. Report, with citations:
   non-carrier littermate is the control that matters, and a reported effect of
   the agent alone belongs here.
 - Where the intervention is reported to be lethal, toxic or to need a reduced
-  dose, say so: that is the practical limit on what the line can be asked.
+  dose, say so: that is the practical limit on what the strain can be asked.
 
-Keep the line's own phenotype apart from the consequence of the intervention.
+Keep the strain's own phenotype apart from the consequence of the intervention.
 An unmanipulated carrier may be entirely normal; that is a finding, and it is
 not the same finding as what happens after the intervention.
 
-#### The same genotype on another background
+#### The same allele on another background
 
-A phenotype belongs to a genotype *on a background*, not to the allele alone.
-Section 1 keeps other stocks and other backgrounds of this allele out of this
-stock's findings; that rule stands. Here they come back in as the comparator:
+A phenotype belongs to a strain — an allele *on a background* — not to the
+allele alone. Section 1 keeps other strains that carry this allele out of this
+strain's findings; that rule stands. Here they come back in as the comparator:
 what the same allele does on a different background is the only evidence of
 which findings travel with the allele and which belong to the background.
 
 Where the allele exists on more than one background — as another distributed
-stock (the harvest findings in section 1 name any), or as backcrosses made in
-individual laboratories — report the contrast phenotype by phenotype:
+strain (the harvest findings in section 1 name any), or as a strain made by
+backcross in an individual laboratory — report the contrast phenotype by phenotype:
 
 | field | content |
 |---|---|
 | phenotype | as named in section 4 |
 | readout / assay | the same measurement on both sides, or say how the two differ |
 | age and sex | for each side; a contrast across different ages or sexes is not a background contrast |
-| on this stock's background | direction and value, with reference and quote |
-| on the other background | which background, direction and value, with reference and quote |
+| in this strain | direction and value, with reference and quote |
+| in the other strain | which background, direction and value, with reference and quote |
 | kind of comparison | `head-to-head` (both backgrounds in one study, under one protocol) or `cross-study` (two papers set side by side) |
 | attributed cause | the named variant or locus the authors hold responsible, `background, unspecified`, or `not discussed` |
 
 A head-to-head comparison is evidence of a background effect. A cross-study
 contrast is a lead, and a difference between two laboratories' numbers must not
 be reported as a background effect on its own. Search specifically for the
-head-to-head papers: those that cite both stocks, or that name both backgrounds.
+head-to-head papers: those that cite both stock numbers, or that name both backgrounds.
 
 Keep three things apart, because they are different claims:
 
@@ -153,8 +160,8 @@ Keep three things apart, because they are different claims:
   or masks a readout in carriers and non-carriers alike (a retinal degeneration
   allele in a visual task, a hearing-loss allele in a startle task). Report the
   non-carrier result on each background wherever it is given.
-- **The background is not uniform within the stock** — on a mixed or
-  incompletely backcrossed stock, background alleles segregate from animal to
+- **The background is not uniform within the strain** — on a mixed or
+  incompletely backcrossed background, background alleles segregate from animal to
   animal, so two carriers from one colony can differ at a locus that matters.
   Report which loci are known to segregate, and whether the studies genotyped
   for them or controlled for them.
@@ -172,7 +179,7 @@ say so in one sentence and leave the table out.
 Cover each of the following too, and say where the literature is silent:
 
 - **Zygosity.** Which findings are homozygous, which heterozygous, which
-  hemizygous for a transgene? Where the line is maintained hemizygous, what is
+  hemizygous for a transgene? Where the strain is maintained hemizygous, what is
   the reported phenotype of homozygotes?
 - **Background.** Which findings are on which background, and how is that known
   for each paper — see the placement field in section 4? The comparison between
@@ -187,12 +194,12 @@ Cover each of the following too, and say where the literature is silent:
   progressive, give the earliest age at which it is detectable and the age at
   which it is reported as established.
 - **Drift and copy-number loss.** Is there published or vendor-documented genetic
-  drift, transgene silencing, or copy-number loss in this line over passages or
+  drift, transgene silencing, or copy-number loss in this strain over passages or
   between colonies? Does the literature report a change in phenotype severity
   attributed to it?
 - **Husbandry and environment.** Diet, housing, handling, pathogen status,
   microbiome, breeding scheme, or anaesthesia reported to change a readout in
-  this line.
+  this strain.
 - **Penetrance and variability.** Where reported, give penetrance and
   between-animal variability, and the cohort sizes behind the main findings.
 
@@ -209,9 +216,9 @@ This is the body of the report. For each distinct phenotype, give:
 | age | age or age range at measurement |
 | sex | sexes studied |
 | zygosity | homozygous, heterozygous or hemizygous, as the paper states it |
-| background | the background as the paper states it, in the paper's own words — not the background this stock is catalogued on |
-| background placed by | `stock number` (the paper cites this stock or its equivalent), `nomenclature` (the full strain name is given), `stated` (described in words: "congenic on", "backcrossed N generations to", "mixed"), `inferred` (from the vendor or the originating laboratory, with nothing said) or `unplaced` |
-| control | the comparison animals: non-carrier littermates, or purchased or separately bred wild-type of a named strain. Wild-type animals bought in are not background-matched to a mixed stock; say so where it applies |
+| background | the background as the paper states it, in the paper's own words — not the background this strain is catalogued on |
+| background placed by | `stock number` (the paper cites this strain's stock number or its equivalent), `nomenclature` (the full strain name is given), `stated` (described in words: "congenic on", "backcrossed N generations to", "mixed"), `inferred` (from the vendor or the originating laboratory, with nothing said) or `unplaced` |
+| control | the comparison animals: non-carrier littermates, or purchased or separately bred wild-type of a named inbred strain. Wild-type animals bought in are not background-matched to a strain on a mixed background; say so where it applies |
 | intervention | the protocol from section 3 that this result required, with dose and timing, or `none` where the phenotype is constitutive |
 | reference | PMID or DOI |
 | quote | the verbatim sentence carrying the result |
@@ -228,16 +235,16 @@ primary citation behind it.
 ### 5. What was looked for and not found
 
 - Phenotypes explicitly reported as absent, unchanged, or not detected in this
-  line, with the assay used and its sensitivity where stated.
-- Phenotypes of the human disease that this line is reported **not** to
+  strain, with the assay used and its sensitivity where stated.
+- Phenotypes of the human disease that this strain is reported **not** to
   reproduce.
-- Published failures to replicate a phenotype previously reported in this line,
+- Published failures to replicate a phenotype previously reported in this strain,
   and any stated explanation.
 
 ### 6. Interventions and rescue
 
 - Treatments, genetic crosses, dietary or environmental manipulations tested in
-  this line, and what each changed. Give the direction and the timing of
+  this strain, and what each changed. Give the direction and the timing of
   initiation.
 - Where a treatment effective in humans was tested, say whether it worked here.
   Where a treatment that worked here failed in humans, say that too.
@@ -269,8 +276,8 @@ not invent a node name.
 Beyond those, name what the strain structurally cannot show: compartments the
 mouse lacks, human-specific biology absent from it, quantities the readouts
 stand in for rather than measure, and features the organism could express that
-this line simply does not. Keep those two apart — an organism that cannot have
-the feature and a line that merely does not show it are different claims and are
+this strain simply does not. Keep those two apart — an organism that cannot have
+the feature and a strain that merely does not show it are different claims and are
 recorded differently.
 
 ### 9. Assessment

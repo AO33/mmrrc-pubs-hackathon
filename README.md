@@ -161,14 +161,14 @@ uv run strainmech prompt 034848_5xfad_b6 --vars # the variables, as JSON
 uv run strainmech prompt 5xfad_genotype         # the same transgene on every background
 ```
 
-A spec that names a model and no stock renders the **genotype-level** prompt
-instead. It asks what the allele set shows on every background it has been
-studied on — both distributed stocks, and any laboratory's own backcross — and
-makes placing each paper on a background the first question. Its phenotype
-catalogue has a row per background and closes each phenotype with a verdict:
+A spec that names a model and no stock number renders the **genotype-level**
+prompt instead. It asks what the allele set shows in every strain that carries
+it — the distributed strains, and any strain made by a laboratory's own
+backcross — and makes identifying each paper's strain the first question. Its
+phenotype catalogue has a row per strain and closes each phenotype with a verdict:
 consistent across backgrounds, differs by background, one background only, or
 background unknown. Use it to learn which findings travel with the genotype, and
-the stock-level prompt to learn what may be claimed about one orderable stock.
+the strain-level prompt to learn what may be claimed about one orderable strain.
 
 ### Making a strain promptable
 
@@ -275,9 +275,9 @@ with (`anchors_to_avoid`), what has to be done to the animal before anything is
 seen (`intervention_required`), which background confounds bear on its readouts,
 which nodes are worth testing against, and what the strain cannot show.
 
-Three stock-level specs are committed, as three shapes rather than three
+Three strain-level specs are committed, as three shapes rather than three
 examples, and one genotype-level spec, `5xfad_genotype`, for the model whose two
-stocks differ only in background:
+strains differ only in background:
 
 | Spec | Shape | Target | Expected link |
 |---|---|---|---|
@@ -306,7 +306,7 @@ it lists exists in the indexed entry.
 | `kb/models/` | Mechanism cards, one YAML file per model |
 | `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
 | `templates/strain_research.md` | The deep-research prompt for one strain, with `{placeholders}` |
-| `templates/genotype_research.md` | The deep-research prompt for one genotype on every background |
+| `templates/genotype_research.md` | The deep-research prompt for one genotype across every strain that carries it |
 | `templates/strain_research/` | One spec per strain or per genotype: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
 | `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `strain_contexts.tsv` (the sentence around each MMRRC number), `harvest.json` (queries and counts), `stats.json` |

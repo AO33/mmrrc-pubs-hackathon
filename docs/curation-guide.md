@@ -156,11 +156,11 @@ cohort sizes, the things looked for and not found, and the published failures to
 replicate. It asks about **one strain**, not one model, and it asks the identity
 question first, which is the one a name-based pack cannot answer.
 
-Where the question is about the genotype rather than one stock — what the same
-alleles show on each background they have been studied on — write a spec with no
-`stock`. It renders `templates/genotype_research.md`, which asks first which
-background each paper is on, catalogues each phenotype with a row per
-background, and closes each with a verdict on whether it travels with the
+Where the question is about the genotype rather than one strain — what the same
+alleles show in each strain that carries them — write a spec with no
+`strain`. It renders `templates/genotype_research.md`, which asks first which
+strain each paper is about, catalogues each phenotype with a row per
+strain, and closes each with a verdict on whether it travels with the
 genotype. A head-to-head comparison in one study is treated as evidence of a
 background effect; two papers set side by side are treated as a lead.
 
