@@ -156,6 +156,14 @@ cohort sizes, the things looked for and not found, and the published failures to
 replicate. It asks about **one strain**, not one model, and it asks the identity
 question first, which is the one a name-based pack cannot answer.
 
+Where the question is about the genotype rather than one stock — what the same
+alleles show on each background they have been studied on — write a spec with no
+`stock`. It renders `templates/genotype_research.md`, which asks first which
+background each paper is on, catalogues each phenotype with a row per
+background, and closes each with a verdict on whether it travels with the
+genotype. A head-to-head comparison in one study is treated as evidence of a
+background effect; two papers set side by side are treated as a lead.
+
 `scripts/run_research.sh <slug> <provider>` sends it and writes the report, the
 citation list and a log to `research/`, resolving every reference and ontology
 term the report cites on the way. Print the prompt first, read it, and spend the
@@ -178,7 +186,7 @@ curator's judgement:
 | Key | What it is |
 |---|---|
 | `model` | A model id in `config/strains.yaml` |
-| `stock` | One of that model's strains, as `MMRRC:034848-JAX` |
+| `strain` | One of that model's strains, as `MMRRC:034848-JAX`. Omit it for a genotype-level spec, which covers every strain of the model and is named `<model>_genotype` |
 | `entry` | A dismech entry indexed in `data/dismech_index/` |
 | `common_name` | What the line is called in papers, with the background if it distinguishes it |
 | `allele_notes` | The alleles, and what the run must establish about them from the originating publication rather than from memory |
@@ -190,7 +198,8 @@ curator's judgement:
 | `does_not_model` | What the strain cannot show, each item to be answered explicitly. Keep "the organism cannot have this feature" apart from "this line does not show it" |
 
 Everything else is derived and a spec may not set it: the nomenclature, holding
-centre and catalog URL come from the catalog snapshot, the harvest counts in
+centre and catalog URL (for a genotype-level spec, the alleles and the list of
+strains with their backgrounds) come from the catalog snapshot, the harvest counts in
 section 1 from `data/corpus/`, and the definition of the link object from
 dismech's schema. `uv run pytest tests/test_research_prompt.py` checks that the strain
 belongs to the model, that the catalog URL carries that strain's own number, and

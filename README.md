@@ -158,7 +158,17 @@ sharing its name.
 uv run strainmech prompt                        # the strains a prompt exists for
 uv run strainmech prompt 034848_5xfad_b6        # print it; pipe it to a provider
 uv run strainmech prompt 034848_5xfad_b6 --vars # the variables, as JSON
+uv run strainmech prompt 5xfad_genotype         # the same transgene on every background
 ```
+
+A spec that names a model and no stock renders the **genotype-level** prompt
+instead. It asks what the allele set shows on every background it has been
+studied on — both distributed stocks, and any laboratory's own backcross — and
+makes placing each paper on a background the first question. Its phenotype
+catalogue has a row per background and closes each phenotype with a verdict:
+consistent across backgrounds, differs by background, one background only, or
+background unknown. Use it to learn which findings travel with the genotype, and
+the stock-level prompt to learn what may be claimed about one orderable stock.
 
 ### Making a strain promptable
 
@@ -181,7 +191,8 @@ strain makes it ineligible; the gate is the index, which holds nine of dismech's
    `uv run python scripts/build_dismech_index.py ../dismech --rev origin/main`
 4. **Write the spec** in `templates/strain_research/<MMRRC number>_<short name>.yaml`.
    Three keys tie it to this repository (`model`, `strain`, `entry`) and eight are
-   judgement. Write the three, run `uv run strainmech prompt <slug>`, and the
+   judgement. Leave `strain` out, and name the file `<model>_genotype.yaml`, for a
+   genotype-level spec. Write the three, run `uv run strainmech prompt <slug>`, and the
    refusal lists the eight still owed — the authoring checklist, free.
    [docs/curation-guide.md](docs/curation-guide.md) describes each field.
 5. **Check it before paying for a run:** `uv run pytest tests/test_research_prompt.py`
@@ -264,7 +275,9 @@ with (`anchors_to_avoid`), what has to be done to the animal before anything is
 seen (`intervention_required`), which background confounds bear on its readouts,
 which nodes are worth testing against, and what the strain cannot show.
 
-Three specs are committed, as three shapes rather than three examples:
+Three stock-level specs are committed, as three shapes rather than three
+examples, and one genotype-level spec, `5xfad_genotype`, for the model whose two
+stocks differ only in background:
 
 | Spec | Shape | Target | Expected link |
 |---|---|---|---|
@@ -293,7 +306,8 @@ it lists exists in the indexed entry.
 | `kb/models/` | Mechanism cards, one YAML file per model |
 | `conf/dr_ontologies.yaml` | The ontologies a research report is asked to cite and checked against |
 | `templates/strain_research.md` | The deep-research prompt for one strain, with `{placeholders}` |
-| `templates/strain_research/` | One spec per strain: the judgement the prompt cannot derive |
+| `templates/genotype_research.md` | The deep-research prompt for one genotype on every background |
+| `templates/strain_research/` | One spec per strain or per genotype: the judgement the prompt cannot derive |
 | `data/catalog/` | Snapshot of the MMRRC records used for the run |
 | `data/corpus/<model>/` | `papers.tsv` (every paper, its group and how it was found), `strain_contexts.tsv` (the sentence around each MMRRC number), `harvest.json` (queries and counts), `stats.json` |
 | `data/evidence_packs/` | The abstracts each card was curated from, and why each was selected |
