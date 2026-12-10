@@ -1,0 +1,295 @@
+model: lrat_cre
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # --- Catalog text (MMRRC:069595-JAX) ---
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "hemizygous Tg(Lrat-cre)1Rshw"
+    reference: MMRRC:069595-JAX
+    snippet: "Hemizygous mice are viable and fertile."
+    note: "overall viability/fertility verdict for the Cre driver strain itself"
+
+  # --- [3] PMID:31982409 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-cre; Gata6, Ets1, Nf1 or Pparγ floxed (HSC-specific deletion)"
+    condition: "carbon tetrachloride (CCl4)"
+    reference: PMID:31982409
+    snippet: "Disruption of Gata6 or Ets1, or Nf1 or Pparγ (which are regulated by ETS1), increased the severity of CCl4-induced liver fibrosis in mice compared to control mice."
+    note: "describes the floxed genes; Gata6 or Pparγ loss also impaired fibrosis resolution"
+
+  # --- [4] PMID:30180270 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat Cre; Nlrp3-L351P knock-in (HSC-specific gain of function)"
+    age: "24 weeks"
+    reference: PMID:30180270
+    snippet: "Liver sections from 24-week-old NlrpL351P Lrat Cre mice showed fibrotic changes with increased alpha smooth muscle actin (αSMA) and desmin-positive cells and collagen deposition, independent of inflammatory infiltrates"
+    note: "spontaneous fibrosis from HSC-specific constitutively active Nlrp3"
+
+  # --- [6] PMID:32615075 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-Cre; Pdgfra floxed (Lrat-CrePdgfra-/-)"
+    condition: "carbon tetrachloride"
+    reference: PMID:32615075
+    snippet: "PDGFR-α loss in HSCs led to a significant albeit transient reduction in fibrosis after carbon tetrachloride injury, associated with increased HSC death and reduced migration."
+    note: "HSC-specific Pdgfra loss reduces CCl4 fibrosis; no difference after BDL or DDC"
+
+  # --- [7] PMID:38176898 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-Cre; Suv39h1 f/f (HSC-specific deletion)"
+    condition: "carbon tetrachloride or bile duct ligation"
+    reference: PMID:38176898
+    snippet: "HSC-specific or myofibroblast-specific deletion of Suv39h1 ameliorated liver fibrosis in mice."
+    note: "HSC-specific Suv39h1 loss reduces fibrosis"
+
+  # --- [9] PMID:38582490 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-Cre; Klf10 fl/fl (Klf10Hsc-/-)"
+    condition: "Western diet"
+    reference: PMID:38582490
+    snippet: "the inactivation of KLF10 in hepatic stellate cells exacerbated Western diet-induced liver fibrosis by activating the TGF-β/SMAD2/3 pathway."
+    note: "HSC-specific Klf10 loss increases fibrosis"
+
+  # --- [11] PMID:39168268 ---
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:39168268
+    snippet: "LratCre + Cc1fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:39168268
+    snippet: "LratCre + Cc1fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+  - mp_id: MP:0005331
+    mp_label: insulin resistance
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:39168268
+    snippet: "LratCre + Cc1fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+  - mp_id: MP:0002628
+    mp_label: hepatic steatosis
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:39168268
+    snippet: "LratCre + Cc1fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+
+  # --- [12] PMID:38340725 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-cre; TAp63 floxed (HSC-specific depletion)"
+    condition: "fibrogenic diet (NAFLD)"
+    reference: PMID:38340725
+    snippet: "genetic depletion of TAp63 in HSCs reduces the diet-induced liver fibrosis."
+    note: "HSC-specific TAp63 loss reduces diet-induced fibrosis"
+
+  # --- [15] PMID:42560363 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Wnk1 flox/flox (Wnk1ΔHSC)"
+    condition: "carbon tetrachloride or high-fat, choline-deficient, L-amino acid diet"
+    reference: PMID:42560363
+    snippet: "pharmacological or genetic WNK1 inhibition significantly attenuated liver fibrosis in carbon tetrachloride and high-fat, choline-deficient, L -amino acid diet mouse models."
+    note: "HSC-specific Wnk1 loss attenuates fibrosis"
+
+  # --- [16] PMID:43121925 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-Cre; Robo1 floxed (exon 3 deleted, HSC-specific)"
+    condition: "choline-deficient, high-fat, L-amino acid diet (CDAHFD)"
+    reference: PMID:43121925
+    snippet: "its HSC-specific deletion attenuated the MASH-fibrosis after 12-week CDAHFD feeding."
+    note: "HSC-specific Robo1 loss attenuates MASH fibrosis"
+
+  # --- [19] PMID:37860002 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Socs1 fl/fl (Socs1ΔHSC)"
+    condition: "carbon tetrachloride"
+    reference: PMID:37860002
+    snippet: "Socs1ΔHSC mice developed more severe liver fibrosis than control Socs1fl/fl mice that was characterized by increased collagen deposition and myofibroblast differentiation."
+    note: "HSC-specific Socs1 loss increases fibrosis severity"
+  - mp_id: MP:0008019
+    mp_label: increased liver tumor incidence
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Socs1 fl/fl (Socs1ΔHSC)"
+    condition: "diethylnitrosamine (DEN)"
+    reference: PMID:37860002
+    snippet: "Fibrosis induction following exposure to diethyl nitrosamine resulted in more numerous and larger liver tumor nodules in Socs1ΔHSC mice than in Socs1fl/fl mice."
+
+  # --- [23] PMID:40177539 ---
+  - mp_id: MP:0005517
+    mp_label: impaired liver regeneration
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "Lrat cre/+; P2Y14R flox/flox (HSC-specific deletion)"
+    condition: "partial hepatectomy"
+    reference: PMID:40177539
+    snippet: "P2Y14R deficiency exhibits impaired liver regeneration in mice suffer partial hepatectomy ... only hepatocellular specific deletion of P2Y14R (P2Y14R flox/flox Alb cre/+ ) mice shows a similar phenomenon, rather than stellate cell specific deletion of P2Y14R (P2Y14R flox/flox Lrat cre/+ ) mice."
+    note: "regeneration defect seen with hepatocyte (Alb-cre) deletion, not with HSC (Lrat-cre) deletion"
+
+  # --- [24] PMID:39491218 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-Cre; Rosa26-Smarca4 (HSC-specific BRG1 overexpression)"
+    condition: "bile duct ligation or carbon tetrachloride"
+    reference: PMID:39491218
+    snippet: "the BRG1 transgenic mice displayed amplification of liver fibrogenesis, induced by BDL or CCl4 injection, compared to the wild type littermates."
+    note: "HSC-specific BRG1 overexpression amplifies fibrosis"
+
+  # --- [26] PMID:38617330 (bioRxiv preprint of PMID:39168268) ---
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:38617330
+    snippet: "LratCre+Cc1 fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+    note: "preprint of PMID:39168268"
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:38617330
+    snippet: "LratCre+Cc1 fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+    note: "preprint of PMID:39168268"
+  - mp_id: MP:0005331
+    mp_label: insulin resistance
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:38617330
+    snippet: "LratCre+Cc1 fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+    note: "preprint of PMID:39168268"
+  - mp_id: MP:0002628
+    mp_label: hepatic steatosis
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "LratCre; Ceacam1 fl/fl (Cc1 fl/fl)"
+    reference: PMID:38617330
+    snippet: "LratCre+Cc1 fl/fl mutants displayed hepatic inflammation and fibrosis but without insulin resistance or hepatic steatosis."
+    note: "preprint of PMID:39168268"
+
+  # --- [27] PMID:30236172 ---
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Lrat-cre; Wls floxed (HSC-specific Wls knockout)"
+    reference: PMID:30236172
+    snippet: "KO and CON mice were born at normal Mendelian ratio and lacked any overt phenotype."
+    note: "HSC-specific loss of Wnt secretion has no basal phenotype"
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: ABSENT
+    attribution: DRIVER
+    genotype: "Lrat-cre; Wls floxed (HSC-specific Wls knockout)"
+    condition: "bile duct ligation or carbon tetrachloride"
+    reference: PMID:30236172
+    snippet: "Biweekly administration of carbon tetrachloride for 4 or 8 weeks also led to comparable serum biochemistry, inflammation, and fibrosis in KO and CON."
+    note: "no difference in injury fibrosis between KO and control"
+
+  # --- [29] PMID:32685902 ---
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "LRATCre; PAR-1 flox/flox (F2r, HSC-specific deletion)"
+    background: "C57Bl/6J"
+    sex: male
+    condition: "carbon tetrachloride"
+    reference: PMID:32685902
+    snippet: "stellate cell activation and collagen deposition were significantly reduced (>30%) in PAR-1flox/flox/LRATCre mice."
+    note: "background from the full-text strain statement; HSC-specific PAR-1 loss reduces fibrosis"
+no_phenotype:
+  - reference: PMID:24264436
+    reason: NO_PHENOTYPE_STATED
+    note: "founding paper; Lrat-Cre used as a fate-tracing tool marking HSCs, injury-induced fibrosis only"
+  - reference: PMID:41542649
+    reason: NO_PHENOTYPE_STATED
+    note: "characterises Lrat-Cre expression pattern; abstract gives background/aims, no mouse phenotype"
+  - reference: PMID:34440898
+    reason: NO_PHENOTYPE_STATED
+    note: "LRAT-Cre:Rosa26mT/mG used for scRNA-seq lineage tracing of HSCs after CCl4"
+  - reference: PMID:38564479
+    reason: DIFFERENT_MODEL
+    note: "uses AAV-Lrat-Cre vector, not the Tg(Lrat-cre)1Rshw transgenic allele"
+  - reference: PMID:40180937
+    reason: DIFFERENT_MODEL
+    note: "uses GemPharmatech Lrat-Cre, a different allele from Tg(Lrat-cre)1Rshw"
+  - reference: PMID:39654034
+    reason: INTERVENTION_ONLY
+    note: "abstract reports effects of the AHR ligand YH439; Lrat-Cre;Mrp1 KO only in methods"
+  - reference: PMID:41581151
+    reason: NO_PHENOTYPE_STATED
+    note: "Lrat-cre;tdTomato reporter used for single-cell/in situ profiling of fibrosis regression"
+  - reference: PMID:39138336
+    reason: NO_PHENOTYPE_STATED
+    note: "Lrat-Cre;tdTomato used for lineage tracing/labelling of HSC subpopulations"
+  - reference: PMID:36181700
+    reason: NO_PHENOTYPE_STATED
+    note: "Lrat-Cre;Rosa26mTmG used for scRNA-seq HSC tracing in alcoholic hepatitis"
+  - reference: PMID:37378313
+    reason: DIFFERENT_MODEL
+    note: "uses GemPharmatech Lrat knock-in iCre allele (Lratem1Cin, T006205), not Tg(Lrat-cre)1Rshw"
+  - reference: PMID:37147343
+    reason: DIFFERENT_MODEL
+    note: "about PDGFRβ-P2A-CreERT2; LratCre only named as a comparison"
+  - reference: PMID:37461560
+    reason: DIFFERENT_MODEL
+    note: "uses AAV9-LRAT Cre vector, not the Tg(Lrat-cre)1Rshw transgenic allele"
+  - reference: PMID:37205462
+    reason: DIFFERENT_MODEL
+    note: "uses AAV-Lrat-Cre vector (bioRxiv preprint of PMID:38564479), not Tg(Lrat-cre)1Rshw"
+  - reference: PMID:43035521
+    reason: DIFFERENT_MODEL
+    note: "uses Lrat-CreERT2 (tamoxifen-inducible), a different allele from Tg(Lrat-cre)1Rshw"
+  - reference: PMID:42576599
+    reason: NO_PHENOTYPE_STATED
+    note: "Lrat-cre;Rosa26-tdTomato used for PSC fate-tracing and culture study"
+observations:
+  - kind: DISCORDANCE
+    summary: "The two papers about the Lrat-Cre driver itself disagree on its specificity. The founding report (PMID:24264436) states the transgene marks 99% of hepatic stellate cells, whereas PMID:41542649 reports Lrat-Cre shows widespread expression beyond hepatic stellate cells across multiple tissues. This bears on every DRIVER row here, since the HSC-specific deletions may not be strictly HSC-restricted."
+    references: [PMID:24264436, PMID:41542649]
+  - kind: CATALOG_MISMATCH
+    summary: "Several pack papers matched by the name Lrat-Cre do not use the catalog allele Tg(Lrat-cre)1Rshw (MMRRC 069595-JAX): PMID:38564479, PMID:37205462 and PMID:37461560 deliver Lrat-Cre by AAV vector; PMID:40180937 and PMID:37378313 use GemPharmatech Lrat-Cre/knock-in iCre alleles; PMID:43035521 uses an inducible Lrat-CreERT2. They are listed under no_phenotype as DIFFERENT_MODEL."
+    references: [PMID:38564479, PMID:37205462, PMID:37461560, PMID:40180937, PMID:37378313, PMID:43035521]
+
