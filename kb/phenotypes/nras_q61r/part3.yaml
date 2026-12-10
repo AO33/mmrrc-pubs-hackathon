@@ -1,0 +1,133 @@
+model: nras_q61r
+part: part3
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+  notes: >-
+    Part 3 is the weak tail of the pack (all mgi_curated tier). No paper in this
+    part uses the model's Nras<tm1.1Nesh> (LSL-NrasQ61R) allele; matches arise
+    from the shared Tg(Tyr-cre/ERT2)13Bos driver or stock citation. Every paper
+    is therefore listed under no_phenotype. Catalog text is curated in part1 only.
+annotations: []
+no_phenotype:
+  - reference: PMID:28202513
+    reason: DIFFERENT_MODEL
+    note: "Autochthonous BRAFV600E melanoma model; BRAFi resistance and MDSC restoration."
+  - reference: PMID:27052162
+    reason: DIFFERENT_MODEL
+    note: "Braf (BrafCA;Tyr-CreERT2;Pten) / Ifnar1 melanoma model; type I IFN in oncogene-induced senescence."
+  - reference: PMID:29438700
+    reason: DIFFERENT_MODEL
+    note: "Braf-V600E melanomagenesis + H3K9 demethylases; human cell lines, zebrafish, MEF, B16F10."
+  - reference: PMID:32620791
+    reason: INTERVENTION_ONLY
+    note: "Effect of dietary glutamine supplementation in a transgenic melanoma model."
+  - reference: PMID:25313567
+    reason: NO_PHENOTYPE_STATED
+    note: "Melanoma cell LPA chemotaxis mechanism (chamber assays, in vivo gradient imaging)."
+  - reference: PMID:28011934
+    reason: DIFFERENT_MODEL
+    note: "BRAF(V600E)/PTEN (Tyr::CreER;BrafCA;Pten) melanoma model; exogenous IL-33 DC mechanism."
+  - reference: PMID:30914431
+    reason: DIFFERENT_MODEL
+    note: "Orthotopic C57BL/6 melanoma (melanoma-Schwann cell) model; no Nras model used."
+  - reference: PMID:28652244
+    reason: DIFFERENT_MODEL
+    note: "BRAFV600E melanoma; CD73/adenosine A2A targeting."
+  - reference: PMID:20550935
+    reason: DIFFERENT_MODEL
+    note: "DICER/MITF melanocyte lineage study; Dicer knockout (different gene)."
+  - reference: PMID:26113083
+    reason: DIFFERENT_MODEL
+    note: "GNAQ(Q209L) transgenic uveal melanoma model."
+  - reference: PMID:33951424
+    reason: DIFFERENT_MODEL
+    note: "BRAFV600E/PTEN and Kras autochthonous tumor models; Wnt ligand inhibition + anti-PD-1."
+  - reference: PMID:29180473
+    reason: DIFFERENT_MODEL
+    note: "Inducible RAF-driven autochthonous melanoma model; MEK inhibitor resistance imaging."
+  - reference: PMID:23935512
+    reason: DIFFERENT_MODEL
+    note: "Sox10 conditional knockout melanocyte / melanocyte stem cell model (different gene)."
+  - reference: PMID:33953176
+    reason: DIFFERENT_MODEL
+    note: "Braf/Pten-mutated melanoma model with Ambra1 deletion."
+  - reference: PMID:20048081
+    reason: DIFFERENT_MODEL
+    note: "Cdkn2a/Ctnnb1/Pten and Cdkn2a/Pten/Kras (Tyr-CreERT2) melanoma models; tumor-propagating cells."
+  - reference: PMID:30664764
+    reason: NO_PHENOTYPE_STATED
+    note: "UCP2 tumor-microenvironment reprogramming mechanism; no phenotype of this model."
+  - reference: PMID:30787281
+    reason: DIFFERENT_MODEL
+    note: "MC1R-RHC variant / ZDHHC13 transgenic UVB melanomagenesis model (different gene)."
+  - reference: PMID:32938795
+    reason: NO_PHENOTYPE_STATED
+    note: "IL-2 / dendritic cell anticancer immunity mechanism (mice and humans)."
+  - reference: PMID:25848750
+    reason: DIFFERENT_MODEL
+    note: "Braf(V600E) melanoma; Sleeping Beauty transposon driver screen."
+  - reference: PMID:26923591
+    reason: DIFFERENT_MODEL
+    note: "Braf/Pten melanoma model with Dnmt3b loss."
+  - reference: PMID:24200692
+    reason: DIFFERENT_MODEL
+    note: "BRAFV600E/PTEN-null and BRAFV600E/PIK3CA melanoma models; AKT dependency."
+  - reference: PMID:26450788
+    reason: NO_PHENOTYPE_STATED
+    note: "RNF2 melanoma progression mechanism (mouse and human systems); no stated model phenotype."
+  - reference: PMID:28174173
+    reason: DIFFERENT_MODEL
+    note: "FZR1-BRAF regulatory mechanism; Fzr1/Pten mice (different genes)."
+  - reference: PMID:30951662
+    reason: DIFFERENT_MODEL
+    note: "Yin Yang 1 (Yy1) neural crest / melanoma model; conditional Yy1 ablation (different gene)."
+  - reference: PMID:33086062
+    reason: DIFFERENT_MODEL
+    note: "iBIP model (Tyr-CreERT2;Rosa26-rtTA;TetO-BRAFV600E;Pten;Ink/Arf) with KMT2D deletion."
+  - reference: PMID:29343685
+    reason: DIFFERENT_MODEL
+    note: "Dot1l-deficient UVR-induced melanomagenesis model (different gene)."
+  - reference: PMID:25472943
+    reason: DIFFERENT_MODEL
+    note: "BRAF(V600E)/PTEN and /PIK3CA melanoma GEM models; isoform-selective PI3K inhibition."
+  - reference: PMID:31685822
+    reason: DIFFERENT_MODEL
+    note: "c-Kit-CreER-driven melanocyte stem cell melanoma model (different driver)."
+  - reference: PMID:20697345
+    reason: DIFFERENT_MODEL
+    note: "Melanocyte-specific activated K-Ras (Kras<tm4Tyj>) + p16/p53 loss melanoma model (different oncogene)."
+  - reference: PMID:33184221
+    reason: DIFFERENT_MODEL
+    note: "BMP/WNT (Lef1, Ctnnb1) melanocyte stem cell differentiation model (different genes)."
+  - reference: PMID:21203491
+    reason: DIFFERENT_MODEL
+    note: "Nras(Q61K)::Ink4a-/- melanoma model crossed with transcriptionally inactive ATF2 (different Nras allele, Q61K)."
+  - reference: PMID:28465357
+    reason: DIFFERENT_MODEL
+    note: "Krox20/SCF hair shaft progenitor and pigmentation niche model (different gene)."
+  - reference: PMID:30664687
+    reason: DIFFERENT_MODEL
+    note: "BrafCA and BrafCA/Pten melanoma models crossed with Klf9 knockout."
+  - reference: PMID:27977682
+    reason: DIFFERENT_MODEL
+    note: "BRAF(V600E)-dependent melanoma; PERK gene-dose tumor-suppressor study."
+  - reference: PMID:33690225
+    reason: INTERVENTION_ONLY
+    note: "Effect of MNK1/2 inhibition / phospho-eIF4E ablation on melanoma phenotype switching and anti-PD-1 response."
+  - reference: PMID:28202614
+    reason: DIFFERENT_MODEL
+    note: "BRafCA;Tyr::CreER;Pten melanoma model; virus-specific tumor-infiltrating T cell study."
+  - reference: PMID:26884185
+    reason: DIFFERENT_MODEL
+    note: "Inducible transgenic mutant-NRAS model + truncating PREX2 mutation (different NRAS allele/model)."
+  - reference: PMID:26206884
+    reason: NO_PHENOTYPE_STATED
+    note: "Genomic analysis of SOX10-regulated genes in melanocytes (ChIP/transcriptome, cell-based)."
+  - reference: PMID:26679841
+    reason: DIFFERENT_MODEL
+    note: "BMI1 gain/loss melanoma metastasis model (different gene)."
+  - reference: PMID:27055865
+    reason: DIFFERENT_MODEL
+    note: "Oncogenic Kras-induced leukemogenesis (MPN/T-ALL); unrelated to the melanoma model."
