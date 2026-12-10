@@ -25,20 +25,20 @@
     "errors": [],
     "counts": {
       "mechanisms": 14,
-      "phenotypes": 14,
+      "phenotypes": 223,
       "causal_edges": 19,
       "human_alignment_links": 17,
       "modifiers": 10,
       "catalog_suggestions": 8,
-      "evidence_items": 91,
-      "distinct_references": 55,
-      "ontology_terms": 44
+      "evidence_items": 612,
+      "distinct_references": 296,
+      "ontology_terms": 253
     },
     "evidence_by_corpus_tier": {
       "catalog": 2,
-      "mgi_curated": 23,
-      "name_title_abstract": 11,
-      "stock_cited": 17
+      "mgi_curated": 106,
+      "name_title_abstract": 88,
+      "stock_cited": 98
     }
   },
   {

@@ -550,6 +550,11 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: We validate our method in a preliminary cross-sectional study, where we measure 6136 ± 1637, 8477 ± 3438, and 17267 ± 4241 plaques (AVG ± SD) at 11, 17, and 31 weeks.
         explanation: Thousands of amyloid plaques were counted in whole 5xFAD brains at 11 weeks, increasing at 17 and 31 weeks. (11 weeks)
+      - reference: PMID:36031901
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Extracellular plaques appeared later, by age p90, in A1, medial geniculate body, and inferior colliculus.
+        explanation: Extracellular amyloid plaques were present in auditory cortex and auditory thalamus/midbrain of 5XFAD mice by postnatal day 90. (P90)
       - reference: PMID:42432740
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -590,11 +595,6 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Robust transgene expression was detected by postnatal day 15 and statistically significant plaque accumulation in the CA1 stratum radiatum by 4 months of age.
         explanation: Heterozygous 5xFAD mice had significant CA1 plaque accumulation by 4 months. (4 months)
-      - reference: PMID:41676529
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Robust transgene expression was detected by postnatal day 15 and significant plaque accumulation by 4 months of age.
-        explanation: Significant amyloid plaque accumulation was present in heterozygous 5xFAD mice by 4 months. (4 months)
       - reference: PMID:40542388
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -690,11 +690,6 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: We found that 5xFAD mice have elevated levels of intestinal amyloid precursor protein and accumulate amyloid-β in enteric neurons.
         explanation: 5xFAD mice accumulated amyloid-β in enteric neurons of the gut.
-      - reference: PMID:36031901
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Extracellular plaques appeared later, by age p90, in A1, medial geniculate body, and inferior colliculus.
-        explanation: Extracellular amyloid plaques were present in auditory cortex and auditory thalamus/midbrain of 5XFAD mice by postnatal day 90. (P90)
       - reference: PMID:37214940
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -971,11 +966,6 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Astrocytes in the hippocampus of symptomatic 5xFAD mice displayed increased reactivity.
         explanation: Hippocampal astrocytes in symptomatic 5xFAD mice were more reactive than in controls.
-      - reference: PMID:38343809
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: In the 5XFAD transgenic model of AD, we observed greater GFAP levels in the cortex and hippocampus of transgenic mice relative to wild-type prior to the development of cognitive impairment.
-        explanation: 5XFAD cortex and hippocampus had more GFAP (a reactive astrocyte marker) than wild type, before cognitive impairment.
       - reference: PMID:21705113
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -1361,13 +1351,13 @@ phenotypes:
         explanation: Myelin organization in about 8-month-old 5xFAD brains stayed largely preserved, so there was no evident demyelination. (8 months)
   - name: abnormal learning/memory/conditioning
     phenotype_term:
-      preferred_term: impaired cognition
+      preferred_term: abnormal learning/memory/conditioning
       term:
         id: MP:0002063
         label: abnormal learning/memory/conditioning
     onset: 12 weeks
     genotype: hemizygous
-    description: Reported in 21 papers; 4 reports no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 21 papers; 4 reports no difference from controls.
     evidence:
       - reference: PMID:40362589
         supports: SUPPORT
@@ -1496,13 +1486,13 @@ phenotypes:
         explanation: Control-diet female 5XFAD mice did not differ from WT females in conditioned fear response. (female)
   - name: impaired spatial learning
     phenotype_term:
-      preferred_term: impaired place/spatial learning (vehicle-treated)
+      preferred_term: impaired spatial learning
       term:
         id: MP:0012307
         label: impaired spatial learning
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 9 papers; 3 reports no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 9 papers; 3 reports no difference from controls.
     evidence:
       - reference: PMID:25281546
         supports: SUPPORT
@@ -1566,13 +1556,13 @@ phenotypes:
         explanation: 3-month-old male 5XFAD mice showed no deficit versus WT in the Morris water maze. (3 months; male)
   - name: abnormal object recognition memory
     phenotype_term:
-      preferred_term: impaired object recognition at 4 h retention
+      preferred_term: abnormal object recognition memory
       term:
         id: MP:0001458
         label: abnormal object recognition memory
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 10 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 10 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:32442584
         supports: SUPPORT
@@ -1631,13 +1621,13 @@ phenotypes:
         explanation: 3-month-old male 5XFAD mice showed no deficit versus WT in the NOR and NOL tests. (3 months; male)
   - name: abnormal brain wave pattern
     phenotype_term:
-      preferred_term: reduced low-frequency and increased high-frequency iEEG power
+      preferred_term: abnormal brain wave pattern
       term:
         id: MP:0004994
         label: abnormal brain wave pattern
     onset: 1 month
     genotype: hemizygous
-    description: Reported in 10 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 10 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:42276301
         supports: SUPPORT
@@ -1696,14 +1686,19 @@ phenotypes:
         explanation: At 10-12 months 5XFAD iEEG spectral features did not consistently differ from age-matched controls. (10-12 months)
   - name: abnormal neuron physiology
     phenotype_term:
-      preferred_term: reduced intrinsic excitability of visual cortex L5 neurons
+      preferred_term: abnormal neuron physiology
       term:
         id: MP:0004811
         label: abnormal neuron physiology
-    onset: 4-5 weeks
+    onset: P22-30
     genotype: hemizygous
-    description: Reported in 9 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 9 papers; 1 report no difference from controls.
     evidence:
+      - reference: PMID:36152121
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: although 5XFAD PFC-L5 neurons exhibited similar membrane properties, they were intrinsically less excitable.
+        explanation: Whole-cell recordings at P22-30 showed 5XFAD prefrontal L5 neurons were less excitable than wild-type littermate neurons. (P22-30)
       - reference: PMID:36075886
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -1734,11 +1729,6 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: We find that under resting conditions, individual AD neurons exhibit hyperactivity while the neuronal networks show rigid, hypersynchronous connectivity.
         explanation: Two-photon imaging showed hyperactive, hypersynchronous primary visual cortex neurons in 5xFAD mice.
-      - reference: PMID:36152121
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: although 5XFAD PFC-L5 neurons exhibited similar membrane properties, they were intrinsically less excitable.
-        explanation: Whole-cell recordings at P22-30 showed 5XFAD prefrontal L5 neurons were less excitable than wild-type littermate neurons. (P22-30)
       - reference: PMID:41648312
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -1754,70 +1744,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Consistent with an early, presymptomatic stage of AD, there were no significant changes in either neuronal excitability or cognitive function.
         explanation: Subicular neuron excitability did not differ between 5XFAD and Ntg mice at 8-9 months. (8-9 months; both)
-  - name: abnormal gut flora balance
-    phenotype_term:
-      preferred_term: gut microbiota dysbiosis in conventional housing
-      term:
-        id: MP:0010377
-        label: abnormal gut flora balance
-    onset: 6 months
-    genotype: hemizygous
-    description: Reported in 8 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:40243365
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: The composition of the microbiota of 5XFAD mice after aging in conventional facility showed marked differences compared to WT littermates that were not observed when the mice were bred in SOPF facility.
-        explanation: Conventionally housed 5XFAD mice had a fecal microbiota composition that differed from WT littermates; no difference was seen under SOPF housing. (6 months; conventional animal facility)
-      - reference: PMID:35792287
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: The comprehensive analysis of gut microbiota composition showed that 15-month-old 5xFAD mice had more Proteobacteria population and fewer Actinobacteria and Bifidobacteriales populations than WT mice.
-        explanation: 15-month-old 5xFAD mice had altered gut microbiota vs WT. (15 months; male)
-      - reference: PMID:38138000
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: In addition, 5xFAD mice had significantly lower quantities of Bacteroides spp. when only considering frailty, and lower levels of Bacteroidetes in terms of both frailty and chronological age compared to their wild type littermates.
-        explanation: 5xFAD mice had lower Bacteroidetes in the gut microbiota than wild type littermates.
-      - reference: PMID:33916001
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: To this end, we observe significantly altered gut microbiota compositions in young and old 5xFAD mice compared to age-matched non-transgenic mice.
-        explanation: Gut microbiota composition differed between 5xFAD and age-matched non-transgenic mice at young and old ages.
-      - reference: PMID:42416912
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Significant changes in microbial diversity and bacterial community structure were observed among the three AD mouse models and wild-type controls.
-        explanation: Gut microbial diversity and community structure of 5xFAD (with APP/PS1 and 3xTg) mice differed from wild-type controls between 2 and 8 months.
-      - reference: PMID:39396997
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Short-chain fatty acid-producing (SCFAs-producing) bacteria and amino acid-producing bacteria fluctuated greatly in 5×FAD mice, especially the reduction sharply of the Bifidobacteriaceae and the increase of the Lachnospiraceae family.
-        explanation: 5xFAD mice showed altered gut microbiota composition.
-      - reference: PMID:32508799
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Such obvious changes were not observed when comparing 5xFAD mice with wild type littermates. However, acute as well as chronic exposure to Aβ significantly affected the abundance of numerous individual operational taxonomic units.
-        explanation: Overall β-diversity did not differ between 5xFAD and WT littermates, but chronic Aβ (5xFAD) altered abundance of many individual OTUs.
-      - reference: PMID:41213497
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Our results show that AD mice exhibited gut dysbiosis, depletion of short chain fatty acids (SCFAs), and transcriptomic dysregulation in the hippocampus, particularly affecting aging and synaptic plasticity-related genes.
-        explanation: Untreated male 5xFAD mice showed gut dysbiosis by 16S sequencing. (male)
-      - reference: PMID:33003412
-        supports: REFUTE
-        evidence_source: MODEL_ORGANISM
-        snippet: HFD caused profound changes in gut microbiome compositions, though no difference between genotype was detected.
-        explanation: Gut microbiome composition did not differ between 5xFAD and WT mice (diet, not genotype, drove the changes).
   - name: decreased neuron number
     phenotype_term:
-      preferred_term: reduced left dentate gyrus neuron density
+      preferred_term: decreased neuron number
       term:
         id: MP:0008948
         label: decreased neuron number
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 5 papers; 4 reports no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 5 papers; 4 reports no difference from controls.
     evidence:
       - reference: PMID:42908768
         supports: SUPPORT
@@ -1864,15 +1799,65 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Despite this reduction of Aβ, a significant hippocampal neuronal loss was observed in 5xFAD×Tg30 but not in 5xFAD mice indicating its closer association with increased tau pathology.
         explanation: Unlike 5xFAD x Tg30 mice, 5xFAD mice alone showed no significant hippocampal neuron loss.
+  - name: abnormal gut flora balance
+    phenotype_term:
+      preferred_term: abnormal gut flora balance
+      term:
+        id: MP:0010377
+        label: abnormal gut flora balance
+    onset: 6 months
+    genotype: hemizygous
+    description: Reported in 7 papers; 1 report no difference from controls.
+    evidence:
+      - reference: PMID:40243365
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: The composition of the microbiota of 5XFAD mice after aging in conventional facility showed marked differences compared to WT littermates that were not observed when the mice were bred in SOPF facility.
+        explanation: Conventionally housed 5XFAD mice had a fecal microbiota composition that differed from WT littermates; no difference was seen under SOPF housing. (6 months; conventional animal facility)
+      - reference: PMID:35792287
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: The comprehensive analysis of gut microbiota composition showed that 15-month-old 5xFAD mice had more Proteobacteria population and fewer Actinobacteria and Bifidobacteriales populations than WT mice.
+        explanation: 15-month-old 5xFAD mice had altered gut microbiota vs WT. (15 months; male)
+      - reference: PMID:38138000
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In addition, 5xFAD mice had significantly lower quantities of Bacteroides spp. when only considering frailty, and lower levels of Bacteroidetes in terms of both frailty and chronological age compared to their wild type littermates.
+        explanation: 5xFAD mice had lower Bacteroidetes in the gut microbiota than wild type littermates.
+      - reference: PMID:33916001
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: To this end, we observe significantly altered gut microbiota compositions in young and old 5xFAD mice compared to age-matched non-transgenic mice.
+        explanation: Gut microbiota composition differed between 5xFAD and age-matched non-transgenic mice at young and old ages.
+      - reference: PMID:39396997
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Short-chain fatty acid-producing (SCFAs-producing) bacteria and amino acid-producing bacteria fluctuated greatly in 5×FAD mice, especially the reduction sharply of the Bifidobacteriaceae and the increase of the Lachnospiraceae family.
+        explanation: 5xFAD mice showed altered gut microbiota composition.
+      - reference: PMID:32508799
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Such obvious changes were not observed when comparing 5xFAD mice with wild type littermates. However, acute as well as chronic exposure to Aβ significantly affected the abundance of numerous individual operational taxonomic units.
+        explanation: Overall β-diversity did not differ between 5xFAD and WT littermates, but chronic Aβ (5xFAD) altered abundance of many individual OTUs.
+      - reference: PMID:41213497
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Our results show that AD mice exhibited gut dysbiosis, depletion of short chain fatty acids (SCFAs), and transcriptomic dysregulation in the hippocampus, particularly affecting aging and synaptic plasticity-related genes.
+        explanation: Untreated male 5xFAD mice showed gut dysbiosis by 16S sequencing. (male)
+      - reference: PMID:33003412
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: HFD caused profound changes in gut microbiome compositions, though no difference between genotype was detected.
+        explanation: Gut microbiome composition did not differ between 5xFAD and WT mice (diet, not genotype, drove the changes).
   - name: abnormal CNS synaptic transmission
     phenotype_term:
-      preferred_term: increased hippocampal glutamatergic transmission
+      preferred_term: abnormal CNS synaptic transmission
       term:
         id: MP:0002206
         label: abnormal CNS synaptic transmission
     onset: 1 month
     genotype: hemizygous
-    description: Reported in 7 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 7 papers.
     evidence:
       - reference: PMID:42528726
         supports: SUPPORT
@@ -1911,13 +1896,13 @@ phenotypes:
         explanation: In vivo synaptic efficacy of interneuron-to-pyramidal connections in CA1 was deficient in behaving 5XFAD mice.
   - name: decreased brain gluscose metabolism
     phenotype_term:
-      preferred_term: reduced neuronal glucose oxidation in hippocampus
+      preferred_term: decreased brain gluscose metabolism
       term:
         id: MP:0014815
         label: decreased brain gluscose metabolism
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 7 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 7 papers.
     evidence:
       - reference: PMID:42432740
         supports: SUPPORT
@@ -1954,95 +1939,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Functional metabolic mapping validated localized disruptions in energy metabolism, with glucose hypometabolism in the hippocampus and impaired astrocytic metabolism in the cortex.
         explanation: Metabolic mapping showed reduced glucose metabolism in the hippocampus of 5xFAD mice relative to wild type. (MP label contains the typo 'gluscose'.)
-  - name: abnormal mitochondrial physiology
-    phenotype_term:
-      preferred_term: hippocampal synaptic mitochondrial abnormalities
-      term:
-        id: MP:0006036
-        label: abnormal mitochondrial physiology
-    onset: 1 month
-    genotype: hemizygous
-    description: Reported in 5 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:42528726
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Mitochondrial abnormalities consistent with impaired bioenergetic homeostasis were evident within hippocampal synaptic processes.
-        explanation: Pre-plaque 5xFAD mice had mitochondrial abnormalities with impaired bioenergetics in hippocampal synapses. (1 month)
-      - reference: PMID:41676529
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Mitochondrial abnormalities consistent with impaired bioenergetic homeostasis were evident.
-        explanation: Pre-plaque (1-month) 5xFAD hippocampus showed mitochondrial structural/functional abnormalities. (1 month)
-      - reference: PMID:39499163
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: We found that synaptic mitochondria isolated from 3-months old 5xFAD mice manifest diminished oxygen consumption as compared to WT.
-        explanation: Synaptic mitochondria from 3-month-old 5xFAD mice consumed less oxygen than WT mitochondria. (3 months)
-      - reference: PMID:34617321
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: 5 × FAD mice showed disordered mitophagy and mitochondrial dysfunction as revealed by increased mtDNA, mitochondrial marker proteins and MDA production, decreased electron transport chain proteins and ATP levels, and co-localization of Lamp1 and Tomm20.
-        explanation: 4-month-old 5xFAD hippocampus showed mitochondrial dysfunction vs age-matched WT. (4 months)
-      - reference: PMID:26942905
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: In comparison to nontransgenic (nonTg mice), 5xFAD mice demonstrated prominent synaptosomal mitochondrial dysfunction.
-        explanation: Synaptosomal mitochondria from 5xFAD mice were dysfunctional compared with nonTg mice.
-      - reference: PMID:22451319
-        supports: REFUTE
-        evidence_source: MODEL_ORGANISM
-        snippet: The pseudo-first-order rate constant of the creatine kinase reaction as well as relative concentrations of phosphorus-containing metabolites were not changed significantly in the 36 and 72-week old transgenic mice.
-        explanation: 31P-MRS showed unchanged creatine kinase flux and phosphorus metabolites, i.e. mitochondrial activity not substantially affected. (36 weeks)
-  - name: decreased vasodilation
-    phenotype_term:
-      preferred_term: reduced evoked arteriole dilation
-      term:
-        id: MP:0005591
-        label: decreased vasodilation
-    onset: 7-8 months
-    genotype: hemizygous
-    description: Reported in 6 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:40816764
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: However, evoked arteriole dilations (in response to air puff stimulation of contralateral whiskers) and concurrent calcium transients across astrocyte compartments were reduced in 5xFAD mice relative to WTs.
-        explanation: Whisker-evoked arteriole dilation in barrel cortex was reduced in 7-8-month-old 5xFAD mice vs WT littermates. (7-8 months; both)
-      - reference: PMID:39896447
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: However, evoked arteriole dilations (in response to air puff stimulation of contralateral whiskers) and concurrent Ca2+ transients across astrocyte compartments were reduced in 5xFAD mice relative to WTs.
-        explanation: Whisker-evoked arteriole dilations were smaller in 8-month-old 5xFAD mice than WT. (8 months; both)
-      - reference: PMID:41573926
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: CVR impairment emerged only when VSMC loss was present in CADASIL mice and at older ages in 5xFAD mice (9-12 months).
-        explanation: MRI showed impaired cerebrovascular reactivity (vasodilatory response) in 5xFAD mice at 9-12 months; no MP term for cerebrovascular reactivity specifically. (9-12 months)
-      - reference: PMID:41736303
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: CVR impairment emerged only when VSMC loss was present in CADASIL mice and at older ages in 5xFAD mice (9-12 months).
-        explanation: Cerebrovascular reactivity (vasodilatory response to hypercapnia) was impaired in 5xFAD mice at 9-12 months; no specific MP term for cerebrovascular reactivity. (9-12 months)
-      - reference: PMID:34465229
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Lastly, we observed that NMDA-induced dilation of pial arteries is reduced by acute intraluminal amyloid-β(1-40), as well as in a mouse model of Alzheimer's disease, the 5x-FAD, linked to downregulation of Grin1 mRNA compared to wild-type littermates.
-        explanation: NMDA-induced pial artery dilation was reduced in 5x-FAD vs WT littermates.
-      - reference: PMID:37465366
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Moreover, we analyzed the CVR of freely-moving AD mice and their wildtype (WT) littermates during hypercapnia and could find impaired CVR in AD mice compared to WT littermates.
-        explanation: The AD mice (5xFAD per MGI curation of this paper) had impaired hypercapnia-induced cerebrovascular reactivity vs WT littermates; no specific MP term for CVR.
   - name: abnormal spatial learning
     phenotype_term:
-      preferred_term: path integration deficit
+      preferred_term: abnormal spatial learning
       term:
         id: MP:0001463
         label: abnormal spatial learning
     onset: 5 months
     genotype: hemizygous
-    description: Reported in 5 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 5 papers.
     evidence:
       - reference: PMID:38408521
         supports: SUPPORT
@@ -2069,15 +1974,50 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: The AD mice demonstrated cognitive impairment in both the Morris water maze and novel object recognition tests.
         explanation: Untransplanted 5xFAD mice performed poorly in the Morris water maze.
+  - name: abnormal mitochondrial physiology
+    phenotype_term:
+      preferred_term: abnormal mitochondrial physiology
+      term:
+        id: MP:0006036
+        label: abnormal mitochondrial physiology
+    onset: 1 month
+    genotype: hemizygous
+    description: Reported in 4 papers; 1 report no difference from controls.
+    evidence:
+      - reference: PMID:42528726
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Mitochondrial abnormalities consistent with impaired bioenergetic homeostasis were evident within hippocampal synaptic processes.
+        explanation: Pre-plaque 5xFAD mice had mitochondrial abnormalities with impaired bioenergetics in hippocampal synapses. (1 month)
+      - reference: PMID:39499163
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: We found that synaptic mitochondria isolated from 3-months old 5xFAD mice manifest diminished oxygen consumption as compared to WT.
+        explanation: Synaptic mitochondria from 3-month-old 5xFAD mice consumed less oxygen than WT mitochondria. (3 months)
+      - reference: PMID:34617321
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: 5 × FAD mice showed disordered mitophagy and mitochondrial dysfunction as revealed by increased mtDNA, mitochondrial marker proteins and MDA production, decreased electron transport chain proteins and ATP levels, and co-localization of Lamp1 and Tomm20.
+        explanation: 4-month-old 5xFAD hippocampus showed mitochondrial dysfunction vs age-matched WT. (4 months)
+      - reference: PMID:26942905
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In comparison to nontransgenic (nonTg mice), 5xFAD mice demonstrated prominent synaptosomal mitochondrial dysfunction.
+        explanation: Synaptosomal mitochondria from 5xFAD mice were dysfunctional compared with nonTg mice.
+      - reference: PMID:22451319
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: The pseudo-first-order rate constant of the creatine kinase reaction as well as relative concentrations of phosphorus-containing metabolites were not changed significantly in the 36 and 72-week old transgenic mice.
+        explanation: 31P-MRS showed unchanged creatine kinase flux and phosphorus metabolites, i.e. mitochondrial activity not substantially affected. (36 weeks)
   - name: impaired blood-brain barrier function
     phenotype_term:
-      preferred_term: increased brain capillary leakage and reduced P-gp activity
+      preferred_term: impaired blood-brain barrier function
       term:
         id: MP:0031384
         label: impaired blood-brain barrier function
     onset: 12 weeks
     genotype: hemizygous
-    description: Reported in 5 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 5 papers.
     evidence:
       - reference: PMID:40362589
         supports: SUPPORT
@@ -2106,13 +2046,13 @@ phenotypes:
         explanation: EPR spin-probe kinetics showed loss of blood-brain barrier integrity in 5xFAD mice.
   - name: loss of GABAergic neurons
     phenotype_term:
-      preferred_term: reduced parvalbumin interneuron density in frontal cortex
+      preferred_term: loss of GABAergic neurons
       term:
         id: MP:0003246
         label: loss of GABAergic neurons
     onset: 6-9 months
     genotype: hemizygous
-    description: Reported in 4 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 4 papers.
     evidence:
       - reference: PMID:31743995
         supports: SUPPORT
@@ -2136,13 +2076,13 @@ phenotypes:
         explanation: 5xFAD barrel cortex had fewer PV+ GABAergic inhibitory interneurons than controls.
   - name: abnormal neuron differentiation
     phenotype_term:
-      preferred_term: reduced neuroblast differentiation in svz
+      preferred_term: abnormal neuron differentiation
       term:
         id: MP:0009937
         label: abnormal neuron differentiation
     onset: 2 months
     genotype: hemizygous
-    description: Reported in 3 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:37482752
         supports: SUPPORT
@@ -2166,13 +2106,13 @@ phenotypes:
         explanation: DG neurogenesis did not differ from WT in 6-month-old male 5xFAD mice (MP:0009937 replaces obsolete 'abnormal neurogenesis'). (6 months; male)
   - name: impaired cued conditioning behavior
     phenotype_term:
-      preferred_term: reduced tone-cued fear conditioning
+      preferred_term: impaired cued conditioning behavior
       term:
         id: MP:0009456
         label: impaired cued conditioning behavior
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 4 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 4 papers.
     evidence:
       - reference: PMID:37841847
         supports: SUPPORT
@@ -2194,15 +2134,45 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Here, we observed that the fear response as assessed by evaluating fear memory via a cued fear conditioning test was impaired in 5XFamilial AD (5XFAD) mice, an animal model of AD.
         explanation: 5xFAD mice were impaired in cued fear conditioning compared with wild-type mice.
+  - name: decreased vasodilation
+    phenotype_term:
+      preferred_term: decreased vasodilation
+      term:
+        id: MP:0005591
+        label: decreased vasodilation
+    onset: 7-8 months
+    genotype: hemizygous
+    description: Reported in 4 papers.
+    evidence:
+      - reference: PMID:40816764
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: However, evoked arteriole dilations (in response to air puff stimulation of contralateral whiskers) and concurrent calcium transients across astrocyte compartments were reduced in 5xFAD mice relative to WTs.
+        explanation: Whisker-evoked arteriole dilation in barrel cortex was reduced in 7-8-month-old 5xFAD mice vs WT littermates. (7-8 months; both)
+      - reference: PMID:41736303
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: CVR impairment emerged only when VSMC loss was present in CADASIL mice and at older ages in 5xFAD mice (9-12 months).
+        explanation: MRI showed impaired cerebrovascular reactivity (vasodilatory response) in 5xFAD mice at 9-12 months; no MP term for cerebrovascular reactivity specifically. (9-12 months)
+      - reference: PMID:34465229
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Lastly, we observed that NMDA-induced dilation of pial arteries is reduced by acute intraluminal amyloid-β(1-40), as well as in a mouse model of Alzheimer's disease, the 5x-FAD, linked to downregulation of Grin1 mRNA compared to wild-type littermates.
+        explanation: NMDA-induced pial artery dilation was reduced in 5x-FAD vs WT littermates.
+      - reference: PMID:37465366
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Moreover, we analyzed the CVR of freely-moving AD mice and their wildtype (WT) littermates during hypercapnia and could find impaired CVR in AD mice compared to WT littermates.
+        explanation: The AD mice (5xFAD per MGI curation of this paper) had impaired hypercapnia-induced cerebrovascular reactivity vs WT littermates; no specific MP term for CVR.
   - name: decreased cerebral blood flow rate
     phenotype_term:
-      preferred_term: early cerebral hypoperfusion
+      preferred_term: decreased cerebral blood flow rate
       term:
         id: MP:0031183
         label: decreased cerebral blood flow rate
     onset: 7 months
     genotype: hemizygous
-    description: Reported in 4 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 4 papers.
     evidence:
       - reference: PMID:34416494
         supports: SUPPORT
@@ -2226,13 +2196,13 @@ phenotypes:
         explanation: Cerebral blood flow was reduced in 5xFAD mice compared with wild-type controls.
   - name: abnormal motor capabilities/coordination/movement
     phenotype_term:
-      preferred_term: impaired motor performance
+      preferred_term: abnormal motor capabilities/coordination/movement
       term:
         id: MP:0002066
         label: abnormal motor capabilities/coordination/movement
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 3 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:36555237
         supports: SUPPORT
@@ -2256,13 +2226,13 @@ phenotypes:
         explanation: Younger (7-month) Tg6799 (5xFAD) mice showed no motor impairment. (7 months)
   - name: abnormal cognition
     phenotype_term:
-      preferred_term: cognitive impairment
+      preferred_term: abnormal cognition
       term:
         id: MP:0014114
         label: abnormal cognition
     onset: 7 months
     genotype: hemizygous
-    description: Reported in 3 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:27708404
         supports: SUPPORT
@@ -2286,13 +2256,13 @@ phenotypes:
         explanation: Untreated 4-month-old 5xFAD mice did not differ from wild type in Morris water maze cognition. (4 months)
   - name: impaired social recognition
     phenotype_term:
-      preferred_term: social memory deficit
+      preferred_term: impaired social recognition
       term:
         id: MP:0021112
         label: impaired social recognition
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:41122803
         supports: SUPPORT
@@ -2311,13 +2281,13 @@ phenotypes:
         explanation: 5xFAD transgenics showed impaired social recognition relative to wild-type cage mates.
   - name: abnormal pericyte morphology
     phenotype_term:
-      preferred_term: decreased pericyte coverage of retinal vessels
+      preferred_term: abnormal pericyte morphology
       term:
         id: MP:0003719
         label: abnormal pericyte morphology
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:37762391
         supports: SUPPORT
@@ -2336,13 +2306,13 @@ phenotypes:
         explanation: Brain microvessels of 5XFAD mice had fewer pericytes than wild-type; no MP term for decreased (non-tumor) pericyte number was found, so the parent pericyte term is used.
   - name: increased microglial cell activation
     phenotype_term:
-      preferred_term: early activated microglia in subiculum
+      preferred_term: increased microglial cell activation
       term:
         id: MP:0020448
         label: increased microglial cell activation
     onset: 8 weeks
     genotype: hemizygous
-    description: Reported in 2 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:41410237
         supports: SUPPORT
@@ -2361,13 +2331,13 @@ phenotypes:
         explanation: 3- to 4-month-old 5xFAD retrosplenial cortex showed no microglial activation. (3-4 months)
   - name: hyperactivity
     phenotype_term:
-      preferred_term: hyperactivity in open field
+      preferred_term: hyperactivity
       term:
         id: MP:0001399
         label: hyperactivity
     onset: 5 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:34864660
         supports: SUPPORT
@@ -2384,40 +2354,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Transgenic animals demonstrated a pathological shift toward a proactive coping style characterized by unproductive hyperlocomotion and diminished manipulation, signaling impaired behavioral flexibility and cognitive rigidity.
         explanation: Hemizygous 5xFAD mice were hyperlocomotor relative to WT controls in the test arena. (both; hemizygous)
-  - name: abnormal sleep pattern
-    phenotype_term:
-      preferred_term: dark-phase hyperarousal and impaired sleep-wake transitions
-      term:
-        id: MP:0001501
-        label: abnormal sleep pattern
-    onset: 2 months
-    genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:41611634
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: 5xFAD mice displayed dark phase-specific hyperarousal and impaired brain state transitions by 2 months of age.
-        explanation: Young 5xFAD mice were hyperaroused in the dark phase and showed abnormal sleep-wake state transitions compared with controls. (2 months)
-      - reference: PMID:40542388
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: hypothalamic orexin A level and sleep architecture disturbance at 4.5 months
-        explanation: Compared with WT, 5xFAD mice showed disturbed sleep architecture at 4.5 months. (4.5 months)
-      - reference: PMID:37513464
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Findings demonstrated metabolic parameters such as body weight, food and water intake, energy expenditure, dehydration, and respiratory exchange rate, and the behavioral parameters of sleep patterns and anxiety-like behavior are altered by age and pathology. However, the effect of pathology on these parameters was significantly greater than normal aging
-        explanation: Home-cage monitoring found sleep patterns altered by AD pathology in untreated 5xFAD vs wild-type mice (direction not given in the abstract).
   - name: increased amyloid beta protein level
     phenotype_term:
-      preferred_term: increased hippocampal amyloid-beta peptide
+      preferred_term: increased amyloid beta protein level
       term:
         id: MP:0021150
         label: increased amyloid beta protein level
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:35944844
         supports: SUPPORT
@@ -2434,40 +2379,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Importantly, elevated levels of cerebral beta-secretase-cleaved C-terminal fragment (C99) and Abeta peptides in 5XFAD mice were significantly reduced in BACE1(+/-).5XFAD mice.
         explanation: Cerebral Aβ peptide levels were elevated in 5XFAD mice.
-  - name: abnormal circardian behavior entrainment
-    phenotype_term:
-      preferred_term: enhanced re-entrainment to light cycle shifts
-      term:
-        id: MP:0020476
-        label: abnormal circardian behavior entrainment
-    onset: 4 months
-    genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:41980665
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Interestingly, the mice showed enhanced rates of re-entrainment to changes in the light cycle, suggesting that elevated Aβ levels increase the clock's sensitivity to light.
-        explanation: 5xFAD mice re-entrained faster to light-cycle shifts. (4 months)
-      - reference: PMID:41497579
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Interestingly, the mice showed enhanced rates of re-entrainment to changes in the light cycle, suggesting that elevated amyloid-beta levels increase the sensitivity of the SCN clock to light.
-        explanation: 5xFAD mice (4 and 8 months) re-entrained faster to shifts in the light cycle than controls. (MP label spelling 'circardian' is as in MP.) (4 months)
-      - reference: PMID:37205532
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: As with 3xTg mice, 7-month-old female 5xFAD mice re-entrained more rapidly than controls, demonstrating that mutant tau is not necessary for the re-entrainment phenotype.
-        explanation: Female 5xFAD mice re-entrained to a shifted light-dark cycle more rapidly than controls. (7 months; female)
   - name: abnormal brain theta wave pattern
     phenotype_term:
-      preferred_term: decreased REM theta peak frequency
+      preferred_term: abnormal brain theta wave pattern
       term:
         id: MP:0014623
         label: abnormal brain theta wave pattern
     onset: 10 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:37298646
         supports: SUPPORT
@@ -2486,13 +2406,13 @@ phenotypes:
         explanation: Mean hippocampal theta frequency was lower in 5XFAD mice than WT controls.
   - name: neurite dystrophy
     phenotype_term:
-      preferred_term: spinal cord dystrophic neurites
+      preferred_term: neurite dystrophy
       term:
         id: MP:0021020
         label: neurite dystrophy
     onset: 2 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:23055086
         supports: SUPPORT
@@ -2509,65 +2429,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: 5XFAD mice exhibited progressive microgliosis and plaque deposition as well as changes in microglial morphology and neuronal dystrophy.
         explanation: Cortex of 5XFAD mice showed neuronal (neuritic) dystrophy.
-  - name: abnormal paradoxical sleep pattern
-    phenotype_term:
-      preferred_term: decreased REM latency and total REM time
-      term:
-        id: MP:0012288
-        label: abnormal paradoxical sleep pattern
-    onset: 1 month
-    genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:41138967
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Across ages, Het mice showed increased time awake and decreased sleep time, latency to rapid eye movement (REM) and total time in REM, although percent sleep time spent in REM did not differ significantly from WT controls.
-        explanation: Het 5xFAD mice had shorter REM latency and less total REM time than WT. (1 month; both)
-      - reference: PMID:42619761
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: At baseline, 5XFAD mice had more time in NREM1 than WT controls and had shorter REM and NREM2 bouts.
-        explanation: Female 5XFAD mice at baseline had shorter REM sleep bouts than WT littermates. (5 months; female)
-      - reference: PMID:42953353
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: At baseline, 5XFAD female mice had more time in NREM1 than WT female controls and had shorter REM and NREM2 bouts.
-        explanation: At 5 months, female 5XFAD mice had shorter REM bouts than WT female littermates. (5 months; female)
-  - name: abnormal non-rapid eye movement sleep pattern
-    phenotype_term:
-      preferred_term: more NREM1 time and shorter NREM2 bouts
-      term:
-        id: MP:0012289
-        label: abnormal non-rapid eye movement sleep pattern
-    onset: 5 months
-    genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:42619761
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: At baseline, 5XFAD mice had more time in NREM1 than WT controls and had shorter REM and NREM2 bouts.
-        explanation: Female 5XFAD mice at baseline spent more time in NREM1 and had shorter NREM2 bouts than WT littermates. (5 months; female)
-      - reference: PMID:42953353
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: At baseline, 5XFAD female mice had more time in NREM1 than WT female controls and had shorter REM and NREM2 bouts.
-        explanation: At 5 months, female 5XFAD mice spent more time in NREM1 and had shorter NREM2 bouts than WT female littermates. (5 months; female)
-      - reference: PMID:37298646
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: The findings showed that 5XFAD mice demonstrated reduced duration and bout counts of nonrapid eye movement (NREM) sleep by 6 months and reduced duration and bout counts of rapid eye movement (REM) sleep by 10 months.
-        explanation: EEG showed reduced NREM sleep duration and bouts in 5XFAD mice by 6 months. (6 months; male)
   - name: abnormal locomotor behavior
     phenotype_term:
-      preferred_term: altered dark-phase locomotion
+      preferred_term: abnormal locomotor behavior
       term:
         id: MP:0001392
         label: abnormal locomotor behavior
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper; 2 reports no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 2 reports no difference from controls.
     evidence:
       - reference: PMID:37894744
         supports: SUPPORT
@@ -2586,13 +2456,13 @@ phenotypes:
         explanation: Open-field locomotion of 5xFAD mice did not differ from wild-type at 3, 6 or 12 months.
   - name: abnormal brain vasculature morphology
     phenotype_term:
-      preferred_term: reduced MCA vessel length and junction density
+      preferred_term: abnormal brain vasculature morphology
       term:
         id: MP:0004950
         label: abnormal brain vasculature morphology
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:37533765
         supports: SUPPORT
@@ -2611,13 +2481,13 @@ phenotypes:
         explanation: MRI microvascular indices (vessel size index, mean vessel diameter, blood volume fraction) were increased in 5xFAD vs non-Tg mice.
   - name: decreased social investigation
     phenotype_term:
-      preferred_term: social avoidance
+      preferred_term: decreased social investigation
       term:
         id: MP:0021111
         label: decreased social investigation
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:38759018
         supports: SUPPORT
@@ -2636,12 +2506,12 @@ phenotypes:
         explanation: Female 5xFAD mice showed age-related reductions in social odour interest and investigation of novel conspecifics vs WT. (female)
   - name: cerebral amyloid angiopathy
     phenotype_term:
-      preferred_term: amyloidosis of bridging veins
+      preferred_term: cerebral amyloid angiopathy
       term:
         id: MP:0004254
         label: cerebral amyloid angiopathy
     genotype: hemizygous
-    description: Reported in 2 papers; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers; 1 report no difference from controls.
     evidence:
       - reference: PMID:41329157
         supports: SUPPORT
@@ -2660,13 +2530,13 @@ phenotypes:
         explanation: 5xFAD mice had negligible vascular Abeta and no CAA.
   - name: increased tau protein phosphorylation
     phenotype_term:
-      preferred_term: increased hippocampal tau Ser396 phosphorylation
+      preferred_term: increased tau protein phosphorylation
       term:
         id: MP:0021015
         label: increased tau protein phosphorylation
     onset: 2 months
     genotype: hemizygous
-    description: Reported in 3 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 3 papers.
     evidence:
       - reference: PMID:25172181
         supports: SUPPORT
@@ -2685,13 +2555,12 @@ phenotypes:
         explanation: Phosphorylated tau was increased in aged 5xFAD vs WT brain.
   - name: abnormal microglial cell morphology
     phenotype_term:
-      preferred_term: sex-specific altered CA1 microglial morphology
+      preferred_term: abnormal microglial cell morphology
       term:
         id: MP:0000136
         label: abnormal microglial cell morphology
-    onset: pre-plaque stage
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:41550298
         supports: SUPPORT
@@ -2705,12 +2574,12 @@ phenotypes:
         explanation: In vivo imaging showed normal microglial morphology in 3- to 4-month-old 5xFAD retrosplenial cortex. (3-4 months)
   - name: abnormal dendrite arborization pattern
     phenotype_term:
-      preferred_term: increased dendritic length and branching
+      preferred_term: abnormal dendrite arborization pattern
       term:
         id: MP:0021090
         label: abnormal dendrite arborization pattern
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:42145703
         supports: SUPPORT
@@ -2724,32 +2593,33 @@ phenotypes:
         explanation: Golgi staining showed reduced dendritic complexity in CA1 and dentate gyrus of 5xFAD mice.
   - name: decreased dendritic spine density
     phenotype_term:
-      preferred_term: decreased hippocampal dendritic spine density
+      preferred_term: decreased dendritic spine density
       term:
         id: MP:0020508
         label: decreased dendritic spine density
+    onset: P22-30
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
-      - reference: PMID:42922925
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: At the synaptic level, reduced LTP and decreased dendritic spine density were observed in 5xFAD mice, along with a shift toward immature spine morphology.
-        explanation: 5xFAD mice had lower dendritic spine density than wild type.
       - reference: PMID:36152121
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: These functional disturbances were further corroborated by decreased dendritic spine density and spine head volumes that indicated impaired synapse maturation.
         explanation: Prefrontal L5 neurons of young 5XFAD mice had reduced dendritic spine density compared with wild-type littermates. (P22-30)
+      - reference: PMID:42922925
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: At the synaptic level, reduced LTP and decreased dendritic spine density were observed in 5xFAD mice, along with a shift toward immature spine morphology.
+        explanation: 5xFAD mice had lower dendritic spine density than wild type.
   - name: impaired coordination
     phenotype_term:
-      preferred_term: impaired rotarod performance at 9 months
+      preferred_term: impaired coordination
       term:
         id: MP:0001405
         label: impaired coordination
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:41667027
         supports: SUPPORT
@@ -2763,13 +2633,13 @@ phenotypes:
         explanation: 12-month-old 5xFAD mice performed much worse than B6SJL WT on the accelerating rotarod. (12 months; B6SJL)
   - name: impaired balance
     phenotype_term:
-      preferred_term: impaired balance beam performance at 9 months
+      preferred_term: impaired balance
       term:
         id: MP:0001525
         label: impaired balance
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:41667027
         supports: SUPPORT
@@ -2783,13 +2653,13 @@ phenotypes:
         explanation: 5xFAD mice showed AD-related declines in balance that HBO reversed.
   - name: impaired fine motor coordination
     phenotype_term:
-      preferred_term: impaired skilled reaching at 9 months
+      preferred_term: impaired fine motor coordination
       term:
         id: MP:0014587
         label: impaired fine motor coordination
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:41667027
         supports: SUPPORT
@@ -2801,15 +2671,35 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: The 5×FAD mice exhibited progressive impairments in fine motor coordination and hippocampal-dependent working memory compared to control.
         explanation: 5xFAD mice (3-12 months) had progressively impaired fine motor coordination compared to controls.
+  - name: abnormal sleep pattern
+    phenotype_term:
+      preferred_term: abnormal sleep pattern
+      term:
+        id: MP:0001501
+        label: abnormal sleep pattern
+    onset: 2 months
+    genotype: hemizygous
+    description: Reported in 2 papers.
+    evidence:
+      - reference: PMID:41611634
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: 5xFAD mice displayed dark phase-specific hyperarousal and impaired brain state transitions by 2 months of age.
+        explanation: Young 5xFAD mice were hyperaroused in the dark phase and showed abnormal sleep-wake state transitions compared with controls. (2 months)
+      - reference: PMID:40542388
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: hypothalamic orexin A level and sleep architecture disturbance at 4.5 months
+        explanation: Compared with WT, 5xFAD mice showed disturbed sleep architecture at 4.5 months. (4.5 months)
   - name: decreased locomotor activity
     phenotype_term:
-      preferred_term: reduced open-field locomotion
+      preferred_term: decreased locomotor activity
       term:
         id: MP:0001402
         label: decreased locomotor activity
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:24907698
         supports: SUPPORT
@@ -2823,13 +2713,13 @@ phenotypes:
         explanation: Untreated 5xFAD mice travelled less distance in the open field than WT mice.
   - name: decreased b-wave amplitude
     phenotype_term:
-      preferred_term: reduced dark-adapted ERG b-wave amplitude
+      preferred_term: decreased b-wave amplitude
       term:
         id: MP:0012144
         label: decreased b-wave amplitude
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:33649406
         supports: SUPPORT
@@ -2843,13 +2733,13 @@ phenotypes:
         explanation: 8-month-old 5xFAD mice had diminished ERG b-waves compared with wild-type mice. (8 months)
   - name: abnormal hearing physiology
     phenotype_term:
-      preferred_term: gap detection deficit
+      preferred_term: abnormal hearing physiology
       term:
         id: MP:0001963
         label: abnormal hearing physiology
     onset: 2 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:31001105
         supports: SUPPORT
@@ -2869,7 +2759,7 @@ phenotypes:
         label: increased locomotor activity
     onset: 11 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:40467855
         supports: SUPPORT
@@ -2883,13 +2773,13 @@ phenotypes:
         explanation: Old male 5xFAD mice were more active than WT in the Y-maze. (15 months; male)
   - name: oxidative stress
     phenotype_term:
-      preferred_term: elevated brain and renal 4-HNE
+      preferred_term: oxidative stress
       term:
         id: MP:0003674
         label: oxidative stress
     onset: 12 weeks
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:40362589
         supports: SUPPORT
@@ -2901,35 +2791,35 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: SOD-2 expression in the hippocampi of AD mice was lower than for the age-matched controls. However, 3-NT expression in the hippocampi of AD mice was higher than for the age-matched controls.
         explanation: Lower SOD-2 and higher 3-nitrotyrosine in hippocampal mitochondria of 5xFAD vs age-matched controls indicate oxidative stress.
-  - name: abnormal myelin sheath morphology
+  - name: abnormal circardian behavior entrainment
     phenotype_term:
-      preferred_term: early myelin and oligodendrocyte ultrastructural abnormalities
+      preferred_term: abnormal circardian behavior entrainment
       term:
-        id: MP:0003871
-        label: abnormal myelin sheath morphology
-    onset: 3 months
+        id: MP:0020476
+        label: abnormal circardian behavior entrainment
+    onset: 4 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
-      - reference: PMID:42152074
+      - reference: PMID:41980665
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
-        snippet: We identify a spectrum of oligodendrocyte‑ and myelin‑associated abnormalities, including single‑membrane herniations, myelin outfolds, and ectopic myelination of neuronal processes, which are evident as early as 3 months of age
-        explanation: Ultrastructural analysis of 3xTg and 5xFAD brains found myelin outfolds, herniations and ectopic myelination from 3 months. (3 months)
-      - reference: PMID:38866308
+        snippet: Interestingly, the mice showed enhanced rates of re-entrainment to changes in the light cycle, suggesting that elevated Aβ levels increase the clock's sensitivity to light.
+        explanation: 5xFAD mice re-entrained faster to light-cycle shifts. (4 months)
+      - reference: PMID:37409006
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
-        snippet: Our data indicate that ultrastructural myelin disruption is elevated in the alveus in human AD cases and increases with age in 5xFAD mice.
-        explanation: Ultrastructural myelin disruption in the hippocampal alveus increased with age in 5xFAD mice.
+        snippet: As with 3xTg mice, 7-month-old female 5xFAD mice re-entrained more rapidly than controls, demonstrating that mutant tau is not necessary for the re-entrainment phenotype.
+        explanation: Female 5xFAD mice re-entrained to a shifted light-dark cycle more rapidly than controls. (7 months; female)
   - name: abnormal behavior
     phenotype_term:
-      preferred_term: apathy-like behavior
+      preferred_term: abnormal behavior
       term:
         id: MP:0004924
         label: abnormal behavior
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:36989547
         supports: SUPPORT
@@ -2943,12 +2833,12 @@ phenotypes:
         explanation: Machine-learning analysis found marked alterations in spontaneous behavior of 5xFAD mice.
   - name: abnormal cerebrospinal fluid flow
     phenotype_term:
-      preferred_term: impaired CSF outflow to cervical lymph nodes
+      preferred_term: abnormal cerebrospinal fluid flow
       term:
         id: MP:0013907
         label: abnormal cerebrospinal fluid flow
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:31104026
         supports: SUPPORT
@@ -2962,13 +2852,13 @@ phenotypes:
         explanation: 5XFAD mice showed impaired CSF efflux and flow along bridging veins.
   - name: abnormal lymphatic system physiology
     phenotype_term:
-      preferred_term: declining meningeal lymphatic function
+      preferred_term: abnormal lymphatic system physiology
       term:
         id: MP:0010368
         label: abnormal lymphatic system physiology
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:41540479
         supports: SUPPORT
@@ -2982,13 +2872,13 @@ phenotypes:
         explanation: Peripheral lymphatic vessels of 5XFAD mice had reduced contractile frequency compared with WT.
   - name: increased anxiety-related response
     phenotype_term:
-      preferred_term: enhanced anxiety at 2 months
+      preferred_term: increased anxiety-related response
       term:
         id: MP:0001363
         label: increased anxiety-related response
     onset: 2 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:35741458
         supports: SUPPORT
@@ -3002,13 +2892,13 @@ phenotypes:
         explanation: 5×FAD mice crossed the open-field center less often than WT, an anxiety-like response.
   - name: increased B cell number
     phenotype_term:
-      preferred_term: increased brain B cells
+      preferred_term: increased B cell number
       term:
         id: MP:0005014
         label: increased B cell number
     onset: 7 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:43136508
         supports: SUPPORT
@@ -3022,13 +2912,13 @@ phenotypes:
         explanation: Vehicle/sham 5xFAD mice had more CLIP+ B cells in the dural meninges than age-matched WT mice. (9 months; male)
   - name: abnormal glial cell physiology
     phenotype_term:
-      preferred_term: increased spontaneous astrocyte calcium transients
+      preferred_term: abnormal glial cell physiology
       term:
         id: MP:0003690
         label: abnormal glial cell physiology
     onset: 7-8 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:40816764
         supports: SUPPORT
@@ -3042,13 +2932,13 @@ phenotypes:
         explanation: AMPA-evoked calcium transients in CA1 astrocytes were lower in 5xFAD than wild-type slices in both sexes. (both)
   - name: abnormal electroretinogram waveform feature
     phenotype_term:
-      preferred_term: abnormal ERG (photoreceptor dysfunction)
+      preferred_term: abnormal electroretinogram waveform feature
       term:
         id: MP:0012029
         label: abnormal electroretinogram waveform feature
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:40029927
         supports: SUPPORT
@@ -3062,13 +2952,13 @@ phenotypes:
         explanation: 5xFAD mice had altered ERG responses from 6 months. (6 months)
   - name: decreased auditory brainstem response wave amplitude
     phenotype_term:
-      preferred_term: reduced ABR wave I amplitude
+      preferred_term: decreased auditory brainstem response wave amplitude
       term:
         id: MP:0031671
         label: decreased auditory brainstem response wave amplitude
     onset: 8 weeks
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:40313736
         supports: SUPPORT
@@ -3082,13 +2972,13 @@ phenotypes:
         explanation: At 9-10 months, female Ahl-corrected 5xFAD mice had lower ABR wave I amplitudes than WT littermates. (9-10 months; female; Ahl-corrected C57BL/6 background)
   - name: decreased startle reflex
     phenotype_term:
-      preferred_term: reduced acoustic startle response
+      preferred_term: decreased startle reflex
       term:
         id: MP:0001489
         label: decreased startle reflex
     onset: 6-7 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:40939858
         supports: SUPPORT
@@ -3100,34 +2990,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Acoustic startle amplitude was significantly reduced at 6 months (p = 0.030) and 12 months (p = 0.007).
         explanation: Acoustic startle amplitude was lower in 5xFAD than controls at 6 and 12 months. (6 months)
-  - name: cognitive inflexibility
-    phenotype_term:
-      preferred_term: impaired instrumental reversal learning
-      term:
-        id: MP:0014115
-        label: cognitive inflexibility
-    genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:41648312
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Here, we show that the 5xFAD mouse model of AD neuropathology exhibited early deficits in instrumental reversal learning, indicating cognitive inflexibility preceding spatial memory deficits.
-        explanation: Young 5xFAD mice were impaired at instrumental reversal learning, i.e. cognitively inflexible.
-      - reference: PMID:39345643
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: we observed that 5XFAD mice exhibited persistent risk-taking behaviors and reduced adaptability to changing threat conditions, indicative of impaired decision-making.
-        explanation: In foraging tasks, 5xFAD mice kept taking risks and adapted poorly when threat conditions changed, showing reduced behavioural flexibility.
   - name: abnormal olfaction
     phenotype_term:
-      preferred_term: prolonged buried food latency
+      preferred_term: abnormal olfaction
       term:
         id: MP:0001984
         label: abnormal olfaction
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:42225606
         supports: SUPPORT
@@ -3139,15 +3010,55 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Therefore, although the 5XFAD mice showed no olfactory detection deficits, female 3×Tg-AD mice had impaired olfactory detection at low odor concentrations but males did not.
         explanation: In a go/no-go olfactometer task, 5xFAD mice did no worse than their B6SJLF1 wild-type littermates at detecting odour at 6 months. (6 months; both; B6SJLF1)
+  - name: abnormal non-rapid eye movement sleep pattern
+    phenotype_term:
+      preferred_term: abnormal non-rapid eye movement sleep pattern
+      term:
+        id: MP:0012289
+        label: abnormal non-rapid eye movement sleep pattern
+    onset: 5 months
+    genotype: hemizygous
+    description: Reported in 2 papers.
+    evidence:
+      - reference: PMID:42953353
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: At baseline, 5XFAD female mice had more time in NREM1 than WT female controls and had shorter REM and NREM2 bouts.
+        explanation: At 5 months, female 5XFAD mice spent more time in NREM1 and had shorter NREM2 bouts than WT female littermates. (5 months; female)
+      - reference: PMID:37298646
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: The findings showed that 5XFAD mice demonstrated reduced duration and bout counts of nonrapid eye movement (NREM) sleep by 6 months and reduced duration and bout counts of rapid eye movement (REM) sleep by 10 months.
+        explanation: EEG showed reduced NREM sleep duration and bouts in 5XFAD mice by 6 months. (6 months; male)
+  - name: abnormal paradoxical sleep pattern
+    phenotype_term:
+      preferred_term: abnormal paradoxical sleep pattern
+      term:
+        id: MP:0012288
+        label: abnormal paradoxical sleep pattern
+    onset: 1 month
+    genotype: hemizygous
+    description: Reported in 2 papers.
+    evidence:
+      - reference: PMID:41138967
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Across ages, Het mice showed increased time awake and decreased sleep time, latency to rapid eye movement (REM) and total time in REM, although percent sleep time spent in REM did not differ significantly from WT controls.
+        explanation: Het 5xFAD mice had shorter REM latency and less total REM time than WT. (1 month; both)
+      - reference: PMID:42953353
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: At baseline, 5XFAD female mice had more time in NREM1 than WT female controls and had shorter REM and NREM2 bouts.
+        explanation: At 5 months, female 5XFAD mice had shorter REM bouts than WT female littermates. (5 months; female)
   - name: fragmentation of sleep/wake states
     phenotype_term:
-      preferred_term: increased sleep fragmentation
+      preferred_term: fragmentation of sleep/wake states
       term:
         id: MP:0009436
         label: fragmentation of sleep/wake states
     onset: 1 month
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:41138967
         supports: SUPPORT
@@ -3161,13 +3072,13 @@ phenotypes:
         explanation: 4-6.5-month-old 5XFAD mice had shorter sleep bouts than wild-type littermates, indicating fragmented sleep. (4-6.5 months; both)
   - name: decreased sleep duration
     phenotype_term:
-      preferred_term: decreased dark-cycle sleep time
+      preferred_term: decreased sleep duration
       term:
         id: MP:0014639
         label: decreased sleep duration
     onset: 1 month
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:41138967
         supports: SUPPORT
@@ -3181,13 +3092,13 @@ phenotypes:
         explanation: Female 5XFAD mice slept 12% less in total than WT littermates. (4-6.5 months; female)
   - name: increased brain glucose metabolism
     phenotype_term:
-      preferred_term: increased hippocampal FDG uptake
+      preferred_term: increased brain glucose metabolism
       term:
         id: MP:0014814
         label: increased brain glucose metabolism
     onset: 8 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:34465358
         supports: SUPPORT
@@ -3201,13 +3112,13 @@ phenotypes:
         explanation: Male 5xFAD mice had higher cortical 18F-FDG uptake than WT at 12 months. (12 months; male)
   - name: decreased brain N-acetyl-L-aspartic acid level
     phenotype_term:
-      preferred_term: decreased brain N-acetylaspartate
+      preferred_term: decreased brain N-acetyl-L-aspartic acid level
       term:
         id: MP:0021144
         label: decreased brain N-acetyl-L-aspartic acid level
     onset: 40 weeks
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:22451319
         supports: SUPPORT
@@ -3219,34 +3130,15 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Significant reductions in N-acetyl aspartate and elevation of myo-Inositol were revealed by the quantification of MRS in the hippocampus of 5xFAD mice, compared to WT.
         explanation: 1H MRS showed lower hippocampal N-acetyl aspartate in 5xFAD vs WT mice. (10 months)
-  - name: increased circulating creatinine level
-    phenotype_term:
-      preferred_term: increased blood creatinine
-      term:
-        id: MP:0005553
-        label: increased circulating creatinine level
-    genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:40095208
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Blood level of the kidney function marker creatinine was significantly increased in 5XFAD than in WT mice in an age-dependent manner and this elevation was abolished by intranasal delivery of LiCl in RFV.
-        explanation: Untreated 5XFAD mice had higher blood creatinine than WT B6SJLF1/J mice, increasing with age. (B6SJLF1/J)
-      - reference: PMID:39345574
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Blood level of the kidney function marker creatinine was significantly increased in 5XFAD than in WT mice in an age-dependent manner and this elevation was abolished by intranasal delivery of LiCl in RFV.
-        explanation: Blood creatinine was higher in 5XFAD than WT B6SJLF1/J mice. (B6SJL)
   - name: abnormal social investigation
     phenotype_term:
-      preferred_term: reduced social exploration in females
+      preferred_term: abnormal social investigation
       term:
         id: MP:0001360
         label: abnormal social investigation
     onset: 5 months
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:34864660
         supports: SUPPORT
@@ -3260,13 +3152,13 @@ phenotypes:
         explanation: 5xFAD mice showed normal social exploration at 5 and 8 months. (5 months)
   - name: abnormal spatial reference memory
     phenotype_term:
-      preferred_term: allocentric memory deficit in probe trial (females)
+      preferred_term: abnormal spatial reference memory
       term:
         id: MP:0008414
         label: abnormal spatial reference memory
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:36831135
         supports: SUPPORT
@@ -3278,33 +3170,14 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Deficits in spatial reference memory were detected in 12-month-old 5XFAD mice in the Morris Water Maze (n = 10-12 per group).
         explanation: 12-month-old male 5XFAD mice had spatial reference memory deficits in the Morris water maze. (12 months; male)
-  - name: increased brain copper level
-    phenotype_term:
-      preferred_term: increased hippocampal copper
-      term:
-        id: MP:0011214
-        label: increased brain copper level
-    genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:39317307
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: In the 5xFAD AD mouse model, Cu levels (assessed by ICP-MS) were elevated in the hippocampus.
-        explanation: ICP-MS showed higher copper in the hippocampus of 5xFAD mice.
-      - reference: PMID:39257825
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: In the 5xFAD AD mouse model, Cu levels (assessed by ICP-MS) were elevated in the hippocampus.
-        explanation: ICP-MS showed higher copper in the hippocampus of 5xFAD mice.
   - name: enlarged brain ventricles
     phenotype_term:
-      preferred_term: ventricular enlargement
+      preferred_term: enlarged brain ventricles
       term:
         id: MP:0011380
         label: enlarged brain ventricles
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:42334154
         supports: SUPPORT
@@ -3316,34 +3189,14 @@ phenotypes:
         evidence_source: MODEL_ORGANISM
         snippet: Both in vivo and ex vivo gradient-echo MRI consistently revealed hippocampal microbleeds in the 5xFAD model without macroscopic atrophy or ventricular enlargement, whereas no microbleeds or blood-brain barrier disruption were detected in the SVD model.
         explanation: 5xFAD mice did not show ventricular enlargement on MRI.
-  - name: abnormal dendrite morphology
-    phenotype_term:
-      preferred_term: altered hippocampal dendritic architecture
-      term:
-        id: MP:0008143
-        label: abnormal dendrite morphology
-    onset: 1 month
-    genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:42528726
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Morphological analyses demonstrated that these early changes were associated with altered dendritic architecture in the CA1 and dentate gyrus regions, revealing hippocampal subregional susceptibility.
-        explanation: 1-month-old 5xFAD mice showed altered dendritic architecture in CA1 and dentate gyrus. (1 month)
-      - reference: PMID:41676529
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Morphological analyses further demonstrated that these early changes were associated with altered dendritic architecture in the CA1 and dentate gyrus regions, revealing hippocampal subregional susceptibility.
-        explanation: Early 5xFAD mice had altered dendritic architecture in CA1 and dentate gyrus. (1 month)
   - name: intracerebral hemorrhage
     phenotype_term:
-      preferred_term: hippocampal microbleeds
+      preferred_term: intracerebral hemorrhage
       term:
         id: MP:0001916
         label: intracerebral hemorrhage
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:41427303
         supports: SUPPORT
@@ -3357,13 +3210,13 @@ phenotypes:
         explanation: Cerebral microbleeds in 5xFAD mice were occasional and comparable to WT.
   - name: decreased frequency of paradoxical sleep
     phenotype_term:
-      preferred_term: reduced REM sleep
+      preferred_term: decreased frequency of paradoxical sleep
       term:
         id: MP:0012286
         label: decreased frequency of paradoxical sleep
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:24907698
         supports: SUPPORT
@@ -3377,12 +3230,12 @@ phenotypes:
         explanation: EEG showed reduced REM sleep duration and bout counts in 5XFAD mice by 10 months. (10 months; male)
   - name: decreased food intake
     phenotype_term:
-      preferred_term: reduced food intake
+      preferred_term: decreased food intake
       term:
         id: MP:0011940
         label: decreased food intake
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:35483188
         supports: SUPPORT
@@ -3396,13 +3249,13 @@ phenotypes:
         explanation: Food intake of old 5xFAD mice was not reduced compared with WT. (15 months; male)
   - name: increased neuron apoptosis
     phenotype_term:
-      preferred_term: increased cleaved caspase-3
+      preferred_term: increased neuron apoptosis
       term:
         id: MP:0003203
         label: increased neuron apoptosis
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:27901000
         supports: SUPPORT
@@ -3416,12 +3269,12 @@ phenotypes:
         explanation: Aged 5xFAD mice had more apoptotic neurons than WT.
   - name: abnormal blood-brain barrier function
     phenotype_term:
-      preferred_term: cerebrovascular damage and BBB leakage in young mice
+      preferred_term: abnormal blood-brain barrier function
       term:
         id: MP:0005167
         label: abnormal blood-brain barrier function
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:34148071
         supports: SUPPORT
@@ -3435,13 +3288,13 @@ phenotypes:
         explanation: Fibrinogen leaking out of the vessels into cortex and striatum of Tg6799 (5xFAD) mice indicates a blood-brain barrier defect that worsens with age.
   - name: abnormal brain glucose metabolism
     phenotype_term:
-      preferred_term: altered brain FDG glucose uptake
+      preferred_term: abnormal brain glucose metabolism
       term:
         id: MP:0014813
         label: abnormal brain glucose metabolism
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper; 1 report no difference from controls. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper; 1 report no difference from controls.
     evidence:
       - reference: PMID:38032015
         supports: SUPPORT
@@ -3455,12 +3308,12 @@ phenotypes:
         explanation: Cerebral glucose metabolism in 5xFAD mice did not differ from controls at 7 and 12 months. (12 months)
   - name: abnormal retina pigment epithelium morphology
     phenotype_term:
-      preferred_term: intracellular Aβ and tight junction loss in RPE
+      preferred_term: abnormal retina pigment epithelium morphology
       term:
         id: MP:0005201
         label: abnormal retina pigment epithelium morphology
     genotype: hemizygous
-    description: Reported in 2 papers. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 2 papers.
     evidence:
       - reference: PMID:24709310
         supports: SUPPORT
@@ -3474,27 +3327,41 @@ phenotypes:
         explanation: 5xFAD RPE accumulated autophagy markers and developed age-dependent drusen-like deposits beneath the RPE; no MP term for drusen.
   - name: abnormal barbering behavior
     phenotype_term:
-      preferred_term: absent whisker barbering behavior
+      preferred_term: abnormal barbering behavior
       term:
         id: MP:0002808
         label: abnormal barbering behavior
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:24655396
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: We noticed that the 5xFAD transgenics did not engage in the whisker-barbering behavior typical of mice of this background strain.
         explanation: 5xFAD mice lacked the whisker-barbering behavior shown by wild-type mice of the same background.
+  - name: abnormal discrimination learning
+    phenotype_term:
+      preferred_term: abnormal discrimination learning
+      term:
+        id: MP:0002802
+        label: abnormal discrimination learning
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:33319773
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: We found that the performance displayed no significant differences between young adult (3-month-old) 5 × FAD mice and wild-type (WT) mice during the NMSS phase and NMMS phase
+        explanation: 3-month-old 5xFAD mice learned the single- and multiple-odour non-matching rules as well as WT mice. (3 months)
   - name: abnormal nest building behavior
     phenotype_term:
-      preferred_term: reduced shredding and nest building
+      preferred_term: abnormal nest building behavior
       term:
         id: MP:0001447
         label: abnormal nest building behavior
     onset: 15 weeks
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42718779
         supports: SUPPORT
@@ -3503,13 +3370,13 @@ phenotypes:
         explanation: Hemizygous 5xFAD mice shredded material and built nests less than WT controls, most strongly in females from 15 weeks. (15 weeks; both; hemizygous)
   - name: abnormal social/conspecific interaction behavior
     phenotype_term:
-      preferred_term: abnormal social behavior
+      preferred_term: abnormal social/conspecific interaction behavior
       term:
         id: MP:0002557
         label: abnormal social/conspecific interaction behavior
     onset: 7 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42922925
         supports: SUPPORT
@@ -3518,12 +3385,12 @@ phenotypes:
         explanation: Uninfected 5xFAD mice tested from 7 months showed impaired social behavior relative to wild type. (7 months)
   - name: abnormal intestine physiology
     phenotype_term:
-      preferred_term: altered intestinal function
+      preferred_term: abnormal intestine physiology
       term:
         id: MP:0010155
         label: abnormal intestine physiology
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:32681583
         supports: SUPPORT
@@ -3532,13 +3399,13 @@ phenotypes:
         explanation: Intestinal function differed significantly between 5xFAD and wild-type littermates.
   - name: abnormal microglial cell chemotaxis
     phenotype_term:
-      preferred_term: impaired microglial migration to a photolesion
+      preferred_term: abnormal microglial cell chemotaxis
       term:
         id: MP:0010761
         label: abnormal microglial cell chemotaxis
     onset: 3-4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:32865286
         supports: SUPPORT
@@ -3547,12 +3414,12 @@ phenotypes:
         explanation: Fewer microglia migrated toward a laser lesion in 3- to 4-month-old 5xFAD mice than in controls. (3-4 months)
   - name: abnormal intestinal peristalsis
     phenotype_term:
-      preferred_term: altered gut motility
+      preferred_term: abnormal intestinal peristalsis
       term:
         id: MP:0003289
         label: abnormal intestinal peristalsis
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:34948356
         supports: SUPPORT
@@ -3561,12 +3428,12 @@ phenotypes:
         explanation: Organ-bath peristalsis measurements showed altered gut motility in 5xFAD mice compared with wild-type littermates.
   - name: abnormal intestine morphology
     phenotype_term:
-      preferred_term: altered gut anatomy
+      preferred_term: abnormal intestine morphology
       term:
         id: MP:0000477
         label: abnormal intestine morphology
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:34948356
         supports: SUPPORT
@@ -3575,12 +3442,12 @@ phenotypes:
         explanation: 5xFAD mice had altered gut anatomy compared with wild-type littermates.
   - name: abnormal startle reflex
     phenotype_term:
-      preferred_term: delayed acoustic startle response
+      preferred_term: abnormal startle reflex
       term:
         id: MP:0001486
         label: abnormal startle reflex
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:30055208
         supports: SUPPORT
@@ -3589,12 +3456,12 @@ phenotypes:
         explanation: 5xFAD mice had a longer latency to acoustic startle than controls.
   - name: decreased dopaminergic neuron number
     phenotype_term:
-      preferred_term: loss of midbrain dopamine neurons
+      preferred_term: decreased dopaminergic neuron number
       term:
         id: MP:0011448
         label: decreased dopaminergic neuron number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:31177214
         supports: SUPPORT
@@ -3603,12 +3470,12 @@ phenotypes:
         explanation: 5xFAD mice had fewer TH-positive dopaminergic neurons in VTA and substantia nigra than controls.
   - name: impaired discrimination learning
     phenotype_term:
-      preferred_term: impaired pattern separation
+      preferred_term: impaired discrimination learning
       term:
         id: MP:0012296
         label: impaired discrimination learning
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38041203
         supports: SUPPORT
@@ -3617,43 +3484,28 @@ phenotypes:
         explanation: Untreated 5xFAD mice discriminated similar spatial locations worse than controls.
   - name: increased ceramide level
     phenotype_term:
-      preferred_term: increased mitochondrial ceramides
+      preferred_term: increased ceramide level
       term:
         id: MP:0020582
         label: increased ceramide level
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:39499163
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: When quantifying the main sphingolipids in mitochondria, we found that Cer 18:0, Cer 22:0, and Cer 24:1 were increased already at 3 months in 5xFAD mice.
         explanation: Brain mitochondria from 3-month-old 5xFAD mice had higher levels of several ceramide species than WT. (3 months)
-  - name: increased vasoconstriction
-    phenotype_term:
-      preferred_term: hypercontractile pial arteries
-      term:
-        id: MP:0003025
-        label: increased vasoconstriction
-    onset: 5-6 months
-    genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:37333104
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: We observed that pial arteries from 5-6 months-old male and female 5x-FAD mice exhibited a hyper-contractile phenotype than wild-type (WT) littermates, which was linked to lower vascular BK Ca activity and reduced open probability.
-        explanation: Pial arteries from 5xFAD mice constricted more than those of WT littermates. (5-6 months; both)
   - name: abnormal cerebral blood flow rate
     phenotype_term:
-      preferred_term: reduced cerebral blood volume
+      preferred_term: abnormal cerebral blood flow rate
       term:
         id: MP:0031182
         label: abnormal cerebral blood flow rate
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:43137304
         supports: SUPPORT
@@ -3662,13 +3514,13 @@ phenotypes:
         explanation: Functional ultrasound power Doppler showed lower cerebral blood volume in 12-month-old 5XFAD mice than WT; MP has no cerebral blood volume term, so the cerebral blood flow parent is used. (12 months)
   - name: abnormal vasodilation
     phenotype_term:
-      preferred_term: absent cerebrovascular response to N2O
+      preferred_term: abnormal vasodilation
       term:
         id: MP:0001613
         label: abnormal vasodilation
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:43137304
         supports: SUPPORT
@@ -3677,12 +3529,12 @@ phenotypes:
         explanation: 12-month-old 5XFAD mice did not show the N2O-induced CBV increase seen in WT mice. (12 months)
   - name: abnormal excitatory postsynaptic currents
     phenotype_term:
-      preferred_term: increased spontaneous excitatory signaling in hippocampus
+      preferred_term: abnormal excitatory postsynaptic currents
       term:
         id: MP:0002910
         label: abnormal excitatory postsynaptic currents
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:34657143
         supports: SUPPORT
@@ -3691,12 +3543,12 @@ phenotypes:
         explanation: Electrophysiology showed increased spontaneous excitatory activity in 5xFAD hippocampus compared with controls during early amyloid pathology.
   - name: abnormal mitochondrial morphology
     phenotype_term:
-      preferred_term: disrupted mitochondrial morphology in hippocampus
+      preferred_term: abnormal mitochondrial morphology
       term:
         id: MP:0006035
         label: abnormal mitochondrial morphology
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:34657143
         supports: SUPPORT
@@ -3705,12 +3557,12 @@ phenotypes:
         explanation: Ultrastructural analysis found disrupted mitochondrial morphology in 5xFAD brain, most marked in hippocampus.
   - name: decreased brain cholesterol level
     phenotype_term:
-      preferred_term: decreased hippocampal cholesterol
+      preferred_term: decreased brain cholesterol level
       term:
         id: MP:0010161
         label: decreased brain cholesterol level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37344916
         supports: SUPPORT
@@ -3719,13 +3571,13 @@ phenotypes:
         explanation: Untreated 5xFAD mice had lower (hippocampal) cholesterol levels than controls before gene therapy.
   - name: abnormal miniature excitatory postsynaptic currents
     phenotype_term:
-      preferred_term: decreased miniature excitatory inputs onto V1 L5 neurons
+      preferred_term: abnormal miniature excitatory postsynaptic currents
       term:
         id: MP:0004753
         label: abnormal miniature excitatory postsynaptic currents
     onset: 4-5 weeks
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36075886
         supports: SUPPORT
@@ -3734,28 +3586,42 @@ phenotypes:
         explanation: Spontaneous miniature excitatory inputs onto V1 L5 neurons were decreased in 5XFAD mice. (4-5 weeks)
   - name: abnormal miniature inhibitory postsynaptic currents
     phenotype_term:
-      preferred_term: decreased miniature inhibitory inputs onto V1 L5 neurons
+      preferred_term: abnormal miniature inhibitory postsynaptic currents
       term:
         id: MP:0009435
         label: abnormal miniature inhibitory postsynaptic currents
     onset: 4-5 weeks
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36075886
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: Whole-cell patch clamp recording in V1 brain slices revealed reduced intrinsic excitability of L5 neurons in 5XFAD mice, along with decreased spontaneous miniature excitatory and inhibitory inputs.
         explanation: Spontaneous miniature inhibitory inputs onto V1 L5 neurons were decreased in 5XFAD mice. (4-5 weeks)
+  - name: abnormal a-wave amplitude
+    phenotype_term:
+      preferred_term: abnormal a-wave amplitude
+      term:
+        id: MP:0012030
+        label: abnormal a-wave amplitude
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:33649406
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Specifically, the DA a-wave amplitude did not differ between groups (p = 0.87), whereas the b-wave amplitude was reduced in the 5xFAD mice (p = 0.003).
+        explanation: Dark-adapted a-wave amplitude (photoreceptor function) did not differ between 5xFAD and WT mice. (3 months)
   - name: abnormal postsynaptic density morphology
     phenotype_term:
-      preferred_term: structural alteration of postsynaptic density
+      preferred_term: abnormal postsynaptic density morphology
       term:
         id: MP:0020551
         label: abnormal postsynaptic density morphology
     onset: 3.5 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36980245
         supports: SUPPORT
@@ -3764,13 +3630,13 @@ phenotypes:
         explanation: At 3.5 months 5xFAD mice showed structural alteration of the postsynaptic density area. (3.5 months)
   - name: abnormal retina neuronal layer morphology
     phenotype_term:
-      preferred_term: retinal nuclear layer thinning
+      preferred_term: abnormal retina neuronal layer morphology
       term:
         id: MP:0006069
         label: abnormal retina neuronal layer morphology
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36867132
         supports: SUPPORT
@@ -3779,13 +3645,13 @@ phenotypes:
         explanation: OCT showed modest retinal nuclear layer thinning in 4-month-old 5xFAD versus WT mice on C57BL/6J. (4 months; C57BL/6J)
   - name: abnormal visual contrast sensitivity
     phenotype_term:
-      preferred_term: reduced visual contrast sensitivity
+      preferred_term: abnormal visual contrast sensitivity
       term:
         id: MP:0011831
         label: abnormal visual contrast sensitivity
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36867132
         supports: SUPPORT
@@ -3794,13 +3660,13 @@ phenotypes:
         explanation: 4-month-old 5xFAD mice had lower than normal visual contrast sensitivity compared with WT. (4 months; C57BL/6J)
   - name: increased energy expenditure
     phenotype_term:
-      preferred_term: higher energy expenditure
+      preferred_term: increased energy expenditure
       term:
         id: MP:0004889
         label: increased energy expenditure
     onset: 11 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40467855
         supports: SUPPORT
@@ -3809,13 +3675,13 @@ phenotypes:
         explanation: 11-month-old congenic B6 5xFAD mice had higher energy expenditure than controls. (11 months; congenic C57BL/6J)
   - name: decreased creatinine clearance
     phenotype_term:
-      preferred_term: reduced creatinine clearance
+      preferred_term: decreased creatinine clearance
       term:
         id: MP:0005558
         label: decreased creatinine clearance
     onset: 12 weeks
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40362589
         supports: SUPPORT
@@ -3824,12 +3690,12 @@ phenotypes:
         explanation: Untreated 5xFAD mice had reduced creatinine clearance compared with WT controls, indicating renal dysfunction. (12 weeks)
   - name: neuron degeneration
     phenotype_term:
-      preferred_term: locus coeruleus neuron degeneration
+      preferred_term: neuron degeneration
       term:
         id: MP:0003224
         label: neuron degeneration
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38106167
         supports: SUPPORT
@@ -3838,12 +3704,12 @@ phenotypes:
         explanation: Locus coeruleus neurons and their projections degenerated early and progressively in 5xFAD mice.
   - name: decreased noradrenaline level
     phenotype_term:
-      preferred_term: decreased norepinephrine
+      preferred_term: decreased noradrenaline level
       term:
         id: MP:0012574
         label: decreased noradrenaline level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38106167
         supports: SUPPORT
@@ -3852,27 +3718,41 @@ phenotypes:
         explanation: 5xFAD mice had mildly decreased norepinephrine and normetanephrine levels.
   - name: alveolar process atrophy
     phenotype_term:
-      preferred_term: alveolar bone loss
+      preferred_term: alveolar process atrophy
       term:
         id: MP:0030466
         label: alveolar process atrophy
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33122702
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: At baseline, 5xFAD mice presented significant alveolar bone loss compared to WT mice.
         explanation: Without induced periodontitis, 5xFAD mice had significant alveolar bone loss compared with WT.
+  - name: increased endoplasmic reticulum stress
+    phenotype_term:
+      preferred_term: increased endoplasmic reticulum stress
+      term:
+        id: MP:0020354
+        label: increased endoplasmic reticulum stress
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:30315100
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Importantly, we did not observe elevation of the ER stress markers p-eIF2α, ATF4, CHOP, p-IRE1α, or BiP at any age in 5XFAD or 5XFAD;BACE1-/- compared with nontransgenic mice.
+        explanation: ER stress markers were not elevated in 5XFAD brains versus nontransgenic mice at 4, 6 or 9 months. (4 months)
   - name: abnormal synapse morphology
     phenotype_term:
-      preferred_term: reduced hippocampal spinophilin immunoreactivity
+      preferred_term: abnormal synapse morphology
       term:
         id: MP:0009538
         label: abnormal synapse morphology
     onset: 7 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:31227651
         supports: SUPPORT
@@ -3881,41 +3761,69 @@ phenotypes:
         explanation: Vehicle-treated 5XFAD mice had reduced immunoreactivity of the dendritic synaptic protein spinophilin in hippocampus compared with non-transgenic mice. (7 months)
   - name: decreased circulating vitamin C level
     phenotype_term:
-      preferred_term: lower serum ascorbic acid
+      preferred_term: decreased circulating vitamin C level
       term:
         id: MP:0031257
         label: decreased circulating vitamin C level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33672967
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: AA levels in serum from 5xFAD mice were markedly lower than controls.
         explanation: Serum ascorbic acid was markedly lower in 5xFAD mice than controls.
+  - name: abnormal myelin sheath morphology
+    phenotype_term:
+      preferred_term: abnormal myelin sheath morphology
+      term:
+        id: MP:0003871
+        label: abnormal myelin sheath morphology
+    genotype: hemizygous
+    description: Reported in 1 paper.
+    evidence:
+      - reference: PMID:38866308
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Our data indicate that ultrastructural myelin disruption is elevated in the alveus in human AD cases and increases with age in 5xFAD mice.
+        explanation: Ultrastructural myelin disruption in the hippocampal alveus increased with age in 5xFAD mice.
   - name: abnormal action potential
     phenotype_term:
-      preferred_term: unreliable antidromic action potential propagation
+      preferred_term: abnormal action potential
       term:
         id: MP:0005402
         label: abnormal action potential
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38866308
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: Unreliable action potential propagation and changes to sodium channel expression at the node of Ranvier co-emerged with this deterioration.
         explanation: Aged 5xFAD mice had elevated action potential failure in hippocampal white matter axons.
+  - name: decreased motor neuron number
+    phenotype_term:
+      preferred_term: decreased motor neuron number
+      term:
+        id: MP:0000939
+        label: decreased motor neuron number
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:42074231
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Despite this early and progressive Aβ deposition, no significant neuronal loss was observed in the ventral horn of the cervical spinal cord in either sex at 3 or 9 months of age.
+        explanation: No ventral horn neuron loss was found in 5xFAD cervical spinal cord in either sex at 3 or 9 months. (9 months; both)
   - name: increased cholesterol level
     phenotype_term:
-      preferred_term: increased spinal cord free cholesterol
+      preferred_term: increased cholesterol level
       term:
         id: MP:0003982
         label: increased cholesterol level
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42074231
         supports: SUPPORT
@@ -3924,13 +3832,13 @@ phenotypes:
         explanation: Spinal cord free cholesterol (Filipin+ area) was increased in 5xFAD versus WT at 9 months. (9 months)
   - name: abnormal neuron morphology
     phenotype_term:
-      preferred_term: neuronal pathology in temporal cortex and hippocampus of aged mice
+      preferred_term: abnormal neuron morphology
       term:
         id: MP:0002882
         label: abnormal neuron morphology
     onset: 11-13 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:30714962
         supports: SUPPORT
@@ -3939,12 +3847,12 @@ phenotypes:
         explanation: Aged 5XFAD mice had more neuronal morphological abnormalities than non-transgenic littermates. (11-13 months)
   - name: axonal spheroids
     phenotype_term:
-      preferred_term: dopaminergic axon swelling near plaques
+      preferred_term: axonal spheroids
       term:
         id: MP:0010047
         label: axonal spheroids
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38049707
         supports: SUPPORT
@@ -3953,12 +3861,12 @@ phenotypes:
         explanation: Mesolimbic dopaminergic axons in 5xFAD mice showed proximal swellings near amyloid plaques.
   - name: abnormal synaptic dopamine release
     phenotype_term:
-      preferred_term: reduced dopamine release in nucleus accumbens
+      preferred_term: abnormal synaptic dopamine release
       term:
         id: MP:0010149
         label: abnormal synaptic dopamine release
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38049707
         supports: SUPPORT
@@ -3967,13 +3875,13 @@ phenotypes:
         explanation: 5xFAD mice had markedly reduced dopamine release in the nucleus accumbens.
   - name: abnormal lymphatic vessel morphology
     phenotype_term:
-      preferred_term: reduced meningeal lymphatic vessel integrity
+      preferred_term: abnormal lymphatic vessel morphology
       term:
         id: MP:0001879
         label: abnormal lymphatic vessel morphology
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41540479
         supports: SUPPORT
@@ -3982,12 +3890,12 @@ phenotypes:
         explanation: Meningeal lymphatic vessels of 6-month-old 5xFAD mice showed reduced integrity versus WT. (6 months)
   - name: intestinal inflammation
     phenotype_term:
-      preferred_term: mild intestinal inflammation
+      preferred_term: intestinal inflammation
       term:
         id: MP:0001858
         label: intestinal inflammation
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40051115
         supports: SUPPORT
@@ -4001,7 +3909,7 @@ phenotypes:
         id: MP:0011748
         label: intestinal fibrosis
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40051115
         supports: SUPPORT
@@ -4010,27 +3918,41 @@ phenotypes:
         explanation: Gut histopathology of 5xFAD mice showed intestinal fibrosis.
   - name: abnormal gastrointestinal motility
     phenotype_term:
-      preferred_term: faster gastrointestinal transit
+      preferred_term: abnormal gastrointestinal motility
       term:
         id: MP:0011082
         label: abnormal gastrointestinal motility
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40051115
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: While overall enteric nervous system composition and organization appeared unaffected, 5xFAD mice have faster gastrointestinal transit.
         explanation: 5xFAD mice had faster gastrointestinal transit than controls.
+  - name: abnormal enteric neuron morphology
+    phenotype_term:
+      preferred_term: abnormal enteric neuron morphology
+      term:
+        id: MP:0001046
+        label: abnormal enteric neuron morphology
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:40051115
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: While overall enteric nervous system composition and organization appeared unaffected, 5xFAD mice have faster gastrointestinal transit.
+        explanation: Enteric nervous system composition and organization appeared unaffected in 5xFAD mice.
   - name: seizures
     phenotype_term:
-      preferred_term: epileptiform activity and seizures
+      preferred_term: seizures
       term:
         id: MP:0002064
         label: seizures
     onset: 3-4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42276301
         supports: SUPPORT
@@ -4039,13 +3961,13 @@ phenotypes:
         explanation: Adult 3-4-month-old 5XFAD mice showed prominent epileptiform activity and seizures on iEEG. (3-4 months)
   - name: decreased cholinergic neuron number
     phenotype_term:
-      preferred_term: reduced cholinergic neuron density in dorsal motor nucleus of vagus
+      preferred_term: decreased cholinergic neuron number
       term:
         id: MP:0015017
         label: decreased cholinergic neuron number
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42818216
         supports: SUPPORT
@@ -4054,12 +3976,12 @@ phenotypes:
         explanation: 5xFAD mice of both sexes had reduced cholinergic neuron density in the dorsal motor nucleus of the vagus at 6 and 10 months. (6 months; both)
   - name: abnormal cardiac muscle contractility
     phenotype_term:
-      preferred_term: reduced myocardial global longitudinal and radial strain
+      preferred_term: abnormal cardiac muscle contractility
       term:
         id: MP:0002972
         label: abnormal cardiac muscle contractility
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:43137313
         supports: SUPPORT
@@ -4068,12 +3990,12 @@ phenotypes:
         explanation: Control-diet 5XFAD mice had reduced myocardial strain by speckle-tracking echocardiography versus WT, indicating subclinical contractile dysfunction. (both)
   - name: increased heart left ventricle weight
     phenotype_term:
-      preferred_term: increased left ventricular mass in males
+      preferred_term: increased heart left ventricle weight
       term:
         id: MP:0003915
         label: increased heart left ventricle weight
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:43137313
         supports: SUPPORT
@@ -4082,13 +4004,13 @@ phenotypes:
         explanation: Male control-diet 5XFAD mice had increased left ventricular mass compared with WT. (male)
   - name: impaired skeletal muscle contractility
     phenotype_term:
-      preferred_term: impaired nerve-stimulated muscle torque
+      preferred_term: impaired skeletal muscle contractility
       term:
         id: MP:0002841
         label: impaired skeletal muscle contractility
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38111538
         supports: SUPPORT
@@ -4097,13 +4019,13 @@ phenotypes:
         explanation: Nerve-stimulated muscle torque production was impaired in 5xFAD mice from 4 months. (4 months)
   - name: abnormal nerve conduction
     phenotype_term:
-      preferred_term: impaired sciatic compound nerve action potential
+      preferred_term: abnormal nerve conduction
       term:
         id: MP:0005403
         label: abnormal nerve conduction
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:38111538
         supports: SUPPORT
@@ -4112,13 +4034,13 @@ phenotypes:
         explanation: Compound nerve action potential of the sciatic nerve was impaired in 5xFAD mice from 4 months. (4 months)
   - name: decreased miniature excitatory postsynaptic current amplitude
     phenotype_term:
-      preferred_term: decreased mEPSC amplitude in prefrontal L5 neurons
+      preferred_term: decreased miniature excitatory postsynaptic current amplitude
       term:
         id: MP:0014372
         label: decreased miniature excitatory postsynaptic current amplitude
     onset: P22-30
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36152121
         supports: SUPPORT
@@ -4127,13 +4049,13 @@ phenotypes:
         explanation: 5XFAD prefrontal L5 neurons received smaller-amplitude miniature excitatory inputs than wild-type littermates at P22-30. (P22-30)
   - name: decreased miniature excitatory postsynaptic current frequency
     phenotype_term:
-      preferred_term: decreased mEPSC frequency in prefrontal L5 neurons
+      preferred_term: decreased miniature excitatory postsynaptic current frequency
       term:
         id: MP:0014376
         label: decreased miniature excitatory postsynaptic current frequency
     onset: P22-30
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36152121
         supports: SUPPORT
@@ -4142,41 +4064,69 @@ phenotypes:
         explanation: 5XFAD prefrontal L5 neurons received lower-frequency miniature excitatory inputs than wild-type littermates at P22-30. (P22-30)
   - name: abnormal habituation to a new environment
     phenotype_term:
-      preferred_term: impaired habituation to a novel environment
+      preferred_term: abnormal habituation to a new environment
       term:
         id: MP:0011620
         label: abnormal habituation to a new environment
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37333676
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: WT mice habituated to the novel environment over time, while 5XFAD mice displayed age-dependent deficits in behavioral habituation.
         explanation: Unlike WT littermates, 5XFAD mice (tested at 3, 6 and 9 months) showed age-dependent failure to habituate to a novel environment.
+  - name: decreased total retina thickness
+    phenotype_term:
+      preferred_term: decreased total retina thickness
+      term:
+        id: MP:0011965
+        label: decreased total retina thickness
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:40029927
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: In vivo electroretinogram recordings revealed photoreceptor dysfunction in the 6- and 9-month-old 5xFAD mice, while optical coherence tomography indicated no changes in 5xFAD retinal thickness from 9 to 12 months.
+        explanation: OCT showed no change in retinal thickness in 5xFAD mice from 9 to 12 months. (9 months)
   - name: decreased thalamus cell number
     phenotype_term:
-      preferred_term: fewer thalamocortical neurons in dLGN
+      preferred_term: decreased thalamus cell number
       term:
         id: MP:0020606
         label: decreased thalamus cell number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40029927
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: In the dorsolateral geniculate nucleus (dLGN), the rodent homolog of the primate LGN, we identified decreased densities of retinal ganglion cell axon terminals and fewer thalamocortical (TC) neuron cell bodies.
         explanation: The dLGN of 5xFAD mice had fewer thalamocortical neuron cell bodies.
+  - name: abnormal vision
+    phenotype_term:
+      preferred_term: abnormal vision
+      term:
+        id: MP:0002090
+        label: abnormal vision
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:40029927
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: No detectable deficits in excitatory synaptic function or TC neuron dendritic structure were seen in the dLGN, and reflexive visual behavior was also found to be normal in the 5xFAD mice.
+        explanation: Reflexive visual behavior was normal in 5xFAD mice.
   - name: decreased a-wave amplitude
     phenotype_term:
-      preferred_term: diminished ERG a-wave
+      preferred_term: decreased a-wave amplitude
       term:
         id: MP:0012143
         label: decreased a-wave amplitude
     onset: 8 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40537856
         supports: SUPPORT
@@ -4185,13 +4135,13 @@ phenotypes:
         explanation: 8-month-old 5xFAD mice had diminished ERG a-waves compared with wild-type mice. (8 months)
   - name: decreased visual acuity
     phenotype_term:
-      preferred_term: reduced visual acuity
+      preferred_term: decreased visual acuity
       term:
         id: MP:0006149
         label: decreased visual acuity
     onset: 14 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40537856
         supports: SUPPORT
@@ -4200,13 +4150,13 @@ phenotypes:
         explanation: Visual acuity was reduced in 14-month-old 5xFAD vs wild-type eyes. (14 months)
   - name: thick retina outer nuclear layer
     phenotype_term:
-      preferred_term: thickened photoreceptor nuclear layer on OCT
+      preferred_term: thick retina outer nuclear layer
       term:
         id: MP:0008517
         label: thick retina outer nuclear layer
     onset: 8 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40537856
         supports: SUPPORT
@@ -4215,13 +4165,13 @@ phenotypes:
         explanation: OCT showed thickening of the photoreceptor nuclear layer (outer nuclear layer) in 8-month-old 5xFAD retinae. (8 months)
   - name: decreased retina photoreceptor cell number
     phenotype_term:
-      preferred_term: fewer photoreceptor nuclei
+      preferred_term: decreased retina photoreceptor cell number
       term:
         id: MP:0001327
         label: decreased retina photoreceptor cell number
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40537856
         supports: SUPPORT
@@ -4230,28 +4180,42 @@ phenotypes:
         explanation: 4-month-old 5xFAD eyes had fewer photoreceptor nuclei than wild-type, a difference lost with age. (4 months)
   - name: abnormal retina bipolar cell morphology
     phenotype_term:
-      preferred_term: fewer retinal bipolar cell nuclei
+      preferred_term: abnormal retina bipolar cell morphology
       term:
         id: MP:0006073
         label: abnormal retina bipolar cell morphology
     onset: 8 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40537856
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: From 8 months onwards, 5xFAD mice possessed fewer bipolar cell nuclei.
         explanation: 5xFAD retinae had fewer bipolar cell nuclei from 8 months; no MP term for decreased (non rod-specific) bipolar cell number was found, so the parent morphology term is used. (8 months)
+  - name: abnormal retina blood vessel morphology
+    phenotype_term:
+      preferred_term: abnormal retina blood vessel morphology
+      term:
+        id: MP:0010097
+        label: abnormal retina blood vessel morphology
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:40537856
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Subretinal/drusen-like deposits increased with age, but, like retinal vessel morphology and vessel integrity, showed no differences between cohorts.
+        explanation: Retinal vessel morphology and integrity did not differ between 5xFAD and wild-type cohorts.
   - name: increased or absent threshold for auditory brainstem response
     phenotype_term:
-      preferred_term: elevated ABR thresholds
+      preferred_term: increased or absent threshold for auditory brainstem response
       term:
         id: MP:0011967
         label: increased or absent threshold for auditory brainstem response
     onset: 9-10 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40939858
         supports: SUPPORT
@@ -4260,28 +4224,42 @@ phenotypes:
         explanation: Ahl-corrected 5xFAD mice had elevated ABR thresholds at 9-10 months whereas WT littermates were stable. (9-10 months; both; Ahl-corrected C57BL/6 background)
   - name: increased auditory brainstem response wave amplitude
     phenotype_term:
-      preferred_term: elevated ABR wave I amplitude
+      preferred_term: increased auditory brainstem response wave amplitude
       term:
         id: MP:0031672
         label: increased auditory brainstem response wave amplitude
     onset: 3-4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40939858
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: Interestingly, both sexes of FAD2 mice at 3-4 months of age exhibited significantly elevated ABR suprathreshold wave I amplitudes at 32 kHz compared to WT2 mice at that age, suggesting early auditory nerve hyperexcitability.
         explanation: At 3-4 months, Ahl-corrected 5xFAD mice had larger ABR wave I amplitudes than WT littermates. (3-4 months; both; Ahl-corrected C57BL/6 background)
+  - name: decreased cochlear hair cell number
+    phenotype_term:
+      preferred_term: decreased cochlear hair cell number
+      term:
+        id: MP:0004408
+        label: decreased cochlear hair cell number
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:40939858
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Notably, hearing impairments at 9-10 months were not associated with sensory hair cell loss or brain amyloid deposition but correlated with early wave I amplitude elevations.
+        explanation: Hearing loss in Ahl-corrected 5xFAD mice occurred without cochlear hair cell loss. (9-10 months; Ahl-corrected C57BL/6 background)
   - name: abnormal olfactory behavior
     phenotype_term:
-      preferred_term: prolonged odor investigation and aberrant odor preferences
+      preferred_term: abnormal olfactory behavior
       term:
         id: MP:0020852
         label: abnormal olfactory behavior
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:32757584
         supports: SUPPORT
@@ -4290,13 +4268,13 @@ phenotypes:
         explanation: 5XFAD (Tg6799) mice investigated odors longer than controls at 6 months, and females showed heightened preference for some odors. (6 months; both)
   - name: abnormal rod electrophysiology
     phenotype_term:
-      preferred_term: impaired rod photoreceptor function on ERG
+      preferred_term: abnormal rod electrophysiology
       term:
         id: MP:0004021
         label: abnormal rod electrophysiology
     onset: 1.5 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:40664927
         supports: SUPPORT
@@ -4305,13 +4283,13 @@ phenotypes:
         explanation: ERG showed impaired rod photoreceptor (scotopic) function in 1.5-month-old 5xFAD retina. (1.5 months)
   - name: abnormal visual acuity
     phenotype_term:
-      preferred_term: altered visual acuity
+      preferred_term: abnormal visual acuity
       term:
         id: MP:0011832
         label: abnormal visual acuity
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41677387
         supports: SUPPORT
@@ -4320,12 +4298,12 @@ phenotypes:
         explanation: 5xFAD mice had altered visual acuity (Prusky water maze) from 6 months. (6 months)
   - name: thick retina inner plexiform layer
     phenotype_term:
-      preferred_term: thickened retinal inner plexiform layer
+      preferred_term: thick retina inner plexiform layer
       term:
         id: MP:0014265
         label: thick retina inner plexiform layer
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41677387
         supports: SUPPORT
@@ -4334,12 +4312,12 @@ phenotypes:
         explanation: OCT showed a thickened inner plexiform layer in 5xFAD retina.
   - name: thin retina ganglion layer
     phenotype_term:
-      preferred_term: thinned retinal ganglion cell layer
+      preferred_term: thin retina ganglion layer
       term:
         id: MP:0008507
         label: thin retina ganglion layer
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41677387
         supports: SUPPORT
@@ -4348,26 +4326,40 @@ phenotypes:
         explanation: OCT showed a thinner retinal ganglion cell layer in 5xFAD retina.
   - name: increased retina apoptosis
     phenotype_term:
-      preferred_term: retinal ganglion cell apoptosis
+      preferred_term: increased retina apoptosis
       term:
         id: MP:0030005
         label: increased retina apoptosis
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41677387
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: In the RGC layer, the accumulation of amyloid beta was concomitant with RGC apoptosis, whereas tau protein phosphorylation was increased.
         explanation: RGC apoptosis was detected in the retinal ganglion cell layer of 5xFAD mice alongside amyloid beta accumulation.
+  - name: cognitive inflexibility
+    phenotype_term:
+      preferred_term: cognitive inflexibility
+      term:
+        id: MP:0014115
+        label: cognitive inflexibility
+    genotype: hemizygous
+    description: Reported in 1 paper.
+    evidence:
+      - reference: PMID:41648312
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Here, we show that the 5xFAD mouse model of AD neuropathology exhibited early deficits in instrumental reversal learning, indicating cognitive inflexibility preceding spatial memory deficits.
+        explanation: Young 5xFAD mice were impaired at instrumental reversal learning, i.e. cognitively inflexible.
   - name: decreased brain copper level
     phenotype_term:
-      preferred_term: decreased brain copper
+      preferred_term: decreased brain copper level
       term:
         id: MP:0011215
         label: decreased brain copper level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33453282
         supports: SUPPORT
@@ -4376,12 +4368,12 @@ phenotypes:
         explanation: Male 5xFAD brains contained less copper than age- and sex-matched WT brains. (male)
   - name: increased brain zinc level
     phenotype_term:
-      preferred_term: increased brain zinc
+      preferred_term: increased brain zinc level
       term:
         id: MP:0009618
         label: increased brain zinc level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33453282
         supports: SUPPORT
@@ -4390,12 +4382,12 @@ phenotypes:
         explanation: Male 5xFAD brains contained more zinc than age- and sex-matched WT brains. (male)
   - name: decreased cardiac muscle contractility
     phenotype_term:
-      preferred_term: reduced fractional shortening and ejection fraction
+      preferred_term: decreased cardiac muscle contractility
       term:
         id: MP:0005140
         label: decreased cardiac muscle contractility
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:35274014
         supports: SUPPORT
@@ -4404,12 +4396,12 @@ phenotypes:
         explanation: Echocardiography showed lower fractional shortening and ejection fraction in 5XFAD vs WT mice.
   - name: abnormal heart electrocardiography waveform feature
     phenotype_term:
-      preferred_term: decreased ECG R, P and T wave amplitudes
+      preferred_term: abnormal heart electrocardiography waveform feature
       term:
         id: MP:0010508
         label: abnormal heart electrocardiography waveform feature
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:35274014
         supports: SUPPORT
@@ -4424,7 +4416,7 @@ phenotypes:
         label: cardiac fibrosis
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:35274014
         supports: SUPPORT
@@ -4433,13 +4425,13 @@ phenotypes:
         explanation: The 6-month 5XFAD heart showed elevated fibrosis compared with WT. (6 months)
   - name: small thalamus
     phenotype_term:
-      preferred_term: reduced thalamic gray matter
+      preferred_term: small thalamus
       term:
         id: MP:0020527
         label: small thalamus
     onset: 10 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36982146
         supports: SUPPORT
@@ -4448,13 +4440,13 @@ phenotypes:
         explanation: MRI voxel-based morphometry showed reduced gray matter in thalamus (and hypothalamus, periaqueductal gray) of 10-14-month-old 5xFAD vs WT mice. (10 months)
   - name: increased oligodendrocyte number
     phenotype_term:
-      preferred_term: more mature oligodendrocytes in spinal cord
+      preferred_term: increased oligodendrocyte number
       term:
         id: MP:0010160
         label: increased oligodendrocyte number
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36555237
         supports: SUPPORT
@@ -4463,27 +4455,41 @@ phenotypes:
         explanation: 12-month-old 5xFAD spinal cord had more CC1-positive mature oligodendrocytes than controls. (12 months)
   - name: increased oligodendrocyte progenitor number
     phenotype_term:
-      preferred_term: more oligodendrocyte precursors in spinal cord
+      preferred_term: increased oligodendrocyte progenitor number
       term:
         id: MP:0010892
         label: increased oligodendrocyte progenitor number
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36555237
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: In addition, they demonstrated increased numbers of mature CC1-positive and precursor oligodendrocytes (OPCs) with higher immunoreactivity of Cx47-positive GJs in individual cells.
         explanation: 12-month-old 5xFAD spinal cord had more oligodendrocyte precursor cells than controls. (12 months)
+  - name: increased circulating creatinine level
+    phenotype_term:
+      preferred_term: increased circulating creatinine level
+      term:
+        id: MP:0005553
+        label: increased circulating creatinine level
+    genotype: hemizygous
+    description: Reported in 1 paper.
+    evidence:
+      - reference: PMID:40095208
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Blood level of the kidney function marker creatinine was significantly increased in 5XFAD than in WT mice in an age-dependent manner and this elevation was abolished by intranasal delivery of LiCl in RFV.
+        explanation: Untreated 5XFAD mice had higher blood creatinine than WT B6SJLF1/J mice, increasing with age. (B6SJLF1/J)
   - name: abnormal dendritic spine density
     phenotype_term:
-      preferred_term: altered hippocampal dendritic spine density
+      preferred_term: abnormal dendritic spine density
       term:
         id: MP:0020506
         label: abnormal dendritic spine density
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41074418
         supports: SUPPORT
@@ -4492,13 +4498,13 @@ phenotypes:
         explanation: Dendritic spine density was altered in CA1 and dentate gyrus of 5xFAD mice with age.
   - name: abnormal response to novel object
     phenotype_term:
-      preferred_term: reduced novel object exploration in females
+      preferred_term: abnormal response to novel object
       term:
         id: MP:0003461
         label: abnormal response to novel object
     onset: 5 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:34864660
         supports: SUPPORT
@@ -4507,12 +4513,12 @@ phenotypes:
         explanation: Female 5XFAD mice showed subtle deficits in novel object exploration vs wild-type littermates. (5 months; female; C57BL/6J)
   - name: decreased interleukin-17 secretion
     phenotype_term:
-      preferred_term: reduced IL-17 production by gut lymphoid cells
+      preferred_term: decreased interleukin-17 secretion
       term:
         id: MP:0008682
         label: decreased interleukin-17 secretion
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:29254086
         supports: SUPPORT
@@ -4521,13 +4527,13 @@ phenotypes:
         explanation: Peyer's patch and mesenteric lymph node cells of 5xFAD mice produced less IL-17 than control cells.
   - name: abnormal olfactory sensory neuron physiology
     phenotype_term:
-      preferred_term: reduced olfactory sensory neuron responses to odorants
+      preferred_term: abnormal olfactory sensory neuron physiology
       term:
         id: MP:0011677
         label: abnormal olfactory sensory neuron physiology
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33397474
         supports: SUPPORT
@@ -4536,27 +4542,41 @@ phenotypes:
         explanation: 3-month-old 5xFAD mice had reduced responses to some odorants, and the corresponding OSNs were not physiologically activated. (3 months)
   - name: abnormal olfactory epithelium morphology
     phenotype_term:
-      preferred_term: damaged olfactory epithelium ectoturbinate
+      preferred_term: abnormal olfactory epithelium morphology
       term:
         id: MP:0008789
         label: abnormal olfactory epithelium morphology
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33397474
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: We also observed irreversible damage to the ectoturbinate of the olfactory epithelium by measuring the impaired neuronal turnover ratio from the basal cells to the matured OSNs.
         explanation: The olfactory epithelium ectoturbinate of 3-month-old 5xFAD mice was damaged, with impaired neuronal turnover. (3 months)
+  - name: increased brain copper level
+    phenotype_term:
+      preferred_term: increased brain copper level
+      term:
+        id: MP:0011214
+        label: increased brain copper level
+    genotype: hemizygous
+    description: Reported in 1 paper.
+    evidence:
+      - reference: PMID:39317307
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: In the 5xFAD AD mouse model, Cu levels (assessed by ICP-MS) were elevated in the hippocampus.
+        explanation: ICP-MS showed higher copper in the hippocampus of 5xFAD mice.
   - name: apnea
     phenotype_term:
-      preferred_term: increased spontaneous apnoeas
+      preferred_term: apnea
       term:
         id: MP:0001957
         label: apnea
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42700451
         supports: SUPPORT
@@ -4565,26 +4585,40 @@ phenotypes:
         explanation: 5XFAD mice of both sexes had about twice as many spontaneous apnoeas per hour as WT mice. (both)
   - name: abnormal physiological response to hypoxia
     phenotype_term:
-      preferred_term: blunted hypoxic ventilatory response
+      preferred_term: abnormal physiological response to hypoxia
       term:
         id: MP:0031252
         label: abnormal physiological response to hypoxia
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42700451
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: but both hypoxic and hypercapnic ventilatory responses were impaired in 5XFAD mice.
         explanation: 5XFAD mice of both sexes had impaired (blunted) hypoxic and hypercapnic ventilatory responses vs WT; no MP term for hypercapnic ventilatory response was found. (both)
+  - name: ocular hypertension
+    phenotype_term:
+      preferred_term: ocular hypertension
+      term:
+        id: MP:0005258
+        label: ocular hypertension
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:42553105
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: 5xFAD mice did not exhibit sustained IOP elevation compared with WT controls, with aged animals displaying only transient fluctuations that likely reflect physiological or measurement variability.
+        explanation: Young (25 weeks) and aged (57-60 weeks) 5xFAD mice did not have elevated intraocular pressure vs WT.
   - name: impaired synaptic plasticity
     phenotype_term:
-      preferred_term: impaired hippocampal synaptic plasticity
+      preferred_term: impaired synaptic plasticity
       term:
         id: MP:0001900
         label: impaired synaptic plasticity
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37438762
         supports: SUPPORT
@@ -4593,13 +4627,13 @@ phenotypes:
         explanation: Untreated 5xFAD mice showed impaired basal and activity-dependent synaptic plasticity that was rescued only by ACSS2 upregulation.
   - name: decreased bone mineral density
     phenotype_term:
-      preferred_term: decreased femoral volumetric bone mineral density
+      preferred_term: decreased bone mineral density
       term:
         id: MP:0000063
         label: decreased bone mineral density
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36250342
         supports: SUPPORT
@@ -4608,13 +4642,13 @@ phenotypes:
         explanation: Micro-CT showed lower femoral volumetric BMD in 5XFAD than WT mice. (12 months; both)
   - name: decreased bone mineral content
     phenotype_term:
-      preferred_term: decreased bone mineralization
+      preferred_term: decreased bone mineral content
       term:
         id: MP:0010124
         label: decreased bone mineral content
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36250342
         supports: SUPPORT
@@ -4623,13 +4657,13 @@ phenotypes:
         explanation: X-ray diffraction showed decreased bone mineralization in 5XFAD femurs compared with WT. (12 months; both)
   - name: decreased bone strength
     phenotype_term:
-      preferred_term: decreased bone fracture toughness
+      preferred_term: decreased bone strength
       term:
         id: MP:0004991
         label: decreased bone strength
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36250342
         supports: SUPPORT
@@ -4638,13 +4672,13 @@ phenotypes:
         explanation: Fracture tests showed loss of initiation and maximum toughness of 5XFAD femurs relative to WT. (12 months; both)
   - name: abnormal retina morphology
     phenotype_term:
-      preferred_term: structural retinal deficits
+      preferred_term: abnormal retina morphology
       term:
         id: MP:0001325
         label: abnormal retina morphology
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37420104
         supports: SUPPORT
@@ -4653,41 +4687,70 @@ phenotypes:
         explanation: Untreated 4-month-old 5xFAD mice had structural and functional retinal deficits compared with controls. (4 months)
   - name: abnormal long-term object recognition memory
     phenotype_term:
-      preferred_term: altered long-term novel object recognition
+      preferred_term: abnormal long-term object recognition memory
       term:
         id: MP:0002801
         label: abnormal long-term object recognition memory
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37894744
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: In this study, we examined basic cognition and locomotion in 5XFAD mice with a C57BL6/J background (5XFAD-J) at 6 months of age ... Our results suggest that for long-term memory analysis, the novel object recognition test (p = 0.013, effect size 1.24) required a sample size of at least 12 to obtain meaningful results.
         explanation: 5XFAD-J mice differed significantly from WT in long-term novel object recognition memory at 6 months. (6 months; C57BL/6J (5XFAD-J))
+  - name: abnormal dendrite morphology
+    phenotype_term:
+      preferred_term: abnormal dendrite morphology
+      term:
+        id: MP:0008143
+        label: abnormal dendrite morphology
+    onset: 1 month
+    genotype: hemizygous
+    description: Reported in 1 paper.
+    evidence:
+      - reference: PMID:42528726
+        supports: SUPPORT
+        evidence_source: MODEL_ORGANISM
+        snippet: Morphological analyses demonstrated that these early changes were associated with altered dendritic architecture in the CA1 and dentate gyrus regions, revealing hippocampal subregional susceptibility.
+        explanation: 1-month-old 5xFAD mice showed altered dendritic architecture in CA1 and dentate gyrus. (1 month)
   - name: abnormal eye electrophysiology
     phenotype_term:
-      preferred_term: impaired inner retina electrophysiology
+      preferred_term: abnormal eye electrophysiology
       term:
         id: MP:0005551
         label: abnormal eye electrophysiology
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:29735432
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: We showed that the visual system is impaired in 5xFAD mice. In particular, we found that the inner retina impairment precedes neuronal disorders in other brain areas and cognitive deficits.
         explanation: Retinal electrophysiology showed early inner retina impairment in 5xFAD mice.
+  - name: abnormal olfactory system physiology
+    phenotype_term:
+      preferred_term: abnormal olfactory system physiology
+      term:
+        id: MP:0001983
+        label: abnormal olfactory system physiology
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:30659846
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: However, transgenic mice exhibited no obvious olfactory deficits, nor any changes in scent-marking behaviour compared to wild-type controls, indicating that changes in investigative behaviour were due to motivation to engage with a social stimulus.
+        explanation: 5xFAD mice had no olfactory deficits compared with WT controls.
   - name: decreased serotonin level
     phenotype_term:
-      preferred_term: decreased hippocampal serotonin
+      preferred_term: decreased serotonin level
       term:
         id: MP:0010070
         label: decreased serotonin level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37066917
         supports: SUPPORT
@@ -4696,12 +4759,12 @@ phenotypes:
         explanation: 5xFAD mice had decreased hippocampal serotonin content.
   - name: abnormal neurotransmitter secretion
     phenotype_term:
-      preferred_term: decreased hippocampal serotonin release
+      preferred_term: abnormal neurotransmitter secretion
       term:
         id: MP:0005445
         label: abnormal neurotransmitter secretion
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37066917
         supports: SUPPORT
@@ -4710,12 +4773,12 @@ phenotypes:
         explanation: Electrochemical assays showed reduced hippocampal serotonin release in 5xFAD mice.
   - name: hepatic steatosis
     phenotype_term:
-      preferred_term: female-specific fatty liver
+      preferred_term: hepatic steatosis
       term:
         id: MP:0002628
         label: hepatic steatosis
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:35483188
         supports: SUPPORT
@@ -4724,12 +4787,12 @@ phenotypes:
         explanation: Female 5xFAD mice had fatty liver that DCI reversed. (female)
   - name: decreased circulating insulin level
     phenotype_term:
-      preferred_term: circulating insulin deficiency
+      preferred_term: decreased circulating insulin level
       term:
         id: MP:0002727
         label: decreased circulating insulin level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:35483188
         supports: SUPPORT
@@ -4738,13 +4801,13 @@ phenotypes:
         explanation: 5xFAD mice had deficient circulating insulin.
   - name: abnormal cornea morphology
     phenotype_term:
-      preferred_term: loss of corneal subbasal nerves
+      preferred_term: abnormal cornea morphology
       term:
         id: MP:0001312
         label: abnormal cornea morphology
     onset: 10 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42112683
         supports: SUPPORT
@@ -4753,13 +4816,13 @@ phenotypes:
         explanation: 10-month-old 5xFAD mice lost peripheral corneal subbasal nerve plexus and nerve terminals. (10 months; both)
   - name: increased incidence of corneal inflammation
     phenotype_term:
-      preferred_term: corneal immune cell alterations
+      preferred_term: increased incidence of corneal inflammation
       term:
         id: MP:0001313
         label: increased incidence of corneal inflammation
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42112683
         supports: SUPPORT
@@ -4768,12 +4831,12 @@ phenotypes:
         explanation: 5xFAD peripheral cornea showed dendritic cell changes from 3 months and T cell infiltration by 7 months. (3 months; both)
   - name: decreased neuronal precursor cell number
     phenotype_term:
-      preferred_term: decreased doublecortin-positive neuronal precursors
+      preferred_term: decreased neuronal precursor cell number
       term:
         id: MP:0004981
         label: decreased neuronal precursor cell number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:24583405
         supports: SUPPORT
@@ -4782,12 +4845,12 @@ phenotypes:
         explanation: 5XFAD mice had fewer doublecortin-positive cells than WT littermates, indicating impaired neurogenesis.
   - name: increased circulating iron level
     phenotype_term:
-      preferred_term: increased serum iron
+      preferred_term: increased circulating iron level
       term:
         id: MP:0008810
         label: increased circulating iron level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36297287
         supports: SUPPORT
@@ -4796,12 +4859,12 @@ phenotypes:
         explanation: Serum iron was higher in 5xFAD than WT mice.
   - name: abnormal emotion/affect behavior
     phenotype_term:
-      preferred_term: impaired emotional behavior
+      preferred_term: abnormal emotion/affect behavior
       term:
         id: MP:0002572
         label: abnormal emotion/affect behavior
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36297287
         supports: SUPPORT
@@ -4810,12 +4873,12 @@ phenotypes:
         explanation: 5xFAD mice had impaired emotional behavior compared with WT.
   - name: increased T follicular helper cell number
     phenotype_term:
-      preferred_term: increased splenic T follicular helper cells
+      preferred_term: increased T follicular helper cell number
       term:
         id: MP:0010186
         label: increased T follicular helper cell number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:32090272
         supports: SUPPORT
@@ -4824,12 +4887,12 @@ phenotypes:
         explanation: 5xFAD spleens had increased proportions of Tfh cells.
   - name: decreased B-1 B cell number
     phenotype_term:
-      preferred_term: decreased B1 cells
+      preferred_term: decreased B-1 B cell number
       term:
         id: MP:0004978
         label: decreased B-1 B cell number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:32090272
         supports: SUPPORT
@@ -4838,13 +4901,13 @@ phenotypes:
         explanation: 5xFAD mice had reduced B1 cell frequency.
   - name: decreased gamma-aminobutyric acid level
     phenotype_term:
-      preferred_term: decreased brain GABA
+      preferred_term: decreased gamma-aminobutyric acid level
       term:
         id: MP:0030733
         label: decreased gamma-aminobutyric acid level
     onset: 40 weeks
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:22451319
         supports: SUPPORT
@@ -4853,13 +4916,13 @@ phenotypes:
         explanation: MRS showed decreased brain GABA in 40-week-old 5xFAD mice vs controls. (40 weeks)
   - name: abnormal spinal cord ventral horn morphology
     phenotype_term:
-      preferred_term: reduced NeuN immunoreactivity in ventral horn
+      preferred_term: abnormal spinal cord ventral horn morphology
       term:
         id: MP:0005112
         label: abnormal spinal cord ventral horn morphology
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:23055086
         supports: SUPPORT
@@ -4868,28 +4931,28 @@ phenotypes:
         explanation: 12-month-old 5XFAD mice showed reduced NeuN immunoreactivity in the spinal ventral horn. (12 months)
   - name: abnormal brain N-acetyl-L-aspartic acid level
     phenotype_term:
-      preferred_term: altered brain NAA and other metabolites
+      preferred_term: abnormal brain N-acetyl-L-aspartic acid level
       term:
         id: MP:0021142
         label: abnormal brain N-acetyl-L-aspartic acid level
     onset: 3-4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
-      - reference: PMID:41282082
+      - reference: PMID:41535685
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: Significant changes in 5 metabolites (GABA, glutamate, NAA, aspartate and scyllo-inositol) were observed in AD at two different ages (3-4 months and 8 months).
         explanation: HRMAS-MRS showed altered NAA and GABA in 5xFAD brain regions vs WT. (3-4 months)
   - name: decreased synapse density
     phenotype_term:
-      preferred_term: reduced excitatory synapse density in mpfc layer 2
+      preferred_term: decreased synapse density
       term:
         id: MP:0015055
         label: decreased synapse density
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:34248509
         supports: SUPPORT
@@ -4898,12 +4961,12 @@ phenotypes:
         explanation: Male 5xFAD mice had fewer excitatory synapses per volume in mPFC layer 2 than controls. (6 months; male)
   - name: decreased oligodendrocyte number
     phenotype_term:
-      preferred_term: depleted mature oligodendrocytes
+      preferred_term: decreased oligodendrocyte number
       term:
         id: MP:0009808
         label: decreased oligodendrocyte number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33117125
         supports: SUPPORT
@@ -4912,12 +4975,12 @@ phenotypes:
         explanation: Mature oligodendrocyte populations were depleted in 5xFAD cortex and thalamus.
   - name: decreased oligodendrocyte progenitor number
     phenotype_term:
-      preferred_term: depleted oligodendrocyte precursor cells
+      preferred_term: decreased oligodendrocyte progenitor number
       term:
         id: MP:0000954
         label: decreased oligodendrocyte progenitor number
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33117125
         supports: SUPPORT
@@ -4926,26 +4989,40 @@ phenotypes:
         explanation: OPC populations were depleted in 5xFAD mice.
   - name: abnormal myelination
     phenotype_term:
-      preferred_term: myelin deficits
+      preferred_term: abnormal myelination
       term:
         id: MP:0000920
         label: abnormal myelination
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33117125
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: Oligodendrocyte precursor cells (OPCs) and mature oligodendrocyte populations were also depleted, and myelin deficits were observed.
         explanation: 5xFAD mice showed myelin deficits.
+  - name: abnormal myelin sheath amount
+    phenotype_term:
+      preferred_term: abnormal myelin sheath amount
+      term:
+        id: MP:0020457
+        label: abnormal myelin sheath amount
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:23507393
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: T₁ negatively correlated with Aβ staining intensity in the 5xFAD mice which had no changes in NeuN and MBP staining compared to wild type mice.
+        explanation: Myelin basic protein staining, a measure of myelin load, did not differ between 11-month-old 5xFAD and wild-type mice. (11 months)
   - name: increased glutamic acid level
     phenotype_term:
-      preferred_term: elevated dentate gyrus glutamate
+      preferred_term: increased glutamic acid level
       term:
         id: MP:0030736
         label: increased glutamic acid level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41618453
         supports: SUPPORT
@@ -4954,13 +5031,13 @@ phenotypes:
         explanation: Untreated 5xFAD mice had higher glutamate in the dentate gyrus than WT on GluCEST MRI.
   - name: decreased neuronal precursor proliferation
     phenotype_term:
-      preferred_term: reduced proliferating neural stem cells in svz
+      preferred_term: decreased neuronal precursor proliferation
       term:
         id: MP:0020394
         label: decreased neuronal precursor proliferation
     onset: 2 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37482752
         supports: SUPPORT
@@ -4969,12 +5046,12 @@ phenotypes:
         explanation: Compared with age-matched WT, male 5xFAD mice had fewer proliferating SVZ neural stem cells from 2 to 8 months. (2 months; male)
   - name: impaired hearing
     phenotype_term:
-      preferred_term: hearing loss by ABR
+      preferred_term: impaired hearing
       term:
         id: MP:0006325
         label: impaired hearing
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37304021
         supports: SUPPORT
@@ -4983,12 +5060,12 @@ phenotypes:
         explanation: ABR recordings showed significant hearing loss in 5xFAD mice compared with controls.
   - name: abnormal auditory brainstem response wave amplitude
     phenotype_term:
-      preferred_term: reduced ABR wave I amplitude and increased central gain
+      preferred_term: abnormal auditory brainstem response wave amplitude
       term:
         id: MP:0031670
         label: abnormal auditory brainstem response wave amplitude
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37304021
         supports: SUPPORT
@@ -4997,28 +5074,42 @@ phenotypes:
         explanation: 5xFAD mice had reduced ABR wave I amplitude and increased central gain (ratio of later to early wave amplitudes).
   - name: abnormal vascular smooth muscle morphology
     phenotype_term:
-      preferred_term: vascular smooth muscle cell loss
+      preferred_term: abnormal vascular smooth muscle morphology
       term:
         id: MP:0005592
         label: abnormal vascular smooth muscle morphology
     onset: 9-12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:41736303
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: CVR impairment emerged only when VSMC loss was present in CADASIL mice and at older ages in 5xFAD mice (9-12 months). Amyloid beta deposition occurred earlier than VSMC loss or CVR decline.
         explanation: Older 5xFAD mice showed cerebral vascular smooth muscle cell loss. (9-12 months)
+  - name: cochlear ganglion degeneration
+    phenotype_term:
+      preferred_term: cochlear ganglion degeneration
+      term:
+        id: MP:0002857
+        label: cochlear ganglion degeneration
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:37841847
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: No losses were seen in numbers of spiral ganglion neurons (SGNs), auditory synapses, or efferent synapses in the cochlea.
+        explanation: Spiral ganglion neuron numbers and cochlear synapses were not reduced in 5xFAD mice.
   - name: abnormal auditory brainstem response waveform shape
     phenotype_term:
-      preferred_term: ABR waveform distinguishable from WT (waves IV-V)
+      preferred_term: abnormal auditory brainstem response waveform shape
       term:
         id: MP:0011966
         label: abnormal auditory brainstem response waveform shape
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:37841847
         supports: SUPPORT
@@ -5027,13 +5118,13 @@ phenotypes:
         explanation: ABR waveforms of 5xFAD mice differed from WT littermates at 6 and 12 months (driven by waves IV and V) but not at 3 months. (6 months)
   - name: impaired conditioned taste aversion behavior
     phenotype_term:
-      preferred_term: conditioned taste aversion memory deficit
+      preferred_term: impaired conditioned taste aversion behavior
       term:
         id: MP:0020969
         label: impaired conditioned taste aversion behavior
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:20092558
         supports: SUPPORT
@@ -5042,12 +5133,12 @@ phenotypes:
         explanation: 5XFAD mice had impaired CTA memory compared with WT from about 9 months. (9 months)
   - name: tau protein deposits
     phenotype_term:
-      preferred_term: ThS-positive phospho-tau aggregates
+      preferred_term: tau protein deposits
       term:
         id: MP:0004250
         label: tau protein deposits
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33452414
         supports: SUPPORT
@@ -5056,13 +5147,13 @@ phenotypes:
         explanation: Brains of male and female 5XFAD mice contained thioflavin-S-positive phospho-tau aggregates. (both)
   - name: abnormal olfactory bulb glomerular layer morphology
     phenotype_term:
-      preferred_term: reduced olfactory glomerular area
+      preferred_term: abnormal olfactory bulb glomerular layer morphology
       term:
         id: MP:0009948
         label: abnormal olfactory bulb glomerular layer morphology
     onset: 6-12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:22542680
         supports: SUPPORT
@@ -5071,27 +5162,41 @@ phenotypes:
         explanation: Olfactory bulb glomerular area was reduced in 5XFAD mice vs non-transgenic controls. (6-12 months)
   - name: abnormal olfactory nerve morphology
     phenotype_term:
-      preferred_term: dystrophic olfactory nerve terminals with BACE1/APP accumulation
+      preferred_term: abnormal olfactory nerve morphology
       term:
         id: MP:0005236
         label: abnormal olfactory nerve morphology
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:22542680
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: These profiles were further characterized to be most likely abnormal olfactory nerve terminals.
         explanation: Focal BACE1/APP-immunoreactive profiles in 5XFAD glomeruli were identified as abnormal (dystrophic) olfactory nerve terminals.
+  - name: abnormal social recognition
+    phenotype_term:
+      preferred_term: abnormal social recognition
+      term:
+        id: MP:0020396
+        label: abnormal social recognition
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:42264393
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: Exp. 2 explored 5xFAD Alzheimer mice and showed normal exploration and discrimination when aged 5 and 8 months old.
+        explanation: 5xFAD mice discriminated a novel conspecific normally at 5 and 8 months. (5 months)
   - name: decreased anxiety-related response
     phenotype_term:
-      preferred_term: decreased anxiety in elevated plus maze
+      preferred_term: decreased anxiety-related response
       term:
         id: MP:0001364
         label: decreased anxiety-related response
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:24907698
         supports: SUPPORT
@@ -5100,13 +5205,13 @@ phenotypes:
         explanation: Male 5xFAD mice showed decreased anxiety-like behavior in the elevated plus maze. (9 months; male)
   - name: decreased exploration in new environment
     phenotype_term:
-      preferred_term: reduced open-field exploration
+      preferred_term: decreased exploration in new environment
       term:
         id: MP:0001417
         label: decreased exploration in new environment
     onset: 9 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:24907698
         supports: SUPPORT
@@ -5115,87 +5220,70 @@ phenotypes:
         explanation: Male 5xFAD mice showed reduced exploration in the open field. (9 months; male)
   - name: abnormal contextual conditioning behavior
     phenotype_term:
-      preferred_term: accelerated long-term forgetting of contextual fear memory
+      preferred_term: abnormal contextual conditioning behavior
       term:
         id: MP:0001469
         label: abnormal contextual conditioning behavior
     onset: 4 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:33749160
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: Despite normal contextual memory formation, young 5XFAD mice showed faster forgetting when a longer delay (28 days) intervened between training and memory testing.
         explanation: Young (4-month) 5XFAD mice forgot contextual fear memory faster than WT over a 28-day delay. (4 months)
+  - name: abnormal anxiety-related response
+    phenotype_term:
+      preferred_term: abnormal anxiety-related response
+      term:
+        id: MP:0001362
+        label: abnormal anxiety-related response
+    genotype: hemizygous
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
+    evidence:
+      - reference: PMID:38306047
+        supports: REFUTE
+        evidence_source: MODEL_ORGANISM
+        snippet: These results were observed in the absence of changes in locomotor activity or anxiety-like behavior that could have interfered with the tasks assessing SPS function.
+        explanation: Male 5xFAD mice did not differ from WT in anxiety-like behavior. (4 months; male)
   - name: abnormal long-term spatial reference memory
     phenotype_term:
-      preferred_term: reference long-term memory deficit in Helico Maze
+      preferred_term: abnormal long-term spatial reference memory
       term:
         id: MP:0008432
         label: abnormal long-term spatial reference memory
     onset: 3 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:36093693
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: The results demonstrated, for the first time, a starting deficit of pure reference long-term memory.
         explanation: 3-month-old male 5XFAD mice had a reference long-term memory deficit vs WT in the olfactory-cued Helico Maze. (3 months; male; C57BL/6)
-  - name: abnormal astrocyte physiology
+  - name: brain atrophy
     phenotype_term:
-      preferred_term: increased spontaneous astrocyte Ca2+ transients
+      preferred_term: brain atrophy
       term:
-        id: MP:0008916
-        label: abnormal astrocyte physiology
-    onset: 8 months
+        id: MP:0012506
+        label: brain atrophy
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: 'Looked for and not found: 1 paper report no difference from controls. Recorded so the absence is on the record, not as a phenotype of the model.'
     evidence:
-      - reference: PMID:39896447
-        supports: SUPPORT
+      - reference: PMID:41427303
+        supports: REFUTE
         evidence_source: MODEL_ORGANISM
-        snippet: In the absence of movement, spontaneous Ca2+ transients in barrel cortex occurred more frequently in astrocyte somata, processes, and perivascular regions of 5xFAD mice.
-        explanation: 5xFAD astrocytes showed more frequent spontaneous Ca2+ transients than WT. (8 months; both)
-  - name: enhanced AMPA-mediated synaptic currents
-    phenotype_term:
-      preferred_term: increased AMPA receptor-mediated transmission
-      term:
-        id: MP:0011002
-        label: enhanced AMPA-mediated synaptic currents
-    onset: 1 month
-    genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:41676529
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Ex vivo electrophysiology revealed an early hyperexcitable phenotype at 1 month of age, including both increased AMPA receptor-mediated transmission and N-methyl-D-aspartate receptor signaling associated with the GluN2B subunit.
-        explanation: Hippocampal slices from 1-month-old 5xFAD mice showed increased AMPA receptor-mediated transmission. (1 month)
-  - name: enhanced NMDA-mediated synaptic currents
-    phenotype_term:
-      preferred_term: increased GluN2B NMDA receptor signaling
-      term:
-        id: MP:0003234
-        label: enhanced NMDA-mediated synaptic currents
-    onset: 1 month
-    genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
-    evidence:
-      - reference: PMID:41676529
-        supports: SUPPORT
-        evidence_source: MODEL_ORGANISM
-        snippet: Ex vivo electrophysiology revealed an early hyperexcitable phenotype at 1 month of age, including both increased AMPA receptor-mediated transmission and N-methyl-D-aspartate receptor signaling associated with the GluN2B subunit.
-        explanation: 1-month-old 5xFAD mice showed increased GluN2B-associated NMDA receptor signaling. (1 month)
+        snippet: Both in vivo and ex vivo gradient-echo MRI consistently revealed hippocampal microbleeds in the 5xFAD model without macroscopic atrophy or ventricular enlargement, whereas no microbleeds or blood-brain barrier disruption were detected in the SVD model.
+        explanation: 5xFAD mice did not show macroscopic brain atrophy on MRI.
   - name: abnormal kidney morphology
     phenotype_term:
-      preferred_term: renal histopathological damage
+      preferred_term: abnormal kidney morphology
       term:
         id: MP:0002135
         label: abnormal kidney morphology
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42648589
         supports: SUPPORT
@@ -5204,12 +5292,12 @@ phenotypes:
         explanation: 5xFAD mice showed renal histopathological damage compared with wild type.
   - name: decreased blood urea nitrogen level
     phenotype_term:
-      preferred_term: reduced blood urea nitrogen
+      preferred_term: decreased blood urea nitrogen level
       term:
         id: MP:0005566
         label: decreased blood urea nitrogen level
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42648589
         supports: SUPPORT
@@ -5218,13 +5306,13 @@ phenotypes:
         explanation: BUN was reduced in 5xFAD mice relative to wild type.
   - name: enlarged hippocampus
     phenotype_term:
-      preferred_term: increased right hippocampal volume
+      preferred_term: enlarged hippocampus
       term:
         id: MP:0008282
         label: enlarged hippocampus
     onset: 6 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:42908768
         supports: SUPPORT
@@ -5233,13 +5321,13 @@ phenotypes:
         explanation: Male 5xFAD mice had increased right hippocampal volume vs WT. (6 months; male)
   - name: increased macrophage cell number
     phenotype_term:
-      preferred_term: increased perivascular macrophages
+      preferred_term: increased macrophage cell number
       term:
         id: MP:0005425
         label: increased macrophage cell number
     onset: 12 months
     genotype: hemizygous
-    description: Reported in 1 paper. Added in the 5xFAD phenotype expansion pass.
+    description: Reported in 1 paper.
     evidence:
       - reference: PMID:43136732
         supports: SUPPORT
@@ -6025,4 +6113,4 @@ curation:
   corpus_harvested: "2026-12-08"
   dismech_commit: e42ba53afdd4b549211b0ccaa0a4ee8d27edcbb1
   notes: >-
-    Drafted from the 5xfad evidence pack (120 abstracts) plus targeted corpus searches for background/SJL, Pde6b rd1, parental origin, sex, gene dosage and tau. Quotes are verbatim from abstracts or catalog text. Phenotypes extended 255 papers further by an AI phenotype-extraction pass over the 1,119 primary abstracts (stock-cited, MGI-linked, or naming 5xFAD in title/abstract) that compare 5xFAD with controls; each quote checked against its abstract and each MP id against the ontology.
+    Drafted from the 5xfad evidence pack (120 abstracts) plus targeted corpus searches for background/SJL, Pde6b rd1, parental origin, sex, gene dosage and tau. Quotes are verbatim from abstracts or catalog text. Phenotypes extended to 242 papers by an AI phenotype-extraction pass over the 1,119 primary abstracts (citing the strain, MGI-linked, or naming 5xFAD in title or abstract) that compare 5xFAD with controls; each quote checked against its abstract, each MP id against the ontology, and each preprint folded onto its journal version.
