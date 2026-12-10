@@ -18,9 +18,9 @@ overstates.
 |---|---|
 | `data/evidence_packs/<id>.md` | Catalog text for each stock, the human-disease mechanism nodes from dismech (alignment targets), and 120 selected abstracts with the reason each was selected |
 | `src/strainmech/schema/strainmech.yaml` | The data model. Slot names, required fields and permitted values |
-| `strainmech find <id> "<regex>"` | Search every abstract in the model's corpus, for questions the pack does not answer |
-| `strainmech term <CURIE>` / `strainmech term --search mp "<label>"` | Look up an ontology term; search by label |
-| `strainmech validate <id>` | Check the card. Run it until it reports `OK` |
+| `uv run strainmech find <id> "<regex>"` | Search every abstract in the model's corpus, for questions the pack does not answer |
+| `uv run strainmech term <CURIE>` / `uv run strainmech term --search mp "<label>"` | Look up an ontology term; search by label |
+| `uv run strainmech validate <id>` | Check the card. Run it until it reports `OK` |
 
 ## Rules that the validator enforces
 
@@ -35,7 +35,7 @@ overstates.
    `reference` names.
 3. **Ontology terms are looked up, not recalled.** Every `{id, label}` pair is
    checked at its source; the label must be the term's own label. Use
-   `strainmech term --search`. If no term fits, give `preferred_term` only and
+   `uv run strainmech term --search`. If no term fits, give `preferred_term` only and
    leave `term` out. Labels printed in the catalog text can be older synonyms
    (the catalog's "hypoactivity" is MP:0001402 "decreased locomotor activity"),
    so look those up too.
@@ -149,23 +149,30 @@ card stays `AI_DRAFT` until someone who works with the strain has read it.
 ## Going past the pack: a strain research prompt
 
 A pack is a bounded set of abstracts, and the limit above is a property of that
-boundary rather than of the literature. `strainmech prompt <slug>` renders a
+boundary rather than of the literature. `uv run strainmech prompt <slug>` renders a
 deep-research prompt that asks a provider for what abstracts do not carry: the
 ages and sexes behind each phenotype, the background each finding is on, the
 cohort sizes, the things looked for and not found, and the published failures to
 replicate. It asks about **one stock**, not one model, and it asks the identity
 question first, which is the one a name-based pack cannot answer.
 
-Nothing here runs a provider or validates a report one returns. Print the prompt,
-read it, and spend the run deliberately. A report that comes back is a source to
-curate a card from, with the same discipline as any other: an abstract quoted in
-a report still has to be quoted from the record itself, and a claim the report
-makes without a quote is a claim with no evidence.
+`scripts/run_research.sh <slug> <provider>` sends it and writes the report, the
+citation list and a log to `research/`, resolving every reference and ontology
+term the report cites on the way. Print the prompt first, read it, and spend the
+run deliberately: the prompt is the experiment.
+
+A report that comes back is a source to curate a card from, with the same
+discipline as any other. An abstract quoted in a report still has to be quoted
+from the record itself, and a claim the report makes without a quote is a claim
+with no evidence. This matters more than it sounds: `strainmech validate` checks
+every snippet against the cited *abstract*, so a statement a report marks as
+coming from full text cannot be carried as evidence at all. Put it in
+`description`, `notes` or `intervention` instead.
 
 ### Authoring a spec
 
 One YAML in `templates/strain_research/`, named `<stock number>_<short name>`.
-It carries three keys that tie it to this repository, and seven that are the
+It carries three keys that tie it to this repository, and eight that are the
 curator's judgement:
 
 | Key | What it is |
@@ -176,6 +183,7 @@ curator's judgement:
 | `common_name` | What the line is called in papers, with the background if it distinguishes it |
 | `allele_notes` | The alleles, and what the run must establish about them from the originating publication rather than from memory |
 | `anchors_to_avoid` | The sibling lines, other alleles of the same gene, crosses and human-genetics literature a finding must not be transferred from. The field that earns its place: matching a node or a line on its name is the failure these runs actually produce |
+| `intervention_required` | What has to be done to the animal before anything is seen — the agent or challenge, the dose, the route, the schedule and the age at which it starts — and what is measured to show it worked. For a depletion, Cre-dependent or injury line this governs every phenotype the line has, so the run must report it per finding rather than once. Write `None` and say why where the phenotype is constitutive |
 | `background_and_confounds` | The confounds that bear on *these* readouts — a passenger variant, a species difference in the receptor repertoire, an assay whose result depends on the agonist |
 | `dismech_target` | The entry in prose: what it covers, what it already carries, and what the scope mismatch with this strain is |
 | `candidate_nodes` | The nodes a link may target, as a bare list in cascade order, with commentary in a paragraph *under* the list |
@@ -184,14 +192,22 @@ curator's judgement:
 Everything else is derived and a spec may not set it: the nomenclature, holding
 centre and catalog URL come from the catalog snapshot, the harvest counts in
 section 1 from `data/corpus/`, and the definition of the link object from
-dismech's schema. `pytest tests/test_research_prompt.py` checks that the stock
+dismech's schema. `uv run pytest tests/test_research_prompt.py` checks that the stock
 belongs to the model, that the catalog URL carries that stock's own number, and
 that every node listed exists in the indexed entry — which is cheaper than
 finding out from a finished report that section 7 targeted nothing.
 
-The two committed specs are two shapes rather than two examples. `034848_5xfad_b6`
-is a disease model aimed at a disorder entry, expecting
+The three committed specs are three shapes rather than three examples.
+`034848_5xfad_b6` is a disease model aimed at a disorder entry, expecting
 `PARTIALLY_RECAPITULATES`. `015231_f2rl3_par4` is a tool line aimed at a node
 inside a mechanism module, expecting `PERTURBS`: a receptor knockout in an injury
 model is a reagent, and a prompt that asks it to recapitulate a disease invites a
-report that obliges.
+report that obliges. `032050_foxp3_dtr` is a tool line aimed at a disorder entry
+that carried no model at all, expecting `PERTURBS` upstream and nothing above
+`PARTIALLY_RECAPITULATES` downstream, because the line has no phenotype of its
+own and every finding belongs to a toxin protocol.
+
+`032050_foxp3_dtr` is also the one with a report and a card to read beside it:
+`research/032050_foxp3_dtr-deep-research-openscientist.md` and
+`kb/models/foxp3_dtr.yaml`. The spec, the prompt it rendered, the report it
+produced and the curation drawn from it are the worked example of this loop.

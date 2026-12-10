@@ -113,22 +113,24 @@ uv sync
 ```
 
 This is a [uv](https://docs.astral.sh/uv/) project: `uv sync` creates `.venv` from
-`uv.lock`, with the test dependencies. Prefix the commands below with `uv run`
-(`uv run strainmech catalog`, `uv run pytest`), or activate `.venv` first.
+`uv.lock`, with the test dependencies. The entry point lives in that venv rather
+than on `PATH`, so a bare `strainmech` gives `command not found`. Every command
+below carries its `uv run` prefix; `source .venv/bin/activate` once per shell
+drops the need for it.
 
 ```bash
-strainmech catalog        # snapshot the 20 MMRRC records          -> data/catalog/
-strainmech harvest        # build the corpus for every model       -> data/corpus/<model>/
-strainmech stats          # per-model and overall statistics       -> stats.json, overview.json
-strainmech pack 5xfad     # evidence pack for one model            -> data/evidence_packs/
-strainmech prompt         # list the strain research prompts; name one to print it
-strainmech validate       # check every card in kb/models/
-strainmech export         # dismech `animal_models` blocks         -> exports/dismech/
-strainmech render         # the report                             -> reports/index.html
-strainmech annotations    # MMRRC and MGI phenotype annotations    -> data/annotations/*.parquet
+uv run strainmech catalog      # snapshot the 20 MMRRC records        -> data/catalog/
+uv run strainmech harvest      # build the corpus for every model     -> data/corpus/<model>/
+uv run strainmech stats        # per-model and overall statistics     -> stats.json, overview.json
+uv run strainmech pack 5xfad   # evidence pack for one model          -> data/evidence_packs/
+uv run strainmech prompt       # list the strain research prompts; name one to print it
+uv run strainmech validate     # check every card in kb/models/
+uv run strainmech export       # dismech `animal_models` blocks       -> exports/dismech/
+uv run strainmech render       # the report                           -> reports/index.html
+uv run strainmech annotations  # MMRRC and MGI phenotype annotations  -> data/annotations/*.parquet
 ```
 
-Every stage takes model ids (`strainmech harvest scn1a_ko lrat_cre`). Records are
+Every stage takes model ids (`uv run strainmech harvest scn1a_ko lrat_cre`). Records are
 cached per identifier under `.cache/`, so a re-run only fetches what is new.
 
 Copy `.env.example` to `.env`, which is gitignored, before harvesting. NCBI asks
@@ -139,8 +141,9 @@ from 3 to 10 requests per second, which is the difference between an hour and
 twenty minutes for a full harvest. Neither value is committed.
 
 Curating a card is described in [docs/curation-guide.md](docs/curation-guide.md).
-Two helpers support it: `strainmech find <model> "<regex>"` searches a model's
-abstracts, and `strainmech term --search mp "<label>"` looks up ontology terms.
+Two helpers support it: `uv run strainmech find <model> "<regex>"` searches a
+model's abstracts, and `uv run strainmech term --search mp "<label>"` looks up
+ontology terms.
 
 ## Going past abstracts: the strain research prompt
 
@@ -152,9 +155,9 @@ first: which publications are about this stock rather than about a sibling line
 sharing its name.
 
 ```bash
-strainmech prompt                      # the strains a prompt exists for
-strainmech prompt 034848_5xfad_b6      # print it; pipe it to a provider
-strainmech prompt 034848_5xfad_b6 --vars   # the variables, as JSON
+uv run strainmech prompt                        # the strains a prompt exists for
+uv run strainmech prompt 034848_5xfad_b6        # print it; pipe it to a provider
+uv run strainmech prompt 034848_5xfad_b6 --vars # the variables, as JSON
 ```
 
 Print it before spending a run — the prompt is the whole experiment. To send it:
