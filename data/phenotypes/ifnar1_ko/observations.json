@@ -1,1 +1,189 @@
-[]
+[
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Zika virus virulence in A129 depends on viral lineage: African-lineage ZIKV caused lethal infection with neurological disease, whereas Asian-lineage ZIKV caused no clinical signs or mortality even at 10^6 pfu (PMID:28672028). So the model's lethal-infection phenotype is pathogen- strain dependent.",
+  "phenotypes": [
+   "MP:0009791",
+   "MP:0003633"
+  ],
+  "references": [
+   "PMID:28672028"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Loss of the type I IFN receptor increases morbidity/mortality for most viral infections annotated here (e.g. ZIKV lethal, PMID:30326204, PMID:36226984; MAYV/CHIKV, SFTSV, RVFV), but is PROTECTIVE against lethal SARS-CoV, where IFN-I-driven immunopathology rather than viral load kills (PMID:26867177, protection \"without affecting viral load\"). The direction of the mortality phenotype flips with the pathogen.",
+  "phenotypes": [
+   "MP:0009791",
+   "MP:0031047"
+  ],
+  "references": [
+   "PMID:26867177",
+   "PMID:30326204",
+   "PMID:36226984"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The model's viral susceptibility is infection-stage dependent: type I/II IFN function is needed to control primary viral infections but is redundant for clearing a secondary (recall) ectromelia virus infection, which is antibody-dependent (PMID:16123129). Recorded here as an ABSENT susceptibility row for the secondary infection.",
+  "phenotypes": [
+   "MP:0002418"
+  ],
+  "references": [
+   "PMID:16123129"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Most literature uses \"A129\" mice on a 129 background (129/Sv, PMID:10209048; 129Sv/Ev, PMID:28672028), whereas the MMRRC stock 032045-JAX carries the same tm1Agt allele congenic on C57BL/6J. PMID:36226984 obtained the B6-congenic JAX stock (032045-JAX) yet still calls it \"A129\". This is largely a provenance/background-naming difference, not a reported phenotypic difference between the stocks.",
+  "phenotypes": [
+   "MP:0002418",
+   "MP:0009791"
+  ],
+  "references": [
+   "MMRRC:032045-JAX",
+   "PMID:10209048",
+   "PMID:28672028",
+   "PMID:36226984"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The direction of the type I IFN receptor knockout's response to viral challenge depends on the virus. Loss of IFNAR causes lethal or markedly increased susceptibility to West Nile virus (PMID:16227257), dengue (PMID:14990690, PMID:22815273), Zika (PMID:35471083), Ebola GP/rVSV (PMID:26562011) and CCHFV (PMID:28250124), but is protective in influenza, where IFNαβR deficiency on the 129 background decreases morbidity and lung damage (PMID:24844667) and does not increase susceptibility or lung viral titers (PMID:10756011).",
+  "phenotypes": [
+   "MP:0009791",
+   "MP:0009790",
+   "MP:0002418",
+   "MP:0001876"
+  ],
+  "references": [
+   "PMID:16227257",
+   "PMID:14990690",
+   "PMID:22815273",
+   "PMID:35471083",
+   "PMID:26562011",
+   "PMID:28250124",
+   "PMID:24844667",
+   "PMID:10756011"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "In IFNAR-/-/IFNGR-/- mice infected with Anaplasma phagocytophilum, genetic background determines which organs are damaged: 129/SvEv mice develop more severe leukocytosis and spleen/bone-marrow pathology, whereas C57BL/6J mice develop more severe renal pathology (PMID:28381313). Pathogen burden was largely similar between backgrounds, so the difference reflects the host response rather than infection level. Rests on one study of the double knockout.",
+  "phenotypes": [
+   "MP:0000218",
+   "MP:0000689",
+   "MP:0002397",
+   "MP:0002135"
+  ],
+  "references": [
+   "PMID:28381313"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "On the lupus-prone NZB background, homozygous type I IFN receptor deletion reduces lupus-like disease (autoantibodies, hemolytic anemia, kidney disease, splenomegaly, mortality), with intermediate reduction in heterozygotes (PMID:12642605). This anti-autoimmune effect is specific to the autoimmune NZB background, which is not the catalog C57BL/6J (congenic, 129S2) stock, so it is a difference in the background the model is bred onto, not the catalog provenance.",
+  "phenotypes": [
+   "MP:0004802",
+   "MP:0003726",
+   "MP:0001585"
+  ],
+  "references": [
+   "PMID:12642605"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Male Ifnar1-/- mice replicate and shed more hepatitis A virus and develop more severe liver injury (higher serum ALT) than females; ovariectomy worsens disease in females while estradiol is protective, indicating estrogen limits HAV pathogenesis in this model (PMID:42837374).",
+  "phenotypes": [
+   "MP:0002418",
+   "MP:0002941"
+  ],
+  "references": [
+   "PMID:42837374"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Coxsackievirus B3 induces a protective CD62Llo CD4+ T cell response in female but not male Ifnar-/- mice, and CD4+ T cell depletion raises mortality in females, a sex difference in the antiviral T cell response of the model (PMID:38274806).",
+  "phenotypes": [
+   "MP:0008074"
+  ],
+  "references": [
+   "PMID:38274806"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog annotates the model with increased tumor growth/size (MP:0003721), but in diethylnitrosamine-induced hepatocarcinogenesis Ifnar1-/- mice are protected, with no increased miR-484 and attenuated precancerous/premalignant lesions (PMID:26860770). The two concern different tumor models (NK-dependent tumor surveillance vs a type I IFN-driven pro-tumor miR-484 axis in liver), so the direction of the tumor phenotype is context-dependent rather than a flat contradiction.",
+  "phenotypes": [
+   "MP:0010266",
+   "MP:0003721"
+  ],
+  "references": [
+   "PMID:26860770",
+   "MMRRC:032045-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Zika lethality in A129 (IFN-α/β receptor-deficient) mice is age-dependent: all mice infected at 3 weeks died by day 7, whereas 11-week-old mice showed illness, viremia and weight loss but recovered (PMID:27022155).",
+  "phenotypes": [
+   "MP:0009791",
+   "MP:0001263"
+  ],
+  "references": [
+   "PMID:27022155"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The clonal-expansion defect of IFNAR-deficient CD4 T cells is pathogen-specific: expansion was reduced ~10-fold after LCMV (virus) immunization but was normal after Listeria (bacteria) immunization, so the authors conclude type I IFN plays a critical or minimal role depending on the pathogen (PMID:16517698).",
+  "phenotypes": [
+   "MP:0005463"
+  ],
+  "references": [
+   "PMID:16517698"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Bacterial susceptibility of the knockout depends on the pathogen: IFN-alphabetaR-deficient mice died from group B streptococci bacteremia (PMID:17312160), yet a full-text statement in PMID:38029747 says Ifnar1 deletion from unmanipulated B6 mice does not consistently affect Mycobacterium tuberculosis lung burden.",
+  "phenotypes": [
+   "MP:0009788",
+   "MP:0002412"
+  ],
+  "references": [
+   "PMID:17312160",
+   "PMID:38029747"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "The flavi-/alphavirus susceptibility rows (PMID:42903135, PMID:27022155, PMID:27149521, PMID:28314593) were established in A129 mice, the 129-derived IFN-α/β receptor-null strain, a provenance difference from the catalog's C57BL/6J congenic stock 032045-JAX. PMID:27149521 shows the parent 129Sv/Ev strain is resistant to Zika, so susceptibility tracks IFNAR loss rather than the 129 background.",
+  "phenotypes": [
+   "MP:0002418",
+   "MP:0009791"
+  ],
+  "references": [
+   "PMID:27149521",
+   "PMID:27022155",
+   "PMID:42903135",
+   "PMID:28314593"
+  ],
+  "part": "part3"
+ }
+]

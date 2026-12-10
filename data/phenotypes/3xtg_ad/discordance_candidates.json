@@ -11190,8 +11190,8 @@
    "rows": [
     {
      "source": "impc",
-     "mp_id": "MP:0013189",
-     "mp_label": "abnormal exploration in a new environment",
+     "mp_id": "MP:0001417",
+     "mp_label": "decreased exploration in new environment",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NCrl",
@@ -11206,25 +11206,6 @@
      "year": "",
      "snippet": "",
      "note": "Combined SHIRPA and Dysmorphology; Locomotor activity; not significant; p=0.054; UC Davis"
-    },
-    {
-     "source": "impc",
-     "mp_id": "MP:0013189",
-     "mp_label": "abnormal exploration in a new environment",
-     "status": "ABSENT",
-     "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
-     "background": "C57BL/6NJ",
-     "background_basis": "IMPC colony background",
-     "stocks": "",
-     "sex": "",
-     "age": "",
-     "condition": "",
-     "reference": "IMPC:Psen1",
-     "url": "",
-     "authors": "IMPC",
-     "year": "",
-     "snippet": "",
-     "note": "Light-Dark Test; Latency to first transition into dark; not significant; p=0.75; JAX"
     },
     {
      "source": "impc",
@@ -11244,6 +11225,25 @@
      "year": "",
      "snippet": "",
      "note": "Hole-board Exploration; Total holepokes; not significant; p=0.85; JAX"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0001417",
+     "mp_label": "decreased exploration in new environment",
+     "status": "ABSENT",
+     "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
+     "background": "C57BL/6NJ",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Psen1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Light-Dark Test; Latency to first transition into dark; not significant; p=0.75; JAX"
     }
    ],
    "backgrounds": [
@@ -11436,8 +11436,8 @@
    "rows": [
     {
      "source": "impc",
-     "mp_id": "MP:0000208",
-     "mp_label": "decreased hematocrit",
+     "mp_id": "MP:0002596",
+     "mp_label": "abnormal hematocrit",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NCrl",
@@ -11746,8 +11746,8 @@
    "rows": [
     {
      "source": "impc",
-     "mp_id": "MP:0010025",
-     "mp_label": "decreased total body fat amount",
+     "mp_id": "MP:0005452",
+     "mp_label": "abnormal adipose tissue amount",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NJ",
@@ -11765,8 +11765,8 @@
     },
     {
      "source": "impc",
-     "mp_id": "MP:0010025",
-     "mp_label": "decreased total body fat amount",
+     "mp_id": "MP:0005452",
+     "mp_label": "abnormal adipose tissue amount",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NCrl",
@@ -12214,8 +12214,8 @@
    "rows": [
     {
      "source": "impc",
-     "mp_id": "MP:0005292",
-     "mp_label": "improved glucose tolerance",
+     "mp_id": "MP:0005291",
+     "mp_label": "abnormal glucose tolerance",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NJ",
@@ -12233,8 +12233,8 @@
     },
     {
      "source": "impc",
-     "mp_id": "MP:0005292",
-     "mp_label": "improved glucose tolerance",
+     "mp_id": "MP:0005291",
+     "mp_label": "abnormal glucose tolerance",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NCrl",
@@ -12540,8 +12540,8 @@
    "rows": [
     {
      "source": "impc",
-     "mp_id": "MP:0013189",
-     "mp_label": "abnormal exploration in a new environment",
+     "mp_id": "MP:0001415",
+     "mp_label": "increased exploration in new environment",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NCrl",
@@ -12556,25 +12556,6 @@
      "year": "",
      "snippet": "",
      "note": "Combined SHIRPA and Dysmorphology; Locomotor activity; not significant; p=0.054; UC Davis"
-    },
-    {
-     "source": "impc",
-     "mp_id": "MP:0013189",
-     "mp_label": "abnormal exploration in a new environment",
-     "status": "ABSENT",
-     "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
-     "background": "C57BL/6NJ",
-     "background_basis": "IMPC colony background",
-     "stocks": "",
-     "sex": "",
-     "age": "",
-     "condition": "",
-     "reference": "IMPC:Psen1",
-     "url": "",
-     "authors": "IMPC",
-     "year": "",
-     "snippet": "",
-     "note": "Light-Dark Test; Latency to first transition into dark; not significant; p=0.75; JAX"
     },
     {
      "source": "impc",
@@ -12594,6 +12575,25 @@
      "year": "",
      "snippet": "",
      "note": "Hole-board Exploration; Total holepokes; not significant; p=0.85; JAX"
+    },
+    {
+     "source": "impc",
+     "mp_id": "MP:0001415",
+     "mp_label": "increased exploration in new environment",
+     "status": "ABSENT",
+     "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
+     "background": "C57BL/6NJ",
+     "background_basis": "IMPC colony background",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "IMPC:Psen1",
+     "url": "",
+     "authors": "IMPC",
+     "year": "",
+     "snippet": "",
+     "note": "Light-Dark Test; Latency to first transition into dark; not significant; p=0.75; JAX"
     }
    ],
    "backgrounds": [
@@ -12864,8 +12864,8 @@
    "rows": [
     {
      "source": "impc",
-     "mp_id": "MP:0001486",
-     "mp_label": "abnormal startle reflex",
+     "mp_id": "MP:0001488",
+     "mp_label": "increased startle reflex",
      "status": "ABSENT",
      "genotype": "Psen1<tm1.1(KOMP)Vlcg> heterozygote",
      "background": "C57BL/6NJ",

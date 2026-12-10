@@ -1,1 +1,200 @@
-[]
+[
+ {
+  "type": "normal_vs_abnormal",
+  "strength": "context",
+  "relation": "no abnormal phenotype detected in some genotypes or backgrounds",
+  "scope": "MODEL",
+  "summary": "no abnormal phenotype detected in 3 row(s); 2 abnormal terms reported elsewhere",
+  "side_a": {
+   "label": "no abnormal phenotype detected",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "homozygous (Nras<tm1.1Nesh>), uninduced",
+     "background": "",
+     "background_basis": "",
+     "stocks": "043604-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:043604-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43604",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Homozygous: No defects in development or fertility observed.",
+     "note": "Uninduced (no 4-OHT); normalcy statement covering development and fertility."
+    },
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "hetero/hemizygous, uninduced",
+     "background": "",
+     "background_basis": "",
+     "stocks": "043604-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:043604-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43604",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Hetero/Hemizygous: No defects in development or fertility observed.",
+     "note": "Uninduced (no 4-OHT); normalcy statement covering development and fertility."
+    },
+    {
+     "source": "catalog",
+     "mp_id": "MP:0002169",
+     "mp_label": "no abnormal phenotype detected",
+     "status": "PRESENT",
+     "genotype": "Nras<tm1.1Nesh>; Tg(Tyr-cre/ERT2)13Bos, untreated",
+     "background": "",
+     "background_basis": "",
+     "stocks": "043604-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "MMRRC:043604-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43604",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Otherwise, the mice appear phenotypically normal to wild-type C57BL6/J.",
+     "note": "Without tamoxifen induction."
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [
+    "043604-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Nras<tm1.1Nesh>; Tg(Tyr-cre/ERT2)13Bos, untreated",
+    "hetero/hemizygous, uninduced",
+    "homozygous (Nras<tm1.1Nesh>), uninduced"
+   ],
+   "sources": [
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "abnormal phenotypes",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0010322",
+     "mp_label": "increased cutaneous melanoma incidence",
+     "status": "PRESENT",
+     "genotype": "Cre-excised (melanocyte-specific CRE activation)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "043604-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "4-hydroxytamoxifen (topical)",
+     "reference": "MMRRC:043604-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43604",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "When treated topically with 4-hydroxytamoxifen to induce melanocyte-specific CRE activation, these mice spontaneously develop cutaneous melanoma.",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010322",
+     "mp_label": "increased cutaneous melanoma incidence",
+     "status": "PRESENT",
+     "genotype": "NrasQ61R knock-in; with p16INK4a inactivation",
+     "background": "backcrossed more than 7 generations to C57Bl/6J",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "4-hydroxytamoxifen",
+     "reference": "PMID:25252692",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25252692/",
+     "authors": "Burd CE et al.",
+     "year": "2014",
+     "snippet": "physiologic expression of NRASQ61R, but not NRASG12D, drives melanoma formation.",
+     "note": "Melanoma efficiently promoted by NrasQ61R with concomitant p16INK4a inactivation."
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010322",
+     "mp_label": "increased cutaneous melanoma incidence",
+     "status": "PRESENT",
+     "genotype": "NrasQ61R knock-in (TN model)",
+     "background": "backcrossed >7 generations to C57BL/6J",
+     "background_basis": "stated in the paper",
+     "stocks": "043604-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "4-hydroxytamoxifen",
+     "reference": "PMID:35672316",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35672316/",
+     "authors": "Murphy BM et al.",
+     "year": "2022",
+     "snippet": "common melanoma mutants (NRAS Q61R, Q61K, or Q61L) induce rapid tumor onset with high penetrance",
+     "note": "Q61R grouped with Q61K/Q61L as rapid, highly penetrant melanoma drivers."
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0001272",
+     "mp_label": "increased metastatic potential",
+     "status": "PRESENT",
+     "genotype": "NrasQ61R knock-in; with Lkb1/Stk11 loss",
+     "background": "backcrossed more than 7 generations to C57Bl/6J",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "4-hydroxytamoxifen",
+     "reference": "PMID:25252692",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25252692/",
+     "authors": "Burd CE et al.",
+     "year": "2014",
+     "snippet": "NrasQ61R mutation potently cooperated with Lkb1/Stk11 loss to induce highly metastatic disease.",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "backcrossed >7 generations to C57BL/6J",
+    "backcrossed more than 7 generations to C57Bl/6J"
+   ],
+   "stocks": [
+    "043604-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Cre-excised (melanocyte-specific CRE activation)",
+    "NrasQ61R knock-in (TN model)",
+    "NrasQ61R knock-in; with Lkb1/Stk11 loss",
+    "NrasQ61R knock-in; with p16INK4a inactivation"
+   ],
+   "sources": [
+    "Literature",
+    "MMRRC catalog"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature",
+   "MMRRC catalog"
+  ],
+  "explained_by": [],
+  "triage": "context"
+ }
+]

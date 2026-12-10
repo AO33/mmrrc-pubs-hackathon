@@ -1,1 +1,40 @@
-[]
+[
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "B6.Sst1S mice develop necrotic/caseating lung granulomas after M. tuberculosis infection (PMID:10890913, PMID:19443700, PMID:33301427), but after M. avium infection caseating granulomas were not observed (PMID:35682679). The necrotic phenotype of this model is pathogen-dependent.",
+  "phenotypes": [
+   "MP:0010857"
+  ],
+  "references": [
+   "PMID:35682679",
+   "PMID:10890913",
+   "PMID:19443700",
+   "PMID:33301427"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "In the post-primary hock PTB model (PMID:40714561, full-text table), congenic B6.Sst1S mice (B6 background) developed lung necrosis and were 92% multibacillary, whereas (C3HeB/FeJ x B6.Sst1S)F1 hybrids and the C3HeB/FeJ donor strain itself showed no necrosis and were largely paucibacillary. This suggests the necrotic phenotype depends on the B6 congenic background, not the sst1S allele alone. Rests on one full-text table.",
+  "phenotypes": [
+   "MP:0010857"
+  ],
+  "references": [
+   "PMID:40714561"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "For C. pneumoniae, sst1-susceptible mice cleared the acute infection normally but showed decreased disease tolerance - higher clinical scores, inflammation and fibrosis (PMID:24009502) - whereas for M. tuberculosis the sst1S allele impairs bacterial control and allows unrestricted bacterial multiplication (PMID:10890913). The sst1 effect manifests as impaired tolerance versus impaired resistance depending on the pathogen.",
+  "phenotypes": [
+   "MP:0002412",
+   "MP:0006050"
+  ],
+  "references": [
+   "PMID:24009502",
+   "PMID:10890913"
+  ],
+  "part": "part1"
+ }
+]

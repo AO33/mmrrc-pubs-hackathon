@@ -161,21 +161,21 @@ Phenotype tables (literature rows are AI drafts, machine-validated, not expert-r
 | [5XFAD](data/phenotypes/5xfad/phenotype_table.tsv) | 8 | 82 | 0 | 82 | 261 | 94 | 35 | 24 | passes |
 | [3xTg-AD](data/phenotypes/3xtg_ad/phenotype_table.tsv) | 28 | 0 | 26 | 91 | 306 | 54 | 34 | 22 | passes |
 | [APP/PS1 (APPswe/PS1dE9, line 85)](data/phenotypes/app_ps1/phenotype_table.tsv) | 5 | 91 | 0 | 81 | 249 | 87 | 32 | 22 | passes |
-| [Ifnar1 knockout (tm1Agt)](data/phenotypes/ifnar1_ko/phenotype_table.tsv) | 63 | 55 | 10 | 0 | 0 | 0 | 0 | 1 | passes, 3 part(s) not curated |
+| [Ifnar1 knockout (tm1Agt)](data/phenotypes/ifnar1_ko/phenotype_table.tsv) | 67 | 55 | 10 | 52 | 82 | 18 | 8 | 9 | passes |
 | [Tg-SwDI](data/phenotypes/tg_swdi/phenotype_table.tsv) | 5 | 27 | 0 | 65 | 186 | 81 | 22 | 11 | passes |
-| [Lrat-cre](data/phenotypes/lrat_cre/phenotype_table.tsv) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [Lrat-cre](data/phenotypes/lrat_cre/phenotype_table.tsv) | 1 | 0 | 0 | 15 | 23 | 6 | 6 | 0 | passes |
 | [Scn1a knockout (tm1Kea)](data/phenotypes/scn1a_ko/phenotype_table.tsv) | 7 | 0 | 0 | 52 | 162 | 42 | 24 | 9 | passes |
-| [Twist1 flox (tm2Bhr)](data/phenotypes/twist1_flox/phenotype_table.tsv) | 3 | 0 | 62 | 0 | 0 | 0 | 0 | 0 | passes, 2 part(s) not curated |
-| [Smarca4 (Brg1) flox](data/phenotypes/smarca4_flox/phenotype_table.tsv) | 68 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
-| [Itga8-CreERT2](data/phenotypes/itga8_creert2/phenotype_table.tsv) | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
-| [Foxp3-DTR (DEREG)](data/phenotypes/foxp3_dtr/phenotype_table.tsv) | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
-| [Mrgprd-cre](data/phenotypes/mrgprd_cre/phenotype_table.tsv) | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
-| [Nras Q61R + Tyr-creERT2](data/phenotypes/nras_q61r/phenotype_table.tsv) | 4 | 61 | 5 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
+| [Twist1 flox (tm2Bhr)](data/phenotypes/twist1_flox/phenotype_table.tsv) | 4 | 0 | 62 | 37 | 83 | 65 | 16 | 1 | passes |
+| [Smarca4 (Brg1) flox](data/phenotypes/smarca4_flox/phenotype_table.tsv) | 69 | 1 | 0 | 73 | 155 | 104 | 16 | 0 | passes |
+| [Itga8-CreERT2](data/phenotypes/itga8_creert2/phenotype_table.tsv) | 3 | 0 | 8 | 7 | 22 | 17 | 7 | 0 | passes |
+| [Foxp3-DTR (DEREG)](data/phenotypes/foxp3_dtr/phenotype_table.tsv) | 6 | 13 | 0 | 43 | 88 | 53 | 9 | 5 | passes |
+| [Mrgprd-cre](data/phenotypes/mrgprd_cre/phenotype_table.tsv) | 3 | 0 | 1 | 4 | 7 | 4 | 0 | 0 | passes |
+| [Nras Q61R + Tyr-creERT2](data/phenotypes/nras_q61r/phenotype_table.tsv) | 5 | 61 | 5 | 4 | 10 | 6 | 0 | 0 | passes |
 | [F2rl3 (PAR4) knockout](data/phenotypes/f2rl3_ko/phenotype_table.tsv) | 4 | 1 | 0 | 10 | 21 | 12 | 2 | 0 | passes |
-| [Klf4 flox (tm1Khk)](data/phenotypes/klf4_flox/phenotype_table.tsv) | 55 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
-| [Sst1 congenic (B6.Sst1-S)](data/phenotypes/sst1_congenic/phenotype_table.tsv) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
-| [human APOL1 G0 transgene](data/phenotypes/apol1_g0/phenotype_table.tsv) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
-| [Ugcg flox (tm4Rlp)](data/phenotypes/ugcg_flox/phenotype_table.tsv) | 4 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [Klf4 flox (tm1Khk)](data/phenotypes/klf4_flox/phenotype_table.tsv) | 55 | 4 | 1 | 82 | 175 | 94 | 16 | 3 | passes |
+| [Sst1 congenic (B6.Sst1-S)](data/phenotypes/sst1_congenic/phenotype_table.tsv) | 3 | 4 | 0 | 21 | 48 | 12 | 3 | 2 | passes |
+| [human APOL1 G0 transgene](data/phenotypes/apol1_g0/phenotype_table.tsv) | 1 | 0 | 0 | 2 | 3 | 3 | 3 | 0 | passes |
+| [Ugcg flox (tm4Rlp)](data/phenotypes/ugcg_flox/phenotype_table.tsv) | 4 | 0 | 6 | 4 | 11 | 8 | 3 | 0 | passes |
 <!-- findings:end -->
 
 ## Run it

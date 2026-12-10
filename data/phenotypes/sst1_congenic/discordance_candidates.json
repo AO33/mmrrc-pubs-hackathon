@@ -1,1 +1,597 @@
-[]
+[
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "increased susceptibility to bacterial infection: reported present and absent (and 1 related finding present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0002412",
+    "mp_label": "increased susceptibility to bacterial infection",
+    "relation": "same",
+    "rows": 5
+   },
+   {
+    "mp_id": "MP:0009788",
+    "mp_label": "increased susceptibility to bacterial infection induced morbidity/mortality",
+    "relation": "narrower",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C3H+C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "mgi",
+     "mp_id": "MP:0002412",
+     "mp_label": "increased susceptibility to bacterial infection",
+     "status": "PRESENT",
+     "genotype": "Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>",
+     "background": "involves: C3HeB/FeJ * C57BL/6J",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:10890913",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10890913/",
+     "authors": "Kramnik I et al.",
+     "year": "2000",
+     "snippet": "",
+     "note": ""
+    },
+    {
+     "source": "mgi",
+     "mp_id": "MP:0002412",
+     "mp_label": "increased susceptibility to bacterial infection",
+     "status": "PRESENT",
+     "genotype": "Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>",
+     "background": "B6.C3-Sst1<C3HeB/Fej>Krmn/Mmnc",
+     "background_basis": "as curated by MGI",
+     "stocks": "043908-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:34151776",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34151776/",
+     "authors": "Ji DX et al.",
+     "year": "2021",
+     "snippet": "",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0002412",
+     "mp_label": "increased susceptibility to bacterial infection",
+     "status": "PRESENT",
+     "genotype": "congenic sst1-susceptible",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "virulent Mycobacterium tuberculosis infection",
+     "reference": "PMID:10890913",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10890913/",
+     "authors": "Kramnik I et al.",
+     "year": "2000",
+     "snippet": "Lung lesions in congenic sst1-susceptible mice are characterized by extensive necrosis and unrestricted extracellular multiplication of virulent mycobacteria",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0002412",
+     "mp_label": "increased susceptibility to bacterial infection",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S (susceptible Sst1 allele)",
+     "background": "C3HeB/FeJ sst1 region on an otherwise B6 genetic background",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:31611644",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31611644/",
+     "authors": "Ji DX et al.",
+     "year": "2019",
+     "snippet": "that carry the 'susceptible' allele of the Sst1 locus that results in exacerbated Mtb disease",
+     "note": "background from the full text"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0002412",
+     "mp_label": "increased susceptibility to bacterial infection",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "C3HeB/FeJ",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "16 wpi",
+     "condition": "Mycobacterium avium infection",
+     "reference": "PMID:35682679",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35682679/",
+     "authors": "Rosenbloom R et al.",
+     "year": "2022",
+     "snippet": "B6.Sst1S lungs exhibited an increased area of acid-fast bacilli, larger secondary lesions with greater Arg1+ and double positive iNOS+/Arg1+ macrophages, and reduced T cell density",
+     "note": ""
+    },
+    {
+     "source": "mgi",
+     "mp_id": "MP:0009788",
+     "mp_label": "increased susceptibility to bacterial infection induced morbidity/mortality",
+     "status": "PRESENT",
+     "genotype": "Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>",
+     "background": "B6.C3-Sst1<C3HeB/Fej>Krmn/Mmnc",
+     "background_basis": "as curated by MGI",
+     "stocks": "043908-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:34151776",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34151776/",
+     "authors": "Ji DX et al.",
+     "year": "2021",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "B6.C3-Sst1<C3HeB/Fej>Krmn/Mmnc",
+    "C3HeB/FeJ",
+    "C3HeB/FeJ sst1 region on an otherwise B6 genetic background",
+    "involves: C3HeB/FeJ * C57BL/6J"
+   ],
+   "stocks": [
+    "043908-UNC"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "B6.Sst1S",
+    "B6.Sst1S (susceptible Sst1 allele)",
+    "Sst1<C3HeB/FeJ>/Sst1<C3HeB/FeJ>",
+    "congenic sst1-susceptible"
+   ],
+   "sources": [
+    "Literature",
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "absent: increased susceptibility to bacterial infection (MP:0002412)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0002412",
+     "mp_label": "increased susceptibility to bacterial infection",
+     "status": "ABSENT",
+     "genotype": "sst1 susceptible (sst1(S))",
+     "background": "B6.C3H, C3HeB/FeJ, C57BL/6",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Chlamydia pneumoniae infection",
+     "reference": "PMID:24009502",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24009502/",
+     "authors": "He X et al.",
+     "year": "2013",
+     "snippet": "mice carrying the sst1 susceptible (sst1(S) ) locus were not impaired in their ability to clear the acute infection",
+     "note": "no bacterial-clearance defect for C. pneumoniae, unlike M. tuberculosis"
+    }
+   ],
+   "backgrounds": [
+    "B6.C3H, C3HeB/FeJ, C57BL/6"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "sst1 susceptible (sst1(S))"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature",
+   "MGI"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "pulmonary necrosis: reported present and absent",
+  "present_terms": [
+   {
+    "mp_id": "MP:0010857",
+    "mp_label": "pulmonary necrosis",
+    "relation": "same",
+    "rows": 15
+   }
+  ],
+  "side_a": {
+   "label": "present: pulmonary necrosis (MP:0010857)",
+   "background_families": [
+    "C3H+C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "homozygous",
+     "background": "",
+     "background_basis": "",
+     "stocks": "043908-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "infection with intracellular bacteria",
+     "reference": "MMRRC:043908-UNC",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=43908",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Mice develop necrotic lung lesions after infection with intracellular bacteria",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "congenic sst1-susceptible",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "virulent Mycobacterium tuberculosis infection",
+     "reference": "PMID:10890913",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/10890913/",
+     "authors": "Kramnik I et al.",
+     "year": "2000",
+     "snippet": "Lung lesions in congenic sst1-susceptible mice are characterized by extensive necrosis and unrestricted extracellular multiplication of virulent mycobacteria",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "sst1-susceptible",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "virulent Mycobacterium tuberculosis infection",
+     "reference": "PMID:19443700",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19443700/",
+     "authors": "Pichugin AV et al.",
+     "year": "2009",
+     "snippet": "other resistance loci do not abolish lung necrosis, which is, therefore, the core sst1-dependent phenotype",
+     "note": "stated to be independent of infection route and host genetic background"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "sst1-susceptible (sst1S)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:33301427",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33301427/",
+     "authors": "Bhattacharya B et al.",
+     "year": "2021",
+     "snippet": "Mice carrying the sst1-suscepible (sst1S) genotype develop necrotic inflammatory lung lesions, similar to human tuberculosis (TB) granulomas",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "C3HeB/FeJ, C57BL/6",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:38066332",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38066332/",
+     "authors": "Amaral EP et al.",
+     "year": "2024",
+     "snippet": "Bach1 depletion in Mtb-infected B6.Sst1S mice that display human-like necrotic lung pathology",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "sst1-susceptible",
+     "background": "B6J, C3HeB/FeJ, C57BL/6J",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:38496444",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38496444/",
+     "authors": "Yabaji SM et al.",
+     "year": "2025",
+     "snippet": "a defining feature of human TB: the development of necrotic lung granulomas",
+     "note": "preprint of PMID:41037321"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "B6J, C3HeB/FeJ, C57BL/6, C57BL/6J",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:40093068",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40093068/",
+     "authors": "Yabaji SM et al.",
+     "year": "2025",
+     "snippet": "characteristic organized granulomas with necrosis and Mtb replication",
+     "note": "preprint of PMID:41052208"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:40631209",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40631209/",
+     "authors": "Shee S et al.",
+     "year": "2025",
+     "snippet": "the human-like necrotic granuloma lesions characteristic of Mtb -infected B6.Sst1S mice",
+     "note": "preprint of PMID:42098153"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "C57BL/6 (congenic; Sst1 region C3HeB/FeJ)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "043908-UNC",
+     "sex": "female",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection (post-primary hock model)",
+     "reference": "PMID:40714561",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40714561/",
+     "authors": "Yabaji SM et al.",
+     "year": "2025",
+     "snippet": "B6.Sst1S 24 (92%) 2 (8%) 0 Yes 26 Female",
+     "note": "from a full-text table; necrosis present in B6.Sst1S, absent in (C3H x B6.Sst1S)F1 and C3HeB/FeJ"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "sst1-susceptible",
+     "background": "C57BL/6 (congenic; Sst1 region C3HeB/FeJ)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "043908-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:41037321",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41037321/",
+     "authors": "Yabaji SM et al.",
+     "year": "2025",
+     "snippet": "a defining feature of human TB: the development of necrotic lung granulomas",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "B6J, C3H, C3HeB/FeJ, C57BL/6J, NOD",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:41052208",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41052208/",
+     "authors": "Yabaji SM et al.",
+     "year": "2025",
+     "snippet": "necrosuppurative pneumonia closely resembling advanced pulmonary tuberculosis in humans",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "C3HeB/FeJ-derived sst1-susceptible (sst1S) locus on a B6 background",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:41573927",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41573927/",
+     "authors": "Torres-Juarez F et al.",
+     "year": "2025",
+     "snippet": "that develop well-organized necrotic granulomas and succumb rapidly to Mtb infection",
+     "note": "preprint of PMID:42505131; from the full text"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.C3H-sst1 (Kramnik)",
+     "background": "C3HeB/FeJ-derived susceptible allele at the sst1 locus on a C57BL/6J background",
+     "background_basis": "stated in the paper",
+     "stocks": "043908-UNC",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:41972664",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41972664/",
+     "authors": "Herbath M et al.",
+     "year": "2026",
+     "snippet": "B6.C3H-sst1 is a congenic strain with the C3HeB/FeJ-derived susceptible allele at the sst1 locus on a C57BL/6J background, resulting in hypoxic, necrotic lesions similar to human lung granulomas",
+     "note": "from the full text"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "B6.C3H, B6J, C3HeB/FeJ, C57BL/6J",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:42098153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42098153/",
+     "authors": "Shee S et al.",
+     "year": "2026",
+     "snippet": "the human-like necrotic granuloma lesions characteristic of Mtb-infected B6.Sst1S mice",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "PRESENT",
+     "genotype": "B6.Sst1S",
+     "background": "C3HeB/FeJ-derived sst1-susceptible (sst1S) locus on a B6 background",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium tuberculosis infection",
+     "reference": "PMID:42505131",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42505131/",
+     "authors": "Torres-Juarez F et al.",
+     "year": "2026",
+     "snippet": "that develop well-organized necrotic granulomas and succumb rapidly to Mtb infection",
+     "note": "from the full text"
+    }
+   ],
+   "backgrounds": [
+    "B6.C3H, B6J, C3HeB/FeJ, C57BL/6J",
+    "B6J, C3H, C3HeB/FeJ, C57BL/6J, NOD",
+    "B6J, C3HeB/FeJ, C57BL/6, C57BL/6J",
+    "B6J, C3HeB/FeJ, C57BL/6J",
+    "C3HeB/FeJ, C57BL/6",
+    "C3HeB/FeJ-derived sst1-susceptible (sst1S) locus on a B6 background",
+    "C3HeB/FeJ-derived susceptible allele at the sst1 locus on a C57BL/6J background",
+    "C57BL/6 (congenic; Sst1 region C3HeB/FeJ)"
+   ],
+   "stocks": [
+    "043908-UNC"
+   ],
+   "sexes": [
+    "female"
+   ],
+   "genotypes": [
+    "B6.C3H-sst1 (Kramnik)",
+    "B6.Sst1S",
+    "congenic sst1-susceptible",
+    "homozygous",
+    "sst1-susceptible",
+    "sst1-susceptible (sst1S)"
+   ],
+   "sources": [
+    "Literature",
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "absent: pulmonary necrosis (MP:0010857)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0010857",
+     "mp_label": "pulmonary necrosis",
+     "status": "ABSENT",
+     "genotype": "B6.Sst1S",
+     "background": "C3HeB/FeJ",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "Mycobacterium avium infection",
+     "reference": "PMID:35682679",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35682679/",
+     "authors": "Rosenbloom R et al.",
+     "year": "2022",
+     "snippet": "Caseating granulomas were not observed during the study",
+     "note": "from the full text; contrasts with caseating necrosis seen after M. tuberculosis infection"
+    }
+   ],
+   "backgrounds": [
+    "C3HeB/FeJ"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "B6.Sst1S"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature",
+   "MMRRC catalog"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ }
+]

@@ -1,1 +1,48 @@
-[]
+[
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "The founding paper maintains the Itga8-CreERT2 line strictly on C57BL/6J, refreshing the breeder colony every fifth generation to mitigate genetic drift and inadvertent substrain generation (PMID:36424917). This is a stated precaution, not an observed phenotype change; it rests on one full-text sentence and is relevant because the stock is congenic with up to 0.5% of the genome segregating for the 129S6 donor (GQC).",
+  "references": [
+   "PMID:36424917"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Itga8-CreERT2-driven YAP/TAZ deletion produces SOX9 increase, proteoglycan/aggrecan accumulation and chondrogenic differentiation with aneurysm and SMC apoptosis in the aorta (PMID:37561588), but in the urinary bladder detrusor Sox9 did not increase and no chondrogenic differentiation was apparent, with only minimal detrusor change (PMID:37927241). Same driver and floxed genes; the difference is the organ studied (aorta vs bladder).",
+  "phenotypes": [
+   "MP:0010659",
+   "MP:0011799"
+  ],
+  "references": [
+   "PMID:37561588",
+   "PMID:37927241"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Across floxed genes, Itga8-CreERT2 avoids the lethal visceral/gastrointestinal smooth-muscle myopathy that Myh11-CreERT2 causes: Srf-KO mice are viable with no intestinal pathology (PMID:36424917), Cav1.2 f/f mice survive >80 days in normal health (PMID:36714313), and Lmod1SMKO mice survive (PMID:42549503). This reflects the driver's preferential vascular (not visceral) SMC activity rather than a floxed-gene phenotype.",
+  "phenotypes": [
+   "MP:0002083",
+   "MP:0000477"
+  ],
+  "references": [
+   "PMID:36424917",
+   "PMID:36714313",
+   "PMID:42549503"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Zygosity effect within one paper: homozygous Lmod1SMKO mice develop occlusive coronary atherosclerosis under atherogenic conditions, whereas heterozygous Lmod1SMKO mice with a comparable reduction in LMOD1 show no coronary artery disease (PMID:42549503).",
+  "phenotypes": [
+   "MP:0005338"
+  ],
+  "references": [
+   "PMID:42549503"
+  ],
+  "part": "part1"
+ }
+]

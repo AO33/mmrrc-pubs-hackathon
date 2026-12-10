@@ -1,1 +1,181 @@
-[]
+[
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Colon goblet cells: the constitutive germline null (PMID:12015290) shows a 90% decrease in colonic goblet cells at birth, whereas inducible intestinal deletion in adult gut (Vil-Cre-ERT2, PMID:21238454) finds Klf4 dispensable for goblet cell differentiation. The difference tracks developmental timing and germline-vs-adult deletion rather than a true contradiction.",
+  "phenotypes": [
+   "MP:0014222",
+   "MP:0003449"
+  ],
+  "references": [
+   "PMID:12015290",
+   "PMID:21238454"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Podocyte Klf4 deletion (PMID:29925693) causes spontaneous FSGS, renal failure and reduced survival on FVB/N, but on C57BL/6J produces disease only after a nephrotoxic-serum challenge (exacerbated crescents). The paper states this background dependence directly.",
+  "phenotypes": [
+   "MP:0005264",
+   "MP:0002743",
+   "MP:0003606",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:29925693"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Both an inducible Rosa26CreER;Klf4fl/fl model on C57BL/6 and a spontaneous FSP-1-Cre;Klf4fl/fl model on BalB/c reduced tumor pulmonary metastasis (PMID:25417726). This is a difference in strain provenance (BalB/c is not the catalog C57BL/6J background), not a reported phenotypic difference.",
+  "phenotypes": [
+   "MP:0001273"
+  ],
+  "references": [
+   "PMID:25417726"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Sertoli-cell Klf4 deletion (AMH-Cre, PMID:18243172) disorganizes the seminiferous epithelium and delays lumen formation around postnatal day 18, but adult mutants have normal testicular morphology and are fertile; only decreased testosterone persists into adulthood.",
+  "phenotypes": [
+   "MP:0011750",
+   "MP:0001146",
+   "MP:0002780"
+  ],
+  "references": [
+   "PMID:18243172"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "In Agrp-cell Klf4 deletion (PMID:38145289) the increased energy expenditure seen in chow-fed mice is masked by chronic high-fat-diet feeding, a context-dependent effect the paper notes explicitly.",
+  "phenotypes": [
+   "MP:0004889"
+  ],
+  "references": [
+   "PMID:38145289"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Several ocular Mammalian Phenotype terms the catalog lists for this stock (e.g. decreased cornea stroma thickness MP:0003092, absent conjunctiva goblet cells MP:0013527, eyelids fail to open MP:0005176) derive, per PMID:21600198, from compound Klf4;Klf5;Pax6-cre double-mutant mice rather than Klf4 deletion alone, so they overstate the single-gene ocular phenotype.",
+  "phenotypes": [
+   "MP:0003092",
+   "MP:0013527",
+   "MP:0005176"
+  ],
+  "references": [
+   "PMID:21600198",
+   "MMRRC:029877-MU"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Klf4 loss in vascular smooth muscle is harmful or protective depending on the vascular insult: conditional/SM-specific Klf4 deletion worsens neointima after carotid injury (PMID:18483411) yet protects against elastase/angiotensin-II aortic aneurysm (PMID:24030402), while baseline SMC Klf4 knockout causes resistance-artery and cardiac dysfunction (PMID:29631369). Direction depends on the injury model, not a single stock.",
+  "phenotypes": [
+   "MP:0004883",
+   "MP:0031273",
+   "MP:0005592"
+  ],
+  "references": [
+   "PMID:18483411",
+   "PMID:24030402",
+   "PMID:29631369"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Intestinal goblet-cell response to Klf4 loss differs by segment and deletion scheme: villin-Cre full deletion gives failure of goblet-cell differentiation in the colon (PMID:21070761), whereas partial tamoxifen-inducible Klf4-CreERT depletion increases goblet-cell number in the small intestine (PMID:22384261). Likely explained by intestinal region and extent of deletion rather than a true conflict.",
+  "phenotypes": [
+   "MP:0003449",
+   "MP:0014790"
+  ],
+  "references": [
+   "PMID:21070761",
+   "PMID:22384261"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Cardiomyocyte/cardiac-specific Klf4 deletion leaves the heart largely normal until stressed, then sensitizes it: pressure overload or aging drives dysfunction and abnormal mitochondria (PMID:26241060), transverse aortic constriction drives hypertrophy, fibrosis and mortality (PMID:20433848), and pressure overload drives heart failure that NMN rescues (PMID:28882480).",
+  "phenotypes": [
+   "MP:0001625",
+   "MP:0003141",
+   "MP:0006138"
+  ],
+  "references": [
+   "PMID:26241060",
+   "PMID:20433848",
+   "PMID:28882480"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Endothelial-specific Klf4 deletion causes glomerular endothelial injury and thrombotic microangiopathy only upon a challenge (eNOS knockout, aging to 52 weeks, or Shiga-toxin 2); the mice are otherwise unremarkable (PMID:35483525). Consistent with endothelial Klf4 cKO being normal at baseline but worse after renal ischemia-reperfusion (PMID:26471129).",
+  "phenotypes": [
+   "MP:0005325",
+   "MP:0004041"
+  ],
+  "references": [
+   "PMID:35483525",
+   "PMID:26471129"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Within one lung-fibrosis study Klf4 has opposing effects by mesenchymal cell type: KLF4 in PDGFR-β+ cells promotes fibrosis, whereas KLF4 loss in α-SMA+ cells exacerbates fibrosis (PMID:34893592). A cell-type-dependent effect to keep in mind when reading SMC-lineage Klf4 phenotypes.",
+  "phenotypes": [
+   "MP:0006050"
+  ],
+  "references": [
+   "PMID:34893592"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Osteoblast-specific homozygous Klf4 deletion gives markedly increased bone mass and enhanced bone formation (PMID:24616223), whereas heterozygous Klf4 loss in the Sp7+ (osteoblast) lineage gives fewer osteoblasts and decreased osteogenic ability (PMID:33608506) - opposite directions. The two differ in zygosity (homozygous vs heterozygous Klf4 fl/+) and in Cre/lineage, so this is a lead to check, not a settled conflict.",
+  "phenotypes": [
+   "MP:0005605",
+   "MP:0004989"
+  ],
+  "references": [
+   "PMID:24616223",
+   "PMID:33608506"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The MMRRC catalog lists testis phenotypes for this allele (abnormal Sertoli cell development, decreased circulating testosterone, abnormal seminiferous tubule size), but germ-cell-specific Klf4 deletion left the testes histologically normal and the mice fertile (PMID:19539755). The apparent mismatch most likely reflects the cell type targeted (germ cells here vs Sertoli/other lineages behind the catalog terms), not a genetic conflict; rests on the single abstract sentence.",
+  "phenotypes": [
+   "MP:0001156"
+  ],
+  "references": [
+   "PMID:19539755",
+   "MMRRC:029877-MU"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "The podocyte-specific Klf4 study was performed on the FVB/N background (PMID:34516901), whereas the catalog stock is a C57BL/6J congenic carrying the 129S6 allele region. This is only a difference in provenance (the paper makes no within-study background comparison).",
+  "phenotypes": [
+   "MP:0011753"
+  ],
+  "references": [
+   "PMID:34516901"
+  ],
+  "part": "part3"
+ }
+]

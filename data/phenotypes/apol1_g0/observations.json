@@ -1,1 +1,39 @@
-[]
+[
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "PMID:39803524 states 'The BAC/APOL1 mouse background is 129Svj' (fetuses FVB/N/129Svj), whereas the catalog gives stock 069638-UCD as FVB/N and the GQC detected FVB/NJ and FVB/NCrl diagnostic alleles; PMID:34350953 is consistent with the catalog, describing the BAC integrated into the FVB genome with FVB/NJ controls. The 129Svj claim rests on a single strain-statement sentence and may reflect a different sub-line used in that IVF study; a lead to check against the deposited stock.",
+  "phenotypes": [],
+  "references": [
+   "PMID:39803524",
+   "PMID:34350953",
+   "MMRRC:069638-UCD"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "PMID:34350953 reports that disease severity is 'largely a function of the level of risk variant APOL1 expression', using additional multicopy G2 and a non-isogenic G0 mouse to support this; it implies transgene copy number / expression level, not just the G0-vs-risk genotype, governs the proteinuria and glomerulosclerosis seen after IFN-gamma. The copy-number argument concerns the risk variants; the G0 model itself stays disease-free. Rests on one sentence.",
+  "phenotypes": [
+   "MP:0002962",
+   "MP:0005264"
+  ],
+  "references": [
+   "PMID:34350953"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Across sources the G0 (non-risk reference) model is concordantly disease-free: it develops no proteinuria or glomerulosclerosis after IFN-gamma unlike G1/G2 (PMID:34350953), and the catalog states it carries no increased kidney-failure risk (MMRRC:069638-UCD). This is the defining purpose of the control strain; no discordant G0 kidney finding appears in the part.",
+  "phenotypes": [
+   "MP:0003606",
+   "MP:0002962",
+   "MP:0005264"
+  ],
+  "references": [
+   "PMID:34350953",
+   "MMRRC:069638-UCD"
+  ],
+  "part": "part1"
+ }
+]

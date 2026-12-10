@@ -1,1 +1,199 @@
-[]
+[
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Autoimmunity after Foxp3+ Treg ablation is reported both present and absent. Ablation in newborn DEREG mice produces scurfy-like autoimmune disease (splenomegaly, lymphadenopathy, insulitis, skin inflammation; PMID:17200412), whereas in adult DEREG mice DT-induced depletion is transient and Treg rebound \"prevents autoimmunity\" (PMID:25050936). Both lines are on C57BL/6, so the difference tracks age/timing and the duration of depletion (sustained neonatal ablation vs transient adult depletion) rather than a genetic difference.",
+  "phenotypes": [
+   "MP:0001844",
+   "MP:0004947",
+   "MP:0004031"
+  ],
+  "references": [
+   "PMID:17200412",
+   "PMID:25050936"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "A single paper (PMID:34447385) states the diabetes phenotype depends on background: transient Treg depletion in prediabetic NOD.DEREG mice precipitates severe insulitis and persistent hyperglycemia within 5 days of DT, whereas the same DTR-mediated Treg ablation does not cause β-cell autoimmunity in non-autoimmune-prone (C57BL/6) DEREG mice. The autoimmune-prone NOD background is the stated determinant.",
+  "phenotypes": [
+   "MP:0004031",
+   "MP:0001559"
+  ],
+  "references": [
+   "PMID:34447385"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:23071726 tested two backgrounds and found no background effect: Treg depletion during the allergen-challenge phase does not exacerbate allergic airway inflammation in either BALB/c or C57BL/6 DEREG mice, and the paper explicitly states the genetic background does not influence this outcome. (The same group's earlier work found exacerbation when Tregs were depleted during the sensitization phase, so the outcome is timing-dependent, not background-dependent.)",
+  "phenotypes": [
+   "MP:0001861"
+  ],
+  "references": [
+   "PMID:23071726"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "The donating investigator reports that homozygous DEREG males are infertile while homozygous females breed normally (MMRRC:032050-JAX) - a sex-limited fertility defect of the homozygous transgenic. Hemizygous mice of both sexes are viable and fertile. Rests on the catalog breeding text.",
+  "phenotypes": [
+   "MP:0001925",
+   "MP:0001926"
+  ],
+  "references": [
+   "MMRRC:032050-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Stock 032050-JAX is the Sparwasser BAC transgenic Tg(Foxp3-HBEGF/EGFP)23.2Spar (DEREG). Some papers that cite this exact stock describe their Treg-depletion mice as \"Foxp3 DTR mice (Kim et al., 2007)\" (PMID:28877454) or \"DTR-Foxp3-GFP\" (PMID:35148827), i.e. the Rudensky Foxp3tm3(DTR/GFP) knock-in - a distinct allele with different depletion behaviour. The literature conflates two different Foxp3-DTR models, so some phenotype reports attributed to this stock may actually derive from the knock-in. Rests on the papers' citation/strain text.",
+  "references": [
+   "PMID:28877454",
+   "PMID:35148827",
+   "MMRRC:032050-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "DT-induced Foxp3+ Treg depletion in adult DEREG mice is transient: within ~4 days a DTR-negative / DT-insensitive Foxp3+ Treg population re-emerges and refills the niche, resisting further depletion (PMID:24642426, PMID:25050936). This rebound limits sustained depletion and, in standard DEREG, prevents autoimmunity.",
+  "phenotypes": [
+   "MP:0004974"
+  ],
+  "references": [
+   "PMID:24642426",
+   "PMID:25050936"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Two DT-related model-use caveats, not transgene phenotypes: (1) DT itself is toxic independent of the transgene - DT-treated wild-type and DEREG mice both show exacerbated disease and near-100% mortality during chronic viral infection, so DT-treated WT controls are essential (PMID:24642426); (2) repeated long-term DT induces neutralizing anti-DT antibodies that inactivate DT and abrogate Treg depletion (PMID:28074191).",
+  "references": [
+   "PMID:24642426",
+   "PMID:28074191"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Depletion regimen determines autoimmunity: effective transient Treg depletion eradicated tumors in the absence of overt autoimmunity (PMID:20924111), whereas ablation of Foxp3+ Tregs induced fatal autoimmune disorders (PMID:19923467). Both use the DEREG/Foxp3-DTR model with diphtheria toxin; the difference is depletion duration and context.",
+  "phenotypes": [
+   "MP:0001844",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:20924111",
+   "PMID:19923467"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Tregs are protective in most disease models here (depletion worsens disease: aggravated glomerulonephritis PMID:21525855, more severe anaphylaxis PMID:23922690, chronic pancreatitis fibrosis PMID:35922425) but detrimental in ischemic stroke, where DEREG Treg depletion reduced infarct size and improved neurologic function (PMID:23160472). The direction of the depletion phenotype depends on the disease/injury model.",
+  "phenotypes": [
+   "MP:0006058",
+   "MP:0002743"
+  ],
+  "references": [
+   "PMID:23160472",
+   "PMID:21525855",
+   "PMID:23922690"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Effect of Treg depletion on the Th1 response differs by disease: depletion exacerbated renal IFN-gamma and Th1 recruitment in crescentic glomerulonephritis (PMID:21525855), but did not enhance Th1 polarisation or terminal differentiation during Plasmodium berghei malaria infection (PMID:23593003).",
+  "phenotypes": [
+   "MP:0008086",
+   "MP:0008088"
+  ],
+  "references": [
+   "PMID:21525855",
+   "PMID:23593003"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:22236998 used DEREG mice on a BALB/c background (increased weight loss and enhanced RSV clearance after Treg depletion) and states DEREG mice exist on both C57BL/6 and BALB/c backgrounds. The catalog stock MMRRC:032050-JAX is C57BL/6J; this is a difference in provenance/background rather than a reported phenotype discordance.",
+  "phenotypes": [
+   "MP:0001263",
+   "MP:0002410"
+  ],
+  "references": [
+   "PMID:22236998"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Treg depletion is protective in tumour models but harmful in injury/infection/autoimmune challenges. Depleting Tregs reduced tumour growth in gastric cancer (PMID:32156780) and colitis-associated colon cancer (PMID:24906621), yet worsened disease in myocardial I/R injury (PMID:25558978), HBV hepatitis (PMID:22487943), HSV keratitis (PMID:23129753), TBI (PMID:31383034), EAE/pain (PMID:30651334), neuropathic pain (PMID:25461400) and atopic dermatitis (PMID:22402436). Direction of the same manipulation depends entirely on the disease context.",
+  "phenotypes": [
+   "MP:0003447",
+   "MP:0031217",
+   "MP:0001860",
+   "MP:0001313",
+   "MP:0003354",
+   "MP:0004799",
+   "MP:0004947"
+  ],
+  "references": [
+   "PMID:32156780",
+   "PMID:24906621",
+   "PMID:25558978",
+   "PMID:22487943",
+   "PMID:23129753",
+   "PMID:31383034",
+   "PMID:30651334",
+   "PMID:25461400",
+   "PMID:22402436"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Across antiviral challenges Treg depletion consistently improved pathogen control: reduced Friend virus loads (PMID:19671923, PMID:21262821), accelerated HBV clearance (PMID:22487943) and improved LCMV clearance (PMID:23696736), each via restored CD8 T-cell function. The benefit is convergent, not discordant.",
+  "phenotypes": [
+   "MP:0002410",
+   "MP:0013281"
+  ],
+  "references": [
+   "PMID:19671923",
+   "PMID:21262821",
+   "PMID:22487943",
+   "PMID:23696736"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "In Citrobacter rodentium infection Treg depletion had opposing effects within one model: it impaired bacterial clearance and increased dissemination/weight loss, yet reduced inflammation-associated colonic pathology because the protective Th17 response was blunted (PMID:24646939).",
+  "phenotypes": [
+   "MP:0002412",
+   "MP:0001263"
+  ],
+  "references": [
+   "PMID:24646939"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "PMID:31383034 is internally inconsistent: its title and Results state that Treg depletion increases brain T-cell infiltration, reactive astrogliosis and interferon-γ, while the abstract Conclusions sentence says depletion attenuates them. Annotated per the title/Results (increase).",
+  "phenotypes": [
+   "MP:0003354",
+   "MP:0005015",
+   "MP:0014842"
+  ],
+  "references": [
+   "PMID:31383034"
+  ],
+  "part": "part3"
+ }
+]
