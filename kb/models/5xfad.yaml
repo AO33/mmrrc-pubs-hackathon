@@ -19,7 +19,7 @@ strains:
     rrid: RRID:MMRRC_034848-JAX
     strain_designation: B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax
     background: C57BL/6J (congenic)
-    equivalent_stocks:
+    equivalent_strains:
       - JAX:008730
     gqc_summary: >-
       Double congenic carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy promoter on C57BL/6J background. The two donor backgrounds (SJL/J and C57BL/6J) are present on chromosome 3. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not fully replicable because up to 1.3% of the genome is segregating for the donor background.
@@ -32,7 +32,7 @@ strains:
     rrid: RRID:MMRRC_034840-JAX
     strain_designation: B6;SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax
     background: B6;SJL (mixed)
-    equivalent_stocks:
+    equivalent_strains:
       - JAX:006554
     gqc_summary: >-
       Cross strain carrying the APPSwFlLon and PSEN1*M146L*L286V transgenes under the Thy1 promoter on mixed C57BL/6J and SJL/J background. Neither parental background contributes at least 80% of the genome in homozygosity. C57BL/6J was detected with diagnostic alleles. The genome of this strain is not replicable.

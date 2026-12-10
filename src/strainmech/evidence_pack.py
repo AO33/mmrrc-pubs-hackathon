@@ -143,7 +143,7 @@ def build(model: Model, catalog: dict[int, dict], size: int = 120) -> str:
             f"### {reference} — {record['strain_name']}",
             "",
             f"- RRID: `{record['rrid']}` · background: {strain.background} · orders (3 years): {strain.orders_3y}",
-            f"- Equivalent stocks: {', '.join(s['repository'] + ':' + s['stock'] for s in strain.equivalent_stocks) or 'none listed'}",
+            f"- Equivalent strains: {', '.join(s['repository'] + ':' + s['number'] for s in strain.equivalent_strains) or 'none listed'}",
             f"- MGI alleles on the page: {', '.join(record['mgi_alleles_on_page']) or 'none'}",
             f"- Research applications listed: {', '.join(record.get('research_applications') or []) or 'none'}",
             f"- Mammalian Phenotype terms listed: {len(mp)}"

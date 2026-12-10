@@ -21,7 +21,7 @@ strains:
     rrid: RRID:MMRRC_032045-JAX
     strain_designation: "B6J.129S2-Ifnar1tm1Agt/Mmjax"
     background: "C57BL/6J (congenic; allele region 129S2/SvHsd)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:010830"
     gqc_summary: >-
       Congenic strain carrying the tm1Agt allele of the Ifnar1 gene on C57BL/6J background. The allele of

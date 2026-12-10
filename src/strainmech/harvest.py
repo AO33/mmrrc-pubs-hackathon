@@ -126,8 +126,8 @@ def stock_queries(strain: Strain, context: list[str]) -> list[dict]:
         {"target": target, "strictness": "strict", "query": ncbi.any_of(strict_mmrrc)},
         {"target": target, "strictness": "loose", "query": loose},
     ]
-    for stock in strain.equivalent_stocks:
-        number, repo = stock["stock"], stock["repository"]
+    for other in strain.equivalent_strains:
+        number, repo = other["number"], other["repository"]
         short = number.lstrip("0")
         strict = f'("IMSR_{repo}:{number}" OR "{repo}:{number}" OR ("{number}" AND (Jackson OR JAX)))'
         loose = f'("{number}" OR "{short}") AND (Jackson OR JAX)' + (f" AND {ctx}" if ctx else "")

@@ -16,7 +16,7 @@ overstates.
 
 | File | What it is |
 |---|---|
-| `data/evidence_packs/<id>.md` | Catalog text for each stock, the human-disease mechanism nodes from dismech (alignment targets), and 120 selected abstracts with the reason each was selected |
+| `data/evidence_packs/<id>.md` | Catalog text for each strain, the human-disease mechanism nodes from dismech (alignment targets), and 120 selected abstracts with the reason each was selected |
 | `src/strainmech/schema/strainmech.yaml` | The data model. Slot names, required fields and permitted values |
 | `uv run strainmech find <id> "<regex>"` | Search every abstract in the model's corpus, for questions the pack does not answer |
 | `uv run strainmech term <CURIE>` / `uv run strainmech term --search mp "<label>"` | Look up an ontology term; search by label |
@@ -51,9 +51,9 @@ overstates.
   only imply something, leave it out or say it is implied.
 - **Only this model.** Many abstracts compare several models. Quote the part
   about this one. Do not transfer a finding from another model.
-- **Keep the stock in view.** Most papers name the model and not the stock or
-  background. When a statement is known to apply to one stock (the paper cites
-  its number, or names the background), say so in the text and list the stock in
+- **Keep the strain in view.** Most papers name the model and not the strain or
+  background. When a statement is known to apply to one strain (the paper cites
+  its number, or names the background), say so in the text and list the strain in
   `strains` where the slot exists. Never guess which background a paper used.
 - **Mouse and human stay separate.** `mechanisms` and `phenotypes` describe the
   mouse. Statements about the human disease belong in `human_alignment`.
@@ -67,8 +67,8 @@ overstates.
 **`summary`** Two to four sentences. What the model is, what it reproduces, and
 the single caveat a buyer most needs.
 
-**`strains`** One entry per MMRRC stock, copied from the pack: CURIE, RRID,
-full designation, background, equivalent stock numbers, the GQC summary quoted
+**`strains`** One entry per MMRRC strain, copied from the pack: CURIE, RRID,
+full designation, background, strain type, equivalent repository numbers, the GQC summary quoted
 from the catalog, the GQC report link.
 
 **`genetic_components`** One entry per engineered element. Transgenes: human
@@ -111,7 +111,7 @@ not say", which is itself useful to a reader.
 parental origin, zygosity, transgene copy-number loss or drift, passenger
 variants (for example a retinal degeneration allele carried by the background),
 housing or microbiome. State direction and size where the abstract does. This
-section matters most to the catalog, because it is what distinguishes one stock
+section matters most to the catalog, because it is what distinguishes one strain
 from another.
 
 **`applications`** and **`limitations`** What the model is used for in
@@ -153,7 +153,7 @@ boundary rather than of the literature. `uv run strainmech prompt <slug>` render
 deep-research prompt that asks a provider for what abstracts do not carry: the
 ages and sexes behind each phenotype, the background each finding is on, the
 cohort sizes, the things looked for and not found, and the published failures to
-replicate. It asks about **one stock**, not one model, and it asks the identity
+replicate. It asks about **one strain**, not one model, and it asks the identity
 question first, which is the one a name-based pack cannot answer.
 
 `scripts/run_research.sh <slug> <provider>` sends it and writes the report, the
@@ -171,14 +171,14 @@ coming from full text cannot be carried as evidence at all. Put it in
 
 ### Authoring a spec
 
-One YAML in `templates/strain_research/`, named `<stock number>_<short name>`.
+One YAML in `templates/strain_research/`, named `<MMRRC number>_<short name>`.
 It carries three keys that tie it to this repository, and eight that are the
 curator's judgement:
 
 | Key | What it is |
 |---|---|
 | `model` | A model id in `config/strains.yaml` |
-| `stock` | One of that model's stocks, as `MMRRC:034848-JAX` |
+| `stock` | One of that model's strains, as `MMRRC:034848-JAX` |
 | `entry` | A dismech entry indexed in `data/dismech_index/` |
 | `common_name` | What the line is called in papers, with the background if it distinguishes it |
 | `allele_notes` | The alleles, and what the run must establish about them from the originating publication rather than from memory |
@@ -192,8 +192,8 @@ curator's judgement:
 Everything else is derived and a spec may not set it: the nomenclature, holding
 centre and catalog URL come from the catalog snapshot, the harvest counts in
 section 1 from `data/corpus/`, and the definition of the link object from
-dismech's schema. `uv run pytest tests/test_research_prompt.py` checks that the stock
-belongs to the model, that the catalog URL carries that stock's own number, and
+dismech's schema. `uv run pytest tests/test_research_prompt.py` checks that the strain
+belongs to the model, that the catalog URL carries that strain's own number, and
 that every node listed exists in the indexed entry — which is cheaper than
 finding out from a finished report that section 7 targeted nothing.
 

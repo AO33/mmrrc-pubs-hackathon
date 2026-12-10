@@ -21,7 +21,7 @@ strains:
       Mixed 129S (129S1;129S6); the targeted allele is on the 129S6/SvEvTac
       donor background. Heterozygotes are typically studied after an F1 cross to
       C57BL/6J to produce the severe phenotype.
-    equivalent_stocks:
+    equivalent_strains:
       - "129S6/SvEvTac-Scn1a<tm1Kea>/Mmjax"
     gqc_summary: >-
       Cross strain carrying the tm1Kea allele of the Scn1a gene on mixed 129S

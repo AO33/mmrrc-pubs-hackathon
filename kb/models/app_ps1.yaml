@@ -20,7 +20,7 @@ strains:
     rrid: RRID:MMRRC_034829-JAX
     strain_designation: "B6J;C3H-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
     background: "B6J;C3H (mixed C57BL/6J and C3H/HeJ)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:004462"
     gqc_summary: >-
       Cross strain carrying the APPswe and PSEN1dE9 transgenes on mixed C57BL/6J and C3H/HeJ
@@ -40,7 +40,7 @@ strains:
     rrid: RRID:MMRRC_034832-JAX
     strain_designation: "B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax"
     background: "C57BL/6J (congenic; backcrossed to C57BL/6J for at least 8 generations)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:005864"
     gqc_summary: >-
       Coisogenic strain carrying the APPswe and PSEN1dE9 transgenes on C57BL/6J background. C57BL/6J

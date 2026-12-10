@@ -21,7 +21,7 @@ strains:
     rrid: RRID:MMRRC_034843-JAX
     strain_designation: "B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax"
     background: "C57BL/6 (mixed B6J;B6NCrl;B6NRj substrains)"
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:007027"
     gqc_summary: >-
       Congenic strain carrying a APPSwDutIowa transgene under the Thy1 promoter on mixed C57BL/6

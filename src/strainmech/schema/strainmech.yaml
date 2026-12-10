@@ -3,7 +3,7 @@ name: strainmech
 title: Strain mechanism cards
 description: >-
   Data model for a literature-grounded mechanism card describing one mouse model
-  (an allele set distributed as one or more MMRRC stocks). The shapes mirror the
+  (an allele set distributed as one or more MMRRC strains). The shapes mirror the
   dismech disease schema on purpose: evidence items, ontology term descriptors,
   mechanism nodes with causal `downstream` edges, and model-to-mechanism links
   use the same slot names and value sets, so a card can be exported as a dismech
@@ -31,7 +31,7 @@ classes:
     tree_root: true
     description: >-
       Everything curated about one mouse model. The unit is the allele set under
-      its common name ("5XFAD"); the MMRRC stocks that carry it are listed in
+      its common name ("5XFAD"); the MMRRC strains that carry it are listed in
       `strains`, because most papers name the model without saying which strain
       or background was used.
     attributes:
@@ -138,7 +138,7 @@ classes:
           How the background was made, read from the strain designation (for
           example `B6.Cg-` is congenic, `B6;SJL-` a cross, `STOCK` a stock).
         range: StrainTypeEnum
-      equivalent_stocks:
+      equivalent_strains:
         description: Other repository identifiers for the same strain, e.g. "JAX:008730".
         multivalued: true
       gqc_summary:
@@ -326,7 +326,7 @@ classes:
         description: Names of the mechanism or phenotype nodes the modifier changes.
         multivalued: true
       strains:
-        description: MMRRC stock CURIEs the statement applies to, when it is stock-specific.
+        description: MMRRC strain CURIEs the statement applies to, when it is strain-specific.
         multivalued: true
       evidence:
         range: EvidenceItem
@@ -368,7 +368,7 @@ classes:
       rationale:
         required: true
       strains:
-        description: "MMRRC stock CURIEs the suggestion applies to (default: all)."
+        description: "MMRRC strain CURIEs the suggestion applies to (default: all)."
         multivalued: true
       terms:
         description: Ontology terms proposed (for phenotype-term suggestions).
@@ -387,7 +387,7 @@ classes:
       record), never a paraphrase.
     attributes:
       reference:
-        description: "`PMID:<n>` or, for catalog text, `MMRRC:<stock id>`."
+        description: "`PMID:<n>` or, for catalog text, `MMRRC:<strain id>`."
         required: true
         pattern: "^(PMID:\\d+|MMRRC:\\d{6}-(JAX|UNC|UCD|MU))$"
         implements:

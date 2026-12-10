@@ -1292,7 +1292,7 @@ def methods_view(ctx: Context) -> str:
         for s in m.strains:
             v = ctx.stats[m.id]["stock_verification"][str(s.mmrrc_id)]
             ver.update(v)
-            eq = ", ".join(f'{e["repository"]} {e["stock"]}' for e in s.equivalent_stocks) or "–"
+            eq = ", ".join(f'{e["repository"]} {e["number"]}' for e in s.equivalent_strains) or "–"
             rows.append(
                 f'<tr><td>{h(s.label)}<span class="sub mono">{h(s.stock_id)}</span></td><td class="mono">{h(eq)}</td>'
                 f'<td class="num">{fmt(v["candidates"])}</td><td class="num">{fmt(v["verified"])}</td><td class="num">{fmt(v["rejected"])}</td>'

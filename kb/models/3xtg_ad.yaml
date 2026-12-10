@@ -18,7 +18,7 @@ strains:
     rrid: RRID:MMRRC_034830-JAX
     strain_designation: STOCK-Tg(APPSwe,tauP301L)1LfaPsen1tm1Mpm/Mmjax
     background: mixed B6;129; involves 129S1/Sv * 129X1/SvJ * C57BL/6
-    equivalent_stocks:
+    equivalent_strains:
       - "JAX:004807"
     gqc_summary: >-
       Stock strain carrying the tm1Mpm allele of the Psen1 gene and the APPSwe
