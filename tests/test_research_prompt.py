@@ -133,6 +133,9 @@ def test_genotype_prompt_names_every_strain_by_stock_number_and_background(slug)
     values = research.variables(spec)
     for strain in model.strains:
         assert strain.curie in values["distributed_strains"]
+        assert strain.rrid in values["distributed_strains"]
+        for equivalent in strain.equivalent_strains:
+            assert f"IMSR_JAX:{equivalent['number']}" in values["distributed_strains"]
         assert strain.background in values["distributed_strains"]
         assert research.mmrrc_url(strain) in values["distributed_strains"]
         assert f"{stats['stock'][str(strain.mmrrc_id)]['papers']:,} " in values["harvest_findings"]
@@ -166,6 +169,17 @@ def test_stock_is_a_real_identifier_and_a_strain_of_the_model(slug):
     model, strain = research.resolve_strain(spec)
     assert strain.curie == spec["strain"]
     assert strain in model.strains
+
+
+@pytest.mark.parametrize("slug", STOCK_SPECS)
+def test_prompt_header_carries_every_identifier_a_paper_could_cite(slug):
+    """The RRID and the equivalent stock number are how most papers cite a strain."""
+    _, strain = research.resolve_strain(read_spec(slug))
+    header = research.prompt(slug).split("## Target question")[0]
+    assert strain.curie in header and strain.rrid in header
+    assert research._catalog_record(strain)["rrid"] == strain.rrid
+    for equivalent in strain.equivalent_strains:
+        assert equivalent["number"] in header
 
 
 @pytest.mark.parametrize("slug", STOCK_SPECS)
