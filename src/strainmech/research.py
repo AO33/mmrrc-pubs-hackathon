@@ -31,6 +31,12 @@ places, kept apart so that each is checkable:
     under ``data/dismech_schema/``, so this prompt and the dismech prompts
     describe the same object the same way.
 
+A spec that names a ``model`` and no ``stock`` asks the other question: not what
+one stock shows, but what the allele set shows on every background it has been
+studied on. It renders ``templates/genotype_research.md``, in which the
+background is the variable rather than the thing held fixed, and its derived
+values describe every stock of the model instead of one.
+
 Rendering is plain ``{name}`` substitution and refuses to leave a placeholder
 behind, because a provider handed a template with ``{candidate_nodes}`` still in
 it costs a run and returns something that looks like a report.
@@ -38,6 +44,7 @@ it costs a run and returns something that looks like a report.
 
 from __future__ import annotations
 
+import csv
 import json
 import re
 from pathlib import Path
@@ -47,6 +54,7 @@ import yaml
 from .registry import DATA, ROOT, Model, Strain, get_model
 
 TEMPLATE = ROOT / "templates" / "strain_research.md"
+GENOTYPE_TEMPLATE = ROOT / "templates" / "genotype_research.md"
 SPECS = ROOT / "templates" / "strain_research"
 LINK_DEFINITIONS = DATA / "dismech_schema" / "link_slot_definitions.md"
 
@@ -70,8 +78,16 @@ DERIVED = (
     "mmrrc_url",
     "harvest_findings",
 )
+# What the genotype-level prompt derives instead: no single stock, so no single
+# nomenclature, centre or URL, but the alleles and every stock that carries them.
+GENOTYPE_DERIVED = (
+    "genotype",
+    "stocks_and_backgrounds",
+    "harvest_findings",
+)
 GENERATED = ("link_slot_definitions",)
-REQUIRED = ("model", "stock", "entry", *HAND_WRITTEN)
+# `stock` is deliberately not here: a spec without one is a genotype-level spec.
+REQUIRED = ("model", "entry", *HAND_WRITTEN)
 
 CATALOGUE = "https://www.mmrrc.org/catalog/sds.php?mmrrc_id={}"
 
@@ -124,7 +140,7 @@ def load_spec(slug: str) -> dict:
     missing = [k for k in REQUIRED if not spec.get(k)]
     if missing:
         raise SystemExit(f"{path} is missing: {', '.join(missing)}")
-    overridden = [k for k in (*DERIVED, *GENERATED) if k in spec]
+    overridden = [k for k in sorted({*DERIVED, *GENOTYPE_DERIVED, *GENERATED}) if k in spec]
     if overridden:
         raise SystemExit(
             f"{path} sets {', '.join(overridden)}, which is derived from the "
@@ -133,9 +149,20 @@ def load_spec(slug: str) -> dict:
     return spec
 
 
+def is_genotype_level(spec: dict) -> bool:
+    """A spec with no ``stock`` is about the allele set on every background."""
+    return not spec.get("stock")
+
+
+def template_for(spec: dict) -> Path:
+    return GENOTYPE_TEMPLATE if is_genotype_level(spec) else TEMPLATE
+
+
 def resolve_strain(spec: dict) -> tuple[Model, Strain]:
     """The model and the one stock a spec is about, from config/strains.yaml."""
     model = get_model(str(spec["model"]))
+    if is_genotype_level(spec):
+        raise SystemExit(f"the spec for model {model.id!r} names no stock: it is genotype-level")
     wanted = str(spec["stock"])
     for strain in model.strains:
         if wanted in (strain.curie, strain.stock_id, str(strain.mmrrc_id)):
@@ -296,8 +323,164 @@ def harvest_findings(model: Model, strain: Strain) -> str:
     return "\n".join(lines)
 
 
+def genotype(model: Model) -> str:
+    """The alleles every stock of the model carries, as the catalog names them.
+
+    Read from the catalog records rather than cut out of a strain name: the
+    part of a designation before the hyphen is the background, but where that
+    part ends is not something a string split gets right for every strain.
+    """
+    alleles: dict[str, dict] = {}
+    for strain in model.strains:
+        for allele in (_catalog_record(strain).get("bulk") or {}).get("alleles") or []:
+            if allele.get("symbol"):
+                alleles.setdefault(allele["symbol"], allele)
+    if not alleles:
+        raise SystemExit(f"the catalog snapshot lists no allele for any stock of {model.id}")
+    parts = []
+    for symbol, allele in alleles.items():
+        detail = ", ".join(x for x in (allele.get("id"), allele.get("name")) if x)
+        parts.append(f"`{symbol}`" + (f" ({detail})" if detail else ""))
+    return "; ".join(parts)
+
+
+def stocks_and_backgrounds(model: Model) -> str:
+    """Every stock of the model, with the background that tells them apart."""
+    lines = []
+    for strain in model.strains:
+        record = _catalog_record(strain)
+        equivalents = ", ".join(f"{e['repository']}:{e['stock']}" for e in strain.equivalent_stocks)
+        lines.append(
+            f"- **{strain.curie}** — `{record.get('strain_name') or strain.label}`\n"
+            f"  - Background: {strain.background or 'unstated'}\n"
+            f"  - Holding centre: {CENTRES.get(strain.center, strain.center)}\n"
+            + (f"  - Equivalent stock: {equivalents}\n" if equivalents else "")
+            + f"  - Catalogue record: {mmrrc_url(strain)}"
+        )
+    if len(model.strains) == 1:
+        lines.append(
+            "\nOnly one stock is distributed. Any other background in the literature "
+            "is a laboratory's own cross, and can be placed only by what the paper says."
+        )
+    return "\n".join(lines)
+
+
+def papers_citing_several_stocks(model: Model) -> list[dict]:
+    """Papers whose full text cites more than one stock of the model.
+
+    These are where a comparison of the same genotype on two backgrounds in one
+    study is most likely to be, though a review or a methods list that names
+    both stocks is counted here too.
+    """
+    corpus = DATA / "corpus" / model.id
+    contexts, papers = corpus / "stock_contexts.tsv", corpus / "papers.tsv"
+    if not contexts.exists() or not papers.exists():
+        return []
+    stocks: dict[str, set[str]] = {}
+    with contexts.open(encoding="utf-8", newline="") as handle:
+        for row in csv.DictReader(handle, delimiter="\t"):
+            stocks.setdefault(row["pmid"], set()).add(row["strain"])
+    several = {pmid for pmid, cited in stocks.items() if len(cited) > 1}
+    with papers.open(encoding="utf-8", newline="") as handle:
+        rows = [row for row in csv.DictReader(handle, delimiter="\t") if row["pmid"] in several]
+    return sorted(rows, key=lambda row: (row.get("year") or "", row["pmid"]))
+
+
+def genotype_harvest_findings(model: Model) -> str:
+    """What the harvest found for the model as a whole, stock by stock.
+
+    The harvest is already organised by allele set, so the genotype-level prompt
+    can be told how much of that literature is placed on a background by a stock
+    citation, and how much names the model and nothing more.
+    """
+    stats = _model_stats(model)
+    tiers = stats.get("tier_counts") or {}
+    lines = [
+        "### What this repository's harvest already found",
+        "",
+        f"A programmatic harvest of this model ran on {stats.get('harvested', 'an unrecorded date')}, "
+        "searching PubMed by the model's names, PubMed Central full text for each "
+        "stock's number and RRID, and MGI's curated reference list for the allele. "
+        "It did not search for the allele symbol as text, and its full-text search "
+        "reaches PubMed Central only, so its counts are a floor rather than an answer. "
+        "Take them as the starting point for section 1 and report what you find beyond them.",
+        "",
+        f"- **{stats.get('papers_total', 0):,} papers are tied to {model.label}** — by "
+        f"name, by MGI curation or by a stock citation — published "
+        f"{stats.get('first_year', '?')}–{stats.get('last_year', '?')}.",
+    ]
+    for strain in model.strains:
+        stock = (stats.get("stock") or {}).get(str(strain.mmrrc_id)) or {}
+        lines.append(
+            f"- **{_plural(stock.get('papers', 0), 'paper')} cite {strain.curie}** "
+            f"— background: {strain.background or 'unstated'}. A stock citation is the "
+            "only thing the harvest treats as placing a paper on a background."
+        )
+    several = papers_citing_several_stocks(model)
+    if several:
+        lines.append(
+            f"- **{_plural(len(several), 'paper')} cite more than one of these stocks.** "
+            "Read these first: a study that used the genotype on two backgrounds is "
+            "among them, and so are reviews and methods lists that merely name both. "
+            "Say which is which."
+        )
+        lines += [
+            f"  - PMID:{row['pmid']} ({row.get('year') or 'undated'}) {row.get('title', '').strip()}"
+            for row in several
+        ]
+    if tiers.get("mgi_curated"):
+        lines.append(
+            f"- {_plural(tiers['mgi_curated'], 'paper')} reached the corpus through MGI's "
+            "curated list for the allele and through no stock citation. MGI ties a paper "
+            "to the allele, not to a background."
+        )
+    identifiability = stats.get("identifiability") or {}
+    named = identifiability.get("named_in_pmc_body") or 0
+    if named:
+        citing = identifiability.get("citing_a_stock", 0)
+        lines.append(
+            f"- Of the {named:,} full-text papers that name this model, {citing:,} "
+            f"({round(100 * citing / named)}%) give any stock number or RRID. The rest "
+            "can be placed on a background only by what their methods say in words, "
+            "which the harvest did not read. That is the placement work section 1 asks for."
+        )
+    loose = [a for a in stats.get("loose_alias_counts") or [] if a.get("pmc_body_hits")]
+    if loose:
+        counted = ", ".join(f"`{a['alias']}` ({a['pmc_body_hits']:,} full texts)" for a in loose[:4])
+        lines.append(
+            "- Names shared with other alleles of the same gene were counted but "
+            f"deliberately not harvested: {counted}. A paper found only under one of "
+            "those names has not been placed on this allele. If you use such a paper, "
+            "say which allele it studied."
+        )
+    lines += [
+        "",
+        f"Every paper, with the channel it was found through and the stocks it cites, "
+        f"is in this repository at `data/corpus/{model.id}/papers.tsv`; the sentence "
+        f"around each stock citation is in `data/corpus/{model.id}/stock_contexts.tsv`; "
+        f"and a ranked selection of abstracts is at `data/evidence_packs/{model.id}.md`. "
+        "You are not limited to them: backgrounds, backcross generations, ages, cohort "
+        "sizes and negative results mostly live in full-text methods.",
+    ]
+    return "\n".join(lines)
+
+
+def genotype_variables(spec: dict) -> dict[str, str]:
+    """Every template variable for a spec that names a model and no stock."""
+    model = get_model(str(spec["model"]))
+    _dismech_index(str(spec["entry"]))  # fail here rather than after a provider call
+    values = {k: str(spec[k]).rstrip() for k in HAND_WRITTEN}
+    values["genotype"] = genotype(model)
+    values["stocks_and_backgrounds"] = stocks_and_backgrounds(model)
+    values["harvest_findings"] = genotype_harvest_findings(model)
+    values["link_slot_definitions"] = link_slot_definitions()
+    return values
+
+
 def variables(spec: dict) -> dict[str, str]:
-    """Every template variable for one strain spec."""
+    """Every template variable for one spec, at the level the spec is written at."""
+    if is_genotype_level(spec):
+        return genotype_variables(spec)
     model, strain = resolve_strain(spec)
     _dismech_index(str(spec["entry"]))  # fail here rather than after a provider call
     record = _catalog_record(strain)
@@ -332,4 +515,5 @@ def render(values: dict[str, str], template: str | None = None) -> str:
 
 
 def prompt(slug: str) -> str:
-    return render(variables(load_spec(slug)))
+    spec = load_spec(slug)
+    return render(variables(spec), template_for(spec).read_text(encoding="utf-8"))

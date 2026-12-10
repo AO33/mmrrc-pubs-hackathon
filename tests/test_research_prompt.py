@@ -30,6 +30,11 @@ data/dismech_schema/, so the prompt describes the object a dismech curator has t
 fill in dismech's words. A paraphrase would be a second definition of every slot,
 free to drift from the first.
 
+A spec with no `stock` is genotype-level: it renders
+templates/genotype_research.md, about the allele set on every background, and
+its derived values describe all of the model's stocks. The checks that are about
+one stock run over the stock-level specs only; the rest run over both.
+
 One consequence for whoever writes the next spec: inside `candidate_nodes`,
 list-items are node names and nothing else. Put commentary about the nodes in a
 paragraph under the list, as the committed specs do.
@@ -57,13 +62,18 @@ def read_spec(slug: str) -> dict:
     return yaml.safe_load((research.SPECS / f"{slug}.yaml").read_text(encoding="utf-8"))
 
 
+GENOTYPE_SPECS = [slug for slug in SPECS if research.is_genotype_level(read_spec(slug))]
+STOCK_SPECS = [slug for slug in SPECS if slug not in GENOTYPE_SPECS]
+
+
 def listed_nodes(candidate_nodes: str) -> list[str]:
     return [line.strip()[2:].strip() for line in candidate_nodes.splitlines() if line.strip().startswith("- ")]
 
 
-def test_at_least_one_spec_is_committed():
+def test_at_least_one_spec_of_each_level_is_committed():
     """A passing sweep over zero specs would prove nothing."""
-    assert SPECS
+    assert STOCK_SPECS
+    assert GENOTYPE_SPECS
 
 
 def test_the_template_and_the_module_agree_on_every_variable():
@@ -77,9 +87,16 @@ def test_the_template_and_the_module_agree_on_every_variable():
     assert collected == in_template
 
 
+def test_the_genotype_template_and_the_module_agree_on_every_variable():
+    collected = {*research.HAND_WRITTEN, *research.GENOTYPE_DERIVED, *research.GENERATED}
+    in_template = set(research.PLACEHOLDER.findall(research.GENOTYPE_TEMPLATE.read_text()))
+    assert collected == in_template
+
+
 def test_the_three_variable_kinds_do_not_overlap():
     """A spec must not be able to override a derived or generated value."""
-    hand, derived, generated = (set(research.HAND_WRITTEN), set(research.DERIVED), set(research.GENERATED))
+    hand, generated = set(research.HAND_WRITTEN), set(research.GENERATED)
+    derived = set(research.DERIVED) | set(research.GENOTYPE_DERIVED)
     assert not hand & derived
     assert not hand & generated
     assert not derived & generated
@@ -96,10 +113,51 @@ def test_link_definitions_are_dismechs_own_and_name_the_commit():
 
 @pytest.mark.parametrize("slug", SPECS)
 def test_spec_renders_with_no_placeholder_left(slug):
-    assert research.render(research.variables(research.load_spec(slug)))
+    assert research.prompt(slug)
 
 
 @pytest.mark.parametrize("slug", SPECS)
+def test_spec_renders_the_template_for_its_level(slug):
+    """A genotype spec sent out on the stock template would ask about no stock."""
+    title = research.prompt(slug).splitlines()[0]
+    assert ("Genotype" in title) == (slug in GENOTYPE_SPECS)
+
+
+@pytest.mark.parametrize("slug", GENOTYPE_SPECS)
+def test_genotype_prompt_names_every_stock_and_its_background(slug):
+    spec = research.load_spec(slug)
+    model = research.get_model(spec["model"])
+    stats = json.loads((DATA / "corpus" / model.id / "stats.json").read_text())
+    values = research.variables(spec)
+    for strain in model.strains:
+        assert strain.curie in values["stocks_and_backgrounds"]
+        assert strain.background in values["stocks_and_backgrounds"]
+        assert research.mmrrc_url(strain) in values["stocks_and_backgrounds"]
+        assert f"{stats['stock'][str(strain.mmrrc_id)]['papers']:,} " in values["harvest_findings"]
+    for allele in model.mgi_alleles:
+        assert allele in values["genotype"]
+    assert stats["harvested"] in values["harvest_findings"]
+
+
+@pytest.mark.parametrize("slug", GENOTYPE_SPECS)
+def test_papers_citing_several_stocks_agree_with_the_harvest_statistics(slug):
+    """The list a run is told to read first is counted twice, by two routes."""
+    model = research.get_model(read_spec(slug)["model"])
+    stats = json.loads((DATA / "corpus" / model.id / "stats.json").read_text())
+    several = research.papers_citing_several_stocks(model)
+    assert len(several) == stats["papers_citing_more_than_one_stock"]
+    findings = research.genotype_harvest_findings(model)
+    for row in several:
+        assert f"PMID:{row['pmid']}" in findings
+
+
+def test_a_genotype_spec_has_no_single_stock_to_resolve():
+    with pytest.raises(SystemExit) as excinfo:
+        research.resolve_strain({"model": "5xfad"})
+    assert "genotype-level" in str(excinfo.value)
+
+
+@pytest.mark.parametrize("slug", STOCK_SPECS)
 def test_stock_is_a_real_identifier_and_a_strain_of_the_model(slug):
     spec = read_spec(slug)
     assert STOCK_ID.match(str(spec["stock"])), f"{spec['stock']!r} is not of the form MMRRC:034848-JAX"
@@ -108,7 +166,7 @@ def test_stock_is_a_real_identifier_and_a_strain_of_the_model(slug):
     assert strain in model.strains
 
 
-@pytest.mark.parametrize("slug", SPECS)
+@pytest.mark.parametrize("slug", STOCK_SPECS)
 def test_catalogue_url_carries_this_strains_own_number(slug):
     """A URL built from the wrong number links to another strain and looks right."""
     _, strain = research.resolve_strain(read_spec(slug))
@@ -130,7 +188,7 @@ def test_every_candidate_node_resolves_in_the_indexed_entry(slug):
     assert not unresolved, f"{slug}: not a node of {spec['entry']}: {'; '.join(unresolved)}"
 
 
-@pytest.mark.parametrize("slug", SPECS)
+@pytest.mark.parametrize("slug", STOCK_SPECS)
 def test_harvest_findings_quote_the_harvest_and_not_the_spec(slug):
     """Section 1's counts must come from data/corpus, which the spec cannot set."""
     spec = research.load_spec(slug)
@@ -167,10 +225,12 @@ def test_spec_overriding_a_derived_value_is_refused(tmp_path, monkeypatch):
     monkeypatch.setattr(research, "SPECS", tmp_path)
     spec = {k: "x" for k in research.REQUIRED}
     spec |= {"model": "5xfad", "stock": "MMRRC:034848-JAX", "harvest_findings": "none to speak of"}
+    spec["stocks_and_backgrounds"] = "just the one"
     (tmp_path / "overriding.yaml").write_text(yaml.safe_dump(spec))
     with pytest.raises(SystemExit) as excinfo:
         research.load_spec("overriding")
     assert "harvest_findings" in str(excinfo.value)
+    assert "stocks_and_backgrounds" in str(excinfo.value)
 
 
 def test_a_stock_that_is_not_a_strain_of_the_model_is_refused():
