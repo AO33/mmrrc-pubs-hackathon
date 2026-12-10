@@ -72,8 +72,14 @@ def curated_models() -> list[str]:
     return sorted(p.name for p in KB.iterdir() if p.is_dir() and files(p.name)) if KB.exists() else []
 
 
-def load_file(path: Path) -> dict:
-    return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+def load_file(path: Path, strict: bool = True) -> dict:
+    """A curated file. With ``strict=False`` a file that is not valid YAML reads as empty."""
+    try:
+        return yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        if strict:
+            raise
+        return {}
 
 
 # ---------------------------------------------------------------- validation
@@ -100,7 +106,12 @@ def quote_origin(snippet: str, record_text: str, statements: list[dict]) -> str:
 
 def validate_file(path: Path, model: Model, ontology: mp.Ontology, online: bool = True) -> dict:
     """Check one curated file. Returns errors, warnings and counts."""
-    data = load_file(path)
+    try:
+        data = load_file(path)
+    except yaml.YAMLError as error:  # a half-written file is a failed check, not a crash
+        problem = " ".join(str(error).split())[:200]
+        empty = dict.fromkeys(("annotations", "papers_annotated", "papers_without_phenotype", "papers_in_part", "observations"), 0)
+        return {"file": str(path.relative_to(ROOT)), "errors": [f"file: not valid YAML: {problem}"], "warnings": [], "counts": empty}
     errors = _schema_errors(data)
     warnings: list[str] = []
     part = path.stem
@@ -328,7 +339,7 @@ def build_rows(model: Model, catalog: dict[int, dict], ontology: mp.Ontology) ->
     # -- curated: literature abstracts and the catalog's free text
     mgi_terms = {ontology.primary(m["mp_id"]) for m in mgi_rows}
     for path in files(model.id):
-        for a in load_file(path).get("annotations") or []:
+        for a in load_file(path, strict=False).get("annotations") or []:
             ref = str(a.get("reference", ""))
             is_catalog = ref.startswith("MMRRC:")
             row = base(
@@ -423,11 +434,66 @@ def _scope(row: dict) -> str:
     return "genotype:" + _norm_name(row["genotype"])
 
 
+# Strain families, to tell a different background from a different spelling of the same one.
+FAMILIES = [
+    ("C57BL/6", r"c57\W{0,2}bl\W{0,2}6|\bb6|c57bl|\bbl/?6"),
+    ("SJL", r"sjl"),
+    ("C3H", r"c3h|b6[;.]?c3|c3[;.]?b6|\bc3\b"),
+    ("129", r"129"),
+    ("FVB", r"fvb"),
+    ("BALB/c", r"balb"),
+    ("DBA/2", r"\bdba|\bd2\b"),
+    ("CBA", r"\bcba"),
+    ("outbred", r"\bcd-?1\b|\bicr\b|swiss"),
+    ("NOD", r"\bnod\b"),
+    ("SAMP8", r"samp8"),
+    ("BXD", r"bxd"),
+]
+SUBSTRAIN = re.compile(r"c57bl/6(j|n[a-z]*)|\bb6(j|n[a-z]*)\b")
+INFERRED_BASIS = ("strains named in the full text", "catalog background of the stock")
+
+
+def background_families(text: str) -> frozenset[str]:
+    low = text.lower()
+    return frozenset(name for name, pattern in FAMILIES if re.search(pattern, low))
+
+
+def _substrains(text: str) -> frozenset[str]:
+    """C57BL/6 substrain letters a background names: J, or N for any N line."""
+    return frozenset("J" if (m.group(1) or m.group(2)) == "j" else "N" for m in SUBSTRAIN.finditer(text.lower()))
+
+
+UNITS = {"day": 1 / 30.4, "d": 1 / 30.4, "week": 7 / 30.4, "wk": 7 / 30.4, "month": 1.0, "mo": 1.0, "year": 12.0, "yr": 12.0}
+WORDS = {w: i for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split(), 1)} | {"eighteen": 18, "twenty": 20}
+AGE = re.compile(
+    r"(\d+(?:\.\d+)?|" + "|".join(WORDS) + r")(?:\s*(?:-|–|to|and)\s*(\d+(?:\.\d+)?))?\s*-?\s*(day|week|wk|month|mo|year|yr|d)s?\b"
+)
+
+
+def age_months(text: str) -> tuple[float, float] | None:
+    """The span of ages a free-text age names, in months, or None when it names none."""
+    low = text.lower()
+    spans = []
+    for match in AGE.finditer(low):
+        first = float(WORDS[match.group(1)]) if match.group(1) in WORDS else float(match.group(1))
+        last = float(match.group(2)) if match.group(2) else first
+        unit = UNITS[match.group(3)]
+        spans += [first * unit, last * unit]
+    for match in re.finditer(r"\b(?:p|postnatal day\s*)(\d+)\b", low):  # postnatal day
+        spans.append(float(match.group(1)) / 30.4)
+    return (round(min(spans), 2), round(max(spans), 2)) if spans else None
+
+
 def _side(rows: list[dict]) -> dict:
     def values(key: str) -> list[str]:
         return sorted({r[key] for r in rows if r[key]})
 
+    # Only a background somebody stated: not one filled in from the stock a paper cites, which says
+    # where the mice came from and not what they were crossed to, and not strain names found by search.
+    reliable = [r["background"] for r in rows if r["background"] and not r["background_basis"].startswith(INFERRED_BASIS)]
     return {
+        "background_families": sorted({"+".join(sorted(f)) for f in map(background_families, reliable) if f}),
+        "substrains": sorted({"+".join(sorted(x)) for x in map(_substrains, reliable) if x}),
         "rows": [
             {k: r[k] for k in ("source", "mp_id", "mp_label", "status", "genotype", "background", "background_basis", "stocks", "sex", "age", "condition", "reference", "url", "authors", "year", "snippet", "note")}
             for r in rows
@@ -463,24 +529,40 @@ def discordance(model: Model, rows: list[dict], ontology: mp.Ontology) -> list[d
         for row in group:
             (absent if row["status"] == "ABSENT" else present)[row["mp_id"]].append(row)
 
-        # the same phenotype reported present and absent
+        # the same phenotype reported present and absent: one candidate per absent finding
+        closeness = {"same": 0, "narrower": 1, "broader": 2}
         for a_id, a_rows in absent.items():
+            related = []
             for p_id, p_rows in present.items():
                 relation = ontology.relation(p_id, a_id)
-                if not relation or p_id == mp.NO_ABNORMAL:
-                    continue
-                kind = {"same": "same term", "narrower": "absent term is broader", "broader": "absent term is narrower"}[relation]
-                out.append(
-                    {
-                        "type": "present_vs_absent",
-                        "strength": "weak" if relation == "broader" else "direct",
-                        "relation": kind,
-                        "scope": scope,
-                        "summary": f"{ontology.label(p_id)} reported present; {ontology.label(a_id)} reported absent",
-                        "side_a": {"label": f"present: {ontology.label(p_id)} ({p_id})", **_side(p_rows)},
-                        "side_b": {"label": f"absent: {ontology.label(a_id)} ({a_id})", **_side(a_rows)},
-                    }
-                )
+                if relation and p_id != mp.NO_ABNORMAL:
+                    related.append((relation, p_id, p_rows))
+            if not related:
+                continue
+            related.sort(key=lambda x: (closeness[x[0]], ontology.label(x[1])))
+            best = related[0][0]
+            others = [ontology.label(p) for rel, p, _ in related if rel != "same"]
+            label = ontology.label(a_id)
+            if best == "same":
+                summary = f"{label}: reported present and absent"
+                if others:
+                    summary += f" (and {len(others)} related finding{'s' if len(others) != 1 else ''} present)"
+            elif best == "narrower":
+                summary = f"{label} reported absent; more specific findings present: {', '.join(others[:3])}" + (" ..." if len(others) > 3 else "")
+            else:
+                summary = f"{label} reported absent; only broader findings present: {', '.join(others[:3])}" + (" ..." if len(others) > 3 else "")
+            out.append(
+                {
+                    "type": "present_vs_absent",
+                    "strength": "weak" if best == "broader" else "direct",
+                    "relation": {"same": "same term", "narrower": "absent term is broader", "broader": "absent term is narrower"}[best],
+                    "scope": scope,
+                    "summary": summary,
+                    "present_terms": [{"mp_id": p, "mp_label": ontology.label(p), "relation": rel, "rows": len(rs)} for rel, p, rs in related],
+                    "side_a": {"label": "present" + (f": {label} ({a_id})" if best == "same" and not others else ""), **_side([r for _, _, rs in related for r in rs])},
+                    "side_b": {"label": f"absent: {label} ({a_id})", **_side(a_rows)},
+                }
+            )
 
         # opposite directions of the same measure
         labels = {ontology.label(t): t for t in present}
@@ -522,20 +604,52 @@ def discordance(model: Model, rows: list[dict], ontology: mp.Ontology) -> list[d
     for item in out:
         a, b = item["side_a"], item["side_b"]
         differs = []
-        for key, name in (("backgrounds", "background"), ("stocks", "stock"), ("sexes", "sex"), ("genotypes", "genotype")):
+        for key, name in (("background_families", "background"), ("stocks", "stock"), ("sexes", "sex"), ("genotypes", "genotype")):
             if a[key] and b[key] and not set(a[key]) & set(b[key]):
                 differs.append(name)
+        if "background" not in differs and a["substrains"] and b["substrains"] and not set(a["substrains"]) & set(b["substrains"]):
+            differs.append("substrain")
         item["sides_differ_in"] = differs
         item["sources"] = sorted(set(a["sources"]) | set(b["sources"]))
         refs_a, refs_b = {r["reference"] for r in a["rows"]}, {r["reference"] for r in b["rows"]}
         # One paper reporting both directions in the same mice is two measurements, not a conflict.
         if item["type"] == "opposite_direction" and refs_a == refs_b and len(refs_a) == 1 and not differs:
             continue
+        item["explained_by"], item["triage"] = _triage(item)
         kept.append(item)
     out = kept
-    rank = {"direct": 0, "context": 1, "weak": 2}
-    out.sort(key=lambda d: (rank[d["strength"]], d["type"], d["summary"]))
+    out.sort(key=lambda d: (TRIAGE.index(d["triage"]), d["type"], d["summary"]))
     return out
+
+
+TRIAGE = ["read first", "read", "context", "weak", "probably explained", "other allele"]
+
+
+def _triage(item: dict) -> tuple[list[str], str]:
+    """Ordinary explanations a candidate has, and how soon it deserves a reader."""
+    a, b = item["side_a"], item["side_b"]
+    hints = []
+    refs_a, refs_b = {r["reference"] for r in a["rows"]}, {r["reference"] for r in b["rows"]}
+    if refs_a == refs_b and len(refs_a) == 1:
+        hints.append("one paper reports both sides (two ages, sexes or conditions of one study)")
+    if item["type"] == "present_vs_absent":
+        absent = [age_months(r["age"]) for r in b["rows"]]
+        present = [x for x in (age_months(r["age"]) for r in a["rows"]) if x]
+        if absent and all(absent) and present:
+            oldest_absent, youngest_present = max(hi for _, hi in absent), min(lo for lo, _ in present)
+            if oldest_absent < youngest_present:
+                hints.append(f"absent only up to {oldest_absent:g} months, present from {youngest_present:g} months: an age of onset")
+    if item["type"] == "impc_not_significant":
+        return hints, "other allele"
+    if hints:
+        return hints, "probably explained"
+    if item["strength"] == "weak":
+        return hints, "weak"
+    if item["strength"] == "context":
+        return hints, "context"
+    if {"background", "substrain", "stock"} & set(item["sides_differ_in"]):
+        return hints, "read first"
+    return hints, "read"
 
 
 def _impc_not_significant(model: Model, rows: list[dict], ontology: mp.Ontology) -> list[dict]:
@@ -648,7 +762,7 @@ def summarise(model: Model, rows: list[dict], candidates: list[dict], catalog: d
 def observations_of(model_id: str) -> list[dict]:
     out = []
     for path in files(model_id):
-        for obs in load_file(path).get("observations") or []:
+        for obs in load_file(path, strict=False).get("observations") or []:
             out.append({**obs, "part": path.stem})
     return out
 
@@ -662,11 +776,7 @@ def check(model: Model, part: str, online: bool = True) -> bool:
     if not path.exists():
         print(f"[{model.id}] {path.relative_to(ROOT)} does not exist")
         return False
-    try:
-        result = validate_file(path, model, mp.load(online=online), online=online)
-    except yaml.YAMLError as error:
-        print(f"[{model.id}] {path.name}: not valid YAML: {error}")
-        return False
+    result = validate_file(path, model, mp.load(online=online), online=online)
     counts = result["counts"]
     print(
         f"[{model.id}] {path.name}: {counts['annotations']} annotations from {counts['papers_annotated']} papers, "

@@ -1,1 +1,761 @@
-[]
+[
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Both catalog records say that intraneuronal Abeta-42, amyloid deposition and gliosis are \"not as robust\" on the congenic C57BL/6J stock (034848) as on the B6SJL hybrid stock (034840), by MMRRC's own observation. No ages or measures are given for the congenic; this rests on one sentence of catalog text.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0002183"
+  ],
+  "references": [
+   "MMRRC:034848-JAX",
+   "MMRRC:034840-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Cognition on the congenic C57BL/6J stock (034848). The full text of PMID:34366832 (sentence printed in the pack; its abstract gives no result, so there is no row) says it \"did not see consistent cognitive impairment\" at 6 or 12 months and suggests earlier deficits may be assay-specific. Other papers citing the same stock report spatial cognitive impairments (PMID:27453234), cognitive impairment (PMID:34998934) and altered Y-maze performance at 6 months (PMID:37186836), and the 034848 catalog text repeats the hybrid-stock sentence on Y-maze memory impairment.",
+  "phenotypes": [
+   "MP:0014114",
+   "MP:0002063",
+   "MP:0001463"
+  ],
+  "references": [
+   "PMID:34366832",
+   "PMID:27453234",
+   "PMID:34998934",
+   "PMID:37186836",
+   "MMRRC:034848-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Onset of the memory deficit. PMID:23316765 gives memory deficits \"by 4 months\" and PMID:17021169 a Y-maze impairment, but PMID:25942043 describes 5XFAD mice at 4-5 months as retaining \"normal mnemonic function\" in the spontaneous alternation Y-maze. The latter colony was maintained on C57Bl/6 (Taconic) breeders, while the same laboratory's PMID:20886088 used B6/SJL-hybrid hemizygotes crossed to C57BL/6 and found Y-maze deficits at 6 months; so age (4-5 versus 6 months) and background both differ. PMID:25697701 finds no memory or motor deficit at 2 months and clear deficits at 5 months.",
+  "phenotypes": [
+   "MP:0002063",
+   "MP:0014370",
+   "MP:0001463"
+  ],
+  "references": [
+   "PMID:23316765",
+   "PMID:17021169",
+   "PMID:25942043",
+   "PMID:20886088",
+   "PMID:25697701"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Direction of the anxiety phenotype. PMID:20619937 reports reduced anxiety in the elevated plus maze, and PMID:25697701 \"alterations in anxiety behavior\" at 2 months (curated by MGI as decreased anxiety), whereas PMID:33839232 says a prebiotic \"attenuated the anxiety- and obsessive-like behaviors\" of 5xFAD mice, which implies increased anxiety at baseline. The second side rests on one treatment-effect clause; test, age and background are not in the abstracts.",
+  "phenotypes": [
+   "MP:0001364",
+   "MP:0001363",
+   "MP:0001362"
+  ],
+  "references": [
+   "PMID:20619937",
+   "PMID:25697701",
+   "PMID:33839232"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Breeding scheme. PMID:39837326 finds a 2-fold higher plaque burden when the transgene comes from the father than from the mother, in several colonies, and suggests imprinting of the Thy1.2 promoter. The 034848 catalog text says the JAX distribution colony mixed both directions of cross from 2019 and moved to C57BL/6J females x hemizygous males in 2025 (about 75% of units by June 2025), so mice of the same stock from different years may differ in plaque load for this reason.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:39837326",
+   "MMRRC:034848-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "The 034848 catalog text calls the parental-origin effect on plaque burden \"comparable with the known sex dimorphism of the 5xFAD model\", so plaque burden differs by sex; the direction is not given and this rests on one sentence. PMID:24650793 reports a larger plaque reduction by GW4869 in males than in females, which is a treatment response, not a baseline difference.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "MMRRC:034848-JAX",
+   "PMID:24650793"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Transgene dosage. PMID:25697701 reports that homozygous mice have more intraneuronal Abeta, higher soluble and insoluble Abeta, faster amyloid pathology and earlier, aggravated motor and spatial reference memory deficits than heterozygous mice (\"gene-dosage effect\"). Most other abstracts of this part do not state zygosity.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0021150",
+   "MP:0008414",
+   "MP:0002066"
+  ],
+  "references": [
+   "PMID:25697701"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Motor phenotype. Absent at 2 months and evident at 5 months (PMID:25697701), \"age-dependent\" with spinal cord pathology and axonopathy (PMID:20619937), and broad motor deficits with reduced open-field locomotion in 11-13-month-old females (PMID:28890389). PMID:28035935 reports unchanged locomotion in males at the ages it tested (not given in the abstract), so the absent/present pair on locomotion differs in sex and probably in age.",
+  "phenotypes": [
+   "MP:0002066",
+   "MP:0001402",
+   "MP:0001392"
+  ],
+  "references": [
+   "PMID:25697701",
+   "PMID:20619937",
+   "PMID:28890389",
+   "PMID:28035935"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Functional deficits precede structural decay. PMID:24055684 finds pre- and postsynaptic defects of layer 5 neurons at 8-12 weeks while the neurons are still structurally sound before 14 weeks, with axonal dystrophy and spine loss at 4-6 months and neuron loss by 12 months. PMID:19026746 finds remote memory failing well before hippocampal transmission, LTP and contextual memory. PMID:23316765 puts significant neuron loss at 9 months.",
+  "phenotypes": [
+   "MP:0002206",
+   "MP:0009969",
+   "MP:0003241",
+   "MP:0001468",
+   "MP:0008948"
+  ],
+  "references": [
+   "PMID:24055684",
+   "PMID:19026746",
+   "PMID:23316765"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Extent of neuron loss. PMID:20619937 finds loss confined to cortical layer 5, with the overall neuron number of hippocampus and total frontal cortex unaffected. PMID:17021169 and PMID:17258906 report neuron loss in cortex and subiculum (MGI curates abnormal hippocampus and subiculum morphology), and PMID:20886088 septohippocampal cholinergic neuron loss. This may be a matter of region (subiculum and septum versus the whole hippocampus) rather than a conflict; the abstracts do not give backgrounds or ages for both sides.",
+  "phenotypes": [
+   "MP:0003240",
+   "MP:0008287",
+   "MP:0003241",
+   "MP:0009974",
+   "MP:0015017"
+  ],
+  "references": [
+   "PMID:20619937",
+   "PMID:17021169",
+   "PMID:17258906",
+   "PMID:20886088"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Swimming. The abstract of PMID:25697701 says homozygous mice showed \"no difference in the swimming performance\" in the water maze despite motor deficits, yet the MGI annotations printed for the same paper list impaired swimming for the homozygous genotype (possibly a normal-phenotype annotation whose qualifier is not shown). PMID:28890389 reports a slower swim speed in 11-13-month-old females. Relevant to reading water-maze results.",
+  "phenotypes": [
+   "MP:0001522"
+  ],
+  "references": [
+   "PMID:25697701",
+   "PMID:28890389"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Which stock a paper really used is often between the two catalog stocks. PMID:24650793 and PMID:20886088 crossed B6SJL-hybrid 5XFAD mice to C57BL/6; PMID:25942043 maintained the line on C57Bl/6 (Taconic) breeders; PMID:32999463 backcrossed stock 034840 to C57BL/6J for at least 5 generations; PMID:24055684 names a congenic \"B6.Cg-\" strain but gives stock number 006554, which the pack assigns to the B6;SJL stock 034840. Their phenotypes should not be assigned to either catalog background without checking the full text.",
+  "references": [
+   "PMID:24650793",
+   "PMID:20886088",
+   "PMID:25942043",
+   "PMID:32999463",
+   "PMID:24055684"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Differences between the two stocks that the catalog states apart from the transgene. The B6;SJL stock (034840) segregates the retinal degeneration allele Pde6b rd1 and the SJL-derived Trem2 S148E variant, so individual mice differ at both loci; the congenic (034848) carries neither. Only the 034840 record notes that males are very aggressive and that breeders need enrichment to reduce aggression and pre-wean loss. The text gives no phenotype comparison for any of these and does not say whether the aggression comes from the transgene or the background.",
+  "phenotypes": [
+   "MP:0001354"
+  ],
+  "references": [
+   "MMRRC:034840-JAX",
+   "MMRRC:034848-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Age at which amyloid deposits appear. PMID:29427384 finds no abnormal Abeta deposition at 1 month, and PMID:30291623 calls 2 months \"prior to observable plaque deposition\" in the hippocampus. The review PMID:38928472 puts deposits \"by the age of 2 months\", and the full text of the review PMID:38462606 (line printed in the pack) says that on C57BL6 plaques appear \"as early as 16 days of age\". Region and background differ or are not given (PMID:29427384 states no background); the two early absences each rest on one sentence.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:29427384",
+   "PMID:30291623",
+   "PMID:38928472",
+   "PMID:38462606"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Onset of the cognitive deficit. PMID:29427384 reports spatial memory deficits in the water maze at 1 month, before any amyloid deposition. PMID:34366774 and PMID:40467855 (both stock 034848, C57BL/6J) find cognition intact at 4 months although plaques are present, with deficits at 6 months and at 8-9 months respectively; PMID:36899916 dates the onset to 6 months and PMID:33164928 to \"older ages\". The review PMID:38928472 says laboratories are \"often contradictory\" on onset age and blames animals, husbandry and test settings. PMID:29427384 does not state its stock or background.",
+  "phenotypes": [
+   "MP:0014114",
+   "MP:0008414",
+   "MP:0014370"
+  ],
+  "references": [
+   "PMID:29427384",
+   "PMID:34366774",
+   "PMID:40467855",
+   "PMID:36899916",
+   "PMID:33164928",
+   "PMID:38928472"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Delay on C57BL/6. The full text of PMID:33164928 (line in the pack) cites a report that 5xFAD mice on C57BL/6 show pathology and cognitive impairment \"approximately 2-4 months later\" than the original B6/SJL hybrid. Within this part the congenic C57BL/6J papers place cognitive deficits at 6 months (PMID:34366774) or 8-9 months (PMID:40467855), while PMID:35026701 and PMID:32317025 (both citing the B6;SJL stock, though the first calls its mice congenic C57BL6) report water-maze deficits at 6 and 9 months. No paper here compares the two backgrounds directly.",
+  "phenotypes": [
+   "MP:0014114",
+   "MP:0001463",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:33164928",
+   "PMID:34366774",
+   "PMID:40467855",
+   "PMID:35026701",
+   "PMID:32317025"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "No behavioral deficit on the hybrid stock. PMID:28089846 (stock 034840, B6SJL, males per the full text) tested two cohorts up to about 6.5 and 9.5 months in \"an array of behavioral tasks\" and states that \"Behavioral deficits were not observed for 5XFAD mice\". On the same stock or background PMID:32317025 reports spatial learning memory loss at 9 months, PMID:24655396 abnormal social and plus-maze behavior, and PMID:30426678 motor impairment from 9-10 months. The negative rests on one sentence and the tasks are not named.",
+  "phenotypes": [
+   "MP:0004924",
+   "MP:0001463",
+   "MP:0001405"
+  ],
+  "references": [
+   "PMID:28089846",
+   "PMID:32317025",
+   "PMID:24655396",
+   "PMID:30426678"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Direction of locomotor activity. On C57BL/6J, PMID:34864660 reports hyperactivity in both sexes at 5 months and PMID:40467855 increased locomotor activity (with lower body weight and higher energy expenditure) by 11 months. On the C57BL/6 x SJL hybrid, PMID:30426678 reports reduced rearing at 9-10 months and reduced open-field locomotion at 12-13 months. Background, age and assay all differ; lower body weight is common to both backgrounds.",
+  "phenotypes": [
+   "MP:0001399",
+   "MP:0001402",
+   "MP:0002757",
+   "MP:0001262"
+  ],
+  "references": [
+   "PMID:34864660",
+   "PMID:40467855",
+   "PMID:30426678"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Plus-maze phenotype and anxiety. PMID:24655396 (B6SJLF1) replicates the plus-maze result that \"a recent study\" read as lower anxiety, but concludes that it \"did not reflect reduced anxiety\": the transgenics avoid the closed arms, and stop doing so once their whiskers are snipped. The abstract does not name the earlier study; PMID:20619937 in part 1 of the pack reports reduced anxiety in its title. The measure agrees; the interpretation, and so the MP term, does not.",
+  "phenotypes": [
+   "MP:0001364",
+   "MP:0001362"
+  ],
+  "references": [
+   "PMID:24655396",
+   "PMID:20619937"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Retinal thickness in stock 034848 (no Pde6b rd1). PMID:34366774 finds a thicker outer nuclear layer at 4 months and an \"abnormally thick\" retina at 6 months. PMID:38822433 finds the inner retina and superior outer retina thinner at 4 months, and PMID:32903645 a thinner nerve fiber layer at 6-17 months with a thicker inner plexiform layer at 6 months. On function, PMID:38822433 reports lower contrast sensitivity at 4 months (B6J only) where PMID:34366774 calls the 4-month retina \"generally normal\" with visual behavior impaired at 6 months; both PMID:32903645 and PMID:34366774 find reduced ganglion cell light responses at 6 months, the latter with \"relatively normal\" full-field and pattern ERG. Layers and methods differ between the three papers.",
+  "phenotypes": [
+   "MP:0011964",
+   "MP:0008517",
+   "MP:0014248",
+   "MP:0014265",
+   "MP:0003727",
+   "MP:0011831",
+   "MP:0005551"
+  ],
+  "references": [
+   "PMID:34366774",
+   "PMID:38822433",
+   "PMID:32903645"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Nnt substrain difference. PMID:38822433 compares 5xFAD on C57BL/6J (Nnt-null, stock 034848) with 5xFAD on C57BL/6NTac (Nnt-intact): contrast sensitivity is lower than wild type only on B6J, while the OCT signs of abnormal rod energy use are present on both. The abstract concludes that the latter are unrelated to the presence of Nnt.",
+  "phenotypes": [
+   "MP:0011831",
+   "MP:0005253"
+  ],
+  "references": [
+   "PMID:38822433"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Alleles carried in from SJL on the hybrid stock. PMID:34366774 says an earlier report of retinal changes preceding brain changes \"has been questioned because of the involvement of the retinal degeneration allele Pde6brd1\"; it, PMID:32903645 and PMID:40467855 therefore use stock 034848, described as free of Pde6b rd1. PMID:30426678 notes that on the C57BL/6 x SJL hybrid some mice are homozygous for Dysf im, which causes muscle weakness in SJL, and finds it has only \"small effects\" on the motor phenotype.",
+  "phenotypes": [
+   "MP:0009619",
+   "MP:0010053",
+   "MP:0001405"
+  ],
+  "references": [
+   "PMID:34366774",
+   "PMID:32903645",
+   "PMID:40467855",
+   "PMID:30426678"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Background modifies motor decline and the proteome. In the AD-BXD panel (F1 of stock 034848 females and BXD males) PMID:31381246 finds that decline in coordination, balance and vestibular function varies \"significantly across the panel\", is worse in females, and is not correlated with cognitive decline. PMID:37901791 (preprint PMID:37398142) finds that a DBA/2J F1 background changes 5XFAD-related protein modules for GABA synaptic signaling and mitochondrial membrane, but not the synapse/signaling and lysosome/stress modules closest to human disease.",
+  "phenotypes": [
+   "MP:0001405",
+   "MP:0001525"
+  ],
+  "references": [
+   "PMID:31381246",
+   "PMID:37901791",
+   "PMID:37398142"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Vascular phenotype on C57BL/6J. PMID:41618410 states that the reliability of 5XFAD on C57BL/6J for vascular dysfunction and blood-brain barrier alterations \"has been questioned due to conflicting reports\", a variation \"often attributed to the previously documented protective nature of the C57BL/6J background and loss of genetic background diversity\". The paper itself reports only endothelial transcriptome changes at 12 months, so there is no row; this is the paper's account of the literature.",
+  "phenotypes": [
+   "MP:0005167"
+  ],
+  "references": [
+   "PMID:41618410"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Stock number and stated background do not agree (provenance only, no phenotype compared). PMID:35026701 describes its mice as on \"a congenic C57BL6 background\" but gives stock number 006554, which the pack resolves to 034840 (B6;SJL). PMID:38365827 gives the B6.Cg strain name and \"All mice are on the C57BL/6 background\" with MMRRC #034840-JAX. PMID:28302071 names both stock 034848 (C57BL/6J congenic) and IMSR_JAX:006554 hemizygotes mated to C57BL/6J for its colony, which appears to be the colony of PMID:30291623 (same first author, ages and tissue; the pack does not say so outright). For these papers the catalog background of the cited stock may not be the background of the mice studied.",
+  "references": [
+   "PMID:35026701",
+   "PMID:38365827",
+   "PMID:28302071",
+   "PMID:30291623"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Colonies taken from stock 034848 and then kept on another C57BL/6 source (provenance only). PMID:33164928: crossed to C57BL/6Tac and maintained for 20+ generations since 2012; PMID:31322556: congenic on C57BL/6 from Charles River over ten generations; PMID:34366774: bred to C57BL/6J females from Guangdong Medical Lab Animal Center; PMID:39216535: bred to C57BL/6J (TCP) females. PMID:37304021 crossed the congenic to CBA/CaJ so that the early hearing loss of C57BL/6J would not mask the auditory phenotype, so its hearing rows are from CBA x B6 F1 mice. PMID:38822433 studied a 5xFAD line on C57BL/6NTac obtained from another laboratory next to stock 034848. None of these papers compares its colony with the repository stock.",
+  "phenotypes": [
+   "MP:0006325"
+  ],
+  "references": [
+   "PMID:33164928",
+   "PMID:31322556",
+   "PMID:34366774",
+   "PMID:39216535",
+   "PMID:37304021",
+   "PMID:38822433"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Females have more amyloid and inflammation. Higher plaque density in females at every age, still rising after 14 months when males plateau after 10 (PMID:24586789, B6SJL); more amyloid deposition in female hippocampus and entorhinal cortex (PMID:36899916); higher APP, amyloid-beta and inflammation in females at 5 months (PMID:34864660, C57BL/6J); inflammatory expression changes from 3 months in females with \"no clear trend\" in males through 5 months (PMID:31322556); faster microglial morphological shift in females (PMID:36180790). PMID:30291623 finds the transgenes \"more highly expressed in female 5XFAD mice\", which it offers as a partial explanation.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0021150",
+   "MP:0001847",
+   "MP:0000136"
+  ],
+  "references": [
+   "PMID:24586789",
+   "PMID:36899916",
+   "PMID:34864660",
+   "PMID:31322556",
+   "PMID:36180790",
+   "PMID:30291623"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Behavior by sex. At 5 months on C57BL/6J only females show (\"subtle\") deficits in object and social exploration, while hyperactivity is seen in both sexes (PMID:34864660). For motor decline the papers differ: females decline more than males in the AD-BXD F1 panel (PMID:31381246), whereas on the C57BL/6 x SJL hybrid \"the development of motor dysfunction was similar in male and female mice\" (PMID:30426678).",
+  "phenotypes": [
+   "MP:0003461",
+   "MP:0001360",
+   "MP:0001405",
+   "MP:0001525"
+  ],
+  "references": [
+   "PMID:34864660",
+   "PMID:31381246",
+   "PMID:30426678"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Motor phenotype is late and stepwise on the C57BL/6 x SJL hybrid (PMID:30426678, tested from 3 to 16 months): lower body weight, less rearing and rotarod impairment at 9-10 months, less locomotion and impaired balance at 12-13 months, weaker grip at 15-16 months. PMID:31381246 likewise describes the motor decline of the AD-BXD panel as age-related.",
+  "phenotypes": [
+   "MP:0001405",
+   "MP:0001525",
+   "MP:0001402",
+   "MP:0010053"
+  ],
+  "references": [
+   "PMID:30426678",
+   "PMID:31381246"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Retinal dysfunction moves from inner to outer retina with age (PMID:32903645): ganglion cell responses are reduced from 6 months, outer retinal function only at 17 months. PMID:34366774 finds structural change at 4 months before functional loss at 6 months, in retina as in brain.",
+  "phenotypes": [
+   "MP:0005551",
+   "MP:0008517"
+  ],
+  "references": [
+   "PMID:32903645",
+   "PMID:34366774"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Auditory changes follow an order (PMID:37304021): increased central gain first, then reduced ABR wave I amplitude and hearing loss, then deficits in hearing in noise in aging mice; ages are not given in the abstract.",
+  "phenotypes": [
+   "MP:0006325",
+   "MP:0031671"
+  ],
+  "references": [
+   "PMID:37304021"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Stress unmasks the cognitive deficit. On congenic C57BL/6J, 4-month-old hemizygotes are cognitively intact, but after 10 days of chronic social isolation-unpredictable stress they show cognitive deficits and more Abeta in medial prefrontal cortex, hippocampus and entorhinal cortex; stressed wild-type littermates do not change (PMID:40467855). The same abstract notes that cognitive phenotyping of AD models \"has yielded inconsistent results\".",
+  "phenotypes": [
+   "MP:0014114",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:40467855"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Myelin and metabolic changes are reported before plaques or with little proteome change: demyelination at 1 month before Abeta deposition (PMID:29427384), and impaired synaptic mitochondrial function, reduced astrocyte TCA activity and increased excitatory signaling in the hippocampus at early stages of amyloid pathology (PMID:34657143, B6/SJLF1J). PMID:33164928 finds resting neuronal calcium reduced rather than elevated, which its authors call surprising.",
+  "phenotypes": [
+   "MP:0000921",
+   "MP:0006036",
+   "MP:0004231"
+  ],
+  "references": [
+   "PMID:29427384",
+   "PMID:34657143",
+   "PMID:33164928"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Transgene dosage. PMID:37717663 compared heterozygous and homozygous 5xFAD mice of both sexes at 5 and 12 months: both had hippocampal Abeta accumulation and neuroinflammation at 5 months, but \"only HZ mice showed cognitive impairment in the Y-maze and Morris water maze tests, worsening with age\". The two zygosities also differed in circulating hormones, gut microbiota composition and intestinal barrier proteins. Background and stock are not in the abstract.",
+  "phenotypes": [
+   "MP:0002063",
+   "MP:0021150",
+   "MP:0001847"
+  ],
+  "references": [
+   "PMID:37717663"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Both catalog records say the homozygote phenotype \"is expected to be similar to\" the hemizygote phenotype and list \"memory impairment in the Y-maze test\" for the model. PMID:37717663 found cognitive impairment in the Y-maze and Morris water maze only in homozygotes, and none in heterozygotes at 5 months (12 months was also tested). The catalog gives no age for the Y-maze deficit and the paper's abstract gives no background, so this rests on one sentence on each side.",
+  "phenotypes": [
+   "MP:0002063",
+   "MP:0001463"
+  ],
+  "references": [
+   "PMID:37717663",
+   "MMRRC:034840-JAX",
+   "MMRRC:034848-JAX"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Whether hemizygous mice are cognitively impaired, and from when. Absent: PMID:35745661 (no cognitive deficit at 4 months; Jackson 5XFAD colony crossed to C57BL/6J) and PMID:37717663 (heterozygotes normal in Y-maze and water maze at 5 months). Present: PMID:35238473 (impaired water-maze learning from 6-9 months, stock 034840 on B6SJL), PMID:35966777 (working and spatial memory deficits at 9 months), PMID:38532486 (9.5-15.5 months, stock 034840), PMID:25884928 (memory impairments at 12 months on C57Bl/6) and treatment papers that name a baseline deficit (PMID:34589894 with stock 034848, PMID:39197546, PMID:37596052, PMID:37967665, PMID:31291963). Age explains much of it; PMID:35238473 itself says that impairments \"are not always replicated and the size of impairments varies considerably across studies\".",
+  "phenotypes": [
+   "MP:0014114",
+   "MP:0002063",
+   "MP:0012307",
+   "MP:0008414"
+  ],
+  "references": [
+   "PMID:35745661",
+   "PMID:37717663",
+   "PMID:35238473",
+   "PMID:35966777",
+   "PMID:38532486",
+   "PMID:25884928",
+   "PMID:34589894",
+   "PMID:39197546",
+   "PMID:37596052",
+   "PMID:37967665",
+   "PMID:31291963"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Learning versus memory in the water maze, same stock (034840, B6SJL). PMID:35238473 found impaired learning at 6-9 months but \"memory impairments were not detected\", and says that performance at 12-15 months is confounded with slower swimming. PMID:38532486 reports \"spatial memory deficits\" at 9.5-15.5 months, shown by escape latency, path length and search strategy, and does not mention swim speed in its abstract. PMID:35966777 also reports spatial memory deficits at 9 months (stock not stated). The measures differ (probe trial versus acquisition), so the reports may agree on the data and differ in the name.",
+  "phenotypes": [
+   "MP:0008414",
+   "MP:0012307",
+   "MP:0001522"
+  ],
+  "references": [
+   "PMID:35238473",
+   "PMID:38532486",
+   "PMID:35966777"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "SJL-derived alleles that segregate in the B6;SJL stock change behavioural and visual readouts independently of the transgenes. PMID:35238473: albino mice (Tyr c, Oca2 p) performed worse than pigmented mice in the water maze. PMID:38532486: the rd1 allele worsened water-maze performance of 5xFAD mice at all ages, without changing learning rate or probe trial outcome. PMID:30353643: mice with retinal degeneration made larger and faster whisker movements, and female 5xFAD mice with rd had lower angular positions. PMID:34277888 and PMID:40537856 genotyped these alleles out before retinal work (the latter Pde6brd1, Pde6brd8, Agouti, Tyr and Oca2). The 034840 catalog text says the stock segregates Pde6b rd1; the congenic 034848 does not carry it.",
+  "phenotypes": [
+   "MP:0012307",
+   "MP:0008414"
+  ],
+  "references": [
+   "PMID:35238473",
+   "PMID:38532486",
+   "PMID:30353643",
+   "PMID:34277888",
+   "PMID:40537856",
+   "MMRRC:034840-JAX"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Retinal thickness. PMID:34277888 (stock 034840, six-month-old females by its full text, OCT): inner and outer retina thinner in the dorsal and temporal quadrants. PMID:41932564 (5xFAD B6SJLF1/J, 2-10 months): \"progressive total retinal thickening\" with a stable inner nuclear layer. PMID:40537856 (retinal degeneration alleles excluded): thicker photoreceptor nuclear layer and inner segments at 8 months by OCT, but fewer photoreceptor nuclei at 4 months and fewer bipolar nuclei from 8 months by histology. PMID:43076485 says DFMO \"preserved retinal thickness\", which would imply thinning, but its abstract does not say whether that was in the 5XFAD cohort or in the Abeta-injected C57BL/6J cohort. Method, retinal region, age and the handling of rd alleles all differ; none of the abstracts explains the opposite directions.",
+  "phenotypes": [
+   "MP:0011965",
+   "MP:0011964",
+   "MP:0008517",
+   "MP:0001327"
+  ],
+  "references": [
+   "PMID:34277888",
+   "PMID:41932564",
+   "PMID:40537856",
+   "PMID:43076485"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Retinal vessels. PMID:34277888 (stock 034840, OCT angiography at six months) reports a significant arterial narrowing and a decreasing trend in capillary density. PMID:40537856 (fundus photography and fluorescein angiography until 15 months) reports that retinal vessel morphology and vessel integrity \"showed no differences between cohorts\". The methods differ in resolution and the abstracts do not discuss each other.",
+  "phenotypes": [
+   "MP:0031142",
+   "MP:0010097"
+  ],
+  "references": [
+   "PMID:34277888",
+   "PMID:40537856"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Abeta and inflammation in the eye. PMID:41511292 found no staining for amyloid plaques or IBA1 in the retina of male 5xFAD mice (B6SJL strain name, about 7 months), while PMID:39316084 describes Abeta deposits along the ocular glymphatic system (optic nerve sheath, axon, perivascular space) in 5xFAD mice it names as the B6.Cg congenic, and PMID:40537856 attributes retinal changes to chronic Abeta exposure. PMID:43076485 and PMID:41932564 report retinal gliosis (gliosis markers, GFAP). The compartments (retina versus optic nerve) and markers (IBA1 versus GFAP) differ, and PMID:41511292 had no wild-type group.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0009392"
+  ],
+  "references": [
+   "PMID:41511292",
+   "PMID:39316084",
+   "PMID:40537856",
+   "PMID:43076485",
+   "PMID:41932564"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Blood-brain barrier. PMID:38532486 (stock 034840, males by its full text) saw no significant difference from wild type in dextran leakage or vessel diameter at 9.5 and 15.5 months, and notes that smaller markers may be needed to detect subtle changes. PMID:36494892 reports that exercise \"rescues blood-brain barrier function in 5XFAD mice\", which implies an impaired barrier at baseline (its wild types were C57BL/6J); that side is an implication of a title, so there is no row for it.",
+  "phenotypes": [
+   "MP:0031384"
+  ],
+  "references": [
+   "PMID:38532486",
+   "PMID:36494892"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only: several papers used mice that are neither catalog stock as distributed, or compared transgenics with controls of another background. PMID:35745661 maintained Jackson 5XFAD mice by crossing with C57BL/6J, and PMID:33924322 crossbred the B6SJL-Tg stock onto C57BL/6J (generations not given). PMID:25884928 used hemizygotes \"on C57Bl/6 background\" and reports robust amyloid, memory deficits and cholinergic neuron loss at 12 months. PMID:37480622 bought B6SJL-Tg mice and compared them with C57Bl/6 wild types (same strain name in PMID:25720409); PMID:43076485 and PMID:36494892 used C57BL/6J mice as controls without stating the background of their 5XFAD mice. The EFAD line (5xFAD with human APOE alleles; PMID:31461505, PMID:25871877, PMID:35843109, PMID:31861986, PMID:32117315) is called a C57BL/6 model in the full-text line of PMID:31461505. No abstract reports a difference due to background.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0014114"
+  ],
+  "references": [
+   "PMID:35745661",
+   "PMID:33924322",
+   "PMID:25884928",
+   "PMID:37480622",
+   "PMID:25720409",
+   "PMID:43076485",
+   "PMID:36494892",
+   "PMID:31461505"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Baseline phenotypes that differ by sex. PMID:40537856: weight reduction of 5xFAD mice was more pronounced in females. PMID:35238473: reversal learning impairments were more pronounced in females than males, and females performed worse overall in the water maze. PMID:30353643: females made larger and faster whisker movements overall, and female 5xFAD mice with rd had lower angular positions. PMID:24786328: females of both genotypes did better than males in an olfactory working memory task; the abstract mentions no difference between genotypes.",
+  "phenotypes": [
+   "MP:0001262",
+   "MP:0014115"
+  ],
+  "references": [
+   "PMID:40537856",
+   "PMID:35238473",
+   "PMID:30353643",
+   "PMID:24786328"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Sex-dependent modifier, not a baseline difference: PMID:31421203 reports that hemizygous deletion of p35 increased cortical Abeta plaque load in male 5xFAD mice but not in females, with sexually dimorphic effects on Iba1 and GFAP protein levels.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:31421203"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Retinal differences from wild type come and go with age in PMID:40537856: fewer photoreceptor nuclei at 4 months but not later; smaller A and B waves at 8 months, lost afterwards because wild-type responses declined; thicker photoreceptor layer at 8 months; fewer bipolar nuclei from 8 months; lower visual acuity at 14 months. A single age can therefore give either answer for the same measure.",
+  "phenotypes": [
+   "MP:0001327",
+   "MP:0012143",
+   "MP:0012144",
+   "MP:0006149",
+   "MP:0008517"
+  ],
+  "references": [
+   "PMID:40537856"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Progression in the brain. No cognitive deficit at 4 months (PMID:35745661), impaired learning from 6-9 months (PMID:35238473), spatial memory deficits that worsen between 9.5 and 15.5 months while brain Abeta40 and Abeta42 double (PMID:38532486). Cortical astrocytosis is already present at 3 months (PMID:40494355) and anti-ceramide IgG rises with age (PMID:25720409).",
+  "phenotypes": [
+   "MP:0014114",
+   "MP:0012307",
+   "MP:0008414",
+   "MP:0021150",
+   "MP:0003354",
+   "MP:0003725"
+  ],
+  "references": [
+   "PMID:35745661",
+   "PMID:35238473",
+   "PMID:38532486",
+   "PMID:40494355",
+   "PMID:25720409"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Insulin and GIP were dysregulated at 5 months and no longer at 12 months in PMID:37717663 (\"disappearing later\"); the direction and the zygosity are not given in that sentence.",
+  "phenotypes": [
+   "MP:0001560"
+  ],
+  "references": [
+   "PMID:37717663"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Assay dependence of the whisker phenotype in PMID:30353643: whisker position, amplitude and asymmetry differed from wild type during object contact, but there was no effect of genotype in sequential object exploration or tunnel running.",
+  "references": [
+   "PMID:30353643"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Diet. PMID:33321185 says a 16-week high-fat diet aggravated the amyloid burden of male 5XFAD mice, and PMID:31291963 studied lean and obese 5XFAD mice, both of which had astrogliosis, insoluble Abeta and spatial learning impairments. PMID:37596052 says lack of dietary fibre accelerated the memory deficit. Housing diet is therefore a source of variation between colonies; none of these abstracts gives the background.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0012307",
+   "MP:0014114"
+  ],
+  "references": [
+   "PMID:33321185",
+   "PMID:31291963",
+   "PMID:37596052"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Gut microbiome. PMID:32117315 found that 5xFAD status was not robustly associated with alpha diversity and only modestly and inconsistently with community composition in mice carrying human APOE alleles, whereas PMID:37717663 reports differences in gut microbiota composition between heterozygous and homozygous 5xFAD mice. Neither abstract compares hemizygous 5xFAD with wild type on a standard background, so no row was made.",
+  "phenotypes": [
+   "MP:0010377"
+  ],
+  "references": [
+   "PMID:32117315",
+   "PMID:37717663"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Stock identity. PMID:40537856 names both stocks and, in the full-text line printed in the pack, calls 034848-JAX the \"(C57BL/6 x SJL) F1 strain of origin\", while the catalog lists 034848 as the C57BL/6J congenic and 034840 as the B6;SJL stock; the paper screened for SJL-derived alleles, so which stock it used should be checked in the full text before its rows are assigned to a background. PMID:39316084 gives the congenic strain name with JAX number 008730. PMID:41511292 gives the B6SJL strain name \"provided by the MMRRC\" without a stock number.",
+  "references": [
+   "PMID:40537856",
+   "PMID:39316084",
+   "PMID:41511292"
+  ],
+  "part": "part3"
+ }
+]

@@ -1,1 +1,39 @@
-[]
+[
+ {
+  "kind": "OTHER",
+  "summary": "PAR4 deficiency is cardioprotective in acute cardiac ischemia (reduced myocardial infarct size and cardiomyocyte apoptosis after ischemia-reperfusion and acute MI; PMID:26643815, PMID:32489148) but harmful in chronic MI, where the same loss impairs inflammation resolution and healing, causing cardiac rupture, cardiac hemorrhage and increased mortality (PMID:32489148). The direction of effect reverses with injury phase within one model.",
+  "phenotypes": [
+   "MP:0003038",
+   "MP:0003223",
+   "MP:0009698",
+   "MP:0009763"
+  ],
+  "references": [
+   "PMID:26643815",
+   "PMID:32489148"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Maternal PAR4-driven platelet activation has opposite effects on pregnancy depending on context. In otherwise normal pregnancy PAR4 forms protective placental microthrombi, and its loss causes implantation-site hemorrhage (PMID:42490403). On prothrombotic backgrounds (factor V Leiden mothers, maternal EPCR deficiency), PAR4-dependent platelet activation instead drives fetal loss / placental abruption, and PAR4 loss is protective (PMID:17438064, PMID:33158859). Each side rests largely on single statements.",
+  "phenotypes": [
+   "MP:0004898"
+  ],
+  "references": [
+   "PMID:42490403",
+   "PMID:17438064",
+   "PMID:33158859"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "PMID:35700057 states its PAR4-deficient line (B6.129S4[FVB]-F2rl3tm1.1Cgh) was maintained on a C57BL/6N background and confirmed to carry the C57BL/6N Nnt allele, whereas MMRRC stock 015231-UNC is congenic on C57BL/6J (the GQC detected both C57BL/6J and C57BL/6NCrl diagnostic alleles). A substrain/background difference (6N vs 6J, Nnt) to note when comparing phenotypes across papers; no phenotype difference is demonstrated here.",
+  "references": [
+   "PMID:35700057",
+   "MMRRC:015231-UNC"
+  ],
+  "part": "part1"
+ }
+]

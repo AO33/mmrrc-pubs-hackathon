@@ -300,7 +300,7 @@ def _side(side: dict, limit: int = 4) -> str:
 
 
 def _candidate(c: dict) -> str:
-    differ = c.get("sides_differ_in") or []
+    differ = [d for d in c.get("sides_differ_in") or [] if d != "genotype"]  # genotype wording differs nearly always
     chip = (
         f'<span class="chip draft">sides differ in {h(", ".join(differ))}</span>'
         if differ
@@ -334,20 +334,16 @@ def leads_block(model: Model, pctx: PhenoContext) -> str:
             '<div class="figure"><div class="scroll tall"><table class="obs"><thead><tr><th>Kind</th><th>What differs</th><th>Papers</th></tr></thead>'
             f'<tbody>{"".join(items)}</tbody></table></div></div>'
         )
-    strong = [c for c in candidates if c["strength"] == "direct"]
-    context = [c for c in candidates if c["strength"] == "context"]
-    weak = [c for c in candidates if c["strength"] == "weak"]
-    if strong or context:
-        cross = [c for c in strong if c.get("sides_differ_in")]
-        if strong:
-            out.append(
-                f"<p>Found by comparing rows of the table: {len(strong)} phenotype{'s' if len(strong) != 1 else ''} reported both ways within the same genotype scope"
-                + (f", {len(cross)} of them between different backgrounds, stocks or sexes" if cross else "")
-                + ". Many have an ordinary explanation (age, zygosity, a different assay); the quotes are shown so that can be judged.</p>"
-            )
-        else:
-            out.append("<p>Found by comparing rows of the table.</p>")
-        ordered = sorted(strong, key=lambda c: (not c.get("sides_differ_in"), c["scope"] != "MODEL")) + context
+    groups = {name: [c for c in candidates if c.get("triage") == name] for name in phenotypes.TRIAGE}
+    first, read = groups["read first"], groups["read"] + groups["context"]
+    if first or read:
+        out.append(
+            f"<p>Found by comparing rows of the table: {len(first) + len(groups['read'])} finding{'s' if len(first) + len(groups['read']) != 1 else ''} "
+            "reported both ways within one genotype scope and not explained by age or by coming from one study"
+            + (f"; in {len(first)} the two sides are on different backgrounds, substrains or stocks, and those are listed first" if first else "")
+            + ". A different assay, zygosity or sex can still explain any of them; the quotes are shown so that can be judged.</p>"
+        )
+        ordered = sorted(first, key=lambda c: c["scope"] != "MODEL") + read
         shown, rest = ordered[:8], ordered[8:]
         out.append(f'<div class="stack-v">{"".join(_candidate(c) for c in shown)}</div>')
         if rest:
@@ -355,12 +351,19 @@ def leads_block(model: Model, pctx: PhenoContext) -> str:
                 f'<details class="datatable"><summary>{len(rest)} more</summary><div class="stack-v" style="margin-top:10px">'
                 f'{"".join(_candidate(c) for c in rest)}</div></details>'
             )
-    if weak:
-        lines = "".join(f"<li>{h(c['summary'])}</li>" for c in weak[:40])
-        out.append(
-            f'<details class="datatable"><summary>{len(weak)} weaker candidate{"s" if len(weak) != 1 else ""}: a specific finding absent, a broader one present</summary>'
-            f"<ul>{lines}</ul></details>"
+    for name, title in (
+        ("probably explained", "with an ordinary explanation: an age of onset, or one study reporting both"),
+        ("weak", "weaker: a specific finding absent, only a broader one present"),
+        ("other allele", "reported for the model but not significant in IMPC's knockout of the same gene (another allele, on C57BL/6N)"),
+    ):
+        items = groups[name]
+        if not items:
+            continue
+        lines = "".join(
+            f"<li>{h(c['summary'])}" + (f' <span class="dim">({h("; ".join(c["explained_by"]))})</span>' if c.get("explained_by") else "") + "</li>"
+            for c in items[:60]
         )
+        out.append(f'<details class="datatable"><summary>{len(items)} {title}</summary><ul>{lines}</ul></details>')
     out.append("</div>")
     return "".join(out)
 
@@ -517,20 +520,23 @@ def methods_block() -> str:
         '<div class="block"><h2>Stage 3: the phenotype table</h2><ol class="steps">'
         "<li><div><h3>Gather what exists</h3><p>The catalog record's phenotype terms and its genotype-level table; MGI's phenotype annotations "
         "for the model's alleles, which add the genotype, background and paper behind each term; IMPC's calls for a knockout of the same gene "
-        "(another allele, on C57BL/6N, one fixed pipeline); and the MMRRC Genetic Quality Control report of each stock.</p></div></li>"
+        "(another allele, on C57BL/6N, one fixed pipeline); and the MMRRC Genetic Quality Control report of each stock, including the "
+        "ideogram, whose coloured segments are read back out of the PDF in Mb and checked against the report's own genome percentages.</p></div></li>"
         "<li><div><h3>Build a phenotype pack</h3><p>The papers already selected for the model, in parts of about 40, each with its abstract, "
         "the stock it cites, the terms MGI curated from it, and the sentences of its full text that name a strain or background. No new search.</p></div></li>"
         "<li><div><h3>Curate</h3><p>An AI agent reads each part and writes one row per phenotype statement: the MP term, whether the phenotype "
         "was present or looked for and absent, the genotype, the background only if the source states it, sex, age, the challenge it depends on, "
         "and the sentence, copied exactly. Every paper is either annotated or listed with the reason it has no phenotype of the model. "
         "The rules are a skill in the repository, <code>.claude/skills/phenotype-table</code>.</p></div></li>"
-        "<li><div><h3>Check and merge</h3><p>Each quote must occur word for word in the cited abstract or catalog text; each MP identifier must exist "
+        "<li><div><h3>Check and merge</h3><p>Each quote must occur word for word in the cited abstract, a full-text sentence of the pack or the catalog text; each MP identifier must exist "
         "with the stated label; a background may name only strains the source names; every paper of the pack must be accounted for. "
         "The four sources are then merged into one table per model.</p></div></li>"
-        "<li><div><h3>List what conflicts</h3><p>Within one genotype scope, the table is searched for a term reported present and absent, for opposite "
+        "<li><div><h3>List what conflicts</h3><p>Within one genotype scope, the table is searched for a finding reported present and absent, for opposite "
         "directions of the same measure, and for \"no abnormal phenotype\" next to abnormal findings. Each candidate records whether its two sides differ "
-        "in background, stock or sex. These are candidates to read, next to the GQC facts of the stocks involved.</p></div></li>"
-        "</ol><p>Limits: quotes come from titles and abstracts, so phenotypes and backgrounds stated only in the full text are missed; most papers "
-        "do not say which stock or background they used; IMPC rows describe a different allele; and the GQC report gives donor chromosomes and genome "
-        "fractions as text, while exact donor intervals are only in its ideogram image.</p></div>"
+        "in stated background (compared by strain family), C57BL/6 substrain, stock or sex; those come first. A candidate whose absent report is "
+        "younger than every dated present report, or whose two sides are one study, is set aside as probably explained. "
+        "These are candidates to read, next to the GQC facts of the stocks involved.</p></div></li>"
+        "</ol><p>Limits: quotes come from titles, abstracts and the few full-text sentences that name a strain, so most of what a paper's full text "
+        "says is missed; most papers do not say which stock or background they used; IMPC rows describe a different allele; and the ideogram "
+        "segments describe the few mice the repository genotyped, not the mice of any paper. Crosses and stocks have no ideogram.</p></div>"
     )

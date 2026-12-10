@@ -1,1 +1,372 @@
-[]
+[
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Heterozygotes have no overt phenotype, no spontaneous seizures and a normal lifespan on 129S6/SvEvTac, but spontaneous and hyperthermia-induced seizures and premature death on (C57BL/6J x 129S6/SvEvTac)F1; this is stated by the catalog text and by PMID:24152123, 24434335, 27768696, 35606653, 30347190, 34086081, 36701411 and 31045243. The papers attribute it to modifier loci (Dsm loci on chromosomes 5, 7, 8 and 11; Gabra2 is named as a modifier) and to preserved sodium current in GABAergic interneurons on 129 (PMID:24434335). A cellular change is still present on 129: pyramidal neuron sodium current density is elevated on both backgrounds (PMID:24434335).",
+  "phenotypes": [
+   "MP:0002169",
+   "MP:0002064",
+   "MP:0002083",
+   "MP:0012011",
+   "MP:0011987",
+   "MP:0004811"
+  ],
+  "references": [
+   "MMRRC:037107-JAX",
+   "PMID:24152123",
+   "PMID:24434335",
+   "PMID:27768696",
+   "PMID:35606653",
+   "PMID:30347190",
+   "PMID:34086081",
+   "PMID:36701411",
+   "PMID:31045243"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "The C57BL/6 substrain used for the F1 cross changes severity: (C57BL/6N x 129S6/SvEvTac)F1 heterozygotes were more susceptible to hyperthermia-induced seizures but had milder spontaneous seizures and better survival than (C57BL/6J x 129S6/SvEvTac)F1 heterozygotes (PMID:30868126, one paper). Several abstracts in this part give only \"F1\" (PMID:35487274, PMID:42926085) or \"C57 x 129S6\" (PMID:40203292) without the substrain, and one full-text strain statement reports a cross to C57BL/6 from Charles River (PMID:32321192), so the substrain is a possible unreported source of differences between laboratories.",
+  "phenotypes": [
+   "MP:0012011",
+   "MP:0002064",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:30868126",
+   "PMID:35487274",
+   "PMID:42926085",
+   "PMID:40203292",
+   "PMID:32321192"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog phenotype text and the papers describe the line as solely, pure or isogenic 129S6/SvEvTac (PMID:24152123, 35606653, 38862622), while the catalog lists the stock background as 129S1;129S6 (mixed 129S) and its GQC summary reports both 129S1/SvImJ and 129S6/SvEvTac alleles and a genome that is \"not replicable\". Because the heterozygote phenotype depends strongly on background, whether the 129S1 fraction matters is an open question that no text in this part tests. A different Scn1a allele (R613X) on pure 129S1/SvImJ also had a normal life span (PMID:37206664), which is one abstract about another model.",
+  "phenotypes": [
+   "MP:0002169",
+   "MP:0002064",
+   "MP:0002083"
+  ],
+  "references": [
+   "MMRRC:037107-JAX",
+   "PMID:24152123",
+   "PMID:35606653",
+   "PMID:38862622",
+   "PMID:37206664"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "In F1 heterozygotes mortality was higher in females than in males at any age and juvenile females had a lower febrile seizure threshold, while adult males had more frequent and longer spontaneous seizures and adult females were more hyperactive (PMID:40203292). PMID:35487274 also reports greater SUDEP risk in females, and after an early-life prolonged hyperthermic seizure survival outcomes again differed by sex (PMID:42926085, an induced condition).",
+  "phenotypes": [
+   "MP:0002083",
+   "MP:0031185",
+   "MP:0012011",
+   "MP:0002064",
+   "MP:0001399"
+  ],
+  "references": [
+   "PMID:40203292",
+   "PMID:35487274",
+   "PMID:42926085"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Which sex carries the heavier seizure burden differs between two papers: females showed higher numbers of severe seizures ending in death (PMID:35487274), whereas adult males had more frequent and longer spontaneous seizures than adult females (PMID:40203292). The measures and ages are not the same (seizures ending in death versus seizure frequency and duration in adults), so this may not be a true conflict; neither abstract names the C57BL/6 substrain of its F1 cross.",
+  "phenotypes": [
+   "MP:0002064",
+   "MP:0031185"
+  ],
+  "references": [
+   "PMID:35487274",
+   "PMID:40203292"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Cardiac findings were male-biased: male Scn1a-/+ hearts had deficits in mitochondrial respiration and less resistance to thiol oxidation, and males were more susceptible to arrhythmias under increased workload than females (PMID:39390983, one abstract). The authors propose this as a predisposition to SUDEP, yet the two papers that compare death by sex report higher mortality or SUDEP risk in females (PMID:40203292, PMID:35487274).",
+  "phenotypes": [
+   "MP:0001636",
+   "MP:0006036",
+   "MP:0008412",
+   "MP:0002083",
+   "MP:0031185"
+  ],
+  "references": [
+   "PMID:39390983",
+   "PMID:40203292",
+   "PMID:35487274"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Epilepsy in F1 heterozygotes follows an age course: sensitivity to hyperthermia-induced seizures at P18, a high frequency of spontaneous seizures and SUDEP between P21 and P28, then stabilization and decline of both rates (PMID:35487274). Other texts agree on a juvenile window: \"juvenile-onset\" seizures (PMID:30347190), an untreated survival of 3 weeks in an ASO trial (PMID:31943325) and 50% lethality by one month in the catalog text.",
+  "phenotypes": [
+   "MP:0012011",
+   "MP:0002064",
+   "MP:0031185",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:35487274",
+   "PMID:30347190",
+   "PMID:31943325",
+   "MMRRC:037107-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Parvalbumin interneuron dysfunction changes with age and the papers differ on its direction. Impaired action potential generation at P16-21 normalizes by P35 (PMID:30104343, PMID:35354025), although synaptic transmission of these cells stays abnormal at P35 and later (PMID:35354025) and dentate gyrus PV interneurons are \"only mildly impaired\" in young adults (PMID:35212623). In hippocampal slices PMID:42495533 instead reports an age-dependent increase of PV interneuron firing and ripple abnormalities; brain region and measure differ between the studies.",
+  "phenotypes": [
+   "MP:0002578",
+   "MP:0011987",
+   "MP:0002206",
+   "MP:0012006"
+  ],
+  "references": [
+   "PMID:30104343",
+   "PMID:35354025",
+   "PMID:35212623",
+   "PMID:42495533"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Interneuron impairment is specific to subclass, which explains the ABSENT row for abnormal GABAergic neuron physiology from PMID:38443186: parvalbumin, somatostatin and VIP interneurons are reported as impaired (PMID:31282864, PMID:37310860), among VIP cells only the irregular-spiking type (PMID:31282864), whereas Ndnf interneurons have normal excitability and synaptic transmission (PMID:38443186).",
+  "phenotypes": [
+   "MP:0011987"
+  ],
+  "references": [
+   "PMID:38443186",
+   "PMID:31282864",
+   "PMID:37310860"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Behavioural co-morbidities are reported unevenly. At about 6 months F1 heterozygotes showed \"fewer behavioural impairments than expected\" (hyperactivity, impaired exploration, poor nest building; PMID:35487274) and hyperactivity is reported for adult females (PMID:40203292); other abstracts mention cognitive/behavioral deficits or avoidance behaviors without detail (PMID:34086081, PMID:37310860). PMID:32321192 implies anxiety-like, depressive-like, social and memory deficits only through their improvement by cannabidiol, in hybrids bred from Charles River C57BL/6, so it is not annotated; comparing these needs the full texts.",
+  "phenotypes": [
+   "MP:0001399",
+   "MP:0013189",
+   "MP:0001447",
+   "MP:0014114",
+   "MP:0004924"
+  ],
+  "references": [
+   "PMID:35487274",
+   "PMID:40203292",
+   "PMID:34086081",
+   "PMID:37310860",
+   "PMID:32321192"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Two abstracts state that the heterozygote phenotype depends on background: no overt phenotype on 129S6/SvEvTac and a severe epilepsy phenotype on F1 (129S6/SvEvTac x C57BL/6J) (PMID:34822817), and \"seizure susceptible\" F1 versus \"seizure resistant\" 129 heterozygotes (PMID:34079465). Both point to expression differences between the two backgrounds as candidate modifiers (lower brain CB1 receptor, higher cortical Trpv1 mRNA in the F1). Full-text sentences in the pack say the same for the maintenance colony (PMID:36640370, PMID:38593237 \"rarely displays any overt phenotype\", PMID:37901435 \"protective 129S6/SvEvTac strain background\").",
+  "phenotypes": [
+   "MP:0002064",
+   "MP:0002169",
+   "MP:0002083",
+   "MP:0012011"
+  ],
+  "references": [
+   "PMID:34822817",
+   "PMID:34079465",
+   "PMID:36640370",
+   "PMID:38593237",
+   "PMID:37901435"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Breathing control differs with background within one paper: heterozygotes on a 50% C57BL/6J:50% 129 background have a blunted ventilatory response to CO2 (abstract), while seizure-free heterozygotes on the \"pure 129/SvJ\" background show normal central and peripheral chemoreflexes at 3 to 7 weeks (PMID:40924494). The 129 result rests on one full-text sentence citing supplemental figures, and the abstract does not mention it. Another full-text sentence suggests that loss of Nav1.1 directly impacts brainstem respiratory centers.",
+  "phenotypes": [
+   "MP:0002338",
+   "MP:0031252",
+   "MP:0002064"
+  ],
+  "references": [
+   "PMID:40924494"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "A full-text sentence says the epileptic phenotypes of Scn1a+/- mice are \"worsened\" on the B6 background, and the authors used both N1 mice and mice backcrossed to C57BL/6J for three generations (PMID:42527551, preprint PMID:41676493). The abstracts give no phenotype by generation, so this is one sentence, but it means results from N1/F1 and from further backcrossed mice of the same stock should not be pooled.",
+  "phenotypes": [
+   "MP:0002064",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:42527551",
+   "PMID:41676493"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Papers that cite stock 037107-JAX describe it as 129S6/SvEvTac: \"which are on a 129S6/SvEvTac background\" (PMID:35219855, PMID:42424614), a \"congenic line\" (PMID:34822817, PMID:36811143, PMID:37082241), \"isogenic\" (PMID:34079465), and likewise PMID:41693565, PMID:40622667, PMID:35844228; one calls it \"129/SvJ\" (PMID:40924494). The catalog lists the background as 129S1;129S6 (mixed 129S) and the GQC summary detects both 129S1/SvImJ and 129S6/SvEvTac alleles in a genome that is \"not replicable\". No text in this part tests whether the 129S1 fraction changes the phenotype.",
+  "phenotypes": [
+   "MP:0002169",
+   "MP:0002064"
+  ],
+  "references": [
+   "MMRRC:037107-JAX",
+   "PMID:35219855",
+   "PMID:42424614",
+   "PMID:34822817",
+   "PMID:36811143",
+   "PMID:37082241",
+   "PMID:34079465",
+   "PMID:41693565",
+   "PMID:40622667",
+   "PMID:35844228",
+   "PMID:40924494"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only: one laboratory maintains the stock by breeding 037107-JAX males to 129S1/SvImJ females and makes its F1 with C57BL/6J, so its 129 parent is 129S1 rather than 129S6 (PMID:37452008, full-text statements). Most other papers of this part maintain the line on 129S6/SvEvTac (for example PMID:35219855, PMID:34045209, PMID:41074603). The abstract reports only reduced GLT-1 expression, also in wild type strains in which Scn1a haploinsufficiency is most likely to cause epilepsy; no phenotype comparison between the two 129 substrains is given.",
+  "phenotypes": [
+   "MP:0002064"
+  ],
+  "references": [
+   "PMID:37452008",
+   "PMID:35219855",
+   "PMID:34045209",
+   "PMID:41074603"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only: the C57BL/6 parent of the F1 differs between papers. C57BL/6JOlaHsd (PMID:36240080), C57BL/6N from Charles River (PMID:41693565, preprint PMID:40672171), C57BL/6 from Charles River (PMID:31693171), C57BL/6 without substrain (PMID:35844228, PMID:41574838), C57BL/6J in most others. The direction of the cross also differs: heterozygous dams in PMID:40924494, heterozygous sires in PMID:31445030, PMID:40622667, PMID:41756866 and PMID:42856211. None of these abstracts reports a difference, but PMID:30868126 (part 1) is titled as showing that C57BL/6J and C57BL/6N substrains change phenotype severity in this model.",
+  "phenotypes": [
+   "MP:0002064",
+   "MP:0012011",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:36240080",
+   "PMID:41693565",
+   "PMID:40672171",
+   "PMID:31693171",
+   "PMID:35844228",
+   "PMID:41574838",
+   "PMID:40924494",
+   "PMID:31445030",
+   "PMID:40622667",
+   "PMID:41756866",
+   "PMID:42856211",
+   "PMID:30868126"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "The serotonin system changes sign around seizure onset in one paper: before seizures appear the hypothermic response to a 5-HT1A agonist is attenuated and midbrain serotonin is modestly reduced; after the age of seizure development the hypothermic response is exaggerated, adults are hypersensitive to a 5-HT2A/2C agonist, and monoamine levels are no longer detectably altered (PMID:31445030).",
+  "phenotypes": [
+   "MP:0008874",
+   "MP:0008873",
+   "MP:0010070"
+  ],
+  "references": [
+   "PMID:31445030"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Respiratory deficits progress with age: a blunted ventilatory response to CO2 is present before overt seizure activity and worsens with disease progression, and a blunted response to hypoxia appears later in development in some mice; severity correlated with mortality (PMID:40924494).",
+  "phenotypes": [
+   "MP:0002338",
+   "MP:0031252",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:40924494"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Thalamic synaptic changes are reported to develop only after seizure onset: none before (P13-P17), reduced excitatory input to VPL and inhibitory synapse dysfunction in VPL and VPM at about 4 weeks, persisting in adults in VPL only (PMID:42424614). The absence at P13-P17 is the authors' summary, not a reported value.",
+  "phenotypes": [
+   "MP:0002910",
+   "MP:0002945",
+   "MP:0002206",
+   "MP:0015055"
+  ],
+  "references": [
+   "PMID:42424614"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Whether interneuron deficits recover with age depends on the cell type and the measure. Parvalbumin interneuron firing is impaired during postnatal development and recovered in mature animals (PMID:42257687, stated as background), yet ectopic action potentials of the same cells are reduced at both P18-21 and P35-56 (PMID:40331861) and chandelier cell excitability deficits \"largely persist\" at P35-56 (PMID:41676684, a preprint that itself contrasts this with basket cells). Part 1 records the same recovery of spike generation by P35.",
+  "phenotypes": [
+   "MP:0002578",
+   "MP:0011987"
+  ],
+  "references": [
+   "PMID:42257687",
+   "PMID:40331861",
+   "PMID:41676684"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Locomotor activity: adolescent Scn1a+/- mice had normal locomotor activity in the open field (PMID:31870807), whereas part 1 has hyperactivity rows for adult females (PMID:40203292) and for mice of about 6 months (PMID:35487274), and a drug paper reports that its compound \"suppressed hyperactivity\" in SCN1A+/- mice (PMID:41574838, not annotated). Age is the obvious candidate explanation; PMID:31870807 gives neither background nor sex in the pack, so background cannot be compared.",
+  "phenotypes": [
+   "MP:0001392",
+   "MP:0001399"
+  ],
+  "references": [
+   "PMID:31870807",
+   "PMID:40203292",
+   "PMID:35487274",
+   "PMID:41574838"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Inhibitory input to somatosensory thalamus at about 4 weeks, two papers from one laboratory on the same F1 (129S6/SvEvTac x C57BL/6J): PMID:35219855 reports enhanced GABAergic synaptic input to VPL neurons \"but not VPM neurons\" at P25-P30, while PMID:42424614 reports that \"VPL and VPM neurons both showed inhibitory synapse dysfunction at 4 wk\" and calls inhibitory input to VPL \"impaired\". Both the direction in VPL and the involvement of VPM differ as worded; the abstracts do not say which measures were used, so this needs the full texts.",
+  "phenotypes": [
+   "MP:0002945"
+  ],
+  "references": [
+   "PMID:35219855",
+   "PMID:42424614"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The sleep and brainstem changes in PMID:41756866 are tied to induced seizures: hyperthermia-induced seizures decreased subsequent sleep and REM entry, and repeated seizures reduced the number of cholinergic neurons in the pedunculopontine nucleus. The abstract does not say whether seizure-naive heterozygotes differ from wild type, so these rows describe a consequence of seizures in the model, not a constitutive phenotype.",
+  "phenotypes": [
+   "MP:0014639",
+   "MP:0012286",
+   "MP:0015017",
+   "MP:0005603"
+  ],
+  "references": [
+   "PMID:41756866"
+  ],
+  "part": "part2"
+ }
+]

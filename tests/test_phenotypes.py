@@ -186,6 +186,54 @@ def test_normal_next_to_abnormal_is_listed_as_context():
     assert found[0]["sides_differ_in"] == ["background"]
 
 
+def test_one_candidate_per_absent_finding_and_triage():
+    onto = ontology()
+    stated = "stated in the paper"
+    rows = [
+        # one broad absent statement against two specific present ones: a single candidate
+        _row(mp_id="MP:0002064", mp_label="seizures", status="ABSENT", background="129S6/SvEvTac", background_basis=stated, age="2 months", reference="PMID:1"),
+        _row(mp_id="MP:0002064", mp_label="seizures", background="(C57BL/6J x 129S6)F1", background_basis=stated, reference="PMID:2"),
+        _row(mp_id="MP:0000947", mp_label="convulsive seizures", background="(C57BL/6J x 129S6)F1", background_basis=stated, reference="PMID:3"),
+    ]
+    found = phenotypes.discordance(None, rows, onto)
+    assert len(found) == 1
+    assert [t["relation"] for t in found[0]["present_terms"]] == ["same", "narrower"]
+    assert found[0]["sides_differ_in"] == ["background"] and found[0]["triage"] == "read first"
+
+    # the same background written two ways is not a difference; B6J against B6N is one, of substrain
+    rows[0].update(background="B6;129S6 F1", age="")
+    assert phenotypes.discordance(None, rows, onto)[0]["triage"] == "read"
+    rows[0].update(background="C57BL/6NTac")
+    rows[1].update(background="C57BL/6J")
+    rows[2].update(background="C57BL/6J")
+    assert phenotypes.discordance(None, rows, onto)[0]["sides_differ_in"] == ["substrain"]
+
+    # a background only inferred from the stock a paper cites does not count as stated
+    rows[0].update(background="129S1;129S6", background_basis="catalog background of the stock the paper cites")
+    assert phenotypes.discordance(None, rows, onto)[0]["sides_differ_in"] == []
+
+    # absent at 2 months, present from 6 months: an age of onset, set aside
+    rows[0].update(age="2 months")
+    rows[1].update(age="6 months")
+    rows[2].update(age="by 9 months")
+    item = phenotypes.discordance(None, rows, onto)[0]
+    assert item["triage"] == "probably explained" and "age of onset" in item["explained_by"][0]
+    # absent at an older age than the present reports is not explained by onset
+    rows[0].update(age="12 months")
+    assert phenotypes.discordance(None, rows, onto)[0]["triage"] == "read"
+
+
+def test_ages_and_backgrounds_are_read_from_free_text():
+    assert phenotypes.age_months("4-5 months") == (4.0, 5.0)
+    assert phenotypes.age_months("22 weeks") == (5.07, 5.07)
+    assert phenotypes.age_months("from postnatal day 18") == (0.59, 0.59)
+    assert phenotypes.age_months("six months (full-text methods line)") == (6.0, 6.0)
+    assert phenotypes.age_months("age-dependent") is None
+    assert phenotypes.background_families("B6SJL") == phenotypes.background_families("C57BL/6 x SJL/J") == {"C57BL/6", "SJL"}
+    assert phenotypes.background_families("B6C3-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax") == {"C57BL/6", "C3H"}
+    assert phenotypes.background_families("129S6/SvEvTac") == {"129"}
+
+
 def test_curated_files_pass_offline():
     """Every committed annotation file must validate against the committed references and term subset."""
     from strainmech.registry import load_models
@@ -272,3 +320,18 @@ def test_committed_ideograms_reproduce_the_reports_own_numbers():
             others = [s for s in ideogram.other_segments(ideo) if s["chr"] == marker["chr"]]
             assert any(s["start_mb"] - 1 <= marker["mb"] <= s["end_mb"] + 1 for s in others), record["stock_number"]
     assert read >= 14
+
+
+def test_half_written_file_is_reported_not_raised(tmp_path, monkeypatch):
+    """A curation run that was cut off leaves truncated YAML; the check has to say so."""
+    from strainmech import registry
+
+    model = registry.load_models()[0]
+    folder = tmp_path / model.id
+    folder.mkdir()
+    broken = folder / "part1.yaml"
+    broken.write_text('model: x\nannotations:\n  - note: "cut off in the mid')
+    monkeypatch.setattr(phenotypes, "ROOT", tmp_path)
+    result = phenotypes.validate_file(broken, model, mp.Ontology(*mp.parse_obo(OBO)), online=False)
+    assert result["errors"] and "not valid YAML" in result["errors"][0]
+    assert phenotypes.load_file(broken, strict=False) == {}

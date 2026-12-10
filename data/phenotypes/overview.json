@@ -1,154 +1,185 @@
 {
  "5xfad": {
   "model": "5xfad",
-  "rows": 82,
+  "rows": 360,
   "rows_by_source": {
-   "mgi": 82
+   "literature": 261,
+   "mgi": 82,
+   "catalog": 17
   },
   "terms_by_source": {
-   "catalog": 0,
+   "catalog": 8,
    "mgi": 53,
    "impc": 0,
-   "literature": 0
+   "literature": 109
   },
   "literature": {
-   "rows": 0,
-   "papers": 0,
-   "terms": 0,
-   "absent_rows": 0,
-   "rows_with_background": 0,
-   "rows_tied_to_a_stock": 0,
-   "terms_not_in_catalog": 0,
-   "terms_same_as_catalog": 0,
-   "rows_without_mp_term": 0
+   "rows": 261,
+   "papers": 82,
+   "terms": 109,
+   "absent_rows": 35,
+   "rows_with_background": 161,
+   "rows_tied_to_a_stock": 114,
+   "terms_not_in_catalog": 94,
+   "terms_same_as_catalog": 5,
+   "rows_without_mp_term": 9
   },
-  "catalog_terms_not_seen_in_literature": 0,
+  "catalog_terms_not_seen_in_literature": 3,
   "stocks": {
    "034848-JAX": {
-    "catalog_terms": 0,
+    "catalog_terms": 7,
     "catalog_terms_bulk": 0,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 72,
+    "literature_terms_tied_to_stock": 46,
+    "papers_tied_to_stock": 17
    },
    "034840-JAX": {
-    "catalog_terms": 0,
+    "catalog_terms": 8,
     "catalog_terms_bulk": 0,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 54,
+    "literature_terms_tied_to_stock": 40,
+    "papers_tied_to_stock": 14
    }
   },
-  "discordance_candidates": {},
-  "observations": {},
+  "discordance_candidates": {
+   "opposite_direction:direct": 2,
+   "present_vs_absent:direct": 22,
+   "present_vs_absent:weak": 2
+  },
+  "observations": {
+   "BACKGROUND_EFFECT": 11,
+   "DISCORDANCE": 17,
+   "SEX_EFFECT": 5,
+   "DRIFT_OR_COPY_NUMBER": 2,
+   "AGE_EFFECT": 8,
+   "OTHER": 5,
+   "CONDITION_EFFECT": 3,
+   "CATALOG_MISMATCH": 1
+  },
   "validation": {
    "errors": 0,
-   "warnings": 0,
-   "parts_not_curated": [
-    "part1",
-    "part2",
-    "part3"
-   ]
+   "warnings": 10,
+   "parts_not_curated": []
   }
  },
  "3xtg_ad": {
   "model": "3xtg_ad",
-  "rows": 59,
+  "rows": 372,
   "rows_by_source": {
-   "catalog": 33,
+   "literature": 306,
+   "catalog": 40,
    "impc": 26
   },
   "terms_by_source": {
-   "catalog": 25,
+   "catalog": 28,
    "mgi": 0,
    "impc": 6,
-   "literature": 0
+   "literature": 126
   },
   "literature": {
-   "rows": 0,
-   "papers": 0,
-   "terms": 0,
-   "absent_rows": 0,
-   "rows_with_background": 0,
-   "rows_tied_to_a_stock": 0,
-   "terms_not_in_catalog": 0,
-   "terms_same_as_catalog": 0,
-   "rows_without_mp_term": 0
+   "rows": 306,
+   "papers": 91,
+   "terms": 126,
+   "absent_rows": 34,
+   "rows_with_background": 105,
+   "rows_tied_to_a_stock": 64,
+   "terms_not_in_catalog": 54,
+   "terms_same_as_catalog": 19,
+   "rows_without_mp_term": 14
   },
-  "catalog_terms_not_seen_in_literature": 25,
+  "catalog_terms_not_seen_in_literature": 9,
   "stocks": {
    "034830-JAX": {
-    "catalog_terms": 25,
+    "catalog_terms": 28,
     "catalog_terms_bulk": 24,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 64,
+    "literature_terms_tied_to_stock": 34,
+    "papers_tied_to_stock": 17
    }
   },
-  "discordance_candidates": {},
-  "observations": {},
+  "discordance_candidates": {
+   "present_vs_absent:direct": 17,
+   "opposite_direction:direct": 5,
+   "normal_vs_abnormal:context": 1,
+   "present_vs_absent:weak": 4,
+   "impc_not_significant:context": 23
+  },
+  "observations": {
+   "DRIFT_OR_COPY_NUMBER": 5,
+   "CATALOG_MISMATCH": 5,
+   "DISCORDANCE": 15,
+   "BACKGROUND_EFFECT": 5,
+   "SEX_EFFECT": 12,
+   "AGE_EFFECT": 3,
+   "CONDITION_EFFECT": 4,
+   "OTHER": 5
+  },
   "validation": {
    "errors": 0,
-   "warnings": 0,
-   "parts_not_curated": [
-    "part1",
-    "part2",
-    "part3"
-   ]
+   "warnings": 15,
+   "parts_not_curated": []
   }
  },
  "app_ps1": {
   "model": "app_ps1",
-  "rows": 91,
+  "rows": 351,
   "rows_by_source": {
-   "mgi": 91
+   "literature": 249,
+   "mgi": 91,
+   "catalog": 11
   },
   "terms_by_source": {
-   "catalog": 0,
+   "catalog": 5,
    "mgi": 48,
    "impc": 0,
-   "literature": 0
+   "literature": 94
   },
   "literature": {
-   "rows": 0,
-   "papers": 0,
-   "terms": 0,
-   "absent_rows": 0,
-   "rows_with_background": 0,
-   "rows_tied_to_a_stock": 0,
-   "terms_not_in_catalog": 0,
-   "terms_same_as_catalog": 0,
-   "rows_without_mp_term": 0
+   "rows": 249,
+   "papers": 81,
+   "terms": 94,
+   "absent_rows": 32,
+   "rows_with_background": 122,
+   "rows_tied_to_a_stock": 75,
+   "terms_not_in_catalog": 87,
+   "terms_same_as_catalog": 4,
+   "rows_without_mp_term": 8
   },
-  "catalog_terms_not_seen_in_literature": 0,
+  "catalog_terms_not_seen_in_literature": 1,
   "stocks": {
    "034829-JAX": {
-    "catalog_terms": 0,
+    "catalog_terms": 3,
     "catalog_terms_bulk": 0,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 22,
+    "literature_terms_tied_to_stock": 16,
+    "papers_tied_to_stock": 10
    },
    "034832-JAX": {
-    "catalog_terms": 0,
+    "catalog_terms": 5,
     "catalog_terms_bulk": 0,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 59,
+    "literature_terms_tied_to_stock": 34,
+    "papers_tied_to_stock": 16
    }
   },
   "discordance_candidates": {
-   "opposite_direction:direct": 1
+   "present_vs_absent:direct": 20,
+   "opposite_direction:direct": 2
   },
-  "observations": {},
+  "observations": {
+   "BACKGROUND_EFFECT": 11,
+   "DRIFT_OR_COPY_NUMBER": 2,
+   "CATALOG_MISMATCH": 1,
+   "DISCORDANCE": 10,
+   "SEX_EFFECT": 5,
+   "AGE_EFFECT": 6,
+   "CONDITION_EFFECT": 5,
+   "OTHER": 8
+  },
   "validation": {
    "errors": 0,
-   "warnings": 0,
-   "parts_not_curated": [
-    "part1",
-    "part2",
-    "part3"
-   ]
+   "warnings": 8,
+   "parts_not_curated": []
   }
  },
  "ifnar1_ko": {
@@ -203,47 +234,56 @@
  },
  "tg_swdi": {
   "model": "tg_swdi",
-  "rows": 27,
+  "rows": 218,
   "rows_by_source": {
-   "mgi": 27
+   "literature": 186,
+   "mgi": 27,
+   "catalog": 5
   },
   "terms_by_source": {
-   "catalog": 0,
+   "catalog": 5,
    "mgi": 16,
    "impc": 0,
-   "literature": 0
+   "literature": 84
   },
   "literature": {
-   "rows": 0,
-   "papers": 0,
-   "terms": 0,
-   "absent_rows": 0,
-   "rows_with_background": 0,
-   "rows_tied_to_a_stock": 0,
-   "terms_not_in_catalog": 0,
-   "terms_same_as_catalog": 0,
-   "rows_without_mp_term": 0
+   "rows": 186,
+   "papers": 65,
+   "terms": 84,
+   "absent_rows": 22,
+   "rows_with_background": 97,
+   "rows_tied_to_a_stock": 34,
+   "terms_not_in_catalog": 81,
+   "terms_same_as_catalog": 3,
+   "rows_without_mp_term": 4
   },
-  "catalog_terms_not_seen_in_literature": 0,
+  "catalog_terms_not_seen_in_literature": 2,
   "stocks": {
    "034843-JAX": {
-    "catalog_terms": 0,
+    "catalog_terms": 5,
     "catalog_terms_bulk": 0,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 34,
+    "literature_terms_tied_to_stock": 20,
+    "papers_tied_to_stock": 9
    }
   },
-  "discordance_candidates": {},
-  "observations": {},
+  "discordance_candidates": {
+   "present_vs_absent:direct": 11,
+   "present_vs_absent:weak": 1
+  },
+  "observations": {
+   "DISCORDANCE": 7,
+   "AGE_EFFECT": 5,
+   "SEX_EFFECT": 3,
+   "CONDITION_EFFECT": 2,
+   "BACKGROUND_EFFECT": 3,
+   "OTHER": 8,
+   "DRIFT_OR_COPY_NUMBER": 1
+  },
   "validation": {
    "errors": 0,
-   "warnings": 0,
-   "parts_not_curated": [
-    "part1",
-    "part2",
-    "part3"
-   ]
+   "warnings": 4,
+   "parts_not_curated": []
   }
  },
  "lrat_cre": {
@@ -289,48 +329,56 @@
  },
  "scn1a_ko": {
   "model": "scn1a_ko",
-  "rows": 3,
+  "rows": 173,
   "rows_by_source": {
-   "catalog": 3
+   "literature": 162,
+   "catalog": 11
   },
   "terms_by_source": {
-   "catalog": 3,
+   "catalog": 7,
    "mgi": 0,
    "impc": 0,
-   "literature": 0
+   "literature": 51
   },
   "literature": {
-   "rows": 0,
-   "papers": 0,
-   "terms": 0,
-   "absent_rows": 0,
-   "rows_with_background": 0,
-   "rows_tied_to_a_stock": 0,
-   "terms_not_in_catalog": 0,
-   "terms_same_as_catalog": 0,
-   "rows_without_mp_term": 0
+   "rows": 162,
+   "papers": 52,
+   "terms": 51,
+   "absent_rows": 24,
+   "rows_with_background": 147,
+   "rows_tied_to_a_stock": 95,
+   "terms_not_in_catalog": 42,
+   "terms_same_as_catalog": 3,
+   "rows_without_mp_term": 4
   },
-  "catalog_terms_not_seen_in_literature": 3,
+  "catalog_terms_not_seen_in_literature": 4,
   "stocks": {
    "037107-JAX": {
-    "catalog_terms": 3,
+    "catalog_terms": 7,
     "catalog_terms_bulk": 3,
-    "literature_rows_tied_to_stock": 0,
-    "literature_terms_tied_to_stock": 0,
-    "papers_tied_to_stock": 0
+    "literature_rows_tied_to_stock": 95,
+    "literature_terms_tied_to_stock": 34,
+    "papers_tied_to_stock": 32
    }
   },
   "discordance_candidates": {
-   "normal_vs_abnormal:context": 1
+   "present_vs_absent:direct": 9,
+   "normal_vs_abnormal:context": 1,
+   "present_vs_absent:weak": 1
   },
-  "observations": {},
+  "observations": {
+   "BACKGROUND_EFFECT": 7,
+   "CATALOG_MISMATCH": 2,
+   "SEX_EFFECT": 2,
+   "DISCORDANCE": 3,
+   "AGE_EFFECT": 6,
+   "OTHER": 2,
+   "CONDITION_EFFECT": 1
+  },
   "validation": {
    "errors": 0,
-   "warnings": 0,
-   "parts_not_curated": [
-    "part1",
-    "part2"
-   ]
+   "warnings": 4,
+   "parts_not_curated": []
   }
  },
  "twist1_flox": {
@@ -605,46 +653,49 @@
  },
  "f2rl3_ko": {
   "model": "f2rl3_ko",
-  "rows": 3,
+  "rows": 27,
   "rows_by_source": {
-   "catalog": 2,
+   "literature": 21,
+   "catalog": 5,
    "mgi": 1
   },
   "terms_by_source": {
-   "catalog": 2,
+   "catalog": 4,
    "mgi": 1,
    "impc": 0,
-   "literature": 0
+   "literature": 14
   },
   "literature": {
-   "rows": 0,
-   "papers": 0,
-   "terms": 0,
-   "absent_rows": 0,
-   "rows_with_background": 0,
+   "rows": 21,
+   "papers": 10,
+   "terms": 14,
+   "absent_rows": 2,
+   "rows_with_background": 7,
    "rows_tied_to_a_stock": 0,
-   "terms_not_in_catalog": 0,
-   "terms_same_as_catalog": 0,
-   "rows_without_mp_term": 0
+   "terms_not_in_catalog": 12,
+   "terms_same_as_catalog": 2,
+   "rows_without_mp_term": 1
   },
   "catalog_terms_not_seen_in_literature": 2,
   "stocks": {
    "015231-UNC": {
-    "catalog_terms": 2,
+    "catalog_terms": 4,
     "catalog_terms_bulk": 2,
     "literature_rows_tied_to_stock": 0,
     "literature_terms_tied_to_stock": 0,
     "papers_tied_to_stock": 0
    }
   },
-  "discordance_candidates": {},
-  "observations": {},
+  "discordance_candidates": {
+   "normal_vs_abnormal:context": 1
+  },
+  "observations": {
+   "OTHER": 3
+  },
   "validation": {
    "errors": 0,
-   "warnings": 0,
-   "parts_not_curated": [
-    "part1"
-   ]
+   "warnings": 1,
+   "parts_not_curated": []
   }
  },
  "klf4_flox": {

@@ -75,19 +75,33 @@ sentence it rests on, and a link to the paper. Rows come from four sources:
 | Literature | Phenotypes stated in the abstracts of the papers already selected for the model, each with a verbatim quote | AI agent, machine-checked |
 
 The same papers as stage 2 are used, so no new search is run. The checks are the
-same in spirit: every quote must occur word for word in the cited abstract,
-every MP identifier must exist with the stated label, a background may only name
+same in spirit: every quote must occur word for word in the cited abstract (or
+in one of the full-text sentences printed in the pack), every MP identifier must exist with the stated label, a background may only name
 strains the source names, and every paper of the pack must be either annotated
 or listed with the reason it carries no phenotype of the model.
 
 The table exists to answer one question: **where do reports of the same
 phenotype disagree, and does the genetics of the stock explain it?** So the
-last step lists candidates (the same term present and absent, opposite
-directions, "no abnormal phenotype" next to abnormal findings) with the
-background, stock and sex of each side, and the report puts them next to what
-the MMRRC Genetic Quality Control report says each stock is: strain class,
-donor chromosomes, how much of the genome still segregates, substrains and
-constructs detected (`data/catalog/gqc.json`).
+last step lists candidates (a finding present in one report and absent in
+another, opposite directions, "no abnormal phenotype" next to abnormal
+findings) with the background, stock and sex of each side. Candidates whose two
+sides are on different stated backgrounds, substrains or stocks come first;
+those with an ordinary explanation (the absent report is younger than every
+present one, or one study reports both) go to the end. The report puts them
+next to what the MMRRC Genetic Quality Control report says each stock is:
+strain class, donor chromosomes, how much of the genome still segregates,
+substrains and constructs detected (`data/catalog/gqc.json`).
+
+The GQC report also draws an ideogram: every chromosome, coloured by
+background, one half-bar per haplotype. It is vector graphics, so
+`ideogram.py` reads the segments back out in Mb (GRCm38) and names each colour
+from the report's own composition table. Two checks guard the result: every
+chromosome has to end at its known length, and the share of the genome painted
+with each colour pair has to reproduce the percentage the table prints (it
+does, to within 0.05 points, for all 14 stocks here that have an ideogram).
+`data/catalog/gqc_segments.tsv` has one row per segment; this is the table to
+overlap with genes or modifier loci when a phenotype differs between stocks.
+Reports for crosses and stocks carry no ideogram.
 
 The whole procedure is written down as a skill for Claude Code,
 [`.claude/skills/phenotype-table/SKILL.md`](.claude/skills/phenotype-table/SKILL.md):
@@ -139,6 +153,29 @@ Prototype mechanism cards (AI drafts, machine-validated, not expert-reviewed):
 | [Tg-SwDI](kb/models/tg_swdi.yaml) | 11 | 11 | 10 | 8 | 7 | 87 | passes |
 | [Lrat-cre](kb/models/lrat_cre.yaml) | 6 | 1 | 3 | 3 | 5 | 36 | passes |
 | [Scn1a knockout (tm1Kea)](kb/models/scn1a_ko.yaml) | 11 | 12 | 5 | 12 | 7 | 67 | passes |
+
+Phenotype tables (literature rows are AI drafts, machine-validated, not expert-reviewed). "Both ways" counts terms reported present and absent, or in opposite directions, within one genotype scope:
+
+| Model | Catalog MP terms | MGI rows beyond the catalog | IMPC rows, same gene | Papers with a phenotype | Literature rows | Terms not in the catalog | Reported absent | Both ways | Validation |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| [5XFAD](data/phenotypes/5xfad/phenotype_table.tsv) | 8 | 82 | 0 | 82 | 261 | 94 | 35 | 24 | passes |
+| [3xTg-AD](data/phenotypes/3xtg_ad/phenotype_table.tsv) | 28 | 0 | 26 | 91 | 306 | 54 | 34 | 22 | passes |
+| [APP/PS1 (APPswe/PS1dE9, line 85)](data/phenotypes/app_ps1/phenotype_table.tsv) | 5 | 91 | 0 | 81 | 249 | 87 | 32 | 22 | passes |
+| [Ifnar1 knockout (tm1Agt)](data/phenotypes/ifnar1_ko/phenotype_table.tsv) | 63 | 55 | 10 | 0 | 0 | 0 | 0 | 1 | passes, 3 part(s) not curated |
+| [Tg-SwDI](data/phenotypes/tg_swdi/phenotype_table.tsv) | 5 | 27 | 0 | 65 | 186 | 81 | 22 | 11 | passes |
+| [Lrat-cre](data/phenotypes/lrat_cre/phenotype_table.tsv) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [Scn1a knockout (tm1Kea)](data/phenotypes/scn1a_ko/phenotype_table.tsv) | 7 | 0 | 0 | 52 | 162 | 42 | 24 | 9 | passes |
+| [Twist1 flox (tm2Bhr)](data/phenotypes/twist1_flox/phenotype_table.tsv) | 3 | 0 | 62 | 0 | 0 | 0 | 0 | 0 | passes, 2 part(s) not curated |
+| [Smarca4 (Brg1) flox](data/phenotypes/smarca4_flox/phenotype_table.tsv) | 68 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
+| [Itga8-CreERT2](data/phenotypes/itga8_creert2/phenotype_table.tsv) | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [Foxp3-DTR (DEREG)](data/phenotypes/foxp3_dtr/phenotype_table.tsv) | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
+| [Mrgprd-cre](data/phenotypes/mrgprd_cre/phenotype_table.tsv) | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [Nras Q61R + Tyr-creERT2](data/phenotypes/nras_q61r/phenotype_table.tsv) | 4 | 61 | 5 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
+| [F2rl3 (PAR4) knockout](data/phenotypes/f2rl3_ko/phenotype_table.tsv) | 4 | 1 | 0 | 10 | 21 | 12 | 2 | 0 | passes |
+| [Klf4 flox (tm1Khk)](data/phenotypes/klf4_flox/phenotype_table.tsv) | 55 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | passes, 3 part(s) not curated |
+| [Sst1 congenic (B6.Sst1-S)](data/phenotypes/sst1_congenic/phenotype_table.tsv) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [human APOL1 G0 transgene](data/phenotypes/apol1_g0/phenotype_table.tsv) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
+| [Ugcg flox (tm4Rlp)](data/phenotypes/ugcg_flox/phenotype_table.tsv) | 4 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | passes, 1 part(s) not curated |
 <!-- findings:end -->
 
 ## Run it
@@ -212,7 +249,8 @@ to a model's pack.
   not prove the colony was still on the catalog background when the work was done.
 - Disease areas and dismech links in the config were assigned quickly and are a
   starting point.
-- Phenotype rows from the literature also come from titles and abstracts. Most
+- Phenotype rows from the literature come from titles and abstracts, plus the
+  few full-text sentences that name a strain. Most
   papers do not say which stock or background they used; a background is
   recorded only when the source states it, and otherwise the table shows the
   catalog background of the stock the paper cites, labelled as such.
@@ -220,9 +258,11 @@ to a model's pack.
   explained by age, zygosity or the assay.
 - IMPC rows describe another allele of the gene on C57BL/6N. They are a
   reference point, not a description of the MMRRC stock.
-- The GQC report gives the donor chromosome and the fractions of the genome as
-  text. The exact donor intervals are only in its ideogram image, so mapping a
-  phenotype difference to a region still needs the marker-level data.
+- The ideogram segments describe the two or so mice the repository genotyped,
+  at the resolution of the MiniMUGA array, and say nothing about the mice in a
+  given paper. Six of the twenty stocks here (the crosses and the stocks) have
+  no ideogram: for them no region can be assigned to a background at all, and
+  mapping a phenotype difference needs marker-level data from the colony used.
 
 ## Relation to dismech
 

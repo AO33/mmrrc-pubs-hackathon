@@ -1,1 +1,2558 @@
-[]
+[
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "MODEL",
+  "summary": "abnormal anxiety-related response reported absent; more specific findings present: increased anxiety-related response",
+  "present_terms": [
+   {
+    "mp_id": "MP:0001363",
+    "mp_label": "increased anxiety-related response",
+    "relation": "narrower",
+    "rows": 2
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0001363",
+     "mp_label": "increased anxiety-related response",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "both",
+     "age": "10 months",
+     "condition": "high-fat diet (60% fat) from 3 to 10 months of age",
+     "reference": "PMID:41282259",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41282259/",
+     "authors": "Sabourin S et al.",
+     "year": "2025",
+     "snippet": "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired episodic memory in the open field and novel object recognition tests, respectively.",
+     "note": "preprint of PMID:41652508 (same study); the comparison group is not explicit in the abstract"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0001363",
+     "mp_label": "increased anxiety-related response",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "both",
+     "age": "10 months",
+     "condition": "high-fat diet (60% fat) from 3 to 10 months of age",
+     "reference": "PMID:41652508",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41652508/",
+     "authors": "Sabourin S et al.",
+     "year": "2026",
+     "snippet": "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired recognition memory in the open field and novel object recognition tests, respectively.",
+     "note": "seen in transgenic mice on the high-fat diet; the comparison group is not explicit in the abstract"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [
+    "both"
+   ],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal anxiety-related response (MP:0001362)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0001362",
+     "mp_label": "abnormal anxiety-related response",
+     "status": "ABSENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "~4 to 12 months",
+     "condition": "",
+     "reference": "PMID:31296239",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31296239/",
+     "authors": "Robison LS et al.",
+     "year": "2019",
+     "snippet": "Tg-SwDI mice did not show motor dysfunction or altered levels of anxiety or sociability compared to WT controls",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "abnormal cerebral artery morphology: reported present and absent (and 1 related finding present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0013821",
+    "mp_label": "abnormal cerebral artery morphology",
+    "relation": "same",
+    "rows": 1
+   },
+   {
+    "mp_id": "MP:0004950",
+    "mp_label": "abnormal brain vasculature morphology",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0013821",
+     "mp_label": "abnormal cerebral artery morphology",
+     "status": "PRESENT",
+     "genotype": "parenchymal vascular amyloid-beta model of AD (not named in the abstract; read as Tg-SwDI, the one line of the three that is neither triple nor double transgenic)",
+     "background": "C57BL/6J",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "18 months",
+     "condition": "",
+     "reference": "PMID:30519973",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30519973/",
+     "authors": "Zhang H et al.",
+     "year": "2019",
+     "snippet": "Rarefaction was minimal and occurred only at 18 months of age in a parenchymal vascular amyloid-beta model of AD.",
+     "note": "minimal rarefaction (loss of number and diameter) of pial collaterals; the triple and double transgenic models showed it by 8 months"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0004950",
+     "mp_label": "abnormal brain vasculature morphology",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32239698",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32239698/",
+     "authors": "Choi S et al.",
+     "year": "2020",
+     "snippet": "ADMA treatment also exacerbated brain microvascular pathology in Tg-SwDI mice",
+     "note": "baseline brain microvascular pathology implied by 'exacerbated'; which of the listed measures is abnormal without ADMA is not said"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+    "C57BL/6J"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI",
+    "parenchymal vascular amyloid-beta model of AD (not named in the abstract; read as Tg-SwDI, the one line of the three that is neither triple nor double transgenic)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal cerebral artery morphology (MP:0013821)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0013821",
+     "mp_label": "abnormal cerebral artery morphology",
+     "status": "ABSENT",
+     "genotype": "parenchymal vascular amyloid-beta model of AD (not named in the abstract; read as Tg-SwDI, the one line of the three that is neither triple nor double transgenic)",
+     "background": "C57BL/6J",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "before 18 months",
+     "condition": "",
+     "reference": "PMID:30519973",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30519973/",
+     "authors": "Zhang H et al.",
+     "year": "2019",
+     "snippet": "Rarefaction was minimal and occurred only at 18 months of age in a parenchymal vascular amyloid-beta model of AD.",
+     "note": "no pial collateral rarefaction before 18 months; the earlier ages examined are not given for this line"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6J"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "parenchymal vascular amyloid-beta model of AD (not named in the abstract; read as Tg-SwDI, the one line of the three that is neither triple nor double transgenic)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "abnormal cerebral blood flow rate: reported present and absent (and 2 related findings present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0031182",
+    "mp_label": "abnormal cerebral blood flow rate",
+    "relation": "same",
+    "rows": 2
+   },
+   {
+    "mp_id": "MP:0031183",
+    "mp_label": "decreased cerebral blood flow rate",
+    "relation": "narrower",
+    "rows": 1
+   },
+   {
+    "mp_id": "MP:0002128",
+    "mp_label": "abnormal blood circulation",
+    "relation": "broader",
+    "rows": 2
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0031182",
+     "mp_label": "abnormal cerebral blood flow rate",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "congenic C57BL6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:23204056",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23204056/",
+     "authors": "Park L et al.",
+     "year": "2013",
+     "snippet": "The cerebrovascular dysfunction was observed also in Tg-SwDI mice, but despite ≈40% higher levels of brain Aβ1-40, the effect was less marked than in Tg-2576 mice.",
+     "note": "attenuated increase of cerebral blood flow on whisker stimulation (neurovascular coupling); MP has no term for neurovascular coupling, closest term"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0031182",
+     "mp_label": "abnormal cerebral blood flow rate",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "congenic C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "male",
+     "age": "3 months; markedly reduced at 18 and 24 months",
+     "condition": "",
+     "reference": "PMID:24781082",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24781082/",
+     "authors": "Park L et al.",
+     "year": "2014",
+     "snippet": "Tg-SwDI mice exhibited reductions in cerebral blood flow responses to whisker stimulation, endothelium-dependent vasodilators, or hypercapnia at 3 months when compared with wild-type mice, whereas the response to adenosine was not attenuated. However, at 18 and 24 months, all cerebrovascular responses were markedly reduced.",
+     "note": "reduced increase of cerebral blood flow on whisker stimulation (neurovascular coupling); MP has no term for neurovascular coupling, closest term"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0031183",
+     "mp_label": "decreased cerebral blood flow rate",
+     "status": "PRESENT",
+     "genotype": "heterozygous Tg-SwDI",
+     "background": "pure C57BL/6J",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:28376923",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28376923/",
+     "authors": "Saito S et al.",
+     "year": "2017",
+     "snippet": "taxifolin completely restored decreased cerebral blood flow and cerebrovascular reactivity in Tg-SwDI mice",
+     "note": "baseline decrease stated in a treatment sentence; laser speckle flowmetry; zygosity and background from the full-text lines in the pack"
+    },
+    {
+     "source": "mgi",
+     "mp_id": "MP:0002128",
+     "mp_label": "abnormal blood circulation",
+     "status": "PRESENT",
+     "genotype": "Tg(Thy1-APPSwDutIowa)BWevn/0",
+     "background": "involves: C57BL/6",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17215356",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17215356/",
+     "authors": "Chow N et al.",
+     "year": "2007",
+     "snippet": "",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0002128",
+     "mp_label": "abnormal blood circulation",
+     "status": "PRESENT",
+     "genotype": "TgSwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:25920959",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25920959/",
+     "authors": "Faraco G et al.",
+     "year": "2016",
+     "snippet": "ANGII aggravated the dysfunction in TgSwDI mice, in which Aβ is increased only in brain",
+     "note": "cerebrovascular dysfunction (cerebral blood flow responses); baseline implied by 'aggravated the dysfunction'. Term as MGI uses for this model from PMID:17215356"
+    }
+   ],
+   "backgrounds": [
+    "congenic C57BL/6",
+    "congenic C57BL6",
+    "involves: C57BL/6",
+    "pure C57BL/6J"
+   ],
+   "stocks": [],
+   "sexes": [
+    "male"
+   ],
+   "genotypes": [
+    "Tg(Thy1-APPSwDutIowa)BWevn/0",
+    "Tg-SwDI",
+    "TgSwDI",
+    "heterozygous Tg-SwDI"
+   ],
+   "sources": [
+    "Literature",
+    "MGI"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal cerebral blood flow rate (MP:0031182)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0031182",
+     "mp_label": "abnormal cerebral blood flow rate",
+     "status": "ABSENT",
+     "genotype": "TgSwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:28039950",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28039950/",
+     "authors": "Duncombe J et al.",
+     "year": "2017",
+     "snippet": "Neurovascular coupling was progressively impaired with increasing age (starting at 12 months) but was not further altered in TgSwDI mice.",
+     "note": "cerebral blood flow response to whisker stimulation (neurovascular coupling) declined with age in wild-type and TgSwDI littermates alike; MP has no term for neurovascular coupling, closest term"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0031182",
+     "mp_label": "abnormal cerebral blood flow rate",
+     "status": "ABSENT",
+     "genotype": "homozygous Tg-SwDI (zygosity from the full-text strain statement)",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:33577447",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33577447/",
+     "authors": "Munting LP et al.",
+     "year": "2021",
+     "snippet": "Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia (isoflurane or urethane and α-chloralose)",
+     "note": "baseline perfusion, followed longitudinally over the course of amyloid deposition"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "TgSwDI",
+    "homozygous Tg-SwDI (zygosity from the full-text strain statement)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature",
+   "MGI"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "abnormal long-term spatial reference memory: reported present and absent (and 2 related findings present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0008432",
+    "mp_label": "abnormal long-term spatial reference memory",
+    "relation": "same",
+    "rows": 1
+   },
+   {
+    "mp_id": "MP:0014114",
+    "mp_label": "abnormal cognition",
+    "relation": "broader",
+    "rows": 7
+   },
+   {
+    "mp_id": "MP:0008414",
+    "mp_label": "abnormal spatial reference memory",
+    "relation": "broader",
+    "rows": 4
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0008432",
+     "mp_label": "abnormal long-term spatial reference memory",
+     "status": "PRESENT",
+     "genotype": "TgSwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "starting at 8 months old",
+     "condition": "",
+     "reference": "PMID:38254938",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38254938/",
+     "authors": "Tan NA et al.",
+     "year": "2023",
+     "snippet": "TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages, but no deficits in their working memory",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:21704011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21704011/",
+     "authors": "Medeiros R et al.",
+     "year": "2011",
+     "snippet": "M(1)R deletion in the 3xTgAD and Tg-SwDI mice exacerbates the cognitive impairment",
+     "note": "baseline impairment stated only in a second-mutation (M1 receptor knock-out) sentence"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:25356424",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25356424/",
+     "authors": "Maki T et al.",
+     "year": "2014",
+     "snippet": "rescued cognitive deficits in Tg-SwDI mice",
+     "note": "baseline stated within a treatment sentence (cilostazol)"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32012921",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32012921/",
+     "authors": "Robison LS et al.",
+     "year": "2020",
+     "snippet": "Tg-SwDI mice, a transgenic mouse model of CAA that exhibits cognitive/behavioral deficits",
+     "note": "description of the model in an enrichment study; the results in the abstract are enrichment effects"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32239698",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32239698/",
+     "authors": "Choi S et al.",
+     "year": "2020",
+     "snippet": "ADMA treatment induced the brain nitrosative stress and inflammation as well as enhanced the brain Aβ deposition and cognitive impairment in Tg-SwDI mice",
+     "note": "baseline implied by a treatment sentence ('enhanced')"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "SWDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "female",
+     "age": "early stage of amyloidosis",
+     "condition": "",
+     "reference": "PMID:38035277",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38035277/",
+     "authors": "Platholi J et al.",
+     "year": "2023",
+     "snippet": "although SWDI mice showed signs of increased hippocampal microglial activation and impaired cognitive function, this was not further affected by peri-AOF",
+     "note": "task not named in the abstract; females of an ovarian-failure study (sex and background from the full-text line), about 2 months old when the experiments began"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "homozygous Tg-SwDI",
+     "background": "C57BL/6 (mixed B6 substrains)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:40285374",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40285374/",
+     "authors": "Carlsen J et al.",
+     "year": "2025",
+     "snippet": "Brain proteomics was performed on the Tg-SwDI genetic mouse model carrying disease causing mutations and developing AD characteristic cognitive deficits and severe CAA.",
+     "note": "description of the model, not measured in this study (the mice studied were presymptomatic); zygosity from the full-text line in the pack"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "both",
+     "age": "injured at about 2 months; tested 7 days or 3 months after injury",
+     "condition": "repetitive mild traumatic brain injury",
+     "reference": "PMID:43137424",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43137424/",
+     "authors": "Pulido-Correa V et al.",
+     "year": "2026",
+     "snippet": "Tg-SwDI mice exhibited more pronounced cognitive impairments than wild-type controls.",
+     "note": "conference abstract; more impaired than injured wild-type C57BL/6J controls, the tests concerned are not named"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008414",
+     "mp_label": "abnormal spatial reference memory",
+     "status": "PRESENT",
+     "genotype": "TgSwDI",
+     "background": "pure C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:21239853",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21239853/",
+     "authors": "Yang J et al.",
+     "year": "2011",
+     "snippet": "vehicle treated TgSwDI were impaired in spatial memory",
+     "note": "vehicle-treated arm of a treatment study, against wild-type littermates"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008414",
+     "mp_label": "abnormal spatial reference memory",
+     "status": "PRESENT",
+     "genotype": "heterozygous Tg-SwDI",
+     "background": "pure C57BL/6J",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:28376923",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28376923/",
+     "authors": "Saito S et al.",
+     "year": "2017",
+     "snippet": "Spatial reference memory was severely impaired in vehicle-treated Tg-SwDI mice but normalized after taxifolin treatment, with scoring similar to wild type mice",
+     "note": "water maze; zygosity and background from the full-text lines in the pack"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008414",
+     "mp_label": "abnormal spatial reference memory",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "female",
+     "age": "10 months",
+     "condition": "high-fat diet (60% fat) from 3 to 10 months of age",
+     "reference": "PMID:41282259",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41282259/",
+     "authors": "Sabourin S et al.",
+     "year": "2025",
+     "snippet": "HFD-fed AD females specifically exhibited spatial memory deficits in the Barnes maze.",
+     "note": "preprint of PMID:41652508 (same study); Barnes maze; females only"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008414",
+     "mp_label": "abnormal spatial reference memory",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "female",
+     "age": "10 months",
+     "condition": "high-fat diet (60% fat) from 3 to 10 months of age",
+     "reference": "PMID:41652508",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41652508/",
+     "authors": "Sabourin S et al.",
+     "year": "2026",
+     "snippet": "HFD-fed AD females specifically exhibited spatial memory deficits in the Barnes maze.",
+     "note": "Barnes maze; females only"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6",
+    "C57BL/6 (mixed B6 substrains)",
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)",
+    "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+    "pure C57BL/6",
+    "pure C57BL/6J"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [
+    "both",
+    "female"
+   ],
+   "genotypes": [
+    "SWDI",
+    "Tg-SwDI",
+    "TgSwDI",
+    "heterozygous Tg-SwDI",
+    "homozygous Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal long-term spatial reference memory (MP:0008432)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0008432",
+     "mp_label": "abnormal long-term spatial reference memory",
+     "status": "ABSENT",
+     "genotype": "TgSwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "3 and 5 months",
+     "condition": "",
+     "reference": "PMID:38254938",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38254938/",
+     "authors": "Tan NA et al.",
+     "year": "2023",
+     "snippet": "in TgSwDI and wild-type (WT) mice at 3, 5, 8, and 12 months old ... TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages",
+     "note": "absence at 3 and 5 months is implied by onset at 8 months in mice tested at 3, 5, 8 and 12 months"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "TgSwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "MODEL",
+  "summary": "abnormal motor capabilities/coordination/movement reported absent; more specific findings present: abnormal locomotor circadian rhythm, decreased locomotor activity",
+  "present_terms": [
+   {
+    "mp_id": "MP:0020477",
+    "mp_label": "abnormal locomotor circadian rhythm",
+    "relation": "narrower",
+    "rows": 1
+   },
+   {
+    "mp_id": "MP:0001402",
+    "mp_label": "decreased locomotor activity",
+    "relation": "narrower",
+    "rows": 2
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0020477",
+     "mp_label": "abnormal locomotor circadian rhythm",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:34333153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34333153/",
+     "authors": "Fusilier AR et al.",
+     "year": "2021",
+     "snippet": "We previously reported disrupted circadian locomotor rhythms and neurophysiological output of the suprachiasmatic nucleus (the primary circadian clock) in Tg-SwDI mice with human amyloid-beta precursor protein mutations.",
+     "note": "restates the laboratory's earlier report"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0001402",
+     "mp_label": "decreased locomotor activity",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "both",
+     "age": "10 months",
+     "condition": "high-fat diet (60% fat) from 3 to 10 months of age",
+     "reference": "PMID:41282259",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41282259/",
+     "authors": "Sabourin S et al.",
+     "year": "2025",
+     "snippet": "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired episodic memory in the open field and novel object recognition tests, respectively.",
+     "note": "preprint of PMID:41652508 (same study); the comparison group is not explicit in the abstract"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0001402",
+     "mp_label": "decreased locomotor activity",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "both",
+     "age": "10 months",
+     "condition": "high-fat diet (60% fat) from 3 to 10 months of age",
+     "reference": "PMID:41652508",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41652508/",
+     "authors": "Sabourin S et al.",
+     "year": "2026",
+     "snippet": "In both males and females, HFD-fed AD mice showed increased anxiety-like behavior, decreased locomotor activity, and impaired recognition memory in the open field and novel object recognition tests, respectively.",
+     "note": "seen in transgenic mice on the high-fat diet; the comparison group is not explicit in the abstract"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6",
+    "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [
+    "both"
+   ],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal motor capabilities/coordination/movement (MP:0002066)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0002066",
+     "mp_label": "abnormal motor capabilities/coordination/movement",
+     "status": "ABSENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "~4 to 12 months",
+     "condition": "",
+     "reference": "PMID:31296239",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/31296239/",
+     "authors": "Robison LS et al.",
+     "year": "2019",
+     "snippet": "Tg-SwDI mice did not show motor dysfunction or altered levels of anxiety or sociability compared to WT controls",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "absent term is broader",
+  "scope": "MODEL",
+  "summary": "abnormal vasodilation reported absent; more specific findings present: decreased vasodilation, abnormal blood vessel physiology",
+  "present_terms": [
+   {
+    "mp_id": "MP:0005591",
+    "mp_label": "decreased vasodilation",
+    "relation": "narrower",
+    "rows": 3
+   },
+   {
+    "mp_id": "MP:0000249",
+    "mp_label": "abnormal blood vessel physiology",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [
+    "J"
+   ],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0005591",
+     "mp_label": "decreased vasodilation",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "congenic C57BL6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:23204056",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23204056/",
+     "authors": "Park L et al.",
+     "year": "2013",
+     "snippet": "The cerebrovascular dysfunction was observed also in Tg-SwDI mice, but despite ≈40% higher levels of brain Aβ1-40, the effect was less marked than in Tg-2576 mice.",
+     "note": "attenuated cerebral blood flow response to topical endothelium-dependent vasodilators"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0005591",
+     "mp_label": "decreased vasodilation",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "congenic C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "male",
+     "age": "3 months; markedly reduced at 18 and 24 months",
+     "condition": "",
+     "reference": "PMID:24781082",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24781082/",
+     "authors": "Park L et al.",
+     "year": "2014",
+     "snippet": "Tg-SwDI mice exhibited reductions in cerebral blood flow responses to whisker stimulation, endothelium-dependent vasodilators, or hypercapnia at 3 months when compared with wild-type mice, whereas the response to adenosine was not attenuated. However, at 18 and 24 months, all cerebrovascular responses were markedly reduced.",
+     "note": "cerebral blood flow responses to endothelium-dependent vasodilators and hypercapnia; the response to adenosine was spared at 3 months"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0005591",
+     "mp_label": "decreased vasodilation",
+     "status": "PRESENT",
+     "genotype": "heterozygous Tg-SwDI",
+     "background": "pure C57BL/6J",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:28376923",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28376923/",
+     "authors": "Saito S et al.",
+     "year": "2017",
+     "snippet": "taxifolin completely restored decreased cerebral blood flow and cerebrovascular reactivity in Tg-SwDI mice",
+     "note": "decreased cerebrovascular reactivity (cerebral blood flow change in response to hypercapnia); baseline stated in a treatment sentence"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0000249",
+     "mp_label": "abnormal blood vessel physiology",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32450297",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32450297/",
+     "authors": "Rosas-Hernandez H et al.",
+     "year": "2020",
+     "snippet": "Impaired Amyloid Beta Clearance and Brain Microvascular Dysfunction are Present in the Tg-SwDI Mouse Model of Alzheimer's Disease.",
+     "note": "'brain microvascular dysfunction' is the title's wording; the abstract gives lower occludin and P-gp and higher RAGE in capillaries, and increased permeability only in cultured endothelial cells"
+    }
+   ],
+   "backgrounds": [
+    "congenic C57BL/6",
+    "congenic C57BL6",
+    "pure C57BL/6J"
+   ],
+   "stocks": [],
+   "sexes": [
+    "male"
+   ],
+   "genotypes": [
+    "Tg-SwDI",
+    "heterozygous Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: abnormal vasodilation (MP:0001613)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0001613",
+     "mp_label": "abnormal vasodilation",
+     "status": "ABSENT",
+     "genotype": "homozygous Tg-SwDI (zygosity from the full-text strain statement)",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:33577447",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/33577447/",
+     "authors": "Munting LP et al.",
+     "year": "2021",
+     "snippet": "Tg-SwDI mice showed similar baseline perfusion and cerebrovascular reactivity estimates as age-matched wild-type control mice, irrespective of modality (ASL or LDF) or anesthesia (isoflurane or urethane and α-chloralose)",
+     "note": "cerebrovascular reactivity (perfusion response to a vasodilatory stimulus); MP has no term for cerebrovascular reactivity itself"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)-BWevn/Mmjax, ordered from the Jackson Laboratory (strain name as given)"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [],
+   "genotypes": [
+    "homozygous Tg-SwDI (zygosity from the full-text strain statement)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "amyloid beta deposits: reported present and absent (and 1 related finding present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0003329",
+    "mp_label": "amyloid beta deposits",
+    "relation": "same",
+    "rows": 24
+   },
+   {
+    "mp_id": "MP:0000604",
+    "mp_label": "amyloidosis",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "catalog",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "hemizygous",
+     "background": "",
+     "background_basis": "",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "from approximately 3 months",
+     "condition": "",
+     "reference": "MMRRC:034843-JAX",
+     "url": "https://www.mmrrc.org/catalog/sds.php?mmrrc_id=34843",
+     "authors": "MMRRC catalog",
+     "year": "",
+     "snippet": "Diffuse plaque-like deposits of amyloid beta that are similar to the plaques observed in human patients with the Dutch and Iowa familial disorders are initially detected at approximately 3 months of age in the subiculum, hippocampus and cortex.",
+     "note": "diffuse deposits; forebrain-wide by 12 months"
+    },
+    {
+     "source": "mgi",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg(Thy1-APPSwDutIowa)BWevn/0",
+     "background": "involves: C57BL/6",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:14985348",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14985348/",
+     "authors": "Davis J et al.",
+     "year": "2004",
+     "snippet": "",
+     "note": ""
+    },
+    {
+     "source": "mgi",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg(Thy1-APPSwDutIowa)BWevn/0",
+     "background": "involves: C57BL/6",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17877807",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17877807/",
+     "authors": "Fan R et al.",
+     "year": "2007",
+     "snippet": "",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "starting at 3 months",
+     "condition": "",
+     "reference": "PMID:14985348",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14985348/",
+     "authors": "Davis J et al.",
+     "year": "2004",
+     "snippet": "In addition, numerous largely diffuse, plaque-like structures were observed starting at 3 months of age.",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "homozygous Tg-SwDI",
+     "background": "pure C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:17877807",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17877807/",
+     "authors": "Fan R et al.",
+     "year": "2007",
+     "snippet": "In these Tg-SwDI mice, we have reported predominant fibrillar A beta along microvessels in the thalamic region and diffuse plaques in cortical region.",
+     "note": "diffuse plaques in the cortical region; restated from the group's earlier work; zygosity and background from the full-text lines in the pack"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:18057195",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18057195/",
+     "authors": "Vasilevko V et al.",
+     "year": "2007",
+     "snippet": "Immunization of Tg-SwDI mice with substantial cortical diffuse and vascular fibrillar deposits failed to promote clearance of parenchymal or vascular amyloid deposits.",
+     "note": "substantial cortical diffuse deposits; baseline stated inside an immunization sentence"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "APPSwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:18272675",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18272675/",
+     "authors": "Wilcock DM et al.",
+     "year": "2008",
+     "snippet": "We crossed the APPSwDI transgenic mouse, which develops amyloid beta (Abeta)-protein deposits only",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:18599612",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18599612/",
+     "authors": "Van Vickle GD et al.",
+     "year": "2008",
+     "snippet": "the brain parenchyma accumulates numerous, diffuse, nonfibrillar plaques, whereas the thalamic microvessels harbor overwhelming amounts of compact, fibrillar, thioflavine-S- and apolipoprotein E-positive amyloid deposits",
+     "note": "diffuse, nonfibrillar parenchymal plaques"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI (named in the full-text strain statement; the abstract says transgenic mice)",
+     "background": "pure C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:20050683",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20050683/",
+     "authors": "Liao MC et al.",
+     "year": "2010",
+     "snippet": "its activator MT1-MMP is also expressed in reactive astrocytes in regions with amyloid deposits in transgenic mice",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SWDI homozygous",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "2-3 months",
+     "condition": "",
+     "reference": "PMID:22796588",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22796588/",
+     "authors": "Gu H et al.",
+     "year": "2012",
+     "snippet": "Human Tg-SWDI APP transgenic mice, which genetically over-express amyloid plaques at age of 2-3 months",
+     "note": "homozygous and C57BL/6 are from the full-text strain statement; stated as a property of the model"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:23747948",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23747948/",
+     "authors": "Frost JL et al.",
+     "year": "2013",
+     "snippet": "all transgenic models showed general Aβ deposition preceding pyroGlu-3 Aβ deposition",
+     "note": "the abstract does not name the 12 transgenic models; the paper is in MGI's references for this transgene and the statement covers all of them"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "TgSwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "9 months",
+     "condition": "",
+     "reference": "PMID:24145381",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24145381/",
+     "authors": "Timmer NM et al.",
+     "year": "2014",
+     "snippet": "Protein changes were only found in 9-month-old TgSwDI mice with extensive Aβ deposits",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "APPSwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:25447943",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25447943/",
+     "authors": "Hohsfield LA et al.",
+     "year": "2014",
+     "snippet": "these animals are more pathologically-accelerated and are known to exhibit extensive plaque deposition and cerebral amyloid angiopathy",
+     "note": "stated as known for the model, which served as a positive control; C57BL/6 is from the strain name in the full text"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "APP_SDI",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "9 months",
+     "condition": "organotypic brain vibrosections cultured for 2 weeks",
+     "reference": "PMID:25914642",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25914642/",
+     "authors": "Humpel C",
+     "year": "2015",
+     "snippet": "plaques were evident in 2 week old cultures from 9 month old transgenic mice",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "TgAPP (Dutch, Iowa and Swedish APP mutations)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "4 months",
+     "condition": "",
+     "reference": "PMID:26235435",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26235435/",
+     "authors": "Lonskaya I et al.",
+     "year": "2015",
+     "snippet": "Plaque Aβ was detected at 4months in TgAPP and pre-plaque intracellular Aβ accumulation (2.5months) was associated with changes of cytokines and chemokines prior to detection of glial changes.",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "TgSwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "increasing with age",
+     "condition": "",
+     "reference": "PMID:28039950",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28039950/",
+     "authors": "Duncombe J et al.",
+     "year": "2017",
+     "snippet": "transgenic amyloid precursor protein (APP) littermates (TgSwDI) which develop age-dependent increases in amyloid",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:28123027",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28123027/",
+     "authors": "Scholtzova H et al.",
+     "year": "2017",
+     "snippet": "Tg-SwDI, with abundant vascular amyloid, in association with low levels of parenchymal amyloid deposits",
+     "note": "present, but described as low levels of parenchymal deposits (see observations)"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "APPSwDI",
+     "background": "C57Bl/6",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:28694463",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28694463/",
+     "authors": "Dudeffant C et al.",
+     "year": "2017",
+     "snippet": "detection of amyloid plaques by Gd-stained MRI in five mouse models of amyloidosis (APPSL/PS1M146L, APP/PS1dE9, APP23, APPSwDI, and 3xTg) presenting with compact, diffuse and intracellular plaques",
+     "note": "imaging-method paper; the abstract does not say which plaque type applies to APPSwDI"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "APP_SweDI",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "9 months",
+     "condition": "organotypic brain slices cultured for 2 weeks",
+     "reference": "PMID:29725295",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29725295/",
+     "authors": "Foidl BM et al.",
+     "year": "2018",
+     "snippet": "pTau-S396 was found mainly in nerve fibers and strongly associated with plaques",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32119976",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32119976/",
+     "authors": "Petrushina I et al.",
+     "year": "2020",
+     "snippet": "Tg-SwDI mice with established vascular and parenchymal Aβ pathology",
+     "note": "primary vaccine-safety study (flagged as a review in the pack); baseline pathology of the mice used"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32239698",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32239698/",
+     "authors": "Choi S et al.",
+     "year": "2020",
+     "snippet": "ADMA treatment induced the brain nitrosative stress and inflammation as well as enhanced the brain Aβ deposition and cognitive impairment in Tg-SwDI mice",
+     "note": "baseline implied by a treatment sentence ('enhanced'); the abstract calls the line a model of cerebrovascular β-amyloidosis"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "female",
+     "age": "9 months",
+     "condition": "",
+     "reference": "PMID:37467699",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37467699/",
+     "authors": "Rodriguez-Lopez A et al.",
+     "year": "2023",
+     "snippet": "N-truncated/modified AβN3(pE) peptide in 9-month-old female and 12-month-old male mice",
+     "note": "pyroglutamate-modified amyloid beta (AβN3(pE)) accumulation in the thalamus"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "male",
+     "age": "12 months",
+     "condition": "",
+     "reference": "PMID:37467699",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37467699/",
+     "authors": "Rodriguez-Lopez A et al.",
+     "year": "2023",
+     "snippet": "N-truncated/modified AβN3(pE) peptide in 9-month-old female and 12-month-old male mice",
+     "note": "pyroglutamate-modified amyloid beta (AβN3(pE)) accumulation in the thalamus"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "PRESENT",
+     "genotype": "TgSwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "3 to 12 months",
+     "condition": "",
+     "reference": "PMID:38254938",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38254938/",
+     "authors": "Tan NA et al.",
+     "year": "2023",
+     "snippet": "Immunohistochemistry showed an exponential increase in β-amyloid plaque in the hippocampus and cortex of TgSwDI mice over time",
+     "note": ""
+    },
+    {
+     "source": "mgi",
+     "mp_id": "MP:0000604",
+     "mp_label": "amyloidosis",
+     "status": "PRESENT",
+     "genotype": "Tg(Thy1-APPSwDutIowa)BWevn/0",
+     "background": "involves: C57BL/6",
+     "background_basis": "as curated by MGI",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:14985348",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14985348/",
+     "authors": "Davis J et al.",
+     "year": "2004",
+     "snippet": "",
+     "note": ""
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6",
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)",
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)",
+    "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+    "C57Bl/6",
+    "involves: C57BL/6",
+    "pure C57BL/6"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [
+    "female",
+    "male"
+   ],
+   "genotypes": [
+    "APPSwDI",
+    "APP_SDI",
+    "APP_SweDI",
+    "Tg(Thy1-APPSwDutIowa)BWevn/0",
+    "Tg-SWDI homozygous",
+    "Tg-SwDI",
+    "Tg-SwDI (named in the full-text strain statement; the abstract says transgenic mice)",
+    "TgAPP (Dutch, Iowa and Swedish APP mutations)",
+    "TgSwDI",
+    "hemizygous",
+    "homozygous Tg-SwDI"
+   ],
+   "sources": [
+    "Literature",
+    "MGI",
+    "MMRRC catalog"
+   ]
+  },
+  "side_b": {
+   "label": "absent: amyloid beta deposits (MP:0003329)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0003329",
+     "mp_label": "amyloid beta deposits",
+     "status": "ABSENT",
+     "genotype": "TgAPP (Dutch, Iowa and Swedish APP mutations)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "2.5 months",
+     "condition": "",
+     "reference": "PMID:26235435",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26235435/",
+     "authors": "Lonskaya I et al.",
+     "year": "2015",
+     "snippet": "Plaque Aβ was detected at 4months in TgAPP and pre-plaque intracellular Aβ accumulation (2.5months) was associated with changes of cytokines and chemokines prior to detection of glial changes.",
+     "note": "'pre-plaque' at 2.5 months read as no plaques yet; amyloid beta is intracellular at this age"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "TgAPP (Dutch, Iowa and Swedish APP mutations)"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature",
+   "MGI",
+   "MMRRC catalog"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "impaired spatial working memory: reported present and absent (and 2 related findings present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0014370",
+    "mp_label": "impaired spatial working memory",
+    "relation": "same",
+    "rows": 3
+   },
+   {
+    "mp_id": "MP:0014114",
+    "mp_label": "abnormal cognition",
+    "relation": "broader",
+    "rows": 7
+   },
+   {
+    "mp_id": "MP:0008428",
+    "mp_label": "abnormal spatial working memory",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0014370",
+     "mp_label": "impaired spatial working memory",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "3 months",
+     "condition": "",
+     "reference": "PMID:24037035",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24037035/",
+     "authors": "Xu W et al.",
+     "year": "2014",
+     "snippet": "Cohorts of each line were tested at 3 and 6 months of age to assess the relationship between spatial working memory performance and quantitative pathology. At 3 months of age, Tg-SwDI mice with onset of cerebral microvascular amyloid were behaviorally impaired",
+     "note": "Tg-5xFAD mice tested alongside were not impaired at 3 months"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014370",
+     "mp_label": "impaired spatial working memory",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "6 months",
+     "condition": "",
+     "reference": "PMID:24037035",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24037035/",
+     "authors": "Xu W et al.",
+     "year": "2014",
+     "snippet": "at 6 months of age, behavioral deficits for both groups of transgenic mice were evident",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014370",
+     "mp_label": "impaired spatial working memory",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "female",
+     "age": "12-14 months",
+     "condition": "",
+     "reference": "PMID:34589766",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34589766/",
+     "authors": "Maniskas ME et al.",
+     "year": "2021",
+     "snippet": "these aging Tg-SwDI female mice also had significantly impaired spatial and contextual memory on Y maze and Fear Conditioning respectively",
+     "note": "Y-maze; the comparison is with Tg-SwDI males, not with wild type"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:21704011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21704011/",
+     "authors": "Medeiros R et al.",
+     "year": "2011",
+     "snippet": "M(1)R deletion in the 3xTgAD and Tg-SwDI mice exacerbates the cognitive impairment",
+     "note": "baseline impairment stated only in a second-mutation (M1 receptor knock-out) sentence"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:25356424",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25356424/",
+     "authors": "Maki T et al.",
+     "year": "2014",
+     "snippet": "rescued cognitive deficits in Tg-SwDI mice",
+     "note": "baseline stated within a treatment sentence (cilostazol)"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32012921",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32012921/",
+     "authors": "Robison LS et al.",
+     "year": "2020",
+     "snippet": "Tg-SwDI mice, a transgenic mouse model of CAA that exhibits cognitive/behavioral deficits",
+     "note": "description of the model in an enrichment study; the results in the abstract are enrichment effects"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:32239698",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/32239698/",
+     "authors": "Choi S et al.",
+     "year": "2020",
+     "snippet": "ADMA treatment induced the brain nitrosative stress and inflammation as well as enhanced the brain Aβ deposition and cognitive impairment in Tg-SwDI mice",
+     "note": "baseline implied by a treatment sentence ('enhanced')"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "SWDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "female",
+     "age": "early stage of amyloidosis",
+     "condition": "",
+     "reference": "PMID:38035277",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38035277/",
+     "authors": "Platholi J et al.",
+     "year": "2023",
+     "snippet": "although SWDI mice showed signs of increased hippocampal microglial activation and impaired cognitive function, this was not further affected by peri-AOF",
+     "note": "task not named in the abstract; females of an ovarian-failure study (sex and background from the full-text line), about 2 months old when the experiments began"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "homozygous Tg-SwDI",
+     "background": "C57BL/6 (mixed B6 substrains)",
+     "background_basis": "catalog background of the stock the paper cites",
+     "stocks": "034843-JAX",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:40285374",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40285374/",
+     "authors": "Carlsen J et al.",
+     "year": "2025",
+     "snippet": "Brain proteomics was performed on the Tg-SwDI genetic mouse model carrying disease causing mutations and developing AD characteristic cognitive deficits and severe CAA.",
+     "note": "description of the model, not measured in this study (the mice studied were presymptomatic); zygosity from the full-text line in the pack"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0014114",
+     "mp_label": "abnormal cognition",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "both",
+     "age": "injured at about 2 months; tested 7 days or 3 months after injury",
+     "condition": "repetitive mild traumatic brain injury",
+     "reference": "PMID:43137424",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43137424/",
+     "authors": "Pulido-Correa V et al.",
+     "year": "2026",
+     "snippet": "Tg-SwDI mice exhibited more pronounced cognitive impairments than wild-type controls.",
+     "note": "conference abstract; more impaired than injured wild-type C57BL/6J controls, the tests concerned are not named"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008428",
+     "mp_label": "abnormal spatial working memory",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:34333153",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/34333153/",
+     "authors": "Fusilier AR et al.",
+     "year": "2021",
+     "snippet": "Tg-SwDI mice failed to show day/night differences in a spatial working memory task, unlike wild-type controls that exhibited enhanced spatial working memory at night.",
+     "note": "loss of the day/night difference; the abstract does not state a deficit at a given time of day"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6",
+    "C57BL/6 (mixed B6 substrains)",
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/J (Jackson Laboratory; strain name as given)",
+    "C57BL/6-Tg(Thy1-APPSweDutIowa)BWevn/Mmjax (The Jackson Laboratories; strain name as given)",
+    "congenic on a C57BL/6 background (bred at the University of Alabama at Birmingham)"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [
+    "both",
+    "female"
+   ],
+   "genotypes": [
+    "SWDI",
+    "Tg-SwDI",
+    "homozygous Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: impaired spatial working memory (MP:0014370)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0014370",
+     "mp_label": "impaired spatial working memory",
+     "status": "ABSENT",
+     "genotype": "TgSwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "3, 5, 8, and 12 months",
+     "condition": "",
+     "reference": "PMID:38254938",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38254938/",
+     "authors": "Tan NA et al.",
+     "year": "2023",
+     "snippet": "TgSwDI mice exhibit deficits in their long-term spatial memory starting at 8 months old and in long-term recognition memory at all ages, but no deficits in their working memory",
+     "note": "working memory; the tests named are T-maze, novel object recognition and novel object location"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "TgSwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "increased neutrophil cell number: reported present and absent",
+  "present_terms": [
+   {
+    "mp_id": "MP:0000219",
+    "mp_label": "increased neutrophil cell number",
+    "relation": "same",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present: increased neutrophil cell number (MP:0000219)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0000219",
+     "mp_label": "increased neutrophil cell number",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:42667812",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42667812/",
+     "authors": "Rodriguez-Lopez A et al.",
+     "year": "2026",
+     "snippet": "transgenic mice exhibited increased proportions of neutrophils and an elevated neutrophil-to-lymphocyte ratio (NLR), along with reduced percentages of T lymphocytes compared with wild-type controls",
+     "note": "proportion of peripheral blood immune cells, not an absolute count; ages not given in the abstract"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: increased neutrophil cell number (MP:0000219)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0000219",
+     "mp_label": "increased neutrophil cell number",
+     "status": "ABSENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "strains named in the full text (automatic, unchecked)",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:40906020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40906020/",
+     "authors": "Acero G et al.",
+     "year": "2025",
+     "snippet": "We documented splenomegaly, immunoglobulin-associated spleen amyloidosis, and an increase in the percentage of neutrophils in the spleen and macrophages in the liver in 3xTg-AD mice but not in age-matched Tg-SwDI mice",
+     "note": "percentage of neutrophils in the spleen; the same group reports increased neutrophil proportions in peripheral blood (PMID:42667812)"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "increased tau protein phosphorylation: reported present and absent",
+  "present_terms": [
+   {
+    "mp_id": "MP:0021015",
+    "mp_label": "increased tau protein phosphorylation",
+    "relation": "same",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present: increased tau protein phosphorylation (MP:0021015)",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0021015",
+     "mp_label": "increased tau protein phosphorylation",
+     "status": "PRESENT",
+     "genotype": "APP_SweDI",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "9 months",
+     "condition": "organotypic brain slices cultured for 2 weeks",
+     "reference": "PMID:29725295",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29725295/",
+     "authors": "Foidl BM et al.",
+     "year": "2018",
+     "snippet": "Our data show that in TG mice with plaques a 50 kDa fragment of tau-S396 was hyperphosphorylated",
+     "note": "Western blot of cultured slices, a 50 kDa tau-S396 fragment; the further tau-S199 phosphorylation needed okadaic acid"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from MMRRC (strain name as given)"
+   ],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "APP_SweDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: increased tau protein phosphorylation (MP:0021015)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0021015",
+     "mp_label": "increased tau protein phosphorylation",
+     "status": "ABSENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:20876489",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20876489/",
+     "authors": "Van Nostrand WE et al.",
+     "year": "2010",
+     "snippet": "Tg-SwDI mice recapitulate capillary amyloid deposition and associated neuroinflammation but lack accumulation of perivascular phospho-tau protein.",
+     "note": "perivascular phospho-tau; it appears when the line is bred onto Nos2-/- (see observations)"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "direct",
+  "relation": "same term",
+  "scope": "MODEL",
+  "summary": "microgliosis: reported present and absent (and 2 related findings present)",
+  "present_terms": [
+   {
+    "mp_id": "MP:0008918",
+    "mp_label": "microgliosis",
+    "relation": "same",
+    "rows": 6
+   },
+   {
+    "mp_id": "MP:0003634",
+    "mp_label": "abnormal glial cell morphology",
+    "relation": "broader",
+    "rows": 1
+   },
+   {
+    "mp_id": "MP:0000136",
+    "mp_label": "abnormal microglial cell morphology",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [
+    "C57BL/6"
+   ],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "PRESENT",
+     "genotype": "homozygous",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "3 months",
+     "condition": "",
+     "reference": "PMID:17331655",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17331655/",
+     "authors": "Xu F et al.",
+     "year": "2007",
+     "snippet": "the evaluation of the Abeta pathology in the 3 months old transgenic animals revealed specific accumulation of microvascular amyloid and markedly elevated numbers of reactive astrocytes and activated microglia restricted to the subiculum",
+     "note": "restricted to the subiculum at this age"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "1 year",
+     "condition": "",
+     "reference": "PMID:20876489",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20876489/",
+     "authors": "Van Nostrand WE et al.",
+     "year": "2010",
+     "snippet": "The absence of nitric oxide synthase 2 gene had no effect on the regional pattern or frequency of capillary cerebral amyloid angiopathy or the numbers of perivascular activated microglia in Tg-SwDI mice.",
+     "note": "perivascular activated microglia, present with or without Nos2"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "PRESENT",
+     "genotype": "APP_SDI",
+     "background": "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)",
+     "background_basis": "stated in the paper",
+     "stocks": "",
+     "sex": "",
+     "age": "9 months",
+     "condition": "organotypic brain vibrosections cultured for 2 weeks",
+     "reference": "PMID:25914642",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25914642/",
+     "authors": "Humpel C",
+     "year": "2015",
+     "snippet": "These plaques were surrounded by reactive GFAP+ astroglia and Iba1+ microglia.",
+     "note": ""
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "6 months",
+     "condition": "",
+     "reference": "PMID:37467699",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37467699/",
+     "authors": "Rodriguez-Lopez A et al.",
+     "year": "2023",
+     "snippet": "a sharp increase in the expression of ionized calcium-binding adapter molecule 1 (Iba-1) in microglia in 6-month-old animals; 2) microglia clustering at six months that disappeared in old animals",
+     "note": "increased Iba-1 and clustering of microglia in the thalamus"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "both",
+     "age": "10 months",
+     "condition": "",
+     "reference": "PMID:41282259",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41282259/",
+     "authors": "Sabourin S et al.",
+     "year": "2025",
+     "snippet": "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice",
+     "note": "preprint of PMID:41652508 (same study); genotype effect against wild type, blunted by high-fat diet in females in CA1"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI",
+     "background": "C57BL/6",
+     "background_basis": "stated in the paper",
+     "stocks": "034843-JAX",
+     "sex": "both",
+     "age": "10 months",
+     "condition": "",
+     "reference": "PMID:41652508",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41652508/",
+     "authors": "Sabourin S et al.",
+     "year": "2026",
+     "snippet": "Hippocampal microgliosis, activated microglia, and astrogliosis were more severe in AD mice",
+     "note": "genotype effect against wild type in a diet study; hippocampus"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0003634",
+     "mp_label": "abnormal glial cell morphology",
+     "status": "PRESENT",
+     "genotype": "TgAPP (Dutch, Iowa and Swedish APP mutations)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "6 months",
+     "condition": "",
+     "reference": "PMID:26235435",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26235435/",
+     "authors": "Lonskaya I et al.",
+     "year": "2015",
+     "snippet": "A change in glial profile was only robustly detected at 6months in Tg-APP mice",
+     "note": "'change in glial profile', not specified further; not robustly detected before 6 months"
+    },
+    {
+     "source": "literature",
+     "mp_id": "MP:0000136",
+     "mp_label": "abnormal microglial cell morphology",
+     "status": "PRESENT",
+     "genotype": "Tg-SwDI (endogenous mouse Apoe)",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:18480287",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18480287/",
+     "authors": "Xu F et al.",
+     "year": "2008",
+     "snippet": "The shift from primarily cerebral microvascular amyloid to parenchymal plaque amyloid in Tg-SwDI/hAPOE3/3 and Tg-SwDI/hAPOE4/4 mice resulted in a parallel shift in the association of activated microglia.",
+     "note": "activated microglia associated with microvascular amyloid in Tg-SwDI, implied by a second-locus sentence; term as MGI curated the same finding for the hAPOE crosses"
+    }
+   ],
+   "backgrounds": [
+    "C57BL/6",
+    "C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax, purchased from The Jackson Laboratory (strain name as given)"
+   ],
+   "stocks": [
+    "034843-JAX"
+   ],
+   "sexes": [
+    "both"
+   ],
+   "genotypes": [
+    "APP_SDI",
+    "Tg-SwDI",
+    "Tg-SwDI (endogenous mouse Apoe)",
+    "TgAPP (Dutch, Iowa and Swedish APP mutations)",
+    "homozygous"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: microgliosis (MP:0008918)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0008918",
+     "mp_label": "microgliosis",
+     "status": "ABSENT",
+     "genotype": "Tg-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "old animals",
+     "condition": "",
+     "reference": "PMID:37467699",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37467699/",
+     "authors": "Rodriguez-Lopez A et al.",
+     "year": "2023",
+     "snippet": "microglia clustering at six months that disappeared in old animals",
+     "note": "only the thalamic clustering of microglia is said to disappear ('transient' in the title); the abstract does not say that microglia numbers return to normal"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "Tg-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "read"
+ },
+ {
+  "type": "present_vs_absent",
+  "strength": "weak",
+  "relation": "absent term is narrower",
+  "scope": "MODEL",
+  "summary": "neuron degeneration reported absent; only broader findings present: neurodegeneration",
+  "present_terms": [
+   {
+    "mp_id": "MP:0002229",
+    "mp_label": "neurodegeneration",
+    "relation": "broader",
+    "rows": 1
+   }
+  ],
+  "side_a": {
+   "label": "present",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0002229",
+     "mp_label": "neurodegeneration",
+     "status": "PRESENT",
+     "genotype": "TG-SwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "both",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:35398231",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35398231/",
+     "authors": "Setti SE et al.",
+     "year": "2022",
+     "snippet": "We observed differential hippocampal pathology as far as regions of deposition, type of morphology, and total amount of pathology ... as well as neurodegeneration via Fluoro Jade C (FJC)-labeling",
+     "note": "Fluoro Jade C labeling in hippocampus, differing between the sexes; the comparison with wild type is not explicit in the abstract"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [
+    "both"
+   ],
+   "genotypes": [
+    "TG-SwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "side_b": {
+   "label": "absent: neuron degeneration (MP:0003224)",
+   "background_families": [],
+   "substrains": [],
+   "rows": [
+    {
+     "source": "literature",
+     "mp_id": "MP:0003224",
+     "mp_label": "neuron degeneration",
+     "status": "ABSENT",
+     "genotype": "APPSwDI",
+     "background": "",
+     "background_basis": "",
+     "stocks": "",
+     "sex": "",
+     "age": "",
+     "condition": "",
+     "reference": "PMID:18272675",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18272675/",
+     "authors": "Wilcock DM et al.",
+     "year": "2008",
+     "snippet": "APPSwDI mice do not have any neuron loss",
+     "note": "single transgenic, in contrast to APPSwDI/NOS2-/- (neuron loss in hippocampus and subiculum); age not in the abstract"
+    }
+   ],
+   "backgrounds": [],
+   "stocks": [],
+   "sexes": [],
+   "genotypes": [
+    "APPSwDI"
+   ],
+   "sources": [
+    "Literature"
+   ]
+  },
+  "sides_differ_in": [
+   "genotype"
+  ],
+  "sources": [
+   "Literature"
+  ],
+  "explained_by": [],
+  "triage": "weak"
+ }
+]

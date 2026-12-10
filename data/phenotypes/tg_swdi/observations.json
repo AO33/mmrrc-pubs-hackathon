@@ -1,1 +1,454 @@
-[]
+[
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Neuron loss. PMID:18272675 states that APPSwDI single transgenics \"do not have any neuron loss\" (in contrast to the NOS2-/- cross; no age in the abstract). Later papers report neuronal damage in the single transgenic: Fluoro Jade C-labelled neurodegeneration in the hippocampus (PMID:35398231), a smaller hippocampus and cerebellum from 8 months (PMID:38254938), and loss of orexin neurons with cleaved caspase-3 in 12-month hemizygotes of stock 034843 (PMID:39968126). Region, age and method differ, and PMID:25941345 presents hippocampal neurodegeneration as something hypertension induces \"at an early age\", so the papers may be describing different stages rather than disagreeing.",
+  "phenotypes": [
+   "MP:0003224",
+   "MP:0002229",
+   "MP:0008948",
+   "MP:0003203",
+   "MP:0008283",
+   "MP:0000852"
+  ],
+  "references": [
+   "PMID:18272675",
+   "PMID:35398231",
+   "PMID:38254938",
+   "PMID:39968126",
+   "PMID:25941345"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Tau pathology. PMID:18272675 states that APPSwDI mice \"do not show tau pathology\", and tau pathology appears only after NOS2 deletion. PMID:26344778 is titled \"Extra-virgin olive oil attenuates amyloid-beta and tau pathologies in the brains of TgSwDI mice\" and reports reduced total tau brain levels, which implies a tau change in the single transgenic. The second side rests on a treatment title and a tau level, not on deposits, so there is no row for it.",
+  "phenotypes": [
+   "MP:0004250"
+  ],
+  "references": [
+   "PMID:18272675",
+   "PMID:26344778"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Extent of parenchymal amyloid. PMID:28123027 describes Tg-SwDI as having abundant vascular amyloid with \"low levels of parenchymal amyloid deposits\". Others describe \"numerous largely diffuse, plaque-like structures\" from 3 months (PMID:14985348), \"substantial cortical diffuse\" deposits (PMID:18057195), \"extensive plaque deposition\" (PMID:25447943) and an exponential increase of plaque in hippocampus and cortex (PMID:38254938); the catalog text has deposits throughout the forebrain by 12 months. All report deposits as present; the difference is of degree and may come from counting diffuse deposits or only fibrillar ones, which the abstracts do not settle.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004254"
+  ],
+  "references": [
+   "PMID:28123027",
+   "PMID:14985348",
+   "PMID:18057195",
+   "PMID:25447943",
+   "PMID:38254938",
+   "MMRRC:034843-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Anxiety and locomotor behaviour. PMID:31296239 found no motor dysfunction and no altered anxiety or sociability against wild type at up to 12 months (males and females, per the full-text statement; only reduced exploration of novel environments). PMID:35398231 reports effects in measures of locomotor activity and anxiety-like behaviour in females, read as reduced habituation, and PMID:41652508 reports increased anxiety-like behaviour and decreased locomotor activity, but in transgenic mice on a high-fat diet. Sex and diet may explain the difference.",
+  "phenotypes": [
+   "MP:0001362",
+   "MP:0001363",
+   "MP:0002066",
+   "MP:0001402",
+   "MP:0011617"
+  ],
+  "references": [
+   "PMID:31296239",
+   "PMID:35398231",
+   "PMID:41652508"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Cognitive deficits depend on age and on the memory type in the one longitudinal study (PMID:38254938; 3, 5, 8 and 12 months): long-term recognition memory is impaired at all ages, long-term spatial memory only from 8 months, and working memory at no age. Hippocampus and cerebellum are smaller from 8 months. Other papers report spatial memory impairment without an age in the abstract (PMID:21239853, PMID:35398231), and PMID:28123027 reports short-term object recognition deficits.",
+  "phenotypes": [
+   "MP:0008432",
+   "MP:0014367",
+   "MP:0014370",
+   "MP:0008414",
+   "MP:0014365"
+  ],
+  "references": [
+   "PMID:38254938",
+   "PMID:21239853",
+   "PMID:35398231",
+   "PMID:28123027"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "PMID:35398231 reports more severe CAA pathology in females and a behavioural impact of genotype that is more pronounced in females, including reduced habituation. PMID:41652508 (preprint PMID:41282259) finds the effects of a high-fat diet greater in transgenic females: spatial memory deficits in the Barnes maze only in high-fat-fed females, more plaques and CAA in the thalamus, and the most severe metabolic disturbance.",
+  "phenotypes": [
+   "MP:0004254",
+   "MP:0011617",
+   "MP:0008414"
+  ],
+  "references": [
+   "PMID:35398231",
+   "PMID:41652508",
+   "PMID:41282259"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Vascular and metabolic challenges bring out or worsen lesions. Microinfarcts are increased at baseline and exacerbated by chronic cerebral hypoperfusion, and haemorrhages are more frequent in hypoperfused Tg-SwDI than in hypoperfused wild type (PMID:28667120), whereas the founding paper saw only occasional microhemorrhage (PMID:14985348). Induced hypertension accelerated cognitive deficits, microvascular amyloid, blood-brain barrier leakage and pericyte loss and induced hippocampal neurodegeneration (PMID:25941345); angiotensin II aggravated the cerebrovascular dysfunction (PMID:25920959); a high-fat diet produced anxiety-like behaviour, hypoactivity and recognition-memory impairment (PMID:41652508).",
+  "phenotypes": [
+   "MP:0021004",
+   "MP:0001916",
+   "MP:0002128",
+   "MP:0001363",
+   "MP:0001402"
+  ],
+  "references": [
+   "PMID:28667120",
+   "PMID:14985348",
+   "PMID:25941345",
+   "PMID:25920959",
+   "PMID:41652508"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only; no paper reports a background effect. The catalog lists stock 034843 as C57BL/6 with mixed B6 substrains, and its GQC summary detects C57BL/6J, C57BL/6NCrl and C57BL/6NRj alleles with up to 32.4% of the genome segregating. Papers citing the stock call it \"congenic on a C57-BL6/J background\" (PMID:29540298) or use the name C57BL/6-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax (PMID:41652508, PMID:41282259, PMID:25447943), and compare it with C57BL/6J or C57BL/6 wild-type mice that were purchased or bred separately (PMID:29540298, PMID:41652508, PMID:22796588) or are described only as age-matched (PMID:39968126). Only PMID:21239853 states wild-type littermates. Genotype effects on circadian period, sleep, behaviour and metabolism in those papers may therefore also carry a B6 substrain difference between the transgenic colony and its controls.",
+  "phenotypes": [
+   "MP:0020470",
+   "MP:0012289",
+   "MP:0009436",
+   "MP:0001363",
+   "MP:0001402"
+  ],
+  "references": [
+   "MMRRC:034843-JAX",
+   "PMID:29540298",
+   "PMID:41652508",
+   "PMID:41282259",
+   "PMID:39968126",
+   "PMID:22796588",
+   "PMID:25447943",
+   "PMID:21239853"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Zygosity differs between papers and is often not given. The catalog text says the homozygote phenotype \"is expected to be similar to\" the hemizygote phenotype, which is an expectation and not a comparison. Homozygotes were used in PMID:22796588 and PMID:29540298 (full-text statements), hemizygotes in PMID:39968126, and the founding description (PMID:14985348) is curated by MGI as hemizygous. No paper of this part compares the two, so onset ages (plaques at 2-3 months in homozygotes, CAA from 6 months in the catalog's hemizygotes) are not strictly comparable.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004254"
+  ],
+  "references": [
+   "MMRRC:034843-JAX",
+   "PMID:22796588",
+   "PMID:29540298",
+   "PMID:39968126",
+   "PMID:14985348"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "PMID:41282259 is the preprint of PMID:41652508, so their rows are one study and not two independent reports. The wording changed between versions: \"impaired episodic memory\" became \"impaired recognition memory\", and the statement that the high-fat diet blunted gliosis in CA1 of females became decreased hippocampal microgliosis and astrogliosis with increased cytokine and chemokine expression in females.",
+  "phenotypes": [
+   "MP:0001458",
+   "MP:0008918",
+   "MP:0003354"
+  ],
+  "references": [
+   "PMID:41282259",
+   "PMID:41652508"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Neurovascular coupling. PMID:24781082 reports reduced cerebral blood flow responses to whisker stimulation, endothelium-dependent vasodilators and hypercapnia in male Tg-SwDI mice already at 3 months, markedly worse at 18 and 24 months; PMID:23204056 and PMID:28376923 (heterozygous mice) also report cerebrovascular dysfunction. PMID:28039950 finds that the response to whisker stimulation declines with age from 12 months but is \"not further altered in TgSwDI mice\" compared with wild-type littermates. None of the abstracts discusses the difference. One lead: PMID:28039950 compared littermates, while a full-text line of PMID:24781082 says age-matched C57BL/6 males served as wild-type controls (its abstract says littermates), which matters for a stock that segregates three B6 substrains. Zygosity is not stated in PMID:24781082 or PMID:28039950.",
+  "phenotypes": [
+   "MP:0031182",
+   "MP:0005591"
+  ],
+  "references": [
+   "PMID:24781082",
+   "PMID:23204056",
+   "PMID:28376923",
+   "PMID:28039950"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Difference in provenance only; no paper reports a phenotype difference from it. The catalog and GQC describe stock 034843-JAX as a mix of C57BL/6J, C57BL/6NCrl and C57BL/6NRj with up to 32.4% of the genome segregating. Full-text lines in the pack describe the same mice as on a \"pure C57BL/6 J\" background (PMID:28376923), name C57BL/6J \"the background strain of Tg-SwDI mice\" (PMID:42441801), or say the stock was bred in-house on C57BL/6J (PMID:35584626). Wild-type controls were often a separate C57BL/6 line rather than stated littermates: C57BL/6J (PMID:40285374, from Jackson; PMID:42441801; PMID:43137424), C57BL/6 from Charles River and the NIA colony (PMID:35813502), C57/BL6 from GemPharmatech (PMID:37402721), \"wild-type C57Bl/6\" (PMID:17331655). Differences between transgenic and control mice in these papers may therefore include B6 substrain differences.",
+  "references": [
+   "PMID:28376923",
+   "PMID:42441801",
+   "PMID:35584626",
+   "PMID:40285374",
+   "PMID:43137424",
+   "PMID:35813502",
+   "PMID:37402721",
+   "PMID:17331655"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Transgene dosage. A full-text line of PMID:35584626 says \"Homozygous APPSwDI mice develop pathology faster and to a greater extent\" (one sentence, citing earlier work, not an abstract). Papers of this part used different zygosities, mostly stated only in the full text: homozygous in PMID:17331655, PMID:17877807, PMID:40285374 and PMID:37402721 (written +/+), heterozygous in PMID:28376923 and PMID:37973869; most abstracts do not say. Ages of onset should be compared with this in mind.",
+  "phenotypes": [
+   "MP:0004254",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:35584626",
+   "PMID:17331655",
+   "PMID:17877807",
+   "PMID:40285374",
+   "PMID:37402721",
+   "PMID:28376923",
+   "PMID:37973869"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Onset of amyloid differs between reports. PMID:26235435 calls 2.5 months \"pre-plaque\" (intracellular amyloid beta only) and detects plaques at 4 months; PMID:17331655 finds microvascular amyloid with gliosis in the subiculum of homozygous mice at 3 months; a full-text line of PMID:37402721 says the mice \"develop CAA at ~24w of age\"; PMID:24781082 mentions cerebrovascular amyloid at 18 and 24 months without saying whether it was absent at 3 months. Plaques and microvascular amyloid are different measures and zygosity differs or is not stated, so this may not be a conflict.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004254"
+  ],
+  "references": [
+   "PMID:26235435",
+   "PMID:17331655",
+   "PMID:37402721",
+   "PMID:24781082"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "PMID:24781082 describes the cerebrovascular dysfunction as age-dependent: at 3 months the response to adenosine is spared and a free radical scavenger rescues the deficits completely; at 18 and 24 months all responses are reduced, rescue is partial, and cerebrovascular amyloid, smooth muscle fragmentation and pericyte loss are present.",
+  "phenotypes": [
+   "MP:0031182",
+   "MP:0005591",
+   "MP:0005592",
+   "MP:0003719"
+  ],
+  "references": [
+   "PMID:24781082"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "PMID:37467699 reports clustering of microglia in the thalamus at 6 months that \"disappeared in old animals\" (transient per the title), next to an age-dependent increase in TSPO expression. Other papers of this part report activated microglia at 3 months in the subiculum (PMID:17331655) and at 12 months (PMID:17877807). The ABSENT row rests on one clause about clustering in one region.",
+  "phenotypes": [
+   "MP:0008918"
+  ],
+  "references": [
+   "PMID:37467699",
+   "PMID:17331655",
+   "PMID:17877807"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "PMID:34589766: at 12-14 months Tg-SwDI females have more cerebral microbleeds and worse Y-maze and fear-conditioning memory than Tg-SwDI males, and lower IL-1α, IL-2, IL-9 and IFN-γ. The comparison is between sexes of the transgenic mice; the abstract gives no wild-type comparison. PMID:43137424 (conference abstract) says females were more affected than males after repetitive mild traumatic brain injury, without saying whether this holds for both genotypes.",
+  "phenotypes": [
+   "MP:0001916",
+   "MP:0014370",
+   "MP:0009454",
+   "MP:0014114"
+  ],
+  "references": [
+   "PMID:34589766",
+   "PMID:43137424"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "PMID:37467699 finds pyroglutamate-modified amyloid beta (AβN3(pE)) in the thalamus at 9 months in females but at 12 months in males. One clause of the abstract.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:37467699"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Neutrophils, same group, different tissue: PMID:42667812 reports increased proportions of neutrophils and a raised neutrophil-to-lymphocyte ratio in peripheral blood of Tg-SwDI mice, while PMID:40906020 reports no increase in the percentage of neutrophils in the spleen (and no splenomegaly or spleen amyloidosis), in contrast to 3xTg-AD mice. Blood and spleen are different measures, so this is not a conflict as stated.",
+  "phenotypes": [
+   "MP:0000219"
+  ],
+  "references": [
+   "PMID:42667812",
+   "PMID:40906020"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Zygosity recorded differently: MGI lists the genotype curated from PMID:17877807 as hemizygous (Tg/0), while the full-text line in the pack says \"Homozygous Tg-SwDI and nontransgenic C57BL/6 mice at 12 months of age were used in this study\".",
+  "phenotypes": [
+   "MP:0004254",
+   "MP:0003329",
+   "MP:0002182",
+   "MP:0003691"
+  ],
+  "references": [
+   "PMID:17877807"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Five papers of this part study the APPSwDI/NOS2-/- (CVN-AD) bigenic line and report hyperphosphorylated and aggregated tau, neuron loss and behavioral deficits for it (PMID:24006891, PMID:25878270, PMID:28455100, PMID:35933420, PMID:19553436). Their abstracts do not say what Tg-SwDI alone shows, so nothing was annotated from them; tau pathology and neuron loss of the CVN line should not be read as phenotypes of this stock.",
+  "references": [
+   "PMID:24006891",
+   "PMID:25878270",
+   "PMID:28455100",
+   "PMID:35933420",
+   "PMID:19553436"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Cerebrovascular function. PMID:33577447 (homozygous mice of stock 034843-JAX, followed longitudinally) finds baseline perfusion and cerebrovascular reactivity equal to wild type with two methods and two anesthesia regimes, and states that this \"contradict[s] earlier results obtained in the same model\". In this part the other side is PMID:25356424, where cilostazol \"maintained cerebral hyperemic and vasodilative responses to hypercapnia and acetylcholine\" in Tg-SwDI mice (which implies a loss without the drug, though the abstract does not state it, so there is no row), and the title of PMID:32450297 (\"Brain Microvascular Dysfunction\"). Both in vivo studies name Jackson Laboratory mice, so the stock does not obviously explain it; PMID:33577447 points to age and anesthesia as sources of hemodynamic change.",
+  "phenotypes": [
+   "MP:0001613",
+   "MP:0031182",
+   "MP:0000249"
+  ],
+  "references": [
+   "PMID:33577447",
+   "PMID:25356424",
+   "PMID:32450297"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Tau phosphorylation. PMID:20876489 says Tg-SwDI mice \"lack accumulation of perivascular phospho-tau protein\" (in vivo, immunohistochemistry, originating laboratory), whereas PMID:29725295 reports a hyperphosphorylated 50 kDa tau-S396 fragment in slices from 9-month-old mice (mice bought from MMRRC, Western blot of slices cultured for 2 weeks). The preparations and readouts differ, so this may be an assay difference rather than a conflict; neither finds tangles.",
+  "phenotypes": [
+   "MP:0021015",
+   "MP:0003214"
+  ],
+  "references": [
+   "PMID:20876489",
+   "PMID:29725295"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only; no paper reports a background-dependent phenotype. The catalog gives the background of 034843-JAX as mixed C57BL/6 substrains, with C57BL/6J, C57BL/6NCrl and C57BL/6NRj alleles detected and up to 32.4% of the genome segregating. Papers describe the line's background as \"pure C57BL/6\" (PMID:20050683), \"in C57BL/6 J background\" (PMID:30679733) or simply C57BL/6 (PMID:34333153, PMID:32012921). The wild-type controls named in the full-text statements are purchased or separately obtained mice of a single substrain: C57BL/6N (PMID:25619662, PMID:26159193, PMID:25914642, PMID:29725295) or C57BL/6J, some given as Jackson stock 000664 (PMID:32239698, PMID:28869476, PMID:33577447, PMID:24587158, PMID:35095472). A difference from such controls could therefore come from B6 substrain variants as well as from the transgene; no paper tests this. PMID:28450267 (retinal cell loss) does not say which wild type it used; that B6N substrains carry a retinal degeneration allele (Crb1 rd8) is the curator's knowledge and is not in the pack.",
+  "phenotypes": [
+   "MP:0001327"
+  ],
+  "references": [
+   "PMID:20050683",
+   "PMID:30679733",
+   "PMID:34333153",
+   "PMID:32012921",
+   "PMID:25619662",
+   "PMID:26159193",
+   "PMID:25914642",
+   "PMID:29725295",
+   "PMID:32239698",
+   "PMID:28869476",
+   "PMID:33577447",
+   "PMID:24587158",
+   "PMID:35095472",
+   "PMID:28450267"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Spatial working memory is already impaired at 3 months, at the onset of microvascular amyloid, and remains so at 6 months (PMID:24037035). Pial collateral rarefaction is minimal and seen only at 18 months in the line read as Tg-SwDI (PMID:30519973; the abstract does not name it). In the retina, cell loss is reported in young adults and astrocytic gliosis in middle-aged and old mice, with acetylcholine receptor expression up early and down late (PMID:28450267).",
+  "phenotypes": [
+   "MP:0014370",
+   "MP:0013821",
+   "MP:0001327",
+   "MP:0009392"
+  ],
+  "references": [
+   "PMID:24037035",
+   "PMID:30519973",
+   "PMID:28450267"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Time of testing. In PMID:34333153 wild-type mice perform better at night in a spatial working memory task and Tg-SwDI mice do not, so the size of the genotype difference depends on when the animals are tested; the same holds for CA1 inhibitory currents and excitability. Reports of working memory deficits (PMID:24037035) do not give the time of testing in the abstract.",
+  "phenotypes": [
+   "MP:0008428",
+   "MP:0002945"
+  ],
+  "references": [
+   "PMID:34333153",
+   "PMID:24037035"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Second-locus modifiers, not rows of this model. Bred onto Nos2-/- (CVN-AD) the line gains perivascular phospho-tau (PMID:20876489), hyperphosphorylated and insoluble tau and neuron loss (PMID:25003233), hippocampal and fornix atrophy (PMID:27521741) and is grouped with models showing neurodegeneration (PMID:24926425). On the effect of Nos2 loss on amyloid the abstracts differ: no effect on the pattern or frequency of capillary CAA (PMID:20876489) against \"increased amyloid burden\" (PMID:23016931); the measures are not the same. On a human APOE2/2, APOE3/3 or APOE4/4 knock-in background microvascular amyloid is strongly reduced and extensive parenchymal plaques appear, with neuron loss near the plaques, while total Aβ40 and Aβ42 are unchanged (PMID:18480287, PMID:22635103; MGI lists these crosses as involving 129P2/OlaHsd and C57BL/6).",
+  "phenotypes": [
+   "MP:0021015",
+   "MP:0004254",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:20876489",
+   "PMID:25003233",
+   "PMID:27521741",
+   "PMID:24926425",
+   "PMID:23016931",
+   "PMID:18480287",
+   "PMID:22635103"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Zygosity is seldom given in the abstracts. The full-text statements name homozygous mice in PMID:33577447 and PMID:28869476 (both stock 034843-JAX), and PMID:34333153 speaks of \"homozygous mutations\". In PMID:25003233 a strain hemizygous for the transgene (with human NOS2 on mNos2-/-) is said to mimic the pathology of the homozygous CVN-AD strain. No paper of this part compares hemizygous with homozygous Tg-SwDI mice.",
+  "references": [
+   "PMID:33577447",
+   "PMID:28869476",
+   "PMID:34333153",
+   "PMID:25003233"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "How the amyloid is described. The originating laboratory places the fibrillar amyloid of Tg-SwDI mice primarily in the cerebral microvasculature, with extensive fibrillar parenchymal plaques appearing only on a human APOE background (PMID:18480287, PMID:22635103, PMID:20876489). Abstracts from other groups using Jackson or MMRRC mice speak of plaques, stained for beta-amyloid and Thioflavin S in slices from 9-month-old mice (PMID:25914642, PMID:29725295), and PMID:30519973 calls the line a \"parenchymal vascular\" model. This may be wording only (diffuse parenchymal deposits called plaques); the abstracts do not allow more.",
+  "phenotypes": [
+   "MP:0004254",
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:18480287",
+   "PMID:22635103",
+   "PMID:20876489",
+   "PMID:25914642",
+   "PMID:29725295",
+   "PMID:30519973"
+  ],
+  "part": "part3"
+ }
+]

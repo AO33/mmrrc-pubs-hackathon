@@ -1,1 +1,835 @@
-[]
+[
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Two characterisation papers say the line has changed since 2003. PMID:30488653: \"the phenotype of 3xTg-AD mice has shifted over the years and contradicting reports about onset of pathology or cognitive deficits are apparent in the literature\". PMID:35140584 comments \"on drift that has occurred in the development of pathology in this line since its development 20 years ago\"; its full-text sentence in the pack says qPCR of the APPSwe and tau P301L cDNAs gave a similar relative copy number in the LaFerla colony and in stock 034830-JAX, which argues against a copy-number difference between those two colonies (one full-text sentence; neither abstract names a cause of the drift). The catalog record itself carries a 2014 note from the donor that males may no longer show the original traits.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0003214",
+   "MP:0002063"
+  ],
+  "references": [
+   "PMID:30488653",
+   "PMID:35140584",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog text says that \"male transgenic mice may not exhibit the phenotypic traits originally described\" (donor, February 2014) and that no diminished traits are reported in females. Papers in this part report phenotypes in males: comparable Morris water maze and inhibitory avoidance impairments in both sexes at 4 months (PMID:17659878), more tau pathology in males than females (PMID:17368447), memory impairment in a male-only study (PMID:24630364), more working and reference memory errors in males than females (PMID:25446812), circadian changes in males (PMID:20471965). Most predate 2014, and the catalog sentence is hedged and does not list the traits, so this is a lead on a sex-specific change over time, not a firm contradiction.",
+  "phenotypes": [
+   "MP:0004250",
+   "MP:0002063",
+   "MP:0012307",
+   "MP:0014370"
+  ],
+  "references": [
+   "MMRRC:034830-JAX",
+   "PMID:17659878",
+   "PMID:17368447",
+   "PMID:24630364",
+   "PMID:25446812",
+   "PMID:20471965"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog text describes intracellular amyloid beta immunoreactivity \"as early as 3-4 months\". PMID:21613482 reports that this intraneuronal material shares epitopes with full-length APP but not free amyloid beta, and that it persists in 3xTg-AD mice lacking BACE, and concludes it \"cannot corroborate the presence of intraneuronal Aβ peptide\".",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "MMRRC:034830-JAX",
+   "PMID:21613482"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Intraneuronal amyloid beta. PMID:12895417, PMID:15748844 and PMID:21423579 report accumulation of intraneuronal Abeta (correlating with LTP and memory deficits at 4 months); PMID:21613482 finds the intraneuronal material to be APP, not cleaved Abeta. PMID:21613482 gives the reason: the anti-Abeta antibodies used earlier do not distinguish Abeta from the same epitopes inside APP. A difference of method, not of stock, as far as the abstracts say.",
+  "references": [
+   "PMID:12895417",
+   "PMID:15748844",
+   "PMID:21423579",
+   "PMID:21613482"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Age at onset of cognitive deficits. PMID:15748844: 2-month-old mice are cognitively unimpaired, earliest impairment at 4 months; PMID:17659878: impaired in both sexes at 4 months; PMID:30488653 (females, tested at 2, 6, 12 and 20 months): decline first apparent at 6 months; PMID:25446812 (radial maze): working and reference memory deficits \"as early as two months of age\" and not age-related; PMID:19641109 treats 6-8 weeks as presymptomatic. The tasks differ, PMID:25446812 used B6129SF2/J hybrids as controls, and PMID:30488653 itself attributes contradicting onset reports to a shift of the phenotype over the years.",
+  "phenotypes": [
+   "MP:0002063",
+   "MP:0014370",
+   "MP:0008414",
+   "MP:0012307"
+  ],
+  "references": [
+   "PMID:15748844",
+   "PMID:17659878",
+   "PMID:30488653",
+   "PMID:25446812",
+   "PMID:19641109"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Where and when plaques appear. PMID:14643377 (2003): Abeta deposits \"initiate in the cortex and progress to the hippocampus with aging\". PMID:30488653 (2019, females): plaques in the caudal hippocampus in ~80% of mice at 6 months, cortical plaques \"first detected at 12 months\". The regional order is reversed between the two reports. On timing, PMID:15748844 finds no plaque or tangle pathology at 4 months, PMID:25446812 states plaques and tangles by 6 months, and the catalog places tau aggregates at 12-15 months. PMID:30488653 says the phenotype has shifted over the years.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0003214"
+  ],
+  "references": [
+   "PMID:14643377",
+   "PMID:30488653",
+   "PMID:15748844",
+   "PMID:25446812",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Direction of the sex difference. Females are reported worse than males for Abeta burden and behavioral deficits (PMID:20934413) and for cognition between 4 and 12 months (PMID:17659878), whereas males make more working and reference memory errors than females in PMID:25446812 and have more tau pathology than females in PMID:17368447. PMID:17659878 also says its behavioral sex difference is \"not attributable to differences in Abeta or tau levels\", which sits against the greater female Abeta burden of PMID:20934413. Tasks, ages and years differ; the catalog notes that males may have lost traits by 2014.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004250",
+   "MP:0004924",
+   "MP:0014370"
+  ],
+  "references": [
+   "PMID:20934413",
+   "PMID:17659878",
+   "PMID:25446812",
+   "PMID:17368447",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Exploratory activity. PMID:23150171 (homozygous mice, 129/Sv x C57BL/6 hybrid-matched controls) reports increased exploratory activity; PMID:17368447 reports reduced exploratory activity in the open field at 7 months, and the catalog term list carries decreased locomotor activity. PMID:20471965 finds the direction to depend on sex and time of day (males more active in the day, females less active in the active phase). Ages and assays are not given in enough detail in the abstracts to explain the difference.",
+  "phenotypes": [
+   "MP:0001415",
+   "MP:0001417",
+   "MP:0001402",
+   "MP:0031391"
+  ],
+  "references": [
+   "PMID:23150171",
+   "PMID:17368447",
+   "PMID:20471965",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Working memory and contextual fear memory go in opposite directions between assays. At 6.5 months PMID:25896362 finds 3xTg-AD mice better than wild type in Y-maze spontaneous alternation and in contextual fear conditioning (while impaired in the Barnes maze); the same laboratory finds working memory deficits in the 8-arm radial maze from 2 to 15 months (PMID:25446812), and PMID:27699599 reports cognitive deficits on the Morris water maze and Y-maze. For contextual conditioning MGI curated an abnormality from PMID:15748844 (the abstract names only \"a hippocampal-dependent task\") and the Psen1 knock-in alone is impaired at 3 months (PMID:15207348). Both PMID:25896362 and PMID:25446812 compared with B6129SF2 hybrids rather than a nontransgenic line of the colony.",
+  "phenotypes": [
+   "MP:0014369",
+   "MP:0014370",
+   "MP:0009453",
+   "MP:0001469"
+  ],
+  "references": [
+   "PMID:25896362",
+   "PMID:25446812",
+   "PMID:27699599",
+   "PMID:15748844",
+   "PMID:15207348"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Effect of a high-fat diet on pathology (an intervention, so not in the rows). PMID:18926603: a high-fat diet with a low n-3:n-6 ratio from 4 to 13 months increased insoluble Abeta40/42 and soluble tau. PMID:24630364 (males, high-fat diet from 2 months): memory worsened but \"no significant differences in (plaques, oligomers) or tau neuropathology were observed\". Diet composition, measures (biochemical versus histological) and sex (not stated in PMID:18926603) differ.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0021015"
+  ],
+  "references": [
+   "PMID:18926603",
+   "PMID:24630364"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only. For PMID:21368062 the MGI genotype line printed in the pack gives the mice as B6.Cg-Psen1<tm1Mpm> Tg(APPSwe,tauP301L)1Lfa, a congenic designation, whereas the catalog stock is a mixed B6;129 STOCK. The abstract states no background and reports no background effect; this rests on the MGI line alone and should be checked in the paper's methods.",
+  "phenotypes": [
+   "MP:0004924"
+  ],
+  "references": [
+   "PMID:21368062",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "PMID:20934413: female 3xTg-AD mice have significantly greater Abeta burden and larger behavioral deficits than age-matched males; neonatal demasculinisation of males raised, and defeminisation of females lowered, adult Abeta accumulation, so the authors attribute the difference to organizational effects of sex steroids.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004924"
+  ],
+  "references": [
+   "PMID:20934413"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "PMID:17659878: impairments are comparable in males and females at 4 months; females then perform worse than males until 12 months, when the disparity disappears. Young females show a heightened corticosterone response to water-maze training, which the authors propose as the cause; Abeta and tau levels do not explain it.",
+  "phenotypes": [
+   "MP:0012307",
+   "MP:0004000",
+   "MP:0001745"
+  ],
+  "references": [
+   "PMID:17659878"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Male-biased findings: males make more working and reference memory errors than females, with no sex difference in wild type (PMID:25446812); females have significantly less tau pathology in hippocampus and amygdala than males (PMID:17368447); brain oxidative stress is higher in males while other changes are similar or higher in females (PMID:21297257).",
+  "phenotypes": [
+   "MP:0014370",
+   "MP:0008414",
+   "MP:0004250",
+   "MP:0003674"
+  ],
+  "references": [
+   "PMID:25446812",
+   "PMID:17368447",
+   "PMID:21297257"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Circadian and affective behavior differ by sex: males show more daytime activity and a shorter free-running period before pathology, females less activity in the active phase (PMID:20471965); heightened fear, anxiety and startle are reported for aged females (PMID:20558146).",
+  "phenotypes": [
+   "MP:0020477",
+   "MP:0020470",
+   "MP:0001402",
+   "MP:0031391",
+   "MP:0001363",
+   "MP:0003459"
+  ],
+  "references": [
+   "PMID:20471965",
+   "PMID:20558146"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Several phenotypes are reported before plaques and tangles: LTP deficits (PMID:12895417), exaggerated ryanodine receptor calcium release at 6-8 weeks (PMID:19641109), mitochondrial dysfunction from 3 months and in embryonic neurons (PMID:19667196), reduced adult neurogenesis (PMID:20726889), circadian changes (PMID:20471965) and retinal pathology (PMID:29880901). Pathology, microglial activation and cognitive decline then progress with age (PMID:16192374, PMID:30488653, PMID:21297257).",
+  "phenotypes": [
+   "MP:0001473",
+   "MP:0004231",
+   "MP:0006036",
+   "MP:0020394",
+   "MP:0020477",
+   "MP:0020448"
+  ],
+  "references": [
+   "PMID:12895417",
+   "PMID:19641109",
+   "PMID:19667196",
+   "PMID:20726889",
+   "PMID:20471965",
+   "PMID:29880901",
+   "PMID:16192374",
+   "PMID:30488653",
+   "PMID:21297257"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Diet by genotype in PMID:24630364 (males): on a high-fat diet 3xTgAD mice gain as much body weight as non-Tg mice but more epididymal fat, show microglial activation at 3-4 months (non-Tg not until 15-16 months), and their memory impairment starts earlier and is larger; which test detects the impairment depends on age.",
+  "phenotypes": [
+   "MP:0009288",
+   "MP:0011117",
+   "MP:0020448",
+   "MP:0002063"
+  ],
+  "references": [
+   "PMID:24630364"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Genotype scope. PMID:9883847 and PMID:15207348 studied the Psen1 M146V knock-in alone, not the triple-transgenic mouse. Between them: \"no overt mutant phenotype\" (PMID:9883847) versus impaired contextual fear conditioning at 3 months and reduced adult neurogenesis with normal synaptic plasticity (PMID:15207348); the second paper tested more specifically, so this is a difference of assay depth.",
+  "phenotypes": [
+   "MP:0002169",
+   "MP:0001469",
+   "MP:0009937"
+  ],
+  "references": [
+   "PMID:9883847",
+   "PMID:15207348"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Controls. PMID:25896362 and PMID:25446812 compared 3xTg-AD mice with B6129SF2(/J) wild-type hybrids, PMID:23150171 with \"genetic background-matched\" 129/Sv x C57BL/6 hybrids, and PMID:35140584 with B6;129 wild types. The 3xTg-AD colony is a closed homozygous line (GQC: not replicable, under 3% of the genome segregating), so a difference from an F2 hybrid control can include fixed background differences as well as the transgenes. The abstracts do not discuss this.",
+  "references": [
+   "PMID:25896362",
+   "PMID:25446812",
+   "PMID:23150171",
+   "PMID:35140584"
+  ],
+  "part": "part1"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Loss of the neuropathology in males. PMID:38909241 (2024, homozygotes of stock 034830-JAX) says male 3xTg-AD mice \"no longer consistently exhibit standard Alzheimer's neuropathology\" and found \"minimal Alzheimer's neuropathological hallmarks\" in males while females showed progressive neuropathology. PMID:18486110 (2008) had documented progressive Abeta load and plaques in males from 3 to 23 months and equal phosphorylated tau in both sexes. The full text of PMID:34856352 used only females \"because the male 3xTg-AD mice have an inconsistent phenotype\" (citing the JAX strain page). \"No longer\" implies a change of the colony over time; none of these texts gives a cause (transgene copy number is not mentioned). The catalog term list gives amyloid beta deposits and neurofibrillary tangles without a sex.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004250",
+   "MP:0003214"
+  ],
+  "references": [
+   "PMID:38909241",
+   "PMID:18486110",
+   "PMID:34856352",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "The review PMID:33459720 of sex differences in 3xTg-AD mice (reports through August 2020) finds the results \"inconsistent\" and names \"strain source and differing methodologies\" as major contributors to the lack of consensus on the traits of each sex. One sentence of a review abstract; it does not say which colonies differ in what.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004250",
+   "MP:0002083"
+  ],
+  "references": [
+   "PMID:33459720"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Amyloid pathology is greater in females: \"significantly more aggressive Abeta pathology\" at 9-23 months (PMID:18486110), \"more prominent amyloid plaques\" at 12 months (PMID:30099679), more plaques and insoluble Abeta 40 and 42 at about 7 months (PMID:35568928); the full text of PMID:30967770 used females \"as they have a greater Aβ burden\". PMID:18486110 points to higher beta-secretase activity and lower neprilysin in females.",
+  "phenotypes": [
+   "MP:0003329"
+  ],
+  "references": [
+   "PMID:18486110",
+   "PMID:30099679",
+   "PMID:35568928",
+   "PMID:30967770"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Is tau pathology sex-dependent? PMID:18486110 states that \"gender did not affect the levels of phosphorylated tau\" (9, 16 and 23 months), whereas PMID:30099679 reports \"more prominent ... neurofibrillary tangles\" in 12-month-old females than males. The measures differ (phosphorylated tau levels versus tangles) and neither abstract gives the stock or background, so colony differences cannot be judged from these texts.",
+  "phenotypes": [
+   "MP:0021015",
+   "MP:0003214"
+  ],
+  "references": [
+   "PMID:18486110",
+   "PMID:30099679"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Males die earlier and carry systemic inflammation. Females \"significantly outlived\" males, which showed progressive hepatic inflammation, splenomegaly and circulating inflammatory proteins (PMID:38909241); males aged 300-600 days had higher frailty scores and mortality than wild-type males or 3xTg-AD females (PMID:29946252); reduced life span in males (PMID:31607916); premature immunosenescence \"enhanced in the 3xTg-AD males\" (PMID:19047809); mild systemic inflammation in males on control diet (PMID:32993686). PMID:38909241 links the inflammation and complement activation to the higher male mortality.",
+  "phenotypes": [
+   "MP:0002083",
+   "MP:0001860",
+   "MP:0000691",
+   "MP:0014493",
+   "MP:0001790",
+   "MP:0001846"
+  ],
+  "references": [
+   "PMID:38909241",
+   "PMID:29946252",
+   "PMID:31607916",
+   "PMID:19047809",
+   "PMID:32993686"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Opposite metabolic phenotypes by sex on control diet in PMID:32993686 (stock 034830-JAX): males had decreased body weight, fat mass and leptin; females had increased body and fat mass and impaired glucose tolerance. Under high-fat diet the papers do not fully agree on which sex fares worse: greatest weight gain and glucose intolerance in females but diabetes markers and systemic inflammation preferentially in males (PMID:32993686); metabolic consequences more severe than in wild type in females only (PMID:35568928); hyperglycemia and hyperinsulinemia \"only in males\" (PMID:24205258, no wild-type comparison in the abstract).",
+  "phenotypes": [
+   "MP:0001262",
+   "MP:0001260",
+   "MP:0014143",
+   "MP:0014142",
+   "MP:0005293",
+   "MP:0005658"
+  ],
+  "references": [
+   "PMID:32993686",
+   "PMID:35568928",
+   "PMID:24205258"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Behaviour differs by sex. Social disinhibition appears at 18 months in males but at 12 months in females, which then show reduced social interaction at 18 months (PMID:23029404). Deficits in activities of daily living, and impaired spatial learning under high-fat diet, were seen in females only (PMID:35568928); spatial cognitive deficits were more prominent in 12-month-old females (PMID:30099679); PMID:25446741 reports sexual dimorphism in several behavioral variables at 4 months without detail. Brain kynurenic acid rose more in males (PMID:33829502).",
+  "phenotypes": [
+   "MP:0021110",
+   "MP:0021111",
+   "MP:0012307",
+   "MP:0001463"
+  ],
+  "references": [
+   "PMID:23029404",
+   "PMID:35568928",
+   "PMID:30099679",
+   "PMID:25446741",
+   "PMID:33829502"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:27040141 backcrossed 3xTgAD mice to C57BL/6: the background \"had no influence on either C99 accumulation or synaptic plasticity alterations, but strongly affected the apathy-like behavior\" (the drastic decrease in spontaneous activity of the original line). The abstract does not give the direction of the change, the number of backcross generations or the original background.",
+  "phenotypes": [
+   "MP:0001402",
+   "MP:0004859"
+  ],
+  "references": [
+   "PMID:27040141"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "A phenotype of the stock that is due to its background, not its AD alleles. PMID:42737607 found larger mitochondrial supercomplex assemblies and a distinct complex III assembly in 3xTg-AD mice (034830-JAX) versus B6129SF2/J controls (similar changes in heart), and traced it to Cox7a2l: the stock retained the full-length variant \"similar to 129S strains\" while the controls \"predominantly carried a shortened C57BL/6-associated variant\"; AD rat models with matched Cox7a2l showed no such difference. Its full text notes that the mutations are also kept on C57BL/6J (JAX 033930) and 129S4 (JAX 031988) and recommends the 129S4 line for mitochondrial studies.",
+  "phenotypes": [
+   "MP:0010955"
+  ],
+  "references": [
+   "PMID:42737607",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Locomotor activity. PMID:27040141 reports \"a drastic decrease in spontaneous activity measured by actimetry\" from an early age, and the catalog lists decreased locomotor activity; PMID:25486177 found \"no overall difference in voluntary wheel-running activity between genotypes\" at 6 months against B6129SF2 controls; PMID:30816415 reports \"altered locomotor activity\" in the open field at 4, 8 and 16 months without a direction. The assays differ, and PMID:27040141 itself shows that this behavior depends strongly on background.",
+  "phenotypes": [
+   "MP:0001402",
+   "MP:0001392"
+  ],
+  "references": [
+   "PMID:27040141",
+   "PMID:25486177",
+   "PMID:30816415",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Anxiety. The catalog lists increased anxiety-related response, PMID:24486380 speaks of anxiety \"observed in 7-month-old 3xTg-AD mice\" and PMID:25446741 of emotional alterations at 4 months. PMID:35719714 (B6;129 background, 2.5 to 11.5 months) found that completely handling-habituated mice \"exhibited comparable anxiety indices in the maze regardless of genotype and age\", and that 3xTg-AD mice are inherently tamer and habituate faster than B6;129 controls, which it warns confounds behavioural comparisons. Its full text cites another study in which 3xTg-AD mice kept on a C57BL/6 background did not differ from non-transgenic littermates in open-arm time at 12-14 months. Handling and background are the explanations these texts offer.",
+  "phenotypes": [
+   "MP:0001363",
+   "MP:0002572"
+  ],
+  "references": [
+   "PMID:35719714",
+   "PMID:24486380",
+   "PMID:25446741",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Age at onset of the cognitive deficit. Spatial working memory was already impaired at 3 months, \"unexpectedly\" (PMID:26385257, stock 034830-JAX); spatial learning/memory deficits at 4 months (PMID:25446741); recognition memory impaired from 4 months (PMID:30816415). Against this, PMID:39182227 (homozygotes of the MMRRC stock) lists memory deficits among changes that \"manifest by 17-18 months\" (one clause, test not named), PMID:35719714 treats 2.5 months as cognitively pre-symptomatic and 7 months as early symptomatic, the full text of PMID:34299250 calls 3-month-old mice pre-symptomatic, and PMID:35568928 reports water-maze deficits at about 7 months only for high-fat-fed mice. Tasks differ between all of these.",
+  "phenotypes": [
+   "MP:0002063",
+   "MP:0014370",
+   "MP:0012307",
+   "MP:0001458",
+   "MP:0008414"
+  ],
+  "references": [
+   "PMID:26385257",
+   "PMID:25446741",
+   "PMID:30816415",
+   "PMID:39182227",
+   "PMID:35719714",
+   "PMID:34299250",
+   "PMID:35568928"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "Amyloid and neuroinflammation depend on the assay. PMID:30816415 found \"no differences ... for amyloid and neuroinflammation with PET\" (11C-PiB, 11C-PK11195) from 4 to 16 months although hippocampal Abeta was increased by molecular assay in the same mice. Other papers report plaques by histology (PMID:18486110, PMID:30099679, PMID:35568928) and inflammation at 12 months by IL-6 and MR spectroscopy (PMID:32067292) or as \"neuroinflammation\" (PMID:30099679). PET sensitivity is the likely reason; the sex of the mice in PMID:30816415 is not in its abstract, which matters given the weak pathology of males.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0001847",
+   "MP:0021150"
+  ],
+  "references": [
+   "PMID:30816415",
+   "PMID:32067292",
+   "PMID:30099679",
+   "PMID:18486110",
+   "PMID:35568928"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "Neurofibrillary tangles. The catalog lists neurofibrillary tangles, and PMID:30099679 (12-month-old females) and PMID:30454039 (a general statement) speak of tangles. PMID:29386065 states that tau pathology in naive 18-month-old homozygous mice (JAX 004807, mixed background) \"was thioflavin-S-negative\"; only pathology seeded with human AD p-Tau was thioflavin-S-positive. That reads as tau deposits without fibrillar tangles at 18 months in that colony. It rests on one sentence and one stain.",
+  "phenotypes": [
+   "MP:0003214",
+   "MP:0004250"
+  ],
+  "references": [
+   "PMID:29386065",
+   "PMID:30099679",
+   "PMID:30454039",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Within-paper age dependence. Total hippocampal LTP was normal at 3 months (reduced NMDA receptor-dependent component offset by an increased non-NMDA component) and reduced at 8 months, while spatial working memory was impaired at both ages (PMID:26385257). The blood-brain barrier was disrupted \"only at month 16\", while hippocampal volume was reduced from month 4 (PMID:30816415).",
+  "phenotypes": [
+   "MP:0001473",
+   "MP:0002207",
+   "MP:0031384",
+   "MP:0020083"
+  ],
+  "references": [
+   "PMID:26385257",
+   "PMID:30816415"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "The motor phenotype depends on the task. At 6 months 3xTg-AD mice did better than B6129SF2 controls on the Rotarod but worse on grid suspension and the balance beam, with a longer stride (PMID:25486177); the authors suggest the P301L transgene explains the Rotarod enhancement and other transgenes the deficits. PMID:39182227 lists \"neuromuscular dysfunction\" by 17-18 months.",
+  "phenotypes": [
+   "MP:0003858",
+   "MP:0010053",
+   "MP:0001525",
+   "MP:0002066"
+  ],
+  "references": [
+   "PMID:25486177",
+   "PMID:39182227"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Controls are often not background-matched, so some differences attributed to the transgenes may be strain differences (PMID:42737607 demonstrates one). Full-text sentences in the pack give C57BL/6 wild-type controls in PMID:33829502 and PMID:34299250 (whose authors note the backgrounds are \"similar, but not identical\"), 129/SvJ controls in PMID:30454039, and separately maintained B6129SF2/J or B6129 controls in most others (PMID:38909241, PMID:39182227, PMID:29946252, PMID:25486177). Papers describe the stock as C57BL/6;129X1/SvJ;129S1/Sv (PMID:32993686, PMID:35568928, PMID:29386065); the GQC summary of 034830-JAX additionally detects 129S4/SvJaeJ alleles.",
+  "references": [
+   "PMID:42737607",
+   "PMID:33829502",
+   "PMID:34299250",
+   "PMID:30454039",
+   "PMID:38909241",
+   "PMID:39182227",
+   "PMID:29946252",
+   "PMID:25486177",
+   "PMID:32993686",
+   "PMID:35568928",
+   "PMID:29386065",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part2"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Plaque and tangle pathology seems to have been lost in males of current colonies. PMID:29710702 says 1-year-old males \"no longer show plaques and tangles\" and speaks of \"the current 3xTg-AD model\"; PMID:38187539, which cites stock 034830-JAX, finds \"next to no Alzheimer's neuropathological hallmarks\" in males across the lifespan. Earlier abstracts describe a model that develops both lesions without a sex qualifier (PMID:15294141, PMID:23486975). The abstracts give no genetic cause; PMID:29710702 hypothesizes an early autoimmune mechanism in males. \"No longer\" is the only wording that points to a change over generations.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0003214",
+   "MP:0004250"
+  ],
+  "references": [
+   "PMID:29710702",
+   "PMID:38187539",
+   "PMID:15294141",
+   "PMID:23486975"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog record of 034830-JAX lists amyloid beta deposits, tau protein deposits and neurofibrillary tangles with no sex qualifier. PMID:38187539, which used this stock, reports progressive neuropathology in females only and next to none in males, and PMID:29710702 says 1-year-old males show no plaques and tangles.",
+  "phenotypes": [
+   "MP:0003329",
+   "MP:0004250",
+   "MP:0003214"
+  ],
+  "references": [
+   "MMRRC:034830-JAX",
+   "PMID:38187539",
+   "PMID:29710702"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CATALOG_MISMATCH",
+  "summary": "The catalog term list has neuron degeneration and neurodegeneration (its genotype-level neurodegeneration row is for the genotype Psen1<tm1Mpm>/Psen1<tm1Mpm>, from PMID:9883847). Two abstracts state the opposite for 3xTg-AD: \"independent of overt neuronal degeneration\" (PMID:23932880) and \"does not display frank neuronal loss\", with no NeuN difference at 19 months (PMID:29341269). The first is a description of the model, not a result of that paper.",
+  "phenotypes": [
+   "MP:0003224",
+   "MP:0002229",
+   "MP:0008948"
+  ],
+  "references": [
+   "MMRRC:034830-JAX",
+   "PMID:23932880",
+   "PMID:29341269"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Neuron loss. PMID:29341269 (heterozygotes crossed to SAMP8 or SAMR1, 19 months) and PMID:23932880 report no frank neuronal loss, whereas PMID:37506403 (about 11.5 months) and PMID:36774844 (14 months, wild-type B6 controls) list \"neuronal loss\" among the lesions a treatment reduced, and PMID:25261598 counts fewer ChAT-immunoreactive cells in the Meynert nucleus of 11-month homozygous females. The two \"present\" reports rest on treatment-effect sentences that do not say how loss was measured; zygosity, region and control strain differ.",
+  "phenotypes": [
+   "MP:0008948",
+   "MP:0003224",
+   "MP:0015017"
+  ],
+  "references": [
+   "PMID:29341269",
+   "PMID:23932880",
+   "PMID:37506403",
+   "PMID:36774844",
+   "PMID:25261598"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Tau pathology. PMID:36968493 found no p-Tau in the hippocampal complex of either sex at 3-4, 7-8 or 11-12 months, and PMID:29710702 no group difference in tau or phospho-tau at 6 months. Other abstracts report hyperphosphorylated tau or tangles: PMID:23932880 (in CA1, as a description), PMID:15294141, and as lesions reduced by a treatment in PMID:37506403 (about 11.5 months), PMID:36774844 (14 months), PMID:22095718 and PMID:37730113 (ages not in the abstracts). PMID:36968493 concludes the model is useful for sex differences \"only in regards to\" amyloid. Stock and background are not given in most of these abstracts.",
+  "phenotypes": [
+   "MP:0021015",
+   "MP:0004250",
+   "MP:0003214"
+  ],
+  "references": [
+   "PMID:36968493",
+   "PMID:29710702",
+   "PMID:23932880",
+   "PMID:15294141",
+   "PMID:37506403",
+   "PMID:36774844",
+   "PMID:22095718",
+   "PMID:37730113"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Spatial learning in young and middle-aged mice. PMID:32768866 (homozygotes of 034830-JAX) found Barnes maze acquisition equal to nontransgenic at 3-9 months; only the benefit of earlier training on retesting was missing. PMID:35053360 reports impaired spatial working memory at 6 months, PMID:35031916 deficits at 8 and 12 months (novel object location, Morris water maze), and PMID:30503215 lower memory measures at 25 weeks. Tasks differ. The full text of PMID:32768866 notes that published studies use either C57 or B6129 mice as nontransgenic controls, which may matter. At 19 months, heterozygotes on a SAMR1 cross also showed no Barnes maze deficit (PMID:29341269).",
+  "phenotypes": [
+   "MP:0012307",
+   "MP:0014370",
+   "MP:0008414",
+   "MP:0002063"
+  ],
+  "references": [
+   "PMID:32768866",
+   "PMID:35053360",
+   "PMID:35031916",
+   "PMID:30503215",
+   "PMID:29341269"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DISCORDANCE",
+  "summary": "Liver. PMID:33681678 finds a hepatic phenotype \"similar to nontransgenic controls\" at 15 months on chow (sex not given in the abstract). PMID:34201608 reports hepatic histopathological injury in 19-month males of a colony on C57BL/6, and PMID:38187539 progressive hepatic inflammation in males of 034830-JAX. Sex, age and background may explain it; the abstracts do not say.",
+  "phenotypes": [
+   "MP:0005370",
+   "MP:0000598",
+   "MP:0001860"
+  ],
+  "references": [
+   "PMID:33681678",
+   "PMID:34201608",
+   "PMID:38187539"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "PMID:29341269 bred 3xTg-AD with SAMP8 or SAMR1. In heterozygotes at 19 months, Barnes maze errors were raised only with the SAMP8 genotype, and in females cortical phospho-tau (Thr231), soluble Aβ40/Aβ42 and GFAP were higher on the SAMP8 than on the SAMR1 cross. NeuN did not differ between groups. The authors attribute this to the SAMP8 genotype (accelerated senescence); it is one paper.",
+  "phenotypes": [
+   "MP:0001463",
+   "MP:0021015",
+   "MP:0021150",
+   "MP:0003354",
+   "MP:0003224"
+  ],
+  "references": [
+   "PMID:29341269"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "BACKGROUND_EFFECT",
+  "summary": "Provenance only: three papers used 3xTg-AD on a C57BL/6 background, not the catalog's mixed B6;129. PMID:23932880 backcrossed to C57BL/6 for 8 generations, PMID:34201608 used a Spanish colony established by embryo transfer to C57BL/6, and PMID:33452442 lists 3xTg-AD as C57BL/6. None compares backgrounds. The hepatic, splenic and renal injury and weight loss of PMID:34201608 come from this background.",
+  "phenotypes": [
+   "MP:0004811",
+   "MP:0014114",
+   "MP:0000598",
+   "MP:0002063"
+  ],
+  "references": [
+   "PMID:23932880",
+   "PMID:34201608",
+   "PMID:33452442",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Provenance only: papers name the 129 part of the mixed background differently. PMID:30503215 gives C57BL/6J x 129S1/SvImJ, PMID:21871538 C57Bl/6J and 129S4, and PMID:37559092 C57BL/6;129X1/SvJ;129S1/Sv. The GQC summary of 034830-JAX detects all of these (129S1/SvImJ, 129S4/SvJaeJ, 129X1/SvJ, C57BL/6J), so each paper names a subset. No paper reports an effect of it.",
+  "references": [
+   "PMID:30503215",
+   "PMID:21871538",
+   "PMID:37559092",
+   "MMRRC:034830-JAX"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "DRIFT_OR_COPY_NUMBER",
+  "summary": "Zygosity. In 19-month male survivors (PMID:34201608), APP levels rose with genetic load and the title says amyloid burden did too; homozygotes were hypoactive while heterozygotes \"resembled controls in some traits and risk assessment\". Cognitive impairment and HPA-axis hyperactivation were similar in both groups. One paper, 9 transgenic mice per the full text.",
+  "phenotypes": [
+   "MP:0031392",
+   "MP:0014114",
+   "MP:0003367"
+  ],
+  "references": [
+   "PMID:34201608"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "OTHER",
+  "summary": "Control mice. The full text of PMID:32768866 (sentence in the pack) says 9 of 17 B6129SF2/J controls of its first batch from JAX carried the hAPP transgene and some the hTAU transgene, so the authors used few of them. PMID:36217178 used C57BL/6J and PMID:36774844 \"wild-type B6 mice\" as controls for the mixed-background model. Differences from such controls can come from background or from contaminated controls, not only from the transgenes.",
+  "references": [
+   "PMID:32768866",
+   "PMID:36217178",
+   "PMID:36774844"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Amyloid is higher in females. Cortical Aβ42 was 2- to 3.5-fold higher in females (PMID:26108977), hippocampal Aβ was higher in females at 3-12 months (PMID:36968493), and plaque/tangle pathology is more severe in females at 1 year (PMID:29710702) and progressive in females only (PMID:38187539). On a SAMP8 cross the aggravation was also female-specific (PMID:29341269).",
+  "phenotypes": [
+   "MP:0021150",
+   "MP:0003329",
+   "MP:0003214"
+  ],
+  "references": [
+   "PMID:26108977",
+   "PMID:36968493",
+   "PMID:29710702",
+   "PMID:38187539",
+   "PMID:29341269"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Males carry the systemic immune phenotype. Splenomegaly, depleted T-splenocytes, autoantibodies and low hematocrit are more pronounced in males at 6 months (PMID:29710702); males show progressive hepatic inflammation, splenomegaly and circulating inflammatory proteins and die earlier than females (PMID:38187539). PMID:38187539 links the inflammation to the shorter survival of males.",
+  "phenotypes": [
+   "MP:0000691",
+   "MP:0003725",
+   "MP:0001860",
+   "MP:0002083",
+   "MP:0001844"
+  ],
+  "references": [
+   "PMID:29710702",
+   "PMID:38187539"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Metabolism. Glucose intolerance was more pronounced in females (PMID:26108977, +118% AUC versus non-Tg at 14 months). Males gained less weight and fat and had lower glucose after a glucose challenge than females by 6-9 months, with more inflammatory markers in the hypothalamus (PMID:37559092). A review reports reduced mitochondrial respiration in males and initially elevated, later declining respiration in females (PMID:21871538).",
+  "phenotypes": [
+   "MP:0005293",
+   "MP:0005292",
+   "MP:0001262",
+   "MP:0010025",
+   "MP:0006036"
+  ],
+  "references": [
+   "PMID:26108977",
+   "PMID:37559092",
+   "PMID:21871538"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "SEX_EFFECT",
+  "summary": "Response to a challenge: chronic binge ethanol from 5.5 to 9 months increased total and hyperphosphorylated tau and a proinflammatory gene signature at 14 months in females but not in males (PMID:35645744). This is a treatment effect and has no row.",
+  "phenotypes": [
+   "MP:0021015"
+  ],
+  "references": [
+   "PMID:35645744"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "AGE_EFFECT",
+  "summary": "Several phenotypes are stated to grow with age: glucose intolerance and cortical amyloid from 6 to 14 months (PMID:26108977), impaired synaptic plasticity, more pronounced at 12 than at 6 months (PMID:23875003), and L-type Ca2+ current density in CA1 neurons (PMID:23932880).",
+  "phenotypes": [
+   "MP:0005293",
+   "MP:0021150",
+   "MP:0001900",
+   "MP:0004811"
+  ],
+  "references": [
+   "PMID:26108977",
+   "PMID:23875003",
+   "PMID:23932880"
+  ],
+  "part": "part3"
+ },
+ {
+  "kind": "CONDITION_EFFECT",
+  "summary": "High-fat diet. It induced hepatic steatosis in nontransgenic but not in 3xTg-AD mice (PMID:33681678), while it enhanced glucose intolerance and memory impairment in 3xTg-AD (PMID:25008180). PMID:28865961 reports memory impairment at 24 weeks in 3xTg-AD mice fed the diet and gives no result for normal diet; in PMID:30503215 the diet lowered memory measures of B6129S controls to the level of 3xTg mice on control diet.",
+  "phenotypes": [
+   "MP:0031268",
+   "MP:0005293",
+   "MP:0002063"
+  ],
+  "references": [
+   "PMID:33681678",
+   "PMID:25008180",
+   "PMID:28865961",
+   "PMID:30503215"
+  ],
+  "part": "part3"
+ }
+]
