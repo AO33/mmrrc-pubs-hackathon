@@ -9,6 +9,7 @@ Stages run in order; each reads what the previous one wrote under ``data/``.
     validate   check curated mechanism cards
     render     HTML reports
     export     cards as dismech `animal_models` blocks
+    annotations  MMRRC and MGI phenotype annotations, as parquet
 
 Helpers for curators:
 
@@ -145,6 +146,13 @@ def cmd_export(args) -> None:
             print(f"dismech animal_models block -> {written}")
 
 
+def cmd_annotations(args) -> None:
+    from . import annotations
+
+    summary = annotations.build(load_models())
+    print(f"annotation tables -> {annotations.OUT}: {summary['tables']}")
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="strainmech", description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="stage", required=True)
@@ -165,6 +173,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--offline", action="store_true", help="use cached references and terms only")
     stage("render", cmd_render, "render HTML reports")
     stage("export", cmd_export, "export cards as dismech animal_models blocks")
+    p = sub.add_parser("annotations", help="MMRRC and MGI phenotype annotations, as parquet (all models)")
+    p.set_defaults(func=cmd_annotations)
 
     p = sub.add_parser("find", help="search a model's corpus")
     p.add_argument("model")

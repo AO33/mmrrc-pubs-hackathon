@@ -65,6 +65,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:034848-JAX",
+      "designation": "B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
       "strain_type": "CON",
       "state": "LM,SP",
       "accepted_date": "06/16/2011",
@@ -154,6 +155,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:034840-JAX",
+      "designation": "B6;SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax",
       "strain_type": "MSR",
       "state": "LM,EM",
       "accepted_date": "06/16/2011",
@@ -288,6 +290,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:034830-JAX",
+      "designation": "STOCK-Tg(APPSwe,tauP301L)1Lfa<i> Psen1<sup>tm1Mpm</sup></i>/Mmjax",
       "strain_type": "MSK",
       "state": "LM,EM",
       "accepted_date": "06/16/2011",
@@ -503,6 +506,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:034829-JAX",
+      "designation": "B6J;C3H-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
       "strain_type": "UN",
       "state": "LM,EM",
       "accepted_date": "06/16/2011",
@@ -589,6 +593,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:034832-JAX",
+      "designation": "B6.Cg-Tg(APPswe,PSEN1dE9)85Dbo/Mmjax",
       "strain_type": "CON",
       "state": "LM,EM",
       "accepted_date": "06/16/2011",
@@ -702,6 +707,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:032045-JAX",
+      "designation": "B6J.129S2-<i>Ifnar1<sup>tm1Agt</sup></i>/Mmjax",
       "strain_type": "UN",
       "state": "LM,SP",
       "accepted_date": "01/15/2010",
@@ -1064,6 +1070,7 @@
     ],
     "bulk": {
       "stock_id": "MMRRC:034843-JAX",
+      "designation": "B6.B6NCrl-Tg(Thy1-APPSwDutIowa)BWevn/Mmjax",
       "strain_type": "UN",
       "state": "LM,SP",
       "accepted_date": "06/16/2011",
@@ -1148,6 +1155,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:069595-JAX",
+      "designation": "B6J-Tg(Lrat-cre)1Rshw/Mmjax",
       "strain_type": "CON",
       "state": "LM,EM",
       "accepted_date": "02/10/2022",
@@ -1255,6 +1263,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:037107-JAX",
+      "designation": "129S1;129S6-<i>Scn1a<sup>tm1Kea</sup></i>/Mmjax",
       "strain_type": "COI",
       "state": "LM,SP",
       "accepted_date": "02/19/2014",
@@ -1378,6 +1387,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:016842-UNC",
+      "designation": "B6;129S7-<i>Twist1<sup>tm2Bhr</sup></i>/Mmnc",
       "strain_type": "UN",
       "state": "CA,SP,EM",
       "accepted_date": "01/16/2007",
@@ -1493,6 +1503,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:036548-UNC",
+      "designation": "STOCK <i>Smarca4<sup>tm1.2Pcn</sup></i>/Mmnc",
       "strain_type": "UN",
       "state": "CA,SP,EM",
       "accepted_date": "03/20/2012",
@@ -1858,6 +1869,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:069930-UNC",
+      "designation": "B6J.129S6-<i>Itga8<sup>tm1.1(cre/ERT2)Jomm</sup></i>/Mmnc",
       "strain_type": "UN",
       "state": "LM,SP,EM",
       "accepted_date": "02/21/2023",
@@ -1959,6 +1971,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:032050-JAX",
+      "designation": "B6J.B6NCrl-Tg(Foxp3-HBEGF/EGFP)23.2Spar/Mmjax",
       "strain_type": "UN",
       "state": "CA,SP",
       "accepted_date": "01/15/2010",
@@ -2068,6 +2081,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:036118-UNC",
+      "designation": "B6N.129S1-<i>Mrgprd<sup>tm1.1(cre)And</sup></i>/Mmnc",
       "strain_type": "UN",
       "state": "CA,EM",
       "accepted_date": "08/23/2011",
@@ -2205,6 +2219,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:043604-UNC",
+      "designation": "B6.129P2(Cg)-Tg(Tyr-cre/ERT2)13Bos <i>Nras<sup>tm1.1Nesh</sup></i>/Mmnc",
       "strain_type": "CON",
       "state": "CA,SP,EM",
       "accepted_date": "08/15/2017",
@@ -2336,6 +2351,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:015231-UNC",
+      "designation": "B6J.129S4-<i>F2rl3<sup>tm1.1Cgh</sup></i>/Mmnc",
       "strain_type": "UN",
       "state": "CA,EM",
       "accepted_date": "07/18/2006",
@@ -2463,6 +2479,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:029877-MU",
+      "designation": "B6J.129S6-<i>Klf4<sup>tm1Khk</sup></i>/Mmmh",
       "strain_type": "MSK",
       "state": "CA,SP",
       "accepted_date": "06/19/2007",
@@ -2852,6 +2869,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:043908-UNC",
+      "designation": "B6.C3-<i>Sst1<sup>C3HeB/Fej</sup></i>Krmn/Mmnc",
       "strain_type": "CON",
       "state": "CA,SP,EM",
       "accepted_date": "03/23/2018",
@@ -2923,6 +2941,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:069638-UCD",
+      "designation": "FVBN-Tg(APOL1)G0Mrpk/Mmucd",
       "strain_type": "UN",
       "state": "LM",
       "accepted_date": "04/19/2022",
@@ -3001,6 +3020,7 @@
     "equivalent_jax_stocks_detected": [],
     "bulk": {
       "stock_id": "MMRRC:043532-UCD",
+      "designation": "B6.129S6-<i>Ugcg<sup>tm4Rlp</sup></i>/Mmucd",
       "strain_type": "CON",
       "state": "CA,SP,EM",
       "accepted_date": "07/19/2017",

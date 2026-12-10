@@ -11,6 +11,8 @@ dependencies = [
   "beautifulsoup4>=4.12",
   "linkml>=1.8",
   "grandalf>=0.8",
+  "duckdb>=1.1",
+  "oaklib>=0.7.5",
 ]
 
 [dependency-groups]

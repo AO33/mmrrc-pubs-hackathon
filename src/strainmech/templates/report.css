@@ -2,28 +2,36 @@
    Identifiers (RRIDs, stock numbers, PMIDs) are set in mono; quotes carry a left rule. */
 :root {
   color-scheme: light;
-  --bg: #f6f7f9;
+  /* Monarch Initiative palette (monarch-app frontend/src/global/variables.scss):
+     theme hsl(185, 100%, 30%), light gray page, white raised panels. --accent is the
+     theme darkened to hsl(185, 100%, 25%) so link text passes WCAG AA on white. */
+  --bg: #eeeeee;
   --surface: #ffffff;
-  --ink: #171a1f;
-  --ink-2: #5e6672;
-  --line: #e2e5ea;
-  --accent: #1b64be;
-  --accent-soft: #e9f1fc;
+  --surface-2: #f6f6f6;
+  --ink: #2b2b2b;
+  --ink-2: #636363;
+  --line: #dcdcdc;
+  --theme: #007580; /* Monarch's hue at 25% lightness: white text on it passes AA (5.4:1) */
+  --theme-ink: #ffffff;
+  --accent: #007580;
+  --accent-soft: #e3f5f7;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.12);
   --grid: #e7e7e7;
   --axis: #c2c2c2;
   --t1: #0f4a96; --t2: #2370cd; --t3: #519ced; --t4: #84b9f3;
   --c1: #257de0; --c2: #f47230; --c3: #00b894; --c4: #f2a600;
   --muted-fill: #c9ced6;
   --good: #0aac23; --warn: #fbb315; --serious: #f18a59; --crit: #dc3c3d;
-  --font-display: "Source Serif 4", "Iowan Old Style", Georgia, serif;
-  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Courier Prime", ui-monospace, "SF Mono", Menlo, monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-    --bg: #0d0e10; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c; --line: #2c2e31;
-    --accent: #6aabf1; --accent-soft: #16263a; --grid: #303030; --axis: #474747;
+    --bg: #121416; --surface: #1d2023; --surface-2: #24282b; --ink: #ededed; --ink-2: #a3a3a3; --line: #33383c;
+    --theme: #006d77; --theme-ink: #ffffff; --shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    --accent: #5fd0db; --accent-soft: #10323a; --grid: #303030; --axis: #474747;
     --t1: #9dc8f7; --t2: #519ced; --t3: #2370cd; --t4: #1757ac;
     --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05;
     --muted-fill: #4a4d52;
@@ -31,8 +39,9 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0d0e10; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c; --line: #2c2e31;
-  --accent: #6aabf1; --accent-soft: #16263a; --grid: #303030; --axis: #474747;
+  --bg: #121416; --surface: #1d2023; --surface-2: #24282b; --ink: #ededed; --ink-2: #a3a3a3; --line: #33383c;
+  --theme: #006d77; --theme-ink: #ffffff; --shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  --accent: #5fd0db; --accent-soft: #10323a; --grid: #303030; --axis: #474747;
   --t1: #9dc8f7; --t2: #519ced; --t3: #2370cd; --t4: #1757ac;
   --c1: #338ced; --c2: #e76624; --c3: #00a888; --c4: #d28e05;
   --muted-fill: #4a4d52;
@@ -197,3 +206,131 @@ footer { color: var(--ink-2); font-size: 12.5px; margin-top: 20px; }
   .hbar { grid-template-columns: minmax(96px, 40%) 1fr 52px; }
 }
 @media (prefers-reduced-motion: no-preference) { .node.flash { transition: box-shadow 0.3s; } }
+
+button.chip.filter { font: inherit; font-size: 12px; color: var(--ink); cursor: pointer; }
+button.chip.filter .n { color: var(--ink-2); font-variant-numeric: tabular-nums; margin-left: 2px; }
+button.chip.filter:hover { border-color: var(--accent); }
+button.chip.filter[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); font-weight: 600; }
+.phenotable tr[hidden] { display: none; }
+.phenotable .count { font-size: 12.5px; }
+.side nav a i.carded { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--serious); margin: 0 auto 1px 6px; vertical-align: middle; }
+h2.part { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); font-weight: 600; }
+.phenotable .stats-line { color: var(--ink); font-size: 13.5px; }
+.phenotable .stats-line b { font-variant-numeric: tabular-nums; }
+th .help { border-bottom: 1px dotted var(--ink-2); cursor: help; }
+
+/* Rich, interactive tooltips */
+#tipcard { position: fixed; z-index: 21; display: none; max-width: 440px; max-height: 70vh; overflow: auto;
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.16); padding: 10px 12px; font-size: 13px; line-height: 1.4; }
+#tipcard .kind { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-2); }
+#tipcard .title { font-weight: 600; margin: 1px 0 4px; }
+#tipcard .desc { margin-bottom: 6px; }
+#tipcard .terms { margin: 4px 0; }
+#tipcard .group { font-size: 11.5px; color: var(--ink-2); margin-top: 6px; }
+#tipcard .evh { font-size: 11.5px; color: var(--ink-2); margin-top: 8px; }
+#tipcard .evi { margin: 4px 0; padding-left: 7px; border-left: 2px solid var(--line); font-size: 12.5px; }
+#tipcard .evi q { quotes: "“" "”"; font-style: italic; color: var(--ink-2); display: block; margin-top: 1px; }
+#tipcard .more { font-size: 12px; color: var(--ink-2); margin-top: 4px; }
+#tipcard ul.plain { list-style: none; margin: 4px 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+[data-tipref] { cursor: help; }
+
+/* Phenotype table, after monarch-app's phenotype profile */
+.phenotable td.chips { display: table-cell; }
+.phenotable .chip.src { margin: 0 4px 2px 0; cursor: help; }
+.phenotable .chip.src .n { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.phenotable .chip.src sup { color: var(--ink-2); }
+.chip.ai { border-color: var(--serious); }
+.chip.ai::before { content: "AI"; font: 600 9.5px var(--font-mono); color: var(--serious); margin-right: 4px; letter-spacing: 0.03em; }
+.phenotable tr.detail > td { background: var(--bg); padding: 10px 14px; }
+.phenotable tr.detail .pg-wrap.mini { margin: 4px 0 10px; padding: 8px; }
+.phenotable tr.flash td { box-shadow: inset 0 0 0 2px var(--accent); }
+.anchor { display: inline; }
+#tipcard hr { border: 0; border-top: 1px solid var(--line); margin: 8px 0; }
+
+/* The phenotype table fits the page: no inner scrolling, pages of rows instead. */
+.phenotable table.pheno-table { table-layout: fixed; width: 100%; }
+.phenotable col.c-sources { width: 34%; }
+.phenotable table.pheno-table td:first-child, .phenotable table.pheno-table th:first-child { min-width: 0; }
+.phenotable table.pheno-table td { overflow-wrap: anywhere; }
+.phenotable tr.detail .pg-wrap.mini { overflow: visible; border: 0; padding: 4px 0; }
+.phenotable tr.detail .pg-wrap.mini svg { max-width: 100%; height: auto; }
+.pager { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.pager button { font: inherit; font-size: 12.5px; cursor: pointer; color: var(--ink); }
+.pager button:disabled { opacity: 0.4; cursor: default; }
+.pager[hidden] { display: none; }
+
+/* ---- Monarch-style surfaces: colored sidebar, raised white panels on gray ---- */
+body { font-size: 14.5px; }
+h1 { font-weight: 600; font-size: 28px; }
+h2 { font-weight: 600; font-size: 19px; }
+.side { background: var(--theme); color: var(--theme-ink); border-right: 0; }
+.side .brand, .side .brand small { color: var(--theme-ink); }
+.side .brand small { opacity: 0.8; }
+.side .group { color: var(--theme-ink); opacity: 0.75; }
+.side nav a { color: var(--theme-ink); }
+.side nav a .n { color: var(--theme-ink); opacity: 0.7; }
+.side nav a:hover { background: rgba(255, 255, 255, 0.14); }
+.side nav a[aria-current="page"] { background: var(--surface); color: var(--accent); }
+.side nav a[aria-current="page"] .n { color: var(--ink-2); opacity: 1; }
+.side nav a i.carded { background: #ffd08a; }
+.side a:focus-visible { outline-color: var(--theme-ink); }
+.figure, .tile, .card, .pg-wrap, .notice { border-color: transparent; box-shadow: var(--shadow); }
+.figure > h3 { font-size: 16px; }
+.chip { background: var(--surface-2); }
+th { background: var(--surface-2); color: var(--ink); }
+table th:first-child { border-top-left-radius: 4px; }
+table th:last-child { border-top-right-radius: 4px; }
+h2.part { color: var(--accent); border-bottom: 2px solid var(--theme); padding-bottom: 4px; font-size: 13px; }
+.rule { display: none; }
+.notice { background: var(--surface); }
+.eyebrow { color: var(--accent); font-weight: 600; }
+
+/* Source chips: one tint per source so the column reads at a glance. */
+.phenotable .chip.src.mmrrc { background: #e8eefa; border-color: #b8c8ea; color: #1f3d73; }
+.phenotable .chip.src.mgi { background: #e6f4ec; border-color: #a7d4ba; color: #1d5434; }
+.phenotable .chip.src.ai { background: #fff1e3; border-color: #f2c08f; color: #7a3d06; }
+.chip.ai::before { color: #b45309; }
+.phenotable tbody tr.pheno:hover td { background: var(--accent-soft); }
+button.chip.filter[aria-pressed="true"] { background: var(--theme); border-color: var(--theme); color: var(--theme-ink); }
+button.chip.filter[aria-pressed="true"] .n { color: var(--theme-ink); opacity: 0.85; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .phenotable .chip.src.mmrrc { background: #1d2740; border-color: #34466e; color: #c9d7f5; }
+  :root:not([data-theme="light"]) .phenotable .chip.src.mgi { background: #17301f; border-color: #2e5a3d; color: #c4ead2; }
+  :root:not([data-theme="light"]) .phenotable .chip.src.ai { background: #3a2410; border-color: #6b4419; color: #f7d6b5; }
+}
+
+/* Rows that open: a dashed theme edge (monarch-app marks Dismech rows the same way),
+   solid while open, carried down the open detail row. */
+.phenotable tr.pheno.opens { cursor: pointer; }
+.phenotable tr.pheno.opens > td:first-child { border-left: 2px dashed var(--theme); }
+.phenotable tr.pheno.opens[aria-expanded="true"] > td:first-child { border-left-style: solid; }
+.phenotable tr.pheno.opens[aria-expanded="true"] > td { background: var(--accent-soft); border-bottom-color: transparent; }
+.phenotable tr.detail > td { border-left: 2px solid var(--theme); }
+.phenotable tr.detail .pg-wrap.mini + .small, .phenotable tr.detail details.evidence + .small { border-top: 1px dashed var(--line); padding-top: 10px; margin-top: 10px; }
+.phenotable tr.pheno.opens:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+/* Hover cards: dark background, light text, in both colour schemes. */
+#tipcard {
+  --tip-bg: #1f2427; --tip-ink: #f1f1f1; --tip-dim: #b9bec2; --tip-line: #3b4247; --tip-link: #7fd9e2;
+  background: var(--tip-bg); color: var(--tip-ink); border-color: var(--tip-line); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+}
+#tipcard a { color: var(--tip-link); }
+#tipcard .kind, #tipcard .group, #tipcard .evh, #tipcard .more, #tipcard .dim, #tipcard .evi q, #tipcard .term .mono { color: var(--tip-dim); }
+#tipcard .evi { border-left-color: var(--tip-line); }
+#tipcard .term, #tipcard .chip { border-color: var(--tip-line); background: rgba(255, 255, 255, 0.06); color: var(--tip-ink); }
+#tipcard hr { border-top-color: var(--tip-line); }
+#tipcard a:focus-visible { outline-color: var(--tip-link); }
+
+/* MGI chips say how well their best genotype matches the stock. */
+.phenotable .chip.src.mgi .align { font-size: 10.5px; margin-left: 4px; padding-left: 5px; border-left: 1px solid currentColor; opacity: 0.85; }
+.phenotable .chip.src.mgi.align-with_other_alleles { border-style: dashed; }
+details.align-group { border-top: 1px solid var(--line); padding: 8px 0 4px; }
+details.align-group > summary { cursor: pointer; list-style-position: outside; margin-left: 16px; }
+details.align-group > summary .n { font: 12px var(--font-mono); color: var(--ink-2); margin-right: 6px; }
+details.align-group > summary .dim { display: block; }
+details.align-group.align-partial > summary b { color: var(--ink-2); }
+table.align-table { table-layout: fixed; width: 100%; margin-top: 8px; }
+table.align-table col.c-id { width: 108px; }
+table.align-table col.c-n { width: 72px; }
+table.align-table td { overflow-wrap: anywhere; vertical-align: top; }
