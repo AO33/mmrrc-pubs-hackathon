@@ -1,0 +1,515 @@
+model: smarca4_flox
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # ---- Section 1: catalog text ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous and homozygous, germline (prior to Cre excision)"
+    reference: MMRRC:036548-UNC
+    snippet: "Heterozygous and homozygous mice carrying this gene in the germline were indistinguishable from wild-type mice."
+    note: "Conditional (floxed) allele; no phenotype expected before Cre excision."
+
+  # ---- [5] PMID:20596014 Brg1 in heart development ----
+  - mp_id: MP:0011395
+    mp_label: decreased fetal cardiomyocyte proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 (Smarca4) conditional deletion in embryonic heart (Cre driver not named in abstract)"
+    reference: PMID:20596014
+    snippet: "In embryos, Brg1 promotes myocyte proliferation by maintaining Bmp10 and suppressing p57(kip2) expression."
+
+  # ---- [7] PMID:23332759 Olig2/Brg1 oligodendrocyte differentiation ----
+  - mp_id: MP:0014318
+    mp_label: abnormal oligodendrocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4/Brg1 conditional deletion in oligodendrocyte lineage (Cre driver not named in abstract)"
+    reference: PMID:23332759
+    snippet: "activation of ATP-dependent SWI/SNF chromatin-remodeling enzyme Smarca4/Brg1 at the differentiation onset is necessary and sufficient to initiate and promote oligodendrocyte lineage progression and maturation"
+    note: "Loss-of-function phrased as necessity; Brg1 held essential for oligodendrocyte differentiation (cf. PMID:25568100)."
+
+  # ---- [11] PMID:18267097 Endocardial Brg1, trabeculation ----
+  - mp_id: MP:0002189
+    mp_label: abnormal myocardial trabeculae morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 conditional deletion in endocardium (Cre driver not named in abstract)"
+    reference: PMID:18267097
+    snippet: "trabeculation requires Brg1, a chromatin remodeling protein, to repress ADAMTS1 expression in the endocardium that overlies the developing trabeculae"
+
+  # ---- [12] PMID:37727504 Wnt4-Cre kidney ----
+  - mp_id: MP:0002703
+    mp_label: abnormal renal tubule morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deficiency in Wnt4-expressing cells (Wnt4-Cre)"
+    background: "129/Sv and C57BL/6J mixed background"
+    reference: PMID:37727504
+    snippet: "Smarca4 deficiency led to severe tubular defects and a shortened medulla."
+  - mp_id: MP:0011440
+    mp_label: increased kidney cell proliferation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deficiency in Wnt4-expressing cells (Wnt4-Cre)"
+    background: "129/Sv and C57BL/6J mixed background"
+    reference: PMID:37727504
+    snippet: "Smarca4 loss induced a significant upregulation of the oncogene Pttg1 and hyperproliferation of Wnt4 Cre-labeled cells."
+  - mp_id: MP:0003985
+    mp_label: renal fibrosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 deficiency in Wnt4-expressing cells (Wnt4-Cre)"
+    background: "129/Sv and C57BL/6J mixed background"
+    reference: PMID:37727504
+    snippet: "These changes in the cellular state could hinder the cellular transition into characteristic tubular structures, eventually leading to fibrosis."
+
+  # ---- [14] PMID:28431046 Sox10-cre melanoblasts ----
+  - mp_id: MP:0009783
+    mp_label: abnormal melanoblast morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Smarca4 conditional deletion in SOX10-expressing cells (Sox10-cre)"
+    reference: PMID:28431046
+    snippet: "Conditional deletion of Smarca4 in SOX10 expressing cells resulted in reduced numbers of cranial and ventral trunk melanoblasts."
+    note: "Decreased melanoblast number; MGI curated this paper as abnormal melanoblast morphology."
+
+  # ---- [18] PMID:14676303 T cell-specific Brg1 ----
+  - mp_id: MP:0000703
+    mp_label: abnormal thymus morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific Brg1 deletion (Cre driver not named in abstract)"
+    reference: PMID:14676303
+    snippet: "T cell-specific Brg1-deficient mice showed profound thymic abnormalities, CD4 derepression at the double negative (DN; CD4- CD8-) stage, and a developmental block at the DN to double positive (CD4+ CD8+) transition."
+  - mp_id: MP:0001825
+    mp_label: arrested T cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific Brg1 deletion (Cre driver not named in abstract)"
+    reference: PMID:14676303
+    snippet: "T cell-specific Brg1-deficient mice showed profound thymic abnormalities, CD4 derepression at the double negative (DN; CD4- CD8-) stage, and a developmental block at the DN to double positive (CD4+ CD8+) transition."
+    note: "Developmental block at the DN to DP transition."
+  - mp_id: MP:0002145
+    mp_label: abnormal T cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific Brg1 deletion (Cre driver not named in abstract)"
+    reference: PMID:14676303
+    snippet: "T cell-specific Brg1-deficient mice showed profound thymic abnormalities, CD4 derepression at the double negative (DN; CD4- CD8-) stage, and a developmental block at the DN to double positive (CD4+ CD8+) transition."
+    note: "CD4 derepression at the DN stage."
+  - mp_id: MP:0005018
+    mp_label: decreased T cell number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "T cell-specific Brg1 deletion (Cre driver not named in abstract)"
+    reference: PMID:14676303
+    snippet: "reductions in peripheral T cell populations lead to immunodeficiency and compromised health of mutant mice"
+
+  # ---- [19] PMID:22740088 Mx1-Cre adult Brg1 ----
+  - mp_id: MP:0002169
+    mp_label: no abnormal phenotype detected
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 single mutant (Mx1-Cre), Brm wild-type"
+    reference: PMID:22740088
+    snippet: "Brg1 single mutants were healthy and had a normal lifespan, whereas Brg1/Brm double mutants exhibited cardiovascular defects and died within 1 month."
+    note: "Overt phenotype only when Brm is also mutated (Brm compensates)."
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 single mutant (Mx1-Cre), Brm wild-type"
+    reference: PMID:22740088
+    snippet: "Brg1 single mutants were healthy and had a normal lifespan, whereas Brg1/Brm double mutants exhibited cardiovascular defects and died within 1 month."
+
+  # ---- [20] PMID:23319608 Brg1 in neural crest cells ----
+  - mp_id: MP:0004950
+    mp_label: abnormal brain vasculature morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in neural crest cells (Cre driver not named in abstract)"
+    reference: PMID:23319608
+    snippet: "Mouse embryos lacking Brg1 in NCCs display immature cerebral vessels, aberrant PAA patterning, and shortened OFT."
+  - mp_id: MP:0002672
+    mp_label: abnormal pharyngeal arch artery morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in neural crest cells (Cre driver not named in abstract)"
+    reference: PMID:23319608
+    snippet: "Mouse embryos lacking Brg1 in NCCs display immature cerebral vessels, aberrant PAA patterning, and shortened OFT."
+  - mp_id: MP:0006126
+    mp_label: abnormal cardiac outflow tract development
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in neural crest cells (Cre driver not named in abstract)"
+    reference: PMID:23319608
+    snippet: "Mouse embryos lacking Brg1 in NCCs display immature cerebral vessels, aberrant PAA patterning, and shortened OFT."
+    note: "Shortened outflow tract (OFT)."
+
+  # ---- [21] PMID:25568100 Brg1 in oligodendrocyte precursors ----
+  - mp_id: MP:0014318
+    mp_label: abnormal oligodendrocyte differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in oligodendrocyte precursors (Cre driver not named in abstract)"
+    reference: PMID:25568100
+    snippet: "A mild but significant reduction in the number of oligodendrocytes with myelin gene expression in the absence of Brg1 points to a contribution to oligodendroglial differentiation but also shows that the role of Brg1 is much less prominent than during Schwann cell differentiation."
+    note: "Only a mild reduction; OPC survival, proliferation and migration were normal. Authors conclude Brg1 is not essentially required (cf. PMID:23332759)."
+
+  # ---- [22] PMID:33723076 Brg1 in otic ectoderm ----
+  - mp_id: MP:0006042
+    mp_label: increased apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 ablation in otic ectoderm (Cre driver not named in abstract)"
+    reference: PMID:33723076
+    snippet: "Ablation of the ATPase-subunit Brg1 or both Eya1/Six1 results in loss of Sox2 expression and lack of neurosensory identity, leading to abnormal apoptosis within the otic ectoderm."
+    note: "Abstract says Brg1 suppresses apoptotic factor Map3k5; loss leads to increased apoptosis in otic ectoderm."
+  - mp_id: MP:0011238
+    mp_label: abnormal inner ear development
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 ablation in otic ectoderm (Cre driver not named in abstract)"
+    reference: PMID:33723076
+    snippet: "Ablation of the ATPase-subunit Brg1 or both Eya1/Six1 results in loss of Sox2 expression and lack of neurosensory identity, leading to abnormal apoptosis within the otic ectoderm."
+    note: "Lack of proneurosensory identity in otic ectoderm."
+
+  # ---- [23] PMID:23922304 Brg1 in intestinal epithelium ----
+  - mp_id: MP:0000490
+    mp_label: abnormal crypts of Lieberkuhn morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "pan-epithelial Brg1 loss in small intestine (Cre driver not named in abstract)"
+    reference: PMID:23922304
+    snippet: "Pan-epithelial loss of Brg1 in the small intestine resulted in crypt ablation, while partial Brg1 deficiency led to gradual repopulation of the intestinal mucosa with wild-type cells."
+    note: "Tissue-specific: large-intestinal loss was compensated by Brm upregulation."
+
+  # ---- [24] PMID:30293568 Hepatocyte Brg1, APAP injury (protective) ----
+  - mp_id: MP:0002942
+    mp_label: decreased circulating alanine transaminase level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific Brg1 deletion (Cre driver not named in abstract)"
+    condition: "acetaminophen (APAP) overdose"
+    reference: PMID:30293568
+    snippet: "hepatocyte-specific deletion of Brg1 attenuated APAP induced liver injury in mice as evidenced by reduced plasma ALT and AST levels, decreased liver necrosis, amelioration of GSH depletion, and prolonged survival."
+    note: "Protective: Brg1 deletion reduces APAP hepatotoxicity."
+  - mp_id: MP:0005632
+    mp_label: decreased circulating aspartate transaminase level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific Brg1 deletion (Cre driver not named in abstract)"
+    condition: "acetaminophen (APAP) overdose"
+    reference: PMID:30293568
+    snippet: "hepatocyte-specific deletion of Brg1 attenuated APAP induced liver injury in mice as evidenced by reduced plasma ALT and AST levels, decreased liver necrosis, amelioration of GSH depletion, and prolonged survival."
+    note: "Protective: Brg1 deletion reduces APAP hepatotoxicity."
+
+  # ---- [26] PMID:18483251 Lung-specific Brg1, carcinogen ----
+  - mp_id: MP:0008014
+    mp_label: increased lung tumor incidence
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "lung-specific heterozygous BRG1 loss (Cre driver not named in abstract)"
+    condition: "ethyl carbamate (urethane) lung carcinogenesis"
+    reference: PMID:18483251
+    snippet: "the heterozygous loss of BRG1 resulted in increases in both the number and size of tumors when compared with controls"
+    note: "Homozygous biallelic inactivation did not increase tumors (loss of cell viability)."
+
+  # ---- [27] PMID:23602386 Brg1 in hair follicle bulge ----
+  - mp_id: MP:0009759
+    mp_label: abnormal hair follicle bulge morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deleted in hair follicle bulge cells (Cre driver not named in abstract)"
+    reference: PMID:23602386
+    snippet: "Without Brg1, bulge cells are depleted over time, partly through the ectopic expression of the cell-cycle inhibitor p27(Kip1)."
+
+  # ---- [28] PMID:22363625 Wap-Cre mammary/ovary/uterus ----
+  - mp_id: MP:0001882
+    mp_label: abnormal lactation
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 Wap-Cre conditional homozygote"
+    sex: female
+    reference: PMID:22363625
+    snippet: "Brg1(Wap-Cre) conditional homozygotes lactated normally and did not develop mammary tumors even when they were maintained on a Brm-deficient background."
+  - mp_id: MP:0010299
+    mp_label: increased mammary gland tumor incidence
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 Wap-Cre conditional homozygote"
+    sex: female
+    reference: PMID:22363625
+    snippet: "Brg1(Wap-Cre) conditional homozygotes lactated normally and did not develop mammary tumors even when they were maintained on a Brm-deficient background."
+  - mp_id: MP:0002016
+    mp_label: ovary cyst
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 Wap-Cre conditional homozygote"
+    sex: female
+    reference: PMID:22363625
+    snippet: "However, Brg1(Wap-Cre) mutants did develop ovarian cysts and uterine tumors."
+  - mp_id: MP:0009222
+    mp_label: increased uterus tumor incidence
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 Wap-Cre conditional homozygote"
+    sex: female
+    reference: PMID:22363625
+    snippet: "However, Brg1(Wap-Cre) mutants did develop ovarian cysts and uterine tumors."
+
+  # ---- [29] PMID:38958700 Neurog3-Cre endocrine pancreas ----
+  - mp_id: MP:0005293
+    mp_label: impaired glucose tolerance
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1Δendo (Neurog3-Cre); Brm+/-"
+    reference: PMID:38958700
+    snippet: "Brg1Δendo;Brm+/- mice exhibit severe glucose intolerance, hyperglycaemia and hypoinsulinaemia, resulting, in part, from reduced islet number; diminished alpha, beta and delta cell mass; compromised islet insulin secretion"
+    note: "On a heterozygous Brm+/- background; authors attribute the phenotype to BRG1 loss."
+  - mp_id: MP:0001559
+    mp_label: hyperglycemia
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1Δendo (Neurog3-Cre); Brm+/-"
+    reference: PMID:38958700
+    snippet: "Brg1Δendo;Brm+/- mice exhibit severe glucose intolerance, hyperglycaemia and hypoinsulinaemia, resulting, in part, from reduced islet number; diminished alpha, beta and delta cell mass; compromised islet insulin secretion"
+  - mp_id: MP:0002727
+    mp_label: decreased circulating insulin level
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1Δendo (Neurog3-Cre); Brm+/-"
+    reference: PMID:38958700
+    snippet: "Brg1Δendo;Brm+/- mice exhibit severe glucose intolerance, hyperglycaemia and hypoinsulinaemia, resulting, in part, from reduced islet number; diminished alpha, beta and delta cell mass; compromised islet insulin secretion"
+  - mp_id: MP:0009168
+    mp_label: decreased pancreatic islet number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1Δendo (Neurog3-Cre); Brm+/-"
+    reference: PMID:38958700
+    snippet: "Brg1Δendo;Brm+/- mice exhibit severe glucose intolerance, hyperglycaemia and hypoinsulinaemia, resulting, in part, from reduced islet number; diminished alpha, beta and delta cell mass; compromised islet insulin secretion"
+  - mp_id: MP:0009114
+    mp_label: decreased pancreatic beta cell mass
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1Δendo (Neurog3-Cre); Brm+/-"
+    reference: PMID:38958700
+    snippet: "Brg1Δendo;Brm+/- mice exhibit severe glucose intolerance, hyperglycaemia and hypoinsulinaemia, resulting, in part, from reduced islet number; diminished alpha, beta and delta cell mass; compromised islet insulin secretion"
+
+  # ---- [30] PMID:26628093 Brg1 in retina ----
+  - mp_id: MP:0001326
+    mp_label: retina degeneration
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1-deficient retina (Cre driver not named in abstract)"
+    reference: PMID:26628093
+    snippet: "The combination of defective cell differentiation and lamination led to retinal degeneration in Brg1-deficient retinae."
+  - mp_id: MP:0001004
+    mp_label: abnormal retina photoreceptor morphology
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1-deficient retina (Cre driver not named in abstract)"
+    reference: PMID:26628093
+    snippet: "Brg1 was not required for cell fate specification but was required for photoreceptor differentiation and cell adhesion/polarity programs that contribute to proper retinal lamination during development."
+  - mp_id: MP:0006042
+    mp_label: increased apoptosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1-deficient retina (Cre driver not named in abstract)"
+    reference: PMID:26628093
+    snippet: "Despite the hypocellularity, premature cell cycle exit, increased cell death and extended cell cycle length, retinal progenitor cells persisted in Brg1-deficient retinae, making them more susceptible to retinoblastoma."
+  - mp_id: MP:0006310
+    mp_label: increased retinoblastoma incidence
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1-deficient retina (Cre driver not named in abstract)"
+    reference: PMID:26628093
+    snippet: "retinal progenitor cells persisted in Brg1-deficient retinae, making them more susceptible to retinoblastoma"
+    note: "Increased susceptibility to retinoblastoma (Brg1 as a tumor suppressor in retina)."
+
+  # ---- [31] PMID:19180471 Brg1 and CD4 repression ----
+  - mp_id: MP:0002145
+    mp_label: abnormal T cell differentiation
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 deletion in early thymocytes (Cre driver not named in abstract)"
+    reference: PMID:19180471
+    snippet: "deletion of the ATPase subunit Brg1 or a dominant negative mutant of BAF57 each impairs CD4 repression in early thymocytes"
+    note: "Impaired CD4 repression (CD4 derepression) in early thymocytes; agrees with PMID:14676303."
+
+  # ---- [32] PMID:29857051 Hepatocyte Brg1, HFD steatosis (protective) ----
+  - mp_id: MP:0031268
+    mp_label: decreased susceptibility to diet-induced hepatic steatosis
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte conditional Brg1 knockout (HepcKO; Cre driver not named in abstract)"
+    condition: "high-fat diet (HFD)"
+    reference: PMID:29857051
+    snippet: "hepatocyte conditional Brg1 knockout (HepcKO) mice were largely protected from high-fat diet (HFD) induced steatosis as evidenced by decelerated weight gains, improved insulin sensitivity, ameliorated steatotic injuries, and diminished hepatic inflammation."
+  - mp_id: MP:0002891
+    mp_label: increased insulin sensitivity
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte conditional Brg1 knockout (HepcKO; Cre driver not named in abstract)"
+    condition: "high-fat diet (HFD)"
+    reference: PMID:29857051
+    snippet: "hepatocyte conditional Brg1 knockout (HepcKO) mice were largely protected from high-fat diet (HFD) induced steatosis as evidenced by decelerated weight gains, improved insulin sensitivity, ameliorated steatotic injuries, and diminished hepatic inflammation."
+  - mp_id: MP:0001262
+    mp_label: decreased body weight
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte conditional Brg1 knockout (HepcKO; Cre driver not named in abstract)"
+    condition: "high-fat diet (HFD)"
+    reference: PMID:29857051
+    snippet: "hepatocyte conditional Brg1 knockout (HepcKO) mice were largely protected from high-fat diet (HFD) induced steatosis as evidenced by decelerated weight gains, improved insulin sensitivity, ameliorated steatotic injuries, and diminished hepatic inflammation."
+    note: "Decelerated weight gain on HFD."
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte conditional Brg1 knockout (HepcKO; Cre driver not named in abstract)"
+    condition: "high-fat diet (HFD)"
+    reference: PMID:29857051
+    snippet: "hepatocyte conditional Brg1 knockout (HepcKO) mice were largely protected from high-fat diet (HFD) induced steatosis as evidenced by decelerated weight gains, improved insulin sensitivity, ameliorated steatotic injuries, and diminished hepatic inflammation."
+    note: "Hepatic inflammation diminished relative to HFD-fed controls."
+
+  # ---- [38] PMID:36440965 Brg1 female fertility ----
+  - mp_id: MP:0001926
+    mp_label: female infertility
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1fl/fl;Amhr2-Cre (deletion in granulosa cells)"
+    background: "B6;129S2"
+    sex: female
+    reference: PMID:36440965
+    snippet: "conditional depletion of Brg1 in the granulosa cells (GCs) of Brg1fl/fl;Amhr2-Cre mice caused sterility, whereas conditional depletion of Brg1 in the oocytes of Brg1fl/fl;Gdf9-Cre mice resulted in subfertility"
+  - mp_id: MP:0001923
+    mp_label: reduced female fertility
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1fl/fl;Gdf9-Cre (deletion in oocytes)"
+    background: "B6;129S2"
+    sex: female
+    reference: PMID:36440965
+    snippet: "conditional depletion of Brg1 in the granulosa cells (GCs) of Brg1fl/fl;Amhr2-Cre mice caused sterility, whereas conditional depletion of Brg1 in the oocytes of Brg1fl/fl;Gdf9-Cre mice resulted in subfertility"
+  - mp_id: MP:0005431
+    mp_label: decreased oocyte number
+    status: PRESENT
+    attribution: CONDITIONAL
+    genotype: "Brg1fl/fl;Gdf9-Cre (deletion in oocytes)"
+    background: "B6;129S2"
+    sex: female
+    reference: PMID:36440965
+    snippet: "significantly fewer oocytes in the Brg1fl/fl;Gdf9-Cre mutant mice compared with controls, which may account for the subfertility"
+  - mp_id: MP:0002020
+    mp_label: increased tumor incidence
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "Brg1 conditional mutant (Amhr2-Cre and Gdf9-Cre)"
+    background: "B6;129S2"
+    sex: female
+    reference: PMID:36440965
+    snippet: "Although no tumor emerged from BRG1 mutant mice"
+
+  # ---- [40] PMID:38033027 Hepatocyte Brg1, CCl4 fibrosis (protective) ----
+  - mp_id: MP:0003333
+    mp_label: liver fibrosis
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific Brg1 knockout (Cre driver not named in abstract)"
+    condition: "carbon tetrachloride (CCl4)"
+    reference: PMID:38033027
+    snippet: "The livers of the Brg1 knockout animals showed reduced liver inflammation, extracellular matrix accumulation, and liver fibrosis."
+    note: "Reduced relative to CCl4-treated controls; Brg1 promotes fibrosis (protective loss-of-function)."
+  - mp_id: MP:0001860
+    mp_label: liver inflammation
+    status: ABSENT
+    attribution: CONDITIONAL
+    genotype: "hepatocyte-specific Brg1 knockout (Cre driver not named in abstract)"
+    condition: "carbon tetrachloride (CCl4)"
+    reference: PMID:38033027
+    snippet: "The livers of the Brg1 knockout animals showed reduced liver inflammation, extracellular matrix accumulation, and liver fibrosis."
+    note: "Reduced relative to CCl4-treated controls."
+
+no_phenotype:
+  - reference: PMID:9315656
+    reason: NO_PHENOTYPE_STATED
+    note: "SNF2beta-BRG1 function in F9 embryonal carcinoma cells in vitro; no mouse phenotype."
+  - reference: PMID:17640523
+    reason: NO_PHENOTYPE_STATED
+    note: "BAF subunit switch during neural development; phenotypes attributed to BAF45/53 subunits, proteomics/in vitro; no Smarca4 deletion mouse phenotype."
+  - reference: PMID:11163203
+    reason: DIFFERENT_MODEL
+    note: "Bultman Brg1 null allele generated by gene targeting, a different allele from the floxed Smarca4<tm1.2Pcn>."
+  - reference: PMID:25119045
+    reason: NO_PHENOTYPE_STATED
+    note: "Mhrt lncRNA antagonises Brg1; cardioprotection via Mhrt restoration, no stated Smarca4 deletion phenotype."
+  - reference: PMID:28262751
+    reason: NO_PHENOTYPE_STATED
+    note: "Mouse embryonic fibroblast and cancer cell line models, ChIP-seq; no in vivo mouse phenotype."
+  - reference: PMID:21785422
+    reason: NO_PHENOTYPE_STATED
+    note: "esBAF/Brg1 in embryonic stem cells in vitro; no mouse phenotype."
+  - reference: PMID:23698369
+    reason: NO_PHENOTYPE_STATED
+    note: "BAF/Brg1 in DNA decatenation; mouse cells in vitro (anaphase bridges), no organismal phenotype."
+  - reference: PMID:29892061
+    reason: INTERVENTION_ONLY
+    note: "Compound GEMM: Smarca4 ablation cooperates with Kras activation and p53 loss to drive lung adenocarcinoma; no Smarca4-alone phenotype. Uses MMRRC stock on B6:129S2."
+  - reference: PMID:42856333
+    reason: INTERVENTION_ONLY
+    note: "Abstract reports effects of two mSWI/SNF ATPase antagonist drugs on suppressive neutrophils; the Smarca4f/f;S100a8-Cre genetic model's own phenotype is not described in the abstract."
+  - reference: PMID:38868942
+    reason: INTERVENTION_ONLY
+    note: "Compound Brg1fl/fl;Chd4fl/fl double mutant (VE-Cadherin-Cre); small lungs/ECM defects are the double-mutant phenotype, no Brg1-alone phenotype reported."
+  - reference: PMID:38383496
+    reason: INTERVENTION_ONLY
+    note: "Compound Blbp-cre::Ctnnb1(ex3)fl/wt with added floxed Smarca4; proliferative lesions/prenatal death are compound effects, no Smarca4-alone phenotype."
+  - reference: PMID:31081019
+    reason: DIFFERENT_MODEL
+    note: "About Ep400 (TIP60/EP400 complex), a different gene; Smarca4 not deleted."
+  - reference: PMID:24561622
+    reason: INTERVENTION_ONLY
+    note: "Compound Brg1 loss + oncogenic Kras pancreas model; IPMN/PDA are Kras-dependent, no Brg1-alone phenotype reported."
+  - reference: PMID:35614216
+    reason: NO_PHENOTYPE_STATED
+    note: "Astrocyte-reactivity transcriptional-regulator genomics across disorders; Smarca4-astro-cKO used as one of many deletions, no specific Smarca4 phenotype stated in abstract."
+  - reference: PMID:37198398
+    reason: INTERVENTION_ONLY
+    note: "Brg1 deleted in established Kras/p53-driven PDAC (dual recombinase); phenotypes are of the tumor model, no Brg1-alone phenotype."
+  - reference: PMID:37919824
+    reason: INTERVENTION_ONLY
+    note: "Compound MYC overexpression + SMARCA4 loss in granule cell precursors with orthotopic transplantation; tumors require the compound, SMARCA4 loss alone did not increase proliferation."
+  - reference: PMID:40799140
+    reason: DIFFERENT_MODEL
+    note: "About TBX5 and CHD4 in atrial cardiomyocytes; Smarca4/Brg1 not studied (false match)."
+  - reference: PMID:35924439
+    reason: NO_PHENOTYPE_STATED
+    note: "BRG1/JNK in human colorectal cancer cells and intestinal TSCs; molecular/human-cell data, no new mouse phenotype."
+  - reference: PMID:38426493
+    reason: DIFFERENT_MODEL
+    note: "About stromal Pbrm1 (a different SWI/SNF subunit gene) in uterus; Pbrm1 is ablated, not Smarca4."
+
+observations:
+  - kind: DISCORDANCE
+    summary: "The requirement of Brg1 (Smarca4) for CNS oligodendrocyte differentiation is reported differently. Yu et al. (PMID:23332759) state Smarca4/Brg1 is necessary and sufficient to initiate and promote oligodendrocyte lineage progression and maturation, whereas Bischof et al. (PMID:25568100), deleting Brg1 in oligodendrocyte precursors, found normal survival, proliferation and migration and only a mild reduction in myelin-gene-expressing oligodendrocytes, concluding Brg1 is not essentially required. The discordance likely reflects approach (ChIP/in vitro plus gain/loss vs a clean conditional knockout) and Cre driver."
+    phenotypes: [MP:0014318]
+    references: [PMID:23332759, PMID:25568100]
+  - kind: CATALOG_MISMATCH
+    summary: "The catalog GQC for stock 036548-UNC reports that the background cannot be resolved for most of the genome and that C3H/HeNCrl, C57BL/6J and C57BL/6NTac were detected by diagnostic alleles (genome not replicable), with no 129-derived component noted. Papers citing this stock instead describe it as B6;129S2 or a 129/Sv x C57BL/6J mix (PMID:37727504, PMID:42856333, PMID:36440965), consistent with the allele's original Chambon/Pcn 129S2 origin. The GQC's detected C3H/HeNCrl and C57BL/6NTac are not mentioned by any paper."
+    phenotypes: []
+    references: [MMRRC:036548-UNC, PMID:37727504, PMID:42856333, PMID:36440965]
+  - kind: BACKGROUND_EFFECT
+    summary: "Yang et al. (PMID:42856333) backcrossed, interbred and maintained the 036548-UNC stock on a C57BL/6J background, a provenance different from the catalog stock's unresolved mixed background; this is a difference in provenance only, not a reported phenotype difference."
+    phenotypes: []
+    references: [PMID:42856333, MMRRC:036548-UNC]
+  - kind: CONDITION_EFFECT
+    summary: "Hepatocyte-specific Brg1 deletion has no stated baseline liver phenotype but is consistently protective under hepatic challenge: it reduces APAP-induced injury (PMID:30293568), diet-induced steatosis (PMID:29857051) and CCl4-induced inflammation and fibrosis (PMID:38033027). The phenotype is revealed only by the challenge, and in each case Brg1 loss ameliorates rather than worsens injury."
+    phenotypes: [MP:0002942, MP:0031268, MP:0003333, MP:0001860]
+    references: [PMID:30293568, PMID:29857051, PMID:38033027]
