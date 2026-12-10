@@ -117,6 +117,54 @@ Keep the line's own phenotype apart from the consequence of the intervention.
 An unmanipulated carrier may be entirely normal; that is a finding, and it is
 not the same finding as what happens after the intervention.
 
+#### The same genotype on another background
+
+A phenotype belongs to a genotype *on a background*, not to the allele alone.
+Section 1 keeps other stocks and other backgrounds of this allele out of this
+stock's findings; that rule stands. Here they come back in as the comparator:
+what the same allele does on a different background is the only evidence of
+which findings travel with the allele and which belong to the background.
+
+Where the allele exists on more than one background — as another distributed
+stock (the harvest findings in section 1 name any), or as backcrosses made in
+individual laboratories — report the contrast phenotype by phenotype:
+
+| field | content |
+|---|---|
+| phenotype | as named in section 4 |
+| readout / assay | the same measurement on both sides, or say how the two differ |
+| age and sex | for each side; a contrast across different ages or sexes is not a background contrast |
+| on this stock's background | direction and value, with reference and quote |
+| on the other background | which background, direction and value, with reference and quote |
+| kind of comparison | `head-to-head` (both backgrounds in one study, under one protocol) or `cross-study` (two papers set side by side) |
+| attributed cause | the named variant or locus the authors hold responsible, `background, unspecified`, or `not discussed` |
+
+A head-to-head comparison is evidence of a background effect. A cross-study
+contrast is a lead, and a difference between two laboratories' numbers must not
+be reported as a background effect on its own. Search specifically for the
+head-to-head papers: those that cite both stocks, or that name both backgrounds.
+
+Keep three things apart, because they are different claims:
+
+- **The background changes what the allele does** — onset, severity or
+  penetrance of the allele's phenotype differs between carriers on the two
+  backgrounds.
+- **The background has a phenotype of its own** — a variant it carries produces
+  or masks a readout in carriers and non-carriers alike (a retinal degeneration
+  allele in a visual task, a hearing-loss allele in a startle task). Report the
+  non-carrier result on each background wherever it is given.
+- **The background is not uniform within the stock** — on a mixed or
+  incompletely backcrossed stock, background alleles segregate from animal to
+  animal, so two carriers from one colony can differ at a locus that matters.
+  Report which loci are known to segregate, and whether the studies genotyped
+  for them or controlled for them.
+
+For every phenotype in section 4 that has been reported on only one background,
+write `not compared`. That absence is a finding: it marks a phenotype that
+cannot yet be attributed to the allele rather than to the background it was
+measured on. Where no other background of this allele has been studied at all,
+say so in one sentence and leave the table out.
+
 #### Everything else that moves the result
 
 {background_and_confounds}
@@ -126,10 +174,10 @@ Cover each of the following too, and say where the literature is silent:
 - **Zygosity.** Which findings are homozygous, which heterozygous, which
   hemizygous for a transgene? Where the line is maintained hemizygous, what is
   the reported phenotype of homozygotes?
-- **Background.** Which findings are on which background? Where a congenic and a
-  mixed-background version of the same line both exist, report any published
-  comparison between them, and any phenotype reported to be background-dependent.
-  Name any passenger mutation or segregating variant the background carries that
+- **Background.** Which findings are on which background, and how is that known
+  for each paper — see the placement field in section 4? The comparison between
+  backgrounds is reported above; here,
+  name any passenger mutation or segregating variant the background carries that
   bears on the readouts (retinal degeneration alleles confounding visual and
   behavioural tasks, strain differences in seizure threshold, complement or
   immune-locus variants).
@@ -160,7 +208,10 @@ This is the body of the report. For each distinct phenotype, give:
 | value | the quantitative result where one is reported, with units |
 | age | age or age range at measurement |
 | sex | sexes studied |
-| zygosity and background | as above |
+| zygosity | homozygous, heterozygous or hemizygous, as the paper states it |
+| background | the background as the paper states it, in the paper's own words — not the background this stock is catalogued on |
+| background placed by | `stock number` (the paper cites this stock or its equivalent), `nomenclature` (the full strain name is given), `stated` (described in words: "congenic on", "backcrossed N generations to", "mixed"), `inferred` (from the vendor or the originating laboratory, with nothing said) or `unplaced` |
+| control | the comparison animals: non-carrier littermates, or purchased or separately bred wild-type of a named strain. Wild-type animals bought in are not background-matched to a mixed stock; say so where it applies |
 | intervention | the protocol from section 3 that this result required, with dose and timing, or `none` where the phenotype is constitutive |
 | reference | PMID or DOI |
 | quote | the verbatim sentence carrying the result |
