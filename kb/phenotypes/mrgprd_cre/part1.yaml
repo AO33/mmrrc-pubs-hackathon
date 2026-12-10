@@ -1,0 +1,137 @@
+model: mrgprd_cre
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # --- Section 1: catalog phenotype text (MMRRC:036118-UNC) ---
+  - mp_id: MP:0001973
+    mp_label: increased thermal nociceptive threshold
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Mrgprd tm1.1(cre)And)"
+    reference: MMRRC:036118-UNC
+    snippet: "mice have significantly diminished sensitivity to cold, heat, and mechanical stimuli in a population of nonpeptidergic neurons"
+    note: "catalog phenotype text; diminished cold/heat sensitivity"
+  - mp_id: MP:0005498
+    mp_label: hyporesponsive to tactile stimuli
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous (Mrgprd tm1.1(cre)And)"
+    reference: MMRRC:036118-UNC
+    snippet: "mice have significantly diminished sensitivity to cold, heat, and mechanical stimuli in a population of nonpeptidergic neurons"
+    note: "catalog phenotype text; diminished mechanical sensitivity"
+  - mp_id: MP:0003463
+    mp_label: abnormal single cell response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "heterozygous (Mrgprd+/-)"
+    reference: MMRRC:036118-UNC
+    snippet: "mice are the same as homozygous, with a lower rheobase, and a relatively higher firing rate following the application of Mrgprd ligands than -/- animals"
+    note: "catalog phenotype text; single-cell electrophysiology"
+  # --- [1] PMID:19571152 founding paper, Mrgprd(-/-) and (+/-) studied directly ---
+  - mp_id: MP:0001973
+    mp_label: increased thermal nociceptive threshold
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Mrgprd(-/-) (mice lacking Mrgprd)"
+    condition: "ex vivo somatosensory preparation"
+    reference: PMID:19571152
+    snippet: "In mice lacking Mrgprd, this population of nociceptors exhibited decreased sensitivity to cold, heat, and mechanical stimuli."
+    note: "decreased cold and heat sensitivity"
+  - mp_id: MP:0005498
+    mp_label: hyporesponsive to tactile stimuli
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Mrgprd(-/-) (mice lacking Mrgprd)"
+    condition: "ex vivo somatosensory preparation"
+    reference: PMID:19571152
+    snippet: "In mice lacking Mrgprd, this population of nociceptors exhibited decreased sensitivity to cold, heat, and mechanical stimuli."
+    note: "decreased mechanical sensitivity"
+  - mp_id: MP:0003463
+    mp_label: abnormal single cell response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "Mrgprd(-/-) and Mrgprd(+/-)"
+    condition: "cultured dorsal root ganglion neurons"
+    reference: PMID:19571152
+    snippet: "These studies revealed a higher rheobase in neurons from Mrgprd(-/-) mice than from Mrgprd(+/-) mice."
+  # --- [4] PMID:33765440 Mrgprd-cre as driver to ablate MrgprD neurons ---
+  - mp_id: MP:0008764
+    mp_label: increased mast cell degranulation
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "ablation of MrgprD-expressing neurons (MrgprD-cre driver)"
+    condition: "multiple skin disease models"
+    reference: PMID:33765440
+    snippet: "resulting in increased mast cell degranulation and cutaneous inflammation in multiple disease models"
+    note: "neuron-ablation allele not named in abstract"
+  - mp_id: MP:0004947
+    mp_label: skin inflammation
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "ablation of MrgprD-expressing neurons (MrgprD-cre driver)"
+    condition: "multiple skin disease models"
+    reference: PMID:33765440
+    snippet: "resulting in increased mast cell degranulation and cutaneous inflammation in multiple disease models"
+    note: "neuron-ablation allele not named in abstract"
+  # --- [9] PMID:34130311 Mrgprd-cre lineage + optogenetic allele ---
+  - mp_id: MP:0003177
+    mp_label: allodynia
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "MrgprdCre; Gt(ROSA)26Sor-ChR2(H134R)/EYFP"
+    condition: "spared nerve injury; optogenetic activation"
+    reference: PMID:34130311
+    snippet: "low-frequency optogenetic activation of MrgrpdCre lineage neurons was not aversive in naive mice but became aversive after spared nerve injury (SNI)"
+    note: "optogenetically evoked aversion emerges after nerve injury"
+  # --- [13] PMID:43011974 Mrgprd-cre + iDTR ablation of NP1 neurons ---
+  - mp_id: MP:0005399
+    mp_label: increased susceptibility to fungal infection
+    status: PRESENT
+    attribution: DRIVER
+    genotype: "Mrgprd-cre; ROSA26-iDTR (NP1 neuron ablation)"
+    condition: "diphtheria toxin; Candida albicans infection"
+    reference: PMID:43011974
+    snippet: "Ablation of NP1 neurons or P2rx3 increased C. albicans colony-forming units (CFUs)"
+    note: "NP1 = MrgprD-expressing nonpeptidergic neurons"
+no_phenotype:
+  - reference: PMID:33116307
+    reason: DIFFERENT_MODEL
+    note: "about Tacr1 and Gpr83 spinoparabrachial neurons; Mrgprd not reported"
+  - reference: PMID:23364746
+    reason: DIFFERENT_MODEL
+    note: "about MRGPRB4 neurons; MrgprD only named as a contrast population"
+  - reference: PMID:30826183
+    reason: DIFFERENT_MODEL
+    note: "phenotypes are from GABAAR/NMDAR deletion in afferents; Mrgprd not reported"
+  - reference: PMID:32769979
+    reason: NO_PHENOTYPE_STATED
+    note: "Mrgprd-cre;Ai32 used as optogenetic tool; reports dorsal-horn Cl- physiology"
+  - reference: PMID:36334588
+    reason: NO_PHENOTYPE_STATED
+    note: "dorsal-horn circuit recordings; no phenotype of this mouse"
+  - reference: PMID:34980925
+    reason: DIFFERENT_MODEL
+    note: "about vGAT+ anterior hypothalamic neurons; Mrgprd not reported"
+  - reference: PMID:30563864
+    reason: INTERVENTION_ONLY
+    note: "reports 5-oxoETE-induced hypersensitivity; Mrgprd-dependence only implied"
+  - reference: PMID:25834056
+    reason: DIFFERENT_MODEL
+    note: "about Zfp521/Runx1 knockouts; MrgprD used as a cell-identity marker"
+  - reference: PMID:38112748
+    reason: NO_PHENOTYPE_STATED
+    note: "MrgprD-Cre used to drive GCaMP6s for a calcium-imaging method"
+  - reference: PMID:41807847
+    reason: NO_PHENOTYPE_STATED
+    note: "MrgprdTOM reporter used for characterization; pain phenotype from arthritis/IFN"
+observations:
+  - kind: BACKGROUND_EFFECT
+    summary: "PMID:38112748 crossed homozygous MrgprD-Cre (B6.129S1-Mrgprdtm1.1(cre)And/Mmnc) to C57BL/6J to generate heterozygotes, i.e. used the model on a C57BL/6J-crossed background rather than the catalog's C57BL/6N incipient-congenic stock. This is only a difference in provenance; the methods paper reports no phenotype difference."
+    references: [PMID:38112748]
+  - kind: CONDITION_EFFECT
+    summary: "In PMID:34130311, low-frequency optogenetic activation of MrgprdCre-lineage neurons is not aversive in naive mice but becomes aversive after spared nerve injury, i.e. the same manipulation is innocuous or allodynic depending on nerve-injury state."
+    phenotypes: [MP:0003177]
+    references: [PMID:34130311]
