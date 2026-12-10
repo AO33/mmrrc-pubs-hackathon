@@ -241,7 +241,7 @@ def literature_section(model: Model, ctx: Context) -> str:
         st = s["stock"][str(strain.mmrrc_id)]
         segs = [(KIND_LABEL[k], KIND_VAR[k], st["by_kind"].get(k, 0)) for k in KIND_LABEL]
         stock_rows.append(
-            f'<tr><td>{h(strain.label)}<span class="sub mono">{h(strain.rrid)}</span></td>'
+            f'<tr><td>{h(strain.label)}<span class="sub mono">{h(strain.curie)}</span></td>'
             f'<td class="num">{fmt(st["papers"])}</td><td style="min-width:150px">{charts.stacked_hbar(segs)}</td></tr>'
         )
     legend = charts.legend([(KIND_LABEL[k], KIND_VAR[k]) for k in KIND_LABEL])
@@ -377,7 +377,7 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
                 if sug["field"] == "PHENOTYPE_TERMS" and (not sug.get("strains") or strain.curie in sug["strains"]):
                     proposed_mp += len(sug.get("terms") or [])
         rows.append(
-            f'<tr><td><a href="{h(rec["sds_url"])}">{h(strain.label)}</a><span class="sub mono">{h(strain.rrid)}</span></td>'
+            f'<tr><td><a href="{h(rec["sds_url"])}">{h(strain.label)}</a><span class="sub mono">{h(strain.curie)}</span></td>'
             f'<td class="num">{fmt(strain.orders_3y)}</td>'
             f'<td class="num">{fmt(ref_n)}</td><td class="num">{fmt(cited) if cited is not None else "–"}</td>'
             f'<td class="num">{fmt(mp_n)}</td><td class="num">{fmt(proposed_mp) if card else "–"}</td>'
@@ -953,7 +953,7 @@ def model_view(model: Model, ctx: Context) -> str:
     vid = view_id(model.id)
     card = ctx.cards.get(model.id)
     strains = "".join(
-        f'<span class="chip mono" data-tip="{h(s.label)} · {h(s.background)}">{h(s.rrid)}</span>' for s in model.strains
+        f'<span class="chip mono" data-tip="{h(s.label)} · {h(s.background)}">{h(s.curie)}</span>' for s in model.strains
     )
     head = (
         f'<div class="block"><span class="eyebrow"><a href="#models">Models</a> › {h(MODEL_TYPE[model.model_type])} · {h(model.disease_area)}</span>'
@@ -1162,7 +1162,7 @@ def models_view(ctx: Context) -> str:
         types[m.model_type] += 1
         search = " ".join(
             [m.label, m.id, m.disease_area, MODEL_TYPE[m.model_type], *m.aliases, *alleles, *allele_ids]
-            + [x for s in m.strains for x in (s.stock_id, s.rrid, s.label, s.background)]
+            + [x for s in m.strains for x in (s.stock_id, s.curie, s.rrid, s.label, s.background)]
         ).lower()
         if card:
             c = ctx.validation[m.id]["counts"]
