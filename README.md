@@ -173,8 +173,9 @@ ENABLE_MOCK_PROVIDER=true scripts/run_research.sh 032050_foxp3_dtr mock
 
 `deep-research-client providers` lists what is available and what each
 unavailable one is missing. Nothing here stores a credential. Pass provider
-parameters after the slug and provider — `-- --param max_iterations=3` is the
-one that governs what a run costs. Output goes to `research/` and **is
+parameters straight after the provider, with no `--` separator —
+`--param max_iterations=3` is the one that governs what a run costs. Output
+goes to `research/` and **is
 committed**: a report is the evidence behind whatever a card later claims, and
 the rendered prompt beside it is exactly what was sent.
 

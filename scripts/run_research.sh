@@ -3,7 +3,11 @@
 #
 # Usage: scripts/run_research.sh <slug> <provider> [extra client args...]
 #   e.g. scripts/run_research.sh 032050_foxp3_dtr openscientist
-#        scripts/run_research.sh 032050_foxp3_dtr openscientist -- --param max_iterations=3
+#        scripts/run_research.sh 032050_foxp3_dtr openscientist --param max_iterations=3
+#
+# Extra arguments go straight to the client, with no `--` separator: the client
+# takes an optional positional query, so a bare `--` turns the next argument
+# into that query and the run fails with "unexpected extra argument".
 #
 # Needs deep-research-client, which is on PyPI and is an optional extra here:
 #
