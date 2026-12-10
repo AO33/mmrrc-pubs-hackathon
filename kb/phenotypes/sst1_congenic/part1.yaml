@@ -1,0 +1,538 @@
+model: sst1_congenic
+part: part1
+curation:
+  status: AI_DRAFT
+  curated_by: "AI curation agent (unreviewed)"
+  date: "2026-12-10"
+annotations:
+  # --- Catalog text (MMRRC:043908-UNC) ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    condition: "infection with intracellular bacteria"
+    reference: MMRRC:043908-UNC
+    snippet: "Mice develop necrotic lung lesions after infection with intracellular bacteria"
+  - mp_id: MP:0011075
+    mp_label: abnormal macrophage activation involved in immune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    condition: "response to TNF"
+    reference: MMRRC:043908-UNC
+    snippet: "Macrophages display dysregulated response to TNF characterized by escalating stress and type-I interferon pathway activation"
+  - mp_id: MP:0031705
+    mp_label: increased interferon type I secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    condition: "response to TNF"
+    reference: MMRRC:043908-UNC
+    snippet: "Macrophages display dysregulated response to TNF characterized by escalating stress and type-I interferon pathway activation"
+  - mp_label: "higher than average loss of litters"
+    status: PRESENT
+    attribution: MODEL
+    genotype: "homozygous"
+    reference: MMRRC:043908-UNC
+    snippet: "Higher than average loss of litters"
+    note: "from the Special considerations text; no specific MP term fits"
+
+  # --- [1] PMID:15815631 ---
+  - mp_id: MP:0000316
+    mp_label: cellular necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1 susceptible"
+    condition: "M. tuberculosis infection (macrophages in vitro)"
+    reference: PMID:15815631
+    snippet: "switches a cell death pathway of the infected macrophages from necrosis to apoptosis"
+    note: "baseline cell death of infected sst1-susceptible macrophages is necrosis; the Ipr1 transgene switched it to apoptosis"
+
+  # --- [2] PMID:19443700 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "virulent Mycobacterium tuberculosis infection"
+    reference: PMID:19443700
+    snippet: "other resistance loci do not abolish lung necrosis, which is, therefore, the core sst1-dependent phenotype"
+    note: "stated to be independent of infection route and host genetic background"
+
+  # --- [3] PMID:19330024 ---
+  - mp_id: MP:0008717
+    mp_label: increased lung squamous cell carcinoma incidence
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "chronic Mycobacterium tuberculosis infection"
+    reference: PMID:19330024
+    snippet: "chronic TB infection induces cell dysplasia and squamous cell carcinoma (SCC) in a lung-specific manner ... lung carcinogenesis during the course of chronic TB infection was more pronounced in animals with severe lung tissue damage mediated by TB-susceptibility locus sst1"
+  - mp_id: MP:0006382
+    mp_label: abnormal lung epithelium morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "chronic Mycobacterium tuberculosis infection"
+    reference: PMID:19330024
+    snippet: "which may serve as a paracrine survival and growth factor responsible for squamous metaplasia and tumorigenesis"
+
+  # --- [5] PMID:24009502 ---
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: ABSENT
+    attribution: MODEL
+    genotype: "sst1 susceptible (sst1(S))"
+    condition: "Chlamydia pneumoniae infection"
+    reference: PMID:24009502
+    snippet: "mice carrying the sst1 susceptible (sst1(S) ) locus were not impaired in their ability to clear the acute infection"
+    note: "no bacterial-clearance defect for C. pneumoniae, unlike M. tuberculosis"
+  - mp_id: MP:0001861
+    mp_label: lung inflammation
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1 susceptible (sst1(S))"
+    background: "C57BL/6 congenic, sst1 locus introgressed from C3HeB/FeJ"
+    condition: "Chlamydia pneumoniae infection"
+    reference: PMID:24009502
+    snippet: "displaying higher clinical scores, more severe lung inflammation, exaggerated macrophage and neutrophil influx, and the development of fibrosis compared to wild type mice"
+    note: "background from the full text (12-cM sst1 interval from C3HeB/FeJ on C57BL/6)"
+  - mp_id: MP:0000219
+    mp_label: increased neutrophil cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1 susceptible (sst1(S))"
+    condition: "Chlamydia pneumoniae infection"
+    reference: PMID:24009502
+    snippet: "displaying higher clinical scores, more severe lung inflammation, exaggerated macrophage and neutrophil influx, and the development of fibrosis compared to wild type mice"
+  - mp_id: MP:0005425
+    mp_label: increased macrophage cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1 susceptible (sst1(S))"
+    condition: "Chlamydia pneumoniae infection"
+    reference: PMID:24009502
+    snippet: "displaying higher clinical scores, more severe lung inflammation, exaggerated macrophage and neutrophil influx, and the development of fibrosis compared to wild type mice"
+  - mp_id: MP:0006050
+    mp_label: pulmonary fibrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1 susceptible (sst1(S))"
+    condition: "Chlamydia pneumoniae infection"
+    reference: PMID:24009502
+    snippet: "displaying higher clinical scores, more severe lung inflammation, exaggerated macrophage and neutrophil influx, and the development of fibrosis compared to wild type mice"
+  - mp_id: MP:0030002
+    mp_label: increased lung apoptosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1 susceptible (sst1(S))"
+    condition: "Chlamydia pneumoniae infection"
+    reference: PMID:24009502
+    snippet: "This correlated with increased activated caspase-3 in the lungs of infected sst1(S) mice"
+
+  # --- [6] PMID:10890913 ---
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "congenic sst1-susceptible"
+    condition: "virulent Mycobacterium tuberculosis infection"
+    reference: PMID:10890913
+    snippet: "Lung lesions in congenic sst1-susceptible mice are characterized by extensive necrosis and unrestricted extracellular multiplication of virulent mycobacteria"
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "congenic sst1-susceptible"
+    condition: "virulent Mycobacterium tuberculosis infection"
+    reference: PMID:10890913
+    snippet: "Lung lesions in congenic sst1-susceptible mice are characterized by extensive necrosis and unrestricted extracellular multiplication of virulent mycobacteria"
+
+  # --- [7] PMID:31611644 ---
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S (susceptible Sst1 allele)"
+    background: "C3HeB/FeJ sst1 region on an otherwise B6 genetic background"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:31611644
+    snippet: "that carry the 'susceptible' allele of the Sst1 locus that results in exacerbated Mtb disease"
+    note: "background from the full text"
+  - mp_id: MP:0031705
+    mp_label: increased interferon type I secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:31611644
+    snippet: "enhanced production of type I IFNs was responsible for the susceptibility of B6.Sst1S mice to Mtb"
+
+  # --- [8] PMID:38066332 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:38066332
+    snippet: "Bach1 depletion in Mtb-infected B6.Sst1S mice that display human-like necrotic lung pathology"
+
+  # --- [11] PMID:33301427 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible (sst1S)"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:33301427
+    snippet: "Mice carrying the sst1-suscepible (sst1S) genotype develop necrotic inflammatory lung lesions, similar to human tuberculosis (TB) granulomas"
+  - mp_id: MP:0011075
+    mp_label: abnormal macrophage activation involved in immune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1S"
+    condition: "response to TNF"
+    reference: PMID:33301427
+    snippet: "sst1S macrophages developed aberrant, biphasic responses to TNF characterized by superinduction of stress and type I interferon pathways after prolonged TNF stimulation"
+  - mp_id: MP:0031705
+    mp_label: increased interferon type I secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1S"
+    condition: "response to TNF"
+    reference: PMID:33301427
+    snippet: "sst1S macrophages developed aberrant, biphasic responses to TNF characterized by superinduction of stress and type I interferon pathways after prolonged TNF stimulation"
+
+  # --- [12] PMID:17982083 ---
+  - mp_id: MP:0002444
+    mp_label: abnormal T cell physiology
+    status: ABSENT
+    attribution: MODEL
+    genotype: "sst1(S)"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:17982083
+    snippet: "the sst1 locus affected neither activation of Th1 cytokine-producing T lymphocytes, nor their migration to the lungs"
+  - mp_id: MP:0011075
+    mp_label: abnormal macrophage activation involved in immune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1(S)"
+    condition: "T cell-mediated activation (in vitro)"
+    reference: PMID:17982083
+    snippet: "Although the sst1(S) macrophages responded to stimulation with IFN-gamma in vitro, their responsiveness to activation by T cells was impaired"
+
+  # --- [15] PMID:41037321 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41037321
+    snippet: "a defining feature of human TB: the development of necrotic lung granulomas"
+  - mp_id: MP:0011075
+    mp_label: abnormal macrophage activation involved in immune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "response to TNF"
+    reference: PMID:41037321
+    snippet: "the aberrant response of the sst1-susceptible macrophages to prolonged stimulation with TNF is primarily driven by conflicting Myc and antioxidant response pathways"
+  - mp_id: MP:0008564
+    mp_label: increased interferon-beta secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "response to TNF"
+    reference: PMID:41037321
+    snippet: "iron-mediated lipid peroxidation fueled superinduction of Ifnβ and sustained the type I interferon (IFN-I) pathway hyperactivity"
+
+  # --- [18] PMID:40714561 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    sex: female
+    condition: "Mycobacterium tuberculosis infection (post-primary hock model)"
+    reference: PMID:40714561
+    snippet: "B6.Sst1S 24 (92%) 2 (8%) 0 Yes 26 Female"
+    note: "from a full-text table; necrosis present in B6.Sst1S, absent in (C3H x B6.Sst1S)F1 and C3HeB/FeJ"
+
+  # --- [21] PMID:41972664 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.C3H-sst1 (Kramnik)"
+    background: "C3HeB/FeJ-derived susceptible allele at the sst1 locus on a C57BL/6J background"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41972664
+    snippet: "B6.C3H-sst1 is a congenic strain with the C3HeB/FeJ-derived susceptible allele at the sst1 locus on a C57BL/6J background, resulting in hypoxic, necrotic lesions similar to human lung granulomas"
+    note: "from the full text"
+
+  # --- [22] PMID:42098153 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:42098153
+    snippet: "the human-like necrotic granuloma lesions characteristic of Mtb-infected B6.Sst1S mice"
+  - mp_label: "increased senescence markers in lung myeloid cells"
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:42098153
+    snippet: "lung myeloid cells display elevated senescence markers: cell cycle arrest proteins p21 and p16, the DNA damage marker γH2A.X, senescence-associated β-galactosidase activity, and senescence-associated secretory phenotype (SASP)"
+    note: "no specific MP term for cellular senescence"
+
+  # --- [23] PMID:41052208 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41052208
+    snippet: "necrosuppurative pneumonia closely resembling advanced pulmonary tuberculosis in humans"
+  - mp_id: MP:0002451
+    mp_label: abnormal macrophage physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41052208
+    snippet: "the B6.Sst1S mice uniquely demonstrate expansion of myeloid cell populations with the appearance of alternatively activated macrophages"
+  - mp_id: MP:0006382
+    mp_label: abnormal lung epithelium morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41052208
+    snippet: "the accumulation of de- differentiated lung epithelial cells"
+
+  # --- [24] PMID:40093068 (preprint of PMID:41052208) ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:40093068
+    snippet: "characteristic organized granulomas with necrosis and Mtb replication"
+    note: "preprint of PMID:41052208"
+  - mp_id: MP:0002451
+    mp_label: abnormal macrophage physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:40093068
+    snippet: "the expansion of myeloid cell populations with the appearance of alternatively activated macrophages"
+    note: "preprint of PMID:41052208"
+  - mp_id: MP:0006382
+    mp_label: abnormal lung epithelium morphology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:40093068
+    snippet: "accumulation of de-differentiated lung epithelial cells in the advanced PTB lesions"
+    note: "preprint of PMID:41052208"
+
+  # --- [25] PMID:40631209 (preprint of PMID:42098153) ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:40631209
+    snippet: "the human-like necrotic granuloma lesions characteristic of Mtb -infected B6.Sst1S mice"
+    note: "preprint of PMID:42098153"
+  - mp_label: "increased senescence markers in lung myeloid cells"
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:40631209
+    snippet: "lung myeloid cells display elevated senescence markers: cell cycle arrest proteins p21 and p16"
+    note: "preprint of PMID:42098153; no specific MP term for cellular senescence"
+
+  # --- [26] PMID:41573927 (preprint of PMID:42505131) ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    background: "C3HeB/FeJ-derived sst1-susceptible (sst1S) locus on a B6 background"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41573927
+    snippet: "that develop well-organized necrotic granulomas and succumb rapidly to Mtb infection"
+    note: "preprint of PMID:42505131; from the full text"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:41573927
+    snippet: "that develop well-organized necrotic granulomas and succumb rapidly to Mtb infection"
+    note: "preprint of PMID:42505131; from the full text"
+
+  # --- [27] PMID:42505131 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    background: "C3HeB/FeJ-derived sst1-susceptible (sst1S) locus on a B6 background"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:42505131
+    snippet: "that develop well-organized necrotic granulomas and succumb rapidly to Mtb infection"
+    note: "from the full text"
+  - mp_id: MP:0002083
+    mp_label: premature death
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:42505131
+    snippet: "that develop well-organized necrotic granulomas and succumb rapidly to Mtb infection"
+    note: "from the full text"
+
+  # --- [28] PMID:35682679 ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: ABSENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "Mycobacterium avium infection"
+    reference: PMID:35682679
+    snippet: "Caseating granulomas were not observed during the study"
+    note: "from the full text; contrasts with caseating necrosis seen after M. tuberculosis infection"
+  - mp_id: MP:0002412
+    mp_label: increased susceptibility to bacterial infection
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    age: "16 wpi"
+    condition: "Mycobacterium avium infection"
+    reference: PMID:35682679
+    snippet: "B6.Sst1S lungs exhibited an increased area of acid-fast bacilli, larger secondary lesions with greater Arg1+ and double positive iNOS+/Arg1+ macrophages, and reduced T cell density"
+  - mp_id: MP:0005018
+    mp_label: decreased T cell number
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    age: "16 wpi"
+    condition: "Mycobacterium avium infection"
+    reference: PMID:35682679
+    snippet: "B6.Sst1S lungs exhibited an increased area of acid-fast bacilli, larger secondary lesions with greater Arg1+ and double positive iNOS+/Arg1+ macrophages, and reduced T cell density"
+  - mp_id: MP:0002451
+    mp_label: abnormal macrophage physiology
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    age: "16 wpi"
+    condition: "Mycobacterium avium infection"
+    reference: PMID:35682679
+    snippet: "B6.Sst1S lungs exhibited an increased area of acid-fast bacilli, larger secondary lesions with greater Arg1+ and double positive iNOS+/Arg1+ macrophages, and reduced T cell density"
+
+  # --- [29] PMID:38496444 (preprint of PMID:41037321) ---
+  - mp_id: MP:0010857
+    mp_label: pulmonary necrosis
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "Mycobacterium tuberculosis infection"
+    reference: PMID:38496444
+    snippet: "a defining feature of human TB: the development of necrotic lung granulomas"
+    note: "preprint of PMID:41037321"
+  - mp_id: MP:0011075
+    mp_label: abnormal macrophage activation involved in immune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "response to TNF"
+    reference: PMID:38496444
+    snippet: "the aberrant response of the sst1-susceptible macrophages to prolonged stimulation with TNF is primarily driven by conflicting Myc and antioxidant response pathways"
+    note: "preprint of PMID:41037321"
+  - mp_id: MP:0008564
+    mp_label: increased interferon-beta secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "sst1-susceptible"
+    condition: "response to TNF"
+    reference: PMID:38496444
+    snippet: "iron-mediated lipid peroxidation fueled Ifnβ superinduction and sustained the Type I Interferon (IFN-I) pathway hyperactivity"
+    note: "preprint of PMID:41037321"
+
+  # --- [30] PMID:42465263 ---
+  - mp_id: MP:0011075
+    mp_label: abnormal macrophage activation involved in immune response
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "response to TNF"
+    reference: PMID:42465263
+    snippet: "during tumor necrosis factor (TNF) stimulation, susceptible macrophages enter a persistent pathological activation state (pPAS)"
+  - mp_id: MP:0031705
+    mp_label: increased interferon type I secretion
+    status: PRESENT
+    attribution: MODEL
+    genotype: "B6.Sst1S"
+    condition: "response to TNF"
+    reference: PMID:42465263
+    snippet: "a persistent pathological activation state (pPAS) characterized by sustained lipid peroxidation and super-induction of IFN-I responses"
+no_phenotype:
+  - reference: PMID:23319735
+    reason: NO_PHENOTYPE_STATED
+    note: "model used as a spectrum of hosts to study M. tuberculosis gene expression and human T-cell antigens; no mouse phenotype claimed"
+  - reference: PMID:16803959
+    reason: NO_PHENOTYPE_STATED
+    note: "human SP110 genetics plus Ipr1 expression difference; no mouse phenotype"
+  - reference: PMID:18727490
+    reason: REVIEW
+  - reference: PMID:38729070
+    reason: REVIEW
+  - reference: PMID:34381970
+    reason: INTERVENTION_ONLY
+    note: "effect of rocaglate treatment on macrophage polarization"
+  - reference: PMID:37756395
+    reason: INTERVENTION_ONLY
+    note: "chemical perturbations (cSTAR) that shift susceptible macrophage state"
+  - reference: PMID:35310069
+    reason: NO_PHENOTYPE_STATED
+    note: "in vitro assay protocol"
+  - reference: PMID:39982826
+    reason: NO_PHENOTYPE_STATED
+    note: "3D fluorescent imaging protocol"
+  - reference: PMID:36798271
+    reason: INTERVENTION_ONLY
+    note: "preprint of PMID:37756395; chemical perturbations (cSTAR)"
+  - reference: PMID:15560870
+    reason: DIFFERENT_MODEL
+    note: "rainbow trout somatostatin receptor sst1; false match on 'sst1'"
+  - reference: PMID:24368669
+    reason: DIFFERENT_MODEL
+    note: "porcine somatostatin receptor sst1; false match on 'sst1'"
+observations:
+  - kind: CONDITION_EFFECT
+    summary: "B6.Sst1S mice develop necrotic/caseating lung granulomas after M. tuberculosis infection (PMID:10890913, PMID:19443700, PMID:33301427), but after M. avium infection caseating granulomas were not observed (PMID:35682679). The necrotic phenotype of this model is pathogen-dependent."
+    phenotypes: [MP:0010857]
+    references: [PMID:35682679, PMID:10890913, PMID:19443700, PMID:33301427]
+  - kind: BACKGROUND_EFFECT
+    summary: "In the post-primary hock PTB model (PMID:40714561, full-text table), congenic B6.Sst1S mice (B6 background) developed lung necrosis and were 92% multibacillary, whereas (C3HeB/FeJ x B6.Sst1S)F1 hybrids and the C3HeB/FeJ donor strain itself showed no necrosis and were largely paucibacillary. This suggests the necrotic phenotype depends on the B6 congenic background, not the sst1S allele alone. Rests on one full-text table."
+    phenotypes: [MP:0010857]
+    references: [PMID:40714561]
+  - kind: CONDITION_EFFECT
+    summary: "For C. pneumoniae, sst1-susceptible mice cleared the acute infection normally but showed decreased disease tolerance - higher clinical scores, inflammation and fibrosis (PMID:24009502) - whereas for M. tuberculosis the sst1S allele impairs bacterial control and allows unrestricted bacterial multiplication (PMID:10890913). The sst1 effect manifests as impaired tolerance versus impaired resistance depending on the pathogen."
+    phenotypes: [MP:0002412, MP:0006050]
+    references: [PMID:24009502, PMID:10890913]
