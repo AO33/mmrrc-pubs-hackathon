@@ -29,6 +29,14 @@
 # evidence behind whatever a card later claims, and the prompt beside it is
 # exactly what was sent. In a Claude Code on the web session, committing is also
 # the only way the report survives the session.
+#
+# The client's output is teed to <report>.log, because the provider's job ID is
+# in it and nowhere else. A job ID is how a run that died locally is looked up
+# afterwards:
+#   GET https://www.openscientist.io/api/v1/jobs/<id>/status
+# It will not always help -- a job the client cancelled on timeout is gone, and
+# that is the usual way one dies -- but a job that outlived a dead client can be
+# found, and a run nobody can name afterwards cannot be asked about at all.
 set -euo pipefail
 
 repo="$(cd "$(dirname "$0")/.." && pwd)"
@@ -93,10 +101,24 @@ else
     echo "note: NCBI_EMAIL is unset, so reference validation will go out anonymously" >&2
 fi
 
+# A generous timeout, unless one is passed. The client cancels the provider's
+# job when its own timeout expires, and a cancelled job cannot be recovered:
+# the first Foxp3-DTR run died at the 3600s default having finished 1 of 3
+# iterations, with no partial report. Two completed runs of this template took
+# 54 and 99 minutes, so the default was inside the range of normal and the
+# failure was a matter of luck. Three hours is clear of both.
+timeout_args=()
+case " $* " in
+    *" --timeout "*) ;;
+    *) timeout_args=(--timeout "${DR_TIMEOUT:-10800}") ;;
+esac
+
 "$strainmech" prompt "$slug" > "$rendered"
 echo "prompt  -> $rendered"
 echo "report  -> $report"
 echo "caches  -> $ref_cache, $term_cache"
+echo "log     -> $report.log"
+[ "${#timeout_args[@]}" -gt 0 ] && echo "timeout -> ${timeout_args[1]}s"
 
 # The ontology config is this repository's: a report about a mouse needs MP,
 # which dismech's own config does not list, and the stock registries have to be
@@ -113,4 +135,5 @@ echo "caches  -> $ref_cache, $term_cache"
     "${email_args[@]}" \
     --ontology-config "$repo/conf/dr_ontologies.yaml" \
     --term-cache-dir "$term_cache" \
-    "$@"
+    "${timeout_args[@]}" \
+    "$@" 2>&1 | tee "$report.log"
