@@ -101,16 +101,22 @@ else
     echo "note: NCBI_EMAIL is unset, so reference validation will go out anonymously" >&2
 fi
 
-# A generous timeout, unless one is passed. The client cancels the provider's
-# job when its own timeout expires, and a cancelled job cannot be recovered:
-# the first Foxp3-DTR run died at the 3600s default having finished 1 of 3
-# iterations, with no partial report. Two completed runs of this template took
-# 54 and 99 minutes, so the default was inside the range of normal and the
-# failure was a matter of luck. Three hours is clear of both.
+# The longest wait the provider allows, unless one is passed. The client cancels
+# the provider's job when its own timeout expires and a cancelled job cannot be
+# recovered: the first Foxp3-DTR run died at the 3600s default having finished 1
+# of 3 iterations, with no partial report. Two completed runs of this template
+# took 54 and 99 minutes, so that default was inside the range of normal and
+# surviving it was luck.
+#
+# 7200 is not a round number chosen for comfort, it is OpenScientist's own
+# ceiling: its `timeout` parameter is bounded Ge(60), Le(7200), so asking for
+# three hours is refused outright. That leaves about twenty minutes of headroom
+# over the longest run seen, and it means the wait is not the lever when a run
+# is too slow -- `--param max_iterations=2` is.
 timeout_args=()
 case " $* " in
     *" --timeout "*) ;;
-    *) timeout_args=(--timeout "${DR_TIMEOUT:-10800}") ;;
+    *) timeout_args=(--timeout "${DR_TIMEOUT:-7200}") ;;
 esac
 
 "$strainmech" prompt "$slug" > "$rendered"
