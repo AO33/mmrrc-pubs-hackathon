@@ -10,7 +10,7 @@ summary: >-
   spontaneous and hyperthermia-induced seizures, and premature death/SUDEP. The
   single most important caveat is genetic background: on the inbred 129 strain
   heterozygotes have no overt phenotype, whereas (C57BL/6J x 129S6/SvEvTac)F1
-  heterozygotes have severe epilepsy and early lethality, and the MMRRC stock
+  heterozygotes have severe epilepsy and early lethality, and the MMRRC strain
   itself is a non-replicable mixed-129S cross.
 
 strains:
@@ -34,7 +34,7 @@ strains:
     gqc_report_url: https://www.mmrrc.org/icc/strains/repository/37107/37107_GQC_Report.pdf?access=public
     notes: >-
       Catalog lists MGI allele MGI:5510417 and 60 orders over three years; no
-      equivalent repository stock numbers are listed on the page.
+      equivalent repository MMRRC numbers are listed on the page.
 
 genetic_components:
   - name: "Scn1a<tm1Kea> targeted null allele"
@@ -998,11 +998,11 @@ applications:
         explanation: Demonstrates use for expression-restoring gene therapy.
 
 limitations:
-  - name: Non-replicable mixed-background stock
+  - name: Non-replicable mixed-background strain
     description: >-
-      The distributed stock is a mixed-129S cross whose genome is not replicable,
+      The distributed strain is a mixed-129S cross whose genome is not replicable,
       and the severe disease phenotype requires an additional F1 cross to
-      C57BL/6J; the stock as shipped (129 heterozygotes) has no overt phenotype.
+      C57BL/6J; the strain as shipped (129 heterozygotes) has no overt phenotype.
     evidence:
       - reference: MMRRC:037107-JAX
         supports: SUPPORT
@@ -1067,7 +1067,7 @@ catalog_suggestions:
       survival.
     rationale: >-
       Users must perform the F1 cross to obtain the disease phenotype, and the
-      choice of B6 substrain changes results; this distinguishes this stock from
+      choice of B6 substrain changes results; this distinguishes this strain from
       pre-crossed Dravet lines.
     strains:
       - MMRRC:037107-JAX
@@ -1099,7 +1099,7 @@ catalog_suggestions:
       PMID:40924494 (respiratory/CO2 chemoreception).
     rationale: >-
       The catalog lists only the two 2014 Kearney-lab papers; these add the
-      mechanistic, modifier and therapeutic literature that cites this stock.
+      mechanistic, modifier and therapeutic literature that cites this strain.
     strains:
       - MMRRC:037107-JAX
     supported_by:
@@ -1131,7 +1131,7 @@ catalog_suggestions:
       Add preclinical anti-seizure drug screening and gene-based
       (Scn1a-expression-restoring) therapy development as research applications.
     rationale: >-
-      The stock is heavily used as a therapeutic screening platform with
+      The strain is heavily used as a therapeutic screening platform with
       clinically concordant drug responses, which the current application list
       does not reflect.
     strains:

@@ -19,9 +19,29 @@ from collections import Counter, defaultdict
 from html import escape as h
 from pathlib import Path
 
+import yaml
+
 from . import annotations, charts, harvest, pathograph, references, research, tips, validate
 from .charts import TIER_GROUPS, fmt
-from .registry import DATA, ROOT, Model, load_models
+from .registry import DATA, ROOT, Model, Strain, load_models
+
+# How each strain's background was made: StrainTypeEnum in the schema, one definition for site and data.
+STRAIN_TYPES = {
+    k: " ".join((v or {}).get("description", "").split())
+    for k, v in yaml.safe_load((Path(__file__).parent / "schema" / "strainmech.yaml").read_text())["enums"]["StrainTypeEnum"][
+        "permissible_values"
+    ].items()
+}
+
+
+def strain_type_label(key: str) -> str:
+    return key.replace("_", " ").lower() if key else "type not recorded"
+
+
+def strain_type_chip(strain: Strain) -> str:
+    key = strain.strain_type
+    tip = f"{strain_type_label(key).capitalize()}: {STRAIN_TYPES.get(key, '')}" if key else "Strain type not recorded."
+    return f'<span class="chip stype" data-tip="{h(tip)}">{h(strain_type_label(key))}</span>'
 
 TEMPLATES = Path(__file__).parent / "templates"
 OUT = ROOT / "reports"
@@ -36,8 +56,8 @@ REL_LABEL = {
 }
 KIND_LABEL = {
     "rrid": "RRID",
-    "repository_id": "MMRRC stock number",
-    "vendor_number": "Other repository's stock number",
+    "repository_id": "MMRRC number",
+    "vendor_number": "Other repository's number",
     "unverified_strict": "Number found by search, text not downloadable",
 }
 KIND_VAR = {"rrid": "--c1", "repository_id": "--c2", "vendor_number": "--c3", "unverified_strict": "--muted-fill"}
@@ -168,7 +188,7 @@ def evidence_block(items: list[dict] | None, model: Model, ctx: Context, label: 
                 for sid in paper["stock_citations"]:
                     strain = strain_by_id.get(sid)
                     if strain:
-                        chips += f'<span class="chip" data-tip="The paper cites this stock by number, so its findings can be tied to this background.">cites {h(strain.stock_id)} · {h(strain.background)}</span>'
+                        chips += f'<span class="chip" data-tip="The paper cites this strain by number, so its findings can be tied to this background.">cites {h(strain.stock_id)} · {h(strain.background)}</span>'
         else:
             source = f'<a class="mono" href="{h(meta.get("url", "#"))}">{h(ref)}</a>'
             detail = "MMRRC catalog record"
@@ -204,7 +224,7 @@ def literature_section(model: Model, ctx: Context) -> str:
     stock_n = tiers["stock"]
     out.append(
         f'<p>The harvest on {h(s["harvested"])} found <b>{fmt(s["papers_total"])}</b> papers. '
-        f'{fmt(stock_n)} cite {"one of the stocks" if len(model.strains) > 1 else "the stock"} by number; '
+        f'{fmt(stock_n)} cite {"one of the strains" if len(model.strains) > 1 else "the strain"} by MMRRC number; '
         f'the catalog {"records list" if len(model.strains) > 1 else "record lists"} {fmt(cat_n)} reference{"s" if cat_n != 1 else ""}. '
         "Each paper is counted once, in the most specific group it qualifies for.</p>"
     )
@@ -248,18 +268,18 @@ def literature_section(model: Model, ctx: Context) -> str:
     share = 100 * ident["citing_a_stock"] / ident["named_in_pmc_body"] if ident["named_in_pmc_body"] else 0
     ident_text = (
         f'Of {fmt(ident["named_in_pmc_body"])} full-text papers that name the model, {fmt(ident["citing_a_stock"])} '
-        f"({share:.0f}%) also give a stock number or RRID that resolves to "
-        f'{"one of these stocks" if len(model.strains) > 1 else "this stock"}. For the rest, the stock and '
+        f"({share:.0f}%) also give an MMRRC number or RRID that resolves to "
+        f'{"one of these strains" if len(model.strains) > 1 else "this strain"}. For the rest, the strain and '
         "background used cannot be told from the text."
         if ident["named_in_pmc_body"]
-        else "The model's name was not searched in full text (it is shared with other alleles), so only papers citing the stock by number are tied to it."
+        else "The model's name was not searched in full text (it is shared with other alleles), so only papers citing the strain by number are tied to it."
     )
     blocks.append(
         figure(
-            "Stock citations",
+            "Strain citations",
             ident_text,
             legend
-            + '<div class="scroll"><table><thead><tr><th>Stock</th><th class="num">Papers</th><th>How the stock is cited</th>'
+            + '<div class="scroll"><table><thead><tr><th>Strain</th><th class="num">Papers</th><th>How the strain is cited</th>'
             f'</tr></thead><tbody>{"".join(stock_rows)}</tbody></table></div>',
         )
     )
@@ -271,17 +291,17 @@ def literature_section(model: Model, ctx: Context) -> str:
             (100 * by_year[y]["cited"] / by_year[y]["named"]) if y in by_year and by_year[y]["named"] >= 10 else None
             for y in xs
         ]
-        extra = {("Share citing a stock", y): f'{by_year[y]["cited"]} of {by_year[y]["named"]}' for y in xs if y in by_year}
+        extra = {("Share citing a strain", y): f'{by_year[y]["cited"]} of {by_year[y]["named"]}' for y in xs if y in by_year}
         chart = charts.line_chart(
-            xs, [("Share citing a stock", "--c1", vals)], percent=True, tip_extra=extra, y_title="Share", width=470, height=230
+            xs, [("Share citing a strain", "--c1", vals)], percent=True, tip_extra=extra, y_title="Share", width=470, height=230
         )
         table = charts.data_table(
-            ["Year", "Papers naming the model", "Citing a stock"],
+            ["Year", "Papers naming the model", "Citing a strain"],
             [[str(y), by_year[y]["named"], by_year[y]["cited"]] for y in xs if y in by_year],
         )
         blocks.append(
             figure(
-                "Stock identification rate",
+                "Strain identification rate",
                 "Full-text papers in PMC, by publication year. Years with fewer than 10 papers are left out.",
                 chart,
                 table,
@@ -339,7 +359,7 @@ def literature_section(model: Model, ctx: Context) -> str:
                 f'<div class="scroll"><table><thead><tr><th>Paper</th><th class="num">Cited by</th><th>Tied to the model by</th></tr></thead><tbody>{rows}</tbody></table></div>',
             )
         )
-    names = ", ".join(f"<code>{h(n)}</code>" for n in s["names_searched"]) or "none (stock numbers and curated references only)"
+    names = ", ".join(f"<code>{h(n)}</code>" for n in s["names_searched"]) or "none (MMRRC numbers and curated references only)"
     loose = "; ".join(
         f'<code>{h(a["alias"])}</code> ({fmt(a["pmc_body_hits"])} full-text papers)' for a in s["loose_alias_counts"]
     )
@@ -378,15 +398,15 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
                     proposed_mp += len(sug.get("terms") or [])
         rows.append(
             f'<tr><td><a href="{h(rec["sds_url"])}">{h(strain.label)}</a><span class="sub mono">{h(strain.curie)}</span></td>'
-            f'<td class="num">{fmt(strain.orders_3y)}</td>'
+            f'<td>{strain_type_chip(strain)}</td><td class="num">{fmt(strain.orders_3y)}</td>'
             f'<td class="num">{fmt(ref_n)}</td><td class="num">{fmt(cited) if cited is not None else "–"}</td>'
             f'<td class="num">{fmt(mp_n)}</td><td class="num">{fmt(proposed_mp) if card else "–"}</td>'
             f'<td>{h(", ".join(apps)) or "<span class=dim>none</span>"}</td></tr>'
         )
     return (
-        '<div class="figure"><h3>MMRRC stocks</h3>'
-        '<div class="scroll"><table><thead><tr><th>Stock</th><th class="num">Orders, 3 years</th>'
-        '<th class="num">References in catalog</th><th class="num">Papers citing the stock</th>'
+        '<div class="figure"><h3>MMRRC strains</h3>'
+        '<div class="scroll"><table><thead><tr><th>Strain</th><th>Type</th><th class="num">Orders, 3 years</th>'
+        '<th class="num">References in catalog</th><th class="num">Papers citing the strain</th>'
         '<th class="num">Phenotype terms in catalog</th><th class="num">Phenotype terms proposed</th>'
         f'<th>Research applications in catalog</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div></div>'
     )
@@ -394,11 +414,11 @@ def catalog_gap(model: Model, card: dict | None, ctx: Context) -> str:
 
 # How an MGI genotype lines up with the model's MMRRC stocks (annotations.py documents the rules).
 ALIGN = {
-    "stock": ("Same strain as the MMRRC stock", "stock",
-              "Carries every model allele and nothing else, and MGI records the stock's strain designation as its background."),
+    "stock": ("Same as the MMRRC strain", "same strain",
+              "Carries every model allele and nothing else, and MGI records the MMRRC strain's designation as its background."),
     "same_alleles": ("Model alleles only, another background", "same alleles",
-                     "Carries every model allele and nothing else, on a background other than the stock's."),
-    "with_other_alleles": ("Model alleles plus other alleles", "crosses",
+                     "Carries every model allele and nothing else, on a background other than the MMRRC strain's."),
+    "with_other_alleles": ("Model alleles plus other alleles", "plus alleles",
                            "Carries every model allele and other mutant alleles too, such as a Cre driver or a second disease model, "
                            "so its phenotypes may come from the combination."),
     "partial": ("Missing a model allele: not used", "",
@@ -406,13 +426,13 @@ ALIGN = {
 }
 ALIGN_ORDER = ["stock", "same_alleles", "with_other_alleles", "partial"]
 BACKGROUND_KIND = {
-    "stock": "the stock's designation", "mmrrc_distribution": "another MMRRC distribution", "named_strain": "named strain",
+    "stock": "the MMRRC strain's designation", "mmrrc_distribution": "another MMRRC distribution", "named_strain": "named strain",
     "mixed": "mixed background", "unspecified": "background not given",
 }  # fmt: skip
 
 
 SOURCE_TIP = {
-    "mmrrc": "MMRRC catalog: listed on the stock's catalog record.",
+    "mmrrc": "MMRRC catalog: listed on the strain's catalog record.",
     "mgi": "MGI: annotated by MGI curators to genotypes carrying every one of the model's alleles.",
     "sm": tips.AI_NOTE,
 }
@@ -526,7 +546,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
         )
         return (
             f'<div class="kind">MMRRC catalog</div><div class="title">{h(label(term))}</div>'
-            f'<ul class="plain">{items}</ul><div class="more">Listed on the stock\'s catalog record. The catalog gives no paper '
+            f'<ul class="plain">{items}</ul><div class="more">Listed on the strain\'s catalog record. The catalog gives no paper '
             "or date for individual terms.</div>"
         )
 
@@ -568,8 +588,8 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
             groups.append(f'<div class="group">{h(ALIGN[kind][0])}</div><ul class="plain">{"".join(items)}</ul>')
         return (
             f'<div class="kind">MGI</div><div class="title">{h(label(term))}</div>{"".join(groups)}'
-            '<div class="more">Only MGI genotypes carrying every one of the model\'s alleles are counted; an MGI genotype is the mice '
-            "of one paper and is not necessarily the MMRRC stock. “MMRRC stocks and MGI genotypes” below lists every genotype and how it matched.</div>"
+            '<div class="more">Only MGI genotypes carrying every one of the model\'s alleles are counted; an MGI genotype '
+            "is not necessarily the MMRRC strain. “MMRRC strains and MGI genotypes” below lists every genotype and how it matched.</div>"
         )
 
     def curated_card(entries: list[tuple[dict, str]]) -> str:
@@ -694,7 +714,7 @@ def phenotype_table(model: Model, card: dict | None, ctx: Context) -> str:
 
 
 def mgi_alignment(model: Model, ctx: Context) -> str:
-    """How the model's MMRRC stocks and the MGI genotypes carrying its alleles line up."""
+    """How the model's MMRRC strains and the MGI genotypes carrying its alleles line up."""
     stocks = [g for g in ctx.genotypes.get(model.id, []) if g["source"] == "MMRRC"]
     found = [g for g in ctx.genotypes.get(model.id, []) if g["source"] == "MGI"]
     allele_ids = sorted({a for g in stocks for a in g["model_alleles"]} | set(model.mgi_alleles))
@@ -712,8 +732,8 @@ def mgi_alignment(model: Model, ctx: Context) -> str:
     )
     if not allele_ids:
         return (
-            f'<div class="figure"><h3>MMRRC stocks and MGI genotypes</h3>'
-            f'<table><thead><tr><th>Stock</th><th>Strain designation</th><th>MGI alleles</th></tr></thead><tbody>{stock_rows}</tbody></table>'
+            f'<div class="figure"><h3>MMRRC strains and MGI genotypes</h3>'
+            f'<table><thead><tr><th>Strain</th><th>Strain designation</th><th>MGI alleles</th></tr></thead><tbody>{stock_rows}</tbody></table>'
             '<p class="small">The MMRRC catalog lists no MGI allele for this model, so there is nothing to match MGI genotypes on.</p></div>'
         )
     groups = []
@@ -741,8 +761,8 @@ def mgi_alignment(model: Model, ctx: Context) -> str:
     if not groups:
         groups.append('<p class="small dim">MGI has no genotype carrying these alleles.</p>')
     return (
-        '<div class="figure"><h3>MMRRC stocks and MGI genotypes</h3>'
-        f'<table><thead><tr><th>Stock</th><th>Strain designation</th><th>MGI alleles</th></tr></thead><tbody>{stock_rows}</tbody></table>'
+        '<div class="figure"><h3>MMRRC strains and MGI genotypes</h3>'
+        f'<table><thead><tr><th>Strain</th><th>Strain designation</th><th>MGI alleles</th></tr></thead><tbody>{stock_rows}</tbody></table>'
         f'{intro}{"".join(groups)}</div>'
     )
 
@@ -774,7 +794,7 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
     out.append(
         f'<div class="notice"><b>Curated from the literature with AI assistance; not expert-reviewed.</b> Written by an AI agent from '
         f'{counts["distinct_references"]} abstracts and the catalog record. {status} '
-        f"{traced} of the {len(refs)} cited papers name a stock number, so their findings can be tied to a background. "
+        f"{traced} of the {len(refs)} cited papers give an MMRRC number, so their findings can be tied to a background. "
         "The checks show it is traceable to its sources, not that it is complete or correct.</div>"
     )
     out.append(f'<p class="lede">{h(card["summary"])}</p>')
@@ -914,7 +934,7 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
             )
         out.append(
             '<div class="block"><h2>Modifiers</h2>'
-            "<p>Factors reported to shift what the model shows. Where a statement is known to apply to one stock, the stock is named.</p>"
+            "<p>Factors reported to shift what the model shows. Where a statement is known to apply to one strain, the strain is named.</p>"
             f'<div class="cards">{"".join(items)}</div></div>'
         )
 
@@ -933,7 +953,7 @@ def card_section(model: Model, card: dict, ctx: Context) -> str:
         rows = []
         for sug in card["catalog_suggestions"]:
             terms = "".join(term_chip(t) for t in sug.get("terms") or [])
-            who = ", ".join(strain_label[c].stock_id if c in strain_label else c for c in sug.get("strains") or []) or "all stocks"
+            who = ", ".join(strain_label[c].stock_id if c in strain_label else c for c in sug.get("strains") or []) or "all strains"
             support = " ".join(pubmed(p.split(":")[1]) for p in sug.get("supported_by") or [])
             rows.append(
                 f'<tr><td><b>{h(FIELD_LABEL[sug["field"]])}</b><span class="sub mono">{h(who)}</span></td>'
@@ -953,7 +973,9 @@ def model_view(model: Model, ctx: Context) -> str:
     vid = view_id(model.id)
     card = ctx.cards.get(model.id)
     strains = "".join(
-        f'<span class="chip mono" data-tip="{h(s.label)} · {h(s.background)}">{h(s.curie)}</span>' for s in model.strains
+        f'<span class="chip mono" data-tip="{h(s.label)} · {h(s.background)} · {h(strain_type_label(s.strain_type))}: '
+        f'{h(STRAIN_TYPES.get(s.strain_type, ""))}">{h(s.curie)} <span class="stype-tag">{h(strain_type_label(s.strain_type))}</span></span>'
+        for s in model.strains
     )
     head = (
         f'<div class="block"><span class="eyebrow"><a href="#models">Models</a> › {h(MODEL_TYPE[model.model_type])} · {h(model.disease_area)}</span>'
@@ -997,12 +1019,12 @@ def overview_view(ctx: Context) -> str:
         "<h1>Catalog vs Literature</h1>"
         f'<p class="lede">The catalog records for these {len(strains)} strains list {fmt(cat_refs)} references between them. '
         f"A programmatic search of PubMed, PubMed Central and MGI found {fmt(stock_cited)} papers that cite one of the "
-        f"stocks by number, and {fmt(total_papers)} papers tied to the {len(models)} underlying models in some way. "
+        f"strains by MMRRC number, and {fmt(total_papers)} papers tied to the {len(models)} underlying models in some way. "
         f"{len(ctx.cards)} model{'s have' if len(ctx.cards) != 1 else ' has'} a prototype literature curation built from those papers.</p></div>",
         '<div class="tiles">'
         f'<div class="tile"><b>{fmt(cat_refs)}</b><span>references listed in the catalog records of the {len(strains)} strains</span></div>'
-        f'<div class="tile"><b>{fmt(stock_cited)}</b><span>papers citing one of the stocks by MMRRC number, RRID or equivalent repository number</span></div>'
-        f'<div class="tile"><b>{100 * named_cited / named:.0f}%</b><span>of {fmt(named)} full-text papers naming a model also identify the stock</span></div>'
+        f'<div class="tile"><b>{fmt(stock_cited)}</b><span>papers citing one of the strains by MMRRC number, RRID or equivalent repository number</span></div>'
+        f'<div class="tile"><b>{100 * named_cited / named:.0f}%</b><span>of {fmt(named)} full-text papers naming a model also identify the strain</span></div>'
         f'<div class="tile"><b>{no_mp} of {len(strains)}</b><span>strains have no Mammalian Phenotype terms in the catalog</span></div>'
         "</div>",
     ]
@@ -1019,15 +1041,15 @@ def overview_view(ctx: Context) -> str:
                     "label": m.label,
                     "value": round(share, 1),
                     "note": f'{fmt(ident["citing_a_stock"])} of {fmt(ident["named_in_pmc_body"])}',
-                    "tip": f'{m.label}: {fmt(ident["citing_a_stock"])} of {fmt(ident["named_in_pmc_body"])} full-text papers naming the model cite a stock number',
+                    "tip": f'{m.label}: {fmt(ident["citing_a_stock"])} of {fmt(ident["named_in_pmc_body"])} full-text papers naming the model cite an MMRRC number',
                 }
             )
     rows.sort(key=lambda r: -r["value"])
     if rows:
         blocks.append(
             figure(
-                "Stock Identification Rate by Model",
-                "Share of full-text papers in PMC naming the model that give an MMRRC number, RRID or equivalent stock number. Models with at least 30 such papers.",
+                "Strain Identification Rate by Model",
+                "Share of full-text papers in PMC naming the model that give an MMRRC number, RRID or another repository's number for the strain. Models with at least 30 such papers.",
                 charts.hbars(rows, var="--c1", unit="%", max_value=100),
             )
         )
@@ -1047,21 +1069,21 @@ def overview_view(ctx: Context) -> str:
         xs = list(range(max(min(kind_year), last - 15), last + 1))
         values = {y: dict(kind_year.get(y, {})) for y in xs}
         series = [(k, KIND_LABEL[k], KIND_VAR[k]) for k in ("rrid", "repository_id", "vendor_number", "unverified_strict")]
-        chart = charts.stacked_columns(xs, series, values, y_title="Papers citing a stock, per year", width=470, height=250)
+        chart = charts.stacked_columns(xs, series, values, y_title="Papers citing a strain, per year", width=470, height=250)
         table = charts.data_table(["Year"] + [s[1] for s in series], [[str(y)] + [values[y].get(k, 0) for k, _, _ in series] for y in xs])
         partial = f" {last} is incomplete." if last > ctx.last_full_year else ""
         blocks.append(
             figure(
-                "Stock Citations Over Time",
-                f"Papers citing any of the 20 stocks, by the most specific identifier they give.{partial}",
+                "Strain Citations Over Time",
+                f"Papers citing any of the 20 strains, by the most specific identifier they give.{partial}",
                 charts.legend([(s[1], s[2]) for s in series]) + chart,
                 table,
             )
         )
     out.append(
-        '<div class="block"><h2>Stock Traceability</h2>'
-        "<p>A strain is an allele on a background. Most papers name the allele and leave out the stock, so the "
-        "background and the repository cannot be recovered from the text. Only a stock number or RRID ties a result to one catalog record.</p>"
+        '<div class="block"><h2>Strain Traceability</h2>'
+        "<p>A strain is a gene's allele on a genetic background. Most papers name the allele and leave out the strain, so the "
+        "background and the repository cannot be recovered from the text. Only an MMRRC number or RRID ties a result to one strain.</p>"
         f'<div class="cols2">{"".join(blocks)}</div></div>'
     )
 
@@ -1144,6 +1166,32 @@ def overview_view(ctx: Context) -> str:
 # --------------------------------------------------------------------- models
 
 
+def glossary(ctx: Context) -> str:
+    """The terms the site uses, with every strain type and how many of the strains have it."""
+    counts = Counter(s.strain_type for m in ctx.models for s in m.strains)
+    rows = "".join(
+        f"<tr><td>{strain_type_chip(Strain(0, '', '', strain_type=k))}</td><td>{h(d)}</td>"
+        f'<td class="num">{fmt(counts.get(k, 0))}</td></tr>'
+        for k, d in STRAIN_TYPES.items()
+    )
+    return (
+        '<div class="block"><h2>Glossary</h2><dl class="glossary">'
+        "<dt>Strain</dt><dd>A gene's allele on one genetic background. Gene, allele and background together are the "
+        "natural key: the same allele on another background is another strain. Each MMRRC strain has one MMRRC number "
+        "(for example <code>MMRRC:034848-JAX</code>) and one RRID. This site uses “strain” for nothing else.</dd>"
+        "<dt>Strain type</dt><dd>How the strain's background was made, read from its designation in MGI/JAX nomenclature "
+        "(<code>B6.Cg-</code> congenic, <code>B6;SJL-</code> a cross, <code>STOCK</code> a stock).</dd>"
+        "<dt>Model</dt><dd>An allele or allele set under its common name, such as 5XFAD. A model can be distributed as "
+        "several strains; most papers name the model without saying which strain they used.</dd>"
+        "<dt>MGI genotype</dt><dd>The allele pairs on a stated background that MGI attaches phenotype annotations to. "
+        "It is matched to a model's strains by its alleles, then by its background.</dd>"
+        "<dt>StrainPheno</dt><dd>This site's literature curation: phenotypes and mechanisms drafted by an AI agent from "
+        "abstracts, each with a quote checked against its source. Not expert-reviewed.</dd></dl>"
+        '<div class="figure"><h3>Strain types</h3><table><thead><tr><th>Type</th><th>Definition</th>'
+        f'<th class="num">Strains here</th></tr></thead><tbody>{rows}</tbody></table></div></div>'
+    )
+
+
 def models_view(ctx: Context) -> str:
     """Search and browse every model: one row each, filterable and sortable."""
     rows = []
@@ -1162,7 +1210,7 @@ def models_view(ctx: Context) -> str:
         types[m.model_type] += 1
         search = " ".join(
             [m.label, m.id, m.disease_area, MODEL_TYPE[m.model_type], *m.aliases, *alleles, *allele_ids]
-            + [x for s in m.strains for x in (s.stock_id, s.curie, s.rrid, s.label, s.background)]
+            + [x for s in m.strains for x in (s.stock_id, s.curie, s.rrid, s.label, s.background, strain_type_label(s.strain_type))]
         ).lower()
         if card:
             c = ctx.validation[m.id]["counts"]
@@ -1184,10 +1232,14 @@ def models_view(ctx: Context) -> str:
             + (f'<span class="sub mono">{h(" · ".join(alleles))}</span>' if alleles else "")
             + f'</td><td data-sort="{h(m.disease_area.lower())}">{h(m.disease_area)}<span class="sub">{h(MODEL_TYPE[m.model_type])}</span></td>'
             f'<td data-sort="{h(m.strains[0].stock_id)}">'
-            + "".join(f'<div class="mono small">{h(s.stock_id)}</div>' for s in m.strains)
+            + "".join(
+                f'<div class="mono small">{h(s.stock_id)} <span class="stype-tag" data-tip="{h(STRAIN_TYPES.get(s.strain_type, ""))}">'
+                f'{h(strain_type_label(s.strain_type))}</span></div>'
+                for s in m.strains
+            )
             + f'</td><td class="num" data-sort="{m.orders_3y}">{fmt(m.orders_3y)}</td>'
             f'<td class="num" data-sort="{papers or 0}">{fmt(papers) if papers is not None else "–"}'
-            f'<span class="sub">{fmt(cited)} cite a stock</span></td>'
+            f'<span class="sub">{fmt(cited)} cite a strain</span></td>'
             f'<td class="num" data-sort="{mmrrc_n}">{fmt(mmrrc_n)}</td><td class="num" data-sort="{mgi_n}">{fmt(mgi_n)}</td>'
             f'<td data-sort="{"0" if card else "1"}">{curation}</td></tr>'
         )
@@ -1208,17 +1260,17 @@ def models_view(ctx: Context) -> str:
             for g, v, text in items
         ) + "</div>"
 
-    head = [("Model", ""), ("Disease area", ""), ("MMRRC stocks", ""), ("Orders, 3 years", "num"), ("Papers", "num"),
+    head = [("Model", ""), ("Disease area", ""), ("MMRRC strains", ""), ("Orders, 3 years", "num"), ("Papers", "num"),
             ("MP terms, MMRRC", "num"), ("MP terms, MGI", "num"), ("Curation", "")]  # fmt: skip
     return (
         '<section class="view" id="view-models">'
         '<div class="block"><span class="eyebrow">Browse</span><h1>Models</h1>'
         f"<p class=\"lede\">{n} mouse models behind the 20 most-ordered MMRRC strains. Search by name, alias, allele, gene, "
-        "stock number, RRID or disease, or filter by curation and model type. Select a column heading to sort.</p>"
+        "MMRRC number, RRID or disease, or filter by curation and model type. Select a column heading to sort.</p>"
         "<p class=\"small dim\">Curations are AI drafts: written by an agent from a bounded evidence pack, then machine-checked, with every "
         "quote verified word for word against the cited abstract. None has been reviewed by a domain expert. Hover “StrainPheno” for the counts.</p></div>"
         '<div class="figure modelbrowse"><h3>All models</h3>'
-        '<input type="search" class="model-search" placeholder="Search models, alleles, stocks, diseases…" aria-label="Search models">'
+        '<input type="search" class="model-search" placeholder="Search models, alleles, strains, diseases…" aria-label="Search models">'
         + group(buttons, "Filter by curation") + group(type_buttons, "Filter by model type")
         + '<table class="model-table"><colgroup><col class="c-model"><col><col class="c-stock"><col class="c-n"><col class="c-n">'
         '<col class="c-n"><col class="c-n"><col class="c-cur"></colgroup><thead><tr>'
@@ -1254,31 +1306,32 @@ def methods_view(ctx: Context) -> str:
         '<div class="block"><span class="eyebrow">Methods</span><h1>How the corpus and the curation were built</h1>'
         f'<p class="lede">Two stages. The first finds and grades every paper tied to a strain; it is fully programmatic. '
         "The second curates a bounded selection of those papers into a structured account of the model; an AI agent writes it and a validator checks it.</p></div>",
+        glossary(ctx),
         '<div class="block"><h2>Stage 1: find the papers</h2><ol class="steps">'
         "<li><div><h3>Snapshot the catalog</h3><p>Each strain's MMRRC Strain Detail Sheet and its row in the bulk catalog file give the strain name, "
-        "RRID, allele identifiers, other repositories' stock numbers, listed references, phenotype terms and the GQC summary.</p></div></li>"
+        "RRID, allele identifiers, other repositories' numbers for the same strain, listed references, phenotype terms and the GQC summary.</p></div></li>"
         "<li><div><h3>Collect the existing phenotype annotations</h3><p>The Mammalian Phenotype terms in the catalog, and the terms MGI curators "
         "have annotated to every genotype carrying the model's alleles (from the files MGI submits to the Alliance of Genome Resources), are stored "
         "side by side with their dates. Each term is placed in its top-level MP systems using the ontology, so the sources can be compared by system "
         "and matched as broader or narrower as well as exactly.</p></div></li>"
-        "<li><div><h3>Search five ways</h3><p>(a) References listed in the catalog. (b) Stock identifiers in the full text of PubMed Central: "
-        "the MMRRC number, the RRID, and the equivalent stock number at another repository. (c) References MGI curators have attached to the allele. "
+        "<li><div><h3>Search five ways</h3><p>(a) References listed in the catalog. (b) Strain identifiers in the full text of PubMed Central: "
+        "the MMRRC number, the RRID, and the equivalent number at another repository. (c) References MGI curators have attached to the allele. "
         "(d) The model's name in PubMed titles and abstracts. (e) The model's name in PMC full text.</p></div></li>"
-        f"<li><div><h3>Verify stock numbers in context</h3><p>A bare number such as <code>034848</code> can be a grant or a catalog number for something else. "
+        f"<li><div><h3>Verify MMRRC numbers in context</h3><p>A bare number such as <code>034848</code> can be a grant or a catalog number for something else. "
         f"Each candidate's full text is downloaded and the number is accepted only inside an RRID or next to the repository's name or the model's name. "
         f"Across all strains, {fmt(ver['candidates'])} candidates were checked: {fmt(ver['verified'])} confirmed, {fmt(ver['rejected'])} rejected "
         f"({precision:.0f}% of those that could be read), and {fmt(ver['strict_unverifiable'] + ver['loose_unverifiable'])} could not be downloaded "
         "(kept only when the search itself required the repository name).</p></div></li>"
-        "<li><div><h3>Grade each paper once</h3><p>A paper found several ways is placed in the most specific group: cites the stock, curated by MGI, "
+        "<li><div><h3>Grade each paper once</h3><p>A paper found several ways is placed in the most specific group: cites the strain, curated by MGI, "
         f"named in title or abstract, named only in full text. {fmt(total)} papers across {len(models)} models.</p></div></li>"
         "</ol></div>",
-        '<div class="block"><h3>Stock-number verification, strain by strain</h3><div class="figure"><div class="scroll"><table><thead><tr><th>Strain</th>'
-        '<th>Equivalent stock</th><th class="num">Candidates</th><th class="num">Confirmed</th><th class="num">Rejected</th>'
+        '<div class="block"><h3>MMRRC-number verification, strain by strain</h3><div class="figure"><div class="scroll"><table><thead><tr><th>Strain</th>'
+        '<th>Equivalent strain</th><th class="num">Candidates</th><th class="num">Confirmed</th><th class="num">Rejected</th>'
         '<th class="num">Unreadable, kept</th><th class="num">Unreadable, dropped</th></tr></thead>'
         f'<tbody>{"".join(rows)}</tbody></table></div></div></div>',
         '<div class="block"><h2>Stage 2: from papers to a curated model</h2><ol class="steps">'
         "<li><div><h3>Build an evidence pack</h3><p>About 120 abstracts per model, chosen by recorded rules: catalog references, the most cited papers "
-        "naming the model in the title, characterisation papers, papers citing each stock, papers about what changes the phenotype "
+        "naming the model in the title, characterisation papers, papers citing each strain, papers about what changes the phenotype "
         "(background, sex, age, transgene behaviour, passenger variants, environment), recent work, and a spread of topics.</p></div></li>"
         "<li><div><h3>Curate</h3><p>An AI agent reads the pack and writes the curation to a fixed data model: genetic components, mechanism nodes with causal "
         "links, phenotypes with Mammalian Phenotype terms, links to the human disease's mechanism nodes in dismech, modifiers, and suggestions for the catalog. "
@@ -1289,7 +1342,7 @@ def methods_view(ctx: Context) -> str:
         '<div class="block"><h2>Stage 3: past the abstracts</h2>'
         "<p>The limit of a curation is the limit of its pack: an abstract rarely gives the age, the sex, the background, the cohort size or the thing "
         "looked for and not found. <code>strainmech prompt &lt;strain&gt;</code> renders a deep-research prompt that asks for those, about one "
-        "<em>stock</em> rather than one model, and asks first which publications are about that stock rather than about a sibling line sharing its "
+        "<em>strain</em> rather than one model, and asks first which publications are about that strain rather than about a sibling line sharing its "
         "name. It carries the counts above into the prompt, so a run starts from what the harvest already established and is asked to go beyond it. "
         f"{n_specs} strain{'s have' if n_specs != 1 else ' has'} a prompt today, and "
         f"{n_reports} report{'s' if n_reports != 1 else ''} "
@@ -1299,7 +1352,7 @@ def methods_view(ctx: Context) -> str:
         '<div class="block"><h2>What this does not do</h2>'
         "<p>Cards are curated from abstracts, so detail found only in full text is missing, and silence in a curation is not evidence of absence. "
         "Name searches depend on a hand-kept list of aliases per model; names shared with other alleles (for example <code>Ifnar1-/-</code>) are counted but not harvested, "
-        "so those models rest on stock citations and MGI curation alone. Full-text search covers only PubMed Central. "
+        "so those models rest on strain citations and MGI curation alone. Full-text search covers only PubMed Central. "
         "Validation shows that a curation is traceable to its sources. Whether it is right, and what it leaves out, is for someone who works with the strain to judge.</p></div>",
         '<div class="block"><h2>Run it</h2><pre>'
         "strainmech catalog            # snapshot the MMRRC records\n"
@@ -1338,15 +1391,15 @@ def write_findings(ctx: Context) -> None:
     checked = ver["verified"] + ver["rejected"]
     lines = [
         f"- The catalog records of the {len(strains)} strains list **{fmt(cat_refs)}** references. The harvest found "
-        f"**{fmt(cited)}** papers that cite one of the stocks by number and **{fmt(total)}** papers tied to the "
+        f"**{fmt(cited)}** papers that cite one of the strains by MMRRC number and **{fmt(total)}** papers tied to the "
         f"{len(models)} models in some way (harvested {ctx.harvested}).",
-        f"- Of {fmt(named)} full-text papers that name a model, **{100 * named_cited / max(named, 1):.0f}%** also give a stock "
-        "number or RRID. For the rest, the stock and background cannot be recovered from the text.",
+        f"- Of {fmt(named)} full-text papers that name a model, **{100 * named_cited / max(named, 1):.0f}%** also give an "
+        "MMRRC number or RRID. For the rest, the strain and background cannot be recovered from the text.",
         f"- {no_mp} of {len(strains)} strains have no Mammalian Phenotype terms in the catalog.",
-        f"- Stock-number verification read {fmt(checked)} full texts and rejected {fmt(ver['rejected'])} "
-        f"({100 * ver['rejected'] / max(checked, 1):.0f}%) where the number was not a stock number.",
+        f"- MMRRC-number verification read {fmt(checked)} full texts and rejected {fmt(ver['rejected'])} "
+        f"({100 * ver['rejected'] / max(checked, 1):.0f}%) where the number was not an MMRRC number.",
         "",
-        "| Strain | Orders, 3 y | Catalog refs | Catalog MP terms | Papers citing the stock | Papers, model |",
+        "| Strain | Orders, 3 y | Catalog refs | Catalog MP terms | Papers citing the strain | Papers, model |",
         "|---|---:|---:|---:|---:|---:|",
     ]
     for m, s in sorted(strains, key=lambda ms: -ms[1].orders_3y):
@@ -1381,7 +1434,7 @@ def run(model_ids: list[str] | None = None) -> Path:
     title = "MMRRC Strain Evidence Atlas"
     description = (
         "A report on the 20 most-ordered MMRRC mouse strains that compares each catalog record with the published literature. "
-        "It shows how many papers cite each stock, how the papers are tied to a strain, and prototype mechanism cards with quoted evidence, "
+        "It shows how many papers cite each strain, how the papers are tied to a strain, and prototype mechanism cards with quoted evidence, "
         "causal graphs and links to human disease mechanisms. Readers browse an overview, a searchable list of models, a methods page and one page per model."
     )
     html = (

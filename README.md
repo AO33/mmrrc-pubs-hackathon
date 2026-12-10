@@ -64,12 +64,12 @@ See `reports/index.html` for the figures. The numbers below are filled in by
 the run; `data/corpus/overview.json` holds them in machine-readable form.
 
 <!-- findings:start -->
-- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the stocks by number and **28,180** papers tied to the 18 models in some way (harvested 2026-12-08 to 2026-12-09).
-- Of 23,502 full-text papers that name a model, **8%** also give a stock number or RRID. For the rest, the stock and background cannot be recovered from the text.
+- The catalog records of the 20 strains list **51** references. The harvest found **2,307** papers that cite one of the strains by MMRRC number and **28,180** papers tied to the 18 models in some way (harvested 2026-12-08 to 2026-12-09).
+- Of 23,502 full-text papers that name a model, **8%** also give an MMRRC number or RRID. For the rest, the strain and background cannot be recovered from the text.
 - 10 of 20 strains have no Mammalian Phenotype terms in the catalog.
-- Stock-number verification read 2,364 full texts and rejected 206 (9%) where the number was not a stock number.
+- MMRRC-number verification read 2,364 full texts and rejected 206 (9%) where the number was not an MMRRC number.
 
-| Strain | Orders, 3 y | Catalog refs | Catalog MP terms | Papers citing the stock | Papers, model |
+| Strain | Orders, 3 y | Catalog refs | Catalog MP terms | Papers citing the strain | Papers, model |
 |---|---:|---:|---:|---:|---:|
 | 5XFAD, C57BL/6J congenic (`034848-JAX`) | 1,141 | 2 | 0 | 467 | 10,746 |
 | 5XFAD, B6;SJL mixed (`034840-JAX`) | 562 | 1 | 0 | 483 | 10,746 |

@@ -17,7 +17,7 @@ strains:
   - mmrrc_id: MMRRC:034830-JAX
     rrid: RRID:MMRRC_034830-JAX
     strain_designation: STOCK-Tg(APPSwe,tauP301L)1LfaPsen1tm1Mpm/Mmjax
-    background: mixed B6;129 (STOCK); involves 129S1/Sv * 129X1/SvJ * C57BL/6
+    background: mixed B6;129; involves 129S1/Sv * 129X1/SvJ * C57BL/6
     equivalent_stocks:
       - "JAX:004807"
     gqc_summary: >-
@@ -1178,7 +1178,7 @@ catalog_suggestions:
       supercomplex organization and can be mistaken for an AD effect.
     rationale: >-
       A concrete background/passenger-variant confound documented specifically
-      in this stock.
+      in this strain.
     strains:
       - MMRRC:034830-JAX
     supported_by:
@@ -1198,7 +1198,7 @@ catalog_suggestions:
       - PMID:35140584
   - field: DISEASE_ANNOTATION
     suggestion: >-
-      Annotate the stock to Alzheimer disease (MONDO:0004975), noting it
+      Annotate the strain to Alzheimer disease (MONDO:0004975), noting it
       reproduces both amyloid and tau lesions.
     rationale: >-
       Provides an explicit disease ontology link for the primary use of the

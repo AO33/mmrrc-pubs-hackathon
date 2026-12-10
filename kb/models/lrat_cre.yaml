@@ -25,7 +25,7 @@ strains:
       Report
     gqc_report_url: "https://www.mmrrc.org/icc/strains/repository/69595/69595_GQC_Report.pdf?access=public"
     notes: >-
-      Also listed as LratCre and B6J.Cg-Tg(Lrat-cre)1Rshw/Mmjax. No equivalent stocks and no MGI alleles
+      Also listed as LratCre and B6J.Cg-Tg(Lrat-cre)1Rshw/Mmjax. No equivalent strains and no MGI alleles
       listed on the catalog page. BAC was microinjected into CBA x C57BL/6J oocytes; founder line 1 was
       selected for highest liver/HSC expression and backcrossed to C57BL/6J for at least 7 generations.
 
@@ -87,7 +87,7 @@ mechanisms:
   - name: "Cre expression under the Lrat promoter in hepatic stellate cells"
     description: >-
       The BAC transgene drives Cre recombinase under the mouse Lrat promoter; founder line 1 (this
-      stock) was selected for the highest expression in liver and hepatic stellate cells.
+      strain) was selected for the highest expression in liver and hepatic stellate cells.
     biological_scale: CELLULAR
     cell_types:
       - preferred_term: "hepatic stellate cell"
@@ -112,12 +112,12 @@ mechanisms:
         supports: SUPPORT
         evidence_source: OTHER
         snippet: "Founder line 1 exhibited the highest level of expression in the liver and hepatic stellate cells."
-        explanation: This stock derives from the founder with highest liver/HSC Cre expression.
+        explanation: This strain derives from the founder with highest liver/HSC Cre expression.
 
   - name: "Efficient and specific recombination in hepatic stellate cells"
     description: >-
       In the originating line Cre marks ~99% of HSCs, and a constitutive Lrat-Cre cross reduced a floxed
-      target's mRNA by >95% in isolated HSCs (stock not cited in that report), indicating near-complete
+      target's mRNA by >95% in isolated HSCs (strain not cited in that report), indicating near-complete
       recombination; Lrat-Cre is described as offering highly specific labeling of quiescent and
       activated HSCs.
     biological_scale: CELLULAR
@@ -327,7 +327,7 @@ human_alignment:
     relationship: PERTURBS
     description: >-
       HSC-specific gene manipulation with the driver changes collagen/ECM output: depleting TAp63 in
-      HSCs (this stock cited) reduced diet-induced liver fibrosis, and deleting PAR-1 in HSCs reduced
+      HSCs (this strain cited) reduced diet-induced liver fibrosis, and deleting PAR-1 in HSCs reduced
       stellate-cell collagen deposition.
     model_mechanisms:
       - "HSC-specific gene deletion and activation with floxed and conditional alleles"
@@ -336,7 +336,7 @@ human_alignment:
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
         snippet: "In mice, genetic depletion of TAp63 in HSCs reduces the diet-induced liver fibrosis."
-        explanation: HSC-specific manipulation with the driver reduces fibrotic ECM; this paper cites stock 069595-JAX.
+        explanation: HSC-specific manipulation with the driver reduces fibrotic ECM; this paper cites strain 069595-JAX.
       - reference: PMID:32685902
         supports: SUPPORT
         evidence_source: MODEL_ORGANISM
@@ -348,7 +348,7 @@ human_alignment:
     relationship: PERTURBS
     description: >-
       HSC-specific deletion with the driver modulates TGF-beta signalling: inactivation of KLF10 in
-      HSCs (this stock cited) exacerbated fibrosis by activating the TGF-beta/SMAD2/3 pathway.
+      HSCs (this strain cited) exacerbated fibrosis by activating the TGF-beta/SMAD2/3 pathway.
     model_mechanisms:
       - "HSC-specific gene deletion and activation with floxed and conditional alleles"
     evidence:
@@ -358,7 +358,7 @@ human_alignment:
         snippet: >-
           In addition, the inactivation of KLF10 in hepatic stellate cells exacerbated Western
           diet-induced liver fibrosis by activating the TGF-β/SMAD2/3 pathway.
-        explanation: HSC-specific manipulation with the driver perturbs TGF-beta/SMAD signalling; paper cites stock 069595-JAX.
+        explanation: HSC-specific manipulation with the driver perturbs TGF-beta/SMAD signalling; paper cites strain 069595-JAX.
 
 modifiers:
   - name: "Transmission through the male germline alters Cre activity"
@@ -504,7 +504,7 @@ limitations:
   - name: "Several distinct Lrat-Cre reagents exist in the literature"
     description: >-
       Published "Lrat-Cre" work includes this constitutive BAC transgenic line, an AAV-delivered
-      Lrat-Cre, and a tamoxifen-inducible Lrat-CreERT2; where a paper does not cite the stock it may not
+      Lrat-Cre, and a tamoxifen-inducible Lrat-CreERT2; where a paper does not cite the strain it may not
       have used this line.
     evidence:
       - reference: PMID:38564479
@@ -527,12 +527,12 @@ limitations:
 catalog_suggestions:
   - field: REFERENCES
     suggestion: >-
-      Add references that characterize and apply this stock beyond the originating paper: PMID:41542649
+      Add references that characterize and apply this strain beyond the originating paper: PMID:41542649
       (extrahepatic expression), PMID:39138336 (labels smooth muscle cells in addition to HSCs), and
-      stock-citing application papers PMID:38582490, PMID:38340725 and PMID:42560363.
+      strain-citing application papers PMID:38582490, PMID:38340725 and PMID:42560363.
     rationale: >-
       The record lists only the originating reference (PMID:24264436); specificity data and downstream
-      applications of the stock are not represented.
+      applications of the strain are not represented.
     strains:
       - MMRRC:069595-JAX
     supported_by:
@@ -584,7 +584,7 @@ catalog_suggestions:
       - PMID:41542649
   - field: DISEASE_ANNOTATION
     suggestion: >-
-      Annotate the stock's disease context as a research tool for liver cirrhosis/fibrosis
+      Annotate the strain's disease context as a research tool for liver cirrhosis/fibrosis
       (MONDO:0005155, cirrhosis of liver), reflecting its established use to label and manipulate
       hepatic stellate cells.
     rationale: >-

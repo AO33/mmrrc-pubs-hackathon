@@ -32,7 +32,7 @@ classes:
     description: >-
       Everything curated about one mouse model. The unit is the allele set under
       its common name ("5XFAD"); the MMRRC stocks that carry it are listed in
-      `strains`, because most papers name the model without saying which stock
+      `strains`, because most papers name the model without saying which strain
       or background was used.
     attributes:
       id:
@@ -51,7 +51,7 @@ classes:
           is, what it reproduces, and the caveat that matters most.
         required: true
       strains:
-        range: StrainStock
+        range: Strain
         multivalued: true
         inlined_as_list: true
         required: true
@@ -110,11 +110,18 @@ classes:
         range: CurationRecord
         required: true
 
-  StrainStock:
-    description: One MMRRC stock carrying the model's alleles on one genetic background.
+  Strain:
+    description: >-
+      One MMRRC strain: the model's gene and allele on one genetic background.
+      Gene, allele and background together are the natural key; the same allele
+      on another background is another strain. How the background was made is
+      recorded in `strain_type`.
     attributes:
       mmrrc_id:
-        description: MMRRC stock CURIE, e.g. MMRRC:034848-JAX.
+        description: >-
+          MMRRC strain CURIE, e.g. MMRRC:034848-JAX. One per strain, so it stands
+          for the natural key (gene, allele and background).
+        identifier: true
         required: true
         pattern: "^MMRRC:\\d{6}-(JAX|UNC|UCD|MU)$"
       rrid:
@@ -126,8 +133,13 @@ classes:
       background:
         description: Genetic background in plain words.
         required: true
+      strain_type:
+        description: >-
+          How the background was made, read from the strain designation (for
+          example `B6.Cg-` is congenic, `B6;SJL-` a cross, `STOCK` a stock).
+        range: StrainTypeEnum
       equivalent_stocks:
-        description: Other repository identifiers for the same stock, e.g. "JAX:008730".
+        description: Other repository identifiers for the same strain, e.g. "JAX:008730".
         multivalued: true
       gqc_summary:
         description: >-
@@ -432,6 +444,42 @@ classes:
       notes: {}
 
 enums:
+  StrainTypeEnum:
+    description: >-
+      How a strain's genetic background was made, following MGI/JAX mouse strain
+      nomenclature.
+    permissible_values:
+      INBRED:
+        description: >-
+          The allele is carried on an inbred strain, and nothing in the
+          designation says whether it was made there or moved there.
+      COISOGENIC:
+        description: >-
+          The allele was made in, and kept on, one inbred strain, so the strain
+          differs from that inbred strain only at the allele (for example a
+          transgene injected into FVB/N embryos).
+      CONGENIC:
+        description: >-
+          The allele was moved from a donor onto an inbred background by at least
+          ten generations of backcrossing; a short donor segment around the allele
+          remains. Designation `Recipient.Donor-`, e.g. `B6.129S6-`.
+      INCIPIENT_CONGENIC:
+        description: >-
+          Backcrossed to the inbred background for fewer than ten generations,
+          so more donor genome remains than in a full congenic.
+      CROSS:
+        description: >-
+          Kept on a defined mix of two or more named strains whose genomes still
+          segregate. Designation `Strain1;Strain2-`, e.g. `B6;SJL-`.
+      STOCK:
+        description: >-
+          Kept on a mixed background whose make-up is undefined or too complex to
+          name. Designation begins `STOCK`.
+      CONSOMIC:
+        description: One whole chromosome from a donor strain on an inbred background.
+      RECOMBINANT_INBRED:
+        description: Inbred from an intercross of two inbred strains, so each line carries a fixed mosaic of both.
+
   ModelTypeEnum:
     permissible_values:
       DISEASE_MODEL:
