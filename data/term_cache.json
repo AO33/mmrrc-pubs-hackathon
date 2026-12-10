@@ -295,6 +295,10 @@
     "label": "abnormal microglial cell morphology",
     "obsolete": false
   },
+  "MP:0000477": {
+    "label": "abnormal intestine morphology",
+    "obsolete": false
+  },
   "MP:0000691": {
     "label": "enlarged spleen",
     "obsolete": false
@@ -307,12 +311,52 @@
     "label": "tremors",
     "obsolete": false
   },
+  "MP:0000920": {
+    "label": "abnormal myelination",
+    "obsolete": false
+  },
   "MP:0000921": {
     "label": "demyelination",
     "obsolete": false
   },
+  "MP:0000939": {
+    "label": "decreased motor neuron number",
+    "obsolete": false
+  },
+  "MP:0000954": {
+    "label": "decreased oligodendrocyte progenitor number",
+    "obsolete": false
+  },
+  "MP:0001046": {
+    "label": "abnormal enteric neuron morphology",
+    "obsolete": false
+  },
   "MP:0001262": {
     "label": "decreased body weight",
+    "obsolete": false
+  },
+  "MP:0001312": {
+    "label": "abnormal cornea morphology",
+    "obsolete": false
+  },
+  "MP:0001313": {
+    "label": "increased incidence of corneal inflammation",
+    "obsolete": false
+  },
+  "MP:0001325": {
+    "label": "abnormal retina morphology",
+    "obsolete": false
+  },
+  "MP:0001327": {
+    "label": "decreased retina photoreceptor cell number",
+    "obsolete": false
+  },
+  "MP:0001360": {
+    "label": "abnormal social investigation",
+    "obsolete": false
+  },
+  "MP:0001362": {
+    "label": "abnormal anxiety-related response",
     "obsolete": false
   },
   "MP:0001363": {
@@ -321,6 +365,10 @@
   },
   "MP:0001364": {
     "label": "decreased anxiety-related response",
+    "obsolete": false
+  },
+  "MP:0001392": {
+    "label": "abnormal locomotor behavior",
     "obsolete": false
   },
   "MP:0001393": {
@@ -335,24 +383,68 @@
     "label": "decreased locomotor activity",
     "obsolete": false
   },
+  "MP:0001405": {
+    "label": "impaired coordination",
+    "obsolete": false
+  },
   "MP:0001406": {
     "label": "abnormal gait",
+    "obsolete": false
+  },
+  "MP:0001417": {
+    "label": "decreased exploration in new environment",
+    "obsolete": false
+  },
+  "MP:0001447": {
+    "label": "abnormal nest building behavior",
     "obsolete": false
   },
   "MP:0001458": {
     "label": "abnormal object recognition memory",
     "obsolete": false
   },
+  "MP:0001463": {
+    "label": "abnormal spatial learning",
+    "obsolete": false
+  },
+  "MP:0001469": {
+    "label": "abnormal contextual conditioning behavior",
+    "obsolete": false
+  },
   "MP:0001473": {
     "label": "reduced long-term potentiation",
+    "obsolete": false
+  },
+  "MP:0001475": {
+    "label": "reduced long-term depression",
+    "obsolete": false
+  },
+  "MP:0001486": {
+    "label": "abnormal startle reflex",
     "obsolete": false
   },
   "MP:0001488": {
     "label": "increased startle reflex",
     "obsolete": false
   },
+  "MP:0001489": {
+    "label": "decreased startle reflex",
+    "obsolete": false
+  },
+  "MP:0001501": {
+    "label": "abnormal sleep pattern",
+    "obsolete": false
+  },
   "MP:0001513": {
     "label": "limb grasping",
+    "obsolete": false
+  },
+  "MP:0001525": {
+    "label": "impaired balance",
+    "obsolete": false
+  },
+  "MP:0001613": {
+    "label": "abnormal vasodilation",
     "obsolete": false
   },
   "MP:0001745": {
@@ -363,12 +455,40 @@
     "label": "abnormal susceptibility to infection",
     "obsolete": false
   },
+  "MP:0001858": {
+    "label": "intestinal inflammation",
+    "obsolete": false
+  },
   "MP:0001861": {
     "label": "lung inflammation",
     "obsolete": false
   },
+  "MP:0001879": {
+    "label": "abnormal lymphatic vessel morphology",
+    "obsolete": false
+  },
+  "MP:0001900": {
+    "label": "impaired synaptic plasticity",
+    "obsolete": false
+  },
   "MP:0001916": {
     "label": "intracerebral hemorrhage",
+    "obsolete": false
+  },
+  "MP:0001957": {
+    "label": "apnea",
+    "obsolete": false
+  },
+  "MP:0001963": {
+    "label": "abnormal hearing physiology",
+    "obsolete": false
+  },
+  "MP:0001983": {
+    "label": "abnormal olfactory system physiology",
+    "obsolete": false
+  },
+  "MP:0001984": {
+    "label": "abnormal olfaction",
     "obsolete": false
   },
   "MP:0002063": {
@@ -379,8 +499,20 @@
     "label": "seizures",
     "obsolete": false
   },
+  "MP:0002066": {
+    "label": "abnormal motor capabilities/coordination/movement",
+    "obsolete": false
+  },
   "MP:0002083": {
     "label": "premature death",
+    "obsolete": false
+  },
+  "MP:0002090": {
+    "label": "abnormal vision",
+    "obsolete": false
+  },
+  "MP:0002135": {
+    "label": "abnormal kidney morphology",
     "obsolete": false
   },
   "MP:0002169": {
@@ -389,6 +521,10 @@
   },
   "MP:0002183": {
     "label": "gliosis",
+    "obsolete": false
+  },
+  "MP:0002206": {
+    "label": "abnormal CNS synaptic transmission",
     "obsolete": false
   },
   "MP:0002229": {
@@ -403,6 +539,70 @@
     "label": "increased susceptibility to viral infection",
     "obsolete": false
   },
+  "MP:0002557": {
+    "label": "abnormal social/conspecific interaction behavior",
+    "obsolete": false
+  },
+  "MP:0002572": {
+    "label": "abnormal emotion/affect behavior",
+    "obsolete": false
+  },
+  "MP:0002573": {
+    "label": "behavioral despair",
+    "obsolete": false
+  },
+  "MP:0002628": {
+    "label": "hepatic steatosis",
+    "obsolete": false
+  },
+  "MP:0002727": {
+    "label": "decreased circulating insulin level",
+    "obsolete": false
+  },
+  "MP:0002801": {
+    "label": "abnormal long-term object recognition memory",
+    "obsolete": false
+  },
+  "MP:0002802": {
+    "label": "abnormal discrimination learning",
+    "obsolete": false
+  },
+  "MP:0002808": {
+    "label": "abnormal barbering behavior",
+    "obsolete": false
+  },
+  "MP:0002841": {
+    "label": "impaired skeletal muscle contractility",
+    "obsolete": false
+  },
+  "MP:0002857": {
+    "label": "cochlear ganglion degeneration",
+    "obsolete": false
+  },
+  "MP:0002882": {
+    "label": "abnormal neuron morphology",
+    "obsolete": false
+  },
+  "MP:0002910": {
+    "label": "abnormal excitatory postsynaptic currents",
+    "obsolete": false
+  },
+  "MP:0002972": {
+    "label": "abnormal cardiac muscle contractility",
+    "obsolete": false
+  },
+  "MP:0003025": {
+    "label": "increased vasoconstriction",
+    "obsolete": false
+  },
+  "MP:0003141": {
+    "label": "cardiac fibrosis",
+    "obsolete": false
+  },
+  "MP:0003203": {
+    "label": "increased neuron apoptosis",
+    "obsolete": false
+  },
   "MP:0003214": {
     "label": "neurofibrillary tangles",
     "obsolete": false
@@ -411,12 +611,60 @@
     "label": "neuron degeneration",
     "obsolete": false
   },
+  "MP:0003234": {
+    "label": "enhanced NMDA-mediated synaptic currents",
+    "obsolete": false
+  },
+  "MP:0003246": {
+    "label": "loss of GABAergic neurons",
+    "obsolete": false
+  },
+  "MP:0003289": {
+    "label": "abnormal intestinal peristalsis",
+    "obsolete": false
+  },
   "MP:0003329": {
     "label": "amyloid beta deposits",
     "obsolete": false
   },
   "MP:0003354": {
     "label": "astrocytosis",
+    "obsolete": false
+  },
+  "MP:0003461": {
+    "label": "abnormal response to novel object",
+    "obsolete": false
+  },
+  "MP:0003633": {
+    "label": "abnormal nervous system physiology",
+    "obsolete": false
+  },
+  "MP:0003674": {
+    "label": "oxidative stress",
+    "obsolete": false
+  },
+  "MP:0003690": {
+    "label": "abnormal glial cell physiology",
+    "obsolete": false
+  },
+  "MP:0003719": {
+    "label": "abnormal pericyte morphology",
+    "obsolete": false
+  },
+  "MP:0003871": {
+    "label": "abnormal myelin sheath morphology",
+    "obsolete": false
+  },
+  "MP:0003915": {
+    "label": "increased heart left ventricle weight",
+    "obsolete": false
+  },
+  "MP:0003982": {
+    "label": "increased cholesterol level",
+    "obsolete": false
+  },
+  "MP:0004021": {
+    "label": "abnormal rod electrophysiology",
     "obsolete": false
   },
   "MP:0004031": {
@@ -431,64 +679,412 @@
     "label": "cerebral amyloid angiopathy",
     "obsolete": false
   },
+  "MP:0004408": {
+    "label": "decreased cochlear hair cell number",
+    "obsolete": false
+  },
+  "MP:0004753": {
+    "label": "abnormal miniature excitatory postsynaptic currents",
+    "obsolete": false
+  },
+  "MP:0004811": {
+    "label": "abnormal neuron physiology",
+    "obsolete": false
+  },
+  "MP:0004889": {
+    "label": "increased energy expenditure",
+    "obsolete": false
+  },
+  "MP:0004924": {
+    "label": "abnormal behavior",
+    "obsolete": false
+  },
   "MP:0004947": {
     "label": "skin inflammation",
+    "obsolete": false
+  },
+  "MP:0004950": {
+    "label": "abnormal brain vasculature morphology",
     "obsolete": false
   },
   "MP:0004974": {
     "label": "decreased regulatory T cell number",
     "obsolete": false
   },
+  "MP:0004978": {
+    "label": "decreased B-1 B cell number",
+    "obsolete": false
+  },
+  "MP:0004981": {
+    "label": "decreased neuronal precursor cell number",
+    "obsolete": false
+  },
   "MP:0004982": {
     "label": "abnormal osteoclast morphology",
+    "obsolete": false
+  },
+  "MP:0004991": {
+    "label": "decreased bone strength",
     "obsolete": false
   },
   "MP:0004994": {
     "label": "abnormal brain wave pattern",
     "obsolete": false
   },
+  "MP:0005014": {
+    "label": "increased B cell number",
+    "obsolete": false
+  },
+  "MP:0005015": {
+    "label": "increased T cell number",
+    "obsolete": false
+  },
   "MP:0005070": {
     "label": "impaired natural killer cell mediated cytotoxicity",
+    "obsolete": false
+  },
+  "MP:0005112": {
+    "label": "abnormal spinal cord ventral horn morphology",
+    "obsolete": false
+  },
+  "MP:0005140": {
+    "label": "decreased cardiac muscle contractility",
+    "obsolete": false
+  },
+  "MP:0005167": {
+    "label": "abnormal blood-brain barrier function",
+    "obsolete": false
+  },
+  "MP:0005201": {
+    "label": "abnormal retina pigment epithelium morphology",
+    "obsolete": false
+  },
+  "MP:0005236": {
+    "label": "abnormal olfactory nerve morphology",
+    "obsolete": false
+  },
+  "MP:0005258": {
+    "label": "ocular hypertension",
     "obsolete": false
   },
   "MP:0005293": {
     "label": "impaired glucose tolerance",
     "obsolete": false
   },
+  "MP:0005402": {
+    "label": "abnormal action potential",
+    "obsolete": false
+  },
+  "MP:0005403": {
+    "label": "abnormal nerve conduction",
+    "obsolete": false
+  },
   "MP:0005405": {
     "label": "axon degeneration",
+    "obsolete": false
+  },
+  "MP:0005425": {
+    "label": "increased macrophage cell number",
+    "obsolete": false
+  },
+  "MP:0005445": {
+    "label": "abnormal neurotransmitter secretion",
+    "obsolete": false
+  },
+  "MP:0005551": {
+    "label": "abnormal eye electrophysiology",
+    "obsolete": false
+  },
+  "MP:0005553": {
+    "label": "increased circulating creatinine level",
+    "obsolete": false
+  },
+  "MP:0005558": {
+    "label": "decreased creatinine clearance",
+    "obsolete": false
+  },
+  "MP:0005566": {
+    "label": "decreased blood urea nitrogen level",
     "obsolete": false
   },
   "MP:0005591": {
     "label": "decreased vasodilation",
     "obsolete": false
   },
+  "MP:0005592": {
+    "label": "abnormal vascular smooth muscle morphology",
+    "obsolete": false
+  },
+  "MP:0006035": {
+    "label": "abnormal mitochondrial morphology",
+    "obsolete": false
+  },
+  "MP:0006036": {
+    "label": "abnormal mitochondrial physiology",
+    "obsolete": false
+  },
+  "MP:0006069": {
+    "label": "abnormal retina neuronal layer morphology",
+    "obsolete": false
+  },
+  "MP:0006073": {
+    "label": "abnormal retina bipolar cell morphology",
+    "obsolete": false
+  },
+  "MP:0006149": {
+    "label": "decreased visual acuity",
+    "obsolete": false
+  },
+  "MP:0006325": {
+    "label": "impaired hearing",
+    "obsolete": false
+  },
+  "MP:0008143": {
+    "label": "abnormal dendrite morphology",
+    "obsolete": false
+  },
+  "MP:0008282": {
+    "label": "enlarged hippocampus",
+    "obsolete": false
+  },
   "MP:0008396": {
     "label": "abnormal osteoclast differentiation",
+    "obsolete": false
+  },
+  "MP:0008414": {
+    "label": "abnormal spatial reference memory",
     "obsolete": false
   },
   "MP:0008428": {
     "label": "abnormal spatial working memory",
     "obsolete": false
   },
+  "MP:0008432": {
+    "label": "abnormal long-term spatial reference memory",
+    "obsolete": false
+  },
+  "MP:0008507": {
+    "label": "thin retina ganglion layer",
+    "obsolete": false
+  },
+  "MP:0008517": {
+    "label": "thick retina outer nuclear layer",
+    "obsolete": false
+  },
+  "MP:0008682": {
+    "label": "decreased interleukin-17 secretion",
+    "obsolete": false
+  },
+  "MP:0008789": {
+    "label": "abnormal olfactory epithelium morphology",
+    "obsolete": false
+  },
+  "MP:0008810": {
+    "label": "increased circulating iron level",
+    "obsolete": false
+  },
+  "MP:0008916": {
+    "label": "abnormal astrocyte physiology",
+    "obsolete": false
+  },
   "MP:0008918": {
     "label": "microgliosis",
+    "obsolete": false
+  },
+  "MP:0008948": {
+    "label": "decreased neuron number",
+    "obsolete": false
+  },
+  "MP:0009435": {
+    "label": "abnormal miniature inhibitory postsynaptic currents",
+    "obsolete": false
+  },
+  "MP:0009436": {
+    "label": "fragmentation of sleep/wake states",
     "obsolete": false
   },
   "MP:0009454": {
     "label": "impaired contextual conditioning behavior",
     "obsolete": false
   },
+  "MP:0009456": {
+    "label": "impaired cued conditioning behavior",
+    "obsolete": false
+  },
+  "MP:0009538": {
+    "label": "abnormal synapse morphology",
+    "obsolete": false
+  },
+  "MP:0009618": {
+    "label": "increased brain zinc level",
+    "obsolete": false
+  },
   "MP:0009791": {
     "label": "increased susceptibility to viral infection induced morbidity/mortality",
+    "obsolete": false
+  },
+  "MP:0009808": {
+    "label": "decreased oligodendrocyte number",
+    "obsolete": false
+  },
+  "MP:0009937": {
+    "label": "abnormal neuron differentiation",
+    "obsolete": false
+  },
+  "MP:0009948": {
+    "label": "abnormal olfactory bulb glomerular layer morphology",
     "obsolete": false
   },
   "MP:0009974": {
     "label": "decreased cerebral cortex pyramidal cell number",
     "obsolete": false
   },
+  "MP:0010047": {
+    "label": "axonal spheroids",
+    "obsolete": false
+  },
+  "MP:0010070": {
+    "label": "decreased serotonin level",
+    "obsolete": false
+  },
+  "MP:0010097": {
+    "label": "abnormal retina blood vessel morphology",
+    "obsolete": false
+  },
+  "MP:0010124": {
+    "label": "decreased bone mineral content",
+    "obsolete": false
+  },
+  "MP:0010149": {
+    "label": "abnormal synaptic dopamine release",
+    "obsolete": false
+  },
+  "MP:0010155": {
+    "label": "abnormal intestine physiology",
+    "obsolete": false
+  },
+  "MP:0010160": {
+    "label": "increased oligodendrocyte number",
+    "obsolete": false
+  },
+  "MP:0010161": {
+    "label": "decreased brain cholesterol level",
+    "obsolete": false
+  },
+  "MP:0010186": {
+    "label": "increased T follicular helper cell number",
+    "obsolete": false
+  },
+  "MP:0010368": {
+    "label": "abnormal lymphatic system physiology",
+    "obsolete": false
+  },
+  "MP:0010377": {
+    "label": "abnormal gut flora balance",
+    "obsolete": false
+  },
+  "MP:0010508": {
+    "label": "abnormal heart electrocardiography waveform feature",
+    "obsolete": false
+  },
+  "MP:0010761": {
+    "label": "abnormal microglial cell chemotaxis",
+    "obsolete": false
+  },
+  "MP:0010892": {
+    "label": "increased oligodendrocyte progenitor number",
+    "obsolete": false
+  },
+  "MP:0011002": {
+    "label": "enhanced AMPA-mediated synaptic currents",
+    "obsolete": false
+  },
+  "MP:0011082": {
+    "label": "abnormal gastrointestinal motility",
+    "obsolete": false
+  },
+  "MP:0011214": {
+    "label": "increased brain copper level",
+    "obsolete": false
+  },
+  "MP:0011215": {
+    "label": "decreased brain copper level",
+    "obsolete": false
+  },
+  "MP:0011380": {
+    "label": "enlarged brain ventricles",
+    "obsolete": false
+  },
+  "MP:0011448": {
+    "label": "decreased dopaminergic neuron number",
+    "obsolete": false
+  },
+  "MP:0011620": {
+    "label": "abnormal habituation to a new environment",
+    "obsolete": false
+  },
+  "MP:0011677": {
+    "label": "abnormal olfactory sensory neuron physiology",
+    "obsolete": false
+  },
+  "MP:0011748": {
+    "label": "intestinal fibrosis",
+    "obsolete": false
+  },
+  "MP:0011831": {
+    "label": "abnormal visual contrast sensitivity",
+    "obsolete": false
+  },
+  "MP:0011832": {
+    "label": "abnormal visual acuity",
+    "obsolete": false
+  },
+  "MP:0011940": {
+    "label": "decreased food intake",
+    "obsolete": false
+  },
+  "MP:0011965": {
+    "label": "decreased total retina thickness",
+    "obsolete": false
+  },
+  "MP:0011966": {
+    "label": "abnormal auditory brainstem response waveform shape",
+    "obsolete": false
+  },
+  "MP:0011967": {
+    "label": "increased or absent threshold for auditory brainstem response",
+    "obsolete": false
+  },
   "MP:0012029": {
     "label": "abnormal electroretinogram waveform feature",
+    "obsolete": false
+  },
+  "MP:0012030": {
+    "label": "abnormal a-wave amplitude",
+    "obsolete": false
+  },
+  "MP:0012143": {
+    "label": "decreased a-wave amplitude",
+    "obsolete": false
+  },
+  "MP:0012144": {
+    "label": "decreased b-wave amplitude",
+    "obsolete": false
+  },
+  "MP:0012286": {
+    "label": "decreased frequency of paradoxical sleep",
+    "obsolete": false
+  },
+  "MP:0012288": {
+    "label": "abnormal paradoxical sleep pattern",
+    "obsolete": false
+  },
+  "MP:0012289": {
+    "label": "abnormal non-rapid eye movement sleep pattern",
+    "obsolete": false
+  },
+  "MP:0012296": {
+    "label": "impaired discrimination learning",
     "obsolete": false
   },
   "MP:0012307": {
@@ -499,8 +1095,32 @@
     "label": "increased susceptibility to induction of seizure by inducing agent",
     "obsolete": false
   },
+  "MP:0012506": {
+    "label": "brain atrophy",
+    "obsolete": false
+  },
+  "MP:0012574": {
+    "label": "decreased noradrenaline level",
+    "obsolete": false
+  },
+  "MP:0013907": {
+    "label": "abnormal cerebrospinal fluid flow",
+    "obsolete": false
+  },
+  "MP:0014114": {
+    "label": "abnormal cognition",
+    "obsolete": false
+  },
+  "MP:0014115": {
+    "label": "cognitive inflexibility",
+    "obsolete": false
+  },
   "MP:0014248": {
     "label": "thin retina nerve fiber layer",
+    "obsolete": false
+  },
+  "MP:0014265": {
+    "label": "thick retina inner plexiform layer",
     "obsolete": false
   },
   "MP:0014367": {
@@ -511,32 +1131,212 @@
     "label": "impaired spatial working memory",
     "obsolete": false
   },
+  "MP:0014372": {
+    "label": "decreased miniature excitatory postsynaptic current amplitude",
+    "obsolete": false
+  },
+  "MP:0014376": {
+    "label": "decreased miniature excitatory postsynaptic current frequency",
+    "obsolete": false
+  },
   "MP:0014433": {
     "label": "increased cytokine level",
+    "obsolete": false
+  },
+  "MP:0014587": {
+    "label": "impaired fine motor coordination",
+    "obsolete": false
+  },
+  "MP:0014623": {
+    "label": "abnormal brain theta wave pattern",
+    "obsolete": false
+  },
+  "MP:0014639": {
+    "label": "decreased sleep duration",
+    "obsolete": false
+  },
+  "MP:0014813": {
+    "label": "abnormal brain glucose metabolism",
+    "obsolete": false
+  },
+  "MP:0014814": {
+    "label": "increased brain glucose metabolism",
+    "obsolete": false
+  },
+  "MP:0014815": {
+    "label": "decreased brain gluscose metabolism",
+    "obsolete": false
+  },
+  "MP:0015017": {
+    "label": "decreased cholinergic neuron number",
+    "obsolete": false
+  },
+  "MP:0015055": {
+    "label": "decreased synapse density",
+    "obsolete": false
+  },
+  "MP:0020354": {
+    "label": "increased endoplasmic reticulum stress",
+    "obsolete": false
+  },
+  "MP:0020394": {
+    "label": "decreased neuronal precursor proliferation",
+    "obsolete": false
+  },
+  "MP:0020396": {
+    "label": "abnormal social recognition",
+    "obsolete": false
+  },
+  "MP:0020424": {
+    "label": "increased kindling response",
+    "obsolete": false
+  },
+  "MP:0020448": {
+    "label": "increased microglial cell activation",
+    "obsolete": false
+  },
+  "MP:0020457": {
+    "label": "abnormal myelin sheath amount",
     "obsolete": false
   },
   "MP:0020467": {
     "label": "abnormal circadian behavior",
     "obsolete": false
   },
+  "MP:0020476": {
+    "label": "abnormal circardian behavior entrainment",
+    "obsolete": false
+  },
   "MP:0020477": {
     "label": "abnormal locomotor circadian rhythm",
+    "obsolete": false
+  },
+  "MP:0020506": {
+    "label": "abnormal dendritic spine density",
+    "obsolete": false
+  },
+  "MP:0020508": {
+    "label": "decreased dendritic spine density",
+    "obsolete": false
+  },
+  "MP:0020527": {
+    "label": "small thalamus",
+    "obsolete": false
+  },
+  "MP:0020551": {
+    "label": "abnormal postsynaptic density morphology",
+    "obsolete": false
+  },
+  "MP:0020582": {
+    "label": "increased ceramide level",
+    "obsolete": false
+  },
+  "MP:0020606": {
+    "label": "decreased thalamus cell number",
     "obsolete": false
   },
   "MP:0020844": {
     "label": "abnormal pulmonary respiratory rate response",
     "obsolete": false
   },
+  "MP:0020852": {
+    "label": "abnormal olfactory behavior",
+    "obsolete": false
+  },
+  "MP:0020969": {
+    "label": "impaired conditioned taste aversion behavior",
+    "obsolete": false
+  },
   "MP:0021004": {
     "label": "cerebral microinfarct",
+    "obsolete": false
+  },
+  "MP:0021015": {
+    "label": "increased tau protein phosphorylation",
+    "obsolete": false
+  },
+  "MP:0021020": {
+    "label": "neurite dystrophy",
+    "obsolete": false
+  },
+  "MP:0021090": {
+    "label": "abnormal dendrite arborization pattern",
+    "obsolete": false
+  },
+  "MP:0021111": {
+    "label": "decreased social investigation",
     "obsolete": false
   },
   "MP:0021112": {
     "label": "impaired social recognition",
     "obsolete": false
   },
+  "MP:0021142": {
+    "label": "abnormal brain N-acetyl-L-aspartic acid level",
+    "obsolete": false
+  },
+  "MP:0021144": {
+    "label": "decreased brain N-acetyl-L-aspartic acid level",
+    "obsolete": false
+  },
+  "MP:0021150": {
+    "label": "increased amyloid beta protein level",
+    "obsolete": false
+  },
+  "MP:0030005": {
+    "label": "increased retina apoptosis",
+    "obsolete": false
+  },
+  "MP:0030466": {
+    "label": "alveolar process atrophy",
+    "obsolete": false
+  },
+  "MP:0030733": {
+    "label": "decreased gamma-aminobutyric acid level",
+    "obsolete": false
+  },
+  "MP:0030736": {
+    "label": "increased glutamic acid level",
+    "obsolete": false
+  },
+  "MP:0031182": {
+    "label": "abnormal cerebral blood flow rate",
+    "obsolete": false
+  },
+  "MP:0031183": {
+    "label": "decreased cerebral blood flow rate",
+    "obsolete": false
+  },
   "MP:0031185": {
     "label": "sudden unexpected death in epilepsy",
+    "obsolete": false
+  },
+  "MP:0031252": {
+    "label": "abnormal physiological response to hypoxia",
+    "obsolete": false
+  },
+  "MP:0031257": {
+    "label": "decreased circulating vitamin C level",
+    "obsolete": false
+  },
+  "MP:0031384": {
+    "label": "impaired blood-brain barrier function",
+    "obsolete": false
+  },
+  "MP:0031391": {
+    "label": "increased locomotor activity",
+    "obsolete": false
+  },
+  "MP:0031670": {
+    "label": "abnormal auditory brainstem response wave amplitude",
+    "obsolete": false
+  },
+  "MP:0031671": {
+    "label": "decreased auditory brainstem response wave amplitude",
+    "obsolete": false
+  },
+  "MP:0031672": {
+    "label": "increased auditory brainstem response wave amplitude",
     "obsolete": false
   },
   "UBERON:0000029": {
