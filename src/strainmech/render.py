@@ -938,7 +938,7 @@ def model_view(model: Model, ctx: Context) -> str:
         f'<span class="chip mono" data-tip="{h(s.label)} · {h(s.background)}">{h(s.rrid)}</span>' for s in model.strains
     )
     head = (
-        f'<div class="block"><span class="eyebrow">{h(MODEL_TYPE[model.model_type])} · {h(model.disease_area)}</span>'
+        f'<div class="block"><span class="eyebrow"><a href="#models">Models</a> › {h(MODEL_TYPE[model.model_type])} · {h(model.disease_area)}</span>'
         f"<h1>{h(model.label)}</h1>"
         f'<div class="chips">{strains}<span class="chip">{fmt(model.orders_3y)} orders in 3 years</span>'
         + ('<span class="chip draft">Curated: AI draft</span>' if card else '<span class="chip">Not yet curated</span>')
@@ -1163,6 +1163,82 @@ def overview_view(ctx: Context) -> str:
     return "".join(out)
 
 
+# --------------------------------------------------------------------- models
+
+
+def models_view(ctx: Context) -> str:
+    """Search and browse every model: one row each, filterable and sortable."""
+    rows = []
+    types: Counter = Counter()
+    for m in sorted(ctx.models, key=lambda m: m.label.lower()):
+        card = ctx.cards.get(m.id)
+        st = ctx.stats.get(m.id, {})
+        stocks = [g for g in ctx.genotypes.get(m.id, []) if g["source"] == "MMRRC"]
+        allele_ids = sorted({a for g in stocks for a in g["model_alleles"]} | set(m.mgi_alleles))
+        alleles = [ctx.symbols.get(a, a) for a in allele_ids]
+        ann = ctx.annotations.get(m.id, [])
+        mmrrc_n = len({r["phenotype_id"] for r in ann if r["source"] == "MMRRC"})
+        mgi_n = len({r["phenotype_id"] for r in ann if r["source"] == "MGI" and r["alignment"] in annotations.ALIGNED})
+        papers = st.get("papers_total")
+        cited = sum(st.get("stock", {}).get(str(s.mmrrc_id), {}).get("papers", 0) for s in m.strains)
+        types[m.model_type] += 1
+        search = " ".join(
+            [m.label, m.id, m.disease_area, MODEL_TYPE[m.model_type], *m.aliases, *alleles, *allele_ids]
+            + [x for s in m.strains for x in (s.stock_id, s.rrid, s.label, s.background)]
+        ).lower()
+        curation = (
+            f'<span class="chip draft" data-tip="{len(card.get("mechanisms") or [])} mechanisms, {len(card.get("phenotypes") or [])} phenotypes">Curated</span>'
+            if card else '<span class="dim small">not yet</span>'
+        )  # fmt: skip
+        rows.append(
+            f'<tr data-search="{h(search)}" data-curated="{"yes" if card else "no"}" data-type="{h(m.model_type)}">'
+            f'<td data-sort="{h(m.label.lower())}"><a href="#{view_id(m.id)}"><b>{h(m.label)}</b></a>'
+            + (f'<span class="sub">{h(", ".join(m.aliases[:3]))}</span>' if m.aliases else "")
+            + (f'<span class="sub mono">{h(" · ".join(alleles))}</span>' if alleles else "")
+            + f'</td><td data-sort="{h(m.disease_area.lower())}">{h(m.disease_area)}<span class="sub">{h(MODEL_TYPE[m.model_type])}</span></td>'
+            f'<td data-sort="{h(m.strains[0].stock_id)}">'
+            + "".join(f'<div class="mono small">{h(s.stock_id)}</div>' for s in m.strains)
+            + f'</td><td class="num" data-sort="{m.orders_3y}">{fmt(m.orders_3y)}</td>'
+            f'<td class="num" data-sort="{papers or 0}">{fmt(papers) if papers is not None else "–"}'
+            f'<span class="sub">{fmt(cited)} cite a stock</span></td>'
+            f'<td class="num" data-sort="{mmrrc_n}">{fmt(mmrrc_n)}</td><td class="num" data-sort="{mgi_n}">{fmt(mgi_n)}</td>'
+            f'<td data-sort="{"0" if card else "1"}">{curation}</td></tr>'
+        )
+    n = len(ctx.models)
+    curated_n = sum(m.id in ctx.cards for m in ctx.models)
+    buttons = [
+        ("curation", "all", f"All models <span class=\"n\">{n}</span>"),
+        ("curation", "yes", f"Curated <span class=\"n\">{curated_n}</span>"),
+        ("curation", "no", f"Not yet curated <span class=\"n\">{n - curated_n}</span>"),
+    ]
+    type_buttons = [("type", "all", "All types")] + [
+        ("type", t, f'{h(MODEL_TYPE[t])} <span class="n">{types[t]}</span>') for t in MODEL_TYPE if types[t]
+    ]
+
+    def group(items: list[tuple[str, str, str]], label: str) -> str:
+        return f'<div class="chips" role="group" aria-label="{label}">' + "".join(
+            f'<button type="button" class="chip filter" data-group="{g}" data-value="{v}" aria-pressed="{"true" if v == "all" else "false"}">{text}</button>'
+            for g, v, text in items
+        ) + "</div>"
+
+    head = [("Model", ""), ("Disease area", ""), ("MMRRC stocks", ""), ("Orders, 3 years", "num"), ("Papers", "num"),
+            ("MP terms, MMRRC", "num"), ("MP terms, MGI", "num"), ("Curation", "")]  # fmt: skip
+    return (
+        '<section class="view" id="view-models">'
+        '<div class="block"><span class="eyebrow">Browse</span><h1>Models</h1>'
+        f"<p class=\"lede\">{n} mouse models behind the 20 most-ordered MMRRC strains. Search by name, alias, allele, gene, "
+        "stock number, RRID or disease, or filter by curation and model type. Select a column heading to sort.</p></div>"
+        '<div class="figure modelbrowse"><h3>All models</h3>'
+        '<input type="search" class="model-search" placeholder="Search models, alleles, stocks, diseases…" aria-label="Search models">'
+        + group(buttons, "Filter by curation") + group(type_buttons, "Filter by model type")
+        + '<table class="model-table"><colgroup><col class="c-model"><col><col class="c-stock"><col class="c-n"><col class="c-n">'
+        '<col class="c-n"><col class="c-n"><col class="c-cur"></colgroup><thead><tr>'
+        + "".join(f'<th class="sortable {cls}" tabindex="0" aria-sort="none">{h(t)}</th>' for t, cls in head)
+        + f'</tr></thead><tbody>{"".join(rows)}</tbody></table>'
+        f'<p class="dim count" aria-live="polite">Showing all {n} models.</p></div></section>'
+    )
+
+
 # -------------------------------------------------------------------- methods
 
 
@@ -1300,22 +1376,12 @@ def write_findings(ctx: Context) -> None:
 
 def run(model_ids: list[str] | None = None) -> Path:
     ctx = Context()
-    curated = [m for m in ctx.models if m.id in ctx.cards]
-    others = [m for m in ctx.models if m.id not in ctx.cards]
-
-    def link(m: Model) -> str:
-        n = ctx.stats.get(m.id, {}).get("papers_total")
-        mark = '<i class="carded" data-tip="Curated from the literature (AI-assisted)"></i>' if m.id in ctx.cards else ""
-        return f'<a href="#{view_id(m.id)}">{h(m.label)}{mark}<span class="n">{fmt(n) if n is not None else ""}</span></a>'
-
-    nav = ['<a href="#overview">Overview</a>', '<a href="#methods">How it was built</a>']
-    nav.append('<span class="group">Models</span>' + "".join(link(m) for m in curated + others))
-    views = [overview_view(ctx), methods_view(ctx)] + [model_view(m, ctx) for m in ctx.models]
+    views = [overview_view(ctx), models_view(ctx), methods_view(ctx)] + [model_view(m, ctx) for m in ctx.models]
     title = "MMRRC Strain Evidence Atlas"
     description = (
         "A report on the 20 most-ordered MMRRC mouse strains that compares each catalog record with the published literature. "
         "It shows how many papers cite each stock, how the papers are tied to a strain, and prototype mechanism cards with quoted evidence, "
-        "causal graphs and links to human disease mechanisms. Readers browse an overview, a methods page and one page per model."
+        "causal graphs and links to human disease mechanisms. Readers browse an overview, a searchable list of models, a methods page and one page per model."
     )
     html = (
         "<!DOCTYPE html>\n"
@@ -1325,9 +1391,12 @@ def run(model_ids: list[str] | None = None) -> Path:
         '<link rel="preconnect" href="https://fonts.googleapis.com">'
         '<link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">'
         f"<style>{(TEMPLATES / 'report.css').read_text()}</style></head><body>"
-        '<div class="shell"><aside class="side">'
+        '<header class="top">'
         f'<a class="brand" href="#overview">{title}<small>Catalog records against the literature · harvested {h(ctx.harvested)}</small></a>'
-        f'<nav aria-label="Views">{"".join(nav)}</nav></aside>'
+        '<nav class="views" aria-label="Sections of the site"><a href="#overview">Overview</a><a href="#models">Models</a>'
+        '<a href="#methods">How it was built</a></nav>'
+        '<input type="search" class="top-search" placeholder="Find a model…" aria-label="Find a model"></header>'
+        '<div class="shell"><aside class="side"><nav class="toc" aria-label="On this page"></nav></aside>'
         f'<main>{"".join(views)}'
         f"<footer>Generated from PubMed, PubMed Central, MGI, the MMRRC catalog and dismech. Literature curation is AI-assisted and has not been expert-reviewed.</footer>"
         '</main></div><div id="tip" role="tooltip"></div><div id="tipcard" role="tooltip"></div>'
