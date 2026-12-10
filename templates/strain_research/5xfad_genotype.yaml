@@ -1,0 +1,222 @@
+# 5XFAD as a genotype: the Tg6799 transgene array on every background.
+#
+# The question this spec exists to ask: what phenotypes has the literature
+# documented in any mouse carrying Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas, and
+# on which background was each one seen? A strain, in the MMRRC's usage, is an
+# allele on a genetic background, so the answer is a catalogue of phenotypes by
+# strain — the two the MMRRC distributes, and every other background the
+# transgene has been put on.
+#
+# A spec with a `model` and no `strain` is genotype-level. It renders
+# templates/genotype_research.md, which asks what the allele set shows on each
+# background it has been studied on, where 034848_5xfad_b6.yaml asks what one
+# strain shows and uses the other as a comparator. The two are complementary:
+# run this one to learn which findings travel with the transgene, and the
+# strain-level one to learn what may be claimed about the animals a curator can
+# order.
+#
+# 5XFAD is the case the mode was written for. The MMRRC distributes the same
+# transgene as a C57BL/6J congenic (034848) and as a mixed B6;SJL strain
+# (034840), the two catalogue records say the phenotype differs between them,
+# and nine in ten of the papers that name the model cite neither.
+#
+# The entry, the candidate nodes and the limits are the same as the strain-level
+# spec's, deliberately: the destination does not change with the question.
+model: 5xfad
+entry: Early-Onset_Autosomal_Dominant_Alzheimer_Disease
+
+# Two optional keys that drop blocks of the template a run of this spec does not
+# need, because what a run costs is the number of literature questions it is
+# asked rather than the length of the text asking them.
+#
+#   focus: background_contrast  drops the dismech link-slot definitions and the
+#     link proposal, the rescue and treatment section, and the generic
+#     model-fidelity prose. The report then stops at the cascade matrix, which
+#     is what this spec exists to produce; a curator proposes the links from the
+#     finished matrix without a second provider call.
+#   intervention: none  drops the protocol questions — dose, route, schedule,
+#     depletion efficiency. This genotype's phenotype is constitutive and
+#     age-driven, so every one of them searches for something that is not there.
+#
+# Leave both out and the whole template renders, which is what the other specs
+# do.
+focus: background_contrast
+intervention: none
+
+common_name: 5XFAD (Tg6799), on any background
+
+allele_notes: >-
+  One co-integrated transgene array, Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas,
+  carrying human APP with the Swedish, Florida and London mutations together
+  with human PSEN1 carrying M146L and L286V, both reported under neuron-specific
+  promoters. Establish from the originating publication, not from memory: the
+  identity and position of all five substitutions, which promoter drives each
+  transgene, the integration site and copy number if known, and whether the line
+  is maintained hemizygous. Report the background of the embryos the array was
+  injected into and the background the founder line was first characterised on,
+  because every later background is a departure from that one.
+
+  Search for the genotype under every form it is printed in, not only its
+  common name. The transgene symbol appears as
+  `Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas`, with the asterisks dropped as
+  `APPSwFlLon,PSEN1M146LL286V`, and shortened to `Tg6799` or "line Tg6799". The
+  common name appears as 5XFAD, 5xFAD, 5×FAD, 5X-FAD and "five familial
+  Alzheimer's disease mutations". A paper that gives only the symbol or only a
+  stock number carries this genotype as surely as one that says 5XFAD.
+
+anchors_to_avoid: |-
+  What is and is not this genotype:
+
+  - **In scope: Tg6799 on any background.** The two distributed strains, older
+    work from the originating laboratory before either was deposited, and any
+    laboratory's own backcross of the transgene onto another inbred strain. The
+    background is what you are asked to report, not a reason to exclude.
+  - **Out of scope: other lines from the same construct.** If other founder
+    lines carrying the same five mutations were made and published, they are a
+    different insertion at a different copy number. Report that they exist and
+    keep their findings out.
+  - **Out of scope: other amyloid or amyloid-plus-tau lines** — 3xTg-AD (MMRRC
+    034830), APP/PS1 85Dbo (034829, 034832), Tg-SwDI (034843). Findings from
+    those are not findings in this genotype, however similar the phenotype.
+  - **A different genotype: 5XFAD crosses.** 5XFAD carrying a knockout, a
+    humanised locus, a risk-variant knock-in or a tau transgene. Report these
+    in section 6 only. Note one trap: a cross made to *remove* a background
+    variant (a corrected retinal degeneration or hearing-loss allele, for
+    example) is evidence about the background, and belongs in section 3 as
+    well.
+
+  Do not treat "5XFAD" in a paper's title as evidence of a background. Quote the
+  sentence that names the stock number, the nomenclature or the background, or record
+  the paper as unplaced.
+
+intervention_required: |-
+  None. The phenotype of this genotype is constitutive and age-driven: a
+  hemizygous carrier develops it on its own, and the independent variable is age
+  rather than a protocol. Treat that as the baseline against which the following
+  are reported separately:
+
+  - Any finding that required a cross, a diet, an immunisation or a drug, which
+    belongs in section 6 and not in the phenotype catalogue.
+  - Anaesthesia and the imaging or electrophysiology protocol where a readout
+    depends on it.
+
+background_and_confounds: |-
+  The two catalogue records make specific statements about background. Each is
+  a database record, not literature; find out whether a publication stands
+  behind it, and report the record as a record where none does.
+
+  - **Robustness.** Both records state that it has been "the observation of the
+    MMRRC" that the amyloid phenotype is "not as robust" on the C57BL/6J
+    congenic as on the B6SJL hybrid. Find any published head-to-head comparison
+    of plaque burden, onset, gliosis, neuron loss or behaviour between the two,
+    and report the size of the difference at each age it was measured.
+  - **Pde6b rd1.** The mixed strain's record says it segregates for the retinal
+    degeneration allele; the congenic's record says it does not carry it. Report
+    which studies on the mixed background genotyped for rd1 or excluded
+    homozygotes, and which visual, spatial-learning or retinal findings were
+    made without doing so.
+  - **Trem2 S148E.** The mixed strain's record says the SJL background carries
+    this variant, that it segregates because the strain is bred to B6SJLF1 every
+    generation, and that the congenic does not carry it. Report any study of
+    whether it changes microglial or plaque phenotypes in 5XFAD carriers.
+  - **Other SJL-derived alleles.** Report any other segregating variant the
+    literature holds responsible for a readout in 5XFAD on the mixed background
+    — motor, auditory, pigmentation or immune — with the study that tested it.
+  - **Residual donor genome in the congenic.** The congenic's quality-control
+    summary reports donor background remaining on chromosome 3. Report whether
+    the transgene's insertion site and the genes around it have been described,
+    and whether any phenotype has been attributed to the insertion rather than
+    to the transgene's products.
+  - **Parent of origin.** The congenic's record cites a report that paternal
+    inheritance of the transgene gives a higher plaque burden than maternal
+    inheritance (PMID:39837326). Report it from the paper, say on which
+    background it was shown, and whether it has been tested on the other.
+  - **Sex and transgene dosage.** Report sex differences in amyloid burden,
+    onset and behaviour on each background separately, and the phenotype of
+    homozygotes where described. A sex difference shown on one background has
+    not been shown on the other.
+
+dismech_target: |-
+  Early-Onset Autosomal Dominant Alzheimer Disease (MONDO:0015140), dismech
+  kb/disorders/Early-Onset_Autosomal_Dominant_Alzheimer_Disease.yaml. Its nodes
+  are indexed in this repository at
+  data/dismech_index/Early-Onset_Autosomal_Dominant_Alzheimer_Disease.json.
+
+  The entry covers the Mendelian, early-onset, APP/PSEN1/PSEN2-driven disease and
+  carries subtypes for PSEN1, APP, APP duplication and PSEN2. It carries no
+  animal, experimental or computational model today, so every link proposed here
+  is a first link and will be read as the entry's account of what a mouse can
+  show about this disease.
+
+  Keep the scope in view. This genotype carries human APP *and* human PSEN1
+  mutations in one array, where a patient carries one causal variant in one gene.
+  Say what that over-determination buys (a fast, severe amyloid phenotype) and
+  what it costs as a model of the human genetics. Separately, note that the
+  entry also carries the Cerebral Amyloid Angiopathy and the Vessel Wall
+  Fragility nodes, which are the targets of a different strain in the same
+  tranche (Tg-SwDI, MMRRC 034843) — if this genotype bears on them too, say how
+  strongly and on which background, because the two will end up linked to the
+  same nodes.
+
+candidate_nodes: |-
+  Pathophysiology nodes in the entry, in cascade order:
+
+  - Pathogenic APP, PSEN1, or PSEN2 Germline Variant
+  - Altered Gamma-Secretase Processing of APP and Increased Abeta42 Fraction
+  - Increased APP Substrate Dosage
+  - Amyloid-beta Misfolding and Soluble Oligomer Formation
+  - Fibrillar Amyloid-beta Plaque Formation and Deposition
+  - Progressive Cortical Amyloid Accumulation
+  - Cerebral Amyloid Angiopathy
+  - Vessel Wall Fragility and Intracerebral Haemorrhage
+  - Site-Specific Soluble Tau Hyperphosphorylation
+  - Neurofibrillary Tangle Formation
+  - Microglial Activation and Neuroinflammation
+  - Synaptic Loss
+  - Neuronal Loss and Cortical Atrophy
+  - Cerebral Glucose Hypometabolism
+  - Progressive Dementia
+
+  The tau nodes are the ones to be most careful with. A strain carrying no tau
+  transgene may still show tau phosphorylation changes; whether it forms
+  neurofibrillary tangles is a separate question with a different answer, and the
+  two must not be answered together.
+
+  Four of these nodes are where a background difference is already claimed or
+  most likely, so build the cascade table in section 7 with them in view. None
+  is settled; each is a question.
+
+  The amyloid-beta misfolding and soluble oligomer node is the earliest for
+  which a background difference is asserted at all: both catalogue records date
+  intraneuronal Abeta-42 accumulation to 1.5 months on the B6;SJL background
+  and call the phenotype less robust on the congenic. Find whether any
+  publication measures soluble Abeta-42, the Abeta42/40 ratio or intraneuronal
+  Abeta on both backgrounds at the same ages. The two plaque nodes — fibrillar
+  plaque formation, and progressive cortical accumulation — carry the most
+  measured readout in this genotype, so a head-to-head comparison is likeliest
+  to exist there; report burden by age on each background together with the
+  quantification method, because the methods are not comparable across studies.
+  At the microglial activation node a difference would have a named cause: the
+  Trem2 S148E variant the SJL background carries is a microglial gene. Report
+  whether anyone has tested that rather than cited it.
+
+  The two upstream nodes, gamma-secretase processing and APP substrate dosage,
+  are properties of the transgene array and its promoter, so a difference
+  between backgrounds at either one is transgene expression differing by
+  background. Report transgene mRNA and protein levels on each background if
+  anyone has measured them. If expression differs, every node below inherits
+  that difference, and the cascade can no longer be read as the background
+  acting on the mechanism.
+
+does_not_model: |-
+  State the position on each of these explicitly, with a citation or with an
+  explicit statement that the literature does not address it:
+
+  - Neurofibrillary tangle formation, and tau pathology generally.
+  - The human genetics: a single heritable causal variant at a single locus,
+    rather than five engineered substitutions across two transgenes.
+  - Adult onset over decades, against a mouse phenotype measured in months.
+  - Cerebral glucose hypometabolism as measured in patients by FDG-PET.
+  - Progressive dementia as a clinical syndrome, as distinct from the specific
+    behavioural tasks used as its proxy. Name the tasks and say what each one
+    measures.

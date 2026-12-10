@@ -156,6 +156,14 @@ cohort sizes, the things looked for and not found, and the published failures to
 replicate. It asks about **one strain**, not one model, and it asks the identity
 question first, which is the one a name-based pack cannot answer.
 
+Where the question is about the genotype rather than one strain — what the same
+alleles show in each strain that carries them — write a spec with no
+`strain`. It renders `templates/genotype_research.md`, which asks first which
+strain each paper is about, catalogues each phenotype with a row per
+strain, and closes each with a verdict on whether it travels with the
+genotype. A head-to-head comparison in one study is treated as evidence of a
+background effect; two papers set side by side are treated as a lead.
+
 `scripts/run_research.sh <slug> <provider>` sends it and writes the report, the
 citation list and a log to `research/`, resolving every reference and ontology
 term the report cites on the way. Print the prompt first, read it, and spend the
@@ -178,7 +186,7 @@ curator's judgement:
 | Key | What it is |
 |---|---|
 | `model` | A model id in `config/strains.yaml` |
-| `stock` | One of that model's strains, as `MMRRC:034848-JAX` |
+| `strain` | One of that model's strains, as `MMRRC:034848-JAX`. Omit it for a genotype-level spec, which covers every strain of the model and is named `<model>_genotype` |
 | `entry` | A dismech entry indexed in `data/dismech_index/` |
 | `common_name` | What the line is called in papers, with the background if it distinguishes it |
 | `allele_notes` | The alleles, and what the run must establish about them from the originating publication rather than from memory |
@@ -189,8 +197,19 @@ curator's judgement:
 | `candidate_nodes` | The nodes a link may target, as a bare list in cascade order, with commentary in a paragraph *under* the list |
 | `does_not_model` | What the strain cannot show, each item to be answered explicitly. Keep "the organism cannot have this feature" apart from "this line does not show it" |
 
+Two optional keys drop blocks of the template, because what a run costs is the
+number of literature questions it is asked rather than the length of the text
+asking them. `focus: background_contrast` drops the dismech link-slot
+definitions and the link proposal, the treatment-and-rescue asks, and the
+generic model-fidelity prose, so the report stops at the cascade matrix.
+`intervention: none` drops the protocol asks — dose, route, schedule, depletion
+efficiency — for a genotype whose phenotype is constitutive, where each of them
+searches for something that is not there. Both keep the spec's own prose and the
+numbering of all nine sections; leave them out and the whole template renders.
+
 Everything else is derived and a spec may not set it: the nomenclature, holding
-centre and catalog URL come from the catalog snapshot, the harvest counts in
+centre and catalog URL (for a genotype-level spec, the alleles and the list of
+strains with their backgrounds) come from the catalog snapshot, the harvest counts in
 section 1 from `data/corpus/`, and the definition of the link object from
 dismech's schema. `uv run pytest tests/test_research_prompt.py` checks that the strain
 belongs to the model, that the catalog URL carries that strain's own number, and

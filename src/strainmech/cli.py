@@ -6,7 +6,7 @@ Stages run in order; each reads what the previous one wrote under ``data/``.
     harvest    build the literature corpus per model
     stats      corpus statistics
     pack       evidence pack for curation (ranked abstracts)
-    prompt     deep-research prompt for one strain (templates/strain_research/)
+    prompt     deep-research prompt for one strain or one genotype (templates/strain_research/)
     validate   check curated mechanism cards
     render     HTML reports
     export     cards as dismech `animal_models` blocks
@@ -98,11 +98,11 @@ def cmd_prompt(args) -> None:
     if not args.slug:
         print("\n".join(research.spec_slugs()) or "no strain specs in templates/strain_research/")
         return
-    values = research.variables(research.load_spec(args.slug))
     if args.vars:
+        values = research.variables(research.load_spec(args.slug))
         print(json.dumps(values, indent=2, ensure_ascii=False))
     else:
-        print(research.render(values))
+        print(research.prompt(args.slug))
 
 
 def cmd_validate(args) -> None:
@@ -183,7 +183,7 @@ def main(argv: list[str] | None = None) -> None:
     stage("stats", cmd_stats, "corpus statistics")
     p = stage("pack", cmd_pack, "evidence pack for curation")
     p.add_argument("--size", type=int, default=120, help="number of abstracts in the pack")
-    p = sub.add_parser("prompt", help="deep-research prompt for one strain")
+    p = sub.add_parser("prompt", help="deep-research prompt for one strain (allele + background), or for one genotype across its strains")
     p.add_argument("slug", nargs="?", help="strain spec in templates/strain_research/ (default: list them)")
     p.add_argument("--vars", action="store_true", help="print the variables as JSON instead of the prompt")
     p.set_defaults(func=cmd_prompt)

@@ -1,0 +1,2367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>OpenScientist Report</title>
+  <style>
+/* OpenScientist Report: print-ready CSS */
+
+/* Page setup */
+@page {
+  size: letter;
+  margin: 2.5cm 2cm 2.5cm 2cm;
+
+  @bottom-center {
+    content: counter(page);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    color: #999;
+  }
+
+  @top-right {
+    content: "OpenScientist Report";
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    color: #999;
+  }
+}
+
+/* Title page: no headers/footers */
+@page title {
+  @top-right { content: none; }
+  @bottom-center { content: none; }
+}
+
+/* Body */
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 11pt;
+  line-height: 1.6;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.report {
+  padding: 0;
+}
+
+/* Headings */
+h1 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 24pt;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+  page: title;
+  border-bottom: 3px solid #2c3e50;
+  padding-bottom: 0.3em;
+}
+
+h2 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16pt;
+  font-weight: 600;
+  color: #34495e;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.2em;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 13pt;
+  font-weight: 600;
+  color: #5d6d7e;
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+  page-break-after: avoid;
+}
+
+h4 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 600;
+  color: #5d6d7e;
+  margin-top: 1em;
+  margin-bottom: 0.3em;
+}
+
+/* Paragraphs */
+p {
+  margin: 0.6em 0;
+  text-align: justify;
+  orphans: 3;
+  widows: 3;
+}
+
+/* Links */
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Bold and italic */
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}
+
+/* Lists */
+ul, ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.3em;
+}
+
+/* Figures, auto-numbered */
+figure {
+  margin: 1.5em auto;
+  text-align: center;
+  page-break-inside: avoid;
+  max-width: 100%;
+  counter-increment: figure;
+}
+
+/* Graphviz diagrams carry no caption, so they take no figure number. */
+figure.diagram {
+  counter-increment: none;
+}
+
+figure.diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+figure.diagram-failed pre {
+  text-align: left;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+figcaption {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9.5pt;
+  color: #555;
+  margin-top: 0.5em;
+  font-style: italic;
+  text-align: center;
+}
+
+figcaption::before {
+  content: "Figure " counter(figure) ". ";
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 10pt;
+  page-break-inside: avoid;
+}
+
+thead th {
+  background-color: #34495e;
+  color: white;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 2px solid #2c3e50;
+}
+
+tbody td {
+  padding: 6px 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+  background-color: #eef2f7;
+}
+
+/* Code */
+code {
+  font-family: "DejaVu Sans Mono", "Courier New", monospace;
+  font-size: 9.5pt;
+  background-color: #f5f5f5;
+  padding: 1px 4px;
+  border-radius: 3px;
+  border: 1px solid #e0e0e0;
+}
+
+pre {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 12px;
+  overflow-x: auto;
+  font-size: 9pt;
+  line-height: 1.4;
+  page-break-inside: avoid;
+}
+
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 4px solid #2980b9;
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  color: #555;
+  background-color: #f8f9fa;
+}
+
+/* Horizontal rules */
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 2em 0;
+}
+
+/* PubMed badges */
+.pubmed-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px 1px 4px;
+  margin: 0 2px;
+  background-color: #e8f4f8;
+  border: 1px solid #326599;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #326599;
+  font-size: 0.85em;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.pubmed-icon {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+  margin-right: 3px;
+}
+
+/* Attribution footer */
+.attribution {
+  margin-top: 3em;
+  padding-top: 1em;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 9pt;
+  font-style: italic;
+  color: #95a5a6;
+}
+
+  </style>
+</head>
+<body>
+  <article class="report">
+<h1 id="tgappswfllonpsen1m146ll286v6799vas-5xfad-tg6799-on-any-background">Tg(APPSwFlLon,PSEN1<em>M146L</em>L286V)6799Vas (5XFAD, Tg6799), on any background</h1>
+<p>Report on every strain that carries MGI:3693208, prepared for curation into the dismech entry Early-Onset Autosomal Dominant Alzheimer Disease (MONDO:0015140).</p>
+<hr />
+<h2 id="summary">Summary</h2>
+<p>Genetic background changes how much amyloid this genotype accumulates and how severely cognition is affected, and it does so without changing how much transgene the animal makes. The evidence is one experiment. Neuner et al. 2019 (<a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a>) took the congenic strain MMRRC:034848-JAX, crossed it onto 28 BXD backgrounds to make isogenic F1 strains that carry an identical transgene array and differ across the rest of the genome, and measured both ends of the cascade. Brain human Abeta1-42 showed a main effect of strain, F(22,153) = 2.0, p = 0.01, against an age effect of F(1,153) = 128.0, p &lt; 0.001. Age at onset of working memory deficit varied heritably. Transgene transcription did not vary: RNA-seq reads aligned to the mutated human <em>APP</em> and <em>PSEN1</em> sequences showed no effect of age, sex or background strain. The two upstream nodes of the dismech cascade, Altered Gamma-Secretase Processing of APP and Increased APP Substrate Dosage, are therefore background-invariant, and the divergence sits below them, in the mechanism.</p>
+<p>The divergence happens twice, not once. The parental B6 background sits at the resilient end for cognition "despite moderate-to-high levels of Aβ42". A single amyloid difference propagating downward would rank the backgrounds the same way for amyloid and for cognition, and it does not. The strains diverge once between soluble Abeta and accumulated cortical amyloid, and again between amyloid and behaviour.</p>
+<p>For the two strains the MMRRC actually distributes, the picture is thinner than the catalogue implies. No published study has run MMRRC:034848-JAX and MMRRC:034840-JAX side by side under one protocol. The catalogue's statement that the amyloid phenotype is "not as robust" on the C57BL/6J congenic is a repository observation with no publication behind it, and the only published congenic onset for intraneuronal Abeta, six weeks (<a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>), matches the 1.5 months the records give for the mixed strain. The two documented differences between the distributed strains, <em>Pde6b</em> rd1 segregating on B6;SJL and <em>Cdh23</em> Ahl on C57BL/6J, act on what the assay can see. The one candidate that would place a difference in the mechanism, <em>Trem2</em> S148E, has never been genotyped in a 5XFAD carrier. Over all of this sits a placement problem: in a sample of 298 PubMed Central full texts, 89 (30%) name no background at all, and two papers contradict their own stock number.</p>
+<hr />
+<h2 id="how-this-report-was-built-and-what-it-could-not-use">How this report was built, and what it could not use</h2>
+<p><i class="fa-triangle-exclamation"></i> The brief points to four files in this repository: <code>data/corpus/5xfad/papers.tsv</code>, <code>data/corpus/5xfad/stock_contexts.tsv</code>, <code>data/evidence_packs/5xfad.md</code> and <code>data/dismech_index/Early-Onset_Autosomal_Dominant_Alzheimer_Disease.json</code>. None exists in this job; <code>data/</code> is empty. Every paper, quote, count and placement below was retrieved live from NCBI E-utilities (PubMed and PubMed Central) during the two iterations. The harvest statistics quoted from the brief are taken as given and labelled as such. The dismech node list is the one written out in the brief, used verbatim.</p>
+<p>Where a quote comes from PubMed Central full text rather than from the abstract, the sentence says so. Where a claim rests on a repository or vendor record, the record is named and the claim is not presented as literature. Ontology identifiers appear only where I read the identifier in the source. Mammalian Phenotype labels taken from MGI genotype records are given as labels without MP identifiers, because I read the labels and not the identifiers.</p>
+<hr />
+<h2 id="key-findings">Key findings</h2>
+<h3 id="finding-1-background-modifies-amyloid-and-cognition-while-transgene-expression-stays-constant"><i class="fa-dna"></i> Finding 1. Background modifies amyloid and cognition while transgene expression stays constant</h3>
+<p>This is the result the report exists for. Neuner et al. 2019 crossed female congenic C57BL/6J 5XFAD hemizygotes to males of 28 BXD recombinant inbred strains. The methods place the mice by stock number, from PMC full text: "Female congenic C57BL/6J mice hemizygous for the dominant 5XFAD transgene ... were obtained from The Jackson Laboratory (JAX MMRRC Stock No: 34848-JAX)". Every resulting F1 is isogenic within strain, carries the same transgene array, and differs from every other F1 across the rest of the genome. That design is what separates a background effect from a colony effect, and it is the only instance of it in this genotype.</p>
+<p>Human Abeta1-42 brain ELISA across 23 AD-BXD strains gave a main effect of strain, F(22,153) = 2.0, p = 0.01, and an effect of age, F(1,153) = 128.0, p &lt; 0.001. The effect of background is real and small beside age. That is the honest way to state it: age drives the level, background shifts it. Age at onset of working memory deficit and contextual fear memory also varied across strains.</p>
+<p>The negative result in the same paper carries as much weight. From full text: "Differences in cognitive function and Aβ1-42 pathology were not explained by an effect of age, sex, or background strain on the transcription of the 5XFAD transgene itself, as measured by alignment of RNA-sequencing reads from the hippocampus to the mutated human APP ... or PSEN1 ... sequences". The authors conclude: "Overall, these results suggest that naturally occurring variants segregating across the AD-BXD panel, rather than artificial differences due to transgene expression, play a significant role in determining susceptibility and/or resilience to changes in cognitive function and amyloid deposition". The abstract states the same thing more compactly: "We first show that genetic variation profoundly modifies the impact of human AD mutations on both cognitive and pathological phenotypes."</p>
+<p>Two consequences. The divergence is located below the APP substrate dosage node, so the background acts on the mechanism and not on the dose. And the cognitive difference is partly independent of the amyloid difference, because from full text "the B6 background appears to attenuate the impact of 5XFAD mutations on cognitive traits, despite moderate-to-high levels of Aβ42" and "the B6 background strain may contribute modifiers that increase resilience to high-risk 5XFAD mutations".</p>
+<figure><img alt="Mechanism cascade by strain. Fifteen dismech nodes in cascade order against the four backgrounds this genotype has been studied on. X marks a step reported present with a direct readout, – a step looked for and reported absent or unchanged, ? a step never measured in that strain." src="file:///agent/jobs/88a5668a-97c9-4d64-9675-53813f222335/provenance/plot_1.png" /><figcaption>Mechanism cascade by strain. Fifteen dismech nodes in cascade order against the four backgrounds this genotype has been studied on. X marks a step reported present with a direct readout, – a step looked for and reported absent or unchanged, ? a step never measured in that strain.</figcaption>
+</figure>
+<h3 id="finding-2-a-third-of-the-full-texts-name-no-background-and-some-contradict-their-own-stock-number"><i class="fa-magnifying-glass"></i> Finding 2. A third of the full texts name no background, and some contradict their own stock number</h3>
+<p>I sampled 298 PubMed Central full texts containing "5xFAD", drawn by relevance from 8,786 PMC hits, and scanned each for strain identifiers.</p>
+<table>
+<thead>
+<tr>
+<th>what the full text contains</th>
+<th>papers</th>
+<th>share of 298</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a stock number, an RRID or formal nomenclature</td>
+<td>144</td>
+<td>48%</td>
+</tr>
+<tr>
+<td>B6;SJL or C57BL/6 x SJL described in words</td>
+<td>103</td>
+<td>35%</td>
+</tr>
+<tr>
+<td>the words "congenic" or "backcross"</td>
+<td>50</td>
+<td>17%</td>
+</tr>
+<tr>
+<td>cites MMRRC:034848-JAX or JAX:008730</td>
+<td>68</td>
+<td>23%</td>
+</tr>
+<tr>
+<td>cites MMRRC:034840-JAX or JAX:006554</td>
+<td>78</td>
+<td>26%</td>
+</tr>
+<tr>
+<td>nomenclature <code>B6.Cg-Tg(...)</code></td>
+<td>13</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>nomenclature <code>B6SJL-Tg(...)</code></td>
+<td>11</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>any mention of C57BL/6</td>
+<td>178</td>
+<td>60%</td>
+</tr>
+<tr>
+<td><strong>no stock number, no nomenclature, no background word anywhere</strong></td>
+<td><strong>89</strong></td>
+<td><strong>30%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The sample is biased toward open-access, methods-rich papers, so 48% is an optimistic estimate against the repository harvest's 913 of 9,923 (9%). Both numbers carry the same conclusion: the common name 5XFAD identifies a genotype, not a strain.</p>
+<p>Two papers contradict themselves, both quoted from full text. <a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a> writes "5xFAD mice (12 of each sex) (B6SJL‐Tg [APPSwFlLon, PSEN1<em>M146L</em>L286V] 6799Vas/Mmjax, Jackson Laboratories; stock no: 34848‐JAX)", pairing mixed-strain nomenclature with the congenic stock number. <a href="https://pubmed.ncbi.nlm.nih.gov/40537856/">PMID: 40537856</a> writes "the (C57BL/6 × SJL) F1 strain of origin for 5xFAD mice (MMRRC Strain #034848-JAX)" in a paper that elsewhere correctly identifies 034848-JAX as the C57BL/6J backcross. Neither is resolved here. A stock number printed beside a strain name is not self-validating.</p>
+<figure><img alt="Strain placement across 298 PubMed Central full texts naming 5xFAD. Counts of papers carrying a stock number or RRID, formal nomenclature, a background stated in words, or no background information of any kind." src="file:///agent/jobs/88a5668a-97c9-4d64-9675-53813f222335/provenance/plot_2.png" /><figcaption>Strain placement across 298 PubMed Central full texts naming 5xFAD. Counts of papers carrying a stock number or RRID, formal nomenclature, a background stated in words, or no background information of any kind.</figcaption>
+</figure>
+<h3 id="finding-3-parent-of-origin-changes-plaque-burden-two-fold-and-it-is-confounded-with-background"><i class="fa-clock"></i> Finding 3. Parent of origin changes plaque burden two-fold, and it is confounded with background</h3>
+<p>Sasmita et al. 2025 (<a href="https://pubmed.ncbi.nlm.nih.gov/39837326/">PMID: 39837326</a>) quantified plaque burden by light-sheet microscopy: "Using quantitative light-sheet microscopy, we found that paternal inheritance of the transgene led to a 2-fold higher plaque burden compared with maternal inheritance, a finding consistent across multiple 5xFAD colonies." The mechanism offered sits at the expression step: "Immunoblotting suggested that transgenic inheritance modulates transgenic protein expression, potentially due to genomic imprinting of the Thy1.2 promoter." And the reporting problem: "Surprisingly, fewer than 20% of 5xFAD studies report breeding schemes, suggesting that this factor might confound previous findings."</p>
+<p>The confound with background is structural. MMRRC:034840-JAX is maintained by backcrossing carriers to B6SJLF1 every generation; MMRRC:034848-JAX is maintained on C57BL/6J. Two concrete examples of opposite transmission in the literature: Forner 2021 on the congenic crossed carriers "with C57BL/6 J (Jackson Laboratory, ME) females" (full text), so the transgene came from the father in that cohort relative to the dam's contribution of background; Sadleir and Vassar maintained their mixed colony "by crossing transgene-positive males with B6/SJL F1 hybrid females" (full text), also paternal. A 2-fold plaque difference from breeding direction alone is larger than most cross-study background contrasts anyone would draw. Any cross-study comparison of plaque burden between the two strains that does not control transmission direction is unsafe.</p>
+<h3 id="finding-4-two-documented-strain-differences-sit-in-the-measurement-not-in-the-mechanism"><i class="fa-microscope"></i> Finding 4. Two documented strain differences sit in the measurement, not in the mechanism</h3>
+<p><strong>Retinal degeneration alleles.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/40537856/">PMID: 40537856</a> sets this out for both strains, from full text. Of the mixed strain: it "is maintained by backcrossing transgenic animals to a B6SJLF1 hybrid, resulting in progeny that may be heterozygous, homozygous or Wt for these alleles". Of the congenic: it "is known to lack Pde6b RD1 and is supplied with a guarantee that mice are Wt for Pde6b RD8, Agouti and Tyr_c2j". Their own practice: "Mice were genotyped to exclude the retinal degeneration alleles Pde6b rd1, Pde6brd8, Agouti, Tyr and Oca2." <a href="https://pubmed.ncbi.nlm.nih.gov/30353643/">PMID: 30353643</a>, on MMRRC:034840-JAX, reports whisker exploration affected by sex and by retinal degeneration, which is the confound realised in a behavioural readout.</p>
+<p><strong>Age-related hearing loss.</strong> Su et al. 2026 (<a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a>) took the congenic by stock number, full text: "obtained from Jackson Laboratory (Cat #008730, MMRRC Strain #034848-JAX, B6.Cg-Tg(APPSwFlLon,PSEN1<em>M146L</em>L286V)6799Vas/Mmjax)", and crossed in the wild-type <em>Cdh23</em> allele from CBA/CaJ. Abstract: "In this study, we developed Ahl-corrected C57BL/6-background 5xFAD mice (referred to as FAD2), an AD mouse model suitable for precise assessment of auditory function, along with their wildtype littermates (WT2)." Only after correction did a genotype-specific auditory phenotype resolve: corrected wild-type littermates held stable ABR thresholds from 3-4 to 9-10 months at 8, 16 and 32 kHz, while carriers showed threshold elevation at 9-10 months, worse at high frequency and in females, with wave I amplitude already elevated at 32 kHz at 3-4 months and startle reduced from 6-7 months. Abstract: "Notably, hearing impairments at 9-10 months were not associated with sensory hair cell loss or brain amyloid deposition but correlated with early wave I amplitude elevations."</p>
+<p>The auditory case shows the converse of the retinal one. The Ahl allele was producing a false negative, masking a real genotype effect, rather than a false positive.</p>
+<h3 id="finding-5-5xfad-suppresses-cerebral-amyloid-angiopathy-and-reaches-glucose-hypometabolism-late"><i class="fa-circle-xmark"></i> Finding 5. 5XFAD suppresses cerebral amyloid angiopathy, and reaches glucose hypometabolism late</h3>
+<p>Xu et al. 2014 (<a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a>) crossed Tg-5xFAD to Tg-SwDI, the CAA model distributed as MMRRC:034843: "Tg-SwDI/Tg-5xFAD mice were devoid of microvascular amyloid, the prominent pathology of Tg-SwDI mice, but exhibited larger parenchymal amyloid plaques compared with Tg-5xFAD mice." The larger deposits carried "a higher loss of cortical neurons and elevated activated microglia". The mechanism offered is seeding competition: "Non-mutated Aβ fibril seeds promoted CAA mutant Aβ fibril formation in vitro", and labelled CAA-mutant peptide injected into hippocampus accumulated on pre-existing parenchymal deposits.</p>
+<p>Macdonald et al. 2014 (<a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a>) ran 18F-FDG PET on the mixed strain, placed by stock number in full text: "male transgenic hemizygous 5XFAD mice (B6SJL-Tg (APPSwFlLon, PSEN1<em>M146L</em> L286V) 6799Vas/Mmjax, Stock Number: 006554-JAX)". Abstract: "The 5XFAD mice demonstrated significantly reduced brain (18)FDG uptake at 13 months relative to wild-type controls but not in younger mice, despite substantial β- amyloid plaque deposition." Males only, at 2, 5 and 13 months, with purchased C57BL/6J x SJL/J F1 wild-types (JAX:100012) as controls rather than littermates.</p>
+<p>The Cerebral Amyloid Angiopathy and Vessel Wall Fragility nodes should not be linked to this genotype. The Cerebral Glucose Hypometabolism node is reached, but it lags deposition by many months, which inverts the human temporal order.</p>
+<h3 id="finding-6-transgene-dosage-moves-onset-by-months-and-it-was-shown-on-the-congenic"><i class="fa-chart-line"></i> Finding 6. Transgene dosage moves onset by months, and it was shown on the congenic</h3>
+<p>Richard et al. 2015 (<a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>) bred the array to homozygosity. MGI records two genotypes from this paper, MGI:5755043 (<code>B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas</code>) and MGI:5755045 (the distributed strain, MMRRC:034848-JAX), so the work sits on the C57BL/6J congenic. From the abstract: "We demonstrate that these mice develop a robust age-dependent motor phenotype and spatial reference memory deficits when bred to homozygosity, leading to a strongly reduced age of onset of behavioral symptoms." On intraneuronal Abeta: "From six weeks on, intraneuronal Aβ could be detected which was much more abundant in homozygous mice." On behaviour: "The same gene-dosage effect was seen on memory and motor deficits", and "While at 2 months of age neither heterozygous nor homozygous 5XFAD mice show any neurological phenotype except for alterations in anxiety behavior, at 5 months they were clearly evident." Linking the two: "the aggravated spatial memory and spatial reference memory deficits of the homozygous mice correlated with the elevated soluble and insoluble Aβ levels."</p>
+<p>Two consequences. The Amyloid-beta Misfolding and Soluble Oligomer Formation node is reached on the congenic at six weeks, which matches the 1.5 months the catalogue records give for the mixed strain, so the published congenic data do not support the "not as robust" claim at that node. And copy number moves onset further than any demonstrated background effect, while being a property of the colony rather than of the background.</p>
+<h3 id="finding-7-the-trem2-s148e-claim-has-no-publication-behind-it"><i class="fa-circle-question"></i> Finding 7. The Trem2 S148E claim has no publication behind it</h3>
+<p>A PubMed Central full-text search for "S148E" together with Trem2 or TREM2 returned exactly one paper, PMC12152157 (<a href="https://pubmed.ncbi.nlm.nih.gov/40494894/">PMID: 40494894</a>). That paper studies APOE3 and APOE4 knock-in mice and carries no 5XFAD transgene. Its only mention is a methods sentence citing the vendor page: "We genotyped a subset of the utilized mice for known alleles reported in the 5xFAD mouse strain, Cdh23-ahl, Pde6b-rd1, and Trem2-S148E, that could affect auditory, visual, and inflammatory measurement [See: https://www.jax.org/strain/006554 ], respectively", with the result "All animals tested (n = 16; 4 per experimental group) were homozygous for wild-type alleles." Searches for SJL together with Trem2 and 5xFAD in PMC returned no hits.</p>
+<p>No publication measures microglial activation, plaque burden or any other readout in 5XFAD carriers stratified by <em>Trem2</em> S148E genotype. This matters more than an ordinary gap, because <em>Trem2</em> is a microglial gene and the Microglial Activation and Neuroinflammation node is where a named mechanistic difference between the two MMRRC strains would be expected. The variant has been asserted and never tested.</p>
+<hr />
+<h2 id="1-which-strain-is-each-paper-about">1. Which strain is each paper about?</h2>
+<h3 id="11-the-strains-and-the-papers-placed-on-each">1.1 The strains, and the papers placed on each</h3>
+<p><strong>MMRRC:034840-JAX, <code>B6;SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax</code>, RRID:MMRRC_034840-JAX, equivalent JAX:006554 (RRID:IMSR_JAX:006554).</strong></p>
+<table>
+<thead>
+<tr>
+<th>paper</th>
+<th>placed by</th>
+<th>the sentence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a></td>
+<td>stock number</td>
+<td>"male transgenic hemizygous 5XFAD mice (B6SJL-Tg (APPSwFlLon, PSEN1<em>M146L</em> L286V) 6799Vas/Mmjax, Stock Number: 006554-JAX)" (full text)</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24709310/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24709310" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24709310</a></td>
+<td>nomenclature, via MGI</td>
+<td>MGI:5604616 records the background as <code>B6SJL-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax</code></td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30353643/">PMID: 30353643</a></td>
+<td>stock number</td>
+<td>cites RRID:MMRRC_034840-JAX</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41932564/" rel="noopener noreferrer" title="Visit PubMed page for PMID 41932564" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>41932564</a></td>
+<td>stated</td>
+<td>title and text give B6SJLF1/J</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30315100/">PMID: 30315100</a></td>
+<td>stated</td>
+<td>"5XFAD mice were generated as described previously and maintained by crossing transgene-positive males with B6/SJL F1 hybrid females (The Jackson Laboratory)" (full text; abstract not retrievable through the search tool)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>MMRRC:034848-JAX, <code>B6.Cg-Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas/Mmjax</code>, RRID:MMRRC_034848-JAX, equivalent JAX:008730 (RRID:IMSR_JAX:008730). C57BL/6J congenic.</strong></p>
+<table>
+<thead>
+<tr>
+<th>paper</th>
+<th>placed by</th>
+<th>the sentence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a></td>
+<td>stock number</td>
+<td>"Female congenic C57BL/6J mice hemizygous for the dominant 5XFAD transgene ... were obtained from The Jackson Laboratory (JAX MMRRC Stock No: 34848-JAX)" (full text)</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a></td>
+<td>stock number, nomenclature</td>
+<td>"5xFAD hemizygous (B6.Cg-Tg(APPSwFlLon,PSEN1<em>M146L</em>L286V)6799Vas/Mmjax, Stock number 34848-JAX, MMRRC) and its wildtype littermates were produced by crossing or IVF procedures with C57BL/6 J (Jackson Laboratory, ME) females" (full text)</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a></td>
+<td>stock number</td>
+<td>"obtained from Jackson Laboratory (Cat #008730, MMRRC Strain #034848-JAX, B6.Cg-Tg(APPSwFlLon,PSEN1<em>M146L</em>L286V)6799Vas/Mmjax)" (full text)</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40537856/">PMID: 40537856</a></td>
+<td>stock number</td>
+<td>chose this strain for its allele guarantee, quoted in section 3</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a></td>
+<td>nomenclature, via MGI</td>
+<td>MGI:5755043 and MGI:5755045; this placement rests on the MGI record, not on a sentence I read in the paper</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/39266475/" rel="noopener noreferrer" title="Visit PubMed page for PMID 39266475" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>39266475</a></td>
+<td>nomenclature, via MGI</td>
+<td>MGI:8161062 records the distributed strain</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The originating colony, mixed C57BL/6 x SJL.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a> (Oakley 2006) is the originating publication. MGI genotype record MGI:3693295 records the background as <code>involves: C57BL/6 * SJL</code>. The PMC record for this paper (PMC6674618) returned a 3,456-character stub rather than full text, so quantitative detail is taken from the stored abstract.</p>
+<p><strong>Laboratory backcrosses and mixed colonies recorded by MGI</strong>, strains no repository distributes:</p>
+<table>
+<thead>
+<tr>
+<th>MGI genotype</th>
+<th>background as MGI records it</th>
+<th>paper</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MGI:5051941</td>
+<td><code>involves: 129S4/SvJae * C57BL/6 * SJL</code></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/21356380/" rel="noopener noreferrer" title="Visit PubMed page for PMID 21356380" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>21356380</a></td>
+</tr>
+<tr>
+<td>MGI:5559228</td>
+<td><code>involves: C57BL/6 * C57BL/6J * CBA * SJL</code></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24076100/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24076100" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24076100</a></td>
+</tr>
+<tr>
+<td>MGI:5560912</td>
+<td><code>involves: C57BL/6 * SJL</code></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24725413/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24725413" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24725413</a></td>
+</tr>
+<tr>
+<td>MGI:6257021</td>
+<td><code>involves: C57BL/6 * C57BL/6J * SJL</code></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/28806762/" rel="noopener noreferrer" title="Visit PubMed page for PMID 28806762" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>28806762</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>The BXD F1 panel, 28 isogenic backgrounds.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a> crossed MMRRC:034848-JAX females to males of 28 BXD strains. Each AD-BXD F1 is a distinct strain carrying this genotype, isogenic within strain, none distributed by a repository. This is the largest set of backgrounds the genotype has been placed on.</p>
+<p><strong>An Ahl-corrected congenic.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a> crossed MMRRC:034848-JAX to B6.CBACa-Cdh23<sup>CBA/CaJ</sup>/Kjn (JAX:010615) to replace the C57BL/6J hearing-loss allele. The cross removes a background variant rather than adding a mutant allele, so by the brief's rule it belongs in section 3 and here, not only in section 6.</p>
+<h3 id="12-papers-that-used-more-than-one-background-in-the-same-study">1.2 Papers that used more than one background in the same study</h3>
+<p>Ten PMC full texts cite both stock numbers. Three matter.</p>
+<p><i class="fa-circle-check"></i> <strong><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a> (Neuner 2019).</strong> One genotype, 29 backgrounds, one protocol, one laboratory. The only true multi-background experiment in this genotype.</p>
+<p><i class="fa-scale-balanced"></i> <strong><a href="https://pubmed.ncbi.nlm.nih.gov/41093842/">PMID: 41093842</a> (2025, microglial depletion).</strong> Two cohorts on two backgrounds in one paper, confounded by intervention: a pharmacological PLX5622 cohort on B6SJL and a genetic Csf1r-FIRE cohort on B6. Its background claim is an assertion, from full text: "It is well-established that 5xFAD mice develop Aβ pathology faster and more dramatically in the B6SJL background (pharmacological cohort) compared to B6 (genetic cohort), and that females develop a more aggressive pathology than males." No citation is given for "well-established" and no head-to-head numbers are shown.</p>
+<p><i class="fa-triangle-exclamation"></i> <strong><a href="https://pubmed.ncbi.nlm.nih.gov/40742807/">PMID: 40742807</a> (2025).</strong> Obtained both strains, from full text: "Mouse strains B6SJL-Tg(APPSwFlLon,PSEN1<em>M146L</em>L286V)6799Vas/Mmjax (RRID: MMRRC_034840-JAX) and B6.Cg-Tg(APPSwFlLon,PSEN1<em>M146L</em>L286V)6799Vas/Mmjax (RRID: MMRRC_034848-JAX) were obtained from the NIH-funded MMRRC". The cohorts (17 carriers, 17 wild-type, plus a separate 11 and 6) are not broken down by strain, so the backgrounds appear to be pooled. This paper had the material for the missing head-to-head and did not report one.</p>
+<p>The remaining seven, and most of the 25 the harvest flagged, cite both numbers in a reagents list, a review table or a resource table.</p>
+<h3 id="13-allele-identifiers">1.3 Allele identifiers</h3>
+<p>The transgene is MGI:3693208, <code>Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas</code>, as given in the brief and in the MGI genotype records quoted above. I did not query MGI directly, so no further MGI allele identifier is asserted. The MGI genotype identifiers used throughout are quoted from the brief's harvest summary.</p>
+<hr />
+<h2 id="2-what-the-allele-does">2. What the allele does</h2>
+<p><strong>Construction.</strong> One co-integrated transgene array carrying two human transgenes: <em>APP</em> with the Swedish, Florida and London mutations, and <em>PSEN1</em> with M146L and L286V. <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a> is the originating publication: "we generated APP/PS1 double transgenic mice that coexpress five FAD mutations (5XFAD mice) and additively increase Abeta42 production." The exact codon positions are given in that paper; the PMC record returned a stub rather than full text in this run, so I do not reproduce residue numbering I did not read.</p>
+<p><strong>Promoter.</strong> A Thy1 mini-gene drives both transgenes. Forner 2021 states it from full text and ties it to the sex difference: "we show a sex difference with female mice developing pathology prior to male mice; this is explained by increased expression of the Thy1 promoter used to drive the transgenes in this model which has an estrogen response element ... resulting in generation of higher levels of Aβ" (<a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a>).</p>
+<p><i class="fa-circle-question"></i> <strong>Insertion site and copy number. The literature is empty.</strong> A PubMed search for 5xFAD transgene insertion site returned one unrelated paper. A PMC search for <code>("5xFAD" OR "Tg6799") AND ("integration site" OR "insertion site" OR "transgene insertion")</code> returned ten hits, none on point. The congenic's MMRRC quality-control summary reports residual donor genome on chromosome 3; that is a repository record. No publication describes the insertion site or attributes a phenotype to insertional disruption rather than to the transgene products.</p>
+<p><strong>Zygosity in maintenance.</strong> Both distributed strains are maintained hemizygous, and the papers that state zygosity say hemizygous (<a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a>, all full text). Homozygotes have been made and characterised (<a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>).</p>
+<p><strong>Gain of function.</strong> The array is a gain-of-function overexpression allele, dominant in that hemizygous carriers develop the full phenotype. From <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a>: "5XFAD mice generate Abeta42 almost exclusively and rapidly accumulate massive cerebral Abeta42 levels."</p>
+<p><strong>Does the allele itself carry a phenotype?</strong> The transgene products are the phenotype, so the question does not separate cleanly. No paper found attributes any readout to the insertion event. What is documented is a dose effect of the array (<a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>) and a parent-of-origin effect on its expression (<a href="https://pubmed.ncbi.nlm.nih.gov/39837326/">PMID: 39837326</a>).</p>
+<hr />
+<h2 id="3-background-zygosity-and-the-other-factors-that-move-the-result">3. Background, zygosity and the other factors that move the result</h2>
+<h3 id="31-what-has-to-be-done-to-the-animal">3.1 What has to be done to the animal</h3>
+<p>Nothing. The phenotype is constitutive and age-driven, and the independent variable is age. Anything requiring a cross, a drug, a diet or an immunisation is in section 6.</p>
+<h3 id="32-the-mmrrc-not-as-robust-claim">3.2 The MMRRC "not as robust" claim</h3>
+<p><i class="fa-circle-question"></i> Both catalogue records state that it has been the observation of the MMRRC that the amyloid phenotype is "not as robust" on the C57BL/6J congenic as on the B6SJL hybrid. <strong>This is a repository record with no publication behind it.</strong> PMC searches combining 5xFAD with B6SJL, congenic and amyloid burden returned no head-to-head comparison. The nearest thing in the literature is the uncited assertion in <a href="https://pubmed.ncbi.nlm.nih.gov/41093842/">PMID: 41093842</a> quoted in section 1.2, whose two cohorts also differ by intervention.</p>
+<p>Two published results sit awkwardly with the claim without refuting it. Richard 2015 on the congenic reports intraneuronal Abeta "From six weeks on", the same onset the records give for the mixed strain. Neuner 2019 on the congenic parent reports "moderate-to-high levels of Aβ42". Neither is a head-to-head test. The statement a curator can defend is that the claim is untested.</p>
+<h3 id="33-pde6b-rd1-and-the-other-retinal-alleles">3.3 Pde6b rd1 and the other retinal alleles</h3>
+<p>Quoted in finding 4. I found no paper that genotypes for rd1 on the mixed background and then reports a maze or visual result stratified by it. Every spatial-learning result on MMRRC:034840-JAX that does not state rd1 genotyping carries this confound unaddressed.</p>
+<h3 id="34-cdh23-ahl-and-a-cross-made-to-remove-it">3.4 Cdh23 Ahl, and a cross made to remove it</h3>
+<p>Quoted in finding 4. The same full text notes that homozygous 5xFAD-Cdh/Cdh mice showed increased fragility and early death. Before correction the C57BL/6J background masked a real genotype effect.</p>
+<h3 id="35-trem2-s148e">3.5 Trem2 S148E</h3>
+<p>Quoted in finding 7. No study tests it in carriers.</p>
+<h3 id="36-other-sjl-derived-alleles">3.6 Other SJL-derived alleles</h3>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/40537856/">PMID: 40537856</a> names <em>Pde6b</em> rd1, <em>Pde6b</em> rd8, <em>Agouti</em>, <em>Tyr</em> and <em>Oca2</em> as alleles genotyped out, which covers the retinal and pigmentation group. I found no study that tests a motor or immune SJL-derived variant in 5XFAD carriers.</p>
+<h3 id="37-parent-of-origin">3.7 Parent of origin</h3>
+<p>Quoted in finding 3. Shown across multiple 5xFAD colonies; the paper does not separate the effect by MMRRC strain, so it has not been tested as a background-by-transmission interaction.</p>
+<h3 id="38-sex-and-transgene-dosage">3.8 Sex and transgene dosage</h3>
+<p><strong>Sex.</strong> On the congenic, Forner 2021 reports females developing pathology before males, attributed to the estrogen response element in the Thy1 promoter. Su 2026 reports the auditory threshold shift worse in females on the Ahl-corrected congenic. On the BXD panel, Neuner 2019 found the previously reported sex difference in transgene expression was not reproduced, from full text: "suggesting that sex-specific effects may vary across genetic backgrounds". A sex difference shown on one background has not been shown on the other.</p>
+<p>The field's sex practice is poor. <a href="https://pubmed.ncbi.nlm.nih.gov/41408378/" rel="noopener noreferrer" title="Visit PubMed page for PMID 41408378" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>41408378</a> (2026) surveyed the 5xFAD literature: male-only studies 29%, both sexes combined without analysis 24%, fewer than 12% analysing sex as a variable, with a male-only to female-only ratio of roughly 2:1 unchanged over two decades. It notes that "studies have shown that brain sex steroid hormone levels as well as breeding strategy are highly likely to influence transgene expression in the 5xFAD line".</p>
+<p><strong>Dosage.</strong> Quoted in finding 6. MGI annotated from <a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>, as labels: abnormal posture, abnormal spatial reference memory, amyloid beta deposits, axonal spheroids, cachexia, decreased anxiety-related response, decreased body weight, decreased litter size, impaired balance, impaired coordination, impaired spatial learning, impaired swimming, limb grasping, paresis, pup cannibalization. MP identifiers were not looked up.</p>
+<h3 id="39-controls">3.9 Controls</h3>
+<p>The control differs between studies and it matters on a mixed background. Forner 2021 used wild-type littermates on the congenic. Macdonald 2014 used purchased C57BL/6J x SJL/J F1 wild-types (JAX:100012) on the mixed strain, so part of the carrier-control difference is a background difference. <a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a> purchased carriers at 8 weeks and used purchased C57BL/6 (JAX:000664) controls, a background mismatch as well as a littermate mismatch.</p>
+<h3 id="310-penetrance-variability-and-cohort-size">3.10 Penetrance, variability and cohort size</h3>
+<p>Penetrance of amyloid deposition is reported as complete in carriers at the ages studied; no paper found reports a non-depositing carrier. Between-animal variability is partitioned quantitatively only in the BXD panel. Cohort sizes behind the main findings: Neuner 2019, 23 AD-BXD strains with 153 residual degrees of freedom in the Abeta1-42 model; Forner 2021, LTP from 5 females and 5 males per genotype at 4, 8 and 12 months; Macdonald 2014, males only at 2, 5 and 13 months; <a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a>, 12 of each sex.</p>
+<hr />
+<h2 id="4-the-phenotype-catalogue-by-strain">4. The phenotype catalogue, by strain</h2>
+<p><code>Mixed</code> means <code>B6;SJL-Tg(...)Vas/Mmjax</code>, MMRRC:034840-JAX. <code>Congenic</code> means <code>B6.Cg-Tg(...)Vas/Mmjax</code>, MMRRC:034848-JAX.</p>
+<h3 id="41-intraneuronal-abeta-42-and-soluble-abeta">4.1 Intraneuronal Abeta-42 and soluble Abeta</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed / originating colony</th>
+<th>congenic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>"Intraneuronal Abeta42 accumulates in 5XFAD brain starting at 1.5 months of age (before plaques form), is aggregated (as determined by thioflavin S staining)"</td>
+<td>"From six weeks on, intraneuronal Aβ could be detected which was much more abundant in homozygous mice"</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Amyloid-beta Misfolding and Soluble Oligomer Formation</td>
+<td>Amyloid-beta Misfolding and Soluble Oligomer Formation</td>
+</tr>
+<tr>
+<td>level</td>
+<td>cellular</td>
+<td>cellular</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>Abeta-42 immunohistochemistry, thioflavin-S</td>
+<td>Abeta immunohistochemistry; soluble and insoluble Abeta ELISA</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>involves: C57BL/6 * SJL</code> (MGI:3693295)</td>
+<td><code>B6.Cg-Tg(...)6799Vas/Mmjax</code> (MGI:5755045)</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+<td>nomenclature, via MGI</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>increased</td>
+<td>increased, and further with transgene dose</td>
+</tr>
+<tr>
+<td>value</td>
+<td>onset 1.5 months</td>
+<td>onset 6 weeks; homozygotes "much more abundant"</td>
+</tr>
+<tr>
+<td>age</td>
+<td>from 1.5 months</td>
+<td>6 weeks to 5 months</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>not stated in abstract</td>
+<td>not stated in abstract</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+<td>hemizygous and homozygous compared</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+<td>non-carrier littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a></td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-circle-check"></i> <strong>Verdict: <code>consistent across backgrounds</code>.</strong> Measured on the originating mixed colony and on the congenic, same direction, essentially the same onset. The comparison is <code>cross-study</code>, so it is a lead and not proof of equivalence: no single study measured intraneuronal or soluble Abeta-42 on both backgrounds at matched ages with one assay.</p>
+<h3 id="42-fibrillar-plaque-deposition-and-cortical-accumulation">4.2 Fibrillar plaque deposition and cortical accumulation</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed / originating colony</th>
+<th>congenic</th>
+<th>BXD F1 panel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>"Amyloid deposition (and gliosis) begins at 2 months and reaches a very large burden, especially in subiculum and deep cortical layers"</td>
+<td>plaque pathology across the lifespan, female-first</td>
+<td>human Abeta1-42 varies by background strain</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Fibrillar Amyloid-beta Plaque Formation and Deposition</td>
+<td>Fibrillar Amyloid-beta Plaque Formation and Deposition</td>
+<td>Progressive Cortical Amyloid Accumulation</td>
+</tr>
+<tr>
+<td>level</td>
+<td>tissue</td>
+<td>tissue</td>
+<td>tissue</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>thioflavin-S and Abeta immunohistochemistry</td>
+<td>immunohistochemistry, biochemistry, RNA-seq</td>
+<td>human Abeta1-42 brain ELISA</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>involves: C57BL/6 * SJL</code></td>
+<td>"congenic C57BL/6 J strain background"</td>
+<td>congenic dam x 28 BXD sires</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+<td>stock number</td>
+<td>stock number (the dam)</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>increased</td>
+<td>increased</td>
+<td>increased, modified by background</td>
+</tr>
+<tr>
+<td>value</td>
+<td>onset 2 months</td>
+<td>onset earlier in females</td>
+<td>strain F(22,153) = 2.0, p = 0.01; age F(1,153) = 128.0, p &lt; 0.001</td>
+</tr>
+<tr>
+<td>age</td>
+<td>from 2 months</td>
+<td>4, 8, 12, 18 months</td>
+<td>2 ages, 23 strains</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>not stated in abstract</td>
+<td>both</td>
+<td>both</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+<td>wild-type littermates</td>
+<td>non-carrier F1 littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a></td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-chart-column"></i> <strong>Verdict: <code>differs by background</code>, in magnitude, <code>head-to-head</code>, cause <code>background, unspecified</code> and localised by the authors to segregating natural variants.</strong> The difference sits <strong>in the mechanism</strong>, because the step upstream (transgene transcription) was measured on the same animals and was unchanged. The two MMRRC strains have never been compared at this node.</p>
+<h3 id="43-transgene-expression">4.3 Transgene expression</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>BXD F1 panel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>transgene transcription does not vary with background, age or sex</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Increased APP Substrate Dosage</td>
+</tr>
+<tr>
+<td>level</td>
+<td>molecular</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>hippocampal RNA-seq reads aligned to the mutated human <em>APP</em> and <em>PSEN1</em> sequences</td>
+</tr>
+<tr>
+<td>background</td>
+<td>congenic dam x 28 BXD sires</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>age</td>
+<td>two ages</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>both</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>within-panel comparison across strains</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a></td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-circle-check"></i> <strong>Verdict: <code>one background panel only</code>, and within it <code>compared and the same</code>.</strong> This is the single most important negative in the report. It licenses every downstream background difference in the panel to be read as the background acting on the mechanism. It has not been measured on the B6;SJL strain, so the licence does not extend to cross-study contrasts between the two MMRRC strains.</p>
+<h3 id="44-microglial-activation-and-neuroinflammation">4.4 Microglial activation and neuroinflammation</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed / originating colony</th>
+<th>congenic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>gliosis from 2 months; MGI annotated astrocytosis, brain inflammation, increased microglial cell activation</td>
+<td>microglial and inflammatory transcriptional response</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Microglial Activation and Neuroinflammation</td>
+<td>Microglial Activation and Neuroinflammation</td>
+</tr>
+<tr>
+<td>level</td>
+<td>cellular / tissue</td>
+<td>cellular / molecular</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>GFAP and microglial immunohistochemistry</td>
+<td>immunohistochemistry and RNA-seq (GEO GSE168137)</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>involves: C57BL/6 * SJL</code></td>
+<td>congenic C57BL/6J</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>increased</td>
+<td>increased</td>
+</tr>
+<tr>
+<td>age</td>
+<td>from 2 months</td>
+<td>4, 8, 12, 18 months</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>not stated</td>
+<td>both</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+<td>wild-type littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a>, MGI:3693295, MGI:5560912</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict: <code>consistent across backgrounds</code> in presence, <code>not compared</code> in magnitude.</strong> The obvious candidate cause for a difference, <em>Trem2</em> S148E, has never been genotyped in a carrier.</p>
+<h3 id="45-synaptic-loss">4.5 Synaptic loss</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed / originating colony</th>
+<th>congenic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>"Synaptic markers synaptophysin, syntaxin, and postsynaptic density-95 decrease with age in 5XFAD brain"</td>
+<td>impaired LTP and synaptic transmission</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Synaptic Loss</td>
+<td>Synaptic Loss</td>
+</tr>
+<tr>
+<td>level</td>
+<td>molecular</td>
+<td>circuit</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>synaptophysin, syntaxin, PSD-95 immunoblot</td>
+<td>field recordings, LTP</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>involves: C57BL/6 * SJL</code></td>
+<td>congenic C57BL/6J</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>decreased</td>
+<td>impaired</td>
+</tr>
+<tr>
+<td>value</td>
+<td>not given in abstract</td>
+<td>5 females and 5 males per genotype per age</td>
+</tr>
+<tr>
+<td>age</td>
+<td>age-dependent</td>
+<td>4, 8, 12 months</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+<td>wild-type littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>slice protocol only</td>
+<td>slice protocol only</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict: <code>consistent across backgrounds</code> in presence, <code>not compared</code> in magnitude.</strong> The two readouts are different assays at different levels, so even the direction agreement is weak evidence.</p>
+<h3 id="46-neuronal-loss-and-cortical-atrophy">4.6 Neuronal loss and cortical atrophy</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed / originating colony</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>"large pyramidal neurons in cortical layer 5 and subiculum are lost"</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Neuronal Loss and Cortical Atrophy</td>
+</tr>
+<tr>
+<td>level</td>
+<td>cellular</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>neuron counts</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>involves: C57BL/6 * SJL</code></td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>decreased</td>
+</tr>
+<tr>
+<td>age</td>
+<td>age-dependent; p25 elevated at 9 months</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/23316765/" rel="noopener noreferrer" title="Visit PubMed page for PMID 23316765" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>23316765</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/24655396/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24655396" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24655396</a></td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-triangle-exclamation"></i> <strong>Verdict: <code>one background only</code></strong>, the mixed C57BL/6 x SJL colony. MGI annotated "decreased cerebral cortex pyramidal cell number" and "neurodegeneration" from MGI:3693295. I found no stereological neuron count on MMRRC:034848-JAX. A curator may not currently attach neuron loss to the congenic strain.</p>
+<h3 id="47-cerebral-glucose-hypometabolism">4.7 Cerebral glucose hypometabolism</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>reduced brain FDG uptake, late, after plaques are established</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Cerebral Glucose Hypometabolism</td>
+</tr>
+<tr>
+<td>level</td>
+<td>tissue</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>18F-FDG PET</td>
+</tr>
+<tr>
+<td>background</td>
+<td>"B6SJL-Tg (APPSwFlLon, PSEN1<em>M146L</em> L286V) 6799Vas/Mmjax, Stock Number: 006554-JAX"</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>decreased</td>
+</tr>
+<tr>
+<td>value</td>
+<td>significant at 13 months, not at 2 or 5 months</td>
+</tr>
+<tr>
+<td>age</td>
+<td>2, 5, 13 months</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>males only</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>purchased C57BL/6J x SJL/J F1 (JAX:100012), not littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>anaesthesia and PET protocol</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a></td>
+</tr>
+<tr>
+<td>quote</td>
+<td>"The 5XFAD mice demonstrated significantly reduced brain (18)FDG uptake at 13 months relative to wild-type controls but not in younger mice, despite substantial β- amyloid plaque deposition."</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict: <code>one background only</code></strong>, MMRRC:034840-JAX, males only, non-littermate controls.</p>
+<h3 id="48-cerebral-amyloid-angiopathy">4.8 Cerebral amyloid angiopathy</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>the Tg-5xFAD arm of a bigenic study</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>no microvascular amyloid; parenchymal plaques instead</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Cerebral Amyloid Angiopathy</td>
+</tr>
+<tr>
+<td>level</td>
+<td>tissue</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>microvascular amyloid histology</td>
+</tr>
+<tr>
+<td>background</td>
+<td>not stated in the abstract</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>unplaced</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>single-transgenic Tg-5xFAD and Tg-SwDI arms</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>the Tg-SwDI cross, for the bigenic arm only</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a></td>
+</tr>
+<tr>
+<td>quote</td>
+<td>"Tg-SwDI/Tg-5xFAD mice were devoid of microvascular amyloid, the prominent pathology of Tg-SwDI mice, but exhibited larger parenchymal amyloid plaques compared with Tg-5xFAD mice."</td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-circle-xmark"></i> <strong>Verdict: <code>background unknown</code>, and the finding is an absence.</strong></p>
+<h3 id="49-tau">4.9 Tau</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed and congenic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>no neurofibrillary tangles reported</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Neurofibrillary Tangle Formation</td>
+</tr>
+<tr>
+<td>level</td>
+<td>cellular</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>tangle histology</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous and homozygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td>no primary paper found reporting tangles; tangle-bearing work needs the MAPT crosses in section 6 (<a href="https://pubmed.ncbi.nlm.nih.gov/23747045/" rel="noopener noreferrer" title="Visit PubMed page for PMID 23747045" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>23747045</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/24076100/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24076100" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24076100</a>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict: <code>consistent across backgrounds</code>, absent on both.</strong> <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a> reports "levels of the activation subunit of cyclin-dependent kinase 5, p25, are elevated significantly at 9 months in 5XFAD brain", which is a tau-kinase-pathway readout and not a tangle. No MGI annotation from any of the nine single-genotype records names a tau or tangle term.</p>
+<h3 id="410-retina">4.10 Retina</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed</th>
+<th>congenic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>abnormal retina, RPE, Bruch membrane and retinal pigmentation morphology</td>
+<td>retinal change separated from age-related change after excluding degeneration alleles</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>none in the dismech list</td>
+<td>none in the dismech list</td>
+</tr>
+<tr>
+<td>level</td>
+<td>tissue</td>
+<td>tissue</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>B6SJL-Tg(...)Vas/Mmjax</code> (MGI:5604616)</td>
+<td>MMRRC:034848-JAX</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>altered</td>
+<td>altered</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+<td>non-carrier littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24709310/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24709310" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24709310</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40537856/">PMID: 40537856</a></td>
+</tr>
+<tr>
+<td>quote</td>
+<td>MGI annotated abnormal Bruch membrane morphology, abnormal retina morphology, abnormal retina pigment epithelium morphology, abnormal retina pigmentation, amyloid beta deposits</td>
+<td>"Mice were genotyped to exclude the retinal degeneration alleles Pde6b rd1, Pde6brd8, Agouti, Tyr and Oca2."</td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-microscope"></i> <strong>Verdict: <code>differs by background</code>, <code>cross-study</code>, cause named: <em>Pde6b</em> rd1 and the other segregating retinal alleles. The difference sits <code>in the measurement</code>.</strong></p>
+<h3 id="411-hearing-and-acoustic-startle">4.11 Hearing and acoustic startle</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>Ahl-corrected congenic (FAD2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>age-dependent hearing impairment and reduced startle, independent of hair cell loss and brain amyloid</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>none in the dismech list</td>
+</tr>
+<tr>
+<td>level</td>
+<td>organism / circuit</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>ABR thresholds and wave I amplitude at 8, 16, 32 kHz; acoustic startle</td>
+</tr>
+<tr>
+<td>background</td>
+<td>MMRRC:034848-JAX crossed to B6.CBACa-Cdh23<sup>CBA/CaJ</sup>/Kjn (JAX:010615)</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>increased thresholds, increased early wave I amplitude, decreased startle</td>
+</tr>
+<tr>
+<td>value</td>
+<td>threshold elevation at 9-10 months, worse at high frequency and in females; wave I elevated at 32 kHz at 3-4 months; startle reduced from 6-7 months</td>
+</tr>
+<tr>
+<td>age</td>
+<td>3-4, 6-7, 9-10 months</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>both, female bias</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous; homozygotes showed fragility and early death</td>
+</tr>
+<tr>
+<td>control</td>
+<td>Ahl-corrected non-carrier littermates (WT2), stable thresholds across the same ages</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>the <em>Cdh23</em> correction cross</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a></td>
+</tr>
+<tr>
+<td>quote</td>
+<td>"Notably, hearing impairments at 9-10 months were not associated with sensory hair cell loss or brain amyloid deposition but correlated with early wave I amplitude elevations."</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verdict: <code>one background only</code></strong>, and a background that exists in neither MMRRC catalogue entry. On the uncorrected congenic the Ahl allele masks this phenotype, so the difference between corrected and uncorrected sits <code>in the measurement</code>.</p>
+<h3 id="412-behaviour-read-as-the-dementia-proxy">4.12 Behaviour read as the dementia proxy</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>mixed / originating colony</th>
+<th>congenic</th>
+<th>BXD F1 panel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>phenotype</td>
+<td>"5XFAD mice have impaired memory in the Y-maze"; MGI annotated impaired spatial learning, abnormal response to novel object, impaired contextual and cued conditioning</td>
+<td>spatial working memory and novel object deficits; 18-month open-field motor deficit</td>
+<td>onset age of working memory deficit varies by background</td>
+</tr>
+<tr>
+<td>mechanism step</td>
+<td>Progressive Dementia</td>
+<td>Progressive Dementia</td>
+<td>Progressive Dementia</td>
+</tr>
+<tr>
+<td>level</td>
+<td>organism</td>
+<td>organism</td>
+<td>organism</td>
+</tr>
+<tr>
+<td>readout / assay</td>
+<td>Y-maze, Morris water maze, novel object recognition, fear conditioning</td>
+<td>Y-maze, novel object recognition, open field</td>
+<td>contextual fear memory, working memory</td>
+</tr>
+<tr>
+<td>background</td>
+<td><code>involves: C57BL/6 * SJL</code></td>
+<td>MMRRC:034848-JAX</td>
+<td>28 isogenic BXD F1s</td>
+</tr>
+<tr>
+<td>background placed by</td>
+<td>nomenclature, via MGI</td>
+<td>nomenclature, via MGI (MGI:8161062)</td>
+<td>stock number</td>
+</tr>
+<tr>
+<td>direction</td>
+<td>impaired</td>
+<td>impaired</td>
+<td>impaired, background-dependent onset</td>
+</tr>
+<tr>
+<td>zygosity</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+<td>hemizygous</td>
+</tr>
+<tr>
+<td>control</td>
+<td>non-carrier littermates</td>
+<td>non-carrier littermates</td>
+<td>non-carrier F1 littermates</td>
+</tr>
+<tr>
+<td>intervention</td>
+<td>none</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>reference</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/24725413/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24725413" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24725413</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/39266475/" rel="noopener noreferrer" title="Visit PubMed page for PMID 39266475" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>39266475</a></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a></td>
+</tr>
+<tr>
+<td>quote</td>
+<td>"Finally, 5XFAD mice have impaired memory in the Y-maze."</td>
+<td>MGI annotated abnormal response to novel object, impaired spatial working memory</td>
+<td>"the B6 background appears to attenuate the impact of 5XFAD mutations on cognitive traits, despite moderate-to-high levels of Aβ42" (full text)</td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-brain"></i> <strong>Verdict: <code>differs by background</code>, in onset and magnitude, <code>head-to-head</code>, cause <code>background, unspecified</code> localised to segregating variants.</strong> Within the BXD panel the difference sits in the mechanism. For the two MMRRC strains specifically it <code>cannot be told apart</code>, because rd1 segregating on the mixed strain degrades maze performance and Ahl on the congenic degrades auditory cueing.</p>
+<h3 id="413-organism-level-readouts-reported-once-each">4.13 Organism-level readouts reported once each</h3>
+<ul>
+<li>Failure to gain weight from 8 months, most prominent in females, congenic (<a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a>, full text).</li>
+<li>Open-field motor deficits at 18 months, congenic (<a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a>, full text).</li>
+<li>Premature death, mixed backgrounds (MGI:5051941 from <a href="https://pubmed.ncbi.nlm.nih.gov/21356380/" rel="noopener noreferrer" title="Visit PubMed page for PMID 21356380" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>21356380</a>; MGI:5559228 from <a href="https://pubmed.ncbi.nlm.nih.gov/24076100/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24076100" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24076100</a>).</li>
+<li>Decreased litter size and pup cannibalization, homozygous congenic (MGI:5755045 from <a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>).</li>
+<li>Limb grasping, paresis, impaired balance and coordination, cachexia, abnormal posture, axonal spheroids, homozygous congenic (MGI:5755043, MGI:5755045).</li>
+<li>Decreased anxiety-related response, congenic (MGI:5755043).</li>
+</ul>
+<h3 id="414-phenotype-claims-that-exist-only-as-records">4.14 Phenotype claims that exist only as records</h3>
+<p><i class="fa-database"></i> These are database, repository or vendor statements, not literature.</p>
+<table>
+<thead>
+<tr>
+<th>claim</th>
+<th>source</th>
+<th>publication behind it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>amyloid phenotype "not as robust" on the congenic</td>
+<td>MMRRC catalogue records for 034848-JAX and 034840-JAX, attributed to the MMRRC's own observation</td>
+<td>none found</td>
+</tr>
+<tr>
+<td>intraneuronal Abeta-42 from 1.5 months on B6;SJL</td>
+<td>both catalogue records</td>
+<td>supported by <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a>, and consistent with <a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a> on the congenic</td>
+</tr>
+<tr>
+<td><em>Trem2</em> S148E segregating from SJL</td>
+<td>MMRRC record for 034840-JAX; JAX datasheet for 006554</td>
+<td>none found</td>
+</tr>
+<tr>
+<td>residual donor genome on chromosome 3 in the congenic</td>
+<td>the congenic's MMRRC quality-control summary</td>
+<td>none found</td>
+</tr>
+<tr>
+<td>"Neuropathology of 034848 and 034840"</td>
+<td>a MODEL-AD and Alzforum web document cited by PMC13464378</td>
+<td>it is a database-style record, not a paper</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5-what-was-looked-for-and-not-found">5. What was looked for and not found</h2>
+<table>
+<thead>
+<tr>
+<th>what</th>
+<th>where it was looked for</th>
+<th>result</th>
+<th>reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>neurofibrillary tangles</td>
+<td>every background</td>
+<td>not reported in any paper found</td>
+<td>no primary source</td>
+</tr>
+<tr>
+<td>cerebral amyloid angiopathy</td>
+<td>the Tg-5xFAD arm of a bigenic study, background unstated</td>
+<td>"devoid of microvascular amyloid"</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a></td>
+</tr>
+<tr>
+<td>ER stress</td>
+<td>the originating laboratory's mixed colony</td>
+<td>not elevated</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30315100/">PMID: 30315100</a>, full text; abstract not retrievable</td>
+</tr>
+<tr>
+<td>gut amyloidosis and GI dysfunction</td>
+<td>a cohort whose strain statement is self-contradictory</td>
+<td>"At 6 months, 5xFAD mice did not show significant changes in GI motility or synaptic neurotransmission in the small intestine or colon"; "Aβ accumulation was undetectable in the colonic myenteric plexus of 5xFAD mice"; "5xFAD AD mice are not a robust model to study amyloidosis in the gut"</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a>, full text</td>
+</tr>
+<tr>
+<td>FDG hypometabolism at young ages</td>
+<td>MMRRC:034840-JAX, 2 and 5 months</td>
+<td>absent despite substantial plaque deposition</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a></td>
+</tr>
+<tr>
+<td>sex difference in transgene expression</td>
+<td>the BXD panel</td>
+<td>not reproduced</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a>, full text</td>
+</tr>
+<tr>
+<td>hearing phenotype on the uncorrected congenic</td>
+<td>MMRRC:034848-JAX</td>
+<td>masked by Ahl; appears only after correction</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a></td>
+</tr>
+<tr>
+<td>transgene insertion site and copy number</td>
+<td>the literature</td>
+<td>empty</td>
+<td>searched, nothing found</td>
+</tr>
+<tr>
+<td>any test of <em>Trem2</em> S148E in carriers</td>
+<td>the literature</td>
+<td>empty</td>
+<td>searched, nothing found</td>
+</tr>
+<tr>
+<td>head-to-head comparison of the two MMRRC strains</td>
+<td>the literature</td>
+<td>empty</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40742807/">PMID: 40742807</a> obtained both and pooled them</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="6-interventions-and-rescue">6. Interventions and rescue</h2>
+<p>Kept out of the catalogue and out of the matrix.</p>
+<table>
+<thead>
+<tr>
+<th>cross or intervention</th>
+<th>what it added</th>
+<th>reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tg-SwDI bigenic</td>
+<td>CAA-mutant Abeta; suppressed microvascular amyloid, larger parenchymal plaques, more neuron loss, more activated microglia</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a></td>
+</tr>
+<tr>
+<td><em>Qpct</em> knockout and Thy1-QPCT transgene</td>
+<td>glutaminyl cyclase removed or added</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/21148560/" rel="noopener noreferrer" title="Visit PubMed page for PMID 21148560" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>21148560</a> (MGI:4941718, MGI:4941719)</td>
+</tr>
+<tr>
+<td><em>Apoa4</em> knockout</td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/21356380/" rel="noopener noreferrer" title="Visit PubMed page for PMID 21356380" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>21356380</a> (MGI:5051942)</td>
+</tr>
+<tr>
+<td>Tg(Thy1-MAPT*)30Schd</td>
+<td>human tau transgene</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24076100/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24076100" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24076100</a> (MGI:5559229)</td>
+</tr>
+<tr>
+<td><em>Cdk5r1</em> conditional (p35)</td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24725413/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24725413" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24725413</a> (MGI:5560900)</td>
+</tr>
+<tr>
+<td>Tg(Prnp-MAPT*P301S)PS19Vle</td>
+<td>P301S tau transgene</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/23747045/" rel="noopener noreferrer" title="Visit PubMed page for PMID 23747045" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>23747045</a> (MGI:5629689)</td>
+</tr>
+<tr>
+<td><em>Becn1</em> allele</td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/28806762/" rel="noopener noreferrer" title="Visit PubMed page for PMID 28806762" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>28806762</a> (MGI:6257020)</td>
+</tr>
+<tr>
+<td><em>Ms4a4a<em1Cmk></em></td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40843775/" rel="noopener noreferrer" title="Visit PubMed page for PMID 40843775" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>40843775</a> (MGI:8257821)</td>
+</tr>
+<tr>
+<td><em>Gga3</em> deletion</td>
+<td>BACE1 elevation, increased amyloid</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29391027/" rel="noopener noreferrer" title="Visit PubMed page for PMID 29391027" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>29391027</a></td>
+</tr>
+<tr>
+<td>PLX5622 and Csf1r-FIRE microglial depletion</td>
+<td>microglial lipid metabolism</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41093842/">PMID: 41093842</a></td>
+</tr>
+<tr>
+<td>TREM2-T96K knock-in</td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41109213/" rel="noopener noreferrer" title="Visit PubMed page for PMID 41109213" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>41109213</a></td>
+</tr>
+<tr>
+<td>EP2 receptor antagonist</td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34801055/" rel="noopener noreferrer" title="Visit PubMed page for PMID 34801055" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>34801055</a></td>
+</tr>
+<tr>
+<td>UMP, choline and fish oil diet</td>
+<td></td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/42073986/" rel="noopener noreferrer" title="Visit PubMed page for PMID 42073986" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>42073986</a></td>
+</tr>
+<tr>
+<td>anti-Abeta immunotherapies</td>
+<td>review</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40361247/" rel="noopener noreferrer" title="Visit PubMed page for PMID 40361247" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>40361247</a></td>
+</tr>
+<tr>
+<td><em>Cdh23</em> correction from CBA/CaJ</td>
+<td>removes Ahl; also evidence about the background, see section 3.4</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a></td>
+</tr>
+<tr>
+<td>BXD crosses</td>
+<td>28 isogenic backgrounds; also evidence about the background, see section 3</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="7-mechanism-links">7. Mechanism links</h2>
+<h3 id="71-the-matrix">7.1 The matrix</h3>
+<p>Rows are the 15 nodes of Early-Onset Autosomal Dominant Alzheimer Disease (MONDO:0015140) in cascade order. <code>X</code> present with a direct readout, <code>–</code> looked for and reported absent or unchanged, <code>?</code> never measured. No cell is empty.</p>
+<table>
+<thead>
+<tr>
+<th>mechanistic phenotype</th>
+<th>B6;SJL MMRRC:034840-JAX</th>
+<th>C57BL/6J congenic MMRRC:034848-JAX</th>
+<th>B6 x BXD F1 (AD-BXD panel)</th>
+<th>unplaced</th>
+<th>differs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pathogenic APP, PSEN1, or PSEN2 Germline Variant</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Altered Gamma-Secretase Processing of APP and Increased Abeta42 Fraction</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Increased APP Substrate Dosage</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>no (compared)</td>
+</tr>
+<tr>
+<td>Amyloid-beta Misfolding and Soluble Oligomer Formation</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Fibrillar Amyloid-beta Plaque Formation and Deposition</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Progressive Cortical Amyloid Accumulation</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>magnitude</td>
+</tr>
+<tr>
+<td>Cerebral Amyloid Angiopathy</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>–</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Vessel Wall Fragility and Intracerebral Haemorrhage</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Site-Specific Soluble Tau Hyperphosphorylation</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Neurofibrillary Tangle Formation</td>
+<td>–</td>
+<td>–</td>
+<td>?</td>
+<td>–</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Microglial Activation and Neuroinflammation</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Synaptic Loss</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Neuronal Loss and Cortical Atrophy</td>
+<td>X</td>
+<td>?</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Cerebral Glucose Hypometabolism</td>
+<td>X</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Progressive Dementia</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>magnitude / onset</td>
+</tr>
+</tbody>
+</table>
+<figure><img alt="Section 7 cascade matrix. Fifteen dismech nodes for Early-Onset Autosomal Dominant Alzheimer Disease against the four backgrounds, with the differs column on the right. The two nodes that differ, Progressive Cortical Amyloid Accumulation and Progressive Dementia, sit below the node where transgene expression was measured and found unchanged." src="file:///agent/jobs/88a5668a-97c9-4d64-9675-53813f222335/provenance/plot_3.png" /><figcaption>Section 7 cascade matrix. Fifteen dismech nodes for Early-Onset Autosomal Dominant Alzheimer Disease against the four backgrounds, with the differs column on the right. The two nodes that differ, Progressive Cortical Amyloid Accumulation and Progressive Dementia, sit below the node where transgene expression was measured and found unchanged.</figcaption>
+</figure>
+<p>Notes on individual cells. The germline variant row is <code>X</code> everywhere by construction. Gamma-secretase processing is <code>X</code> on both MMRRC strains through Abeta-42 measurement, and <code>?</code> on the BXD panel because only Abeta1-42 totals were measured, not the Abeta42/40 ratio. Tau hyperphosphorylation is <code>X</code> only in unplaced papers; the p25 elevation in <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a> is a kinase readout counted under the mixed colony's neuronal loss row. The CAA <code>–</code> sits in the unplaced column because <a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a> does not state its background.</p>
+<h3 id="72-detail-for-the-nodes-that-differ">7.2 Detail for the nodes that differ</h3>
+<table>
+<thead>
+<tr>
+<th>field</th>
+<th>Progressive Cortical Amyloid Accumulation</th>
+<th>Progressive Dementia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>node</td>
+<td>Progressive Cortical Amyloid Accumulation</td>
+<td>Progressive Dementia</td>
+</tr>
+<tr>
+<td>readout</td>
+<td>human Abeta1-42 brain ELISA, same assay on both sides</td>
+<td>contextual fear memory and working memory, same protocol on all sides</td>
+</tr>
+<tr>
+<td>how it differs</td>
+<td>magnitude: strain effect across 23 AD-BXD strains F(22,153) = 2.0, p = 0.01, against an age effect F(1,153) = 128.0, p &lt; 0.001</td>
+<td>onset and magnitude: onset age of working memory deficit varies across the panel, with the B6 parental background at the resilient end despite high Abeta42</td>
+</tr>
+<tr>
+<td>where the difference sits</td>
+<td>in the mechanism</td>
+<td>in the mechanism within the BXD panel; cannot be told apart for the two MMRRC strains</td>
+</tr>
+<tr>
+<td>attributed cause</td>
+<td><code>background, unspecified</code>, localised by the authors to "naturally occurring variants segregating across the AD-BXD panel". Tested to the extent that transgene transcription was measured and excluded; individual variants not identified</td>
+<td>same, plus the measurement confounds rd1 (mixed strain) and Ahl (congenic), absent from the BXD comparison because that panel used one transgene source</td>
+</tr>
+<tr>
+<td>evidence</td>
+<td><code>head-to-head</code>, <a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a></td>
+<td><code>head-to-head</code> within the panel, <a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a>; <code>cross-study</code> for the MMRRC pair, and no such study exists</td>
+</tr>
+</tbody>
+</table>
+<h3 id="73-reading-the-matrix-as-a-cascade">7.3 Reading the matrix as a cascade</h3>
+<p><strong>The earliest node at which the strains differ is Progressive Cortical Amyloid Accumulation.</strong> Everything upstream was measured on more than one background and no difference was found. Increased APP Substrate Dosage was measured directly across 28 backgrounds by RNA-seq against the transgene sequences and was unchanged. Altered Gamma-Secretase Processing is <code>X</code> on both MMRRC strains and was never compared, so strictly it is untested, though it is a property of the same unchanged array. That is what makes the amyloid difference interpretable: the divergence is downstream of transgene expression.</p>
+<p><strong>One difference does not account for the ones below it.</strong> Neuner 2019 states the opposite directly: the B6 background sits at the resilient end for cognition "despite moderate-to-high levels of Aβ42". A single upstream amyloid difference propagating downward would rank the backgrounds the same way for both traits. The strains diverge independently at two points, once between soluble Abeta and accumulated cortical amyloid, and again between amyloid and cognition.</p>
+<p><strong>Several variants, not one.</strong> The BXD effect is attributed to segregating natural variants with no locus named. The two measurement-level differences have named causes, <em>Pde6b</em> rd1 and <em>Cdh23</em> Ahl, and neither affects amyloid. The one candidate that would give a single named mechanistic cause, <em>Trem2</em> S148E on the SJL background, has never been tested in a carrier.</p>
+<p><strong>Rows that are <code>?</code> for every strain:</strong> Vessel Wall Fragility and Intracerebral Haemorrhage. Rows <code>?</code> for every placed strain: Site-Specific Soluble Tau Hyperphosphorylation, and Cerebral Amyloid Angiopathy. These three sit together in the middle of the cascade. The vascular pair is a boundary rather than a gap, because the one experiment that addressed it found this genotype suppresses microvascular amyloid. The tau row is a real gap: no paper found measures site-specific soluble tau phosphorylation on a stated background in this genotype without a tau transgene.</p>
+<p><strong>The comparison most needed</strong> is set out in the follow-up section below.</p>
+<hr />
+<h2 id="8-what-this-genotype-does-not-model">8. What this genotype does not model</h2>
+<p><strong>Neurofibrillary tangles and tau pathology.</strong> Not modelled. The array carries no <em>MAPT</em> transgene and no paper found reports tangles on any background. Tangle-bearing work in this genetic context requires a cross: Tg(Prnp-MAPT<em>P301S)PS19Vle (<a href="https://pubmed.ncbi.nlm.nih.gov/23747045/" rel="noopener noreferrer" title="Visit PubMed page for PMID 23747045" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>23747045</a>) or Tg(Thy1-MAPT</em>)30Schd (<a href="https://pubmed.ncbi.nlm.nih.gov/24076100/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24076100" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24076100</a>), both a different genotype. Tau phosphorylation and tangle formation are separate questions here, and the second answer is no.</p>
+<p><strong>The human genetics.</strong> A patient with early-onset autosomal dominant Alzheimer disease carries one causal variant at one locus, inherited, at endogenous expression. This genotype carries five engineered substitutions across two overexpressed human transgenes in one array under a Thy1 mini-gene promoter. The over-determination buys speed and reliability: deposition from 2 months, gliosis from 2 months, complete penetrance, a tractable experimental window. It costs any claim about variant-specific biology, about gene dosage at physiological levels, and about the <em>PSEN1</em>, <em>APP</em>, APP-duplication and <em>PSEN2</em> subtypes the dismech entry carries separately. A result in this genotype is evidence about amyloid, not about which mutation caused it.</p>
+<p><strong>Adult onset over decades.</strong> Not modelled. Human onset is in the fourth to sixth decade after decades of preclinical accumulation. Here intraneuronal Abeta appears at 6 weeks and plaques at 2 months, and homozygosity compresses it further (<a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>). The time axis is driven by transgene dose.</p>
+<p><strong>FDG-PET hypometabolism.</strong> Partly modelled, in the wrong order. Reduced FDG uptake is detectable at 13 months and only after plaques are substantial (<a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a>), on one background, in males, against non-littermate controls. In patients hypometabolism is an early biomarker that tracks symptom onset. Using this genotype as a model of FDG hypometabolism as a biomarker inverts the temporal relationship.</p>
+<p><strong>Progressive dementia as a syndrome.</strong> Not modelled. What is measured are specific tasks. The Morris water maze measures spatial navigation and reference memory and depends on vision, which rd1 removes on the mixed strain. Y-maze spontaneous alternation measures spatial working memory over seconds. Novel object recognition measures recognition memory and depends on exploratory drive. Contextual and cued fear conditioning measure associative memory and depend on hearing and nociception, and hearing is compromised by Ahl on the congenic. None measures language, executive function, personality change, functional decline or progressive loss of independence.</p>
+<hr />
+<h2 id="mechanistic-model">Mechanistic model</h2>
+<p>The cascade below is what the literature supports. Solid arrows are steps measured in this genotype with a direct readout. Dashed arrows are links where the step exists but the strains have not been compared, or where the connection is inferred. The two divergence points are the nodes where background changes the result.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" width="670pt" height="562pt" viewBox="0.00 0.00 669.50 562.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 558)">
+<title>cascade</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-558 665.5,-558 665.5,4 -4,4" />
+
+<g id="node1" class="node">
+<title>Tg6799 array\n5 FAD substitutions</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M391.5,-554C391.5,-554 279.5,-554 279.5,-554 273.5,-554 267.5,-548 267.5,-542 267.5,-542 267.5,-528 267.5,-528 267.5,-522 273.5,-516 279.5,-516 279.5,-516 391.5,-516 391.5,-516 397.5,-516 403.5,-522 403.5,-528 403.5,-528 403.5,-542 403.5,-542 403.5,-548 397.5,-554 391.5,-554" />
+<text text-anchor="middle" x="335.5" y="-538.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Tg6799 array</text>
+<text text-anchor="middle" x="335.5" y="-525.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">5 FAD substitutions</text>
+</g>
+
+<g id="node2" class="node">
+<title>Gamma-secretase shift\nAbeta42 fraction up</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M212,-484C212,-484 75,-484 75,-484 69,-484 63,-478 63,-472 63,-472 63,-458 63,-458 63,-452 69,-446 75,-446 75,-446 212,-446 212,-446 218,-446 224,-452 224,-458 224,-458 224,-472 224,-472 224,-478 218,-484 212,-484" />
+<text text-anchor="middle" x="143.5" y="-468.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Gamma-secretase shift</text>
+<text text-anchor="middle" x="143.5" y="-455.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Abeta42 fraction up</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>Tg6799 array\n5 FAD substitutions-&gt;Gamma-secretase shift\nAbeta42 fraction up</title>
+<path fill="none" stroke="#5d6d7e" d="M284.55,-515.96C259.83,-507.2 229.94,-496.62 204.06,-487.45" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="204.95,-484.05 194.35,-484.01 202.61,-490.65 204.95,-484.05" />
+</g>
+
+<g id="node3" class="node">
+<title>Transgene expression\nBACKGROUND-INVARIANT</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M413,-484C413,-484 258,-484 258,-484 252,-484 246,-478 246,-472 246,-472 246,-458 246,-458 246,-452 252,-446 258,-446 258,-446 413,-446 413,-446 419,-446 425,-452 425,-458 425,-458 425,-472 425,-472 425,-478 419,-484 413,-484" />
+<text text-anchor="middle" x="335.5" y="-468.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Transgene expression</text>
+<text text-anchor="middle" x="335.5" y="-455.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">BACKGROUND-INVARIANT</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>Tg6799 array\n5 FAD substitutions-&gt;Transgene expression\nBACKGROUND-INVARIANT</title>
+<path fill="none" stroke="#5d6d7e" d="M335.5,-515.78C335.5,-509.22 335.5,-501.66 335.5,-494.44" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="339,-494.27 335.5,-484.27 332,-494.27 339,-494.27" />
+</g>
+
+<g id="node13" class="node">
+<title>Neurofibrillary tangles\nABSENT</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M590,-484C590,-484 459,-484 459,-484 453,-484 447,-478 447,-472 447,-472 447,-458 447,-458 447,-452 453,-446 459,-446 459,-446 590,-446 590,-446 596,-446 602,-452 602,-458 602,-458 602,-472 602,-472 602,-478 596,-484 590,-484" />
+<text text-anchor="middle" x="524.5" y="-468.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Neurofibrillary tangles</text>
+<text text-anchor="middle" x="524.5" y="-455.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">ABSENT</text>
+</g>
+
+<g id="edge14" class="edge">
+<title>Tg6799 array\n5 FAD substitutions-&gt;Neurofibrillary tangles\nABSENT</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M385.65,-515.96C409.99,-507.2 439.41,-496.62 464.89,-487.45" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="466.22,-490.69 474.44,-484.01 463.85,-484.1 466.22,-490.69" />
+</g>
+
+<g id="node4" class="node">
+<title>Intraneuronal Abeta42\n6 wk congenic, 1.5 mo mixed</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M326.5,-414C326.5,-414 152.5,-414 152.5,-414 146.5,-414 140.5,-408 140.5,-402 140.5,-402 140.5,-388 140.5,-388 140.5,-382 146.5,-376 152.5,-376 152.5,-376 326.5,-376 326.5,-376 332.5,-376 338.5,-382 338.5,-388 338.5,-388 338.5,-402 338.5,-402 338.5,-408 332.5,-414 326.5,-414" />
+<text text-anchor="middle" x="239.5" y="-398.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Intraneuronal Abeta42</text>
+<text text-anchor="middle" x="239.5" y="-385.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">6 wk congenic, 1.5 mo mixed</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>Gamma-secretase shift\nAbeta42 fraction up-&gt;Intraneuronal Abeta42\n6 wk congenic, 1.5 mo mixed</title>
+<path fill="none" stroke="#5d6d7e" d="M168.97,-445.96C180.15,-438.04 193.43,-428.63 205.44,-420.13" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="207.77,-422.76 213.91,-414.13 203.72,-417.05 207.77,-422.76" />
+</g>
+
+<g id="edge3" class="edge">
+<title>Transgene expression\nBACKGROUND-INVARIANT-&gt;Intraneuronal Abeta42\n6 wk congenic, 1.5 mo mixed</title>
+<path fill="none" stroke="#5d6d7e" d="M310.03,-445.96C298.85,-438.04 285.57,-428.63 273.56,-420.13" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="275.28,-417.05 265.09,-414.13 271.23,-422.76 275.28,-417.05" />
+</g>
+
+<g id="node5" class="node">
+<title>Fibrillar plaques\nfrom 2 months</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M285.5,-344C285.5,-344 193.5,-344 193.5,-344 187.5,-344 181.5,-338 181.5,-332 181.5,-332 181.5,-318 181.5,-318 181.5,-312 187.5,-306 193.5,-306 193.5,-306 285.5,-306 285.5,-306 291.5,-306 297.5,-312 297.5,-318 297.5,-318 297.5,-332 297.5,-332 297.5,-338 291.5,-344 285.5,-344" />
+<text text-anchor="middle" x="239.5" y="-328.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Fibrillar plaques</text>
+<text text-anchor="middle" x="239.5" y="-315.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">from 2 months</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>Intraneuronal Abeta42\n6 wk congenic, 1.5 mo mixed-&gt;Fibrillar plaques\nfrom 2 months</title>
+<path fill="none" stroke="#5d6d7e" d="M239.5,-375.78C239.5,-369.22 239.5,-361.66 239.5,-354.44" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="243,-354.27 239.5,-344.27 236,-354.27 243,-354.27" />
+</g>
+
+<g id="node6" class="node">
+<title>DIVERGENCE 1\nCortical Abeta1-42 level\nstrain F(22,153)=2.0 p=0.01</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M240,-274C240,-274 71,-274 71,-274 65,-274 59,-268 59,-262 59,-262 59,-235 59,-235 59,-229 65,-223 71,-223 71,-223 240,-223 240,-223 246,-223 252,-229 252,-235 252,-235 252,-262 252,-262 252,-268 246,-274 240,-274" />
+<text text-anchor="middle" x="155.5" y="-258.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">DIVERGENCE 1</text>
+<text text-anchor="middle" x="155.5" y="-245.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Cortical Abeta1-42 level</text>
+<text text-anchor="middle" x="155.5" y="-232.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">strain F(22,153)=2.0 p=0.01</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>Fibrillar plaques\nfrom 2 months-&gt;DIVERGENCE 1\nCortical Abeta1-42 level\nstrain F(22,153)=2.0 p=0.01</title>
+<path fill="none" stroke="#5d6d7e" d="M219.17,-305.97C210.66,-298.42 200.52,-289.43 190.86,-280.87" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="193.07,-278.14 183.26,-274.12 188.42,-283.38 193.07,-278.14" />
+</g>
+
+<g id="node12" class="node">
+<title>CAA\nSUPPRESSED</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M363,-267.5C363,-267.5 286,-267.5 286,-267.5 280,-267.5 274,-261.5 274,-255.5 274,-255.5 274,-241.5 274,-241.5 274,-235.5 280,-229.5 286,-229.5 286,-229.5 363,-229.5 363,-229.5 369,-229.5 375,-235.5 375,-241.5 375,-241.5 375,-255.5 375,-255.5 375,-261.5 369,-267.5 363,-267.5" />
+<text text-anchor="middle" x="324.5" y="-251.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">CAA</text>
+<text text-anchor="middle" x="324.5" y="-238.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">SUPPRESSED</text>
+</g>
+
+<g id="edge13" class="edge">
+<title>Fibrillar plaques\nfrom 2 months-&gt;CAA\nSUPPRESSED</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M260.08,-305.97C270.85,-296.52 284.22,-284.8 295.98,-274.49" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="298.61,-276.85 303.82,-267.63 293.99,-271.59 298.61,-276.85" />
+</g>
+
+<g id="node7" class="node">
+<title>Microglial activation\nfrom 2 months</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M129,-191C129,-191 12,-191 12,-191 6,-191 0,-185 0,-179 0,-179 0,-165 0,-165 0,-159 6,-153 12,-153 12,-153 129,-153 129,-153 135,-153 141,-159 141,-165 141,-165 141,-179 141,-179 141,-185 135,-191 129,-191" />
+<text text-anchor="middle" x="70.5" y="-175.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Microglial activation</text>
+<text text-anchor="middle" x="70.5" y="-162.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">from 2 months</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>DIVERGENCE 1\nCortical Abeta1-42 level\nstrain F(22,153)=2.0 p=0.01-&gt;Microglial activation\nfrom 2 months</title>
+<path fill="none" stroke="#5d6d7e" d="M127.2,-222.69C118.08,-214.7 107.98,-205.85 98.87,-197.86" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="100.98,-195.06 91.15,-191.1 96.37,-200.33 100.98,-195.06" />
+</g>
+
+<g id="node8" class="node">
+<title>Synaptic loss\nimpaired LTP</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M251.5,-191C251.5,-191 175.5,-191 175.5,-191 169.5,-191 163.5,-185 163.5,-179 163.5,-179 163.5,-165 163.5,-165 163.5,-159 169.5,-153 175.5,-153 175.5,-153 251.5,-153 251.5,-153 257.5,-153 263.5,-159 263.5,-165 263.5,-165 263.5,-179 263.5,-179 263.5,-185 257.5,-191 251.5,-191" />
+<text text-anchor="middle" x="213.5" y="-175.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Synaptic loss</text>
+<text text-anchor="middle" x="213.5" y="-162.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">impaired LTP</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>DIVERGENCE 1\nCortical Abeta1-42 level\nstrain F(22,153)=2.0 p=0.01-&gt;Synaptic loss\nimpaired LTP</title>
+<path fill="none" stroke="#5d6d7e" d="M174.81,-222.69C180.72,-215.11 187.23,-206.75 193.2,-199.08" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="196.03,-201.14 199.41,-191.1 190.5,-196.84 196.03,-201.14" />
+</g>
+
+<g id="node11" class="node">
+<title>DIVERGENCE 2\nCognitive onset\nB6 resilient despite Abeta42</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M484.5,-121C484.5,-121 318.5,-121 318.5,-121 312.5,-121 306.5,-115 306.5,-109 306.5,-109 306.5,-82 306.5,-82 306.5,-76 312.5,-70 318.5,-70 318.5,-70 484.5,-70 484.5,-70 490.5,-70 496.5,-76 496.5,-82 496.5,-82 496.5,-109 496.5,-109 496.5,-115 490.5,-121 484.5,-121" />
+<text text-anchor="middle" x="401.5" y="-105.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">DIVERGENCE 2</text>
+<text text-anchor="middle" x="401.5" y="-92.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Cognitive onset</text>
+<text text-anchor="middle" x="401.5" y="-79.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">B6 resilient despite Abeta42</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>DIVERGENCE 1\nCortical Abeta1-42 level\nstrain F(22,153)=2.0 p=0.01-&gt;DIVERGENCE 2\nCognitive onset\nB6 resilient despite Abeta42</title>
+<path fill="none" stroke="#5d6d7e" d="M214.54,-222.97C234.17,-213.91 255.79,-202.91 274.5,-191 296.87,-176.76 299.39,-169.04 320.5,-153 331.92,-144.32 344.54,-135.28 356.34,-127.04" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="358.54,-129.77 364.76,-121.19 354.55,-124.02 358.54,-129.77" />
+</g>
+
+<g id="node9" class="node">
+<title>Neuron loss\nlayer 5, subiculum\nmixed only</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M267.5,-121C267.5,-121 159.5,-121 159.5,-121 153.5,-121 147.5,-115 147.5,-109 147.5,-109 147.5,-82 147.5,-82 147.5,-76 153.5,-70 159.5,-70 159.5,-70 267.5,-70 267.5,-70 273.5,-70 279.5,-76 279.5,-82 279.5,-82 279.5,-109 279.5,-109 279.5,-115 273.5,-121 267.5,-121" />
+<text text-anchor="middle" x="213.5" y="-105.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Neuron loss</text>
+<text text-anchor="middle" x="213.5" y="-92.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">layer 5, subiculum</text>
+<text text-anchor="middle" x="213.5" y="-79.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">mixed only</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>Synaptic loss\nimpaired LTP-&gt;Neuron loss\nlayer 5, subiculum\nmixed only</title>
+<path fill="none" stroke="#5d6d7e" d="M213.5,-152.97C213.5,-146.39 213.5,-138.72 213.5,-131.19" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="217,-131.12 213.5,-121.12 210,-131.12 217,-131.12" />
+</g>
+
+<g id="edge12" class="edge">
+<title>Synaptic loss\nimpaired LTP-&gt;DIVERGENCE 2\nCognitive onset\nB6 resilient despite Abeta42</title>
+<path fill="none" stroke="#5d6d7e" d="M259.01,-152.97C280.31,-144.53 306.18,-134.27 330,-124.83" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="331.36,-128.06 339.36,-121.12 328.78,-121.55 331.36,-128.06" />
+</g>
+
+<g id="node10" class="node">
+<title>FDG hypometabolism\n13 months, mixed only</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M281,-38C281,-38 146,-38 146,-38 140,-38 134,-32 134,-26 134,-26 134,-12 134,-12 134,-6 140,0 146,0 146,0 281,0 281,0 287,0 293,-6 293,-12 293,-12 293,-26 293,-26 293,-32 287,-38 281,-38" />
+<text text-anchor="middle" x="213.5" y="-22.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">FDG hypometabolism</text>
+<text text-anchor="middle" x="213.5" y="-9.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">13 months, mixed only</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>Neuron loss\nlayer 5, subiculum\nmixed only-&gt;FDG hypometabolism\n13 months, mixed only</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M213.5,-69.69C213.5,-62.91 213.5,-55.52 213.5,-48.55" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="217,-48.1 213.5,-38.1 210,-48.1 217,-48.1" />
+</g>
+
+<g id="node14" class="node">
+<title>Pde6b rd1\nB6;SJL only</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M474,-267.5C474,-267.5 409,-267.5 409,-267.5 403,-267.5 397,-261.5 397,-255.5 397,-255.5 397,-241.5 397,-241.5 397,-235.5 403,-229.5 409,-229.5 409,-229.5 474,-229.5 474,-229.5 480,-229.5 486,-235.5 486,-241.5 486,-241.5 486,-255.5 486,-255.5 486,-261.5 480,-267.5 474,-267.5" />
+<text text-anchor="middle" x="441.5" y="-251.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Pde6b rd1</text>
+<text text-anchor="middle" x="441.5" y="-238.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">B6;SJL only</text>
+</g>
+
+<g id="node15" class="node">
+<title>Maze and visual tasks\nMEASUREMENT</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M471.5,-191C471.5,-191 343.5,-191 343.5,-191 337.5,-191 331.5,-185 331.5,-179 331.5,-179 331.5,-165 331.5,-165 331.5,-159 337.5,-153 343.5,-153 343.5,-153 471.5,-153 471.5,-153 477.5,-153 483.5,-159 483.5,-165 483.5,-165 483.5,-179 483.5,-179 483.5,-185 477.5,-191 471.5,-191" />
+<text text-anchor="middle" x="407.5" y="-175.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Maze and visual tasks</text>
+<text text-anchor="middle" x="407.5" y="-162.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">MEASUREMENT</text>
+</g>
+
+<g id="edge15" class="edge">
+<title>Pde6b rd1\nB6;SJL only-&gt;Maze and visual tasks\nMEASUREMENT</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M433.27,-229.47C429.29,-220.75 424.43,-210.09 420,-200.39" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="423.11,-198.77 415.77,-191.13 416.74,-201.68 423.11,-198.77" />
+</g>
+
+<g id="edge17" class="edge">
+<title>Maze and visual tasks\nMEASUREMENT-&gt;DIVERGENCE 2\nCognitive onset\nB6 resilient despite Abeta42</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M406.05,-152.97C405.52,-146.39 404.9,-138.72 404.29,-131.19" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="407.77,-130.81 403.48,-121.12 400.8,-131.37 407.77,-130.81" />
+</g>
+
+<g id="node16" class="node">
+<title>Cdh23 Ahl\nC57BL/6J</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M613,-267.5C613,-267.5 554,-267.5 554,-267.5 548,-267.5 542,-261.5 542,-255.5 542,-255.5 542,-241.5 542,-241.5 542,-235.5 548,-229.5 554,-229.5 554,-229.5 613,-229.5 613,-229.5 619,-229.5 625,-235.5 625,-241.5 625,-241.5 625,-255.5 625,-255.5 625,-261.5 619,-267.5 613,-267.5" />
+<text text-anchor="middle" x="583.5" y="-251.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Cdh23 Ahl</text>
+<text text-anchor="middle" x="583.5" y="-238.9" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">C57BL/6J</text>
+</g>
+
+<g id="node17" class="node">
+<title>Startle and cued tasks\nMEASUREMENT</title>
+<path fill="#f4f6f9" stroke="#34495e" d="M649.5,-191C649.5,-191 517.5,-191 517.5,-191 511.5,-191 505.5,-185 505.5,-179 505.5,-179 505.5,-165 505.5,-165 505.5,-159 511.5,-153 517.5,-153 517.5,-153 649.5,-153 649.5,-153 655.5,-153 661.5,-159 661.5,-165 661.5,-165 661.5,-179 661.5,-179 661.5,-185 655.5,-191 649.5,-191" />
+<text text-anchor="middle" x="583.5" y="-175.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">Startle and cued tasks</text>
+<text text-anchor="middle" x="583.5" y="-162.4" font-family="Helvetica,sans-Serif" font-size="12.00" fill="#2c3e50">MEASUREMENT</text>
+</g>
+
+<g id="edge16" class="edge">
+<title>Cdh23 Ahl\nC57BL/6J-&gt;Startle and cued tasks\nMEASUREMENT</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M583.5,-229.47C583.5,-221.02 583.5,-210.75 583.5,-201.31" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="587,-201.13 583.5,-191.13 580,-201.13 587,-201.13" />
+</g>
+
+<g id="edge18" class="edge">
+<title>Startle and cued tasks\nMEASUREMENT-&gt;DIVERGENCE 2\nCognitive onset\nB6 resilient despite Abeta42</title>
+<path fill="none" stroke="#5d6d7e" stroke-dasharray="5,2" d="M539.44,-152.97C518.92,-144.56 494,-134.36 471.02,-124.96" />
+<polygon fill="#5d6d7e" stroke="#5d6d7e" points="472.23,-121.67 461.65,-121.12 469.58,-128.15 472.23,-121.67" />
+</g>
+</g>
+</svg></figure>
+<p>Three modifiers act at the expression node and are not background effects, though they are routinely confused with them: transgene copy number (<a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a>), parent of origin through Thy1.2 imprinting (<a href="https://pubmed.ncbi.nlm.nih.gov/39837326/">PMID: 39837326</a>), and sex through the estrogen response element in the Thy1 promoter (<a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a>). All three are properties of the colony and the breeding scheme. Because the two MMRRC strains are maintained by different breeding schemes, each of the three is partly confounded with background in any cross-study comparison.</p>
+<hr />
+<h2 id="evidence-base">Evidence base</h2>
+<table>
+<thead>
+<tr>
+<th>paper</th>
+<th>what it contributes</th>
+<th>supports or challenges</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30595332/">PMID: 30595332</a> <em>Harnessing Genetic Complexity to Enhance Translatability of Alzheimer's Disease Mouse Models</em></td>
+<td>the only multi-background experiment: 28 BXD F1s, Abeta1-42 strain effect F(22,153) = 2.0 p = 0.01, transgene transcription unchanged</td>
+<td>supports findings 1 and the whole section 7 reading</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a> <em>Intraneuronal beta-amyloid aggregates, neurodegeneration, and neuron loss...</em></td>
+<td>originating publication; deposition and gliosis from 2 months, intraneuronal Abeta42 from 1.5 months, synaptophysin/syntaxin/PSD-95 decrease, layer 5 and subiculum neuron loss, p25 at 9 months, Y-maze deficit</td>
+<td>supplies the mixed-background column of the matrix</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/25697701/">PMID: 25697701</a> <em>Gene Dosage Dependent Aggravation of the Neurological Phenotype...</em></td>
+<td>congenic, intraneuronal Abeta from 6 weeks, homozygote onset shift, soluble and insoluble Abeta correlate with deficits</td>
+<td>challenges the MMRRC "not as robust" claim at the soluble oligomer node</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/39837326/">PMID: 39837326</a> <em>Parental origin of transgene modulates amyloid-β plaque burden...</em></td>
+<td>2-fold plaque difference by transmission direction; Thy1.2 imprinting; fewer than 20% of studies report breeding</td>
+<td>challenges every cross-study plaque comparison between the strains</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40537856/">PMID: 40537856</a> <em>A longitudinal study of the 5xFAD mouse retina...</em></td>
+<td>the allele guarantees that separate the two strains; rd1 genotyping practice; also one of the two self-contradictory placements</td>
+<td>supports finding 4 and finding 2</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40939858/">PMID: 40939858</a> <em>5xFAD mutations induce hearing impairment in the Ahl-corrected 5xFAD mice</em></td>
+<td>Ahl correction unmasks an auditory phenotype independent of hair cell loss and brain amyloid</td>
+<td>supports finding 4, measurement-level background effect</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/34654824/">PMID: 34654824</a> MODEL-AD congenic characterisation</td>
+<td>lifespan series on 034848-JAX; Thy1 estrogen response element as the sex mechanism; LTP impairment; GEO GSE168137</td>
+<td>supplies the congenic column of the matrix</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a> <em>Early-onset formation of parenchymal plaque amyloid abrogates cerebral microvascular amyloid accumulation</em></td>
+<td>bigenic devoid of microvascular amyloid; seeding competition</td>
+<td>rules the CAA and vessel nodes out of this genotype</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/24801216/">PMID: 24801216</a> <em>Early detection of cerebral glucose uptake changes in the 5XFAD mouse</em></td>
+<td>FDG reduction at 13 months only, on 006554-JAX, males</td>
+<td>places the glucose node late and on one background</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41093842/">PMID: 41093842</a></td>
+<td>two cohorts on two backgrounds, confounded by intervention; uncited "well-established" background claim</td>
+<td>the nearest thing to a head-to-head, and not one</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40742807/">PMID: 40742807</a></td>
+<td>obtained both MMRRC strains, pooled them</td>
+<td>documents the missed opportunity</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a></td>
+<td>gut negative; self-contradictory strain statement</td>
+<td>supports findings 2 and section 5</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30315100/">PMID: 30315100</a></td>
+<td>ER stress negative; paternal transmission in the originating colony</td>
+<td>supports section 5 and finding 3</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/40494894/">PMID: 40494894</a></td>
+<td>the only PMC full text naming <em>Trem2</em> S148E, in APOE knock-in mice, citing the JAX datasheet</td>
+<td>supports finding 7</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/30353643/">PMID: 30353643</a></td>
+<td>whisker exploration affected by retinal degeneration on 034840-JAX</td>
+<td>the rd1 confound realised in behaviour</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41408378/" rel="noopener noreferrer" title="Visit PubMed page for PMID 41408378" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>41408378</a></td>
+<td>sex-as-a-variable survey of the 5xFAD literature</td>
+<td>quantifies the sex-reporting gap</td>
+</tr>
+<tr>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/23316765/" rel="noopener noreferrer" title="Visit PubMed page for PMID 23316765" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>23316765</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/24655396/" rel="noopener noreferrer" title="Visit PubMed page for PMID 24655396" class="pubmed-badge" style="display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="14" height="14" class="pubmed-icon" style="display:inline !important;width:14px;height:14px;min-width:14px;min-height:14px;flex-shrink:0;vertical-align:middle;margin-right:3px;"><rect x="1" y="1" width="14" height="14" rx="2" fill="#326599"/><text x="8" y="12" text-anchor="middle" font-size="11px" font-weight="bold" font-family="Arial,sans-serif" fill="white">P</text></svg>24655396</a></td>
+<td>neuron loss correlates with intraneuronal Abeta42; barrel-field inhibitory neuron loss</td>
+<td>both on the mixed lineage, so the neuron loss row stays one-background</td>
+</tr>
+</tbody>
+</table>
+<p><i class="fa-triangle-exclamation"></i> Two papers used for negatives, <a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/30315100/">PMID: 30315100</a>, could not have their abstracts retrieved through the search tool, so their quotes come from PMC full text, as stated at each use.</p>
+<hr />
+<h2 id="9-assessment">9. Assessment</h2>
+<h3 id="91-the-matrix">9.1 The matrix</h3>
+<table>
+<thead>
+<tr>
+<th>mechanistic phenotype</th>
+<th>B6;SJL MMRRC:034840-JAX</th>
+<th>C57BL/6J congenic MMRRC:034848-JAX</th>
+<th>B6 x BXD F1 (AD-BXD panel)</th>
+<th>unplaced</th>
+<th>differs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pathogenic APP, PSEN1, or PSEN2 Germline Variant</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Altered Gamma-Secretase Processing of APP and Increased Abeta42 Fraction</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Increased APP Substrate Dosage</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>no (compared)</td>
+</tr>
+<tr>
+<td>Amyloid-beta Misfolding and Soluble Oligomer Formation</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Fibrillar Amyloid-beta Plaque Formation and Deposition</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Progressive Cortical Amyloid Accumulation</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>magnitude</td>
+</tr>
+<tr>
+<td>Cerebral Amyloid Angiopathy</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>–</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Vessel Wall Fragility and Intracerebral Haemorrhage</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Site-Specific Soluble Tau Hyperphosphorylation</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Neurofibrillary Tangle Formation</td>
+<td>–</td>
+<td>–</td>
+<td>?</td>
+<td>–</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Microglial Activation and Neuroinflammation</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Synaptic Loss</td>
+<td>X</td>
+<td>X</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Neuronal Loss and Cortical Atrophy</td>
+<td>X</td>
+<td>?</td>
+<td>?</td>
+<td>X</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Cerebral Glucose Hypometabolism</td>
+<td>X</td>
+<td>?</td>
+<td>?</td>
+<td>?</td>
+<td>not compared</td>
+</tr>
+<tr>
+<td>Progressive Dementia</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>X</td>
+<td>magnitude / onset</td>
+</tr>
+</tbody>
+</table>
+<h3 id="92-the-mechanism-steps-that-differ-by-background">9.2 The mechanism steps that differ by background</h3>
+<p>Three steps have been compared across backgrounds in a single study. Two of them differ.</p>
+<p><i class="fa-circle-check"></i> <strong>Increased APP Substrate Dosage. No difference.</strong> Neuner 2019 aligned hippocampal RNA-seq reads to the mutated human <em>APP</em> and <em>PSEN1</em> sequences across 28 backgrounds, two ages and both sexes, and found no effect of background on transgene transcription. This is the strongest negative in the report and it is what makes every result below it readable. The two MMRRC strains have not been compared at this node, so the licence covers the BXD panel and does not formally extend to the 034848 versus 034840 contrast.</p>
+<p><i class="fa-arrow-trend-up"></i> <strong>Progressive Cortical Amyloid Accumulation. Differs in magnitude.</strong> Human Abeta1-42 brain ELISA across 23 AD-BXD strains gave a strain effect of F(22,153) = 2.0, p = 0.01, against an age effect of F(1,153) = 128.0, p &lt; 0.001. Background shifts the level, age drives it. The difference sits in the mechanism, because the step upstream was measured on the same animals and was unchanged. The cause is attributed to segregating natural variants and no locus has been identified. Evidence is head-to-head and strong.</p>
+<p><i class="fa-brain"></i> <strong>Progressive Dementia. Differs in onset and magnitude, partly independently of amyloid.</strong> The parental B6 background is at the resilient end for cognition "despite moderate-to-high levels of Aβ42", and "the B6 background strain may contribute modifiers that increase resilience to high-risk 5XFAD mutations" (full text). Within the panel the difference sits in the mechanism. For the two MMRRC strains specifically it cannot be told apart, because rd1 segregating on the mixed strain degrades maze performance and Ahl on the congenic degrades auditory cueing, and no study has genotyped for both and then compared.</p>
+<p>Two further background differences are documented and both sit in the measurement. Retinal degeneration alleles segregate on MMRRC:034840-JAX and are guaranteed absent from MMRRC:034848-JAX. The <em>Cdh23</em> Ahl allele on C57BL/6J masked a genotype-specific auditory phenotype until it was crossed out. Neither variant has been shown to change amyloid.</p>
+<h3 id="93-what-the-genotype-is-and-is-not-evidence-for">9.3 What the genotype is and is not evidence for</h3>
+<p>On any background, this genotype is good evidence that five familial Alzheimer disease substitutions overexpressed in neurons produce early, penetrant, progressive Abeta-42 accumulation, fibrillar plaque deposition, gliosis and synaptic loss, followed by deficits in spatial and recognition memory tasks. On one background only, it is evidence for neuron loss in layer 5 and subiculum and for late FDG hypometabolism (B6;SJL), for lifespan-scale transcriptional and electrophysiological characterisation and for the female-first onset attributed to the Thy1 estrogen response element (C57BL/6J congenic), and for hearing loss independent of brain amyloid (the Ahl-corrected congenic only). It is no evidence for neurofibrillary tangles, for cerebral amyloid angiopathy, which it suppresses, for vessel wall fragility, for the genetics of single-locus autosomal dominant disease, or for dementia as a clinical syndrome.</p>
+<h3 id="94-three-lists">9.4 Three lists</h3>
+<p><strong>Travels with the genotype</strong>, reported on at least two placed backgrounds in the same direction:</p>
+<ul>
+<li>intraneuronal Abeta from 6 weeks to 1.5 months</li>
+<li>fibrillar plaque deposition from 2 months</li>
+<li>gliosis and microglial activation from 2 months</li>
+<li>synaptic loss</li>
+<li>deficits in spatial and recognition memory tasks</li>
+<li>absence of neurofibrillary tangles</li>
+</ul>
+<p><strong>Belongs to a background:</strong></p>
+<ul>
+<li>retinal degeneration phenotypes on MMRRC:034840-JAX, from segregating <em>Pde6b</em> rd1 and the other retinal alleles</li>
+<li>masked hearing phenotype on MMRRC:034848-JAX, from <em>Cdh23</em> Ahl</li>
+<li>cognitive resilience of the B6 background relative to the BXD panel, despite comparable Abeta42</li>
+<li>magnitude of cortical Abeta1-42 accumulation, across the BXD panel</li>
+</ul>
+<p><strong>Cannot yet be told apart:</strong></p>
+<ul>
+<li>whether the amyloid phenotype is genuinely weaker on the congenic than on the mixed strain. No published head-to-head test, and the only measured onsets agree</li>
+<li>whether microglial activation differs between the two MMRRC strains, and whether <em>Trem2</em> S148E has anything to do with it</li>
+<li>whether the cognitive difference between the MMRRC strains is mechanistic or is rd1 and Ahl acting on the tasks</li>
+<li>whether cross-study plaque differences reflect background or transmission direction, given the 2-fold parent-of-origin effect</li>
+</ul>
+<h3 id="95-per-strain-curator-guidance">9.5 Per-strain curator guidance</h3>
+<p><strong>MMRRC:034848-JAX (C57BL/6J congenic).</strong> A curator may attach to this strain specifically: amyloid deposition and plaque pathology with female-first onset; intraneuronal Abeta from 6 weeks; soluble and insoluble Abeta rising with transgene dose; microglial and inflammatory transcriptional response; impaired LTP and synaptic transmission; failure to gain weight from 8 months; open-field motor deficit at 18 months; impaired spatial working memory and abnormal novel object response; and the homozygote syndrome (abnormal posture, axonal spheroids, cachexia, impaired balance and coordination, limb grasping, paresis, decreased litter size, pup cannibalization). Hearing loss belongs to the Ahl-corrected derivative, not to this strain. Neuron loss has not been measured on this strain and must not be attached to it.</p>
+<p><strong>MMRRC:034840-JAX (B6;SJL mixed).</strong> A curator may attach to this strain specifically: amyloid deposition from 2 months; gliosis from 2 months; intraneuronal Abeta-42 from 1.5 months; loss of layer 5 pyramidal and subiculum neurons; decreased synaptophysin, syntaxin and PSD-95; abnormal retina, RPE, Bruch membrane and retinal pigmentation morphology; impaired spatial learning and contextual and cued conditioning; reduced 18F-FDG uptake at 13 months in males. Every visual, spatial and startle readout on this strain carries an unresolved rd1 confound unless the paper states it genotyped for it, and the retinal phenotypes should be flagged as such.</p>
+<p><strong>Claims that belong to the genotype rather than to either strain.</strong> Everything from the 30% of full texts that name no background; everything from the laboratory mixed colonies recorded as <code>involves: C57BL/6 * SJL</code> and its variants; and the CAA absence from <a href="https://pubmed.ncbi.nlm.nih.gov/24828504/">PMID: 24828504</a>.</p>
+<h3 id="96-the-single-most-important-thing-a-curator-would-get-wrong">9.6 The single most important thing a curator would get wrong</h3>
+<p>That the background changes how much and how fast while leaving what the transgene makes unchanged. A curator who reads "5XFAD" and assumes background does not matter will attach a magnitude, an onset age and a cognitive severity to the genotype, when those three are the properties that demonstrably move with the background, and will do it on the strength of papers that, three times in ten, do not say which background they used. The specific trap is that the transgene is identical and its expression is identical across backgrounds, so there is no transgene-level warning sign. The divergence appears only below the expression node, in the amyloid level and in cognition, and it appears twice rather than once.</p>
+<hr />
+<h2 id="limitations-and-knowledge-gaps">Limitations and knowledge gaps</h2>
+<p><i class="fa-triangle-exclamation"></i> <strong>The corpus files named in the brief do not exist in this job.</strong> The paper set was rebuilt from live PubMed and PMC queries within a two-iteration budget. It is smaller than the 10,746-paper harvest and selected toward open-access full texts with methods sections, which biases the placement statistics upward.</p>
+<p><i class="fa-triangle-exclamation"></i> <strong>Two papers used for negatives could not have their abstracts retrieved</strong> through the search tool (<a href="https://pubmed.ncbi.nlm.nih.gov/36458522/">PMID: 36458522</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/30315100/">PMID: 30315100</a>), so their quotes come from PMC full text.</p>
+<p><i class="fa-triangle-exclamation"></i> <strong>The PMC record for the originating publication returned a stub</strong> rather than full text, so quantitative detail from <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a> is taken from the abstract and from MGI annotations. The five substitutions' codon positions, the embryo background the array was injected into, and the copy number are not reported here because I did not read them.</p>
+<p><i class="fa-triangle-exclamation"></i> <strong>MGI was not queried directly.</strong> The MGI genotype identifiers and Mammalian Phenotype labels are quoted from the brief's harvest summary, and MP identifiers were not looked up. The MMRRC catalogue pages were not fetched; catalogue claims are quoted as the brief states them and are labelled as records throughout.</p>
+<p><i class="fa-circle-question"></i> <strong>Gaps in the literature itself</strong>, each searched for and found empty: the transgene integration site and copy number; any test of <em>Trem2</em> S148E in a 5XFAD carrier; any head-to-head comparison of the two distributed strains; site-specific soluble tau phosphorylation measured on a stated background without a tau transgene; and any readout at the Vessel Wall Fragility node in any strain.</p>
+<p><i class="fa-triangle-exclamation"></i> <strong>The AD-BXD result rests on one study.</strong> It is the strongest design available, but a single laboratory, a single ELISA and a strain effect of p = 0.01 against an age effect of p &lt; 0.001 is a result that would benefit from replication before a curator treats the size of the background effect as settled.</p>
+<hr />
+<h2 id="proposed-follow-up">Proposed follow-up</h2>
+<p><i class="fa-flask"></i> <strong>The experiment that would settle this.</strong> One study, one laboratory, one antibody panel, one quantification method. Hemizygous carriers of MMRRC:034848-JAX and MMRRC:034840-JAX with matched transmission direction, at 2, 4, 6 and 12 months, both sexes, non-carrier littermates as controls. Measure soluble and insoluble Abeta-42 and Abeta-40 by ELISA, the Abeta42/40 ratio, plaque burden by stereology, and microglial coverage. Genotype every animal for <em>Pde6b</em> rd1, <em>Cdh23</em> Ahl and <em>Trem2</em> S148E. That design settles the MMRRC "not as robust" claim, locates the difference in the cascade, and tests the one named candidate variant, and no part of it has been done.</p>
+<p><i class="fa-dna"></i> <strong>Measure transgene expression on the B6;SJL strain.</strong> The AD-BXD result licenses downstream differences to be read as mechanism only within that panel. Aligning RNA-seq reads to the mutated human <em>APP</em> and <em>PSEN1</em> sequences in MMRRC:034840-JAX would extend or withdraw that licence for the distributed pair.</p>
+<p><i class="fa-vial"></i> <strong>Fill the tau row.</strong> Site-specific soluble tau phosphorylation on both distributed strains at matched ages, reported separately from any tangle claim. The row is currently <code>?</code> for every placed strain, which leaves a gap in the middle of the cascade.</p>
+<p><i class="fa-microscope"></i> <strong>Count neurons on the congenic.</strong> Stereology of layer 5 pyramidal and subiculum neurons on MMRRC:034848-JAX at the ages used in <a href="https://pubmed.ncbi.nlm.nih.gov/17021169/">PMID: 17021169</a>. Until this is done, the Neuronal Loss and Cortical Atrophy node belongs to one background.</p>
+<p><i class="fa-arrow-right"></i> <strong>A curation rule for the MMRRC records.</strong> Attach a phenotype to a stock number only where the methods sentence naming that stock number is internally consistent, and record the transmission direction and zygosity alongside the phenotype. The 2-fold parent-of-origin effect and the months-scale dosage effect are both larger than the demonstrated background effect, so a phenotype recorded without them is not reproducible from the record.</p>
+  </article>
+  <footer class="attribution">
+    Generated by OpenScientist (Scientific Hypothesis Agent for Novel Discovery)
+
+    <br>Run environment: OpenScientist 5f342907 built 2026-12-04T13:21:51Z · Claude Code 2.1.228 · container 033553e2fdd2
+
+  </footer>
+</body>
+</html>
