@@ -1,5 +1,12 @@
 # 5XFAD as a genotype: the Tg6799 transgene array on every background.
 #
+# The question this spec exists to ask: what phenotypes has the literature
+# documented in any mouse carrying Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas, and
+# on which background was each one seen? A strain, in the MMRRC's usage, is an
+# allele on a genetic background, so the answer is a catalogue of phenotypes by
+# strain — the two the MMRRC distributes, and every other background the
+# transgene has been put on.
+#
 # A spec with a `model` and no `strain` is genotype-level. It renders
 # templates/genotype_research.md, which asks what the allele set shows on each
 # background it has been studied on, where 034848_5xfad_b6.yaml asks what one
@@ -30,6 +37,14 @@ allele_notes: >-
   is maintained hemizygous. Report the background of the embryos the array was
   injected into and the background the founder line was first characterised on,
   because every later background is a departure from that one.
+
+  Search for the genotype under every form it is printed in, not only its
+  common name. The transgene symbol appears as
+  `Tg(APPSwFlLon,PSEN1*M146L*L286V)6799Vas`, with the asterisks dropped as
+  `APPSwFlLon,PSEN1M146LL286V`, and shortened to `Tg6799` or "line Tg6799". The
+  common name appears as 5XFAD, 5xFAD, 5×FAD, 5X-FAD and "five familial
+  Alzheimer's disease mutations". A paper that gives only the symbol or only a
+  stock number carries this genotype as surely as one that says 5XFAD.
 
 anchors_to_avoid: |-
   What is and is not this genotype:
@@ -144,10 +159,36 @@ candidate_nodes: |-
   - Cerebral Glucose Hypometabolism
   - Progressive Dementia
 
-  The tau nodes are the ones to be most careful with. A line carrying no tau
+  The tau nodes are the ones to be most careful with. A strain carrying no tau
   transgene may still show tau phosphorylation changes; whether it forms
   neurofibrillary tangles is a separate question with a different answer, and the
   two must not be answered together.
+
+  Four of these nodes are where a background difference is already claimed or
+  most likely, so build the cascade table in section 7 with them in view. None
+  is settled; each is a question.
+
+  The amyloid-beta misfolding and soluble oligomer node is the earliest for
+  which a background difference is asserted at all: both catalogue records date
+  intraneuronal Abeta-42 accumulation to 1.5 months on the B6;SJL background
+  and call the phenotype less robust on the congenic. Find whether any
+  publication measures soluble Abeta-42, the Abeta42/40 ratio or intraneuronal
+  Abeta on both backgrounds at the same ages. The two plaque nodes — fibrillar
+  plaque formation, and progressive cortical accumulation — carry the most
+  measured readout in this genotype, so a head-to-head comparison is likeliest
+  to exist there; report burden by age on each background together with the
+  quantification method, because the methods are not comparable across studies.
+  At the microglial activation node a difference would have a named cause: the
+  Trem2 S148E variant the SJL background carries is a microglial gene. Report
+  whether anyone has tested that rather than cited it.
+
+  The two upstream nodes, gamma-secretase processing and APP substrate dosage,
+  are properties of the transgene array and its promoter, so a difference
+  between backgrounds at either one is transgene expression differing by
+  background. Report transgene mRNA and protein levels on each background if
+  anyone has measured them. If expression differs, every node below inherits
+  that difference, and the cascade can no longer be read as the background
+  acting on the mechanism.
 
 does_not_model: |-
   State the position on each of these explicitly, with a citation or with an

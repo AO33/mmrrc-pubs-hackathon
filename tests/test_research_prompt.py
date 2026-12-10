@@ -156,6 +156,28 @@ def test_papers_citing_several_stocks_agree_with_the_harvest_statistics(slug):
         assert f"PMID:{row['pmid']}" in findings
 
 
+@pytest.mark.parametrize("slug", GENOTYPE_SPECS)
+def test_genotype_prompt_seeds_the_backgrounds_mgi_has_already_curated(slug):
+    """MGI's genotype records are strains a curator has read out of the literature."""
+    from strainmech import annotations
+
+    model = research.get_model(read_spec(slug)["model"])
+    findings = research.genotype_harvest_findings(model)
+    records = [
+        g
+        for g in annotations.load()["genotypes"]
+        if g["model_id"] == model.id and g["source"] == "MGI" and g["carries_all_model_alleles"]
+    ]
+    assert records, "a genotype spec for a model MGI has no genotype for proves nothing here"
+    for record in records:
+        assert record["genotype_id"] in findings
+        assert f"`{record['background']}`" in findings
+    crosses = [r for r in records if r["n_other_alleles"]]
+    for record in crosses:
+        for symbol in record["other_allele_symbols"]:
+            assert f"`{symbol}`" in findings, "a cross must be shown as a cross"
+
+
 def test_a_genotype_spec_has_no_single_stock_to_resolve():
     with pytest.raises(SystemExit) as excinfo:
         research.resolve_strain({"model": "5xfad"})
