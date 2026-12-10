@@ -730,7 +730,7 @@ def mgi_alignment(model: Model, ctx: Context) -> str:
             + f'</div></td><td class="num">{fmt(g["n_phenotype_terms"])}</td><td class="num">{fmt(g["n_publications"])}</td></tr>'
             for g in members
         )
-        open_attr = " open" if kind != "partial" and len(members) <= 8 else ""
+        open_attr = " open" if kind == "stock" else ""
         groups.append(
             f'<details class="align-group align-{kind}"{open_attr}><summary><b>{h(ALIGN[kind][0])}</b> '
             f'<span class="n">{len(members)}</span> <span class="dim small">{h(ALIGN[kind][2])}</span></summary>'
