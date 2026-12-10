@@ -703,10 +703,7 @@ def mgi_alignment(model: Model, ctx: Context) -> str:
         for g in stocks
     )
     intro = (
-        "<p class=\"small\">An MGI genotype is the mice of one paper: allele pairs on that paper's background. "
-        "It is matched to this model on its alleles first, then its background. "
-        + (f'The model\'s alleles are {", ".join(allele(a) for a in allele_ids)}.' if allele_ids else "")
-        + "</p>"
+        f'<p class="small"><b>Model alleles:</b> {", ".join(allele(a) for a in allele_ids)}</p>' if allele_ids else ""
     )
     if not allele_ids:
         return (
